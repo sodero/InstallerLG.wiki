@@ -1,6 +1,6 @@
 ## Testing
 
-A list of installer scripts split into 4 groups can be found below. The first group, _tested and verified_, contains scripts that work fully. They can be executed and the outcome of the execution has been verified to be correct. The second group, _tested but not verified_, contains scripts that can be executed. The outcome of the execution is likely correct, but this has not been verified. The _tested and failed_ group contains scripts that either can't be executed at all, or that can be executed, but with a non desirable result. The last group, _not tested_, needs no explanation.  
+A list of scripts split into 4 groups can be found below. The first group, _tested and verified_, contains scripts that work fully. The execution and outcome has been verified to be correct. The second group, _tested but not verified_, contains scripts that can be executed. The outcome of the execution is likely correct, but this has not been verified. The _tested and failed_ group contains scripts that either can't be executed at all, or that can be executed, but with a non desirable result. The last group, _not tested_, needs no explanation.  
 
 ### Tested and verified
 * http://aminet.net/util/sys/InstallerLG.i386-aros.lha
