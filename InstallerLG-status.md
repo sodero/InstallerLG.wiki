@@ -1,14 +1,14 @@
-# Testing status
+## Testing
 
 A list of installer scripts split into 4 groups can be found below. The first group, _tested and verified_, contains scripts that work fully. They can be executed and the outcome of the execution has been verified to be correct. The second group, _tested but not verified_, contains scripts that can be executed. The outcome of the execution is likely correct, but this has not been verified. The _tested and failed_ group contains scripts that either can't be executed at all, or that can be executed, but with a non desirable result. The last group, _not tested_, needs no explanation.  
 
-## Tested and verified
+### Tested and verified
 * http://aminet.net/util/sys/InstallerLG.i386-aros.lha
 * http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha
 * http://aminet.net/text/edit/Vim_8.1-i386-aros.lha
 * http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha
 
-## Tested but not verified
+### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
 * http://aminet.net/dev/misc/FlexCat-2.18.lha
 * http://aminet.net/comm/www/OpenURL-7.18.lha
@@ -72,8 +72,8 @@ A list of installer scripts split into 4 groups can be found below. The first gr
 * http://aminet.net/dev/mui/MCC_Mailtext.lha
 * http://aminet.net/dev/mui/MCC_Lamp.lha
 
-## Tested and failed
+### Tested and failed
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha
 
-## Not tested
+### Not tested
 * ?
