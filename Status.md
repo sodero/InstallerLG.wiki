@@ -73,7 +73,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_Lamp.lha
 
 ### Tested and failed
-* http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest needed)
+* http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
 
 ### Not tested
 * ?
