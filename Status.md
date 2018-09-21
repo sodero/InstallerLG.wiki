@@ -77,6 +77,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
 * http://aminet.net/misc/emu/OS4Emu_1.8.lha (broken script - (startup) missing \<appname\>)
 * http://aminet.net/util/misc/InstallerGen.lha `Line 120: syntax error, unexpected ')' ')'`
+* http://aminet.net/biz/spread/ign-addon-ods.lha (copyfiles (choices) not 100% - see test.copyfiles)
 
 ### Not tested
 * ?
