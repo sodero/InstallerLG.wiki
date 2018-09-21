@@ -7,6 +7,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha
 * http://aminet.net/text/edit/Vim_8.1-i386-aros.lha
 * http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha
+* http://aminet.net/util/libs/wavpack_lib.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
