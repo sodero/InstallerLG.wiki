@@ -8,6 +8,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/text/edit/Vim_8.1-i386-aros.lha
 * http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha
 * http://aminet.net/util/libs/wavpack_lib.lha
+* http://aminet.net/biz/spread/ign-addon-ods.lha (broken)
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -77,7 +78,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
 * http://aminet.net/misc/emu/OS4Emu_1.8.lha (broken script - (startup) missing \<appname\>)
 * http://aminet.net/util/misc/InstallerGen.lha `Line 120: syntax error, unexpected ')' ')'`
-* http://aminet.net/biz/spread/ign-addon-ods.lha (copyfiles (choices)) (fixed - retest)
 
 ### Not tested
 * ?
