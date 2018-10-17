@@ -1,6 +1,6 @@
 ## Testing
 
-A list of scripts split into 4 groups can be found below. The first group, _tested and verified_ , contains scripts that work fully, both execution and outcome have been verified to be correct. The second group, _tested but not verified_, contains scripts that can be executed. The result of the execution is likely correct, but this has not been verified. The _tested and failed_ group contains scripts that either can't be executed at all, or that can be executed, but with a non valid result. The last group, _not tested_, needs no explanation.  
+A list of scripts split into 4 groups can be found below. The first group, _tested and verified_ , contains scripts that work fully, both execution and outcome have been verified to be correct. The second group, _tested but not verified_, contains scripts that can be executed. The result of the execution is likely correct, but this has not been verified. The _tested and failed_ group contains scripts that either can't be executed at all, or that can be executed, but with a non valid result.
 
 ### Tested and verified
 * http://aminet.net/util/sys/InstallerLG.i386-aros.lha
@@ -78,6 +78,3 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
 * http://aminet.net/misc/emu/OS4Emu_1.8.lha (fixed - retest)
 * http://aminet.net/util/misc/InstallerGen.lha (fixed - retest)
-
-### Not tested
-* ?
