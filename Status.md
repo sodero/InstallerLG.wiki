@@ -20,6 +20,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_SID.lha
 * http://aminet.net/dev/hwood/HWP_DigiBooster.lha
 * http://aminet.net/dev/hwood/HWP_XAD.lha
+* http://aminet.net/dev/hwood/HWP_VectorGfx.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -38,7 +39,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_PCX.lha
 * http://aminet.net/dev/hwood/HWP_Planarama.lha
 * http://aminet.net/dev/hwood/HWP_TIFF.lha
-* http://aminet.net/dev/hwood/HWP_VectorGfx.lha
 * http://aminet.net/dev/hwood/HWP_RapaGUI.lha
 * http://aminet.net/dev/hwood/HWP_Polybios.lha
 * http://aminet.net/dev/hwood/HWP_MUIRoyale.lha
