@@ -18,6 +18,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_XMLParser.lha
 * http://aminet.net/dev/hwood/HWP_MovieSetter.lha
 * http://aminet.net/dev/hwood/HWP_SID.lha
+* http://aminet.net/dev/hwood/HWP_DigiBooster.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -46,7 +47,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_GLGalore.lha
 * http://aminet.net/dev/hwood/HWP_JPEG2000.lha
 * http://aminet.net/dev/hwood/HWP_FLICAnim.lha
-* http://aminet.net/dev/hwood/HWP_DigiBooster.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://aminet.net/comm/www/amrss.lha
 * https://github.com/jens-maus/amissl/releases/download/4.2/AmiSSL-4.2.lha
