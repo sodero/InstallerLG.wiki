@@ -23,6 +23,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_VectorGfx.lha
 * http://aminet.net/dev/hwood/HWP_GLGalore.lha
 * http://aminet.net/dev/hwood/HWP_FLICAnim.lha
+* http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -45,7 +46,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_Polybios.lha
 * http://aminet.net/dev/hwood/HWP_MUIRoyale.lha
 * http://aminet.net/dev/hwood/HWP_Malibu.lha
-* http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha
 * http://aminet.net/dev/hwood/HWP_JPEG2000.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://aminet.net/comm/www/amrss.lha
