@@ -46,7 +46,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_Polybios.lha
 * http://aminet.net/dev/hwood/HWP_MUIRoyale.lha
 * http://aminet.net/dev/hwood/HWP_Malibu.lha
-* http://aminet.net/dev/hwood/HWP_JPEG2000.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://aminet.net/comm/www/amrss.lha
 * https://github.com/jens-maus/amissl/releases/download/4.2/AmiSSL-4.2.lha
@@ -75,6 +74,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_Lamp.lha
 
 ### Tested and failed
+* http://aminet.net/dev/hwood/HWP_JPEG2000.lha (unknown version of jpeg2000.hwp)
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
 * http://aminet.net/misc/emu/OS4Emu_1.8.lha (fixed - retest)
 * http://aminet.net/util/misc/InstallerGen.lha (fixed - retest)
