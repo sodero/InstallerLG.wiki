@@ -27,6 +27,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_TIFF.lha
 * http://aminet.net/dev/hwood/HWP_OggTheora.lha
 * http://aminet.net/dev/hwood/HWP_OggVorbis.lha
+* http://aminet.net/dev/hwood/HWP_PCX.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -40,7 +41,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha
 * http://aminet.net/dev/hwood/HWP_SQLite3.lha
 * http://aminet.net/dev/hwood/HWP_SVGImage.lha
-* http://aminet.net/dev/hwood/HWP_PCX.lha
 * http://aminet.net/dev/hwood/HWP_Planarama.lha
 * http://aminet.net/dev/hwood/HWP_RapaGUI.lha
 * http://aminet.net/dev/hwood/HWP_Polybios.lha
