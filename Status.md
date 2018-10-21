@@ -36,6 +36,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_BetterString-11.32.lha
 * http://aminet.net/dev/mui/MCC_NList-0.124.lha
 * http://aminet.net/dev/hwood/HWP_Planarama.lha
+* http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -44,7 +45,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/util/misc/eGame.lha
 * http://aminet.net/util/libs/codesets-6.21.lha
 * http://aminet.net/dev/mui/MCC_TheBar-26.19.lha
-* http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://aminet.net/comm/www/amrss.lha
 * https://github.com/jens-maus/amissl/releases/download/4.2/AmiSSL-4.2.lha
