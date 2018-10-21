@@ -38,6 +38,8 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_Planarama.lha
 * http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha
 * http://aminet.net/dev/mui/MCC_TheBar-26.19.lha
+* http://aminet.net/dev/hwood/HWP_JPEG2000.lha
+* http://aminet.net/dev/hwood/HWP_SQLite3.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -73,8 +75,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_Lamp.lha
 
 ### Tested and failed
-* http://aminet.net/dev/hwood/HWP_JPEG2000.lha (unknown version of jpeg2000.hwp)
-* http://aminet.net/dev/hwood/HWP_SQLite3.lha (unknown version of sqlite3.hwp)
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
 * http://aminet.net/misc/emu/OS4Emu_1.8.lha (fixed - retest)
 * http://aminet.net/util/misc/InstallerGen.lha (fixed - retest)
