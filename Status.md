@@ -41,6 +41,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_JPEG2000.lha
 * http://aminet.net/dev/hwood/HWP_SQLite3.lha
 * http://aminet.net/dev/mui/MCC_BWin.lha
+* http://aminet.net/dev/mui/MCC_CalendarMOS.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -56,7 +57,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/comm/www/Voyager.lha
 * http://aminet.net/comm/www/awebjfif68020.lha
 * http://aminet.net/comm/www/AWeb-MOS.lha
-* http://aminet.net/dev/mui/MCC_CalendarMOS.lha
 * http://aminet.net/comm/www/netsurf.lha
 * http://aminet.net/dev/mui/MCC_Date.lha
 * http://aminet.net/dev/mui/MCC_MiniMailer.lha
