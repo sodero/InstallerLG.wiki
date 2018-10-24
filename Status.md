@@ -45,6 +45,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_DateString.lha
 * http://aminet.net/dev/mui/MCC_DateText.lha
 * http://aminet.net/dev/mui/MCC_Date.lha
+* http://aminet.net/dev/mui/MCC_Lamp.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -72,7 +73,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha
 * http://aminet.net/dev/mui/MCC_SettingsWi.lha
 * http://aminet.net/dev/mui/MCC_Mailtext.lha
-* http://aminet.net/dev/mui/MCC_Lamp.lha
 
 ### Tested and failed
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
