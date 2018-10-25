@@ -51,10 +51,10 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_UrltextMOS.lha
 * http://aminet.net/util/libs/codesets-6.21.lha
 * http://aminet.net/comm/www/OpenURL-7.18.lha
+* http://aminet.net/dev/misc/FlexCat-2.18.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
-* http://aminet.net/dev/misc/FlexCat-2.18.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://aminet.net/comm/www/amrss.lha
 * https://github.com/jens-maus/amissl/releases/download/4.2/AmiSSL-4.2.lha
