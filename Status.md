@@ -55,7 +55,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
 * http://aminet.net/dev/misc/FlexCat-2.18.lha
-* http://aminet.net/util/misc/eGame.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://aminet.net/comm/www/amrss.lha
 * https://github.com/jens-maus/amissl/releases/download/4.2/AmiSSL-4.2.lha
