@@ -52,11 +52,12 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/util/libs/codesets-6.21.lha
 * http://aminet.net/comm/www/OpenURL-7.18.lha
 * http://aminet.net/dev/misc/FlexCat-2.18.lha
+* http://aminet.net/dev/mui/MCC_Popph.lha
+* http://aminet.net/comm/www/amrss.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
-* http://aminet.net/comm/www/amrss.lha
 * https://github.com/jens-maus/amissl/releases/download/4.2/AmiSSL-4.2.lha
 * http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha
 * https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha
@@ -69,7 +70,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_HotkeyString.lha
 * http://aminet.net/dev/mui/MCC_HTMLtext.lha
 * http://aminet.net/dev/mui/MCC_MonthNavi.lha
-* http://aminet.net/dev/mui/MCC_Popph.lha
 * http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha
 * http://aminet.net/dev/mui/MCC_SettingsWi.lha
 
