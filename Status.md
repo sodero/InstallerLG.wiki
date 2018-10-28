@@ -54,6 +54,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/misc/FlexCat-2.18.lha
 * http://aminet.net/dev/mui/MCC_Popph.lha
 * http://aminet.net/comm/www/amrss.lha
+* http://aminet.net/dev/mui/MCC_TearOff.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -65,7 +66,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/comm/www/awebjfif68020.lha
 * http://aminet.net/comm/www/AWeb-MOS.lha
 * http://aminet.net/comm/www/netsurf.lha
-* http://aminet.net/dev/mui/MCC_TearOff.lha
 * http://aminet.net/dev/mui/MCC_Guigfx.lha
 * http://aminet.net/dev/mui/MCC_HotkeyString.lha
 * http://aminet.net/dev/mui/MCC_HTMLtext.lha
