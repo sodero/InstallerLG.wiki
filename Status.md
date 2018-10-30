@@ -55,6 +55,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_Popph.lha
 * http://aminet.net/comm/www/amrss.lha
 * http://aminet.net/dev/mui/MCC_TearOff.lha
+* http://aminet.net/comm/www/awebjfif68020.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
@@ -63,7 +64,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha
 * https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha
 * http://aminet.net/comm/www/Voyager.lha
-* http://aminet.net/comm/www/awebjfif68020.lha
 * http://aminet.net/comm/www/AWeb-MOS.lha
 * http://aminet.net/comm/www/netsurf.lha
 * http://aminet.net/dev/mui/MCC_Guigfx.lha
