@@ -59,6 +59,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * https://github.com/jens-maus/amissl/releases/download/4.2/AmiSSL-4.2.lha
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
 * http://aminet.net/misc/emu/OS4Emu_1.8.lha
+* http://aminet.net/dev/mui/MCC_HTMLtext.lha
 
 ### Tested but not verified
 * http://aminet.net/comm/www/MetalWEB401.lha
@@ -69,7 +70,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/comm/www/netsurf.lha
 * http://aminet.net/dev/mui/MCC_Guigfx.lha
 * http://aminet.net/dev/mui/MCC_HotkeyString.lha
-* http://aminet.net/dev/mui/MCC_HTMLtext.lha
 * http://aminet.net/dev/mui/MCC_MonthNavi.lha
 * http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha
 * http://aminet.net/dev/mui/MCC_SettingsWi.lha
