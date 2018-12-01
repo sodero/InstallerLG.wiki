@@ -78,3 +78,6 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/misc/emu/WHDLOpener.lha (> 43.3).
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
 * http://aminet.net/util/misc/InstallerGen.lha (fixed - retest)
+
+### Not tested
+* http://aminet.net/game/actio/WormWars.lha
