@@ -81,4 +81,3 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 
 ### Not tested
 * http://aminet.net/game/actio/WormWars.lha
-* http://aminet.net/util/misc/UHCTools.lha
