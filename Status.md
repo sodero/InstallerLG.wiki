@@ -67,6 +67,8 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/game/actio/WormWars.lha
 * http://aminet.net/util/misc/InstallerGen.lha
 
+---
+
 ### Tested but not verified
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha
@@ -78,9 +80,13 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_HotkeyString.lha
 * http://aminet.net/dev/mui/MCC_SettingsWi.lha
 
+---
+
 ### Tested and failed
 * http://aminet.net/misc/emu/WHDLOpener.lha (> 43.3).
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
+
+---
 
 ### Not tested
 * [?]
