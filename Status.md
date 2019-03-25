@@ -85,9 +85,9 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 ### Tested and failed
 * http://aminet.net/misc/emu/WHDLOpener.lha (> 43.3).
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
-* http://aminet.net/biz/dbase/MUIbase-4.0.lha
+* http://aminet.net/biz/dbase/MUIbase-4.1.lha
 
 ---
 
 ### Not tested
-* [?]
+* http://aminet.net/util/libs/MMULib.lha
