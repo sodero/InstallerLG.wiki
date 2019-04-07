@@ -68,6 +68,7 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/util/misc/InstallerGen.lha
 * http://aminet.net/dev/hwood/CubicIDE_HW80.lha
 * http://aminet.net/biz/dbase/MUIbase-4.1.lha
+* http://aminet.net/dev/hwood/HWP_hURL.lha
 
 ---
 
@@ -91,5 +92,4 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 ---
 
 ### Not tested
-* http://aminet.net/dev/hwood/HWP_hURL.lha
 * http://aminet.net/util/libs/MMULib.lha
