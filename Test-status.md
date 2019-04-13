@@ -1,6 +1,6 @@
 ## Testing
 
-A list of scripts split into 4 groups can be found below. The first group, _tested and verified_ , contains scripts that work fully, both execution and outcome have been verified to be correct. The second group, _tested but not verified_, contains scripts that can be executed. The result of the execution is likely correct, but this has not been verified. The _tested and failed_ group contains scripts that either can't be executed at all, or that can be executed, but with a non valid result.
+A list of scripts split into 3 groups can be found below. The first group, _tested and verified_ , contains scripts that work fully, both execution and outcome have been verified to be correct. The second group, _tested but not verified_, contains scripts that can be executed. The result of the execution is likely correct, but this has not been verified. The _tested and failed_ group contains scripts that either can't be executed at all, or that can be executed, but with a non valid result.
 
 ---
 
