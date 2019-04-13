@@ -69,12 +69,12 @@ A list of scripts split into 4 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/CubicIDE_HW80.lha
 * http://aminet.net/biz/dbase/MUIbase-4.1.lha
 * http://aminet.net/dev/hwood/HWP_hURL.lha
+* http://aminet.net/dev/mui/MCC_HotkeyString.lha
 
 ---
 
 ### Tested but not verified
 * http://aminet.net/dev/mui/MCC_Guigfx.lha
-* http://aminet.net/dev/mui/MCC_HotkeyString.lha
 * http://aminet.net/dev/mui/MCC_SettingsWi.lha
 * http://aminet.net/comm/www/netsurf.lha
 * http://aminet.net/comm/www/AWeb-MOS.lha
