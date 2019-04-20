@@ -80,7 +80,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/www/netsurf.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha
-* https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha
 * http://aminet.net/comm/www/Voyager.lha
 
 ---
@@ -88,6 +87,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ### Tested and failed
 * http://aminet.net/misc/emu/WHDLOpener.lha (> 43.3).
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
+* https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha
 
 ---
 
