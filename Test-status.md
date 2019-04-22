@@ -71,6 +71,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/hwood/HWP_hURL.lha
 * http://aminet.net/dev/mui/MCC_HotkeyString.lha
 * http://aminet.net/comm/www/AWeb-MOS.lha
+* https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha
 
 ---
 
@@ -87,7 +88,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ### Tested and failed
 * http://aminet.net/misc/emu/WHDLOpener.lha (> 43.3).
 * http://aminet.net/gfx/edit/IconDeluxe2_0.lha (fixed - retest)
-* https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha
 
 ---
 
