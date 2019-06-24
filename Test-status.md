@@ -94,4 +94,5 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 
 ### Not tested
 * http://aminet.net/comm/news/md2_14.lha
+* http://aminet.net/util/wb/DockBot.lha
 * http://aminet.net/util/libs/MMULib.lha
