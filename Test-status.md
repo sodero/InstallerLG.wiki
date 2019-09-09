@@ -91,8 +91,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Tested and failed
-* http://aminet.net/misc/emu/WHDLOpener.lha (> 43.3).
-* http://aminet.net/comm/tcp/rc-ftpd.lha
+* http://aminet.net/misc/emu/WHDLOpener.lha (fixed - retest).
+* http://aminet.net/comm/tcp/rc-ftpd.lha (fixed - retest).
 
 ---
 
