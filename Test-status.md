@@ -104,3 +104,4 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/tcp/AmiTradeCenter.lha
 * http://aminet.net/util/libs/MMULib.lha
 * http://aminet.net/util/sys/Mu680x0Libs.lha
+* http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha
