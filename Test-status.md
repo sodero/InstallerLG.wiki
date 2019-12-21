@@ -83,6 +83,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha
 * http://www.amigafuture.de/downloads.php?view=detail&df_id=3657 Roadshow
 * Deluxe Music 2 (full version, the Aminet demo has no installation)
+* http://aminet.net/misc/emu/WHDLOpener.lha (after script fix, developer will fix it in a later release).
 
 ---
 
@@ -96,7 +97,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Tested and failed
-* http://aminet.net/misc/emu/WHDLOpener.lha (fixed - retest).
 
 ---
 
