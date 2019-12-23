@@ -97,6 +97,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Tested and failed
+* http://aminet.net/text/dtp/ghostscriptinstaller.lha (broken script, it doesn't work with the original installer either).
 
 ---
 
