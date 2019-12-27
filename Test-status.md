@@ -85,6 +85,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * Deluxe Music 2 (full version, the Aminet demo has no installation)
 * http://aminet.net/misc/emu/WHDLOpener.lha (after script fix, developer will fix it in a later release).
 * http://aminet.net/comm/tcp/AmiTradeCenter.lha
+* http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha
 
 ---
 
@@ -105,4 +106,3 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ### Not tested
 * http://aminet.net/util/libs/MMULib.lha
 * http://aminet.net/util/sys/Mu680x0Libs.lha
-* http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha
