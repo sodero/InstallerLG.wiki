@@ -88,11 +88,11 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha
 * http://aminet.net/comm/www/netsurf.lha
 * http://aminet.net/dev/mui/MCC_Guigfx.lha
+* http://aminet.net/dev/mui/MCC_SettingsWi.lha
 
 ---
 
 ### Tested but not verified
-* http://aminet.net/dev/mui/MCC_SettingsWi.lha
 * http://aminet.net/comm/www/MetalWEB401.lha
 * http://aminet.net/comm/www/Voyager.lha
 
