@@ -90,6 +90,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_Guigfx.lha
 * http://aminet.net/dev/mui/MCC_SettingsWi.lha
 * http://aminet.net/util/misc/ReportPlusMOS.lha
+* https://aminet.net/comm/tcp/DCTelnet_16.lha
 
 ---
 
@@ -105,6 +106,5 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
-* https://aminet.net/comm/tcp/DCTelnet_16.lha
 * http://aminet.net/util/libs/MMULib.lha
 * http://aminet.net/util/sys/Mu680x0Libs.lha
