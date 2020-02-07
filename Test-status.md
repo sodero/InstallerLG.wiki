@@ -91,6 +91,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/mui/MCC_SettingsWi.lha
 * http://aminet.net/util/misc/ReportPlusMOS.lha
 * https://aminet.net/comm/tcp/DCTelnet_16.lha
+* http://aminet.net/util/arc/xadmaster060.lha
 
 ---
 
