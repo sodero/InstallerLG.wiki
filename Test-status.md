@@ -92,6 +92,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/misc/ReportPlusMOS.lha
 * https://aminet.net/comm/tcp/DCTelnet_16.lha
 * http://aminet.net/util/arc/xadmaster060.lha
+* http://aminet.net/biz/dbase/AmiVideo.lha
 
 ---
 
@@ -109,3 +110,15 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ### Not tested
 * http://aminet.net/util/libs/MMULib.lha
 * http://aminet.net/util/sys/Mu680x0Libs.lha
+* http://aminet.net/biz/dbase/AAA_MegaBook.lha
+* http://aminet.net/biz/dbase/AA_30.lha
+* http://aminet.net/biz/dbase/ABook_10upd.lha
+* http://aminet.net/biz/dbase/Address.lha
+* http://aminet.net/biz/dbase/ADM362.lha
+* http://aminet.net/biz/dbase/afile.lha
+* http://aminet.net/biz/dbase/AmigaBase26.lha
+* http://aminet.net/biz/dbase/APrint3.2.lha
+* http://aminet.net/biz/dbase/ARTIKELFinder.lha
+* http://aminet.net/biz/dbase/Ax.lha
+
+
