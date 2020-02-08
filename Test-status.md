@@ -93,6 +93,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * https://aminet.net/comm/tcp/DCTelnet_16.lha
 * http://aminet.net/util/arc/xadmaster060.lha
 * http://aminet.net/biz/dbase/AmiVideo.lha
+* http://aminet.net/biz/dbase/birdbase2.lha
 
 ---
 
@@ -120,5 +121,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/APrint3.2.lha
 * http://aminet.net/biz/dbase/ARTIKELFinder.lha
 * http://aminet.net/biz/dbase/Ax.lha
-
-
+* http://aminet.net/biz/dbase/Black_Book.lha
+* http://aminet.net/biz/dbase/Calepin.lha
+* http://aminet.net/biz/dbase/CBAdress200.lha
+* http://aminet.net/biz/dbase/CDproV3.5.lha
+* http://aminet.net/biz/dbase/comic.lha
+* http://aminet.net/biz/dbase/datagi21pd.lha
