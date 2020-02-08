@@ -95,6 +95,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/AmiVideo.lha
 * http://aminet.net/biz/dbase/birdbase2.lha
 * http://aminet.net/biz/dbase/raconmod10.lha
+* http://aminet.net/biz/misc/MicroChart100.lha
 
 ---
 
@@ -110,7 +111,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
-* http://aminet.net/biz/misc/MicroChart100.lha
 * http://aminet.net/biz/dbase/ViewCSV.lha
 * http://aminet.net/biz/misc/Konto.lha
 * http://aminet.net/biz/misc/MoneyManager.lha
