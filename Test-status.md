@@ -96,6 +96,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/birdbase2.lha
 * http://aminet.net/biz/dbase/raconmod10.lha
 * http://aminet.net/biz/misc/MicroChart100.lha
+* http://aminet.net/biz/dbase/REDD_Txt.lha
 
 ---
 
@@ -115,7 +116,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/Konto.lha
 * http://aminet.net/biz/misc/MoneyManager.lha
 * http://aminet.net/biz/misc/Poswiz_Demo.lha
-* http://aminet.net/biz/dbase/REDD_Txt.lha
 * http://aminet.net/biz/dbase/Scatterbrain11.lha
 * http://aminet.net/biz/dbase/StarBase_CLI.lha
 * http://aminet.net/biz/misc/bud111.lha
