@@ -112,10 +112,17 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
+* http://aminet.net/comm/ambos/ToolPaket_01.lha
+* http://aminet.net/comm/amiex/mULTI-cHECK.lha
+* http://aminet.net/comm/ambos/RKArcList.lha
+* http://aminet.net/comm/ambos/A-UA.lha
 * http://aminet.net/biz/dbase/ViewCSV.lha
 * http://aminet.net/biz/misc/Konto.lha
+* http://aminet.net/comm/amiex/PLog.lha
 * http://aminet.net/biz/misc/MoneyManager.lha
 * http://aminet.net/biz/misc/Poswiz_Demo.lha
+* http://aminet.net/comm/ambos/AP_Developer.lha
+* http://aminet.net/comm/ambos/AP_UpDownload.lha
 * http://aminet.net/biz/dbase/Scatterbrain11.lha
 * http://aminet.net/biz/dbase/StarBase_CLI.lha
 * http://aminet.net/biz/misc/bud111.lha
@@ -134,21 +141,27 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/afile.lha
 * http://aminet.net/biz/misc/e_money_110.lha
 * http://aminet.net/biz/misc/FKM302_Demo.lha
+* http://aminet.net/comm/ambos/Ddiz.lha
+* http://aminet.net/comm/amiex/CD-Server103.lha
 * http://aminet.net/biz/misc/GetPayed.lha
 * http://aminet.net/biz/dbase/AmigaBase26.lha
 * http://aminet.net/biz/dbase/APrint3.2.lha
 * http://aminet.net/biz/dbase/ARTIKELFinder.lha
 * http://aminet.net/biz/dbase/Ax.lha
 * http://aminet.net/biz/dbase/Black_Book.lha
+* http://aminet.net/comm/amiex/confscan26b.lha
 * http://aminet.net/biz/dbase/Calepin.lha
+* http://aminet.net/comm/amiex/sysopdl133.lha
 * http://aminet.net/biz/dbase/CBAdress200.lha
 * http://aminet.net/biz/dbase/CDproV3.5.lha
+* http://aminet.net/comm/ambos/SaugInfo.lha
 * http://aminet.net/biz/misc/Money101b.lha
 * http://aminet.net/biz/dbase/comic.lha
 * http://aminet.net/biz/misc/MuiRechnung227.lha
 * http://aminet.net/biz/dbase/VideoMaxe446.lha
 * http://aminet.net/biz/dbase/datagi21pd.lha
 * http://aminet.net/biz/dbase/DataM_II.lha
+* http://aminet.net/comm/ambos/APOnlineStatus.lha
 * http://aminet.net/biz/dbase/DataSAT-E.lha
 * http://aminet.net/biz/dbase/Trekkie.lha
 * http://aminet.net/biz/dbase/DataSATPro13.lha
@@ -158,7 +171,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/FamCon35a_demo.lha
 * http://aminet.net/biz/dbase/Famos.lha
 * http://aminet.net/biz/dbase/Fiasco_main.lha
+* http://aminet.net/comm/ambos/TopGun.lha
 * http://aminet.net/biz/dbase/FLeagues.lha
+* http://aminet.net/comm/amiex/BK-SS153.lha
 * http://aminet.net/biz/dbase/GCBAdresse3_08.lha
 * http://aminet.net/biz/dbase/gkartei.lha
 * http://aminet.net/biz/dbase/icdb.lha
@@ -194,3 +209,4 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/ELSDemo.lha
 * http://aminet.net/biz/misc/MajorBank.lha
 * http://aminet.net/biz/misc/GeNe1_1Demo.lha
+* http://aminet.net/comm/ambos/AmBoS-Update.lha
