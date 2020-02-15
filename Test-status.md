@@ -151,6 +151,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/ARTIKELFinder.lha
 * http://aminet.net/biz/dbase/Ax.lha
 * http://aminet.net/comm/bbs/4Dv292s.lha
+* http://aminet.net/dev/amos/BobClip.lha
+* http://aminet.net/dev/amos/Easylife110_P1.lha
+* http://aminet.net/dev/amos/SymBase.lha
 * http://aminet.net/biz/dbase/Black_Book.lha
 * http://aminet.net/comm/amiex/confscan26b.lha
 * http://aminet.net/biz/dbase/Calepin.lha
@@ -195,6 +198,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/MusicManager.lha
 * http://aminet.net/biz/dbase/MusicManIII.lha
 * http://aminet.net/biz/misc/EO230.lha
+* http://aminet.net/dev/amos/APME14.lzh
 * http://aminet.net/biz/dbase/OnForm_V20.lha
 * http://aminet.net/biz/dbase/OnyxBase.lha
 * http://aminet.net/biz/dbase/PDBase12b.lha
