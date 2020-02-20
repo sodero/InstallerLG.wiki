@@ -113,8 +113,10 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
+* http://aminet.net/comm/fido/TLPrefs12a_pch.lha
 * http://aminet.net/util/misc/DAPlayerItaCat.lha
 * http://aminet.net/comm/bbs/AutoSend.lha
+* http://aminet.net/comm/fido/cyclone133a.lha
 * http://aminet.net/comm/cnet/sn_aul11.lha
 * http://aminet.net/comm/cnet/SN_Bul21.lha
 * http://aminet.net/comm/cnet/SN_CSt11.lha
@@ -128,8 +130,11 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/cnet/SN_Run31.lha
 * http://aminet.net/comm/cnet/SN_UoM13.lha
 * http://aminet.net/comm/cnet/sn_xft12.lha
+* http://aminet.net/comm/fido/nlv103.lha
 * http://aminet.net/comm/cnet/TBoards20.lha
 * http://aminet.net/comm/cnet/TBoards20f.lha
+* http://aminet.net/comm/fido/TrapListPrefs.lha
+* http://aminet.net/comm/fido/TrapPrefs1_4d.lha
 * http://aminet.net/comm/cnet/cnmp_10b.lha
 * http://aminet.net/comm/bbs/AnubisPub0551.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
@@ -140,17 +145,23 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/amiex/PLog.lha
 * http://aminet.net/biz/misc/MoneyManager.lha
 * http://aminet.net/biz/misc/Poswiz_Demo.lha
+* http://aminet.net/comm/fido/ThumbMail.lha
+* http://aminet.net/comm/fido/TLPrefs12.lha
+* http://aminet.net/comm/fido/RFS275.lha
 * http://aminet.net/comm/ambos/AP_Developer.lha
 * http://aminet.net/comm/ambos/AP_UpDownload.lha
 * http://aminet.net/biz/dbase/Scatterbrain11.lha
 * http://aminet.net/biz/dbase/StarBase_CLI.lha
 * http://aminet.net/biz/misc/bud111.lha
 * http://aminet.net/biz/misc/MUIBank1-62.lha
+* http://aminet.net/comm/fido/barney14a.lha
 * http://aminet.net/biz/misc/Sched120.lha
 * http://aminet.net/biz/spread/ignition.lha
 * http://aminet.net/biz/misc/TGest2free.lha
 * http://aminet.net/biz/misc/HomeBank.lha
 * http://aminet.net/biz/misc/BlitzBank230.lha
+* http://aminet.net/comm/fido/CrashMail.lha
+* http://aminet.net/comm/fido/CrashMail130.lha
 * http://aminet.net/biz/dbase/VA_V30.lha
 * http://aminet.net/biz/dbase/AAA_MegaBook.lha
 * http://aminet.net/biz/dbase/AA_30.lha
@@ -159,14 +170,23 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/ADM362.lha
 * http://aminet.net/biz/dbase/afile.lha
 * http://aminet.net/biz/misc/e_money_110.lha
+* http://aminet.net/comm/fido/EasyFR22.lha
 * http://aminet.net/biz/misc/FKM302_Demo.lha
 * http://aminet.net/comm/ambos/Ddiz.lha
 * http://aminet.net/comm/amiex/CD-Server103.lha
 * http://aminet.net/biz/misc/GetPayed.lha
 * http://aminet.net/biz/dbase/AmigaBase26.lha
+* http://aminet.net/comm/fido/GMS-1.1.85.lha
+* http://aminet.net/comm/fido/gms_10.lha
+* http://aminet.net/comm/fido/JS_Toss102b.lha
+* http://aminet.net/comm/fido/Spot1_3b.lha
+* http://aminet.net/comm/fido/Requestor.lha
+* http://aminet.net/comm/fido/MUIFFR12.lha
+* http://aminet.net/comm/fido/NetCall20c.lha
 * http://aminet.net/biz/dbase/APrint3.2.lha
 * http://aminet.net/biz/dbase/ARTIKELFinder.lha
 * http://aminet.net/biz/dbase/Ax.lha
+* http://aminet.net/comm/fido/CrashTick.lha
 * http://aminet.net/comm/bbs/4Dv292s.lha
 * http://aminet.net/dev/amos/BobClip.lha
 * http://aminet.net/comm/cnet/wof_cnet_641.lha
@@ -175,6 +195,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/Black_Book.lha
 * http://aminet.net/comm/amiex/confscan26b.lha
 * http://aminet.net/biz/dbase/Calepin.lha
+* http://aminet.net/comm/fido/Reflex10.lha
 * http://aminet.net/comm/amiex/sysopdl133.lha
 * http://aminet.net/biz/dbase/CBAdress200.lha
 * http://aminet.net/biz/dbase/CDproV3.5.lha
