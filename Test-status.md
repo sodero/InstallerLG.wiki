@@ -115,6 +115,22 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ### Not tested
 * http://aminet.net/util/misc/DAPlayerItaCat.lha
 * http://aminet.net/comm/bbs/AutoSend.lha
+* http://aminet.net/comm/cnet/sn_aul11.lha
+* http://aminet.net/comm/cnet/SN_Bul21.lha
+* http://aminet.net/comm/cnet/SN_CSt11.lha
+* http://aminet.net/comm/cnet/SN_DMn10.lha
+* http://aminet.net/comm/cnet/SN_LFg33.lha
+* http://aminet.net/comm/cnet/SN_MMa11.lha
+* http://aminet.net/comm/cnet/SN_MRc11.lha
+* http://aminet.net/comm/cnet/sn_nut23.lha
+* http://aminet.net/comm/cnet/sn_qwk10.lha
+* http://aminet.net/comm/cnet/SN_RFI10.lha
+* http://aminet.net/comm/cnet/SN_Run31.lha
+* http://aminet.net/comm/cnet/SN_UoM13.lha
+* http://aminet.net/comm/cnet/sn_xft12.lha
+* http://aminet.net/comm/cnet/TBoards20.lha
+* http://aminet.net/comm/cnet/TBoards20f.lha
+* http://aminet.net/comm/cnet/cnmp_10b.lha
 * http://aminet.net/comm/bbs/AnubisPub0551.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
 * http://aminet.net/comm/amiex/mULTI-cHECK.lha
@@ -153,6 +169,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/Ax.lha
 * http://aminet.net/comm/bbs/4Dv292s.lha
 * http://aminet.net/dev/amos/BobClip.lha
+* http://aminet.net/comm/cnet/wof_cnet_641.lha
 * http://aminet.net/dev/amos/Easylife110_P1.lha
 * http://aminet.net/dev/amos/SymBase.lha
 * http://aminet.net/biz/dbase/Black_Book.lha
@@ -167,6 +184,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/MuiRechnung227.lha
 * http://aminet.net/biz/dbase/VideoMaxe446.lha
 * http://aminet.net/biz/dbase/datagi21pd.lha
+* http://aminet.net/comm/cnet/qwe_flut4.lha
 * http://aminet.net/biz/dbase/DataM_II.lha
 * http://aminet.net/comm/ambos/APOnlineStatus.lha
 * http://aminet.net/biz/dbase/DataSAT-E.lha
@@ -176,9 +194,11 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/F-BaseV2_40.lha
 * http://aminet.net/biz/dbase/F1db.lha
 * http://aminet.net/biz/dbase/FamCon35a_demo.lha
+* http://aminet.net/comm/cnet/Cnet305c_D1.lha
 * http://aminet.net/biz/dbase/Famos.lha
 * http://aminet.net/biz/dbase/Fiasco_main.lha
 * http://aminet.net/comm/ambos/TopGun.lha
+* http://aminet.net/comm/cnet/cnet4demo.lha
 * http://aminet.net/biz/dbase/FLeagues.lha
 * http://aminet.net/comm/amiex/BK-SS153.lha
 * http://aminet.net/biz/dbase/GCBAdresse3_08.lha
