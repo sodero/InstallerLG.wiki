@@ -99,6 +99,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/REDD_Txt.lha
 * http://aminet.net/biz/misc/Konto.lha
 * http://aminet.net/util/misc/DAPlayerItaCat.lha
+* http://aminet.net/comm/fido/TLPrefs12a_pch.lha
 
 ---
 
@@ -114,7 +115,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
-* http://aminet.net/comm/fido/TLPrefs12a_pch.lha
 * http://aminet.net/comm/bbs/AutoSend.lha
 * http://aminet.net/comm/fido/cyclone133a.lha
 * http://aminet.net/comm/cnet/sn_aul11.lha
