@@ -130,6 +130,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/cnet/SN_Run31.lha
 * http://aminet.net/comm/cnet/SN_UoM13.lha
 * http://aminet.net/comm/cnet/sn_xft12.lha
+* http://aminet.net/comm/tcp/FactsItaCat.lha
 * http://aminet.net/comm/fido/nlv103.lha
 * http://aminet.net/comm/cnet/TBoards20.lha
 * http://aminet.net/comm/cnet/TBoards20f.lha
