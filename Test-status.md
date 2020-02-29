@@ -120,6 +120,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
+* http://aminet.net/text/dtp/GSGuiItaCat.lha
+* http://aminet.net/util/dtype/ExeDataTypeItaCat.lha
 * http://aminet.net/comm/cnet/SN_Bul21.lha
 * http://aminet.net/comm/cnet/SN_CSt11.lha
 * http://aminet.net/comm/cnet/SN_DMn10.lha
