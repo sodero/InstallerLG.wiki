@@ -135,6 +135,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ### Not tested
 * http://aminet.net/comm/misc/CDDBItaCat.lha
 * http://aminet.net/gfx/show/PointRiderUIItaCat.lha
+* http://aminet.net/util/cdity/AssignZItaCat.lha
 * http://aminet.net/comm/cnet/TBoards20.lha
 * http://aminet.net/comm/cnet/TBoards20f.lha
 * http://aminet.net/comm/fido/TrapListPrefs.lha
