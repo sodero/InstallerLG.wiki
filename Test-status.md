@@ -143,6 +143,14 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
+* http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha
+* http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha
+* http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
+* http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha
+* http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
+* http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
+* http://aminet.net/util/sys/TranslatorPrefsItaCat.lha
+* http://aminet.net/util/libs/IdentifyLibraryItaCat.lha
 * http://aminet.net/comm/cnet/TBoards20.lha
 * http://aminet.net/comm/cnet/TBoards20f.lha
 * http://aminet.net/comm/fido/TrapListPrefs.lha
