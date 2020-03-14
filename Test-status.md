@@ -135,6 +135,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/cnet/TBoards20.lha
 * http://aminet.net/comm/cnet/TBoards20f.lha
 * http://aminet.net/comm/cnet/cnmp_10b.lha
+* http://aminet.net/comm/fido/TrapListPrefs.lha
 
 ---
 
@@ -154,7 +155,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
-* http://aminet.net/comm/fido/TrapListPrefs.lha
 * http://aminet.net/comm/fido/TrapPrefs1_4d.lha
 * http://aminet.net/comm/bbs/AnubisPub0551.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
