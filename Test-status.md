@@ -141,6 +141,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/MoneyManager.lha
 * http://aminet.net/comm/amiex/mULTI-cHECK.lha
 * http://aminet.net/comm/ambos/RKArcList.lha
+* http://aminet.net/comm/ambos/A-UA.lha
 
 ---
 
@@ -161,7 +162,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
-* http://aminet.net/comm/ambos/A-UA.lha
 * http://aminet.net/comm/amiex/PLog.lha
 * http://aminet.net/biz/misc/Poswiz_Demo.lha
 * http://aminet.net/comm/fido/ThumbMail.lha
