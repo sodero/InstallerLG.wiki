@@ -147,6 +147,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/fido/ThumbMail.lha
 * http://aminet.net/comm/fido/TLPrefs12.lha
 * http://aminet.net/comm/fido/RFS275.lha
+* http://aminet.net/comm/ambos/AP_Developer.lha
 
 ---
 
@@ -166,7 +167,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
-* http://aminet.net/comm/ambos/AP_Developer.lha
 * http://aminet.net/comm/ambos/AP_UpDownload.lha
 * http://aminet.net/biz/dbase/Scatterbrain11.lha
 * http://aminet.net/biz/dbase/StarBase_CLI.lha
