@@ -153,6 +153,12 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/Scatterbrain11.lha
 * http://aminet.net/biz/dbase/StarBase_CLI.lha
 * http://aminet.net/biz/misc/bud111.lha
+* http://aminet.net/biz/misc/MUIBank1-62.lha
+* http://aminet.net/comm/fido/barney14a.lha
+* http://aminet.net/biz/misc/Sched120.lha
+* http://aminet.net/biz/spread/ignition.lha
+* http://aminet.net/biz/misc/TGest2free.lha
+* http://aminet.net/biz/misc/HomeBank.lha
 
 ---
 
@@ -172,12 +178,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
-* http://aminet.net/biz/misc/MUIBank1-62.lha
-* http://aminet.net/comm/fido/barney14a.lha
-* http://aminet.net/biz/misc/Sched120.lha
-* http://aminet.net/biz/spread/ignition.lha
-* http://aminet.net/biz/misc/TGest2free.lha
-* http://aminet.net/biz/misc/HomeBank.lha
 * http://aminet.net/biz/misc/BlitzBank230.lha
 * http://aminet.net/comm/fido/CrashMail.lha
 * http://aminet.net/comm/fido/CrashMail130.lha
