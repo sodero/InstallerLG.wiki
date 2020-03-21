@@ -189,6 +189,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
+* http://aminet.net/util/dir/DiskMaster27ItaCat.lha
 * http://aminet.net/biz/dbase/afile.lha
 * http://aminet.net/biz/misc/e_money_110.lha
 * http://aminet.net/comm/fido/EasyFR22.lha
