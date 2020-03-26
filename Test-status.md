@@ -193,6 +193,11 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
+* http://aminet.net/mus/edit/SoundConvertItaCat.lha
+* http://aminet.net/util/dtype/ExeDataTypeItaCat.lha
+* http://aminet.net/util/moni/SCSIBenchItaCat.lha
+* http://aminet.net/comm/tcp/AmiFTPItaCat.lha
+* http://aminet.net/comm/tcp/NetInfoItaCat.lha
 * http://aminet.net/biz/misc/FKM302_Demo.lha
 * http://aminet.net/disk/salv/DiskSalvItaCat.lha
 * http://aminet.net/comm/ambos/Ddiz.lha
