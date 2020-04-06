@@ -58,7 +58,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/www/amrss.lha
 * http://aminet.net/dev/mui/MCC_TearOff.lha
 * http://aminet.net/comm/www/awebjfif68020.lha
-* https://github.com/jens-maus/amissl/releases/download/4.2/AmiSSL-4.2.lha
+* http://aminet.net/util/libs/AmiSSL-4.5.lha
 * http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha
 * http://aminet.net/misc/emu/OS4Emu_1.8.lha
 * http://aminet.net/dev/mui/MCC_HTMLtext.lha
