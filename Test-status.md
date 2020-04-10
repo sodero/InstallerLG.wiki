@@ -197,6 +197,15 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
+* http://aminet.net/util/dtype/WarpPNGdt.lha
+* http://aminet.net/dev/hwood/HWP_XMP.lha
+* http://aminet.net/misc/sci/AmiPCBItaCat.lha
+* http://aminet.net/comm/tcp/LprItaCat.lha
+* http://aminet.net/dev/misc/ARexxPortItaCat.lha
+* http://aminet.net/mus/misc/PegaseItaCat.lha
+* http://aminet.net/util/cli/FileIDItaCat.lha
+* http://aminet.net/util/rexx/RexxTricksItaCat.lha
+* http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha
 * http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
