@@ -192,6 +192,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/rexx/RexxTricksItaCat.lha
 * http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha
 * http://aminet.net/comm/amiex/CD-Server103.lha
+* http://aminet.net/comm/ambos/Ddiz.lha
 
 ---
 
@@ -212,7 +213,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
 * http://aminet.net/biz/misc/FKM302_Demo.lha
-* http://aminet.net/comm/ambos/Ddiz.lha
 * http://aminet.net/biz/misc/GetPayed.lha
 * http://aminet.net/biz/dbase/AmigaBase26.lha
 * http://aminet.net/comm/fido/GMS-1.1.85.lha
