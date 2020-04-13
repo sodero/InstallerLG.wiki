@@ -193,6 +193,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha
 * http://aminet.net/comm/amiex/CD-Server103.lha
 * http://aminet.net/comm/ambos/Ddiz.lha
+* http://aminet.net/biz/misc/Money101b.lha
 
 ---
 
@@ -241,7 +242,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/CDproV3.5.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
 * http://aminet.net/comm/ambos/SaugInfo.lha
-* http://aminet.net/biz/misc/Money101b.lha
 * http://aminet.net/biz/dbase/comic.lha
 * http://aminet.net/biz/misc/MuiRechnung227.lha
 * http://aminet.net/biz/dbase/VideoMaxe446.lha
