@@ -195,6 +195,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/ambos/Ddiz.lha
 * http://aminet.net/biz/misc/Money101b.lha
 * http://aminet.net/biz/misc/MuiRechnung227.lha (Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.)
+* http://aminet.net/biz/misc/GetPayed.lha
 
 ---
 
@@ -220,7 +221,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/InBootItaCat.lha
 * http://aminet.net/disk/misc/RADManagerItaCat.lha
 * http://aminet.net/biz/misc/FKM302_Demo.lha
-* http://aminet.net/biz/misc/GetPayed.lha
 * http://aminet.net/biz/dbase/AmigaBase26.lha
 * http://aminet.net/comm/fido/GMS-1.1.85.lha
 * http://aminet.net/comm/fido/gms_10.lha
