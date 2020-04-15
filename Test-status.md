@@ -216,6 +216,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
 * http://aminet.net/util/pack/IntuitiveDMSItaCat.lha
+* http://aminet.net/mus/misc/NoiseConverterItaCat.lha
 * http://aminet.net/util/arc/DMS2HDItaCat.lha
 * http://aminet.net/disk/misc/InBootItaCat.lha
 * http://aminet.net/disk/misc/InBootItaCat.lha
