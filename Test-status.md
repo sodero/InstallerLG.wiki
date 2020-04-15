@@ -104,7 +104,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/cnet/sn_aul11.lha
 * http://aminet.net/comm/tcp/FactsItaCat.lha
 * http://aminet.net/comm/fido/nlv103.lha
-* http://aminet.net/biz/dbase/ViewCSV.lha (script broken, doesn't work with the CBM installer either. Works after script fix. Sent fix to developer).
 * http://aminet.net/text/dtp/GSGuiItaCat.lha
 * http://aminet.net/util/dtype/ExeDataTypeItaCat.lha
 * http://aminet.net/comm/cnet/SN_Bul21.lha
@@ -207,6 +206,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/text/dtp/ghostscriptinstaller.lha - Script broken beyond repair. It doesn't work with the original installer either.
 * http://aminet.net/misc/emu/WHDLOpener.lha - Broken script. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. Works after fix. Fix sent to the developer. It will be fixed it in a later release.
 * http://aminet.net/biz/misc/MuiRechnung227.lha - Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.
+* http://aminet.net/biz/dbase/ViewCSV.lha - Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is OK. Works after script fix. Fix sent to developer.
 
 ---
 
