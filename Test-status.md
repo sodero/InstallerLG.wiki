@@ -83,7 +83,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha
 * http://www.amigafuture.de/downloads.php?view=detail&df_id=3657 Roadshow
 * Deluxe Music 2 (full version, the Aminet demo has no installation)
-* http://aminet.net/misc/emu/WHDLOpener.lha (after script fix, developer will fix it in a later release).
 * http://aminet.net/comm/tcp/AmiTradeCenter.lha
 * http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha
 * http://aminet.net/comm/www/netsurf.lha
@@ -194,7 +193,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/amiex/CD-Server103.lha
 * http://aminet.net/comm/ambos/Ddiz.lha
 * http://aminet.net/biz/misc/Money101b.lha
-* http://aminet.net/biz/misc/MuiRechnung227.lha (Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.)
 * http://aminet.net/biz/misc/GetPayed.lha
 
 ---
@@ -207,6 +205,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 
 ### Tested and failed
 * http://aminet.net/text/dtp/ghostscriptinstaller.lha (broken script, it doesn't work with the original installer either).
+* http://aminet.net/misc/emu/WHDLOpener.lha (after script fix, developer will fix it in a later release).
+* http://aminet.net/biz/misc/MuiRechnung227.lha (Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.)
 
 ---
 
