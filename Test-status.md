@@ -213,8 +213,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 ---
 
 ### Not tested
-* http://aminet.net/game/misc/VieIII_tygre.lha
-* http://aminet.net/util/app/SmartClipboard_sbar.lha
 * http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
