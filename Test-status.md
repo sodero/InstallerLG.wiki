@@ -193,6 +193,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/ambos/Ddiz.lha
 * http://aminet.net/biz/misc/Money101b.lha
 * http://aminet.net/biz/misc/GetPayed.lha
+* http://aminet.net/biz/dbase/Ax.lha
 
 ---
 
@@ -235,7 +236,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/fido/NetCall20c.lha
 * http://aminet.net/biz/dbase/APrint3.2.lha
 * http://aminet.net/biz/dbase/ARTIKELFinder.lha
-* http://aminet.net/biz/dbase/Ax.lha
 * http://aminet.net/comm/fido/CrashTick.lha
 * http://aminet.net/comm/bbs/4Dv292s.lha
 * http://aminet.net/dev/amos/BobClip.lha
