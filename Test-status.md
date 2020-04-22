@@ -194,6 +194,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/Money101b.lha
 * http://aminet.net/biz/misc/GetPayed.lha
 * http://aminet.net/biz/dbase/Ax.lha
+* http://aminet.net/biz/dbase/Calepin.lha
 
 ---
 
@@ -244,7 +245,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/amos/SymBase.lha
 * http://aminet.net/biz/dbase/Black_Book.lha
 * http://aminet.net/comm/amiex/confscan26b.lha
-* http://aminet.net/biz/dbase/Calepin.lha
 * http://aminet.net/comm/fido/Reflex10.lha
 * http://aminet.net/comm/amiex/sysopdl133.lha
 * http://aminet.net/biz/dbase/CBAdress200.lha
