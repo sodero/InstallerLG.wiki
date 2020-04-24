@@ -197,6 +197,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/Calepin.lha
 * http://aminet.net/biz/dbase/ARTIKELFinder.lha
 * http://aminet.net/biz/dbase/CDproV3.5.lha
+* http://aminet.net/disk/bakup/diavolo.lha
 
 ---
 
@@ -314,7 +315,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/bakup/MRBackup114c.lha
 * http://aminet.net/disk/bakup/fbackng.lha
 * http://aminet.net/disk/bakup/fback.lha
-* http://aminet.net/disk/bakup/diavolo.lha
 * http://aminet.net/disk/bakup/BackupRestore.lha
 * http://aminet.net/disk/bakup/BackMan.lha
 * http://aminet.net/disk/bakup/AmiPC_1_26.lha
