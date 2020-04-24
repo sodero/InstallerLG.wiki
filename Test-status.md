@@ -196,6 +196,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/Ax.lha
 * http://aminet.net/biz/dbase/Calepin.lha
 * http://aminet.net/biz/dbase/ARTIKELFinder.lha
+* http://aminet.net/biz/dbase/CDproV3.5.lha
 
 ---
 
@@ -246,7 +247,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/fido/Reflex10.lha
 * http://aminet.net/comm/amiex/sysopdl133.lha
 * http://aminet.net/biz/dbase/CBAdress200.lha
-* http://aminet.net/biz/dbase/CDproV3.5.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
 * http://aminet.net/comm/ambos/SaugInfo.lha
 * http://aminet.net/biz/dbase/comic.lha
