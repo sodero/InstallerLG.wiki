@@ -213,6 +213,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/MuiRechnung227.lha - Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.
 * http://aminet.net/biz/dbase/ViewCSV.lha - Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is OK. Works after script fix. Fix sent to developer.
 * http://aminet.net/biz/dbase/Trekkie.lha - Broken script. Strange TRUE as a second (run) argument, this is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. Works after fix.
+* http://aminet.net/biz/dbase/MUIVideo_236.lha - Broken script. Malformed comparision (<> X). CBM installer doesn't complain. Works after fix.
 ---
 
 ### Not tested
@@ -283,7 +284,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/MicroBase504de.lha
 * http://aminet.net/biz/dbase/mSQL-20101-bas.lha
 * http://aminet.net/biz/dbase/MTRechIII_1_11.lha
-* http://aminet.net/biz/dbase/MUIVideo_236.lha
 * http://aminet.net/biz/dbase/MusicManager.lha
 * http://aminet.net/biz/dbase/MusicManIII.lha
 * http://aminet.net/biz/misc/EO230.lha
