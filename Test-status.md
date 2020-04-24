@@ -198,6 +198,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/ARTIKELFinder.lha
 * http://aminet.net/biz/dbase/CDproV3.5.lha
 * http://aminet.net/disk/bakup/diavolo.lha
+* http://aminet.net/biz/dbase/lsdbase.lha
 
 ---
 
@@ -278,7 +279,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/Leagues10.lha
 * http://aminet.net/biz/dbase/Lex_Demo.lha
 * http://aminet.net/biz/dbase/ligamanager.lha
-* http://aminet.net/biz/dbase/lsdbase.lha
 * http://aminet.net/biz/dbase/MaxonTWIST2_D.lha
 * http://aminet.net/biz/dbase/McF51.lha
 * http://aminet.net/biz/dbase/MicroBase504de.lha
