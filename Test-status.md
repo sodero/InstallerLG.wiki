@@ -200,6 +200,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/bakup/diavolo.lha
 * http://aminet.net/biz/dbase/lsdbase.lha
 * http://aminet.net/biz/dbase/comic.lha
+* http://aminet.net/biz/misc/AmiBroker320.lha
 
 ---
 
@@ -301,7 +302,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/sys/Mu680x0Libs.lha
 * http://aminet.net/biz/dbase/Scion508.lha
 * http://aminet.net/biz/misc/ABank_11.lha
-* http://aminet.net/biz/misc/AmiBroker320.lha
 * http://aminet.net/biz/misc/ELSDemo.lha
 * http://aminet.net/biz/misc/MajorBank.lha
 * http://aminet.net/biz/misc/GeNe1_1Demo.lha
