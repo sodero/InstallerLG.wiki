@@ -204,6 +204,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/APrint3.2.lha
 * http://aminet.net/disk/cdrom/MakeCD.lha
 * http://aminet.net/disk/cdrom/MOS_CDPlayer.lha
+* http://aminet.net/disk/misc/ViewDiz.lha
 
 ---
 
@@ -359,7 +360,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/Z100.lha
 * http://aminet.net/disk/misc/xad_fs.lha
 * http://aminet.net/disk/misc/VirtualFloppy.lha
-* http://aminet.net/disk/misc/ViewDiz.lha
 * http://aminet.net/disk/misc/TestHD1.5ISO.lha
 * http://aminet.net/disk/misc/TDPrfs10.lha
 * http://aminet.net/disk/misc/SuperDuper-3.0.lha
