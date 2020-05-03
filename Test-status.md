@@ -201,6 +201,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/lsdbase.lha
 * http://aminet.net/biz/dbase/comic.lha
 * http://aminet.net/biz/misc/AmiBroker320.lha
+* http://aminet.net/biz/dbase/APrint3.2.lha
 
 ---
 
@@ -241,7 +242,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/fido/Requestor.lha
 * http://aminet.net/comm/fido/MUIFFR12.lha
 * http://aminet.net/comm/fido/NetCall20c.lha
-* http://aminet.net/biz/dbase/APrint3.2.lha
 * http://aminet.net/comm/fido/CrashTick.lha
 * http://aminet.net/comm/bbs/4Dv292s.lha
 * http://aminet.net/dev/amos/BobClip.lha
