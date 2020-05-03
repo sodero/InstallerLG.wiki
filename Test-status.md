@@ -202,6 +202,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/comic.lha
 * http://aminet.net/biz/misc/AmiBroker320.lha
 * http://aminet.net/biz/dbase/APrint3.2.lha
+* http://aminet.net/disk/cdrom/MakeCD.lha
 
 ---
 
@@ -336,7 +337,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/muicd.lha
 * http://aminet.net/disk/cdrom/MOS_CDPlayer.lha
 * http://aminet.net/disk/cdrom/MasterISO2demo.lha
-* http://aminet.net/disk/cdrom/MakeCD.lha
 * http://aminet.net/disk/cdrom/kl3up.lha
 * http://aminet.net/disk/cdrom/JukeBox-Ext.lha
 * http://aminet.net/disk/cdrom/GroovyPlayer.lha
