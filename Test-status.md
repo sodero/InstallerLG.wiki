@@ -205,6 +205,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/MakeCD.lha
 * http://aminet.net/disk/cdrom/MOS_CDPlayer.lha
 * http://aminet.net/disk/misc/ViewDiz.lha
+* http://aminet.net/comm/ambos/SaugInfo.lha
 
 ---
 
@@ -257,7 +258,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/amiex/sysopdl133.lha
 * http://aminet.net/biz/dbase/CBAdress200.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
-* http://aminet.net/comm/ambos/SaugInfo.lha
 * http://aminet.net/biz/dbase/VideoMaxe446.lha
 * http://aminet.net/biz/dbase/datagi21pd.lha
 * http://aminet.net/comm/cnet/qwe_flut4.lha
