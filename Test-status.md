@@ -207,6 +207,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/ViewDiz.lha
 * http://aminet.net/comm/ambos/SaugInfo.lha
 * http://aminet.net/disk/salv/DiskSalv.lha
+* http://aminet.net/biz/dbase/gkartei.lha
 
 ---
 
@@ -278,7 +279,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/FLeagues.lha
 * http://aminet.net/comm/amiex/BK-SS153.lha
 * http://aminet.net/biz/dbase/GCBAdresse3_08.lha
-* http://aminet.net/biz/dbase/gkartei.lha
 * http://aminet.net/biz/dbase/icdb.lha
 * http://aminet.net/biz/dbase/Intra2_17.lha
 * http://aminet.net/biz/dbase/IntuiDex22.lha
