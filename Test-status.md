@@ -208,6 +208,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/ambos/SaugInfo.lha
 * http://aminet.net/disk/salv/DiskSalv.lha
 * http://aminet.net/biz/dbase/gkartei.lha
+* http://aminet.net/disk/cdrom/GroovyPlayer.lha
 
 ---
 
@@ -342,7 +343,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/MasterISO2demo.lha
 * http://aminet.net/disk/cdrom/kl3up.lha
 * http://aminet.net/disk/cdrom/JukeBox-Ext.lha
-* http://aminet.net/disk/cdrom/GroovyPlayer.lha
 * http://aminet.net/disk/cdrom/fixzappo.lha
 * http://aminet.net/disk/cdrom/EasyACDDA.lha
 * http://aminet.net/disk/cdrom/diskdatabaseppc.lha
