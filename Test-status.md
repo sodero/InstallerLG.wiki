@@ -209,6 +209,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/salv/DiskSalv.lha
 * http://aminet.net/biz/dbase/gkartei.lha
 * http://aminet.net/disk/cdrom/GroovyPlayer.lha
+* http://aminet.net/biz/misc/MajorBank.lha
 
 ---
 
@@ -309,7 +310,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/Scion508.lha
 * http://aminet.net/biz/misc/ABank_11.lha
 * http://aminet.net/biz/misc/ELSDemo.lha
-* http://aminet.net/biz/misc/MajorBank.lha
 * http://aminet.net/biz/misc/GeNe1_1Demo.lha
 * http://aminet.net/comm/ambos/AmBoS-Update.lha
 * http://aminet.net/comm/yam/impsmmailsyam.lha
