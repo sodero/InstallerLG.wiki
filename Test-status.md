@@ -210,6 +210,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/gkartei.lha
 * http://aminet.net/disk/cdrom/GroovyPlayer.lha
 * http://aminet.net/biz/misc/MajorBank.lha
+* http://aminet.net/disk/cdrom/amibonlex.lha
 
 ---
 
@@ -329,7 +330,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cache/PowerCache.lha
 * http://aminet.net/disk/cache/fda.lha
 * http://aminet.net/disk/cache/fda-upd.lha
-* http://aminet.net/disk/cdrom/amibonlex.lha
 * http://aminet.net/disk/cdrom/ACDPlay_16.lha
 * http://aminet.net/disk/cdrom/S_Eject14.lha
 * http://aminet.net/disk/cdrom/StusCDXLGUI.lha
