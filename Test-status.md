@@ -223,12 +223,13 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/Plugged.lha
 * http://aminet.net/disk/cache/TurboVal.lha
 * http://aminet.net/dev/hwood/HWP_XMP.lha
+* http://aminet.net/comm/www/Voyager.lha
 
 ---
 
 ### Tested but not verified
 * http://aminet.net/comm/www/MetalWEB401.lha
-* http://aminet.net/comm/www/Voyager.lha
+
 
 ---
 
