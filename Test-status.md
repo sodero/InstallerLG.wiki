@@ -211,6 +211,13 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/GroovyPlayer.lha
 * http://aminet.net/biz/misc/MajorBank.lha
 * http://aminet.net/disk/cdrom/amibonlex.lha
+* http://aminet.net/biz/dbase/Intra2_17.lha
+* http://aminet.net/biz/dbase/F1db.lha
+* http://aminet.net/biz/dbase/Fiasco_main.lha
+* http://aminet.net/comm/fido/Requestor.lha
+* http://aminet.net/util/pack/IntuitiveDMSItaCat.lha
+* http://aminet.net/mus/misc/NoiseConverterItaCat.lha
+* http://aminet.net/biz/dbase/FLeagues.lha
 
 ---
 
@@ -237,8 +244,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
-* http://aminet.net/util/pack/IntuitiveDMSItaCat.lha
-* http://aminet.net/mus/misc/NoiseConverterItaCat.lha
 * http://aminet.net/util/arc/DMS2HDItaCat.lha
 * http://aminet.net/disk/misc/InBootItaCat.lha
 * http://aminet.net/disk/misc/InBootItaCat.lha
@@ -250,7 +255,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/fido/JS_Toss102b.lha
 * http://aminet.net/comm/fido/Spot1_3b.lha
 * http://aminet.net/util/libs/TTEngineItaCat.lha
-* http://aminet.net/comm/fido/Requestor.lha
 * http://aminet.net/comm/fido/MUIFFR12.lha
 * http://aminet.net/comm/fido/NetCall20c.lha
 * http://aminet.net/comm/fido/CrashTick.lha
@@ -273,17 +277,13 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/DataSAT-E.lha
 * http://aminet.net/biz/dbase/DataSATPro13.lha
 * http://aminet.net/biz/dbase/F-BaseV2_40.lha
-* http://aminet.net/biz/dbase/F1db.lha
 * http://aminet.net/biz/dbase/FamCon35a_demo.lha
 * http://aminet.net/comm/cnet/Cnet305c_D1.lha
-* http://aminet.net/biz/dbase/Fiasco_main.lha
 * http://aminet.net/comm/ambos/TopGun.lha
 * http://aminet.net/comm/cnet/cnet4demo.lha
-* http://aminet.net/biz/dbase/FLeagues.lha
 * http://aminet.net/comm/amiex/BK-SS153.lha
 * http://aminet.net/biz/dbase/GCBAdresse3_08.lha
 * http://aminet.net/biz/dbase/icdb.lha
-* http://aminet.net/biz/dbase/Intra2_17.lha
 * http://aminet.net/biz/dbase/IntuiDex22.lha
 * http://aminet.net/biz/dbase/Leagues10.lha
 * http://aminet.net/biz/dbase/Lex_Demo.lha
@@ -331,7 +331,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cache/fda.lha
 * http://aminet.net/disk/cache/fda-upd.lha
 * http://aminet.net/disk/cdrom/ACDPlay_16.lha
-* http://aminet.net/disk/cdrom/S_Eject14.lha
 * http://aminet.net/disk/cdrom/StusCDXLGUI.lha
 * http://aminet.net/disk/cdrom/SkandalfoCDP.lha
 * http://aminet.net/disk/cdrom/ScriptFile301.lha
