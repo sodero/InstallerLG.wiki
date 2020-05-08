@@ -180,7 +180,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/tcp/AmiFTPItaCat.lha
 * http://aminet.net/comm/tcp/NetInfoItaCat.lha
 * http://aminet.net/disk/salv/DiskSalvItaCat.lha
-* http://aminet.net/dev/hwood/HWP_XMP.lha
 * http://aminet.net/util/dtype/WarpPNGdt.lha
 * http://aminet.net/misc/sci/AmiPCBItaCat.lha
 * http://aminet.net/comm/tcp/LprItaCat.lha
@@ -218,6 +217,12 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/pack/IntuitiveDMSItaCat.lha
 * http://aminet.net/mus/misc/NoiseConverterItaCat.lha
 * http://aminet.net/biz/dbase/FLeagues.lha
+* http://aminet.net/disk/cdrom/CompactPlayer.lha
+* http://aminet.net/disk/cdrom/discus.lha
+* http://aminet.net/disk/cdrom/muicd.lha
+* http://aminet.net/disk/cdrom/Plugged.lha
+* http://aminet.net/disk/cache/TurboVal.lha
+* http://aminet.net/dev/hwood/HWP_XMP.lha
 
 ---
 
@@ -326,7 +331,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/bakup/BackMan.lha
 * http://aminet.net/disk/bakup/AmiPC_1_26.lha
 * http://aminet.net/disk/bakup/abackup.lha
-* http://aminet.net/disk/cache/TurboVal.lha
 * http://aminet.net/disk/cache/PowerCache.lha
 * http://aminet.net/disk/cache/fda.lha
 * http://aminet.net/disk/cache/fda-upd.lha
@@ -335,19 +339,15 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/SkandalfoCDP.lha
 * http://aminet.net/disk/cdrom/ScriptFile301.lha
 * http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha
-* http://aminet.net/disk/cdrom/Plugged.lha
 * http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha
 * http://aminet.net/disk/cdrom/MusicBox-2.1bi.lha
-* http://aminet.net/disk/cdrom/muicd.lha
 * http://aminet.net/disk/cdrom/MasterISO2demo.lha
 * http://aminet.net/disk/cdrom/kl3up.lha
 * http://aminet.net/disk/cdrom/JukeBox-Ext.lha
 * http://aminet.net/disk/cdrom/fixzappo.lha
 * http://aminet.net/disk/cdrom/EasyACDDA.lha
 * http://aminet.net/disk/cdrom/diskdatabaseppc.lha
-* http://aminet.net/disk/cdrom/discus.lha
 * http://aminet.net/disk/cdrom/DArc16.lha
-* http://aminet.net/disk/cdrom/CompactPlayer.lha
 * http://aminet.net/disk/cdrom/cgklindx.lha
 * http://aminet.net/disk/cdrom/CDP_0_771.lha
 * http://aminet.net/disk/cdrom/cdda_wbi.lha
