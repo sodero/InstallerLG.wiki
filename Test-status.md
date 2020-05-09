@@ -224,6 +224,12 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cache/TurboVal.lha
 * http://aminet.net/dev/hwood/HWP_XMP.lha
 * http://aminet.net/comm/www/Voyager.lha
+* http://aminet.net/driver/input/DCEKeyFix.lha - README isn't shown, (showmedia) only supports images ATM. 
+* http://aminet.net/driver/audio/PreludeAHI.lha
+* http://aminet.net/disk/misc/dopus-1541.lha
+* http://aminet.net/disk/misc/MaxDOS25Demo.lha
+* http://aminet.net/disk/misc/exfatfs.lha
+* http://aminet.net/biz/dbase/VideoMaxe446.lha
 
 ---
 
@@ -276,7 +282,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/amiex/sysopdl133.lha
 * http://aminet.net/biz/dbase/CBAdress200.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
-* http://aminet.net/biz/dbase/VideoMaxe446.lha
 * http://aminet.net/biz/dbase/datagi21pd.lha
 * http://aminet.net/comm/cnet/qwe_flut4.lha
 * http://aminet.net/comm/ambos/APOnlineStatus.lha
@@ -381,10 +386,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/NSDPatch43_20.lha
 * http://aminet.net/disk/misc/nodelete.lha
 * http://aminet.net/disk/misc/NLCopyII.lha
-* http://aminet.net/disk/misc/Ni_diskspace.lha
 * http://aminet.net/disk/misc/mformat18a.lha
-* http://aminet.net/disk/misc/mem-handler.lha
-* http://aminet.net/disk/misc/MaxDOS25Demo.lha
 * http://aminet.net/disk/misc/LHA_HD_Install.lha
 * http://aminet.net/disk/misc/ImageMount.lha
 * http://aminet.net/disk/misc/HomerDrive.lha
@@ -394,9 +396,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/floppy43.lha
 * http://aminet.net/disk/misc/fat95hun.lha
 * http://aminet.net/disk/misc/fat95.lha
-* http://aminet.net/disk/misc/exfatfs.lha
 * http://aminet.net/disk/misc/DSQ10.lha
-* http://aminet.net/disk/misc/dopus-1541.lha
 * http://aminet.net/disk/misc/Diskspace.lha
 * http://aminet.net/disk/misc/diskimage_fdi.lha
 * http://aminet.net/disk/misc/diskimage_device.tar.bz2
@@ -406,12 +406,10 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/DiskFull_v15.lha
 * http://aminet.net/disk/misc/dev_hdl.lha
 * http://aminet.net/disk/misc/dev-hdl37.2.lha
-* http://aminet.net/disk/misc/CopyC_DEMO.lha
 * http://aminet.net/disk/misc/CatalogerV271.lha
 * http://aminet.net/disk/misc/BootWriter.lha
 * http://aminet.net/disk/misc/autostart.lha
 * http://aminet.net/disk/misc/autorun3.lha
-* http://aminet.net/disk/misc/Ami-Install.lha
 * http://aminet.net/disk/misc/afsdemo159.lha
 * http://aminet.net/disk/misc/2b_WFormat.lha
 * http://aminet.net/disk/misc/2b_HfMounterMu.lha
@@ -424,14 +422,12 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/salv/RDBSalv.lha
 * http://aminet.net/disk/salv/AFSUndele1.6.lha
 * http://aminet.net/driver/audio/vss.lha
-* http://aminet.net/driver/audio/PreludeAHI.lha
 * http://aminet.net/driver/audio/mhi_MASPro.lha
 * http://aminet.net/driver/audio/DelfTweak.lha
 * http://aminet.net/driver/audio/ahiusr_4.18.lha
 * http://aminet.net/driver/input/WinAA1600MapSP.lha
 * http://aminet.net/driver/input/Win95Map_s.lha
 * http://aminet.net/driver/input/Win95MapGB.lha
-* http://aminet.net/driver/input/Wacom_150.lha
 * http://aminet.net/driver/input/SuomiKeymap.lha
 * http://aminet.net/driver/input/SerialMouseD.lha
 * http://aminet.net/driver/input/mmkeyboard.lha
@@ -439,4 +435,3 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/input/Lyra3Tool.lha
 * http://aminet.net/driver/input/gb_mac.lha
 * http://aminet.net/driver/input/egalaxtouch4a.lha
-* http://aminet.net/driver/input/DCEKeyFix.lha
