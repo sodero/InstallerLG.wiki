@@ -240,7 +240,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/Famos.lha - Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.
 * http://aminet.net/biz/dbase/ViewCSV.lha - Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is OK. Works after script fix. Fix sent to developer.
 * http://aminet.net/biz/dbase/Trekkie.lha - Broken script. Strange TRUE as a second (run) argument, this is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. Works after fix.
-* http://aminet.net/biz/dbase/MUIVideo_236.lha - Broken script. Malformed comparision (<> X). It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. Works after fix.
+* http://aminet.net/biz/dbase/MUIVideo_236.lha - Broken script (if).
 * http://aminet.net/biz/dbase/EasyVideo43.lha - Broken script. Runaway (prompt). Works after fix.
 * http://aminet.net/biz/dbase/DataM_II.lha - Broken (if) statement.
 
