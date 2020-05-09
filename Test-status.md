@@ -382,7 +382,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/nodelete.lha
 * http://aminet.net/disk/misc/NLCopyII.lha
 * http://aminet.net/disk/misc/Ni_diskspace.lha
-* http://aminet.net/disk/misc/newboot.lha
 * http://aminet.net/disk/misc/mformat18a.lha
 * http://aminet.net/disk/misc/mem-handler.lha
 * http://aminet.net/disk/misc/MaxDOS25Demo.lha
