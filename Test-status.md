@@ -230,6 +230,12 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/MaxDOS25Demo.lha
 * http://aminet.net/disk/misc/exfatfs.lha
 * http://aminet.net/biz/dbase/VideoMaxe446.lha
+* http://aminet.net/disk/salv/AFSUndele1.6.lha
+* http://aminet.net/driver/audio/mhi_MASPro.lha
+* http://aminet.net/driver/input/Lyra3Tool.lha
+* http://aminet.net/disk/misc/SFSGui.lha
+* http://aminet.net/disk/misc/xad_fs.lha
+* http://aminet.net/disk/cdrom/BurnIt_Demo.lha
 
 ---
 
@@ -361,18 +367,15 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/CDCat30.lha
 * http://aminet.net/disk/cdrom/CDCat22_HU.lha
 * http://aminet.net/disk/cdrom/CDCat22.lha
-* http://aminet.net/disk/cdrom/BurnIt_Demo.lha
 * http://aminet.net/disk/cdrom/BMCDDA_Player.lha
 * http://aminet.net/disk/misc/ZJTool12.lha
 * http://aminet.net/disk/misc/Z100.lha
-* http://aminet.net/disk/misc/xad_fs.lha
 * http://aminet.net/disk/misc/VirtualFloppy.lha
 * http://aminet.net/disk/misc/TestHD1.5ISO.lha
 * http://aminet.net/disk/misc/TDPrfs10.lha
 * http://aminet.net/disk/misc/SuperDuper-3.0.lha
 * http://aminet.net/disk/misc/SmartInfo.lha
 * http://aminet.net/disk/misc/sfsmui.lha
-* http://aminet.net/disk/misc/SFSGui.lha
 * http://aminet.net/disk/misc/SD3V13.lha
 * http://aminet.net/disk/misc/Scsi_ListV1.5.lha
 * http://aminet.net/disk/misc/SCSISwitch.lha
@@ -420,9 +423,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/optim/ReOrg3_1.lha
 * http://aminet.net/disk/optim/OrderMaker.lha
 * http://aminet.net/disk/salv/RDBSalv.lha
-* http://aminet.net/disk/salv/AFSUndele1.6.lha
 * http://aminet.net/driver/audio/vss.lha
-* http://aminet.net/driver/audio/mhi_MASPro.lha
 * http://aminet.net/driver/audio/DelfTweak.lha
 * http://aminet.net/driver/audio/ahiusr_4.18.lha
 * http://aminet.net/driver/input/WinAA1600MapSP.lha
@@ -432,6 +433,5 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/input/SerialMouseD.lha
 * http://aminet.net/driver/input/mmkeyboard.lha
 * http://aminet.net/driver/input/mackbd.lha
-* http://aminet.net/driver/input/Lyra3Tool.lha
 * http://aminet.net/driver/input/gb_mac.lha
 * http://aminet.net/driver/input/egalaxtouch4a.lha
