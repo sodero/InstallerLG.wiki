@@ -236,6 +236,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/SFSGui.lha
 * http://aminet.net/disk/misc/xad_fs.lha
 * http://aminet.net/disk/cdrom/BurnIt_Demo.lha
+* http://aminet.net/biz/dbase/OnyxBase.lha
 
 ---
 
@@ -315,7 +316,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/EO230.lha
 * http://aminet.net/dev/amos/APME14.lzh
 * http://aminet.net/biz/dbase/OnForm_V20.lha
-* http://aminet.net/biz/dbase/OnyxBase.lha
 * http://aminet.net/biz/dbase/PDBase12b.lha
 * http://aminet.net/biz/dbase/Phonemaster.lha
 * http://aminet.net/biz/dbase/pphone22.lha
