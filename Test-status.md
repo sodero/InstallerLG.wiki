@@ -423,7 +423,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/optim/ReOrg3_1.lha
 * http://aminet.net/disk/optim/OrderMaker.lha
 * http://aminet.net/disk/salv/RDBSalv.lha
-* http://aminet.net/driver/audio/vss.lha
 * http://aminet.net/driver/audio/DelfTweak.lha
 * http://aminet.net/driver/audio/ahiusr_4.18.lha
 * http://aminet.net/driver/input/WinAA1600MapSP.lha
