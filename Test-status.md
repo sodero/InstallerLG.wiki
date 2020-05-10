@@ -256,6 +256,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/MUIVideo_236.lha - Broken script (if).
 * http://aminet.net/biz/dbase/EasyVideo43.lha - Broken script. Runaway (prompt). Works after fix.
 * http://aminet.net/biz/dbase/DataM_II.lha - Broken (if) statement.
+* http://aminet.net/biz/dbase/OnForm_V20.lha - Broken (if).
 
 ---
 
@@ -315,7 +316,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/MusicManIII.lha
 * http://aminet.net/biz/misc/EO230.lha
 * http://aminet.net/dev/amos/APME14.lzh
-* http://aminet.net/biz/dbase/OnForm_V20.lha
 * http://aminet.net/biz/dbase/PDBase12b.lha
 * http://aminet.net/biz/dbase/Phonemaster.lha
 * http://aminet.net/biz/dbase/pphone22.lha
