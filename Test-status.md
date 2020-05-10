@@ -261,6 +261,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/DataM_II.lha - Broken (if) statement.
 * http://aminet.net/biz/dbase/OnForm_V20.lha - Broken (if).
 * http://aminet.net/disk/salv/RDBSalv.lha - Broken script. Uses uncommented 'else'. Not a keyword. Works after fix.
+* http://aminet.net/disk/misc/VirtualFloppy.lha - Broken script. (infos) within (dest).
 
 ---
 
@@ -371,7 +372,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/BMCDDA_Player.lha
 * http://aminet.net/disk/misc/ZJTool12.lha
 * http://aminet.net/disk/misc/Z100.lha
-* http://aminet.net/disk/misc/VirtualFloppy.lha
 * http://aminet.net/disk/misc/TestHD1.5ISO.lha
 * http://aminet.net/disk/misc/TDPrfs10.lha
 * http://aminet.net/disk/misc/SuperDuper-3.0.lha
