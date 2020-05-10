@@ -237,6 +237,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/xad_fs.lha
 * http://aminet.net/disk/cdrom/BurnIt_Demo.lha
 * http://aminet.net/biz/dbase/OnyxBase.lha
+* http://aminet.net/biz/misc/EO230.lha
+* http://aminet.net/biz/dbase/McF51.lha
+* http://aminet.net/biz/dbase/Lex_Demo.lha
 
 ---
 
@@ -257,6 +260,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/EasyVideo43.lha - Broken script. Runaway (prompt). Works after fix.
 * http://aminet.net/biz/dbase/DataM_II.lha - Broken (if) statement.
 * http://aminet.net/biz/dbase/OnForm_V20.lha - Broken (if).
+* http://aminet.net/disk/salv/RDBSalv.lha - Broken script. Uses uncommented 'else'. Not a keyword. Works after fix.
 
 ---
 
@@ -305,16 +309,13 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/icdb.lha
 * http://aminet.net/biz/dbase/IntuiDex22.lha
 * http://aminet.net/biz/dbase/Leagues10.lha
-* http://aminet.net/biz/dbase/Lex_Demo.lha
 * http://aminet.net/biz/dbase/ligamanager.lha
 * http://aminet.net/biz/dbase/MaxonTWIST2_D.lha
-* http://aminet.net/biz/dbase/McF51.lha
 * http://aminet.net/biz/dbase/MicroBase504de.lha
 * http://aminet.net/biz/dbase/mSQL-20101-bas.lha
 * http://aminet.net/biz/dbase/MTRechIII_1_11.lha
 * http://aminet.net/biz/dbase/MusicManager.lha
 * http://aminet.net/biz/dbase/MusicManIII.lha
-* http://aminet.net/biz/misc/EO230.lha
 * http://aminet.net/dev/amos/APME14.lzh
 * http://aminet.net/biz/dbase/PDBase12b.lha
 * http://aminet.net/biz/dbase/Phonemaster.lha
@@ -422,7 +423,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/optim/TSO-II-V2.2.lha
 * http://aminet.net/disk/optim/ReOrg3_1.lha
 * http://aminet.net/disk/optim/OrderMaker.lha
-* http://aminet.net/disk/salv/RDBSalv.lha
 * http://aminet.net/driver/audio/DelfTweak.lha
 * http://aminet.net/driver/audio/ahiusr_4.18.lha
 * http://aminet.net/driver/input/WinAA1600MapSP.lha
