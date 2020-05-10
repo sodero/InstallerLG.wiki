@@ -240,6 +240,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/EO230.lha
 * http://aminet.net/biz/dbase/McF51.lha
 * http://aminet.net/biz/dbase/Lex_Demo.lha
+* http://aminet.net/biz/dbase/AmigaBase26.lha
 
 ---
 
@@ -275,7 +276,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/InBootItaCat.lha
 * http://aminet.net/disk/misc/RADManagerItaCat.lha
 * http://aminet.net/biz/misc/FKM302_Demo.lha
-* http://aminet.net/biz/dbase/AmigaBase26.lha
 * http://aminet.net/comm/fido/GMS-1.1.85.lha
 * http://aminet.net/comm/fido/gms_10.lha
 * http://aminet.net/comm/fido/JS_Toss102b.lha
