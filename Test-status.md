@@ -245,6 +245,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/ReadRDB.lha
 * http://aminet.net/disk/bakup/MRBackup114c.lha
 * http://aminet.net/disk/bakup/BackMan.lha
+* http://aminet.net/driver/input/mackbd.lha
 
 ---
 
@@ -391,7 +392,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/mformat18a.lha
 * http://aminet.net/disk/misc/LHA_HD_Install.lha
 * http://aminet.net/disk/misc/ImageMount.lha
-* http://aminet.net/disk/misc/HomerDrive.lha
 * http://aminet.net/disk/misc/HFM2_2.lha
 * http://aminet.net/disk/misc/HDPass.lha
 * http://aminet.net/disk/misc/GList10.lha
@@ -428,6 +428,5 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/input/SuomiKeymap.lha
 * http://aminet.net/driver/input/SerialMouseD.lha
 * http://aminet.net/driver/input/mmkeyboard.lha
-* http://aminet.net/driver/input/mackbd.lha
 * http://aminet.net/driver/input/gb_mac.lha
 * http://aminet.net/driver/input/egalaxtouch4a.lha
