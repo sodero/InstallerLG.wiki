@@ -267,6 +267,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/OnForm_V20.lha - Broken (if).
 * http://aminet.net/disk/salv/RDBSalv.lha - Broken script. Uses uncommented 'else'. Not a keyword. Works after fix.
 * http://aminet.net/disk/misc/VirtualFloppy.lha - Broken script. (infos) within (dest).
+* http://aminet.net/biz/dbase/Scion508.lha - Broken script. Runaway (prompt). Works after fix.
 
 ---
 
@@ -330,7 +331,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/misc/organize.lha
 * http://aminet.net/util/libs/MMULib.lha
 * http://aminet.net/util/sys/Mu680x0Libs.lha
-* http://aminet.net/biz/dbase/Scion508.lha
 * http://aminet.net/biz/misc/ABank_11.lha
 * http://aminet.net/biz/misc/ELSDemo.lha
 * http://aminet.net/biz/misc/GeNe1_1Demo.lha
