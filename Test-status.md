@@ -241,6 +241,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/McF51.lha
 * http://aminet.net/biz/dbase/Lex_Demo.lha
 * http://aminet.net/biz/dbase/AmigaBase26.lha
+* http://aminet.net/disk/misc/QFormat.lha
+* http://aminet.net/disk/misc/ReadRDB.lha
 
 ---
 
@@ -381,9 +383,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/Scsi_ListV1.5.lha
 * http://aminet.net/disk/misc/SCSISwitch.lha
 * http://aminet.net/disk/misc/root-handler.lha
-* http://aminet.net/disk/misc/ReadRDB.lha
 * http://aminet.net/disk/misc/RDBArc_fr.lha
-* http://aminet.net/disk/misc/QFormat.lha
 * http://aminet.net/disk/misc/pfs95.lha
 * http://aminet.net/disk/misc/PFS3_53.lha
 * http://aminet.net/disk/misc/PFS2_4142.lha
@@ -400,7 +400,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/floppy43.lha
 * http://aminet.net/disk/misc/fat95hun.lha
 * http://aminet.net/disk/misc/fat95.lha
-* http://aminet.net/disk/misc/DSQ10.lha
 * http://aminet.net/disk/misc/Diskspace.lha
 * http://aminet.net/disk/misc/diskimage_fdi.lha
 * http://aminet.net/disk/misc/diskimage_device.tar.bz2
