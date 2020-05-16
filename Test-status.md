@@ -243,6 +243,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/AmigaBase26.lha
 * http://aminet.net/disk/misc/QFormat.lha
 * http://aminet.net/disk/misc/ReadRDB.lha
+* http://aminet.net/disk/bakup/MRBackup114c.lha
+* http://aminet.net/disk/bakup/BackMan.lha
 
 ---
 
@@ -339,11 +341,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/yam/YAT.lha
 * http://aminet.net/comm/yam/YAMIGfx.lha
 * http://aminet.net/comm/yam/yamexpansion.lha
-* http://aminet.net/disk/bakup/MRBackup114c.lha
 * http://aminet.net/disk/bakup/fbackng.lha
 * http://aminet.net/disk/bakup/fback.lha
 * http://aminet.net/disk/bakup/BackupRestore.lha
-* http://aminet.net/disk/bakup/BackMan.lha
 * http://aminet.net/disk/bakup/AmiPC_1_26.lha
 * http://aminet.net/disk/bakup/abackup.lha
 * http://aminet.net/disk/cache/PowerCache.lha
@@ -387,7 +387,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/PFS3_53.lha
 * http://aminet.net/disk/misc/PFS2_4142.lha
 * http://aminet.net/disk/misc/NSDPatch43_20.lha
-* http://aminet.net/disk/misc/nodelete.lha
 * http://aminet.net/disk/misc/NLCopyII.lha
 * http://aminet.net/disk/misc/mformat18a.lha
 * http://aminet.net/disk/misc/LHA_HD_Install.lha
