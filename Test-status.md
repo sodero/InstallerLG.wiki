@@ -312,7 +312,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/icdb.lha
 * http://aminet.net/biz/dbase/IntuiDex22.lha
 * http://aminet.net/biz/dbase/Leagues10.lha
-* http://aminet.net/biz/dbase/ligamanager.lha
 * http://aminet.net/biz/dbase/MaxonTWIST2_D.lha
 * http://aminet.net/biz/dbase/MicroBase504de.lha
 * http://aminet.net/biz/dbase/mSQL-20101-bas.lha
