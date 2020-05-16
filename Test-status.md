@@ -415,7 +415,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/2b_WFormat.lha
 * http://aminet.net/disk/misc/2b_HfMounterMu.lha
 * http://aminet.net/disk/moni/HexED.lha
-* http://aminet.net/disk/moni/Deksid210.lha
 * http://aminet.net/disk/moni/AZap_v240.lha
 * http://aminet.net/disk/optim/TSO-II-V2.2.lha
 * http://aminet.net/disk/optim/ReOrg3_1.lha
