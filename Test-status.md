@@ -252,6 +252,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/input/SerialMouseD.lha
 * http://aminet.net/disk/misc/DiskFull_v15.lha
 * http://aminet.net/disk/misc/CatalogerV271.lha
+* http://aminet.net/biz/dbase/datagi21pd.lha
+* http://aminet.net/biz/dbase/Black_Book.lha
 
 ---
 
@@ -302,13 +304,11 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/cnet/wof_cnet_641.lha
 * http://aminet.net/dev/amos/Easylife110_P1.lha
 * http://aminet.net/dev/amos/SymBase.lha
-* http://aminet.net/biz/dbase/Black_Book.lha
 * http://aminet.net/comm/amiex/confscan26b.lha
 * http://aminet.net/comm/fido/Reflex10.lha
 * http://aminet.net/comm/amiex/sysopdl133.lha
 * http://aminet.net/biz/dbase/CBAdress200.lha
 * http://aminet.net/comm/ambos/ToolPaket_01.lha
-* http://aminet.net/biz/dbase/datagi21pd.lha
 * http://aminet.net/comm/cnet/qwe_flut4.lha
 * http://aminet.net/comm/ambos/APOnlineStatus.lha
 * http://aminet.net/biz/dbase/DataSAT-E.lha
@@ -411,7 +411,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/diskimage.i386-aros.tar.bz2
 * http://aminet.net/disk/misc/dev_hdl.lha
 * http://aminet.net/disk/misc/dev-hdl37.2.lha
-* http://aminet.net/disk/misc/afsdemo159.lha
 * http://aminet.net/disk/misc/2b_WFormat.lha
 * http://aminet.net/disk/misc/2b_HfMounterMu.lha
 * http://aminet.net/disk/moni/AZap_v240.lha
