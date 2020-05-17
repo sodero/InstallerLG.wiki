@@ -246,6 +246,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/bakup/MRBackup114c.lha
 * http://aminet.net/disk/bakup/BackMan.lha
 * http://aminet.net/driver/input/mackbd.lha
+* http://aminet.net/util/shell/ViNCEd.lha
 
 ---
 
