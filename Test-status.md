@@ -254,6 +254,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/CatalogerV271.lha
 * http://aminet.net/biz/dbase/datagi21pd.lha
 * http://aminet.net/biz/dbase/Black_Book.lha
+* http://aminet.net/disk/cdrom/cgklindx.lha
+* http://aminet.net/disk/cdrom/BMCDDA_Player.lha
 
 ---
 
@@ -370,14 +372,12 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/cdrom/EasyACDDA.lha
 * http://aminet.net/disk/cdrom/diskdatabaseppc.lha
 * http://aminet.net/disk/cdrom/DArc16.lha
-* http://aminet.net/disk/cdrom/cgklindx.lha
 * http://aminet.net/disk/cdrom/CDP_0_771.lha
 * http://aminet.net/disk/cdrom/cdda_wbi.lha
 * http://aminet.net/disk/cdrom/CDCat30PL.lha
 * http://aminet.net/disk/cdrom/CDCat30.lha
 * http://aminet.net/disk/cdrom/CDCat22_HU.lha
 * http://aminet.net/disk/cdrom/CDCat22.lha
-* http://aminet.net/disk/cdrom/BMCDDA_Player.lha
 * http://aminet.net/disk/misc/ZJTool12.lha
 * http://aminet.net/disk/misc/Z100.lha
 * http://aminet.net/disk/misc/TestHD1.5ISO.lha
