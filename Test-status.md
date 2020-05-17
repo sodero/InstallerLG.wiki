@@ -400,8 +400,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/HDPass.lha
 * http://aminet.net/disk/misc/GList10.lha
 * http://aminet.net/disk/misc/floppy43.lha
-* http://aminet.net/disk/misc/fat95hun.lha
-* http://aminet.net/disk/misc/fat95.lha
 * http://aminet.net/disk/misc/Diskspace.lha
 * http://aminet.net/disk/misc/diskimage_fdi.lha
 * http://aminet.net/disk/misc/diskimage_device.tar.bz2
