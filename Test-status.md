@@ -382,7 +382,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/Z100.lha
 * http://aminet.net/disk/misc/TestHD1.5ISO.lha
 * http://aminet.net/disk/misc/TDPrfs10.lha
-* http://aminet.net/disk/misc/SuperDuper-3.0.lha
 * http://aminet.net/disk/misc/SmartInfo.lha
 * http://aminet.net/disk/misc/sfsmui.lha
 * http://aminet.net/disk/misc/SD3V13.lha
