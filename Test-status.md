@@ -424,7 +424,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/input/WinAA1600MapSP.lha
 * http://aminet.net/driver/input/Win95Map_s.lha
 * http://aminet.net/driver/input/Win95MapGB.lha
-* http://aminet.net/driver/input/SuomiKeymap.lha
 * http://aminet.net/driver/input/SerialMouseD.lha
 * http://aminet.net/driver/input/mmkeyboard.lha
 * http://aminet.net/driver/input/gb_mac.lha
