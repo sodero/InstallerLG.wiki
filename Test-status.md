@@ -409,7 +409,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/dev_hdl.lha
 * http://aminet.net/disk/misc/dev-hdl37.2.lha
 * http://aminet.net/disk/misc/CatalogerV271.lha
-* http://aminet.net/disk/misc/BootWriter.lha
 * http://aminet.net/disk/misc/autostart.lha
 * http://aminet.net/disk/misc/autorun3.lha
 * http://aminet.net/disk/misc/afsdemo159.lha
