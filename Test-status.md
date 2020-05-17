@@ -275,6 +275,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/salv/RDBSalv.lha - Broken script. Uses uncommented 'else'. Not a keyword. Works after fix.
 * http://aminet.net/disk/misc/VirtualFloppy.lha - Broken script. (infos) within (dest).
 * http://aminet.net/biz/dbase/Scion508.lha - Broken script. Runaway (prompt). Works after fix.
+* http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
 
 ---
 
@@ -330,7 +331,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/MusicManIII.lha
 * http://aminet.net/dev/amos/APME14.lzh
 * http://aminet.net/biz/dbase/PDBase12b.lha
-* http://aminet.net/biz/dbase/Phonemaster.lha
 * http://aminet.net/biz/dbase/pphone22.lha
 * http://aminet.net/biz/misc/StarAm_Plan.lha
 * http://aminet.net/biz/dbase/PSVideo21.lha
