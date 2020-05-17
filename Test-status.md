@@ -250,6 +250,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/autostart.lha
 * http://aminet.net/disk/misc/autorun3.lha
 * http://aminet.net/driver/input/SerialMouseD.lha
+* http://aminet.net/disk/misc/DiskFull_v15.lha
+* http://aminet.net/disk/misc/CatalogerV271.lha
 
 ---
 
@@ -395,7 +397,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/NLCopyII.lha
 * http://aminet.net/disk/misc/mformat18a.lha
 * http://aminet.net/disk/misc/LHA_HD_Install.lha
-* http://aminet.net/disk/misc/ImageMount.lha
 * http://aminet.net/disk/misc/HFM2_2.lha
 * http://aminet.net/disk/misc/HDPass.lha
 * http://aminet.net/disk/misc/GList10.lha
@@ -408,10 +409,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/DiskImageGui.lha
 * http://aminet.net/disk/misc/diskimage.m68k-aos.tar.bz2
 * http://aminet.net/disk/misc/diskimage.i386-aros.tar.bz2
-* http://aminet.net/disk/misc/DiskFull_v15.lha
 * http://aminet.net/disk/misc/dev_hdl.lha
 * http://aminet.net/disk/misc/dev-hdl37.2.lha
-* http://aminet.net/disk/misc/CatalogerV271.lha
 * http://aminet.net/disk/misc/afsdemo159.lha
 * http://aminet.net/disk/misc/2b_WFormat.lha
 * http://aminet.net/disk/misc/2b_HfMounterMu.lha
