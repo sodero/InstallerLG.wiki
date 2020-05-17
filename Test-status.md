@@ -247,6 +247,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/bakup/BackMan.lha
 * http://aminet.net/driver/input/mackbd.lha
 * http://aminet.net/util/shell/ViNCEd.lha
+* http://aminet.net/disk/misc/autostart.lha
+* http://aminet.net/disk/misc/autorun3.lha
+* http://aminet.net/driver/input/SerialMouseD.lha
 
 ---
 
@@ -409,8 +412,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/disk/misc/dev_hdl.lha
 * http://aminet.net/disk/misc/dev-hdl37.2.lha
 * http://aminet.net/disk/misc/CatalogerV271.lha
-* http://aminet.net/disk/misc/autostart.lha
-* http://aminet.net/disk/misc/autorun3.lha
 * http://aminet.net/disk/misc/afsdemo159.lha
 * http://aminet.net/disk/misc/2b_WFormat.lha
 * http://aminet.net/disk/misc/2b_HfMounterMu.lha
@@ -423,7 +424,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/input/WinAA1600MapSP.lha
 * http://aminet.net/driver/input/Win95Map_s.lha
 * http://aminet.net/driver/input/Win95MapGB.lha
-* http://aminet.net/driver/input/SerialMouseD.lha
 * http://aminet.net/driver/input/mmkeyboard.lha
 * http://aminet.net/driver/input/gb_mac.lha
 * http://aminet.net/driver/input/egalaxtouch4a.lha
