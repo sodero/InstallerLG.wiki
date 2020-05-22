@@ -292,7 +292,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/biz/dbase/AFile_v403.lha
 * http://aminet.net/util/arc/DMS2HDItaCat.lha
 * http://aminet.net/disk/misc/InBootItaCat.lha
-* http://aminet.net/disk/misc/InBootItaCat.lha
 * http://aminet.net/disk/misc/RADManagerItaCat.lha
 * http://aminet.net/biz/misc/FKM302_Demo.lha
 * http://aminet.net/comm/fido/GMS-1.1.85.lha
