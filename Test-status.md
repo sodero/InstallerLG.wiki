@@ -1,9 +1,3 @@
-## Testing
-
-A list of scripts split into 3 groups can be found below. The first group, _tested and verified_ , contains scripts that work fully, both execution and outcome have been verified to be correct. The second group, _tested but not verified_, contains scripts that can be executed. The result of the execution is likely correct, but this has not been verified. The _tested and failed_ group contains scripts that either can't be executed at all, or that can be executed, but with a non valid result.
-
----
-
 ### Tested and verified
 * http://aminet.net/util/sys/InstallerLG.i386-aros.lha
 * http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha
@@ -259,35 +253,83 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 
 ---
 
-### Tested but not verified
-* http://aminet.net/comm/www/MetalWEB401.lha
-
----
-
-### Tested and failed
-* http://aminet.net/text/dtp/ghostscriptinstaller.lha - Script broken beyond repair. It doesn't work with the original installer either.
-* http://aminet.net/misc/emu/WHDLOpener.lha - Broken script. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. Works after fix. Fix sent to the developer. It will be fixed it in a later release.
-* http://aminet.net/biz/misc/MuiRechnung227.lha - Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.
-* http://aminet.net/biz/dbase/Famos.lha - Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.
-* http://aminet.net/biz/dbase/ViewCSV.lha - Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is OK. Works after script fix. Fix sent to developer.
-* http://aminet.net/biz/dbase/Trekkie.lha - Broken script. Strange TRUE as a second (run) argument, this is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. Works after fix.
-* http://aminet.net/biz/dbase/MUIVideo_236.lha - Broken script (if).
-* http://aminet.net/biz/dbase/EasyVideo43.lha - Broken script. Runaway (prompt). Works after fix.
-* http://aminet.net/biz/dbase/DataM_II.lha - Broken (if) statement.
-* http://aminet.net/biz/dbase/OnForm_V20.lha - Broken (if).
-* http://aminet.net/disk/salv/RDBSalv.lha - Broken script. Uses uncommented 'else'. Not a keyword. Works after fix.
-* http://aminet.net/disk/misc/VirtualFloppy.lha - Broken script. (infos) within (dest).
-* http://aminet.net/biz/dbase/Scion508.lha - Broken script. Runaway (prompt). Works after fix.
-* http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
-
----
-
 ### Not tested
+* http://aminet.net/dev/mui/MCC_TextInput.lha
+* http://aminet.net/util/app/SmartClipboard_sbar.lha
+* http://aminet.net/util/wb/AppLauncher_sbar.lha
+* http://aminet.net/util/wb/WebRadio_sbar.lha
+* http://aminet.net/util/misc/mousemeter.sbar.lha
+* http://aminet.net/util/misc/recentfiles.sbar.lha
+* http://aminet.net/util/arc/xad_ecm.lha
+* http://aminet.net/comm/www/OWB.lha
+* http://aminet.net/gfx/show/PicShow.lha
+* http://aminet.net/game/shoot/Quake_III_MOS.lha
+* http://aminet.net/text/edit/JanoEditor.lha
+* http://aminet.net/util/sys/InstallerNG.lha
+* http://aminet.net/util/sys/Installer.lha
+* http://aminet.net/util/misc/Installer.lha
+* http://aminet.net/disk/misc/PFS3_53.lha
+* http://aminet.net/disk/misc/PFS3_5153.lha
+* http://aminet.net/dev/mui/MCC_CompactWin.lha
+* http://aminet.net/dev/mui/MCC_Pkb14_6.lha
+* http://aminet.net/dev/mui/MCC_TWFmLED.lha
+* http://aminet.net/dev/mui/MCC_TWFmultiLE.lha
+* http://aminet.net/dev/mui/MCC_TipOfDay.lha
+* http://aminet.net/dev/mui/MCC_TransferAn.lha
+* http://aminet.net/dev/misc/Backbone_Full.lha
+* http://aminet.net/comm/mail/iris.lha
+* http://aminet.net/comm/irc/amirc.lha
+* http://aminet.net/util/dtype/akGIF-dt.lha
+* http://aminet.net/util/dtype/akJFIF-dt.lha
+* http://aminet.net/dev/mui/urltext.lha
+* http://aminet.net/driver/video/CyberGraphX3.lha
+* http://aminet.net/game/demo/FreeSpaceDemo.lha
+* http://aminet.net/util/wb/NewInstaller17.lha
+* http://aminet.net/comm/news/NewsCoaster_MOS.lha
+* http://aminet.net/util/dtype/WarpPCXdt.lha
+* http://aminet.net/util/dtype/WarpBMPdt.lha
+* http://aminet.net/text/misc/Antiword032b2.lha
+* http://aminet.net/util/dtype/WarpDTPrefs.lha
+* http://aminet.net/util/dtype/WarpPSDdt.lha
+* http://aminet.net/util/dtype/WarpTIFFdt.lha
+* http://aminet.net/util/sys/easyInstaller.lha
+* http://aminet.net/util/arc/xadmaster000.lha
+* http://aminet.net/comm/tcp/MiamiDx10cmain.lha
+* http://aminet.net/comm/tcp/MiamiSSL221.lha
+* http://aminet.net/dev/asm/ASM-One.lha
+* http://aminet.net/util/dtype/akTIFF-dt.lha
+* http://aminet.net/util/dtype/akNAIL-dt.lha
+* http://aminet.net/comm/tcp/ATC_Install.lha
+* http://aminet.net/util/dtype/akPNG-dt.lha
+* http://aminet.net/driver/other/pciserial.device.lha
+* http://aminet.net/text/edit/CygnusED_5_FR.lha
+* http://aminet.net/util/misc/MultiRen.lha
+* http://aminet.net/gfx/misc/SView4-68k.lha
+* http://aminet.net/comm/tcp/wget-1.9.1-morphos.lha
+* http://aminet.net/game/shoot/Descent_Freespace_2_MOS.lha
+* http://aminet.net/text/edit/JanoEditor_MOS.lha
+* http://aminet.net/util/batch/E-UAELoad_v1.31.lha
+* http://aminet.net/comm/irc/WookieChat2.11_MOS.lha
+* http://aminet.net/comm/www/strangeMOS.lha
+* http://aminet.net/util/libs/reggae-user.lha
+* http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha
+* http://aminet.net/gfx/show/dvplayer-demo.lha
+* http://aminet.net/game/actio/WormWarsMOS.lha
+* http://aminet.net/util/dir/WorkbenchExplorer2.4.lha
+* http://aminet.net/util/arc/xad_7z.lha
+* http://aminet.net/util/cli/SRename.lha
+* http://aminet.net/dev/e/PortablE.lha
+* http://aminet.net/comm/yam/YAM29p1-MorphOS.lha
+* http://aminet.net/util/libs/xfdmaster_os4.lha
+* http://aminet.net/misc/emu/RunInDOSBox.lha
+* http://aminet.net/game/misc/ScummVM_ECS_030.lha
+* http://aminet.net/util/misc/AmiSystemRestore.lha
 * http://aminet.net/util/dtype/wavpack_dt.lha
 * http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
+* http://aminet.net/gfx/arteff/ArtEffect4Demo.lha
 * http://aminet.net/disk/misc/InBootItaCat.lha
 * http://aminet.net/disk/misc/RADManagerItaCat.lha
 * http://aminet.net/util/libs/TTEngineItaCat.lha
@@ -335,7 +377,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/misc/math/graphdq.lha
 * http://aminet.net/dev/asm/ACCSources.lha
 * http://aminet.net/game/data/xtr-xtra.lha
-* http://aminet.net/util/app/SmartClipboard_sbar.lha
 * http://aminet.net/text/bfont/pipatron-font.lha
 * http://aminet.net/comm/www/OWB_Turkish_Catalog.lha
 * http://aminet.net/text/font/TypeFace_Turkish.lha
@@ -356,7 +397,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/misc/ElMeterItaCat.lha
 * http://aminet.net/misc/emu/303emuV2.2.lha
 * http://aminet.net/disk/misc/TSGuiItaCat.lha
-* http://aminet.net/gfx/arteff/ArtEffect4Demo.lha
 * http://aminet.net/game/gag/univ_ag.lha
 * http://aminet.net/driver/net/prism2v2.lha
 * http://aminet.net/game/patch/FlyinHighCheat.lha
@@ -364,8 +404,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/game/edit/f1gp-sav.lha
 * http://aminet.net/util/dopus/Aos39-2Theme.lha
 * http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha
-* http://aminet.net/dev/amos/AMOSProfessional.lha
-* http://aminet.net/util/wb/AppLauncher_sbar.lha
 * http://aminet.net/disk/misc/DiskImageGui.lha
 * http://aminet.net/disk/misc/ImageMount.lha
 * http://aminet.net/util/misc/InstallerGenItaCat.lha
@@ -375,9 +413,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/moni/SysSpeedItaCat.lha
 * http://aminet.net/gfx/show/ViewLHA.lha
 * http://aminet.net/text/edit/Vim_8.1-ppc-amigaos.lha
-* http://aminet.net/util/wb/WebRadio_sbar.lha
 * http://aminet.net/util/wb/wet.lha
-* http://aminet.net/game/actio/WormWarsMOS.lha
 * http://aminet.net/driver/net/etherbridge.lha
 * http://aminet.net/util/arc/mARK.lha
 * http://aminet.net/util/wb/wet_update.lha
@@ -386,11 +422,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha
 * http://aminet.net/game/patch/ICFDesert_Greek.lha
 * http://aminet.net/game/patch/ICFDesert_fix.lha
-* http://aminet.net/util/dir/WorkbenchExplorer2.4.lha
 * http://aminet.net/game/actio/Mattonite.lha
 * http://aminet.net/mus/edit/MMV8_Complete.lha
 * http://aminet.net/util/wb/TRULS.lha
-* http://aminet.net/util/misc/UHCTools.lha
 * http://aminet.net/game/actio/WormWars-OS4.lha
 * http://aminet.net/dev/misc/git.lha
 * http://aminet.net/util/libs/pixman_lib.lha
@@ -400,10 +434,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/net/SMBMounter.lha
 * http://aminet.net/driver/print/gcp_device.lha
 * http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha
-* http://aminet.net/util/arc/xad_7z.lha
 * http://aminet.net/util/libs/zip_lib.lha
 * http://aminet.net/util/batch/Chelp.lha
-* http://aminet.net/util/cli/SRename.lha
 * http://aminet.net/mus/play/RNOInfoScreen.lha
 * http://aminet.net/gfx/misc/srec.lha
 * http://aminet.net/misc/emu/glUAE.lha
@@ -420,24 +452,19 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/gcc/adtools-os4.lha
 * http://aminet.net/text/hyper/GuideMaker.lha
 * http://aminet.net/text/edit/Documentum2_Demo.lha
-* http://aminet.net/dev/e/PortablE.lha
 * http://aminet.net/util/cdity/WinZoom.lha
 * http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha
 * http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha
 * http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha
 * http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha
-* http://aminet.net/comm/yam/YAM29p1-MorphOS.lha
 * http://aminet.net/util/arc/xad_xfd.lha
 * http://aminet.net/util/pack/xfd_lzma.lha
-* http://aminet.net/util/libs/xfdmaster_os4.lha
 * http://aminet.net/util/pack/xpkL2XZ.lha
 * http://aminet.net/util/pack/xpkLZ40.lha
 * http://aminet.net/util/pack/xpkSQSH_OS4.lha
 * http://aminet.net/game/strat/freesynd.lha
 * http://aminet.net/mus/misc/flite_device.lha
-* http://aminet.net/misc/emu/RunInDOSBox.lha
 * http://aminet.net/util/misc/eGame.lha
-* http://aminet.net/game/misc/ScummVM_ECS_030.lha
 * http://aminet.net/comm/mail/SpamFryerSMRX.lha
 * http://aminet.net/comm/mail/SpamFryerTHOR.lha
 * http://aminet.net/comm/mail/SpamFryerYAM.lha
@@ -447,7 +474,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/gfx/misc/qdt.lha
 * http://aminet.net/comm/tcp/S3C.lha
 * http://aminet.net/mus/play/xmp.lha
-* http://aminet.net/util/misc/AmiSystemRestore.lha
 * http://aminet.net/util/dir/Filer_Turkish.lha
 * http://aminet.net/mus/play/uade.lha
 * http://aminet.net/util/boot/SysLock4.0.lha
@@ -462,9 +488,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/mus/play/wsr_tnplug.lha
 * http://aminet.net/mus/play/zxssk_tnplug.lha
 * http://aminet.net/util/libs/webp_lib.lha
-* http://aminet.net/dev/hwood/HWP_MUIRoyale.lha
-* http://aminet.net/util/misc/mousemeter.sbar.lha
-* http://aminet.net/util/misc/recentfiles.sbar.lha
 * http://aminet.net/gfx/3d/showgeo.lha
 * http://aminet.net/util/libs/zbar.lha
 * http://aminet.net/mus/edit/Zormanita.lha
@@ -475,12 +498,10 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/lib/neon.lha
 * http://aminet.net/util/libs/parserutils.lha
 * http://aminet.net/util/wb/THE2.lha
-* http://aminet.net/util/arc/xad_ecm.lha
 * http://aminet.net/util/arc/xad_rar.lha
 * http://aminet.net/util/arc/xad_xz.lha
 * http://aminet.net/util/shell/CD-dot-dot.lha
 * http://aminet.net/util/libs/cdplayer_lib.lha
-* http://aminet.net/util/sys/Installer.lha
 * http://aminet.net/dev/lib/qscintilla2.lha
 * http://aminet.net/gfx/show/SSBuilder.lha
 * http://aminet.net/text/show/UcodeTopaz8.lha
@@ -490,14 +511,12 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/lib/libffi_os4.lha4
 * http://aminet.net/util/libs/lzma_lib.lha
 * http://aminet.net/util/arc/nspark.lha
-* http://aminet.net/driver/other/pciserial.device.lha
 * http://aminet.net/util/dtype/webp_dt.lha
 * http://aminet.net/util/arc/xad_lha
 * http://aminet.net/misc/os/AfAOS4.8.lha
 * http://aminet.net/misc/x11/Amicygnix_FR.lha
 * http://aminet.net/text/show/BibVision.lha
 * http://aminet.net/game/patch/CC.lha
-* http://aminet.net/text/edit/CygnusED_5_FR.lha
 * http://aminet.net/game/role/GQ2.lha
 * http://aminet.net/comm/yam/impsmmailsyam.lha
 * http://aminet.net/comm/mail/impthmailssm.lha
@@ -533,11 +552,8 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/gfx/conv/JPEG7-MUI.lha
 * http://aminet.net/driver/input/mmkeyboard.lha
 * http://aminet.net/util/cdity/meridian.lha
-* http://aminet.net/util/misc/MultiRen.lha
-* http://aminet.net/comm/www/OWB.lha
 * http://aminet.net/gfx/conv/pdhfic_aros.lha
 * http://aminet.net/util/cli/r.lha
-* http://aminet.net/gfx/misc/SView4-68k.lha
 * http://aminet.net/dev/lib/agar-1.3.3-68k.lha
 * http://aminet.net/util/dtype/jng_dt.lha
 * http://aminet.net/dev/lib/libxmi.lha
@@ -552,7 +568,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/mus/edit/amisounded.lha
 * http://aminet.net/game/data/CFNC.lha
 * http://aminet.net/util/time/DCF77.lha
-* http://aminet.net/util/batch/E-UAELoad_v1.31.lha
 * http://aminet.net/util/dtype/info_dt.lha
 * http://aminet.net/util/dtype/svg_dt.lha
 * http://aminet.net/util/cli/AKCC.lha
@@ -560,7 +575,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/gfx/conv/pdhfic_os4.lha
 * http://aminet.net/driver/input/SuomiKeymap.lha
 * http://aminet.net/util/libs/WarpOSEmu.lha
-* http://aminet.net/comm/irc/WookieChat2.11_MOS.lha
 * http://aminet.net/comm/irc/WookieChat2.11_OS3.lha
 * http://aminet.net/comm/irc/WookieChat2.11_OS4.lha
 * http://aminet.net/util/dtype/amr_dt-os3.lha
@@ -579,7 +593,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/misc/emu/YAG_Genesis_src.lha
 * http://aminet.net/util/boot/1TouchMac_src.lha
 * http://aminet.net/comm/www/strange68K.lha
-* http://aminet.net/comm/www/strangeMOS.lha
 * http://aminet.net/game/demo/ToT_Amiga_V0.57.lha
 * http://aminet.net/dev/lib/libwww-68k.lha
 * http://aminet.net/game/wb/AF-ArTKanoidSkin.lha
@@ -594,7 +607,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/mus/play/hivelyplay.lha
 * http://aminet.net/driver/other/ircom.lha
 * http://aminet.net/util/wb/NewPointers.lha
-* http://aminet.net/util/libs/reggae-user.lha
 * http://aminet.net/comm/news/nzbGet-amigaos.lha
 * http://aminet.net/misc/emu/AnIdeaOS4plusUAE.lha
 * http://aminet.net/util/libs/freetype2_lib.lha
@@ -606,11 +618,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/libs/powersdl.lha
 * http://aminet.net/util/dtype/wbmp_dt.lha
 * http://aminet.net/comm/www/AnimsAWeb.lha
-* http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha
 * http://aminet.net/mus/midi/camd.lha
 * http://aminet.net/mus/midi/camd_emu10kx.lha
 * http://aminet.net/game/shoot/defendguin.lha
-* http://aminet.net/gfx/show/dvplayer-demo.lha
 * http://aminet.net/gfx/show/EVSkullflags.lha
 * http://aminet.net/comm/net/epistula_install.lha
 * http://aminet.net/game/role/FreeSCI_MOS.lha
@@ -618,7 +628,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/cli/InfoWin.lha
 * http://aminet.net/disk/misc/LHA_HD_Install.lha
 * http://aminet.net/util/wb/limpidclock.lha
-* http://aminet.net/dev/mui/MCC_TextInput.lha
 * http://aminet.net/comm/tcp/MOSNet-Base.lha
 * http://aminet.net/comm/tcp/MOSNet-Server.lha
 * http://aminet.net/comm/tcp/MOSNet-Usergroup-src.lha
@@ -666,29 +675,23 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/wb/excalibur.lha
 * http://aminet.net/comm/tcp/freedb.lha
 * http://aminet.net/comm/tcp/freedbMOS.lha
-* http://aminet.net/game/shoot/Descent_Freespace_2_MOS.lha
 * http://aminet.net/dev/misc/gtbtranslatorppc.lha
 * http://aminet.net/mus/play/gerontolibrary.lha
 * http://aminet.net/mus/midi/gerontolibmid.lha
 * http://aminet.net/util/cli/Help.lha
 * http://aminet.net/dev/c/nuqneh.lha
-* http://aminet.net/util/misc/Installer.lha
-* http://aminet.net/text/edit/JanoEditor_MOS.lha
 * http://aminet.net/game/actio/Komi_68k.lha
 * http://aminet.net/game/think/ltris.lha
 * http://aminet.net/game/shoot/lightningspirit.lha
 * http://aminet.net/game/shoot/lightningvolta.lha
 * http://aminet.net/util/misc/Ling.lha
 * http://aminet.net/dev/mui/MCC_Calendar.lha
-* http://aminet.net/dev/mui/MCC_CalendarMOS.lha
-* http://aminet.net/dev/mui/MCC_MiniMailer.lha
 * http://aminet.net/dev/mui/MCC_SpeedBar.lha
 * http://aminet.net/comm/tcp/muipanelMOS.lha
 * http://aminet.net/mus/edit/my_sfx_toolbar.lha
 * http://aminet.net/util/wb/os4reboot.lha
 * http://aminet.net/text/misc/OneLine_MUI.lha
 * http://aminet.net/dev/src/programlauncherppc.lha
-* http://aminet.net/game/shoot/Quake_III_MOS.lha
 * http://aminet.net/dev/misc/robodocbuilder.lha
 * http://aminet.net/util/rexx/rxmui.lha
 * http://aminet.net/util/libs/rxwb.lha
@@ -704,9 +707,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/game/misc/TuxMath_OS4.lha
 * http://aminet.net/mus/play/VirtualPaula.lha
 * http://aminet.net/mus/play/ahxplay.lha
-* http://aminet.net/util/dtype/akGIF-dt.lha
-* http://aminet.net/util/dtype/akJFIF-dt.lha
-* http://aminet.net/util/dtype/akTIFF-dt.lha
 * http://aminet.net/comm/www/amrss68K.lha
 * http://aminet.net/comm/www/amrssLight68K.lha
 * http://aminet.net/util/dtype/deepdt.lha
@@ -736,7 +736,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/dev/c/librarymaker.lha
 * http://aminet.net/biz/misc/lohnsteuer.lha
 * http://aminet.net/dev/mui/MCC_Urltext.lha
-* http://aminet.net/dev/mui/MCC_UrltextMOS.lha
 * http://aminet.net/biz/dbase/MicroBase504de.lha
 * http://aminet.net/biz/dbase/MicroBase504en.lha
 * http://aminet.net/comm/tcp/NetTools.lha
@@ -784,7 +783,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/misc/emu/SIM4004.lha
 * http://aminet.net/comm/misc/STFax4.lha
 * http://aminet.net/util/boot/LockEye.lha
-* http://aminet.net/dev/mui/MCC_BWin.lha
 * http://aminet.net/comm/tcp/muipanel.lha
 * http://aminet.net/comm/tcp/muinlpanel.lha
 * http://aminet.net/gfx/edit/MicroPaint209.lha
@@ -797,9 +795,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/game/data/FS_MultiPack08.lha
 * http://aminet.net/util/dtype/NeochromeDT.lha
 * http://aminet.net/util/misc/NewHomer.lha
-* http://aminet.net/comm/news/NewsCoaster_MOS.lha
 * http://aminet.net/comm/news/newscoaster.lha
-* http://aminet.net/gfx/show/PicShow.lha
 * http://aminet.net/driver/other/PoseidonMOS.lha
 * http://aminet.net/comm/irc/RexxFake.lha
 * http://aminet.net/comm/irc/RexxFake_src.lha
@@ -818,9 +814,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/game/patch/UFOquicksav.lha
 * http://aminet.net/util/virus/VirusExecutor.lha
 * http://aminet.net/dev/misc/WHDLoad_usr.lha
-* http://aminet.net/util/dtype/WarpPCXdt.lha
 * http://aminet.net/util/misc/AmiZipRecover.lha
-* http://aminet.net/util/sys/easyInstaller.lha
 * http://aminet.net/gfx/misc/mpegrip.lha
 * http://aminet.net/util/conv/Pui4Cli.lha
 * http://aminet.net/disk/misc/fat95hun.lha
@@ -830,7 +824,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/gfx/ppaint/pio_icon.lha
 * http://aminet.net/mus/play/sc68.lha
 * http://aminet.net/biz/dbase/SN-BackupArc.lha
-* http://aminet.net/util/arc/xadmaster000.lha
 * http://aminet.net/util/arc/xadmaster020.lha
 * http://aminet.net/util/pack/xfdmaster.lha
 * http://aminet.net/game/data/FS_25thyear.lha
@@ -867,7 +860,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/game/data/FS_FAway-Multi.lha
 * http://aminet.net/text/fwrit/FinalWrapper.lha
 * http://aminet.net/game/data/heretic2_ger.lha
-* http://aminet.net/dev/asm/ASM-One.lha
 * http://aminet.net/util/wb/AmiStart.lha
 * http://aminet.net/game/demo/StefACS.lha
 * http://aminet.net/dev/misc/goosa.lha
@@ -878,7 +870,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/print/HP_Deskjet670C.lha
 * http://aminet.net/driver/print/HP_Deskjet870C.lha
 * http://aminet.net/driver/print/HP_Deskjet900C.lha
-* http://aminet.net/text/edit/JanoEditor.lha
 * http://aminet.net/game/data/FS_LPrototype.lha
 * http://aminet.net/biz/dbase/ligamanager.lha
 * http://aminet.net/game/data/FS_Lilith2.lha
@@ -935,7 +926,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/text/show/UcodeGlyphs8.lha
 * http://aminet.net/text/show/UcodeGlyphs9.lha
 * http://aminet.net/text/show/UcodeGlyphPak1.lha
-* http://aminet.net/dev/mui/urltext.lha
 * http://aminet.net/driver/audio/vss.lha
 * http://aminet.net/util/dopus/version.lha
 * http://aminet.net/comm/irc/Wallchop.lha
@@ -986,7 +976,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/wb/choowin.lha
 * http://aminet.net/util/wb/classaction.lha
 * http://aminet.net/comm/www/CookieControl.lha
-* http://aminet.net/driver/video/CyberGraphX3.lha
 * http://aminet.net/util/conv/dmc2html.lha
 * http://aminet.net/util/dopus/DOpusCFG.lha
 * http://aminet.net/misc/misc/diru.lha
@@ -1011,7 +1000,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/misc/math/calculus.lha
 * http://aminet.net/util/dir/DosControl60.lha
 * http://aminet.net/text/print/HP_LaserjetIII.lha
-* http://aminet.net/game/demo/FreeSpaceDemo.lha
 * http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha
 * http://aminet.net/comm/www/UrlBase.lha
 * http://aminet.net/gfx/conv/JPEG-Box.lha
@@ -1028,7 +1016,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/wb/mainprefs.lha
 * http://aminet.net/driver/other/Medication.lha
 * http://aminet.net/util/cdity/ModePro.lha
-* http://aminet.net/util/wb/NewInstaller17.lha
 * http://aminet.net/misc/emu/Nostalgia.lha
 * http://aminet.net/misc/edu/DIGIOchmann09.lha
 * http://aminet.net/util/dtype/PCD-DT.lha
@@ -1083,10 +1070,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/mouse/WComm.lha
 * http://aminet.net/driver/video/Warp3D-4.0.lha
 * http://aminet.net/driver/video/Warp3D-4.2a.lha
-* http://aminet.net/util/dtype/WarpBMPdt.lha
-* http://aminet.net/util/dtype/WarpDTPrefs.lha
-* http://aminet.net/util/dtype/WarpPSDdt.lha
-* http://aminet.net/util/dtype/WarpTIFFdt.lha
 * http://aminet.net/driver/input/Win95Map_s.lha
 * http://aminet.net/biz/dbase/XBaze-7.3.lha
 * http://aminet.net/misc/emu/YAG_Genesis.lha
@@ -1095,7 +1078,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/mus/play/Amplifier2.21P.lha
 * http://aminet.net/mus/play/Amplifier2.33P.lha
 * http://aminet.net/comm/net/Amygate1.1PL.lha
-* http://aminet.net/text/misc/Antiword032b2.lha
 * http://aminet.net/gfx/arteff/ArtConvert1.6P.lha
 * http://aminet.net/game/2play/BattleDuel1.7P.lha
 * http://aminet.net/comm/irc/BlackIRC1.1PL.lha
@@ -1141,7 +1123,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/virus/Virus_CheckerP.lha
 * http://aminet.net/util/virus/Virus_ChkII_PL.lha
 * http://aminet.net/util/dtype/wavdt41.lha
-* http://aminet.net/comm/tcp/wget-1.9.1-morphos.lha
 * http://aminet.net/util/dopus/XADOpus1.2ISO.lha
 * http://aminet.net/util/dopus/XADOpus1.2PL.lha
 * http://aminet.net/text/edit/XDME-PPC.lha
@@ -1260,9 +1241,7 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/print/Epson_400.lha
 * http://aminet.net/driver/print/Epson_600.lha
 * http://aminet.net/comm/tcp/SMSMasterMUI.lha
-* http://aminet.net/util/sys/InstallerNG.lha
 * http://aminet.net/game/board/Steckhalma.lha
-* http://aminet.net/comm/mail/iris.lha
 * http://aminet.net/game/wb/Klotz.lha
 * http://aminet.net/text/misc/lexicon-multi.lha
 * http://aminet.net/util/misc/LimitWhite.lha
@@ -1285,9 +1264,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/util/wb/MagicUser.lha
 * http://aminet.net/game/think/MahjonggTiles.lha
 * http://aminet.net/util/arc/Menu-Lzx_Lha.lha
-* http://aminet.net/comm/www/MetalWEB401.lha
-* http://aminet.net/comm/tcp/MiamiDx10cmain.lha
-* http://aminet.net/comm/tcp/MiamiSSL221.lha
 * http://aminet.net/gfx/conv/Mpg-anim.lha
 * http://aminet.net/gfx/conv/Mpgtoanim.lha
 * http://aminet.net/util/libs/MuMin.lha
@@ -1357,8 +1333,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/misc/YAMSync.lha
 * http://aminet.net/util/app/Zoom.lha
 * http://aminet.net/comm/mail/AEMail230.lha
-* http://aminet.net/util/dtype/akNAIL-dt.lha
-* http://aminet.net/util/dtype/akPNG-dt.lha
 * http://aminet.net/misc/emu/AmiMSX.lha
 * http://aminet.net/gfx/show/Apdf_src.lha
 * http://aminet.net/game/think/DonSimon.lha
@@ -1369,7 +1343,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/misc/edu/GeoWorld-Upd11.lha
 * http://aminet.net/misc/edu/GeoWorld-Upd12.lha
 * http://aminet.net/misc/edu/GeoWorld-Upd13.lha
-* http://aminet.net/comm/tcp/ATC_Install.lha
 * http://aminet.net/comm/tcp/samba_2.0.7.lha
 * http://aminet.net/text/misc/Ital301.lha
 * http://aminet.net/util/wb/jAnimator.lha
@@ -1389,10 +1362,9 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/game/wb/WBArmy.lha
 * http://aminet.net/util/pack/xpkBZP2.lha
 * http://aminet.net/util/pack/xpk_User.lha
-* http://aminet.net/game/misc/Yatzy2000.lha/Install.info
-* http://aminet.net/game/patch/gs2000AGAfix.lhaAGAfix/Install Patch.info
-* http://aminet.net/dev/hwood/HWP_JPEG2000.lha_Plugin/Install.info
-* http://aminet.net/util/dtype/jpeg2000_dtc.lha_dtc-53.2/.svn/prop-base/Install.info.svn-base
+* http://aminet.net/game/misc/Yatzy2000.lha
+* http://aminet.net/game/patch/gs2000AGAfix.lha
+* http://aminet.net/util/dtype/jpeg2000_dtc.lha
 * http://aminet.net/game/think/startrekprg.lha
 * http://aminet.net/comm/tcp/nc23.lha
 * http://aminet.net/comm/mail/SupertagsYAM.lha
@@ -1409,7 +1381,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/misc/sci/AVL.lha
 * http://aminet.net/dev/misc/AWNP_2-39.lha
 * http://aminet.net/comm/www/aweblastpages.lha
-* http://aminet.net/comm/irc/amirc.lha
 * http://aminet.net/mus/misc/AmTagEdFR173p.lha
 * http://aminet.net/misc/emu/AmiGameBoy.lha
 * http://aminet.net/misc/emu/AmiMSX252.lha
@@ -1519,7 +1490,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/net/FreedomC1.14.lha
 * http://aminet.net/comm/tcp/gendemo104.lha
 * http://aminet.net/comm/tcp/nc22.lha
-* http://aminet.net/disk/misc/PFS3_5153.lha
 * http://aminet.net/gfx/misc/amimdc800.lha
 * http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha
 * http://aminet.net/misc/emu/c1581_src.lha
@@ -1549,11 +1519,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/game/role/LegendofElves.lha
 * http://aminet.net/dev/blitz/LotanLibs.lha
 * http://aminet.net/misc/misc/LottoPL.lha
-* http://aminet.net/dev/mui/MCC_CompactWin.lha
-* http://aminet.net/dev/mui/MCC_Pkb14_6.lha
-* http://aminet.net/dev/mui/MCC_TWFmLED.lha
-* http://aminet.net/dev/mui/MCC_TWFmultiLE.lha
-* http://aminet.net/dev/mui/MCC_TipOfDay.lha
 * http://aminet.net/comm/bbs/trsi-mcheck16.lha
 * http://aminet.net/util/misc/MCPPReload.lha
 * http://aminet.net/comm/mail/MIMEhandlerII.lha
@@ -1586,7 +1551,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/comm/tcp/netinfo.lha
 * http://aminet.net/dev/blitz/NewCommandSet.lha
 * http://aminet.net/util/wb/NewIcons46.lha
-* http://aminet.net/disk/misc/PFS3_53.lha
 * http://aminet.net/dev/misc/PManager.lha
 * http://aminet.net/gfx/ppaint/PP71B_68020.lha
 * http://aminet.net/dev/asm/PPC680x0.lha
@@ -1701,7 +1665,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/game/think/Marryampic.lha
 * http://aminet.net/util/dtype/mauddt41.lha
 * http://aminet.net/comm/maxs/MAXsPro2-Oz.lha
-* http://aminet.net/dev/mui/MCC_TransferAn.lha
 * http://aminet.net/util/cdity/meautostart.lha
 * http://aminet.net/util/cdity/mereset.lha
 * http://aminet.net/util/cdity/mewandel.lha
@@ -1753,7 +1716,6 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/gfx/conv/AnimConv1_1fr.lha
 * http://aminet.net/gfx/misc/ArtProUp32.lha
 * http://aminet.net/game/patch/atlantishd.lha
-* http://aminet.net/dev/misc/Backbone_Full.lha
 * http://aminet.net/dev/misc/Backbone2_main.lha
 * http://aminet.net/dev/misc/Backbone_main.lha
 * http://aminet.net/game/patch/bbagafix.lha
@@ -4646,3 +4608,26 @@ A list of scripts split into 3 groups can be found below. The first group, _test
 * http://aminet.net/driver/input/mmkeyboard.lha
 * http://aminet.net/driver/input/gb_mac.lha
 * http://aminet.net/driver/input/egalaxtouch4a.lha
+
+---
+
+### Tested and failed
+* http://aminet.net/text/dtp/ghostscriptinstaller.lha - Script broken beyond repair. It doesn't work with the original installer either.
+* http://aminet.net/misc/emu/WHDLOpener.lha - Broken script. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. Works after fix. Fix sent to the developer. It will be fixed it in a later release.
+* http://aminet.net/biz/misc/MuiRechnung227.lha - Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.
+* http://aminet.net/biz/dbase/Famos.lha - Broken script, runaway if statement. Works after fix. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK.
+* http://aminet.net/biz/dbase/ViewCSV.lha - Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is OK. Works after script fix. Fix sent to developer.
+* http://aminet.net/biz/dbase/Trekkie.lha - Broken script. Strange TRUE as a second (run) argument, this is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. Works after fix.
+* http://aminet.net/biz/dbase/MUIVideo_236.lha - Broken script (if).
+* http://aminet.net/biz/dbase/EasyVideo43.lha - Broken script. Runaway (prompt). Works after fix.
+* http://aminet.net/biz/dbase/DataM_II.lha - Broken (if) statement.
+* http://aminet.net/biz/dbase/OnForm_V20.lha - Broken (if).
+* http://aminet.net/disk/salv/RDBSalv.lha - Broken script. Uses uncommented 'else'. Not a keyword. Works after fix.
+* http://aminet.net/disk/misc/VirtualFloppy.lha - Broken script. (infos) within (dest).
+* http://aminet.net/biz/dbase/Scion508.lha - Broken script. Runaway (prompt). Works after fix.
+* http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
+
+---
+
+### Tested but not verified
+* http://aminet.net/comm/www/MetalWEB401.lha
