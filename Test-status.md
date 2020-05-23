@@ -378,7 +378,6 @@
 * http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha
 * http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha
 * http://aminet.net/game/role/flare_os4_0_19.lha
-* http://aminet.net/comm/www/AWeb-MOS.lha
 * http://aminet.net/biz/dbase/ViewCSV.lha
 * http://aminet.net/util/libs/cdplayer_lib_ahi.lha
 * http://aminet.net/util/libs/powersdl.lha
