@@ -261,7 +261,6 @@
 ### Not tested
 * http://aminet.net/util/misc/ReportPlus.lha
 * http://aminet.net/util/misc/ReportPlus-OS4.lha
-* http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha
 * http://aminet.net/util/dtype/WarpTIFFdt.lha
 * http://aminet.net/util/dtype/WarpJPEGdt.lha
 * http://aminet.net/util/dtype/WarpPSDdt.lha
