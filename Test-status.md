@@ -837,7 +837,6 @@
 * http://aminet.net/comm/tcp/nc21.lha
 * http://aminet.net/util/cdity/DM_MinMax.lha
 * http://aminet.net/comm/tcp/nc23.lha
-* http://aminet.net/game/shoot/SConfSrc.lha
 * http://aminet.net/driver/other/VarIOUsr.lha
 * http://aminet.net/driver/other/IOBlixUsr.lha
 * http://aminet.net/game/think/MUIMine_v1.2_P.lha
@@ -1121,7 +1120,6 @@
 * http://aminet.net/game/misc/Yatzy2000.lha
 * http://aminet.net/util/sys/MUIExchangePL.lha
 * http://aminet.net/util/sys/InstallerNG.lha
-* http://aminet.net/util/cdity/ModeProSrc.lha
 * http://aminet.net/mus/edit/stonefree2.lha
 * http://aminet.net/gfx/3d/LW4UP060.lha
 * http://aminet.net/gfx/3d/LW4UP.lha
@@ -1468,7 +1466,6 @@
 * http://aminet.net/comm/news/NewsRogDemo.lha
 * http://aminet.net/util/wb/IconTool.lha
 * http://aminet.net/mus/play/DeliSid4Amiga.lha
-* http://aminet.net/comm/misc/ProfiPacketSrc.lha
 * http://aminet.net/comm/misc/ProfiPacket.lha
 * http://aminet.net/mus/misc/AmTagEd.lha
 * http://aminet.net/misc/misc/SuperToto_New.lha
@@ -2241,7 +2238,6 @@
 * http://aminet.net/util/wb/VFloppy_v14.lha
 * http://aminet.net/gfx/misc/DocMa_1.6fix.lha
 * http://aminet.net/gfx/misc/DocMa_1.6.lha
-* http://aminet.net/dev/c/Mesa2_2ASrc1_6.lha
 * http://aminet.net/util/pack/DeArchiveur1_0.lha
 * http://aminet.net/util/cdity/IFX_Small.lha
 * http://aminet.net/util/cdity/IFX_Big.lha
@@ -2820,7 +2816,6 @@
 * http://aminet.net/comm/bbs/KFCDProV25.lha
 * http://aminet.net/biz/dbase/VideoArchiv_20.lha
 * http://aminet.net/util/rexx/RexxTricks_386.lha
-* http://aminet.net/biz/misc/MuiRechnungSrc.lha
 * http://aminet.net/util/misc/VoiceShell.lha
 * http://aminet.net/util/misc/GetVer400.lha
 * http://aminet.net/text/misc/ukacd.lha
