@@ -256,10 +256,6 @@
 * http://aminet.net/disk/cdrom/cgklindx.lha
 * http://aminet.net/disk/cdrom/BMCDDA_Player.lha
 * http://aminet.net/biz/dbase/mSQL-20101-bas.lha
-
----
-
-### Not tested
 * http://aminet.net/util/misc/ReportPlus.lha
 * http://aminet.net/util/misc/ReportPlus-OS4.lha
 * http://aminet.net/util/dtype/WarpTIFFdt.lha
@@ -268,6 +264,10 @@
 * http://aminet.net/util/dtype/WarpPCXdt.lha
 * http://aminet.net/util/dtype/WarpBMPdt.lha
 * http://aminet.net/util/dtype/WarpDTPrefs.lha
+
+---
+
+### Not tested
 * http://aminet.net/util/misc/ElMeterItaCat.lha
 * http://aminet.net/util/misc/AmigaOhmItaCat.lha
 * http://aminet.net/disk/misc/TSGuiItaCat.lha
