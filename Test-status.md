@@ -255,6 +255,7 @@
 * http://aminet.net/biz/dbase/Black_Book.lha
 * http://aminet.net/disk/cdrom/cgklindx.lha
 * http://aminet.net/disk/cdrom/BMCDDA_Player.lha
+* http://aminet.net/biz/dbase/mSQL-20101-bas.lha
 
 ---
 
@@ -1484,7 +1485,6 @@
 * http://aminet.net/comm/ums/UMS11_9_beta.lha
 * http://aminet.net/driver/audio/Maestix.lha
 * http://aminet.net/biz/dbase/mSQL-20101-upd.lha
-* http://aminet.net/biz/dbase/mSQL-20101-bas.lha
 * http://aminet.net/util/wb/GlobalTrash.lha
 * http://aminet.net/dev/blitz/ubbinstall.lha
 * http://aminet.net/disk/misc/CrossDOS704.lha
