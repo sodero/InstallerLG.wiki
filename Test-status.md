@@ -264,15 +264,15 @@
 * http://aminet.net/util/dtype/WarpPCXdt.lha
 * http://aminet.net/util/dtype/WarpBMPdt.lha
 * http://aminet.net/util/dtype/WarpDTPrefs.lha
-
----
-
-### Not tested
 * http://aminet.net/util/misc/ElMeterItaCat.lha
 * http://aminet.net/util/misc/AmigaOhmItaCat.lha
 * http://aminet.net/disk/misc/TSGuiItaCat.lha
 * http://aminet.net/util/libs/FileIDItaCat.lha
 * http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha
+
+---
+
+### Not tested
 * http://aminet.net/disk/misc/RADManagerItaCat.lha
 * http://aminet.net/util/arc/DMS2HDItaCat.lha
 * http://aminet.net/disk/misc/InBootItaCat.lha
