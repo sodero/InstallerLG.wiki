@@ -278,6 +278,8 @@
 * http://aminet.net/disk/misc/SmartInfoItaCat.lha
 * http://aminet.net/game/actio/WormWarsMOS.lha
 * http://aminet.net/game/actio/WormWars-OS4.lha
+* http://aminet.net/biz/dbase/CBAdress200E.lha
+* http://aminet.net/biz/dbase/CBAdress200.lha
 
 ---
 
@@ -1556,8 +1558,6 @@
 * http://aminet.net/text/edit/CED_HTML.lha
 * http://aminet.net/game/hint/AmigaCheatBox.lha
 * http://aminet.net/dev/mui/MCC_TWFmLED.lha
-* http://aminet.net/biz/dbase/CBAdress200E.lha
-* http://aminet.net/biz/dbase/CBAdress200.lha
 * http://aminet.net/util/boot/sdate10.lha
 * http://aminet.net/util/time/sguard.lha
 * http://aminet.net/util/dtype/YUVNdt.lha
