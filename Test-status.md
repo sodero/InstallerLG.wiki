@@ -269,10 +269,6 @@
 * http://aminet.net/disk/misc/TSGuiItaCat.lha
 * http://aminet.net/util/libs/FileIDItaCat.lha
 * http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha
-
----
-
-### Not tested
 * http://aminet.net/disk/misc/RADManagerItaCat.lha
 * http://aminet.net/util/arc/DMS2HDItaCat.lha
 * http://aminet.net/disk/misc/InBootItaCat.lha
@@ -282,6 +278,10 @@
 * http://aminet.net/disk/misc/SmartInfoItaCat.lha
 * http://aminet.net/game/actio/WormWarsMOS.lha
 * http://aminet.net/game/actio/WormWars-OS4.lha
+
+---
+
+### Not tested
 * http://aminet.net/driver/net/prism2v2.lha
 * http://aminet.net/util/sys/Mu680x0Libs.lha
 * http://aminet.net/util/libs/MMULib.lha
