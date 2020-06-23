@@ -283,6 +283,8 @@
 * http://aminet.net/util/rexx/rexcat.lha
 * http://aminet.net/util/libs/pixman_lib.lha
 * http://aminet.net/driver/net/etherbridge.lha
+* http://aminet.net/dev/hwood/HWP_RebelSDL.lha
+* http://aminet.net/util/libs/zip_lib.lha
 
 ---
 
@@ -327,7 +329,6 @@
 * http://aminet.net/util/dtype/jpeg2000_dtc.lha
 * http://aminet.net/misc/emu/glUAE.lha
 * http://aminet.net/util/arc/xad_7z.lha
-* http://aminet.net/dev/hwood/HWP_RebelSDL.lha
 * http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha
 * http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha
 * http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha
@@ -337,7 +338,6 @@
 * http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha
 * http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha
 * http://aminet.net/gfx/conv/PPT_dist.lha
-* http://aminet.net/util/libs/zip_lib.lha
 * http://aminet.net/util/cdity/MCP133b1.lha
 * http://aminet.net/comm/net/SMBMounter.lha
 * http://aminet.net/driver/print/gcp_device.lha
