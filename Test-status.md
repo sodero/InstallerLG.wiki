@@ -280,6 +280,8 @@
 * http://aminet.net/game/actio/WormWars-OS4.lha
 * http://aminet.net/biz/dbase/CBAdress200E.lha
 * http://aminet.net/biz/dbase/CBAdress200.lha
+* http://aminet.net/util/rexx/rexcat.lha
+* http://aminet.net/util/libs/pixman_lib.lha
 
 ---
 
@@ -298,11 +300,9 @@
 * http://aminet.net/util/wb/wet.lha
 * http://aminet.net/util/moni/SysSpeedItaCat.lha
 * http://aminet.net/util/misc/P96SpeedItaCat.lha
-* http://aminet.net/util/rexx/rexcat.lha
 * http://aminet.net/util/misc/InstallerGenItaCat.lha
 * http://aminet.net/driver/other/ScanQuix5ItaCat.lha
 * http://aminet.net/driver/net/etherbridge.lha
-* http://aminet.net/util/libs/pixman_lib.lha
 * http://aminet.net/dev/gui/feelin_common.lha
 * http://aminet.net/dev/gui/feelin_68k.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
