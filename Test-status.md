@@ -285,6 +285,7 @@
 * http://aminet.net/driver/net/etherbridge.lha
 * http://aminet.net/dev/hwood/HWP_RebelSDL.lha
 * http://aminet.net/util/libs/zip_lib.lha
+* http://aminet.net/disk/optim/ReOrg3_1.lha
 
 ---
 
@@ -2031,7 +2032,6 @@
 * http://aminet.net/driver/media/A1200Atapi_Ita.lha
 * http://aminet.net/disk/salv/RDBSalv.lha
 * http://aminet.net/disk/optim/TSO-II-V2.2.lha
-* http://aminet.net/disk/optim/ReOrg3_1.lha
 * http://aminet.net/disk/optim/OrderMaker.lha
 * http://aminet.net/disk/moni/AZap_v240.lha
 * http://aminet.net/disk/misc/dev-hdl37.2.lha
