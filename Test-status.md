@@ -287,6 +287,10 @@
 * http://aminet.net/util/libs/zip_lib.lha
 * http://aminet.net/disk/optim/ReOrg3_1.lha
 * http://aminet.net/driver/net/prism2v2.lha
+* http://aminet.net/util/moni/SysSpeedItaCat.lha
+* http://aminet.net/util/misc/P96SpeedItaCat.lha
+* http://aminet.net/util/misc/InstallerGenItaCat.lha
+* http://aminet.net/driver/other/ScanQuix5ItaCat.lha
 
 ---
 
@@ -302,10 +306,6 @@
 * http://aminet.net/dev/mui/MCC_TextInput.lha
 * http://aminet.net/util/wb/wet_update.lha
 * http://aminet.net/util/wb/wet.lha
-* http://aminet.net/util/moni/SysSpeedItaCat.lha
-* http://aminet.net/util/misc/P96SpeedItaCat.lha
-* http://aminet.net/util/misc/InstallerGenItaCat.lha
-* http://aminet.net/driver/other/ScanQuix5ItaCat.lha
 * http://aminet.net/dev/gui/feelin_common.lha
 * http://aminet.net/dev/gui/feelin_68k.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
