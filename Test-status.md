@@ -286,11 +286,11 @@
 * http://aminet.net/dev/hwood/HWP_RebelSDL.lha
 * http://aminet.net/util/libs/zip_lib.lha
 * http://aminet.net/disk/optim/ReOrg3_1.lha
+* http://aminet.net/driver/net/prism2v2.lha
 
 ---
 
 ### Not tested
-* http://aminet.net/driver/net/prism2v2.lha
 * http://aminet.net/util/sys/Mu680x0Libs.lha
 * http://aminet.net/util/libs/MMULib.lha
 * http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha
