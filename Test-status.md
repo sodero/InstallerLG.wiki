@@ -315,7 +315,6 @@
 * http://aminet.net/dev/c/vbcc_bin_powerup.lha
 * http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha
 * http://aminet.net/comm/uucp/microdot1_19.lha
-* http://aminet.net/util/libs/wavpack_lib.lha
 * http://aminet.net/game/patch/ICFDesert_fix.lha
 * http://aminet.net/game/patch/Dune_Greek.lha
 * http://aminet.net/game/patch/ICFDesert_Greek.lha
