@@ -293,6 +293,7 @@
 * http://aminet.net/driver/other/ScanQuix5ItaCat.lha
 * http://aminet.net/util/wb/wet_update.lha
 * http://aminet.net/util/wb/wet.lha
+* http://aminet.net/misc/os/AfAOS4.8.lha
 
 ---
 
@@ -303,7 +304,6 @@
 * http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha
 * http://aminet.net/dev/lang/Python_2.lha
 * http://aminet.net/comm/www/netsurf_os3.lha
-* http://aminet.net/misc/os/AfAOS4.8.lha
 * http://aminet.net/dev/mui/MCC_TextInput.lha
 * http://aminet.net/dev/gui/feelin_common.lha
 * http://aminet.net/dev/gui/feelin_68k.lha
