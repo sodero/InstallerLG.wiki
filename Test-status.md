@@ -304,7 +304,6 @@
 ### Not tested
 * http://aminet.net/util/sys/Mu680x0Libs.lha
 * http://aminet.net/util/libs/MMULib.lha
-* http://aminet.net/dev/lang/Python_2.lha
 * http://aminet.net/dev/gui/feelin_common.lha
 * http://aminet.net/dev/gui/feelin_68k.lha
 * http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha
