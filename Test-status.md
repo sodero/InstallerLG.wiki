@@ -296,14 +296,14 @@
 * http://aminet.net/misc/os/AfAOS4.8.lha
 * http://aminet.net/comm/www/netsurf_os3.lha
 * http://aminet.net/dev/mui/MCC_TextInput.lha
+* http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha
+* http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha
 
 ---
 
 ### Not tested
 * http://aminet.net/util/sys/Mu680x0Libs.lha
 * http://aminet.net/util/libs/MMULib.lha
-* http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha
-* http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha
 * http://aminet.net/dev/lang/Python_2.lha
 * http://aminet.net/dev/gui/feelin_common.lha
 * http://aminet.net/dev/gui/feelin_68k.lha
