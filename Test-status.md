@@ -300,6 +300,8 @@
 * http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha
 * http://aminet.net/mus/edit/Zormanita.lha
 * http://aminet.net/util/libs/BoardsLib.lha
+* http://aminet.net/misc/emu/glUAE.lha
+* http://aminet.net/util/dtype/jpeg2000_dtc.lha
 
 ---
 
@@ -320,10 +322,7 @@
 * http://aminet.net/game/patch/E2140_English_020401.lha
 * http://aminet.net/game/patch/E2140MP_060102.lha
 * http://aminet.net/game/patch/gs2000AGAfix.lha
-* http://aminet.net/mus/edit/MMV8_Complete.lha
 * http://aminet.net/text/edit/GED5MorphED_Pas.lha
-* http://aminet.net/util/dtype/jpeg2000_dtc.lha
-* http://aminet.net/misc/emu/glUAE.lha
 * http://aminet.net/util/arc/xad_7z.lha
 * http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha
 * http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha
@@ -3446,6 +3445,7 @@
 * http://aminet.net/disk/misc/VirtualFloppy.lha - Broken script. (infos) within (dest).
 * http://aminet.net/biz/dbase/Scion508.lha - Broken script. Runaway (prompt). Works after fix.
 * http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
+* http://aminet.net/mus/edit/MMV8_Complete.lha - Broken script, malpositioned parenthesis and naked '/'. Works after fix. 
 
 ---
 
