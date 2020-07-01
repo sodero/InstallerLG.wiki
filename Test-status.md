@@ -302,6 +302,8 @@
 * http://aminet.net/util/libs/BoardsLib.lha
 * http://aminet.net/misc/emu/glUAE.lha
 * http://aminet.net/util/dtype/jpeg2000_dtc.lha
+* http://aminet.net/util/arc/xad_7z.lha
+* http://aminet.net/comm/tcp/netinfo.lha
 
 ---
 
@@ -323,7 +325,6 @@
 * http://aminet.net/game/patch/E2140MP_060102.lha
 * http://aminet.net/game/patch/gs2000AGAfix.lha
 * http://aminet.net/text/edit/GED5MorphED_Pas.lha
-* http://aminet.net/util/arc/xad_7z.lha
 * http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha
 * http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha
 * http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha
@@ -346,7 +347,6 @@
 * http://aminet.net/game/think/yahzee_mos.lha
 * http://aminet.net/game/think/lazymines_mos.lha
 * http://aminet.net/text/dtp/pgs33a_33.lha
-* http://aminet.net/comm/tcp/netinfo.lha
 * http://aminet.net/comm/www/HTTX.lha
 * http://aminet.net/driver/net/VMCISDN.lha
 * http://aminet.net/util/time/ezcron4.lha
