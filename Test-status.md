@@ -309,6 +309,13 @@
 * http://aminet.net/comm/net/SMBMounter.lha
 * http://aminet.net/driver/print/gcp_device.lha
 * http://aminet.net/comm/www/httphandler.lha
+* http://aminet.net/game/strat/widelands.lha
+* http://aminet.net/game/think/yahzee_mos.lha
+* http://aminet.net/game/think/lazymines_mos.lha
+* http://aminet.net/util/wb/BenchTrash.lha
+* http://aminet.net/util/dtype/drawing_dt.lha
+* http://aminet.net/util/pack/xpkLZ40.lha
+* http://aminet.net/gfx/misc/qdt.lha
 
 ---
 
@@ -342,8 +349,6 @@
 * http://aminet.net/gfx/misc/srec.lha
 * http://aminet.net/comm/www/streamer.lha
 * http://aminet.net/dev/asm/BarflyDisk2_00.lha
-* http://aminet.net/game/think/yahzee_mos.lha
-* http://aminet.net/game/think/lazymines_mos.lha
 * http://aminet.net/text/dtp/pgs33a_33.lha
 * http://aminet.net/comm/www/HTTX.lha
 * http://aminet.net/driver/net/VMCISDN.lha
@@ -351,7 +356,6 @@
 * http://aminet.net/misc/misc/ezhome.lha
 * http://aminet.net/util/sys/JKFFDisp.lha
 * http://aminet.net/dev/asm/PPC68k20.lha
-* http://aminet.net/util/wb/BenchTrash.lha
 * http://aminet.net/game/patch/Moonbases_RUS.lha
 * http://aminet.net/util/libs/StormMesa_LibsPPC.lha
 * http://aminet.net/util/libs/StormMesa_Libs68K.lha
@@ -359,9 +363,7 @@
 * http://aminet.net/driver/other/SystemDisk-431.lha
 * http://aminet.net/driver/other/68060systemdisk.lha
 * http://aminet.net/driver/media/CS-SCSI-Tools-31.lha
-* http://aminet.net/util/dtype/drawing_dt.lha
 * http://aminet.net/disk/misc/diskimage_device.lha
-* http://aminet.net/util/pack/xpkLZ40.lha
 * http://aminet.net/util/pack/xpkL2XZ.lha
 * http://aminet.net/util/pack/xpkSQSH_OS4.lha
 * http://aminet.net/util/libs/xfdmaster_os4.lha
@@ -382,13 +384,11 @@
 * http://aminet.net/comm/mail/SpamFryerSMRX.lha
 * http://aminet.net/comm/mail/SpamFryerPatch.lha
 * http://aminet.net/driver/net/atheros5000.lha
-* http://aminet.net/gfx/misc/qdt.lha
 * http://aminet.net/game/misc/ScummVM_ECS_030.lha
 * http://aminet.net/dev/lib/libuemf-0.1.6.lha
 * http://aminet.net/driver/print/ipp_dev.lha
 * http://aminet.net/dev/lib/libunrar_0.4.0.lha
 * http://aminet.net/gfx/conv/ppsei_1.4.lha
-* http://aminet.net/game/strat/widelands.lha
 * http://aminet.net/mus/play/xmp.lha
 * http://aminet.net/gfx/show/MagicSVG_1.1.lha
 * http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha
