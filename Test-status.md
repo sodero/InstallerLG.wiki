@@ -304,6 +304,11 @@
 * http://aminet.net/util/dtype/jpeg2000_dtc.lha
 * http://aminet.net/util/arc/xad_7z.lha
 * http://aminet.net/comm/tcp/netinfo.lha
+* http://aminet.net/gfx/conv/PPT_dist.lha
+* http://aminet.net/util/cdity/MCP133b1.lha
+* http://aminet.net/comm/net/SMBMounter.lha
+* http://aminet.net/driver/print/gcp_device.lha
+* http://aminet.net/comm/www/httphandler.lha
 
 ---
 
@@ -333,14 +338,7 @@
 * http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha
 * http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha
 * http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha
-* http://aminet.net/gfx/conv/PPT_dist.lha
-* http://aminet.net/util/cdity/MCP133b1.lha
-* http://aminet.net/comm/net/SMBMounter.lha
-* http://aminet.net/driver/print/gcp_device.lha
-* http://aminet.net/comm/www/httphandler.lha
 * http://aminet.net/biz/spread/ignition-1.0beta1.lha
-* http://aminet.net/game/jump/BoxxTrilogyHD.lha
-* http://aminet.net/game/jump/Boxx3HDD.lha
 * http://aminet.net/gfx/misc/srec.lha
 * http://aminet.net/comm/www/streamer.lha
 * http://aminet.net/dev/asm/BarflyDisk2_00.lha
