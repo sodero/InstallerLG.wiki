@@ -316,6 +316,7 @@
 * http://aminet.net/util/dtype/drawing_dt.lha
 * http://aminet.net/util/pack/xpkLZ40.lha
 * http://aminet.net/gfx/misc/qdt.lha
+* http://aminet.net/mus/play/xmp.lha
 
 ---
 
@@ -389,7 +390,6 @@
 * http://aminet.net/driver/print/ipp_dev.lha
 * http://aminet.net/dev/lib/libunrar_0.4.0.lha
 * http://aminet.net/gfx/conv/ppsei_1.4.lha
-* http://aminet.net/mus/play/xmp.lha
 * http://aminet.net/gfx/show/MagicSVG_1.1.lha
 * http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha
 * http://aminet.net/mus/misc/flite_device.lha
