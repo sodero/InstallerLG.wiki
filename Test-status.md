@@ -388,7 +388,6 @@
 * http://aminet.net/game/misc/ScummVM_ECS_030.lha
 * http://aminet.net/dev/lib/libuemf-0.1.6.lha
 * http://aminet.net/driver/print/ipp_dev.lha
-* http://aminet.net/dev/lib/libunrar_0.4.0.lha
 * http://aminet.net/gfx/conv/ppsei_1.4.lha
 * http://aminet.net/gfx/show/MagicSVG_1.1.lha
 * http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha
