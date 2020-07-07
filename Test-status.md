@@ -317,6 +317,8 @@
 * http://aminet.net/util/pack/xpkLZ40.lha
 * http://aminet.net/gfx/misc/qdt.lha
 * http://aminet.net/mus/play/xmp.lha
+* http://aminet.net/comm/tcp/facts.lha
+* http://aminet.net/util/cdity/WinZoom.lha
 
 ---
 
@@ -370,7 +372,6 @@
 * http://aminet.net/util/libs/xfdmaster_os4.lha
 * http://aminet.net/util/pack/xfd_lzma.lha
 * http://aminet.net/util/arc/xad_xfd.lha
-* http://aminet.net/util/cdity/WinZoom.lha
 * http://aminet.net/comm/yam/YAM29p1-MorphOS.lha
 * http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha
 * http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha
@@ -397,7 +398,6 @@
 * http://aminet.net/gfx/3d/showgeo.lha
 * http://aminet.net/dev/lang/ruby-os4.lha
 * http://aminet.net/dev/lib/libtre.lha
-* http://aminet.net/comm/tcp/facts.lha
 * http://aminet.net/mus/play/vgmstream_tnplug.lha
 * http://aminet.net/mus/play/wsr_tnplug.lha
 * http://aminet.net/util/libs/webp_lib.lha
