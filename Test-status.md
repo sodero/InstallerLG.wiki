@@ -319,6 +319,7 @@
 * http://aminet.net/mus/play/xmp.lha
 * http://aminet.net/comm/tcp/facts.lha
 * http://aminet.net/util/cdity/WinZoom.lha
+* http://aminet.net/misc/misc/ezhome.lha
 
 ---
 
@@ -356,8 +357,6 @@
 * http://aminet.net/comm/www/HTTX.lha
 * http://aminet.net/driver/net/VMCISDN.lha
 * http://aminet.net/util/time/ezcron4.lha
-* http://aminet.net/misc/misc/ezhome.lha
-* http://aminet.net/util/sys/JKFFDisp.lha
 * http://aminet.net/dev/asm/PPC68k20.lha
 * http://aminet.net/game/patch/Moonbases_RUS.lha
 * http://aminet.net/util/libs/StormMesa_LibsPPC.lha
@@ -3444,6 +3443,7 @@
 * http://aminet.net/biz/dbase/Scion508.lha - Broken script. Runaway (prompt). Works after fix.
 * http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
 * http://aminet.net/mus/edit/MMV8_Complete.lha - Broken script, malpositioned parenthesis and naked '/'. Works after fix. 
+* http://aminet.net/util/sys/JKFFDisp.lha - Broken script, unterminated (tackon). Works after fix.
 
 ---
 
