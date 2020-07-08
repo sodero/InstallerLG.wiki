@@ -330,6 +330,11 @@
 * http://aminet.net/mus/play/uade.lha
 * http://aminet.net/util/cli/VersCheckV2.lha
 * http://aminet.net/game/misc/ScummVM_ECS_030.lha
+* http://aminet.net/mus/play/hivelyplay.lha
+* http://aminet.net/comm/www/strangeMOS.lha
+* http://aminet.net/comm/irc/WookieChat2.11_OS3.lha
+* http://aminet.net/comm/news/NewsCoaster_MOS.lha
+* http://aminet.net/util/arc/nspark.lha
 
 ---
 
@@ -438,14 +443,12 @@
 * http://aminet.net/game/misc/AGLaunch-07c.lha
 * http://aminet.net/misc/emu/hatari-1.5.lha
 * http://aminet.net/driver/input/egalaxtouch4a.lha
-* http://aminet.net/util/arc/nspark.lha
 * http://aminet.net/comm/tcp/amtelnet.lha
 * http://aminet.net/comm/tcp/amtalk.lha
 * http://aminet.net/util/sys/Installer.lha
 * http://aminet.net/disk/misc/PFS3_53.lha
 * http://aminet.net/util/libs/lzma_lib.lha
 * http://aminet.net/util/arc/xad_lha.lha
-* http://aminet.net/comm/news/NewsCoaster_MOS.lha
 * http://aminet.net/text/show/BibVision.lha
 * http://aminet.net/util/libs/iconv_os4.lha
 * http://aminet.net/util/dtype/nsbmp_dt.lha
@@ -489,7 +492,6 @@
 * http://aminet.net/util/time/DRemind.lha
 * http://aminet.net/mus/edit/amisounded.lha
 * http://aminet.net/comm/irc/WookieChat2.11_OS4.lha
-* http://aminet.net/comm/irc/WookieChat2.11_OS3.lha
 * http://aminet.net/comm/irc/WookieChat2.11_MOS.lha
 * http://aminet.net/util/dtype/amr_dt-os3.lha
 * http://aminet.net/util/misc/aiss46.lha
@@ -536,7 +538,6 @@
 * http://aminet.net/driver/net/prism2.lha
 * http://aminet.net/dev/amos/AMOSlist-1998-11.lha
 * http://aminet.net/mus/midi/AMidi.lha
-* http://aminet.net/comm/www/strangeMOS.lha
 * http://aminet.net/comm/www/strange68K.lha
 * http://aminet.net/comm/www/amrssLight68K.lha
 * http://aminet.net/comm/www/amrssLight.lha
@@ -547,7 +548,6 @@
 * http://aminet.net/util/rexx/rxmui.lha
 * http://aminet.net/gfx/show/tdmplayergui.lha
 * http://aminet.net/gfx/misc/SvIV-PPC.lha
-* http://aminet.net/mus/play/hivelyplay.lha
 * http://aminet.net/util/dtype/wbmp_dt.lha
 * http://aminet.net/gfx/3d/PaperBox.lha
 * http://aminet.net/gfx/show/EVBerrugueteLanguages.lha
