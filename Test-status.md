@@ -339,6 +339,7 @@
 * http://aminet.net/disk/misc/diskimage_device.lha
 * http://aminet.net/mus/edit/amisounded.lha
 * http://aminet.net/gfx/misc/srec.lha
+* http://aminet.net/mus/play/Sid4Amiga.lha
 
 ---
 
@@ -1129,7 +1130,6 @@
 * http://aminet.net/util/cdity/ModePro.lha
 * http://aminet.net/text/dtp/AW2.20-Patch.lha
 * http://aminet.net/dev/basic/PureBas_Up2.00.lha
-* http://aminet.net/mus/play/Sid4Amiga.lha
 * http://aminet.net/game/think/A_Sweeper_1.05.lha
 * http://aminet.net/util/virus/Safe14_5.lha
 * http://aminet.net/comm/irc/ON.lha
