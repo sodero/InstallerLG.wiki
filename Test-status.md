@@ -502,7 +502,6 @@
 * http://aminet.net/util/dtype/akGIF-dt.lha
 * http://aminet.net/gfx/misc/SvIV-6.lha
 * http://aminet.net/gfx/misc/SvIV-1.lha
-* http://aminet.net/util/dir/AmiDisk_2.02.lha
 * http://aminet.net/util/dtype/bonk_dt.lha
 * http://aminet.net/text/edit/edwardprofull.lha
 * http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha
@@ -3438,3 +3437,4 @@
 * http://aminet.net/util/sys/JKFFDisp.lha - Broken script, unterminated (tackon). Works after fix.
 * http://aminet.net/gfx/edit/AmiCAD_2.27.lha - Broken script, too many unmatched, malplaced (s and )s to bother fixing.
 * http://aminet.net/biz/spread/ignition-1.0beta1.lha - Broken script, malformed if statement, malformed proceddure call.
+* http://aminet.net/util/dir/AmiDisk_2.02.lha - Broken script, source dir == choice file. Works after fix.
