@@ -351,6 +351,12 @@
 * http://aminet.net/biz/dbase/ViewCSV.lha (this script probably doesn't work as intended, it's the same with the CBM installer though).
 * http://aminet.net/util/time/ezcron4.lha
 * http://aminet.net/text/edit/GED5MorphED_Pas.lha
+* http://aminet.net/gfx/edit/MicroPaint209.lha
+* http://aminet.net/util/wb/NewPointers.lha
+* http://aminet.net/util/misc/dilusr.lha
+* http://aminet.net/text/show/BibVision.lha
+* http://aminet.net/util/libs/powersdl.lha
+* http://aminet.net/gfx/3d/showgeo.lha
 
 ---
 
@@ -399,7 +405,6 @@
 * http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha
 * http://aminet.net/game/role/flare_os4_0_19.lha
 * http://aminet.net/util/libs/cdplayer_lib_ahi.lha
-* http://aminet.net/util/libs/powersdl.lha
 * http://aminet.net/comm/mail/SpamFryerYAM.lha
 * http://aminet.net/comm/mail/SpamFryerTHOR.lha
 * http://aminet.net/comm/mail/SpamFryerSMRX.lha
@@ -408,7 +413,6 @@
 * http://aminet.net/dev/lib/libuemf-0.1.6.lha
 * http://aminet.net/driver/print/ipp_dev.lha
 * http://aminet.net/gfx/conv/ppsei_1.4.lha
-* http://aminet.net/gfx/3d/showgeo.lha
 * http://aminet.net/dev/lang/ruby-os4.lha
 * http://aminet.net/dev/lib/libtre.lha
 * http://aminet.net/mus/play/vgmstream_tnplug.lha
@@ -451,7 +455,6 @@
 * http://aminet.net/disk/misc/PFS3_53.lha
 * http://aminet.net/util/libs/lzma_lib.lha
 * http://aminet.net/util/arc/xad_lha.lha
-* http://aminet.net/text/show/BibVision.lha
 * http://aminet.net/util/libs/iconv_os4.lha
 * http://aminet.net/util/dtype/nsbmp_dt.lha
 * http://aminet.net/misc/x11/Amicygnix_FR.lha
@@ -514,7 +517,6 @@
 * http://aminet.net/game/role/WarpSCUMM_0_2_0.lha
 * http://aminet.net/util/dtype/svg_dt.lha
 * http://aminet.net/gfx/conv/pdhfic_os4.lha
-* http://aminet.net/util/misc/dilusr.lha
 * http://aminet.net/util/dtype/amr_dt.lha
 * http://aminet.net/util/blank/Flowers.lha
 * http://aminet.net/util/blank/Acuario.lha
@@ -549,7 +551,6 @@
 * http://aminet.net/util/dtype/wbmp_dt.lha
 * http://aminet.net/gfx/3d/PaperBox.lha
 * http://aminet.net/gfx/show/EVBerrugueteLanguages.lha
-* http://aminet.net/util/wb/NewPointers.lha
 * http://aminet.net/dev/basic/PureBasic.lha
 * http://aminet.net/comm/www/seventhsense.lha
 * http://aminet.net/util/blank/Fairies.lha
@@ -754,7 +755,6 @@
 * http://aminet.net/util/cli/webalizer.lha
 * http://aminet.net/util/cli/webalizer-040.lha
 * http://aminet.net/game/misc/DAmiKissSDK.lha
-* http://aminet.net/gfx/edit/MicroPaint209.lha
 * http://aminet.net/game/data/FS_MultiPack08.lha
 * http://aminet.net/game/data/FS_MultiPack07.lha
 * http://aminet.net/game/data/FS_MultiPack06.lha
