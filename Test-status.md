@@ -496,7 +496,6 @@
 * http://aminet.net/comm/irc/WookieChat2.11_MOS.lha
 * http://aminet.net/util/dtype/amr_dt-os3.lha
 * http://aminet.net/util/misc/aiss46.lha
-* http://aminet.net/util/dtype/akPNG-dt.lha
 * http://aminet.net/util/dtype/akJFIF-dt.lha
 * http://aminet.net/util/dtype/akGIF-dt.lha
 * http://aminet.net/gfx/misc/SvIV-6.lha
@@ -3438,3 +3437,4 @@
 * http://aminet.net/biz/spread/ignition-1.0beta1.lha - Broken script, malformed if statement, malformed proceddure call.
 * http://aminet.net/util/dir/AmiDisk_2.02.lha - Broken script, source dir == choice file. Works after fix.
 * http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha - Broken script and archive. Doesn't work with the CBM either.
+* http://aminet.net/util/dtype/akPNG-dt.lha - Broken script. Unterminated (source).
