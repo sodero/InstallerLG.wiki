@@ -348,6 +348,9 @@
 * http://aminet.net/driver/other/SystemDisk-431.lha
 * http://aminet.net/util/libs/xfdmaster_os4.lha
 * http://aminet.net/driver/media/CS-SCSI-Tools-31.lha
+* http://aminet.net/biz/dbase/ViewCSV.lha (this script probably doesn't work as intended, it's the same with the CBM installer though).
+* http://aminet.net/util/time/ezcron4.lha
+* http://aminet.net/text/edit/GED5MorphED_Pas.lha
 
 ---
 
@@ -367,7 +370,6 @@
 * http://aminet.net/game/patch/E2140_English_020401.lha
 * http://aminet.net/game/patch/E2140MP_060102.lha
 * http://aminet.net/game/patch/gs2000AGAfix.lha
-* http://aminet.net/text/edit/GED5MorphED_Pas.lha
 * http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha
 * http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha
 * http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha
@@ -382,7 +384,6 @@
 * http://aminet.net/text/dtp/pgs33a_33.lha
 * http://aminet.net/comm/www/HTTX.lha
 * http://aminet.net/driver/net/VMCISDN.lha
-* http://aminet.net/util/time/ezcron4.lha
 * http://aminet.net/game/patch/Moonbases_RUS.lha
 * http://aminet.net/util/libs/StormMesa_LibsPPC.lha
 * http://aminet.net/util/libs/StormMesa_Libs68K.lha
@@ -398,7 +399,6 @@
 * http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha
 * http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha
 * http://aminet.net/game/role/flare_os4_0_19.lha
-* http://aminet.net/biz/dbase/ViewCSV.lha
 * http://aminet.net/util/libs/cdplayer_lib_ahi.lha
 * http://aminet.net/util/libs/powersdl.lha
 * http://aminet.net/comm/mail/SpamFryerYAM.lha
