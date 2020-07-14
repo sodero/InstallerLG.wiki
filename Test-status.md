@@ -514,7 +514,6 @@
 * http://aminet.net/driver/video/CyberGraphX3.lha
 * http://aminet.net/driver/video/BlizzardVision_install.lha
 * http://aminet.net/driver/audio/ahiusr_4.18.lha
-* http://aminet.net/gfx/edit/AmiCAD_2.27.lha
 * http://aminet.net/util/libs/WarpSDL_0_4usr.lha
 * http://aminet.net/game/role/WarpSCUMM_0_2_0.lha
 * http://aminet.net/util/dtype/svg_dt.lha
@@ -3438,3 +3437,4 @@
 * http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
 * http://aminet.net/mus/edit/MMV8_Complete.lha - Broken script, malpositioned parenthesis and naked '/'. Works after fix. 
 * http://aminet.net/util/sys/JKFFDisp.lha - Broken script, unterminated (tackon). Works after fix.
+* http://aminet.net/gfx/edit/AmiCAD_2.27.lha - Broken script, too many unmatched, malplaced (s and )s to bother fixing. 
