@@ -340,6 +340,7 @@
 * http://aminet.net/mus/edit/amisounded.lha
 * http://aminet.net/gfx/misc/srec.lha
 * http://aminet.net/mus/play/Sid4Amiga.lha
+* http://aminet.net/comm/www/MetalWEB401.lha (script contains a bug that makes MorphOS crash when using the CBM installer, works after fix.)
 
 ---
 
@@ -3437,8 +3438,3 @@
 * http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
 * http://aminet.net/mus/edit/MMV8_Complete.lha - Broken script, malpositioned parenthesis and naked '/'. Works after fix. 
 * http://aminet.net/util/sys/JKFFDisp.lha - Broken script, unterminated (tackon). Works after fix.
-
----
-
-### Tested but not verified
-* http://aminet.net/comm/www/MetalWEB401.lha
