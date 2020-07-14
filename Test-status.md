@@ -378,7 +378,6 @@
 * http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha
 * http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha
 * http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha
-* http://aminet.net/biz/spread/ignition-1.0beta1.lha
 * http://aminet.net/comm/www/streamer.lha
 * http://aminet.net/dev/asm/BarflyDisk2_00.lha
 * http://aminet.net/text/dtp/pgs33a_33.lha
@@ -3437,4 +3436,5 @@
 * http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
 * http://aminet.net/mus/edit/MMV8_Complete.lha - Broken script, malpositioned parenthesis and naked '/'. Works after fix. 
 * http://aminet.net/util/sys/JKFFDisp.lha - Broken script, unterminated (tackon). Works after fix.
-* http://aminet.net/gfx/edit/AmiCAD_2.27.lha - Broken script, too many unmatched, malplaced (s and )s to bother fixing. 
+* http://aminet.net/gfx/edit/AmiCAD_2.27.lha - Broken script, too many unmatched, malplaced (s and )s to bother fixing.
+* http://aminet.net/biz/spread/ignition-1.0beta1.lha - Broken script, malformed if statement, malformed proceddure call.
