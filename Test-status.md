@@ -341,6 +341,13 @@
 * http://aminet.net/gfx/misc/srec.lha
 * http://aminet.net/mus/play/Sid4Amiga.lha
 * http://aminet.net/comm/www/MetalWEB401.lha (script contains a bug that makes MorphOS crash when using the CBM installer, works after fix.)
+* http://aminet.net/disk/cdrom/EasyACDDA.lha
+* http://aminet.net/util/wb/THE2.lha
+* http://aminet.net/mus/misc/flite_device.lha
+* http://aminet.net/dev/asm/PPC68k20.lha
+* http://aminet.net/driver/other/SystemDisk-431.lha
+* http://aminet.net/util/libs/xfdmaster_os4.lha
+* http://aminet.net/driver/media/CS-SCSI-Tools-31.lha
 
 ---
 
@@ -376,17 +383,13 @@
 * http://aminet.net/comm/www/HTTX.lha
 * http://aminet.net/driver/net/VMCISDN.lha
 * http://aminet.net/util/time/ezcron4.lha
-* http://aminet.net/dev/asm/PPC68k20.lha
 * http://aminet.net/game/patch/Moonbases_RUS.lha
 * http://aminet.net/util/libs/StormMesa_LibsPPC.lha
 * http://aminet.net/util/libs/StormMesa_Libs68K.lha
 * http://aminet.net/driver/other/blizzard2060systemdisk.lha
-* http://aminet.net/driver/other/SystemDisk-431.lha
 * http://aminet.net/driver/other/68060systemdisk.lha
-* http://aminet.net/driver/media/CS-SCSI-Tools-31.lha
 * http://aminet.net/util/pack/xpkL2XZ.lha
 * http://aminet.net/util/pack/xpkSQSH_OS4.lha
-* http://aminet.net/util/libs/xfdmaster_os4.lha
 * http://aminet.net/util/pack/xfd_lzma.lha
 * http://aminet.net/util/arc/xad_xfd.lha
 * http://aminet.net/comm/yam/YAM29p1-MorphOS.lha
@@ -407,8 +410,6 @@
 * http://aminet.net/driver/print/ipp_dev.lha
 * http://aminet.net/gfx/conv/ppsei_1.4.lha
 * http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha
-* http://aminet.net/mus/misc/flite_device.lha
-* http://aminet.net/util/wb/THE2.lha
 * http://aminet.net/gfx/3d/showgeo.lha
 * http://aminet.net/dev/lang/ruby-os4.lha
 * http://aminet.net/dev/lib/libtre.lha
@@ -441,7 +442,6 @@
 * http://aminet.net/dev/lib/libffi_os4.lha
 * http://aminet.net/dev/lib/glib_os4.lha
 * http://aminet.net/dev/lib/qscintilla2.lha
-* http://aminet.net/disk/cdrom/EasyACDDA.lha
 * http://aminet.net/util/dtype/sprite_dt.lha
 * http://aminet.net/text/show/UcodeTopaz8.lha
 * http://aminet.net/game/misc/AGLaunch-07c.lha
