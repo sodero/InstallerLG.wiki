@@ -408,7 +408,6 @@
 * http://aminet.net/dev/lib/libuemf-0.1.6.lha
 * http://aminet.net/driver/print/ipp_dev.lha
 * http://aminet.net/gfx/conv/ppsei_1.4.lha
-* http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha
 * http://aminet.net/gfx/3d/showgeo.lha
 * http://aminet.net/dev/lang/ruby-os4.lha
 * http://aminet.net/dev/lib/libtre.lha
@@ -3438,3 +3437,4 @@
 * http://aminet.net/gfx/edit/AmiCAD_2.27.lha - Broken script, too many unmatched, malplaced (s and )s to bother fixing.
 * http://aminet.net/biz/spread/ignition-1.0beta1.lha - Broken script, malformed if statement, malformed proceddure call.
 * http://aminet.net/util/dir/AmiDisk_2.02.lha - Broken script, source dir == choice file. Works after fix.
+* http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha - Broken script and archive. Doesn't work with the CBM either.
