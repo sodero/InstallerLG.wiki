@@ -357,6 +357,25 @@
 * http://aminet.net/text/show/BibVision.lha
 * http://aminet.net/util/libs/powersdl.lha
 * http://aminet.net/gfx/3d/showgeo.lha
+* http://aminet.net/util/wb/Lupe1.9PL.lha
+* http://aminet.net/util/misc/Alkotest.lha
+* http://aminet.net/util/wb/IconLink.lha
+* http://aminet.net/util/wb/AmiStart.lha
+* http://aminet.net/misc/emu/Wzonka-Lad.lha
+* http://aminet.net/util/virus/VirusZ.lha
+* http://aminet.net/game/think/ltris.lha
+* http://aminet.net/disk/cdrom/diskdatabaseppc.lha
+* http://aminet.net/mus/play/euph0ria-1.2.lha
+* http://aminet.net/util/cli/InfoWin.lha
+* http://aminet.net/util/cdity/meridian.lha
+* http://aminet.net/misc/sci/3D_Stars.lha
+* http://aminet.net/dev/lib/neon.lha
+* http://aminet.net/util/libs/hubbub.lha
+* http://aminet.net/gfx/conv/pdhfic_os4.lha
+* http://aminet.net/util/cli/r.lha
+* http://aminet.net/comm/thor/thor2mbox.lha
+* http://aminet.net/dev/cross/pasmo.lha
+* http://aminet.net/text/show/UcodeTopaz8.lha
 
 ---
 
@@ -431,8 +450,6 @@
 * http://aminet.net/comm/www/timberwolf.lha
 * http://aminet.net/util/libs/zbar.lha
 * http://aminet.net/util/libs/parserutils.lha
-* http://aminet.net/util/libs/hubbub.lha
-* http://aminet.net/dev/lib/neon.lha
 * http://aminet.net/comm/misc/STFax45Upd.lha
 * http://aminet.net/util/libs/HSMathLibs_881.lha
 * http://aminet.net/util/libs/HSMathLibs_060.lha
@@ -445,7 +462,6 @@
 * http://aminet.net/dev/lib/glib_os4.lha
 * http://aminet.net/dev/lib/qscintilla2.lha
 * http://aminet.net/util/dtype/sprite_dt.lha
-* http://aminet.net/text/show/UcodeTopaz8.lha
 * http://aminet.net/game/misc/AGLaunch-07c.lha
 * http://aminet.net/misc/emu/hatari-1.5.lha
 * http://aminet.net/driver/input/egalaxtouch4a.lha
@@ -459,7 +475,6 @@
 * http://aminet.net/util/dtype/nsbmp_dt.lha
 * http://aminet.net/misc/x11/Amicygnix_FR.lha
 * http://aminet.net/game/edit/F1GP-Ed.lha
-* http://aminet.net/dev/cross/pasmo.lha
 * http://aminet.net/comm/dlg/DLG_Disk1.lha
 * http://aminet.net/mus/play/tunenet_xmp.lha
 * http://aminet.net/dev/lib/libjpeg8.lha
@@ -469,7 +484,6 @@
 * http://aminet.net/comm/yam/impthusersyam.lha
 * http://aminet.net/comm/yam/impthmailsyam.lha
 * http://aminet.net/comm/yam/impsmmailsyam.lha
-* http://aminet.net/comm/thor/thor2mbox.lha
 * http://aminet.net/comm/mail/impyamailssm.lha
 * http://aminet.net/comm/mail/impthuserssm.lha
 * http://aminet.net/comm/mail/impthmailssm.lha
@@ -477,7 +491,6 @@
 * http://aminet.net/dev/lib/libtiff.lha
 * http://aminet.net/disk/misc/diskimage_fdi.lha
 * http://aminet.net/util/dtype/vtx_dt.lha
-* http://aminet.net/misc/sci/3D_Stars.lha
 * http://aminet.net/gfx/conv/JPEG7-MUI.lha
 * http://aminet.net/dev/lib/libxmi.lha
 * http://aminet.net/gfx/conv/pdhfic_aros.lha
@@ -488,9 +501,7 @@
 * http://aminet.net/gfx/misc/SView5-68k.lha
 * http://aminet.net/util/dtype/akSGX-dt.lha
 * http://aminet.net/util/dtype/akTIFF-dt.lha
-* http://aminet.net/util/cli/r.lha
 * http://aminet.net/util/dtype/flic_dt.lha
-* http://aminet.net/util/cdity/meridian.lha
 * http://aminet.net/driver/other/ircomremote.lha
 * http://aminet.net/util/dtype/jng_dt.lha
 * http://aminet.net/misc/sci/dudemo.lha
@@ -516,7 +527,6 @@
 * http://aminet.net/util/libs/WarpSDL_0_4usr.lha
 * http://aminet.net/game/role/WarpSCUMM_0_2_0.lha
 * http://aminet.net/util/dtype/svg_dt.lha
-* http://aminet.net/gfx/conv/pdhfic_os4.lha
 * http://aminet.net/util/dtype/amr_dt.lha
 * http://aminet.net/util/blank/Flowers.lha
 * http://aminet.net/util/blank/Acuario.lha
@@ -623,7 +633,6 @@
 * http://aminet.net/text/edit/vim-bin.lha
 * http://aminet.net/comm/tcp/smbcn105.lha
 * http://aminet.net/gfx/show/dvplayer-demo.lha
-* http://aminet.net/util/cli/InfoWin.lha
 * http://aminet.net/game/data/Liga05-06.lha
 * http://aminet.net/comm/tcp/AmiFTP.lha
 * http://aminet.net/driver/input/gb_mac.lha
@@ -650,7 +659,6 @@
 * http://aminet.net/comm/tcp/freedb.lha
 * http://aminet.net/comm/misc/CManager_OLD.lha
 * http://aminet.net/comm/misc/CManager.lha
-* http://aminet.net/mus/play/euph0ria-1.2.lha
 * http://aminet.net/util/wb/limpidclock.lha
 * http://aminet.net/util/libs/StormMesa_Demos6PPC.lha
 * http://aminet.net/util/libs/StormMesa_Demos668K.lha
@@ -685,7 +693,6 @@
 * http://aminet.net/mus/play/splayer_v1.9sebeta.lha
 * http://aminet.net/game/data/cannonfodder_nm.lha
 * http://aminet.net/text/dtp/muipiccatalog.lha
-* http://aminet.net/disk/cdrom/diskdatabaseppc.lha
 * http://aminet.net/text/print/SetupLJ.lha
 * http://aminet.net/mus/play/soundmonplay.lha
 * http://aminet.net/dev/lib/blitz.lha
@@ -694,7 +701,6 @@
 * http://aminet.net/gfx/3d/Cycas178_DE.lha
 * http://aminet.net/text/misc/grepppc.lha
 * http://aminet.net/misc/emu/Nostalgia.lha
-* http://aminet.net/game/think/ltris.lha
 * http://aminet.net/mus/edit/my_sfx_toolbar.lha
 * http://aminet.net/util/pack/xpkBZP2.lha
 * http://aminet.net/comm/www/aweb_os4.lha
@@ -710,7 +716,6 @@
 * http://aminet.net/dev/lang/AmigaTalk.lha
 * http://aminet.net/comm/net/Savvy.lha
 * http://aminet.net/dev/gg/perl-mos-bin.lha
-* http://aminet.net/util/virus/VirusZ.lha
 * http://aminet.net/misc/imdb/imdbDiff040716.lha
 * http://aminet.net/gfx/ppaint/pio_icon.lha
 * http://aminet.net/dev/misc/Flexy.lha
@@ -728,7 +733,6 @@
 * http://aminet.net/biz/dbase/MicroBase504de.lha
 * http://aminet.net/misc/imdb/actors.lha
 * http://aminet.net/util/moni/am1.001_base.lha
-* http://aminet.net/misc/emu/Wzonka-Lad.lha
 * http://aminet.net/driver/other/PoseidonMain.lha
 * http://aminet.net/util/dtype/NeochromeDT.lha
 * http://aminet.net/util/dtype/GEMImageDT.lha
@@ -780,8 +784,6 @@
 * http://aminet.net/game/data/heretic2_ger.lha
 * http://aminet.net/driver/other/BetaScan3_PL.lha
 * http://aminet.net/comm/tcp/FTPMount.lha
-* http://aminet.net/util/wb/IconLink.lha
-* http://aminet.net/util/wb/AmiStart.lha
 * http://aminet.net/util/wb/Scalos-OPM.lha
 * http://aminet.net/game/data/FS_wk_100b.lha
 * http://aminet.net/game/data/FS_ugep1m03.lha
@@ -812,7 +814,6 @@
 * http://aminet.net/game/data/FS_BFAv2.0.lha
 * http://aminet.net/game/data/FS_ACSacrifice.lha
 * http://aminet.net/game/data/FS_25thyear.lha
-* http://aminet.net/util/misc/Alkotest.lha
 * http://aminet.net/game/data/Liga2002-03.lha
 * http://aminet.net/util/boot/LockEye.lha
 * http://aminet.net/util/wb/AmiStart_PL.lha
@@ -859,7 +860,6 @@
 * http://aminet.net/misc/emu/AmiMasterGear.lha
 * http://aminet.net/game/data/qrdq_amiga.lha
 * http://aminet.net/util/wb/jAnimator1.0PL.lha
-* http://aminet.net/util/wb/Lupe1.9PL.lha
 * http://aminet.net/util/wb/IICopier2.0PL.lha
 * http://aminet.net/util/dopus/RecoverDel1.2P.lha
 * http://aminet.net/dev/gg/perl571.lha
