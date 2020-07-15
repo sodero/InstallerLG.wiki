@@ -3436,5 +3436,5 @@
 * http://aminet.net/gfx/edit/AmiCAD_2.27.lha - Broken script, too many unmatched, malplaced (s and )s to bother fixing.
 * http://aminet.net/biz/spread/ignition-1.0beta1.lha - Broken script, malformed if statement, malformed proceddure call.
 * http://aminet.net/util/dir/AmiDisk_2.02.lha - Broken script, source dir == choice file. Works after fix.
-* http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha - Broken script and archive. Doesn't work with the CBM either.
+* http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha - Broken script and archive. Doesn't work with the CBM installer either.
 * http://aminet.net/util/dtype/akPNG-dt.lha - Broken script. Unterminated (source).
