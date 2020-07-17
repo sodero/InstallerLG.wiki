@@ -3413,6 +3413,7 @@
 * http://aminet.net/dev/debug/pv142.lha
 * http://aminet.net/comm/net/Mailchk.lha
 * http://aminet.net/text/show/Etale.lha
+* http://aminet.net/mus/play/Eagleplayer.lha
 
 ---
 
