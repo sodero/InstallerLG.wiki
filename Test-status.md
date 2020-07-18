@@ -376,6 +376,12 @@
 * http://aminet.net/comm/thor/thor2mbox.lha
 * http://aminet.net/dev/cross/pasmo.lha
 * http://aminet.net/text/show/UcodeTopaz8.lha
+* http://aminet.net/comm/net/Charon.lha
+* http://aminet.net/game/think/Swapper.lha
+* http://aminet.net/misc/edu/tmaker.lha
+* http://aminet.net/misc/emu/AmiMasterGear.lha
+* http://aminet.net/text/misc/OneLine_MUI.lha
+* http://aminet.net/util/wb/limpidclock.lha
 
 ---
 
@@ -659,7 +665,6 @@
 * http://aminet.net/comm/tcp/freedb.lha
 * http://aminet.net/comm/misc/CManager_OLD.lha
 * http://aminet.net/comm/misc/CManager.lha
-* http://aminet.net/util/wb/limpidclock.lha
 * http://aminet.net/util/libs/StormMesa_Demos6PPC.lha
 * http://aminet.net/util/libs/StormMesa_Demos668K.lha
 * http://aminet.net/util/libs/StormMesa_Demos5PPC.lha
@@ -674,7 +679,6 @@
 * http://aminet.net/util/libs/StormMesa_Demos168K.lha
 * http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha
 * http://aminet.net/dev/gcc/f2c.lha
-* http://aminet.net/text/misc/OneLine_MUI.lha
 * http://aminet.net/mus/play/ahxplay.lha
 * http://aminet.net/dev/gui/emperor.lha
 * http://aminet.net/dev/amos/SymBase.lha
@@ -856,7 +860,6 @@
 * http://aminet.net/util/wb/FullPaletteHU.lha
 * http://aminet.net/disk/misc/DiskLibrarian.lha
 * http://aminet.net/comm/mail/md2v.lha
-* http://aminet.net/misc/emu/AmiMasterGear.lha
 * http://aminet.net/game/data/qrdq_amiga.lha
 * http://aminet.net/util/wb/jAnimator1.0PL.lha
 * http://aminet.net/util/wb/IICopier2.0PL.lha
@@ -878,7 +881,6 @@
 * http://aminet.net/util/dtype/SunAUdt.lha
 * http://aminet.net/comm/tcp/muinlmiamipane.lha
 * http://aminet.net/comm/tcp/muimiamipanel.lha
-* http://aminet.net/misc/edu/tmaker.lha
 * http://aminet.net/comm/tcp/KeepAlive.lha
 * http://aminet.net/game/wb/Detris.lha
 * http://aminet.net/util/wb/Fix.backdrop.lha
@@ -918,7 +920,6 @@
 * http://aminet.net/game/demo/PBDemoUp01.lha
 * http://aminet.net/disk/cdrom/CDCat22_HU.lha
 * http://aminet.net/dev/debug/2b_LibSnooper.lha
-* http://aminet.net/game/think/Swapper.lha
 * http://aminet.net/dev/c/Dorkalize.lha
 * http://aminet.net/comm/www/GuardAmy_PL.lha
 * http://aminet.net/driver/input/Win95Map_s.lha
@@ -943,7 +944,6 @@
 * http://aminet.net/comm/misc/DragonDaemon.lha
 * http://aminet.net/util/misc/P96Speed12_PL.lha
 * http://aminet.net/comm/tcp/SimpleFTP27_PL.lha
-* http://aminet.net/comm/net/Charon.lha
 * http://aminet.net/game/actio/PaybackUpdate7.lha
 * http://aminet.net/text/bfont/SmileFonts.lha
 * http://aminet.net/comm/misc/TTimeDeluxe.lha
