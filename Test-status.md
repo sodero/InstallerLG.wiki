@@ -977,7 +977,6 @@
 * http://aminet.net/util/conv/dmc2html.lha
 * http://aminet.net/text/misc/Antiword032b2.lha
 * http://aminet.net/text/dtp/PGSUniFilter22.lha
-* http://aminet.net/util/misc/aview.lha
 * http://aminet.net/mus/play/Amplifier2.33P.lha
 * http://aminet.net/util/boot/BootManager.lha
 * http://aminet.net/disk/misc/DVD-RAM.lha
@@ -3429,6 +3428,7 @@
 * http://aminet.net/biz/dbase/OnForm_V20.lha - Broken (if).
 * http://aminet.net/disk/salv/RDBSalv.lha - Broken script. Uses uncommented 'else'. Not a keyword. Works after fix.
 * http://aminet.net/disk/misc/VirtualFloppy.lha - Broken script. (infos) within (dest).
+* http://aminet.net/util/misc/aview.lha - Broken script. (infos) within (source).
 * http://aminet.net/biz/dbase/Scion508.lha - Broken script. Runaway (prompt). Works after fix.
 * http://aminet.net/biz/dbase/Phonemaster.lha - Broken beyond repair.
 * http://aminet.net/mus/edit/MMV8_Complete.lha - Broken script, malpositioned parenthesis and naked '/'. Works after fix. 
