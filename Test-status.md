@@ -712,7 +712,6 @@
 * http://aminet.net/dev/c/tooltypeseditorppc.lha
 * http://aminet.net/dev/c/statemachineppc.lha
 * http://aminet.net/dev/c/cprofilerppc.lha
-* http://aminet.net/text/edit/Textloader.lha
 * http://aminet.net/dev/lang/AmigaTalk.lha
 * http://aminet.net/comm/net/Savvy.lha
 * http://aminet.net/dev/gg/perl-mos-bin.lha
@@ -3439,3 +3438,4 @@
 * http://aminet.net/util/dir/AmiDisk_2.02.lha - Broken script, source dir == choice file. Works after fix.
 * http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha - Broken script and archive. Doesn't work with the CBM installer either.
 * http://aminet.net/util/dtype/akPNG-dt.lha - Broken script. Unterminated (source).
+* http://aminet.net/text/edit/Textloader.lha - Broken (if).
