@@ -382,6 +382,9 @@
 * http://aminet.net/misc/emu/AmiMasterGear.lha
 * http://aminet.net/text/misc/OneLine_MUI.lha
 * http://aminet.net/util/wb/limpidclock.lha
+* http://aminet.net/text/font/CharMap.lha
+* http://aminet.net/gfx/show/PicShow.lha
+* http://aminet.net/comm/irc/Wallchop.lha
 
 ---
 
@@ -745,7 +748,6 @@
 * http://aminet.net/util/virus/VirusExecutor.lha
 * http://aminet.net/misc/emu/SIM4004.lha
 * http://aminet.net/comm/news/newscoaster.lha
-* http://aminet.net/comm/irc/Wallchop.lha
 * http://aminet.net/comm/irc/Typo.lha
 * http://aminet.net/comm/irc/Text.lha
 * http://aminet.net/comm/irc/Tellme.lha
@@ -770,8 +772,6 @@
 * http://aminet.net/game/data/FS_MultiPack03.lha
 * http://aminet.net/game/data/FS_MultiPack02.lha
 * http://aminet.net/game/patch/UFOquicksav.lha
-* http://aminet.net/text/font/CharMap.lha
-* http://aminet.net/gfx/show/PicShow.lha
 * http://aminet.net/misc/emu/anescgfx.lha
 * http://aminet.net/comm/net/AmiComSys.lha
 * http://aminet.net/comm/net/ACS_HLPlugin.lha
