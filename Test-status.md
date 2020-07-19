@@ -1,5 +1,3 @@
-# Testing status
-
 | Installer | Status           | Comment |
 | :-------  | :--------------- | :------ |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | :heavy_check_mark: | |
