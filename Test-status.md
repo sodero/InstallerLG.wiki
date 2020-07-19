@@ -2,7 +2,7 @@
 
 | Installer | Status           | Comment |
 | :-------  | :--------------- | :------ |
-| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | :ok: | |
+| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | :heavy_check_mark: | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | :ok: | |
 | [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | :ok: | |
 | [Vim_8.1-ppc-morphos](http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha) | :ok: | |
