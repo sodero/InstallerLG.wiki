@@ -3411,26 +3411,26 @@
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Not tested | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | Not tested | |
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | Not tested | |
-| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | Not working | Script broken beyond repair. It doesn't work with the CBM installer either. |
-| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | Not working | Broken script. It doesn't work with the original installer either but it doesn't complain and continues as if everything is OK. Fix sent to the developer. It will be fixed it in a later release. |
-| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | Not working | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. |
-| [Famos](http://aminet.net/biz/dbase/Famos.lha) | Not working | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | Not working | Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is OK. Fix sent to developer. |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | Not working | Broken script. Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | Not working | Broken if statement. |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | Not working | Broken script. Runaway prompt. |
-| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | Not working | Broken if statement. |
-| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | Not working | Broken if statement |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | Not working | Broken script. Uses uncommented naked 'else'. Not a keyword. |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | Not working | Broken script. Embedded infos in dest option. |
-| [aview](http://aminet.net/util/misc/aview.lha) | Not working |  Broken script. Embedded infos in source option. |
-| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | Not working | Broken script. Runaway prompt option. Works after fix. |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | Not working | Broken beyond the scope of this table. |
-| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | Not working | Broken script, malpositioned parenthesis and naked '/'. |
-| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | Not working | Broken script. Unterminated tackon. |
-| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | Not working | Broken script. Unmatched and malplaced parenthesis. |
-| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | Not working | Broken script. Malformed if statement. Malformed procedure call. |
-| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | Not working | Broken script. Source dir is the same as choice file. |
-| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | Not working | Broken script and archive. It doesn't work with the CBM installer either. |
-| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | Not working | Broken script. Unterminated source option. |
-| [Textloader](http://aminet.net/text/edit/Textloader.lha) | Not working | Broken if statement. |
+| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | :exclamation: | Script broken beyond repair. It doesn't work with the CBM installer either. |
+| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | :exclamation: | Broken script. It doesn't work with the original installer either but it doesn't complain and continues as if everything is OK. Fix sent to the developer. It will be fixed it in a later release. |
+| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | :exclamation: | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. |
+| [Famos](http://aminet.net/biz/dbase/Famos.lha) | :exclamation: | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | :exclamation: | Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is OK. Fix sent to developer. |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | :exclamation: | Broken script. Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | :exclamation: | Broken if statement. |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | :exclamation: | Broken script. Runaway prompt. |
+| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | :exclamation: | Broken if statement. |
+| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | :exclamation: | Broken if statement |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | :exclamation: | Broken script. Uses uncommented naked 'else'. Not a keyword. |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | :exclamation: | Broken script. Embedded infos in dest option. |
+| [aview](http://aminet.net/util/misc/aview.lha) | :exclamation: |  Broken script. Embedded infos in source option. |
+| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | :exclamation: | Broken script. Runaway prompt option. Works after fix. |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | :exclamation: | Broken beyond the scope of this table. |
+| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | :exclamation: | Broken script, malpositioned parenthesis and naked '/'. |
+| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | :exclamation: | Broken script. Unterminated tackon. |
+| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | :exclamation: | Broken script. Unmatched and malplaced parenthesis. |
+| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | :exclamation: | Broken script. Malformed if statement. Malformed procedure call. |
+| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | :exclamation: | Broken script. Source dir is the same as choice file. |
+| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | :exclamation: | Broken script and archive. It doesn't work with the CBM installer either. |
+| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | :exclamation: | Broken script. Unterminated source option. |
+| [Textloader](http://aminet.net/text/edit/Textloader.lha) | :exclamation: | Broken if statement. |
