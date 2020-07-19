@@ -679,7 +679,7 @@
 | [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | :grey_question: | |
 | [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | :grey_question: | |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | :grey_question: | |
-| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | :grey_question: | |
+| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | :heavy_check_mark: | |
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | :grey_question: | |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | :grey_question: | |
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | :grey_question: | |
@@ -795,7 +795,7 @@
 | [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | :grey_question: | |
 | [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | :grey_question: | |
 | [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | :grey_question: | |
-| [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | :grey_question: | |
+| [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | :heavy_check_mark: | |
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | :grey_question: | |
 | [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | :grey_question: | |
 | [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | :grey_question: | |
@@ -838,7 +838,7 @@
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | :grey_question: | |
 | [version](http://aminet.net/util/dopus/version.lha) | :grey_question: | |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | :grey_question: | |
-| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | :grey_question: | |
+| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | :heavy_check_mark: | |
 | [Login](http://aminet.net/comm/irc/Login.lha) | :grey_question: | |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | :grey_question: | |
 | [epic4](http://aminet.net/comm/irc/epic4.lha) | :grey_question: | |
@@ -972,7 +972,7 @@
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | :grey_question: | |
 | [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | :grey_question: | |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | :grey_question: | |
-| [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | :grey_question: | |
+| [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | :heavy_check_mark: | |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | :grey_question: | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | :grey_question: | |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | :grey_question: | |
@@ -1694,7 +1694,7 @@
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | :grey_question: | |
 | [STFax35Upd](http://aminet.net/comm/misc/STFax35Upd.lha) | :grey_question: | |
 | [STFax3035Upd](http://aminet.net/comm/misc/STFax3035Upd.lha) | :grey_question: | |
-| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | :grey_question: | |
+| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | :heavy_check_mark: | |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | :grey_question: | |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | :grey_question: | |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | :grey_question: | |
