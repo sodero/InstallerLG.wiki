@@ -1,10 +1,10 @@
 | Installer | Status           | Comment |
 | :-------  | :--------------- | :------ |
-| [05rw-base](http://aminet.net/mus/midi/05rw-base.lha) | ? | |
-| [1TouchMac25](http://aminet.net/util/boot/1TouchMac25.lha) | ? | |
-| [2b_AddIcon20](http://aminet.net/util/cli/2b_AddIcon20.lha) | ? | |
-| [2b_Haracz](http://aminet.net/comm/misc/2b_Haracz.lha) | ? | |
-| [2b_HfMounterMu](http://aminet.net/disk/misc/2b_HfMounterMu.lha) | ? | |
+| [05rw-base](http://aminet.net/mus/midi/05rw-base.lha) | SUCCESS | |
+| [1TouchMac25](http://aminet.net/util/boot/1TouchMac25.lha) | SUCCESS | |
+| [2b_AddIcon20](http://aminet.net/util/cli/2b_AddIcon20.lha) | SUCCESS | |
+| [2b_Haracz](http://aminet.net/comm/misc/2b_Haracz.lha) | SUCCESS | |
+| [2b_HfMounterMu](http://aminet.net/disk/misc/2b_HfMounterMu.lha) | SUCCESS | |
 | [2b_LibSnooper](http://aminet.net/dev/debug/2b_LibSnooper.lha) | ? | |
 | [2b_Ort](http://aminet.net/text/misc/2b_Ort.lha) | ? | |
 | [2b_PCBDesign](http://aminet.net/misc/sci/2b_PCBDesign.lha) | ? | |
