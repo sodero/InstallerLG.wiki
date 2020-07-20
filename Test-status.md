@@ -1381,8 +1381,8 @@
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | :grey_question: | |
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | :grey_question: | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | :grey_question: | |
-| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | :grey_question: | |
-| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | :grey_question: | |
+| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | :heavy_check_mark: | |
+| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | :heavy_check_mark: | |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | :grey_question: | |
 | [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | :grey_question: | |
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | :grey_question: | |
@@ -1404,7 +1404,7 @@
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | :grey_question: | |
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | :grey_question: | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | :grey_question: | |
-| [volchange](http://aminet.net/util/cdity/volchange.lha) | :grey_question: | |
+| [volchange](http://aminet.net/util/cdity/volchange.lha) | :heavy_check_mark: | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | :grey_question: | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | :grey_question: | |
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | :grey_question: | |
@@ -1443,7 +1443,7 @@
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | :grey_question: | |
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | :grey_question: | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | :grey_question: | |
-| [IconTool](http://aminet.net/util/wb/IconTool.lha) | :grey_question: | |
+| [IconTool](http://aminet.net/util/wb/IconTool.lha) | :heavy_check_mark: | |
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | :grey_question: | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | :grey_question: | |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | :grey_question: | |
@@ -1476,7 +1476,7 @@
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | :grey_question: | |
 | [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | :grey_question: | |
 | [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | :grey_question: | |
-| [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | :grey_question: | |
+| [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | :heavy_check_mark: | |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | :grey_question: | |
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | :grey_question: | |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | :grey_question: | |
