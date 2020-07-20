@@ -726,7 +726,7 @@
 | [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | :grey_question: | |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | :grey_question: | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | :grey_question: | |
-| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | :grey_question: | |
+| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | :heavy_check_mark: | Sound isn't supported. |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | :grey_question: | |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | :grey_question: | |
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | :grey_question: | |
@@ -1337,7 +1337,7 @@
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | :grey_question: | |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | :grey_question: | |
 | [AT](http://aminet.net/util/time/AT.lha) | :grey_question: | |
-| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | :grey_question: | |
+| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | :heavy_check_mark: | Sound isn't supported. |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | :grey_question: | |
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | :grey_question: | |
 | [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | :grey_question: | |
