@@ -1481,7 +1481,7 @@
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | :grey_question: | |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | :grey_question: | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | :grey_question: | |
-| [rdogz](http://aminet.net/game/shoot/rdogz.lha) | :grey_question: | |
+| [rdogz](http://aminet.net/game/shoot/rdogz.lha) | :heavy_check_mark: | |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | :grey_question: | |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | :grey_question: | |
 | [mame060](http://aminet.net/misc/emu/mame060.lha) | :grey_question: | |
@@ -1499,7 +1499,7 @@
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | :grey_question: | |
 | [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | :grey_question: | |
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | :grey_question: | |
-| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | :grey_question: | |
+| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | :heavy_check_mark: | |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | :grey_question: | |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | :grey_question: | |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | :grey_question: | |
@@ -1511,7 +1511,7 @@
 | [GeoWorld-Upd08](http://aminet.net/misc/edu/GeoWorld-Upd08.lha) | :grey_question: | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | :grey_question: | |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | :grey_question: | |
-| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | :grey_question: | |
+| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | :heavy_check_mark: | |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | :grey_question: | |
 | [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | :grey_question: | |
 | [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | :grey_question: | |
@@ -1524,7 +1524,7 @@
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | :grey_question: | |
 | [ARC32](http://aminet.net/util/misc/ARC32.lha) | :grey_question: | |
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | :grey_question: | |
-| [bluepol](http://aminet.net/misc/math/bluepol.lha) | :grey_question: | |
+| [bluepol](http://aminet.net/misc/math/bluepol.lha) | :heavy_check_mark: | |
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | :grey_question: | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | :grey_question: | |
 | [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | :grey_question: | |
@@ -1539,7 +1539,7 @@
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | :grey_question: | |
 | [IconV9](http://aminet.net/dev/lang/IconV9.lha) | :grey_question: | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | :grey_question: | |
-| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | :grey_question: | |
+| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | :heavy_check_mark: | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | :grey_question: | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | :grey_question: | |
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | :grey_question: | |
