@@ -780,7 +780,7 @@
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | :grey_question: | |
 | [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | :grey_question: | |
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | :grey_question: | |
-| [adocart](http://aminet.net/dev/misc/adocart.lha) | :grey_question: | |
+| [adocart](http://aminet.net/dev/misc/adocart.lha) | :heavy_check_mark: | |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | :grey_question: | |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | :grey_question: | |
 | [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | :grey_question: | |
@@ -815,7 +815,7 @@
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | :grey_question: | |
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | :grey_question: | |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | :grey_question: | |
-| [LockEye](http://aminet.net/util/boot/LockEye.lha) | :grey_question: | |
+| [LockEye](http://aminet.net/util/boot/LockEye.lha) | :heavy_check_mark: | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | :grey_question: | |
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | :grey_question: | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | :grey_question: | |
@@ -949,7 +949,7 @@
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | :grey_question: | |
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | :grey_question: | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | :grey_question: | |
-| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | :grey_question: | |
+| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | :heavy_check_mark: | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | :grey_question: | |
 | [T-Net](http://aminet.net/comm/misc/T-Net.lha) | :grey_question: | |
 | [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | :grey_question: | |
@@ -966,7 +966,7 @@
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | :grey_question: | |
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | :grey_question: | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | :grey_question: | |
-| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | :grey_question: | |
+| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | :heavy_check_mark: | |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | :grey_question: | |
 | [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | :grey_question: | |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | :grey_question: | |
@@ -985,13 +985,13 @@
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | :grey_question: | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | :grey_question: | |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | :grey_question: | |
-| [KC](http://aminet.net/game/role/KC.lha) | :grey_question: | |
+| [KC](http://aminet.net/game/role/KC.lha) | :heavy_check_mark: | |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | :grey_question: | |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | :grey_question: | |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | :grey_question: | |
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | :grey_question: | |
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | :grey_question: | |
-| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | :grey_question: | |
+| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | :heavy_exclamation_mark: | Broken if statement. |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | :grey_question: | |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | :grey_question: | |
 | [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | :grey_question: | |
@@ -3327,7 +3327,7 @@
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | :grey_question: | |
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | :grey_question: | |
 | [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | :grey_question: | |
-| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | :grey_question: | |
+| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | :heavy_check_mark: | |
 | [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | :grey_question: | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | :grey_question: | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | :grey_question: | |
@@ -3392,12 +3392,11 @@
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | :grey_question: | |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | :grey_question: | |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | :grey_question: | |
-| [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | :grey_question: | |
+| [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | :heavy_check_mark: | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | :grey_question: | |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | :grey_question: | |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | :grey_question: | |
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | :grey_question: | |
-| [Lyapunovia15](http://aminet.net/gfx/misc/Lyapunovia15.lha) | :grey_question: | |
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | :grey_question: | |
 | [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | :grey_question: | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | :grey_question: | |
