@@ -1,3433 +1,3433 @@
 | Installer | Status           | Comment |
 | :-------  | :--------------- | :------ |
-| [05rw-base](http://aminet.net/mus/midi/05rw-base.lha) | Not tested | |
-| [1TouchMac25](http://aminet.net/util/boot/1TouchMac25.lha) | Not tested | |
-| [2b_AddIcon20](http://aminet.net/util/cli/2b_AddIcon20.lha) | Not tested | |
-| [2b_Haracz](http://aminet.net/comm/misc/2b_Haracz.lha) | Not tested | |
-| [2b_HfMounterMu](http://aminet.net/disk/misc/2b_HfMounterMu.lha) | Not tested | |
-| [2b_LibSnooper](http://aminet.net/dev/debug/2b_LibSnooper.lha) | Not tested | |
-| [2b_Ort](http://aminet.net/text/misc/2b_Ort.lha) | Not tested | |
-| [2b_PCBDesign](http://aminet.net/misc/sci/2b_PCBDesign.lha) | Not tested | |
-| [2b_WFormat](http://aminet.net/disk/misc/2b_WFormat.lha) | Not tested | |
-| [2b_mv_french](http://aminet.net/util/sys/2b_mv_french.lha) | Not tested | |
-| [2b_mv_os2](http://aminet.net/util/sys/2b_mv_os2.lha) | Not tested | |
-| [2b_mv_os2_loca](http://aminet.net/util/sys/2b_mv_os2_loca.lha) | Not tested | |
-| [3.2_ImageFX_Pa](http://aminet.net/gfx/ifx/3.2_ImageFX_Pa.lha) | Not tested | |
-| [303emuV2.2](http://aminet.net/misc/emu/303emuV2.2.lha) | Not tested | |
-| [3D_Stars](http://aminet.net/misc/sci/3D_Stars.lha) | Working | |
-| [4Dv292s](http://aminet.net/comm/bbs/4Dv292s.lha) | Not tested | |
-| [586dx20](http://aminet.net/misc/emu/586dx20.lha) | Not tested | |
-| [68060systemdisk](http://aminet.net/driver/other/68060systemdisk.lha) | Not tested | |
-| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | Not tested | |
-| [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | Working | |
-| [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | Not tested | |
-| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | Not tested | |
-| [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | Not tested | |
-| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | Working | |
-| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | Working | |
-| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | Not tested | |
-| [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | Working | |
-| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | Not tested | |
-| [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | Not tested | |
-| [ACal12](http://aminet.net/util/time/ACal12.lha) | Not tested | |
-| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | Not tested | |
-| [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | Not tested | |
-| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | Working | |
-| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | Not tested | |
-| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | Not tested | |
-| [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | Not tested | |
-| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | Not tested | |
-| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | Not tested | |
-| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | Not tested | |
-| [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | Not tested | |
-| [AEPD11](http://aminet.net/dev/e/AEPD11.lha) | Not tested | |
-| [AEPD20](http://aminet.net/dev/e/AEPD20.lha) | Not tested | |
-| [AEPD22](http://aminet.net/dev/e/AEPD22.lha) | Not tested | |
-| [AEPD44](http://aminet.net/dev/e/AEPD44.lha) | Not tested | |
-| [AEPD45](http://aminet.net/dev/e/AEPD45.lha) | Not tested | |
-| [AEP](http://aminet.net/dev/basic/AEP.lha) | Not tested | |
-| [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | Working | |
-| [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | Not tested | |
-| [AFM3](http://aminet.net/comm/mail/AFM3.lha) | Not tested | |
-| [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | Working | |
-| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | Not tested | |
-| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | Not tested | |
-| [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | Not tested | |
-| [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | Not tested | |
-| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | Not tested | |
-| [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | Not tested | |
-| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | Not tested | |
-| [AGLaunch-07c](http://aminet.net/game/misc/AGLaunch-07c.lha) | Not tested | |
-| [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | Not tested | |
-| [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | Not tested | |
-| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | Not tested | |
-| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | Not tested | |
-| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | Not tested | |
-| [AKCC](http://aminet.net/util/cli/AKCC.lha) | Not tested | |
-| [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | Not tested | |
-| [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | Not tested | |
-| [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | Not tested | |
-| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | Not tested | |
-| [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | Not tested | |
-| [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | Not tested | |
-| [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | Not tested | |
-| [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | Not tested | |
-| [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | Not tested | |
-| [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | Not tested | |
-| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | Not tested | |
-| [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | Not tested | |
-| [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | Not tested | |
-| [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | Not tested | |
-| [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | Not tested | |
-| [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | Not tested | |
-| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | Not tested | |
-| [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | Not tested | |
-| [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | Not tested | |
-| [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | Not tested | |
-| [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | Not tested | |
-| [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | Not tested | |
-| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | Not tested | |
-| [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | Not tested | |
-| [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | Not tested | |
-| [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | Not tested | |
-| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | Not tested | |
-| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | Not tested | |
-| [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | Not tested | |
-| [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | Not tested | |
-| [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | Not tested | |
-| [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | Not tested | |
-| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | Not tested | |
-| [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | Working | |
-| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | Working | |
-| [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | Not tested | |
-| [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | Working | |
-| [ARC32](http://aminet.net/util/misc/ARC32.lha) | Not tested | |
-| [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | Not tested | |
-| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | Working | |
-| [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | Not tested | |
-| [ARead](http://aminet.net/text/show/ARead.lha) | Not tested | |
-| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | Working | |
-| [AS3Images](http://aminet.net/game/data/AS3Images.lha) | Not tested | |
-| [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | Not tested | |
-| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | Not tested | |
-| [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | Not tested | |
-| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | Not tested | |
-| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | Not tested | |
-| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | Not tested | |
-| [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | Not tested | |
-| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | Not tested | |
-| [ASpell](http://aminet.net/text/misc/ASpell.lha) | Not tested | |
-| [AStart41](http://aminet.net/util/boot/AStart41.lha) | Not tested | |
-| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | Not tested | |
-| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | Not tested | |
-| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | Not tested | |
-| [AT](http://aminet.net/util/time/AT.lha) | Not tested | |
-| [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | Not tested | |
-| [AVL](http://aminet.net/misc/sci/AVL.lha) | Not tested | |
-| [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | Not tested | |
-| [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | Not tested | |
-| [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | Not tested | |
-| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | Not tested | |
-| [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | Not tested | |
-| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | Not tested | |
-| [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | Not tested | |
-| [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | Not tested | |
-| [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | Working | |
-| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | Not tested | |
-| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | Not tested | |
-| [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | Not tested | |
-| [AWeb](http://aminet.net/comm/www/AWeb.lha) | Not tested | |
-| [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | Not tested | |
-| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | Not tested | |
-| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | Not tested | |
-| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | Not tested | |
-| [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | Not tested | |
-| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | Not tested | |
-| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | Not tested | |
-| [Action](http://aminet.net/util/misc/Action.lha) | Not tested | |
-| [Activity](http://aminet.net/util/cdity/Activity.lha) | Not tested | |
-| [Acuario](http://aminet.net/util/blank/Acuario.lha) | Not tested | |
-| [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | Not tested | |
-| [Address](http://aminet.net/biz/dbase/Address.lha) | Working | |
-| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | Not tested | |
-| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | Not tested | |
-| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | Not tested | |
-| [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | Not tested | |
-| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | Working | |
-| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | Not tested | |
-| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | Not tested | |
-| [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | Not tested | |
-| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | Not tested | |
-| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | Not tested | |
-| [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | Not tested | |
-| [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | Not tested | |
-| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | Working | |
-| [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | Not tested | |
-| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | Not tested | |
-| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | Not tested | |
-| [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | Not tested | |
-| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | Not tested | |
-| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | Not tested | |
-| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | Not tested | |
-| [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | Not tested | |
-| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | Not tested | |
-| [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | Not tested | |
-| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | Working | |
-| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | Not working | Broken script. Unmatched and malplaced parenthesis. |
-| [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | Not tested | |
-| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | Not tested | |
-| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | Not tested | |
-| [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | Not tested | |
-| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | Not working | Broken script. Source dir is the same as choice file. |
-| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | Not tested | |
-| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | Working | |
-| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | Not tested | |
-| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | Not tested | |
-| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | Not tested | |
-| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | Working | |
-| [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | Not tested | |
-| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | Not tested | |
-| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | Working | |
-| [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | Working | |
-| [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | Working | |
-| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | Not tested | |
-| [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | Not tested | |
-| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | Not tested | |
-| [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | Not tested | |
-| [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | Not tested | |
-| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | Not tested | |
-| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | Not tested | |
-| [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | Working | |
-| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | Not tested | |
-| [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | Not tested | |
-| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | Not tested | |
-| [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | Not tested | |
-| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | Not tested | |
-| [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | Not tested | |
-| [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | Working | |
-| [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | Not tested | |
-| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | Not tested | |
-| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | Not tested | |
-| [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | Not tested | |
-| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | Not tested | |
-| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | Not tested | |
-| [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | Not tested | |
-| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | Not tested | |
-| [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | Not tested | |
-| [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | Not tested | |
-| [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | Working | |
-| [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | Working | |
-| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | Not tested | |
-| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | Not tested | |
-| [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | Not tested | |
-| [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | Not tested | |
-| [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | Not tested | |
-| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | Working | |
-| [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | Not tested | |
-| [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | Not tested | |
-| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | Not tested | |
-| [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | Not tested | |
-| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | Working | |
-| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | Not tested | |
-| [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | Not tested | |
-| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | Not tested | |
-| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | Not tested | |
-| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | Not tested | |
-| [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | Not tested | |
-| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | Not tested | |
-| [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | Not tested | |
-| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | Not tested | |
-| [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | Not tested | |
-| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | Not tested | |
-| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | Not tested | |
-| [AmisED](http://aminet.net/text/edit/AmisED.lha) | Not tested | |
-| [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | Not tested | |
-| [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | Not tested | |
-| [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | Not tested | |
-| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | Not tested | |
-| [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | Not tested | |
-| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | Not tested | |
-| [Amster](http://aminet.net/comm/tcp/Amster.lha) | Not tested | |
-| [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | Not tested | |
-| [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | Not tested | |
-| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | Not tested | |
-| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | Not tested | |
-| [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | Not tested | |
-| [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | Not tested | |
-| [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | Not tested | |
-| [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | Not tested | |
-| [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | Working | |
-| [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | Not tested | |
-| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | Not tested | |
-| [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | Not tested | |
-| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | Not tested | |
-| [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | Not tested | |
-| [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | Working | |
-| [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | Not tested | |
-| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | Not tested | |
-| [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | Not tested | |
-| [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | Not tested | |
-| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | Not tested | |
-| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | Not tested | |
-| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | Not tested | |
-| [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | Not tested | |
-| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | Not tested | |
-| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | Not tested | |
-| [Arena](http://aminet.net/game/2play/Arena.lha) | Not tested | |
-| [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | Not tested | |
-| [Argue](http://aminet.net/util/sys/Argue.lha) | Not tested | |
-| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | Not tested | |
-| [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | Not tested | |
-| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | Not tested | |
-| [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | Not tested | |
-| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | Not tested | |
-| [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | Not tested | |
-| [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | Not tested | |
-| [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | Not tested | |
-| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | Not tested | |
-| [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | Not tested | |
-| [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | Not tested | |
-| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | Not tested | |
-| [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | Not tested | |
-| [Assampler](http://aminet.net/mus/edit/Assampler.lha) | Not tested | |
-| [AssignList](http://aminet.net/util/wb/AssignList.lha) | Not tested | |
-| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | Not tested | |
-| [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | Working | |
-| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | Not tested | |
-| [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | Not tested | |
-| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | Not tested | |
-| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | Not tested | |
-| [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | Not tested | |
-| [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | Not tested | |
-| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | Not tested | |
-| [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | Not tested | |
-| [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | Not tested | |
-| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | Not tested | |
-| [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | Not tested | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | Not tested | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | Working | |
-| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | Not tested | |
-| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | Not tested | |
-| [Ax](http://aminet.net/biz/dbase/Ax.lha) | Working | |
-| [BAH](http://aminet.net/text/edit/BAH.lha) | Not tested | |
-| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | Not tested | |
-| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | Not tested | |
-| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | Not tested | |
-| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | Not tested | |
-| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | Not tested | |
-| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | Not tested | |
-| [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | Not tested | |
-| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | Not tested | |
-| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | Not tested | |
-| [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | Not tested | |
-| [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | Working | |
-| [BOGL](http://aminet.net/util/blank/BOGL.lha) | Not tested | |
-| [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | Not tested | |
-| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | Not tested | |
-| [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | Not tested | |
-| [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | Not tested | |
-| [BWap](http://aminet.net/comm/net/BWap.lha) | Not tested | |
-| [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | Not tested | |
-| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | Working | |
-| [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | Not tested | |
-| [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | Not tested | |
-| [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | Not tested | |
-| [Background](http://aminet.net/util/wb/Background.lha) | Not tested | |
-| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | Not tested | |
-| [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | Not tested | |
-| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | Not tested | |
-| [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | Not tested | |
-| [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | Not tested | |
-| [BarNone](http://aminet.net/util/wb/BarNone.lha) | Not tested | |
-| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | Not tested | |
-| [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | Not tested | |
-| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | Not tested | |
-| [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | Not tested | |
-| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | Not tested | |
-| [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | Not tested | |
-| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | Not tested | |
-| [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | Not tested | |
-| [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | Working | |
-| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | Not tested | |
-| [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | Not tested | |
-| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | Not tested | |
-| [BibVision](http://aminet.net/text/show/BibVision.lha) | Working | |
-| [BigTime](http://aminet.net/util/time/BigTime.lha) | Not tested | |
-| [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | Not tested | |
-| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | Working | |
-| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | Not tested | |
-| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | Not tested | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | Not tested | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | Working | |
-| [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | Not tested | |
-| [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | Not tested | |
-| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | Not tested | |
-| [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | Not tested | |
-| [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | Working | |
-| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | Not tested | |
-| [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | Not tested | |
-| [BookCon](http://aminet.net/comm/www/BookCon.lha) | Not tested | |
-| [BootController](http://aminet.net/util/boot/BootController.lha) | Not tested | |
-| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | Not tested | |
-| [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | Not tested | |
-| [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | Not tested | |
-| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | Not tested | |
-| [BootManager](http://aminet.net/util/boot/BootManager.lha) | Not tested | |
-| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | Not tested | |
-| [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | Not tested | |
-| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | Not tested | |
-| [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | Not tested | |
-| [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | Not tested | |
-| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | Not tested | |
-| [Bump](http://aminet.net/dev/misc/Bump.lha) | Not tested | |
-| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | Not tested | |
-| [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | Working | |
-| [Bush](http://aminet.net/util/cli/Bush.lha) | Not tested | |
-| [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | Not tested | |
-| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | Not tested | |
-| [CA36](http://aminet.net/util/wb/CA36.lha) | Not tested | |
-| [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | Not tested | |
-| [CASrc](http://aminet.net/util/wb/CASrc.lha) | Not tested | |
-| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | Not tested | |
-| [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | Not tested | |
-| [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | Not tested | |
-| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | Working | |
-| [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | Working | |
-| [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | Working | |
-| [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | Not tested | |
-| [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | Not tested | |
-| [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | Not tested | |
-| [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | Not tested | |
-| [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | Not tested | |
-| [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | Not tested | |
-| [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | Working | |
-| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | Not tested | |
-| [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | Not tested | |
-| [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | Not tested | |
-| [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | Not tested | |
-| [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | Working | |
-| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | Not tested | |
-| [CFME](http://aminet.net/game/edit/CFME.lha) | Not tested | |
-| [CFNC](http://aminet.net/game/data/CFNC.lha) | Not tested | |
-| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | Not tested | |
-| [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | Not tested | |
-| [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | Not tested | |
-| [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | Not tested | |
-| [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | Not tested | |
-| [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | Not tested | |
-| [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | Working | |
-| [CManager](http://aminet.net/comm/misc/CManager.lha) | Not tested | |
-| [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | Not tested | |
-| [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | Not tested | |
-| [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | Not tested | |
-| [CP](http://aminet.net/misc/kids/CP.lha) | Not tested | |
-| [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | Working | |
-| [CV101](http://aminet.net/util/boot/CV101.lha) | Not tested | |
-| [CVert](http://aminet.net/comm/irc/CVert.lha) | Not tested | |
-| [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | Working | |
-| [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | Not tested | |
-| [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | Not tested | |
-| [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | Not tested | |
-| [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | Not tested | |
-| [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | Not tested | |
-| [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | Not tested | |
-| [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | Not tested | |
-| [Canon31](http://aminet.net/driver/print/Canon31.lha) | Not tested | |
-| [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | Not tested | |
-| [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | Not tested | |
-| [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | Not tested | |
-| [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | Not tested | |
-| [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | Working | |
-| [Catapults](http://aminet.net/game/2play/Catapults.lha) | Not tested | |
-| [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | Not tested | |
-| [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | Not tested | |
-| [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | Not tested | |
-| [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | Not tested | |
-| [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | Not tested | |
-| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | Not tested | |
-| [CharMap](http://aminet.net/text/font/CharMap.lha) | Working | |
-| [Charon](http://aminet.net/comm/net/Charon.lha) | Working | |
-| [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | Not tested | |
-| [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | Not tested | |
-| [Cheat](http://aminet.net/game/hint/Cheat.lha) | Not tested | |
-| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | Not tested | |
-| [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | Not tested | |
-| [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | Not tested | |
-| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | Not tested | |
-| [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | Not tested | |
-| [Chooser](http://aminet.net/util/misc/Chooser.lha) | Not tested | |
-| [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | Not tested | |
-| [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | Not tested | |
-| [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | Not tested | |
-| [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | Not tested | |
-| [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | Not tested | |
-| [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | Not tested | |
-| [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | Not tested | |
-| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | Not tested | |
-| [Clipper](http://aminet.net/util/cdity/Clipper.lha) | Not tested | |
-| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | Not tested | |
-| [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | Not tested | |
-| [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | Not tested | |
-| [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | Not tested | |
-| [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | Not tested | |
-| [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | Not tested | |
-| [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | Not tested | |
-| [Collector](http://aminet.net/gfx/misc/Collector.lha) | Not tested | |
-| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | Not tested | |
-| [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | Not tested | |
-| [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | Not tested | |
-| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | Not tested | |
-| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | Not tested | |
-| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | Not tested | |
-| [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | Working | |
-| [Compact](http://aminet.net/disk/cdrom/Compact.lha) | Not tested | |
-| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | Not tested | |
-| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | Not tested | |
-| [Connect](http://aminet.net/comm/misc/Connect.lha) | Not tested | |
-| [Connexion](http://aminet.net/game/think/Connexion.lha) | Not tested | |
-| [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | Not tested | |
-| [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | Not tested | |
-| [Convert](http://aminet.net/util/app/Convert.lha) | Not tested | |
-| [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | Not tested | |
-| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | Not tested | |
-| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | Working | |
-| [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | Working | |
-| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | Not tested | |
-| [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | Not tested | |
-| [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | Not tested | |
-| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | Not tested | |
-| [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | Not tested | |
-| [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | Not tested | |
-| [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | Not tested | |
-| [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | Not tested | |
-| [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | Not tested | |
-| [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | Not tested | |
-| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | Not tested | |
-| [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | Not tested | |
-| [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | Not tested | |
-| [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | Not tested | |
-| [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | Working | |
-| [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | Not tested | |
-| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | Not tested | |
-| [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | Not tested | |
-| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | Not tested | |
-| [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | Not tested | |
-| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | Not tested | |
-| [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | Not tested | |
-| [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | Not tested | |
-| [CyberClock_deu](http://aminet.net/util/time/CyberClock_deu.lha) | Not tested | |
-| [CyberClock_fra](http://aminet.net/util/time/CyberClock_fra.lha) | Not tested | |
-| [CyberClock_ita](http://aminet.net/util/time/CyberClock_ita.lha) | Not tested | |
-| [CyberClock_mag](http://aminet.net/util/time/CyberClock_mag.lha) | Not tested | |
-| [CyberClock_pol](http://aminet.net/util/time/CyberClock_pol.lha) | Not tested | |
-| [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | Not tested | |
-| [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | Not tested | |
-| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | Not tested | |
-| [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | Not tested | |
-| [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | Not tested | |
-| [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | Not tested | |
-| [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | Not tested | |
-| [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | Not tested | |
-| [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | Not tested | |
-| [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | Not tested | |
-| [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | Not tested | |
-| [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | Not tested | |
-| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | Not tested | |
-| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | Not tested | |
-| [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | Not tested | |
-| [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | Not tested | |
-| [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | Not tested | |
-| [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | Not tested | |
-| [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | Not tested | |
-| [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | Not tested | |
-| [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | Not tested | |
-| [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | Not tested | |
-| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | Not tested | |
-| [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | Not tested | |
-| [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | Not tested | |
-| [Czech](http://aminet.net/text/misc/Czech.lha) | Not tested | |
-| [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | Not tested | |
-| [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | Not tested | |
-| [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | Working | |
-| [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | Not tested | |
-| [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | Not tested | |
-| [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | Not tested | |
+| [05rw-base](http://aminet.net/mus/midi/05rw-base.lha) | UNKNOWN | |
+| [1TouchMac25](http://aminet.net/util/boot/1TouchMac25.lha) | UNKNOWN | |
+| [2b_AddIcon20](http://aminet.net/util/cli/2b_AddIcon20.lha) | UNKNOWN | |
+| [2b_Haracz](http://aminet.net/comm/misc/2b_Haracz.lha) | UNKNOWN | |
+| [2b_HfMounterMu](http://aminet.net/disk/misc/2b_HfMounterMu.lha) | UNKNOWN | |
+| [2b_LibSnooper](http://aminet.net/dev/debug/2b_LibSnooper.lha) | UNKNOWN | |
+| [2b_Ort](http://aminet.net/text/misc/2b_Ort.lha) | UNKNOWN | |
+| [2b_PCBDesign](http://aminet.net/misc/sci/2b_PCBDesign.lha) | UNKNOWN | |
+| [2b_WFormat](http://aminet.net/disk/misc/2b_WFormat.lha) | UNKNOWN | |
+| [2b_mv_french](http://aminet.net/util/sys/2b_mv_french.lha) | UNKNOWN | |
+| [2b_mv_os2](http://aminet.net/util/sys/2b_mv_os2.lha) | UNKNOWN | |
+| [2b_mv_os2_loca](http://aminet.net/util/sys/2b_mv_os2_loca.lha) | UNKNOWN | |
+| [3.2_ImageFX_Pa](http://aminet.net/gfx/ifx/3.2_ImageFX_Pa.lha) | UNKNOWN | |
+| [303emuV2.2](http://aminet.net/misc/emu/303emuV2.2.lha) | UNKNOWN | |
+| [3D_Stars](http://aminet.net/misc/sci/3D_Stars.lha) | SUCCESS | |
+| [4Dv292s](http://aminet.net/comm/bbs/4Dv292s.lha) | UNKNOWN | |
+| [586dx20](http://aminet.net/misc/emu/586dx20.lha) | UNKNOWN | |
+| [68060systemdisk](http://aminet.net/driver/other/68060systemdisk.lha) | UNKNOWN | |
+| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | UNKNOWN | |
+| [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | |
+| [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | UNKNOWN | |
+| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | UNKNOWN | |
+| [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | UNKNOWN | |
+| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | |
+| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | |
+| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | UNKNOWN | |
+| [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | |
+| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | UNKNOWN | |
+| [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | UNKNOWN | |
+| [ACal12](http://aminet.net/util/time/ACal12.lha) | UNKNOWN | |
+| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | UNKNOWN | |
+| [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | UNKNOWN | |
+| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | |
+| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | UNKNOWN | |
+| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | UNKNOWN | |
+| [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | UNKNOWN | |
+| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | UNKNOWN | |
+| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | UNKNOWN | |
+| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | UNKNOWN | |
+| [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | UNKNOWN | |
+| [AEPD11](http://aminet.net/dev/e/AEPD11.lha) | UNKNOWN | |
+| [AEPD20](http://aminet.net/dev/e/AEPD20.lha) | UNKNOWN | |
+| [AEPD22](http://aminet.net/dev/e/AEPD22.lha) | UNKNOWN | |
+| [AEPD44](http://aminet.net/dev/e/AEPD44.lha) | UNKNOWN | |
+| [AEPD45](http://aminet.net/dev/e/AEPD45.lha) | UNKNOWN | |
+| [AEP](http://aminet.net/dev/basic/AEP.lha) | UNKNOWN | |
+| [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | |
+| [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | UNKNOWN | |
+| [AFM3](http://aminet.net/comm/mail/AFM3.lha) | UNKNOWN | |
+| [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | |
+| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | UNKNOWN | |
+| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | UNKNOWN | |
+| [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | UNKNOWN | |
+| [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | UNKNOWN | |
+| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | UNKNOWN | |
+| [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | UNKNOWN | |
+| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | UNKNOWN | |
+| [AGLaunch-07c](http://aminet.net/game/misc/AGLaunch-07c.lha) | UNKNOWN | |
+| [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | UNKNOWN | |
+| [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | UNKNOWN | |
+| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | UNKNOWN | |
+| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | UNKNOWN | |
+| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | UNKNOWN | |
+| [AKCC](http://aminet.net/util/cli/AKCC.lha) | UNKNOWN | |
+| [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | UNKNOWN | |
+| [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | UNKNOWN | |
+| [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | UNKNOWN | |
+| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | UNKNOWN | |
+| [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | UNKNOWN | |
+| [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | UNKNOWN | |
+| [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | UNKNOWN | |
+| [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | UNKNOWN | |
+| [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | UNKNOWN | |
+| [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | UNKNOWN | |
+| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | UNKNOWN | |
+| [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | UNKNOWN | |
+| [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | UNKNOWN | |
+| [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | UNKNOWN | |
+| [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | UNKNOWN | |
+| [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | UNKNOWN | |
+| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | UNKNOWN | |
+| [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | UNKNOWN | |
+| [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | UNKNOWN | |
+| [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | UNKNOWN | |
+| [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | UNKNOWN | |
+| [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | UNKNOWN | |
+| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | UNKNOWN | |
+| [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | UNKNOWN | |
+| [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | UNKNOWN | |
+| [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | UNKNOWN | |
+| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | UNKNOWN | |
+| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | UNKNOWN | |
+| [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | UNKNOWN | |
+| [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | UNKNOWN | |
+| [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | UNKNOWN | |
+| [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | UNKNOWN | |
+| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | UNKNOWN | |
+| [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | |
+| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | |
+| [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | UNKNOWN | |
+| [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | |
+| [ARC32](http://aminet.net/util/misc/ARC32.lha) | UNKNOWN | |
+| [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | UNKNOWN | |
+| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | |
+| [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | UNKNOWN | |
+| [ARead](http://aminet.net/text/show/ARead.lha) | UNKNOWN | |
+| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | |
+| [AS3Images](http://aminet.net/game/data/AS3Images.lha) | UNKNOWN | |
+| [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | UNKNOWN | |
+| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | UNKNOWN | |
+| [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | UNKNOWN | |
+| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | UNKNOWN | |
+| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | UNKNOWN | |
+| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | UNKNOWN | |
+| [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | UNKNOWN | |
+| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | UNKNOWN | |
+| [ASpell](http://aminet.net/text/misc/ASpell.lha) | UNKNOWN | |
+| [AStart41](http://aminet.net/util/boot/AStart41.lha) | UNKNOWN | |
+| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | UNKNOWN | |
+| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | UNKNOWN | |
+| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | UNKNOWN | |
+| [AT](http://aminet.net/util/time/AT.lha) | UNKNOWN | |
+| [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | UNKNOWN | |
+| [AVL](http://aminet.net/misc/sci/AVL.lha) | UNKNOWN | |
+| [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | UNKNOWN | |
+| [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | UNKNOWN | |
+| [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | UNKNOWN | |
+| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | UNKNOWN | |
+| [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | UNKNOWN | |
+| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | UNKNOWN | |
+| [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | UNKNOWN | |
+| [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | UNKNOWN | |
+| [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | |
+| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | UNKNOWN | |
+| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | UNKNOWN | |
+| [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | UNKNOWN | |
+| [AWeb](http://aminet.net/comm/www/AWeb.lha) | UNKNOWN | |
+| [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | UNKNOWN | |
+| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | UNKNOWN | |
+| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | UNKNOWN | |
+| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | UNKNOWN | |
+| [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | UNKNOWN | |
+| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | UNKNOWN | |
+| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | UNKNOWN | |
+| [Action](http://aminet.net/util/misc/Action.lha) | UNKNOWN | |
+| [Activity](http://aminet.net/util/cdity/Activity.lha) | UNKNOWN | |
+| [Acuario](http://aminet.net/util/blank/Acuario.lha) | UNKNOWN | |
+| [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | UNKNOWN | |
+| [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | |
+| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | UNKNOWN | |
+| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | UNKNOWN | |
+| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | UNKNOWN | |
+| [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | UNKNOWN | |
+| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | |
+| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | UNKNOWN | |
+| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | UNKNOWN | |
+| [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | UNKNOWN | |
+| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | UNKNOWN | |
+| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | UNKNOWN | |
+| [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | UNKNOWN | |
+| [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | UNKNOWN | |
+| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | |
+| [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | UNKNOWN | |
+| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | UNKNOWN | |
+| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | UNKNOWN | |
+| [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | UNKNOWN | |
+| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | UNKNOWN | |
+| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | UNKNOWN | |
+| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | UNKNOWN | |
+| [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | UNKNOWN | |
+| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | UNKNOWN | |
+| [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | UNKNOWN | |
+| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | |
+| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | Broken script. Unmatched and malplaced parenthesis. |
+| [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | UNKNOWN | |
+| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | UNKNOWN | |
+| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | UNKNOWN | |
+| [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | UNKNOWN | |
+| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | Broken script. Source dir is the same as choice file. |
+| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | UNKNOWN | |
+| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | |
+| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | UNKNOWN | |
+| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | UNKNOWN | |
+| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | UNKNOWN | |
+| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | |
+| [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | UNKNOWN | |
+| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | UNKNOWN | |
+| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | |
+| [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | |
+| [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | |
+| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | UNKNOWN | |
+| [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | UNKNOWN | |
+| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | UNKNOWN | |
+| [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | UNKNOWN | |
+| [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | UNKNOWN | |
+| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | UNKNOWN | |
+| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | UNKNOWN | |
+| [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | |
+| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | UNKNOWN | |
+| [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | UNKNOWN | |
+| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | UNKNOWN | |
+| [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | UNKNOWN | |
+| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | UNKNOWN | |
+| [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | UNKNOWN | |
+| [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | |
+| [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | UNKNOWN | |
+| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | UNKNOWN | |
+| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | UNKNOWN | |
+| [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | UNKNOWN | |
+| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | UNKNOWN | |
+| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | UNKNOWN | |
+| [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | UNKNOWN | |
+| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | UNKNOWN | |
+| [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | UNKNOWN | |
+| [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | UNKNOWN | |
+| [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | |
+| [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | |
+| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | UNKNOWN | |
+| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | UNKNOWN | |
+| [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | UNKNOWN | |
+| [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | UNKNOWN | |
+| [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | UNKNOWN | |
+| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | |
+| [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | UNKNOWN | |
+| [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | UNKNOWN | |
+| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | UNKNOWN | |
+| [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | UNKNOWN | |
+| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | |
+| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | UNKNOWN | |
+| [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | UNKNOWN | |
+| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | UNKNOWN | |
+| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | UNKNOWN | |
+| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | UNKNOWN | |
+| [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | UNKNOWN | |
+| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | UNKNOWN | |
+| [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | UNKNOWN | |
+| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | UNKNOWN | |
+| [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | UNKNOWN | |
+| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | UNKNOWN | |
+| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | UNKNOWN | |
+| [AmisED](http://aminet.net/text/edit/AmisED.lha) | UNKNOWN | |
+| [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | UNKNOWN | |
+| [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | UNKNOWN | |
+| [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | UNKNOWN | |
+| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | UNKNOWN | |
+| [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | UNKNOWN | |
+| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | UNKNOWN | |
+| [Amster](http://aminet.net/comm/tcp/Amster.lha) | UNKNOWN | |
+| [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | UNKNOWN | |
+| [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | UNKNOWN | |
+| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | UNKNOWN | |
+| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | UNKNOWN | |
+| [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | UNKNOWN | |
+| [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | UNKNOWN | |
+| [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | UNKNOWN | |
+| [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | UNKNOWN | |
+| [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS | |
+| [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | UNKNOWN | |
+| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | UNKNOWN | |
+| [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | UNKNOWN | |
+| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | UNKNOWN | |
+| [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | UNKNOWN | |
+| [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS | |
+| [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | UNKNOWN | |
+| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | UNKNOWN | |
+| [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | UNKNOWN | |
+| [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | UNKNOWN | |
+| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | UNKNOWN | |
+| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | UNKNOWN | |
+| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | UNKNOWN | |
+| [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | UNKNOWN | |
+| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | UNKNOWN | |
+| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | UNKNOWN | |
+| [Arena](http://aminet.net/game/2play/Arena.lha) | UNKNOWN | |
+| [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | UNKNOWN | |
+| [Argue](http://aminet.net/util/sys/Argue.lha) | UNKNOWN | |
+| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | UNKNOWN | |
+| [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | UNKNOWN | |
+| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | UNKNOWN | |
+| [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | UNKNOWN | |
+| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | UNKNOWN | |
+| [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | UNKNOWN | |
+| [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | UNKNOWN | |
+| [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | UNKNOWN | |
+| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | UNKNOWN | |
+| [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | UNKNOWN | |
+| [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | UNKNOWN | |
+| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | UNKNOWN | |
+| [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | UNKNOWN | |
+| [Assampler](http://aminet.net/mus/edit/Assampler.lha) | UNKNOWN | |
+| [AssignList](http://aminet.net/util/wb/AssignList.lha) | UNKNOWN | |
+| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | UNKNOWN | |
+| [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | |
+| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | UNKNOWN | |
+| [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | UNKNOWN | |
+| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | UNKNOWN | |
+| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | UNKNOWN | |
+| [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | UNKNOWN | |
+| [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | UNKNOWN | |
+| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | UNKNOWN | |
+| [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | UNKNOWN | |
+| [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | UNKNOWN | |
+| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | UNKNOWN | |
+| [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | UNKNOWN | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | UNKNOWN | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | |
+| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | UNKNOWN | |
+| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | UNKNOWN | |
+| [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | |
+| [BAH](http://aminet.net/text/edit/BAH.lha) | UNKNOWN | |
+| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | UNKNOWN | |
+| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | UNKNOWN | |
+| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | UNKNOWN | |
+| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | UNKNOWN | |
+| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | UNKNOWN | |
+| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | UNKNOWN | |
+| [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | UNKNOWN | |
+| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | UNKNOWN | |
+| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | UNKNOWN | |
+| [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | UNKNOWN | |
+| [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | |
+| [BOGL](http://aminet.net/util/blank/BOGL.lha) | UNKNOWN | |
+| [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | UNKNOWN | |
+| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | UNKNOWN | |
+| [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | UNKNOWN | |
+| [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | UNKNOWN | |
+| [BWap](http://aminet.net/comm/net/BWap.lha) | UNKNOWN | |
+| [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | UNKNOWN | |
+| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | |
+| [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | UNKNOWN | |
+| [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | UNKNOWN | |
+| [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | UNKNOWN | |
+| [Background](http://aminet.net/util/wb/Background.lha) | UNKNOWN | |
+| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | UNKNOWN | |
+| [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | UNKNOWN | |
+| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | UNKNOWN | |
+| [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | UNKNOWN | |
+| [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | UNKNOWN | |
+| [BarNone](http://aminet.net/util/wb/BarNone.lha) | UNKNOWN | |
+| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | UNKNOWN | |
+| [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | UNKNOWN | |
+| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | UNKNOWN | |
+| [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | UNKNOWN | |
+| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | UNKNOWN | |
+| [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | UNKNOWN | |
+| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | UNKNOWN | |
+| [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | UNKNOWN | |
+| [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | |
+| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | UNKNOWN | |
+| [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | UNKNOWN | |
+| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | UNKNOWN | |
+| [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | |
+| [BigTime](http://aminet.net/util/time/BigTime.lha) | UNKNOWN | |
+| [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | UNKNOWN | |
+| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | |
+| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | UNKNOWN | |
+| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | UNKNOWN | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | UNKNOWN | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | |
+| [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | UNKNOWN | |
+| [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | UNKNOWN | |
+| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | UNKNOWN | |
+| [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | UNKNOWN | |
+| [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | |
+| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | UNKNOWN | |
+| [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | UNKNOWN | |
+| [BookCon](http://aminet.net/comm/www/BookCon.lha) | UNKNOWN | |
+| [BootController](http://aminet.net/util/boot/BootController.lha) | UNKNOWN | |
+| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | UNKNOWN | |
+| [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | UNKNOWN | |
+| [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | UNKNOWN | |
+| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | UNKNOWN | |
+| [BootManager](http://aminet.net/util/boot/BootManager.lha) | UNKNOWN | |
+| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | UNKNOWN | |
+| [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | UNKNOWN | |
+| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | UNKNOWN | |
+| [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | UNKNOWN | |
+| [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | UNKNOWN | |
+| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | UNKNOWN | |
+| [Bump](http://aminet.net/dev/misc/Bump.lha) | UNKNOWN | |
+| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | UNKNOWN | |
+| [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | |
+| [Bush](http://aminet.net/util/cli/Bush.lha) | UNKNOWN | |
+| [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | UNKNOWN | |
+| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | UNKNOWN | |
+| [CA36](http://aminet.net/util/wb/CA36.lha) | UNKNOWN | |
+| [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | UNKNOWN | |
+| [CASrc](http://aminet.net/util/wb/CASrc.lha) | UNKNOWN | |
+| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | UNKNOWN | |
+| [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | UNKNOWN | |
+| [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | UNKNOWN | |
+| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | |
+| [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | |
+| [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | |
+| [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | UNKNOWN | |
+| [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | UNKNOWN | |
+| [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | UNKNOWN | |
+| [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | UNKNOWN | |
+| [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | UNKNOWN | |
+| [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | UNKNOWN | |
+| [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | |
+| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | UNKNOWN | |
+| [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | UNKNOWN | |
+| [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | UNKNOWN | |
+| [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | UNKNOWN | |
+| [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | |
+| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | UNKNOWN | |
+| [CFME](http://aminet.net/game/edit/CFME.lha) | UNKNOWN | |
+| [CFNC](http://aminet.net/game/data/CFNC.lha) | UNKNOWN | |
+| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | UNKNOWN | |
+| [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | UNKNOWN | |
+| [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | UNKNOWN | |
+| [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | UNKNOWN | |
+| [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | UNKNOWN | |
+| [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | UNKNOWN | |
+| [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | SUCCESS | |
+| [CManager](http://aminet.net/comm/misc/CManager.lha) | UNKNOWN | |
+| [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | UNKNOWN | |
+| [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | UNKNOWN | |
+| [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | UNKNOWN | |
+| [CP](http://aminet.net/misc/kids/CP.lha) | UNKNOWN | |
+| [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | |
+| [CV101](http://aminet.net/util/boot/CV101.lha) | UNKNOWN | |
+| [CVert](http://aminet.net/comm/irc/CVert.lha) | UNKNOWN | |
+| [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | |
+| [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | UNKNOWN | |
+| [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | UNKNOWN | |
+| [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | UNKNOWN | |
+| [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | UNKNOWN | |
+| [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | UNKNOWN | |
+| [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | UNKNOWN | |
+| [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | UNKNOWN | |
+| [Canon31](http://aminet.net/driver/print/Canon31.lha) | UNKNOWN | |
+| [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | UNKNOWN | |
+| [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | UNKNOWN | |
+| [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | UNKNOWN | |
+| [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | UNKNOWN | |
+| [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | SUCCESS | |
+| [Catapults](http://aminet.net/game/2play/Catapults.lha) | UNKNOWN | |
+| [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | UNKNOWN | |
+| [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | UNKNOWN | |
+| [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | UNKNOWN | |
+| [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | UNKNOWN | |
+| [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | UNKNOWN | |
+| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | UNKNOWN | |
+| [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | |
+| [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | |
+| [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | UNKNOWN | |
+| [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | UNKNOWN | |
+| [Cheat](http://aminet.net/game/hint/Cheat.lha) | UNKNOWN | |
+| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | UNKNOWN | |
+| [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | UNKNOWN | |
+| [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | UNKNOWN | |
+| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | UNKNOWN | |
+| [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | UNKNOWN | |
+| [Chooser](http://aminet.net/util/misc/Chooser.lha) | UNKNOWN | |
+| [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | UNKNOWN | |
+| [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | UNKNOWN | |
+| [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | UNKNOWN | |
+| [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | UNKNOWN | |
+| [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | UNKNOWN | |
+| [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | UNKNOWN | |
+| [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | UNKNOWN | |
+| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | UNKNOWN | |
+| [Clipper](http://aminet.net/util/cdity/Clipper.lha) | UNKNOWN | |
+| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | UNKNOWN | |
+| [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | UNKNOWN | |
+| [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | UNKNOWN | |
+| [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | UNKNOWN | |
+| [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | UNKNOWN | |
+| [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | UNKNOWN | |
+| [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | UNKNOWN | |
+| [Collector](http://aminet.net/gfx/misc/Collector.lha) | UNKNOWN | |
+| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | UNKNOWN | |
+| [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | UNKNOWN | |
+| [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | UNKNOWN | |
+| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | UNKNOWN | |
+| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | UNKNOWN | |
+| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | UNKNOWN | |
+| [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | |
+| [Compact](http://aminet.net/disk/cdrom/Compact.lha) | UNKNOWN | |
+| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | UNKNOWN | |
+| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | UNKNOWN | |
+| [Connect](http://aminet.net/comm/misc/Connect.lha) | UNKNOWN | |
+| [Connexion](http://aminet.net/game/think/Connexion.lha) | UNKNOWN | |
+| [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | UNKNOWN | |
+| [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | UNKNOWN | |
+| [Convert](http://aminet.net/util/app/Convert.lha) | UNKNOWN | |
+| [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | UNKNOWN | |
+| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | UNKNOWN | |
+| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | |
+| [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS | |
+| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | UNKNOWN | |
+| [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | UNKNOWN | |
+| [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | UNKNOWN | |
+| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | UNKNOWN | |
+| [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | UNKNOWN | |
+| [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | UNKNOWN | |
+| [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | UNKNOWN | |
+| [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | UNKNOWN | |
+| [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | UNKNOWN | |
+| [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | UNKNOWN | |
+| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | UNKNOWN | |
+| [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | UNKNOWN | |
+| [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | UNKNOWN | |
+| [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | UNKNOWN | |
+| [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | SUCCESS | |
+| [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | UNKNOWN | |
+| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | UNKNOWN | |
+| [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | UNKNOWN | |
+| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | UNKNOWN | |
+| [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | UNKNOWN | |
+| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | UNKNOWN | |
+| [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | UNKNOWN | |
+| [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | UNKNOWN | |
+| [CyberClock_deu](http://aminet.net/util/time/CyberClock_deu.lha) | UNKNOWN | |
+| [CyberClock_fra](http://aminet.net/util/time/CyberClock_fra.lha) | UNKNOWN | |
+| [CyberClock_ita](http://aminet.net/util/time/CyberClock_ita.lha) | UNKNOWN | |
+| [CyberClock_mag](http://aminet.net/util/time/CyberClock_mag.lha) | UNKNOWN | |
+| [CyberClock_pol](http://aminet.net/util/time/CyberClock_pol.lha) | UNKNOWN | |
+| [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | UNKNOWN | |
+| [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | UNKNOWN | |
+| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | UNKNOWN | |
+| [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | UNKNOWN | |
+| [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | UNKNOWN | |
+| [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | UNKNOWN | |
+| [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | UNKNOWN | |
+| [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | UNKNOWN | |
+| [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | UNKNOWN | |
+| [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | UNKNOWN | |
+| [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | UNKNOWN | |
+| [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | UNKNOWN | |
+| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | UNKNOWN | |
+| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | UNKNOWN | |
+| [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | UNKNOWN | |
+| [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | UNKNOWN | |
+| [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | UNKNOWN | |
+| [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | UNKNOWN | |
+| [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | UNKNOWN | |
+| [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | UNKNOWN | |
+| [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | UNKNOWN | |
+| [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | UNKNOWN | |
+| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | UNKNOWN | |
+| [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | UNKNOWN | |
+| [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | UNKNOWN | |
+| [Czech](http://aminet.net/text/misc/Czech.lha) | UNKNOWN | |
+| [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | UNKNOWN | |
+| [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | UNKNOWN | |
+| [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS | |
+| [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | UNKNOWN | |
+| [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | UNKNOWN | |
+| [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | UNKNOWN | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | Partially working | README isn't shown. Only images are supported by (showmedia) |
-| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | Not tested | |
-| [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | Not tested | |
-| [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | Working | |
-| [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | Not tested | |
-| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | Not tested | |
-| [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | Not tested | |
-| [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | Not tested | |
-| [DITO41](http://aminet.net/misc/edu/DITO41.lha) | Not tested | |
-| [DITO](http://aminet.net/misc/edu/DITO.lha) | Not tested | |
-| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Not tested | |
-| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Not tested | |
-| [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | Not tested | |
-| [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | Not tested | |
-| [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | Not tested | |
-| [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | Not tested | |
-| [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | Working | |
-| [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | Not tested | |
-| [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | Not tested | |
-| [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | Not tested | |
-| [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | Not tested | |
-| [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | Not tested | |
-| [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | Not tested | |
-| [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | Not tested | |
-| [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | Not tested | |
-| [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | Not tested | |
-| [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | Not tested | |
-| [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | Not tested | |
-| [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | Not tested | |
-| [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | Not tested | |
-| [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | Not tested | |
-| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | Not tested | |
-| [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | Not tested | |
-| [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | Not tested | |
-| [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | Not tested | |
-| [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | Not tested | |
-| [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | Not tested | |
-| [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | Not tested | |
-| [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | Not tested | |
-| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | Not tested | |
-| [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | Not tested | |
-| [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | Not tested | |
-| [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | Not tested | |
-| [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | Not tested | |
-| [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | Not tested | |
-| [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | Not tested | |
-| [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | Not tested | |
-| [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | Not tested | |
-| [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | Not tested | |
-| [DRemind](http://aminet.net/util/time/DRemind.lha) | Not tested | |
-| [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | Working | |
-| [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | Not tested | |
-| [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | Not tested | |
-| [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | Not tested | |
-| [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | Not tested | |
-| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | Not tested | |
-| [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | Not tested | |
-| [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | Not tested | |
-| [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | Not tested | |
-| [Danish](http://aminet.net/text/misc/Danish.lha) | Not tested | |
-| [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | Not tested | |
-| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | Not tested | |
-| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | Not working | Broken if statement. |
-| [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | Not tested | |
-| [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | Not tested | |
-| [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | Not tested | |
-| [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | Not tested | |
-| [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | Not tested | |
-| [DateLib](http://aminet.net/util/libs/DateLib.lha) | Not tested | |
-| [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | Not tested | |
-| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | Not tested | |
-| [DccSend](http://aminet.net/comm/irc/DccSend.lha) | Not tested | |
-| [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | Working | |
-| [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | Not tested | |
-| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | Not tested | |
-| [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | Not tested | |
-| [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | Not tested | |
-| [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | Not tested | |
-| [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | Not tested | |
-| [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | Not tested | |
-| [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | Not tested | |
-| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | Not tested | |
-| [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | Not tested | |
-| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | Not tested | |
-| [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | Not tested | |
-| [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | Not tested | |
-| [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | Not tested | |
-| [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | Not tested | |
-| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | Not tested | |
-| [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | Not tested | |
-| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | Not tested | |
-| [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | Not tested | |
-| Deluxe Music 2 | Working | Full version. The Aminet archive lacks an installer |
-| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | Not tested | |
-| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | Not tested | |
-| [Detris](http://aminet.net/game/wb/Detris.lha) | Not tested | |
-| [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | Working | |
-| [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | Not tested | |
-| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | Not tested | |
-| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | Not tested | |
-| [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | Not tested | |
-| [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | Not tested | |
-| [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | Not tested | |
-| [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | Not tested | |
-| [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | Not tested | |
-| [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | Not tested | |
-| [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | Not tested | |
-| [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | Not tested | |
-| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | Not tested | |
-| [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | Not tested | |
-| [DirSize](http://aminet.net/util/cli/DirSize.lha) | Not tested | |
-| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | Not tested | |
-| [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | Working | |
-| [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | Not tested | |
-| [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | Not tested | |
-| [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | Not tested | |
-| [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | Working | |
-| [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | Not tested | |
-| [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | Working | |
-| [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | Working | |
-| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | Not tested | |
-| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | Not tested | |
-| [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | Not tested | |
-| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | Not tested | |
-| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | Not tested | |
-| [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | Not tested | |
-| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | Not tested | |
-| [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | Not tested | |
-| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | Not tested | |
-| [DockBot](http://aminet.net/util/wb/DockBot.lha) | Working | |
-| [DonSimon](http://aminet.net/game/think/DonSimon.lha) | Not tested | |
-| [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | Not tested | |
-| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | Not tested | |
-| [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | Not tested | |
-| [DoopsiDemo](http://aminet.net/game/role/DoopsiDemo.lha) | Not tested | |
-| [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | Not tested | |
-| [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | Not tested | |
-| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | Not tested | |
-| [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | Not tested | |
-| [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | Not tested | |
-| [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | Not tested | |
-| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | Not tested | |
-| [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | Not tested | |
-| [DropIt](http://aminet.net/util/wb/DropIt.lha) | Not tested | |
-| [Duenix](http://aminet.net/game/2play/Duenix.lha) | Not tested | |
-| [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | Not tested | |
-| [Dutch](http://aminet.net/text/misc/Dutch.lha) | Not tested | |
-| [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | Not tested | |
-| [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | Not tested | |
-| [DzDir](http://aminet.net/util/dir/DzDir.lha) | Not tested | |
-| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | Not tested | |
-| [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | Not tested | |
-| [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | Not tested | |
-| [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | Not tested | |
-| [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | Not tested | |
-| [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | Not tested | |
-| [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | Not tested | |
-| [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | Not tested | |
-| [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | Not tested | |
-| [EDm_game](http://aminet.net/game/role/EDm_game.lha) | Not tested | |
-| [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | Not tested | |
-| [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | Not tested | |
-| [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | Not tested | |
-| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | Not tested | |
-| [EO230](http://aminet.net/biz/misc/EO230.lha) | Working | |
-| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | Not tested | |
-| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | Not tested | |
-| [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | Not tested | |
-| [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | Not tested | |
-| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | Not tested | |
-| [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | Not tested | |
-| [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | Not tested | |
-| [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | Not tested | |
-| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | Not tested | |
-| [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | Not tested | |
-| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | Not tested | |
-| [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | Not tested | |
-| [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | Not tested | |
-| [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | Not tested | |
-| [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | Not tested | |
-| [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | Not tested | |
-| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | Not tested | |
-| [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | Not tested | |
-| [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | Not tested | |
-| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | Not tested | |
-| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | Not tested | |
-| [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | Not tested | |
-| [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | Not tested | |
-| [EZCron](http://aminet.net/util/time/EZCron.lha) | Not tested | |
-| [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | Not tested | |
-| [EZPager](http://aminet.net/comm/misc/EZPager.lha) | Not tested | |
-| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | Not tested | |
-| [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | Not tested | |
-| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | Not tested | |
-| [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | Working | |
-| [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | Working | |
-| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | Not tested | |
-| [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | Not tested | |
-| [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | Not tested | |
-| [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | Not tested | |
-| [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | Not tested | |
-| [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | Not tested | |
-| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | Not tested | |
-| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | Not tested | |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | Not tested | |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | Not working | Broken script. Runaway prompt. |
-| [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | Not tested | |
-| [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | Not tested | |
-| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | Not tested | |
-| [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | Working | |
-| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | Working | |
-| [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | Not tested | |
-| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | Not tested | |
-| [Eldritch](http://aminet.net/game/role/Eldritch.lha) | Not tested | |
-| [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | Not tested | |
-| [Emperor](http://aminet.net/dev/c/Emperor.lha) | Not tested | |
-| [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | Not tested | |
-| [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | Not tested | |
-| [EngClock86](http://aminet.net/util/time/EngClock86.lha) | Not tested | |
-| [Envman](http://aminet.net/util/wb/Envman.lha) | Not tested | |
-| [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | Not tested | |
-| [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | Not tested | |
-| [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | Not tested | |
-| [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | Not tested | |
-| [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | Not tested | |
-| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | Not tested | |
-| [EqEd](http://aminet.net/misc/math/EqEd.lha) | Not tested | |
-| [Espanol](http://aminet.net/text/misc/Espanol.lha) | Not tested | |
-| [Etale](http://aminet.net/text/show/Etale.lha) | Not tested | |
-| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | Not tested | |
-| [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | Not tested | |
-| [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | Not tested | |
-| [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | Not tested | |
-| [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | Not tested | |
-| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | Not tested | |
-| [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | Not tested | |
-| [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | Not tested | |
-| [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | Not tested | |
-| [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | Not tested | |
-| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | Not tested | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | Working | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | Working | |
-| [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | Not tested | |
-| [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | Not tested | |
-| [Executive](http://aminet.net/util/misc/Executive.lha) | Not tested | |
-| [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | Not tested | |
-| [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | Not tested | |
-| [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | Not tested | |
-| [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | Not tested | |
-| [Explorer](http://aminet.net/util/wb/Explorer.lha) | Not tested | |
-| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | Not tested | |
-| [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | Not tested | |
-| [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | Not tested | |
-| [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | Not tested | |
-| [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | Not tested | |
-| [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | Not tested | |
-| [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | Not tested | |
-| [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | Not tested | |
-| [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | Not tested | |
-| [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | Not tested | |
-| [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | Not tested | |
-| [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | Not tested | |
-| [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | Not tested | |
-| [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | Not tested | |
-| [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | Not tested | |
-| [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | Not tested | |
-| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | Not tested | |
-| [F1db](http://aminet.net/biz/dbase/F1db.lha) | Working | |
-| [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | Not tested | |
-| [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | Not tested | |
-| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | Not tested | |
-| [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | Not tested | |
-| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | Not tested | |
-| [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | Not tested | |
-| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | Not tested | |
-| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | Working | |
-| [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | Not tested | |
-| [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | Not tested | |
-| [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | Not tested | |
-| [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | Not tested | |
-| [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | Not tested | |
-| [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | Not tested | |
-| [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | Not tested | |
-| [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | Not tested | |
-| [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | Not tested | |
-| [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | Not tested | |
-| [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | Not tested | |
-| [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | Not tested | |
-| [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | Not tested | |
-| [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | Not tested | |
-| [FS_MultiPack02](http://aminet.net/game/data/FS_MultiPack02.lha) | Not tested | |
-| [FS_MultiPack03](http://aminet.net/game/data/FS_MultiPack03.lha) | Not tested | |
-| [FS_MultiPack04](http://aminet.net/game/data/FS_MultiPack04.lha) | Not tested | |
-| [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | Not tested | |
-| [FS_MultiPack06](http://aminet.net/game/data/FS_MultiPack06.lha) | Not tested | |
-| [FS_MultiPack07](http://aminet.net/game/data/FS_MultiPack07.lha) | Not tested | |
-| [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | Not tested | |
-| [FS_Nightfall](http://aminet.net/game/data/FS_Nightfall.lha) | Not tested | |
-| [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | Not tested | |
-| [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | Not tested | |
-| [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | Not tested | |
-| [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | Not tested | |
-| [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | Not tested | |
-| [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | Not tested | |
-| [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | Working | |
-| [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | Not tested | |
-| [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | Not tested | |
-| [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | Not tested | |
-| [FS_competition](http://aminet.net/game/data/FS_competition.lha) | Not tested | |
-| [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | Not tested | |
-| [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | Not tested | |
-| [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | Not tested | |
-| [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | Not tested | |
-| [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | Not tested | |
-| [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | Not tested | |
-| [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | Not tested | |
-| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | Not tested | |
-| [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | Not tested | |
-| [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | Not tested | |
-| [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | Not tested | |
-| [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | Not tested | |
-| [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | Not tested | |
-| [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | Not tested | |
-| [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | Not tested | |
-| [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | Not tested | |
-| [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | Not tested | |
-| [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | Not tested | |
-| [FX111](http://aminet.net/util/wb/FX111.lha) | Not tested | |
-| [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | Working | |
-| [Fairies](http://aminet.net/util/blank/Fairies.lha) | Not tested | |
-| [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | Not tested | |
-| [Famos](http://aminet.net/biz/dbase/Famos.lha) | Not tested | |
-| [Famos](http://aminet.net/biz/dbase/Famos.lha) | Not working | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is Working. |
-| [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | Not tested | |
-| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | Not tested | |
-| [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | Not tested | |
-| [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | Not tested | |
-| [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | Not tested | |
-| [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | Not tested | |
-| [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | Not tested | |
-| [FatePL](http://aminet.net/game/role/FatePL.lha) | Not tested | |
-| [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | Not tested | |
-| [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | Not tested | |
-| [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | Working | |
-| [FileConv](http://aminet.net/util/conv/FileConv.lha) | Not tested | |
-| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | Not tested | |
-| [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | Working | |
-| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | Working | |
-| [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | Not tested | |
-| [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | Not tested | |
-| [Filter](http://aminet.net/comm/mail/Filter.lha) | Not tested | |
-| [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | Not tested | |
-| [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | Not tested | |
-| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | Not tested | |
-| [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | Not tested | |
-| [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | Not tested | |
-| [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | Not tested | |
-| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | Working | Sound isn't supported. |
-| [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | Working | |
-| [Flexy](http://aminet.net/dev/misc/Flexy.lha) | Not tested | |
-| [Flowers](http://aminet.net/util/blank/Flowers.lha) | Not tested | |
-| [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | Not tested | |
-| [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | Not tested | |
-| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | Working | |
-| [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | Not tested | |
-| [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | Not tested | |
-| [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | Working | |
-| [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | Not tested | |
-| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | Not tested | |
-| [Freedom](http://aminet.net/util/libs/Freedom.lha) | Not tested | |
-| [French](http://aminet.net/text/misc/French.lha) | Not tested | |
-| [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | Not tested | |
-| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | Not tested | |
-| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | Not tested | |
-| [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | Not tested | |
-| [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | Not tested | |
-| [GALer21](http://aminet.net/driver/other/GALer21.lha) | Not tested | |
-| [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | Not tested | |
-| [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | Not tested | |
-| [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | Not tested | |
-| [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | Not tested | |
-| [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | Not tested | |
-| [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | Not tested | |
-| [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | Not tested | |
-| [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | Not tested | |
-| [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | Not tested | |
-| [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | Not tested | |
-| [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | Not tested | |
-| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | Not tested | |
-| [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | Not tested | |
-| [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | Working | |
-| [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | Not tested | |
-| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | Not tested | |
-| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Not tested | |
-| [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | Not tested | |
-| [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | Not tested | |
-| [GList10](http://aminet.net/disk/misc/GList10.lha) | Not tested | |
-| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | Not tested | |
-| [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | Not tested | |
-| [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | Not tested | |
-| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | Not tested | |
-| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | Not tested | |
-| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | Not tested | |
-| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | Not tested | |
-| [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | Not tested | |
-| [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | Working | |
-| [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | Not tested | |
-| [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | Not tested | |
-| [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | Not tested | |
-| [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | Not tested | |
-| [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | Not tested | |
-| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | Not tested | |
-| [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | Not tested | |
-| [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | Not tested | |
-| [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | Not tested | |
-| [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | Not tested | |
-| [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | Not tested | |
-| [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | Not tested | |
-| [GeoWorld-Upd04](http://aminet.net/misc/edu/GeoWorld-Upd04.lha) | Not tested | |
-| [GeoWorld-Upd05](http://aminet.net/misc/edu/GeoWorld-Upd05.lha) | Not tested | |
-| [GeoWorld-Upd06](http://aminet.net/misc/edu/GeoWorld-Upd06.lha) | Not tested | |
-| [GeoWorld-Upd07](http://aminet.net/misc/edu/GeoWorld-Upd07.lha) | Not tested | |
-| [GeoWorld-Upd08](http://aminet.net/misc/edu/GeoWorld-Upd08.lha) | Not tested | |
-| [GeoWorld-Upd09](http://aminet.net/misc/edu/GeoWorld-Upd09.lha) | Not tested | |
-| [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | Not tested | |
-| [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | Not tested | |
-| [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | Not tested | |
-| [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | Not tested | |
-| [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | Not tested | |
-| [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | Not tested | |
-| [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | Not tested | |
-| [German](http://aminet.net/text/misc/German.lha) | Not tested | |
-| [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | Not tested | |
-| [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | Not tested | |
-| [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | Not tested | |
-| [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | Not tested | |
-| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | Not tested | |
-| [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | Not tested | |
-| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | Not tested | |
-| [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | Not tested | |
-| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | Not tested | |
-| [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | Working | |
-| [GetSize](http://aminet.net/util/cli/GetSize.lha) | Not tested | |
-| [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | Not tested | |
-| [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | Not tested | |
-| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | Not tested | |
-| [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | Not tested | |
-| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | Not tested | |
-| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | Not tested | |
-| [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | Not tested | |
-| [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | Not tested | |
-| [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | Not tested | |
-| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | Not tested | |
-| [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | Not tested | |
-| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | Not tested | |
-| [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | Not tested | |
-| [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | Not tested | |
-| [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | Not tested | |
-| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | Working | |
-| [Grunch](http://aminet.net/util/misc/Grunch.lha) | Working | |
-| [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | Not tested | |
-| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | Not tested | |
-| [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | Not tested | |
-| [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | Not tested | |
-| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | Not tested | |
-| [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | Not tested | |
-| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | Not tested | |
-| [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | Not tested | |
-| [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | Not tested | |
-| [HF1](http://aminet.net/game/2play/HF1.lha) | Not tested | |
-| [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | Not tested | |
-| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | Not tested | |
-| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | Not tested | |
-| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | Not tested | |
-| [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | Not tested | |
-| [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | Not tested | |
-| [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | Not tested | |
-| [HQMM](http://aminet.net/game/edit/HQMM.lha) | Not tested | |
-| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | Not tested | |
-| [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | Not tested | |
-| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | Not tested | |
-| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | Not tested | |
-| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | Not tested | |
-| [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | Not tested | |
-| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | Not tested | |
-| [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | Not tested | |
-| [HTTX](http://aminet.net/comm/www/HTTX.lha) | Not tested | |
-| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | Working | |
-| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | Working | |
-| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | Working | |
-| [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | Working | |
-| [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | Working | |
-| [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | Working | |
-| [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | Working | |
-| [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | Working | |
-| [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | Working | |
-| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | Working | |
-| [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | Working | |
-| [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | Working | |
-| [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | Working | |
-| [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | Working | |
-| [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | Working | |
-| [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | Working | |
-| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | Working | |
-| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | Working | |
-| [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | Working | |
-| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | Working | |
-| [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | Working | |
-| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | Working | |
-| [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | Working | |
-| [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | Working | |
-| [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | Working | |
-| [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | Working | |
-| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | Working | |
-| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | Working | |
-| [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | Working | |
-| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | Working | |
-| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | Not tested | |
-| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | Not tested | |
-| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | Not tested | |
-| [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | Not tested | |
-| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | Not tested | |
-| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | Not tested | |
-| [Henry](http://aminet.net/comm/irc/Henry.lha) | Not tested | |
-| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | Not tested | |
-| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | Not tested | |
-| [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | Not tested | |
-| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | Not tested | |
-| [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | Not tested | |
-| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | Not tested | |
-| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | Not tested | |
-| [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | Working | |
-| [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | Not tested | |
-| [Homer15](http://aminet.net/util/wb/Homer15.lha) | Not tested | |
-| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | Not tested | |
-| [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | Not tested | |
-| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | Not tested | |
-| [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | Not tested | |
-| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | Not tested | |
-| [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | Not tested | |
-| [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | Not tested | |
-| [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | Not tested | |
-| [HydraBBSu2](http://aminet.net/comm/bbs/HydraBBSu2.lha) | Not tested | |
-| [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | Not tested | |
-| [HydraBBSu4](http://aminet.net/comm/bbs/HydraBBSu4.lha) | Not tested | |
-| [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | Not tested | |
-| [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | Not tested | |
-| [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | Not tested | |
-| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | Not tested | |
-| [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | Not tested | |
-| [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | Not tested | |
-| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | Not tested | |
-| [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | Not tested | |
-| [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | Not tested | |
-| [IBrowse1.02-1.1-68020](http://aminet.net/comm/www/IBrowse1.02-1.1-68020.lha) | Not tested | |
-| [IBrowse1.1-1.11-68000](http://aminet.net/comm/www/IBrowse1.1-1.11-68000.lha) | Not tested | |
-| [IBrowse1.1-1.11-68020](http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha) | Not tested | |
-| [IBrowse1.x-1.22-68000](http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha) | Not tested | |
-| [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | Not tested | |
-| [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | Not tested | |
-| [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | Not tested | |
-| [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | Not tested | |
-| [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | Working | |
-| [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | Not tested | |
-| [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | Not tested | |
-| [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | Not tested | |
-| [ICS101](http://aminet.net/driver/other/ICS101.lha) | Not tested | |
-| [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | Working | |
-| [ICS](http://aminet.net/driver/other/ICS.lha) | Not tested | |
-| [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | Not tested | |
-| [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | Not tested | |
-| [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | Not tested | |
-| [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | Not tested | |
-| [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | Not tested | |
-| [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | Not tested | |
-| [IFX](http://aminet.net/util/cdity/IFX.lha) | Not tested | |
-| [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | Not tested | |
-| [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | Not tested | |
-| [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | Not tested | |
-| [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | Not tested | |
-| [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | Not tested | |
-| [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | Not tested | |
-| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | Not tested | |
-| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | Not tested | |
-| [ISEP](http://aminet.net/util/misc/ISEP.lha) | Not tested | |
-| [IT2000](http://aminet.net/game/strat/IT2000.lha) | Not tested | |
-| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | Not tested | |
-| [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | Not tested | |
-| [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | Not tested | |
-| [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | Not tested | |
-| [IT_2](http://aminet.net/game/strat/IT_2.lha) | Not tested | |
-| [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | Not tested | |
-| [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | Not tested | |
-| [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | Not tested | |
-| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | Not tested | |
-| [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | Not tested | |
-| [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | Not tested | |
-| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | Not tested | |
-| [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | Working | |
-| [IconLink](http://aminet.net/util/wb/IconLink.lha) | Working | |
-| [IconManager](http://aminet.net/util/wb/IconManager.lha) | Not tested | |
-| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | Not tested | |
-| [IconTool](http://aminet.net/util/wb/IconTool.lha) | Working | |
-| [IconV9](http://aminet.net/dev/lang/IconV9.lha) | Not tested | |
-| [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | Not tested | |
-| [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | Working | |
-| [IdB](http://aminet.net/gfx/misc/IdB.lha) | Not tested | |
-| [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | Working | |
-| [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | Not tested | |
-| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | Not tested | |
-| [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | Not tested | |
-| [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | Not tested | |
-| [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | Not tested | |
-| [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | Not tested | |
-| [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | Not tested | |
-| [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | Not tested | |
-| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | Working | |
-| [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | Not tested | |
-| [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | Not tested | |
-| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | Working | |
-| [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | Not tested | |
-| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | Not tested | |
-| [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | Not tested | |
-| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | Not tested | |
-| [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | Not tested | |
-| [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | Not tested | |
-| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | Working | |
-| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | Working | |
-| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | Not tested | |
-| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | Working | |
-| [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | Working | |
-| [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | Not tested | |
-| [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | Not tested | |
-| [Installer](http://aminet.net/util/misc/Installer.lha) | Not tested | |
-| [Installer](http://aminet.net/util/sys/Installer.lha) | Not tested | |
-| [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | Not tested | |
-| [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | Not tested | |
-| [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | Working | |
-| [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | Not tested | |
-| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | Working | |
-| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | Not tested | |
-| [Irritator](http://aminet.net/util/wb/Irritator.lha) | Not tested | |
-| [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | Not tested | |
-| [Istar](http://aminet.net/dev/misc/Istar.lha) | Not tested | |
-| [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | Not tested | |
-| [Ital299](http://aminet.net/text/misc/Ital299.lha) | Not tested | |
-| [Ital301](http://aminet.net/text/misc/Ital301.lha) | Not tested | |
-| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | Not working | Broken script. Unterminated tackon. |
-| [JLE](http://aminet.net/misc/misc/JLE.lha) | Not tested | |
-| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | Not tested | |
-| [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | Not tested | |
-| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | Not tested | |
-| [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | Not tested | |
-| [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | Not tested | |
-| [JanoEditor](http://aminet.net/text/edit/JanoEditor.lha) | Not tested | |
-| [JanoEditor_MOS](http://aminet.net/text/edit/JanoEditor_MOS.lha) | Not tested | |
-| [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | Not tested | |
-| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | Not tested | |
-| [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | Not tested | |
-| [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | Not tested | |
-| [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | Working | |
-| [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | Not tested | |
-| [JumpED](http://aminet.net/text/edit/JumpED.lha) | Working | |
-| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | Not tested | |
-| [KC](http://aminet.net/game/role/KC.lha) | Working | |
-| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | Not tested | |
-| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | Not tested | |
-| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | Not tested | |
-| [KaiClock](http://aminet.net/util/time/KaiClock.lha) | Not tested | |
-| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | Not tested | |
-| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | Not tested | |
-| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | Not tested | |
-| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | Not tested | |
-| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | Not tested | |
-| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | Not tested | |
-| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | Not tested | |
-| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | Not tested | |
-| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | Not tested | |
-| [Klotz](http://aminet.net/game/wb/Klotz.lha) | Not tested | |
-| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | Not tested | |
-| [Knack116](http://aminet.net/util/arc/Knack116.lha) | Not tested | |
-| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | Not tested | |
-| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | Not tested | |
-| [Konto](http://aminet.net/biz/misc/Konto.lha) | Working | |
-| [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | Not tested | |
-| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | Not tested | |
-| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | Not tested | |
-| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | Not tested | |
-| [LCR](http://aminet.net/comm/misc/LCR.lha) | Not tested | |
-| [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | Not tested | |
-| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | Not tested | |
-| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | Not tested | |
-| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | Not tested | |
-| [LOON02](http://aminet.net/game/hint/LOON02.lha) | Not tested | |
-| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | Not tested | |
-| [LSD42](http://aminet.net/game/hint/LSD42.lha) | Not tested | |
-| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | Not tested | |
-| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | Not tested | |
-| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | Not tested | |
-| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | Not tested | |
-| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | Not tested | |
-| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | Not tested | |
-| [Latin](http://aminet.net/text/misc/Latin.lha) | Not tested | |
-| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | Not tested | |
-| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | Not tested | |
-| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | Not tested | |
-| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | Not tested | |
-| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Not tested | |
-| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | Not tested | |
-| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | Working | |
-| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | Not tested | |
-| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | Not tested | |
-| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | Not tested | |
-| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | Not tested | |
-| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | Not tested | |
-| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | Not tested | |
-| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | Not tested | |
-| [Ling](http://aminet.net/util/misc/Ling.lha) | Not tested | |
-| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | Not tested | |
-| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | Not tested | |
-| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | Not tested | |
-| [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | Not tested | |
-| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | Not tested | |
-| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | Not tested | |
-| [LockEye](http://aminet.net/util/boot/LockEye.lha) | Working | |
-| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | Not tested | |
-| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | Not tested | |
-| [Login](http://aminet.net/comm/irc/Login.lha) | Not tested | |
-| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | Not tested | |
-| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | Not tested | |
-| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | Not tested | |
-| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | Not tested | |
-| [Loves](http://aminet.net/misc/misc/Loves.lha) | Not tested | |
-| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | Working | |
-| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | Not tested | |
-| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | Working | |
-| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | Working | |
-| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | Not tested | |
-| [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | Not tested | |
-| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | Not tested | |
-| [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | Not tested | |
-| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | Not tested | |
-| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | Not tested | |
-| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | Not tested | |
-| [MBlank](http://aminet.net/util/blank/MBlank.lha) | Not tested | |
-| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | Not tested | |
-| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | Not tested | |
-| [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | Not tested | |
-| [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | Working | |
-| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | Not tested | |
-| [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | Working | |
-| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | Working | |
-| [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | Not tested | |
-| [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | Not tested | |
-| [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | Working | |
-| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | Working | |
-| [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | Working | |
-| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | Working | |
-| [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | Working | |
-| [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | Working | |
-| [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | Not tested | |
-| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | Not tested | |
-| [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | Working | |
-| [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | Working | |
-| [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | Not tested | |
-| [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | Not tested | |
-| [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | Working | |
-| [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | Working | |
-| [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | Working | |
-| [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | Not tested | |
-| [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | Working | |
-| [MCC_SettingsWi](http://aminet.net/dev/mui/MCC_SettingsWi.lha) | Working | |
-| [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | Working | |
-| [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | Not tested | |
-| [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | Not tested | |
-| [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | Not tested | |
-| [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | Working | |
-| [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | Working | |
-| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | Working | |
-| [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | Working | |
-| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | Not tested | |
-| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | Not tested | |
-| [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | Not tested | |
-| [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | Not tested | |
-| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | Working | |
-| [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | Working | |
-| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | Not tested | |
-| [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | Not tested | |
-| [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | Not tested | |
-| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | Not tested | |
-| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | Not tested | |
-| [MCF_Buttons](http://aminet.net/comm/tcp/MCF_Buttons.lha) | Not tested | |
-| [MCP130](http://aminet.net/util/cdity/MCP130.lha) | Not tested | |
-| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | Working | |
-| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | Not tested | |
-| [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | Not tested | |
-| [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | Not tested | |
-| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | Not tested | |
-| [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | Not tested | |
-| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | Not tested | |
-| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | Not tested | |
-| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | Not tested | |
-| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | Not tested | |
-| [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | Not tested | |
-| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | Not tested | |
-| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | Not tested | |
-| [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | Not tested | |
-| [MMULib](http://aminet.net/util/libs/MMULib.lha) | Not tested | |
-| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | Not working | Broken script, malpositioned parenthesis and naked '/'. |
-| [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | Not tested | |
-| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | Not tested | |
-| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | Not tested | |
-| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | Not tested | |
-| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | Not tested | |
-| [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | Working | |
-| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | Not tested | |
-| [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | Not tested | |
-| [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | Not tested | |
-| [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | Not tested | |
-| [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | Not tested | |
-| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | Not tested | |
-| [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | Not tested | |
-| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | Not tested | |
-| [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | Not tested | |
-| [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | Not tested | |
-| [MPhone](http://aminet.net/comm/misc/MPhone.lha) | Not tested | |
-| [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | Working | |
-| [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | Not tested | |
-| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | Not tested | |
-| [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | Not tested | |
-| [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | Not tested | |
-| [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | Not tested | |
-| [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | Not tested | |
-| [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | Not tested | |
-| [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | Not tested | |
-| [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | Working | |
-| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | Not tested | |
-| [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | Working | |
-| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | Not tested | |
-| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | Not tested | |
-| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | Not tested | |
-| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | Not tested | |
-| [MUIMine100](http://aminet.net/game/think/MUIMine100.lha) | Not tested | |
-| [MUIMine](http://aminet.net/game/think/MUIMine.lha) | Not tested | |
-| [MUIMine_v1.2_P](http://aminet.net/game/think/MUIMine_v1.2_P.lha) | Not tested | |
-| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | Not tested | |
-| [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | Not tested | |
-| [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | Not tested | |
-| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | Not tested | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | Not tested | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | Not working | Broken if statement. |
-| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | Not tested | |
-| [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | Not tested | |
-| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | Not tested | |
-| [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | Working | |
-| [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | Not tested | |
-| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | Not tested | |
-| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | Not tested | |
-| [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | Not tested | |
-| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | Not tested | |
-| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | Not tested | |
-| [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | Not tested | |
-| [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | Not tested | |
-| [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | Not tested | |
-| [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | Not tested | |
-| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | Not tested | |
-| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | Not tested | |
-| [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | Not tested | |
-| [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | Not tested | |
-| [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | Not tested | |
-| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | Working | |
-| [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | Not tested | |
-| [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | Not tested | |
-| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | Not tested | |
-| [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | Not tested | |
-| [Magyar](http://aminet.net/util/sys/Magyar.lha) | Not tested | |
-| [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | Not tested | |
-| [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | Not tested | |
-| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | Not tested | |
-| [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | Not tested | |
-| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | Not tested | |
-| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | Not tested | |
-| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Not tested | |
-| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | Working | |
-| [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | Not tested | |
-| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | Working | |
-| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | Not tested | |
-| [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | Not tested | |
-| [Marryampic](http://aminet.net/game/think/Marryampic.lha) | Not tested | |
-| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | Not tested | |
-| [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | Not tested | |
-| [MathMission](http://aminet.net/misc/math/MathMission.lha) | Not tested | |
-| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | Not tested | |
-| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | Not tested | |
-| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | Working | |
-| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | Not tested | |
-| [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | Not tested | |
-| [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | Not tested | |
-| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | Not tested | |
-| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | Not tested | |
-| [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | Not tested | |
-| [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | Not tested | |
-| [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | Not tested | |
-| [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | Not tested | |
-| [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | Not tested | |
-| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | Not tested | |
-| [McF51](http://aminet.net/biz/dbase/McF51.lha) | Working | |
-| [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | Not tested | |
-| [Medication](http://aminet.net/driver/other/Medication.lha) | Not tested | |
-| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | Not tested | |
-| [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | Not tested | |
-| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | Not tested | |
-| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | Not tested | |
-| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | Not tested | |
-| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | Not tested | |
-| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | Not tested | |
-| [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | Not tested | |
-| [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | Not tested | |
-| [Messie](http://aminet.net/driver/other/Messie.lha) | Not tested | |
-| [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | Not tested | |
-| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | Working | |
-| [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | Not tested | |
+| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | UNKNOWN | |
+| [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | UNKNOWN | |
+| [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | |
+| [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | UNKNOWN | |
+| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | UNKNOWN | |
+| [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | UNKNOWN | |
+| [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | UNKNOWN | |
+| [DITO41](http://aminet.net/misc/edu/DITO41.lha) | UNKNOWN | |
+| [DITO](http://aminet.net/misc/edu/DITO.lha) | UNKNOWN | |
+| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | UNKNOWN | |
+| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | UNKNOWN | |
+| [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | UNKNOWN | |
+| [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | UNKNOWN | |
+| [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | UNKNOWN | |
+| [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | UNKNOWN | |
+| [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | |
+| [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | UNKNOWN | |
+| [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | UNKNOWN | |
+| [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | UNKNOWN | |
+| [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | UNKNOWN | |
+| [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | UNKNOWN | |
+| [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | UNKNOWN | |
+| [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | UNKNOWN | |
+| [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | UNKNOWN | |
+| [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | UNKNOWN | |
+| [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | UNKNOWN | |
+| [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | UNKNOWN | |
+| [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | UNKNOWN | |
+| [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | UNKNOWN | |
+| [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | UNKNOWN | |
+| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | UNKNOWN | |
+| [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | UNKNOWN | |
+| [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | UNKNOWN | |
+| [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | UNKNOWN | |
+| [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | UNKNOWN | |
+| [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | UNKNOWN | |
+| [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | UNKNOWN | |
+| [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | UNKNOWN | |
+| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | UNKNOWN | |
+| [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | UNKNOWN | |
+| [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | UNKNOWN | |
+| [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | UNKNOWN | |
+| [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | UNKNOWN | |
+| [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | UNKNOWN | |
+| [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | UNKNOWN | |
+| [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | UNKNOWN | |
+| [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | UNKNOWN | |
+| [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | UNKNOWN | |
+| [DRemind](http://aminet.net/util/time/DRemind.lha) | UNKNOWN | |
+| [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | |
+| [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | UNKNOWN | |
+| [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | UNKNOWN | |
+| [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | UNKNOWN | |
+| [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | UNKNOWN | |
+| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | UNKNOWN | |
+| [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | UNKNOWN | |
+| [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | UNKNOWN | |
+| [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | UNKNOWN | |
+| [Danish](http://aminet.net/text/misc/Danish.lha) | UNKNOWN | |
+| [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | UNKNOWN | |
+| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | UNKNOWN | |
+| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | Broken if statement. |
+| [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | UNKNOWN | |
+| [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | UNKNOWN | |
+| [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | UNKNOWN | |
+| [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | UNKNOWN | |
+| [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | UNKNOWN | |
+| [DateLib](http://aminet.net/util/libs/DateLib.lha) | UNKNOWN | |
+| [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | UNKNOWN | |
+| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | UNKNOWN | |
+| [DccSend](http://aminet.net/comm/irc/DccSend.lha) | UNKNOWN | |
+| [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | |
+| [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | UNKNOWN | |
+| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | UNKNOWN | |
+| [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | UNKNOWN | |
+| [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | UNKNOWN | |
+| [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | UNKNOWN | |
+| [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | UNKNOWN | |
+| [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | UNKNOWN | |
+| [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | UNKNOWN | |
+| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | UNKNOWN | |
+| [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | UNKNOWN | |
+| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | UNKNOWN | |
+| [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | UNKNOWN | |
+| [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | UNKNOWN | |
+| [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | UNKNOWN | |
+| [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | UNKNOWN | |
+| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | UNKNOWN | |
+| [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | UNKNOWN | |
+| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | UNKNOWN | |
+| [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | UNKNOWN | |
+| Deluxe Music 2 | SUCCESS | Full version. The Aminet archive lacks an installer |
+| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | UNKNOWN | |
+| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | UNKNOWN | |
+| [Detris](http://aminet.net/game/wb/Detris.lha) | UNKNOWN | |
+| [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | |
+| [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | UNKNOWN | |
+| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | UNKNOWN | |
+| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | UNKNOWN | |
+| [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | UNKNOWN | |
+| [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | UNKNOWN | |
+| [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | UNKNOWN | |
+| [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | UNKNOWN | |
+| [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | UNKNOWN | |
+| [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | UNKNOWN | |
+| [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | UNKNOWN | |
+| [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | UNKNOWN | |
+| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | UNKNOWN | |
+| [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | UNKNOWN | |
+| [DirSize](http://aminet.net/util/cli/DirSize.lha) | UNKNOWN | |
+| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | UNKNOWN | |
+| [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | |
+| [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | UNKNOWN | |
+| [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | UNKNOWN | |
+| [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | UNKNOWN | |
+| [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | |
+| [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | UNKNOWN | |
+| [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | |
+| [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | |
+| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | UNKNOWN | |
+| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | UNKNOWN | |
+| [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | UNKNOWN | |
+| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | UNKNOWN | |
+| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | UNKNOWN | |
+| [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | UNKNOWN | |
+| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | UNKNOWN | |
+| [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | UNKNOWN | |
+| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | UNKNOWN | |
+| [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | |
+| [DonSimon](http://aminet.net/game/think/DonSimon.lha) | UNKNOWN | |
+| [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | UNKNOWN | |
+| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | UNKNOWN | |
+| [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | UNKNOWN | |
+| [DoopsiDemo](http://aminet.net/game/role/DoopsiDemo.lha) | UNKNOWN | |
+| [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | UNKNOWN | |
+| [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | UNKNOWN | |
+| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | UNKNOWN | |
+| [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | UNKNOWN | |
+| [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | UNKNOWN | |
+| [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | UNKNOWN | |
+| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | UNKNOWN | |
+| [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | UNKNOWN | |
+| [DropIt](http://aminet.net/util/wb/DropIt.lha) | UNKNOWN | |
+| [Duenix](http://aminet.net/game/2play/Duenix.lha) | UNKNOWN | |
+| [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | UNKNOWN | |
+| [Dutch](http://aminet.net/text/misc/Dutch.lha) | UNKNOWN | |
+| [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | UNKNOWN | |
+| [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | UNKNOWN | |
+| [DzDir](http://aminet.net/util/dir/DzDir.lha) | UNKNOWN | |
+| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | UNKNOWN | |
+| [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | UNKNOWN | |
+| [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | UNKNOWN | |
+| [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | UNKNOWN | |
+| [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | UNKNOWN | |
+| [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | UNKNOWN | |
+| [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | UNKNOWN | |
+| [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | UNKNOWN | |
+| [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | UNKNOWN | |
+| [EDm_game](http://aminet.net/game/role/EDm_game.lha) | UNKNOWN | |
+| [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | UNKNOWN | |
+| [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | UNKNOWN | |
+| [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | UNKNOWN | |
+| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | UNKNOWN | |
+| [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS | |
+| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | UNKNOWN | |
+| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | UNKNOWN | |
+| [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | UNKNOWN | |
+| [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | UNKNOWN | |
+| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | UNKNOWN | |
+| [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | UNKNOWN | |
+| [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | UNKNOWN | |
+| [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | UNKNOWN | |
+| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | UNKNOWN | |
+| [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | UNKNOWN | |
+| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | UNKNOWN | |
+| [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | UNKNOWN | |
+| [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | UNKNOWN | |
+| [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | UNKNOWN | |
+| [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | UNKNOWN | |
+| [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | UNKNOWN | |
+| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | UNKNOWN | |
+| [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | UNKNOWN | |
+| [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | UNKNOWN | |
+| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | UNKNOWN | |
+| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | UNKNOWN | |
+| [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | UNKNOWN | |
+| [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | UNKNOWN | |
+| [EZCron](http://aminet.net/util/time/EZCron.lha) | UNKNOWN | |
+| [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | UNKNOWN | |
+| [EZPager](http://aminet.net/comm/misc/EZPager.lha) | UNKNOWN | |
+| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | UNKNOWN | |
+| [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | UNKNOWN | |
+| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | UNKNOWN | |
+| [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | |
+| [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | |
+| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | UNKNOWN | |
+| [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | UNKNOWN | |
+| [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | UNKNOWN | |
+| [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | UNKNOWN | |
+| [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | UNKNOWN | |
+| [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | UNKNOWN | |
+| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | UNKNOWN | |
+| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | UNKNOWN | |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | UNKNOWN | |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | Broken script. Runaway prompt. |
+| [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | UNKNOWN | |
+| [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | UNKNOWN | |
+| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | UNKNOWN | |
+| [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | |
+| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | |
+| [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | UNKNOWN | |
+| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | UNKNOWN | |
+| [Eldritch](http://aminet.net/game/role/Eldritch.lha) | UNKNOWN | |
+| [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | UNKNOWN | |
+| [Emperor](http://aminet.net/dev/c/Emperor.lha) | UNKNOWN | |
+| [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | UNKNOWN | |
+| [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | UNKNOWN | |
+| [EngClock86](http://aminet.net/util/time/EngClock86.lha) | UNKNOWN | |
+| [Envman](http://aminet.net/util/wb/Envman.lha) | UNKNOWN | |
+| [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | UNKNOWN | |
+| [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | UNKNOWN | |
+| [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | UNKNOWN | |
+| [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | UNKNOWN | |
+| [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | UNKNOWN | |
+| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | UNKNOWN | |
+| [EqEd](http://aminet.net/misc/math/EqEd.lha) | UNKNOWN | |
+| [Espanol](http://aminet.net/text/misc/Espanol.lha) | UNKNOWN | |
+| [Etale](http://aminet.net/text/show/Etale.lha) | UNKNOWN | |
+| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | UNKNOWN | |
+| [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | UNKNOWN | |
+| [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | UNKNOWN | |
+| [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | UNKNOWN | |
+| [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | UNKNOWN | |
+| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | UNKNOWN | |
+| [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | UNKNOWN | |
+| [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | UNKNOWN | |
+| [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | UNKNOWN | |
+| [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | UNKNOWN | |
+| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | UNKNOWN | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | |
+| [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | UNKNOWN | |
+| [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | UNKNOWN | |
+| [Executive](http://aminet.net/util/misc/Executive.lha) | UNKNOWN | |
+| [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | UNKNOWN | |
+| [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | UNKNOWN | |
+| [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | UNKNOWN | |
+| [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | UNKNOWN | |
+| [Explorer](http://aminet.net/util/wb/Explorer.lha) | UNKNOWN | |
+| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | UNKNOWN | |
+| [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | UNKNOWN | |
+| [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | UNKNOWN | |
+| [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | UNKNOWN | |
+| [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | UNKNOWN | |
+| [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | UNKNOWN | |
+| [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | UNKNOWN | |
+| [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | UNKNOWN | |
+| [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | UNKNOWN | |
+| [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | UNKNOWN | |
+| [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | UNKNOWN | |
+| [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | UNKNOWN | |
+| [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | UNKNOWN | |
+| [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | UNKNOWN | |
+| [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | UNKNOWN | |
+| [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | UNKNOWN | |
+| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | UNKNOWN | |
+| [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | |
+| [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | UNKNOWN | |
+| [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | UNKNOWN | |
+| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | UNKNOWN | |
+| [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | UNKNOWN | |
+| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | UNKNOWN | |
+| [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | UNKNOWN | |
+| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | UNKNOWN | |
+| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | |
+| [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | UNKNOWN | |
+| [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | UNKNOWN | |
+| [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | UNKNOWN | |
+| [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | UNKNOWN | |
+| [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | UNKNOWN | |
+| [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | UNKNOWN | |
+| [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | UNKNOWN | |
+| [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | UNKNOWN | |
+| [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | UNKNOWN | |
+| [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | UNKNOWN | |
+| [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | UNKNOWN | |
+| [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | UNKNOWN | |
+| [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | UNKNOWN | |
+| [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | UNKNOWN | |
+| [FS_MultiPack02](http://aminet.net/game/data/FS_MultiPack02.lha) | UNKNOWN | |
+| [FS_MultiPack03](http://aminet.net/game/data/FS_MultiPack03.lha) | UNKNOWN | |
+| [FS_MultiPack04](http://aminet.net/game/data/FS_MultiPack04.lha) | UNKNOWN | |
+| [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | UNKNOWN | |
+| [FS_MultiPack06](http://aminet.net/game/data/FS_MultiPack06.lha) | UNKNOWN | |
+| [FS_MultiPack07](http://aminet.net/game/data/FS_MultiPack07.lha) | UNKNOWN | |
+| [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | UNKNOWN | |
+| [FS_Nightfall](http://aminet.net/game/data/FS_Nightfall.lha) | UNKNOWN | |
+| [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | UNKNOWN | |
+| [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | UNKNOWN | |
+| [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | UNKNOWN | |
+| [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | UNKNOWN | |
+| [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | UNKNOWN | |
+| [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | UNKNOWN | |
+| [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | |
+| [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | UNKNOWN | |
+| [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | UNKNOWN | |
+| [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | UNKNOWN | |
+| [FS_competition](http://aminet.net/game/data/FS_competition.lha) | UNKNOWN | |
+| [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | UNKNOWN | |
+| [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | UNKNOWN | |
+| [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | UNKNOWN | |
+| [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | UNKNOWN | |
+| [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | UNKNOWN | |
+| [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | UNKNOWN | |
+| [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | UNKNOWN | |
+| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | UNKNOWN | |
+| [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | UNKNOWN | |
+| [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | UNKNOWN | |
+| [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | UNKNOWN | |
+| [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | UNKNOWN | |
+| [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | UNKNOWN | |
+| [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | UNKNOWN | |
+| [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | UNKNOWN | |
+| [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | UNKNOWN | |
+| [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | UNKNOWN | |
+| [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | UNKNOWN | |
+| [FX111](http://aminet.net/util/wb/FX111.lha) | UNKNOWN | |
+| [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | |
+| [Fairies](http://aminet.net/util/blank/Fairies.lha) | UNKNOWN | |
+| [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | UNKNOWN | |
+| [Famos](http://aminet.net/biz/dbase/Famos.lha) | UNKNOWN | |
+| [Famos](http://aminet.net/biz/dbase/Famos.lha) | FAILURE | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is SUCCESS. |
+| [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | UNKNOWN | |
+| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | UNKNOWN | |
+| [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | UNKNOWN | |
+| [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | UNKNOWN | |
+| [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | UNKNOWN | |
+| [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | UNKNOWN | |
+| [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | UNKNOWN | |
+| [FatePL](http://aminet.net/game/role/FatePL.lha) | UNKNOWN | |
+| [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | UNKNOWN | |
+| [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | UNKNOWN | |
+| [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | SUCCESS | |
+| [FileConv](http://aminet.net/util/conv/FileConv.lha) | UNKNOWN | |
+| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | UNKNOWN | |
+| [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS | |
+| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | |
+| [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | UNKNOWN | |
+| [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | UNKNOWN | |
+| [Filter](http://aminet.net/comm/mail/Filter.lha) | UNKNOWN | |
+| [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | UNKNOWN | |
+| [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | UNKNOWN | |
+| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | UNKNOWN | |
+| [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | UNKNOWN | |
+| [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | UNKNOWN | |
+| [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | UNKNOWN | |
+| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | Sound isn't supported. |
+| [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | |
+| [Flexy](http://aminet.net/dev/misc/Flexy.lha) | UNKNOWN | |
+| [Flowers](http://aminet.net/util/blank/Flowers.lha) | UNKNOWN | |
+| [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | UNKNOWN | |
+| [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | UNKNOWN | |
+| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | |
+| [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | UNKNOWN | |
+| [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | UNKNOWN | |
+| [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | |
+| [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | UNKNOWN | |
+| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | UNKNOWN | |
+| [Freedom](http://aminet.net/util/libs/Freedom.lha) | UNKNOWN | |
+| [French](http://aminet.net/text/misc/French.lha) | UNKNOWN | |
+| [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | UNKNOWN | |
+| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | UNKNOWN | |
+| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | UNKNOWN | |
+| [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | UNKNOWN | |
+| [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | UNKNOWN | |
+| [GALer21](http://aminet.net/driver/other/GALer21.lha) | UNKNOWN | |
+| [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | UNKNOWN | |
+| [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | UNKNOWN | |
+| [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | UNKNOWN | |
+| [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | UNKNOWN | |
+| [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | UNKNOWN | |
+| [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | UNKNOWN | |
+| [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | UNKNOWN | |
+| [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | UNKNOWN | |
+| [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | UNKNOWN | |
+| [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | UNKNOWN | |
+| [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | UNKNOWN | |
+| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | UNKNOWN | |
+| [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | UNKNOWN | |
+| [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | |
+| [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | UNKNOWN | |
+| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | UNKNOWN | |
+| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | UNKNOWN | |
+| [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | UNKNOWN | |
+| [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | UNKNOWN | |
+| [GList10](http://aminet.net/disk/misc/GList10.lha) | UNKNOWN | |
+| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | UNKNOWN | |
+| [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | UNKNOWN | |
+| [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | UNKNOWN | |
+| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | UNKNOWN | |
+| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | UNKNOWN | |
+| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | UNKNOWN | |
+| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | UNKNOWN | |
+| [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | UNKNOWN | |
+| [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | |
+| [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | UNKNOWN | |
+| [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | UNKNOWN | |
+| [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | UNKNOWN | |
+| [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | UNKNOWN | |
+| [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | UNKNOWN | |
+| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | UNKNOWN | |
+| [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | UNKNOWN | |
+| [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | UNKNOWN | |
+| [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | UNKNOWN | |
+| [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | UNKNOWN | |
+| [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | UNKNOWN | |
+| [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | UNKNOWN | |
+| [GeoWorld-Upd04](http://aminet.net/misc/edu/GeoWorld-Upd04.lha) | UNKNOWN | |
+| [GeoWorld-Upd05](http://aminet.net/misc/edu/GeoWorld-Upd05.lha) | UNKNOWN | |
+| [GeoWorld-Upd06](http://aminet.net/misc/edu/GeoWorld-Upd06.lha) | UNKNOWN | |
+| [GeoWorld-Upd07](http://aminet.net/misc/edu/GeoWorld-Upd07.lha) | UNKNOWN | |
+| [GeoWorld-Upd08](http://aminet.net/misc/edu/GeoWorld-Upd08.lha) | UNKNOWN | |
+| [GeoWorld-Upd09](http://aminet.net/misc/edu/GeoWorld-Upd09.lha) | UNKNOWN | |
+| [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | UNKNOWN | |
+| [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | UNKNOWN | |
+| [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | UNKNOWN | |
+| [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | UNKNOWN | |
+| [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | UNKNOWN | |
+| [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | UNKNOWN | |
+| [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | UNKNOWN | |
+| [German](http://aminet.net/text/misc/German.lha) | UNKNOWN | |
+| [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | UNKNOWN | |
+| [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | UNKNOWN | |
+| [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | UNKNOWN | |
+| [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | UNKNOWN | |
+| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | UNKNOWN | |
+| [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | UNKNOWN | |
+| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | UNKNOWN | |
+| [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | UNKNOWN | |
+| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | UNKNOWN | |
+| [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS | |
+| [GetSize](http://aminet.net/util/cli/GetSize.lha) | UNKNOWN | |
+| [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | UNKNOWN | |
+| [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | UNKNOWN | |
+| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | UNKNOWN | |
+| [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | UNKNOWN | |
+| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | UNKNOWN | |
+| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | UNKNOWN | |
+| [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | UNKNOWN | |
+| [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | UNKNOWN | |
+| [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | UNKNOWN | |
+| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | UNKNOWN | |
+| [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | UNKNOWN | |
+| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | UNKNOWN | |
+| [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | UNKNOWN | |
+| [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | UNKNOWN | |
+| [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | UNKNOWN | |
+| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | |
+| [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | |
+| [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | UNKNOWN | |
+| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | UNKNOWN | |
+| [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | UNKNOWN | |
+| [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | UNKNOWN | |
+| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | UNKNOWN | |
+| [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | UNKNOWN | |
+| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | UNKNOWN | |
+| [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | UNKNOWN | |
+| [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | UNKNOWN | |
+| [HF1](http://aminet.net/game/2play/HF1.lha) | UNKNOWN | |
+| [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | UNKNOWN | |
+| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | UNKNOWN | |
+| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | UNKNOWN | |
+| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | UNKNOWN | |
+| [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | UNKNOWN | |
+| [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | UNKNOWN | |
+| [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | UNKNOWN | |
+| [HQMM](http://aminet.net/game/edit/HQMM.lha) | UNKNOWN | |
+| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | UNKNOWN | |
+| [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | UNKNOWN | |
+| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | UNKNOWN | |
+| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | UNKNOWN | |
+| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | UNKNOWN | |
+| [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | UNKNOWN | |
+| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | UNKNOWN | |
+| [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | UNKNOWN | |
+| [HTTX](http://aminet.net/comm/www/HTTX.lha) | UNKNOWN | |
+| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | |
+| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | |
+| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS | |
+| [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS | |
+| [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS | |
+| [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS | |
+| [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS | |
+| [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS | |
+| [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | |
+| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | |
+| [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | |
+| [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | |
+| [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | |
+| [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS | |
+| [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | |
+| [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | |
+| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | |
+| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | |
+| [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | |
+| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | |
+| [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | |
+| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | |
+| [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS | |
+| [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | |
+| [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | |
+| [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | |
+| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | |
+| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | |
+| [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | |
+| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | |
+| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | UNKNOWN | |
+| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | UNKNOWN | |
+| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | UNKNOWN | |
+| [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | UNKNOWN | |
+| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | UNKNOWN | |
+| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | UNKNOWN | |
+| [Henry](http://aminet.net/comm/irc/Henry.lha) | UNKNOWN | |
+| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | UNKNOWN | |
+| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | UNKNOWN | |
+| [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | UNKNOWN | |
+| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | UNKNOWN | |
+| [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | UNKNOWN | |
+| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | UNKNOWN | |
+| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | UNKNOWN | |
+| [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | |
+| [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | UNKNOWN | |
+| [Homer15](http://aminet.net/util/wb/Homer15.lha) | UNKNOWN | |
+| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | UNKNOWN | |
+| [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | UNKNOWN | |
+| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | UNKNOWN | |
+| [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | UNKNOWN | |
+| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | UNKNOWN | |
+| [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | UNKNOWN | |
+| [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | UNKNOWN | |
+| [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | UNKNOWN | |
+| [HydraBBSu2](http://aminet.net/comm/bbs/HydraBBSu2.lha) | UNKNOWN | |
+| [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | UNKNOWN | |
+| [HydraBBSu4](http://aminet.net/comm/bbs/HydraBBSu4.lha) | UNKNOWN | |
+| [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | UNKNOWN | |
+| [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | UNKNOWN | |
+| [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | UNKNOWN | |
+| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | UNKNOWN | |
+| [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | UNKNOWN | |
+| [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | UNKNOWN | |
+| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | UNKNOWN | |
+| [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | UNKNOWN | |
+| [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | UNKNOWN | |
+| [IBrowse1.02-1.1-68020](http://aminet.net/comm/www/IBrowse1.02-1.1-68020.lha) | UNKNOWN | |
+| [IBrowse1.1-1.11-68000](http://aminet.net/comm/www/IBrowse1.1-1.11-68000.lha) | UNKNOWN | |
+| [IBrowse1.1-1.11-68020](http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha) | UNKNOWN | |
+| [IBrowse1.x-1.22-68000](http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha) | UNKNOWN | |
+| [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | UNKNOWN | |
+| [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | UNKNOWN | |
+| [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | UNKNOWN | |
+| [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | UNKNOWN | |
+| [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | |
+| [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | UNKNOWN | |
+| [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | UNKNOWN | |
+| [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | UNKNOWN | |
+| [ICS101](http://aminet.net/driver/other/ICS101.lha) | UNKNOWN | |
+| [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | SUCCESS | |
+| [ICS](http://aminet.net/driver/other/ICS.lha) | UNKNOWN | |
+| [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | UNKNOWN | |
+| [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | UNKNOWN | |
+| [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | UNKNOWN | |
+| [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | UNKNOWN | |
+| [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | UNKNOWN | |
+| [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | UNKNOWN | |
+| [IFX](http://aminet.net/util/cdity/IFX.lha) | UNKNOWN | |
+| [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | UNKNOWN | |
+| [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | UNKNOWN | |
+| [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | UNKNOWN | |
+| [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | UNKNOWN | |
+| [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | UNKNOWN | |
+| [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | UNKNOWN | |
+| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | UNKNOWN | |
+| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | UNKNOWN | |
+| [ISEP](http://aminet.net/util/misc/ISEP.lha) | UNKNOWN | |
+| [IT2000](http://aminet.net/game/strat/IT2000.lha) | UNKNOWN | |
+| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | UNKNOWN | |
+| [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | UNKNOWN | |
+| [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | UNKNOWN | |
+| [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | UNKNOWN | |
+| [IT_2](http://aminet.net/game/strat/IT_2.lha) | UNKNOWN | |
+| [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | UNKNOWN | |
+| [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | UNKNOWN | |
+| [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | UNKNOWN | |
+| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | UNKNOWN | |
+| [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | UNKNOWN | |
+| [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | UNKNOWN | |
+| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | UNKNOWN | |
+| [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | |
+| [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | |
+| [IconManager](http://aminet.net/util/wb/IconManager.lha) | UNKNOWN | |
+| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | UNKNOWN | |
+| [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS | |
+| [IconV9](http://aminet.net/dev/lang/IconV9.lha) | UNKNOWN | |
+| [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | UNKNOWN | |
+| [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | SUCCESS | |
+| [IdB](http://aminet.net/gfx/misc/IdB.lha) | UNKNOWN | |
+| [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | |
+| [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | UNKNOWN | |
+| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | UNKNOWN | |
+| [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | UNKNOWN | |
+| [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | UNKNOWN | |
+| [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | UNKNOWN | |
+| [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | UNKNOWN | |
+| [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | UNKNOWN | |
+| [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | UNKNOWN | |
+| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | |
+| [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | UNKNOWN | |
+| [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | UNKNOWN | |
+| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | |
+| [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | UNKNOWN | |
+| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | UNKNOWN | |
+| [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | UNKNOWN | |
+| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | UNKNOWN | |
+| [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | UNKNOWN | |
+| [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | UNKNOWN | |
+| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | |
+| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | |
+| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | UNKNOWN | |
+| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | |
+| [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | |
+| [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | UNKNOWN | |
+| [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | UNKNOWN | |
+| [Installer](http://aminet.net/util/misc/Installer.lha) | UNKNOWN | |
+| [Installer](http://aminet.net/util/sys/Installer.lha) | UNKNOWN | |
+| [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | UNKNOWN | |
+| [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | UNKNOWN | |
+| [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | |
+| [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | UNKNOWN | |
+| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | |
+| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | UNKNOWN | |
+| [Irritator](http://aminet.net/util/wb/Irritator.lha) | UNKNOWN | |
+| [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | UNKNOWN | |
+| [Istar](http://aminet.net/dev/misc/Istar.lha) | UNKNOWN | |
+| [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | UNKNOWN | |
+| [Ital299](http://aminet.net/text/misc/Ital299.lha) | UNKNOWN | |
+| [Ital301](http://aminet.net/text/misc/Ital301.lha) | UNKNOWN | |
+| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | FAILURE | Broken script. Unterminated tackon. |
+| [JLE](http://aminet.net/misc/misc/JLE.lha) | UNKNOWN | |
+| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | UNKNOWN | |
+| [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | UNKNOWN | |
+| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | UNKNOWN | |
+| [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | UNKNOWN | |
+| [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | UNKNOWN | |
+| [JanoEditor](http://aminet.net/text/edit/JanoEditor.lha) | UNKNOWN | |
+| [JanoEditor_MOS](http://aminet.net/text/edit/JanoEditor_MOS.lha) | UNKNOWN | |
+| [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | UNKNOWN | |
+| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | UNKNOWN | |
+| [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | UNKNOWN | |
+| [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | UNKNOWN | |
+| [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | |
+| [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | UNKNOWN | |
+| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | |
+| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | UNKNOWN | |
+| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | |
+| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | UNKNOWN | |
+| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | UNKNOWN | |
+| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | UNKNOWN | |
+| [KaiClock](http://aminet.net/util/time/KaiClock.lha) | UNKNOWN | |
+| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | UNKNOWN | |
+| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | UNKNOWN | |
+| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | UNKNOWN | |
+| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | UNKNOWN | |
+| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | UNKNOWN | |
+| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | UNKNOWN | |
+| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | UNKNOWN | |
+| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | UNKNOWN | |
+| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | UNKNOWN | |
+| [Klotz](http://aminet.net/game/wb/Klotz.lha) | UNKNOWN | |
+| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | UNKNOWN | |
+| [Knack116](http://aminet.net/util/arc/Knack116.lha) | UNKNOWN | |
+| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | UNKNOWN | |
+| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | UNKNOWN | |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | |
+| [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | UNKNOWN | |
+| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | UNKNOWN | |
+| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | UNKNOWN | |
+| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | UNKNOWN | |
+| [LCR](http://aminet.net/comm/misc/LCR.lha) | UNKNOWN | |
+| [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | UNKNOWN | |
+| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | UNKNOWN | |
+| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | UNKNOWN | |
+| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | UNKNOWN | |
+| [LOON02](http://aminet.net/game/hint/LOON02.lha) | UNKNOWN | |
+| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | UNKNOWN | |
+| [LSD42](http://aminet.net/game/hint/LSD42.lha) | UNKNOWN | |
+| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | UNKNOWN | |
+| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | UNKNOWN | |
+| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | UNKNOWN | |
+| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | UNKNOWN | |
+| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | UNKNOWN | |
+| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | UNKNOWN | |
+| [Latin](http://aminet.net/text/misc/Latin.lha) | UNKNOWN | |
+| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | UNKNOWN | |
+| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | UNKNOWN | |
+| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | UNKNOWN | |
+| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | UNKNOWN | |
+| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | UNKNOWN | |
+| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | UNKNOWN | |
+| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | |
+| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | UNKNOWN | |
+| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | UNKNOWN | |
+| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | UNKNOWN | |
+| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | UNKNOWN | |
+| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | UNKNOWN | |
+| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | UNKNOWN | |
+| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | UNKNOWN | |
+| [Ling](http://aminet.net/util/misc/Ling.lha) | UNKNOWN | |
+| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | UNKNOWN | |
+| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | UNKNOWN | |
+| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | UNKNOWN | |
+| [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | UNKNOWN | |
+| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | UNKNOWN | |
+| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | UNKNOWN | |
+| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | |
+| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | UNKNOWN | |
+| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | UNKNOWN | |
+| [Login](http://aminet.net/comm/irc/Login.lha) | UNKNOWN | |
+| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | UNKNOWN | |
+| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | UNKNOWN | |
+| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | UNKNOWN | |
+| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | UNKNOWN | |
+| [Loves](http://aminet.net/misc/misc/Loves.lha) | UNKNOWN | |
+| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | |
+| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | UNKNOWN | |
+| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | |
+| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | |
+| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | UNKNOWN | |
+| [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | UNKNOWN | |
+| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | UNKNOWN | |
+| [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | UNKNOWN | |
+| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | UNKNOWN | |
+| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | UNKNOWN | |
+| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | UNKNOWN | |
+| [MBlank](http://aminet.net/util/blank/MBlank.lha) | UNKNOWN | |
+| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | UNKNOWN | |
+| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | UNKNOWN | |
+| [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | UNKNOWN | |
+| [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | |
+| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | UNKNOWN | |
+| [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | |
+| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | |
+| [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | UNKNOWN | |
+| [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | UNKNOWN | |
+| [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | |
+| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | |
+| [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS | |
+| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | |
+| [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | |
+| [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | |
+| [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | UNKNOWN | |
+| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | UNKNOWN | |
+| [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | |
+| [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | |
+| [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | UNKNOWN | |
+| [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | UNKNOWN | |
+| [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | SUCCESS | |
+| [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS | |
+| [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | SUCCESS | |
+| [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | UNKNOWN | |
+| [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | SUCCESS | |
+| [MCC_SettingsWi](http://aminet.net/dev/mui/MCC_SettingsWi.lha) | SUCCESS | |
+| [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | SUCCESS | |
+| [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | UNKNOWN | |
+| [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | UNKNOWN | |
+| [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | UNKNOWN | |
+| [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | |
+| [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | |
+| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | |
+| [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | |
+| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | UNKNOWN | |
+| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | UNKNOWN | |
+| [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | UNKNOWN | |
+| [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | UNKNOWN | |
+| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | |
+| [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | |
+| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | UNKNOWN | |
+| [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | UNKNOWN | |
+| [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | UNKNOWN | |
+| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | UNKNOWN | |
+| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | UNKNOWN | |
+| [MCF_Buttons](http://aminet.net/comm/tcp/MCF_Buttons.lha) | UNKNOWN | |
+| [MCP130](http://aminet.net/util/cdity/MCP130.lha) | UNKNOWN | |
+| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | |
+| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | UNKNOWN | |
+| [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | UNKNOWN | |
+| [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | UNKNOWN | |
+| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | UNKNOWN | |
+| [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | UNKNOWN | |
+| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | UNKNOWN | |
+| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | UNKNOWN | |
+| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | UNKNOWN | |
+| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | UNKNOWN | |
+| [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | UNKNOWN | |
+| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | UNKNOWN | |
+| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | UNKNOWN | |
+| [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | UNKNOWN | |
+| [MMULib](http://aminet.net/util/libs/MMULib.lha) | UNKNOWN | |
+| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | Broken script, malpositioned parenthesis and naked '/'. |
+| [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | UNKNOWN | |
+| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | UNKNOWN | |
+| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | UNKNOWN | |
+| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | UNKNOWN | |
+| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | UNKNOWN | |
+| [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | |
+| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | UNKNOWN | |
+| [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | UNKNOWN | |
+| [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | UNKNOWN | |
+| [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | UNKNOWN | |
+| [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | UNKNOWN | |
+| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | UNKNOWN | |
+| [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | UNKNOWN | |
+| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | UNKNOWN | |
+| [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | UNKNOWN | |
+| [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | UNKNOWN | |
+| [MPhone](http://aminet.net/comm/misc/MPhone.lha) | UNKNOWN | |
+| [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | |
+| [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | UNKNOWN | |
+| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | UNKNOWN | |
+| [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | UNKNOWN | |
+| [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | UNKNOWN | |
+| [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | UNKNOWN | |
+| [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | UNKNOWN | |
+| [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | UNKNOWN | |
+| [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | UNKNOWN | |
+| [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | |
+| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | UNKNOWN | |
+| [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | |
+| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | UNKNOWN | |
+| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | UNKNOWN | |
+| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | UNKNOWN | |
+| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | UNKNOWN | |
+| [MUIMine100](http://aminet.net/game/think/MUIMine100.lha) | UNKNOWN | |
+| [MUIMine](http://aminet.net/game/think/MUIMine.lha) | UNKNOWN | |
+| [MUIMine_v1.2_P](http://aminet.net/game/think/MUIMine_v1.2_P.lha) | UNKNOWN | |
+| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | UNKNOWN | |
+| [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | UNKNOWN | |
+| [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | UNKNOWN | |
+| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | UNKNOWN | |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | UNKNOWN | |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | Broken if statement. |
+| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | UNKNOWN | |
+| [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | UNKNOWN | |
+| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | UNKNOWN | |
+| [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | |
+| [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | UNKNOWN | |
+| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | UNKNOWN | |
+| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | UNKNOWN | |
+| [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | UNKNOWN | |
+| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | UNKNOWN | |
+| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | UNKNOWN | |
+| [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | UNKNOWN | |
+| [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | UNKNOWN | |
+| [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | UNKNOWN | |
+| [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | UNKNOWN | |
+| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | UNKNOWN | |
+| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | UNKNOWN | |
+| [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | UNKNOWN | |
+| [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | UNKNOWN | |
+| [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | UNKNOWN | |
+| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS | |
+| [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | UNKNOWN | |
+| [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | UNKNOWN | |
+| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | UNKNOWN | |
+| [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | UNKNOWN | |
+| [Magyar](http://aminet.net/util/sys/Magyar.lha) | UNKNOWN | |
+| [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | UNKNOWN | |
+| [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | UNKNOWN | |
+| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | UNKNOWN | |
+| [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | UNKNOWN | |
+| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | UNKNOWN | |
+| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | UNKNOWN | |
+| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | UNKNOWN | |
+| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | |
+| [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | UNKNOWN | |
+| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | |
+| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | UNKNOWN | |
+| [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | UNKNOWN | |
+| [Marryampic](http://aminet.net/game/think/Marryampic.lha) | UNKNOWN | |
+| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | UNKNOWN | |
+| [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | UNKNOWN | |
+| [MathMission](http://aminet.net/misc/math/MathMission.lha) | UNKNOWN | |
+| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | UNKNOWN | |
+| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | UNKNOWN | |
+| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | |
+| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | UNKNOWN | |
+| [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | UNKNOWN | |
+| [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | UNKNOWN | |
+| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | UNKNOWN | |
+| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | UNKNOWN | |
+| [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | UNKNOWN | |
+| [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | UNKNOWN | |
+| [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | UNKNOWN | |
+| [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | UNKNOWN | |
+| [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | UNKNOWN | |
+| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | UNKNOWN | |
+| [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | |
+| [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | UNKNOWN | |
+| [Medication](http://aminet.net/driver/other/Medication.lha) | UNKNOWN | |
+| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | UNKNOWN | |
+| [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | UNKNOWN | |
+| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | UNKNOWN | |
+| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | UNKNOWN | |
+| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | UNKNOWN | |
+| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | UNKNOWN | |
+| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | UNKNOWN | |
+| [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | UNKNOWN | |
+| [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | UNKNOWN | |
+| [Messie](http://aminet.net/driver/other/Messie.lha) | UNKNOWN | |
+| [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | UNKNOWN | |
+| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | |
+| [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | UNKNOWN | |
 | [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | Partially | Script contains a bug that makes MorphOS crash when using the CBM installer (or rather after, when trying to delete files). It works after fix. |
-| [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | Not tested | |
-| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | Not tested | |
-| [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | Not tested | |
-| [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | Not tested | |
-| [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | Not tested | |
-| [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | Not tested | |
-| [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | Not tested | |
-| [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | Not tested | |
-| [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | Not tested | |
-| [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | Not tested | |
-| [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | Not tested | |
-| [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | Not tested | |
-| [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | Not tested | |
-| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | Not tested | |
-| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | Not tested | |
-| [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | Not tested | |
-| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | Working | |
-| [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | Working | |
-| [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | Not tested | |
-| [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | Not tested | |
-| [Mine](http://aminet.net/game/think/Mine.lha) | Not tested | |
-| [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | Not tested | |
-| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | Not tested | |
-| [Misc](http://aminet.net/util/misc/Misc.lha) | Not tested | |
-| [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | Not tested | |
-| [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | Not tested | |
-| [ModePro](http://aminet.net/util/cdity/ModePro.lha) | Not tested | |
-| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | Not tested | |
-| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | Working | |
-| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | Not tested | |
-| [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | Working | |
-| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | Not tested | |
-| [Monitor](http://aminet.net/util/moni/Monitor.lha) | Not tested | |
-| [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | Not tested | |
-| [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | Not tested | |
-| [Moods10](http://aminet.net/util/wb/Moods10.lha) | Not tested | |
-| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | Not tested | |
-| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | Not tested | |
-| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | Not tested | |
-| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | Not tested | |
-| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | Not tested | |
-| [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | Not tested | |
-| [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | Not tested | |
-| [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | Not tested | |
-| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | Not tested | |
-| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | Not working | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is Working. |
-| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | Not tested | |
-| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | Not tested | |
-| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | Working | |
-| [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | Not tested | |
-| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | Not tested | |
-| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | Not tested | |
-| [MyFont](http://aminet.net/util/cli/MyFont.lha) | Not tested | |
-| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | Working | |
-| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | Not tested | |
-| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | Not tested | |
-| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | Not tested | |
-| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | Not tested | |
-| [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | Not tested | |
-| [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | Not tested | |
-| [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | Not tested | |
-| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | Not tested | |
-| [NameDay](http://aminet.net/util/misc/NameDay.lha) | Not tested | |
-| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | Not tested | |
-| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | Not tested | |
-| [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | Not tested | |
-| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | Not tested | |
-| [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | Not tested | |
-| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | Not tested | |
-| [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | Working | |
-| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | Working | |
-| [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | Not tested | |
-| [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | Working | |
-| [Netface](http://aminet.net/comm/misc/Netface.lha) | Not tested | |
-| [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | Working | |
-| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | Not tested | |
-| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | Not tested | |
-| [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | Not tested | |
-| [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | Not tested | |
-| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | Not tested | |
-| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | Not tested | |
-| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | Not tested | |
-| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | Not tested | |
-| [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | Not tested | |
-| [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | Not tested | |
-| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | Working | |
-| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | Not tested | |
-| [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | Working | |
-| [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | Not tested | |
-| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | Not tested | |
-| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | Working | |
-| [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | Not tested | |
-| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | Not tested | |
-| [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | Not tested | |
-| [Noughts](http://aminet.net/game/think/Noughts.lha) | Not tested | |
-| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | Not tested | |
-| [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | Not tested | |
-| [ON](http://aminet.net/comm/irc/ON.lha) | Not tested | |
-| [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | Working | |
-| [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | Not tested | |
-| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | Not tested | |
-| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | Not tested | |
-| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | Not tested | |
-| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | Not tested | |
-| [Offset](http://aminet.net/dev/misc/Offset.lha) | Not tested | |
-| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | Not tested | |
-| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | Not working | Broken if statement |
-| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | Not tested | |
-| [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | Not tested | |
-| [OneLine](http://aminet.net/text/misc/OneLine.lha) | Not tested | |
-| [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | Working | |
-| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | Working | |
-| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | Not tested | |
-| [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | Working | |
-| [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | Not tested | |
-| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | Not tested | |
-| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | Not tested | |
-| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | Not tested | |
-| [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | Not tested | |
-| [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | Not tested | |
-| [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | Not tested | |
-| [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | Not tested | |
-| [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | Not tested | |
-| [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | Not tested | |
-| [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | Not tested | |
-| [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | Not tested | |
-| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | Working | |
-| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | Not tested | |
-| [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | Not tested | |
-| [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | Not tested | |
-| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | Not tested | |
-| [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | Not tested | |
-| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | Not tested | |
-| [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | Not tested | |
-| [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | Not tested | |
-| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | Not tested | |
-| [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | Not tested | |
-| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | Not tested | |
-| [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | Not tested | |
-| [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | Not tested | |
-| [PCall175](http://aminet.net/comm/misc/PCall175.lha) | Not tested | |
-| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | Not tested | |
-| [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | Not tested | |
-| [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | Not tested | |
-| [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | Not tested | |
-| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | Not tested | |
-| [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | Not tested | |
-| [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | Not tested | |
-| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | Not tested | |
-| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | Not tested | |
-| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | Not tested | |
-| [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | Not tested | |
-| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | Not tested | |
-| [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | Not tested | |
-| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | Not tested | |
-| [PLog](http://aminet.net/comm/amiex/PLog.lha) | Working | |
-| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | Not tested | |
-| [PMU](http://aminet.net/misc/misc/PMU.lha) | Not tested | |
-| [PManager](http://aminet.net/dev/misc/PManager.lha) | Not tested | |
-| [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | Not tested | |
-| [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | Not tested | |
-| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | Not tested | |
-| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | Not tested | |
-| [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | Not tested | |
-| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | Not tested | |
-| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | Not tested | |
-| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | Working | |
-| [PPMC](http://aminet.net/util/pack/PPMC.lha) | Not tested | |
-| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | Not tested | |
-| [PPS](http://aminet.net/util/boot/PPS.lha) | Not tested | |
-| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | Not tested | |
-| [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | Working | |
-| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | Not tested | |
-| [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | Not tested | |
-| [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | Not tested | |
-| [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | Not tested | |
-| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | Not tested | |
-| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | Not tested | |
-| [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | Not tested | |
-| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | Not tested | |
-| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | Working | |
-| [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | Not tested | |
-| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | Not tested | |
-| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | Not tested | |
-| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | Not tested | |
-| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | Not tested | |
-| [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | Not tested | |
-| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | Not tested | |
-| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | Working | |
-| [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | Not tested | |
-| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | Not tested | |
-| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | Not tested | |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | Not tested | |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | Not working | Broken beyond the scope of this table. |
-| [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | Not tested | |
-| [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | Not tested | |
-| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | Not tested | |
-| [PicShow](http://aminet.net/gfx/show/PicShow.lha) | Working | |
-| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | Not tested | |
-| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | Not tested | |
-| [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | Not tested | |
-| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | Not tested | |
-| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | Not tested | |
-| [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | Not tested | |
-| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | Not tested | |
-| [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | Not tested | |
-| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | Not tested | |
-| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | Not tested | |
-| [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | Not tested | |
-| [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | Not tested | |
-| [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | Not tested | |
-| [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | Working | |
-| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | Not tested | |
-| [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | Not tested | |
-| [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | Working | |
-| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | Not tested | |
-| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | Not tested | |
-| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | Not tested | |
-| [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | Working | |
-| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | Not tested | |
-| [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | Not tested | |
-| [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | Not tested | |
-| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | Not tested | |
-| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | Not tested | |
-| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | Working | |
-| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | Not tested | |
-| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | Not tested | |
-| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | Not tested | |
-| [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | Not tested | |
-| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | Not tested | |
-| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | Not tested | |
-| [Predator](http://aminet.net/misc/sci/Predator.lha) | Not tested | |
-| [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | Working | |
-| [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | Not tested | |
-| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | Not tested | |
-| [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | Not tested | |
-| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | Not tested | |
-| [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | Not tested | |
-| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | Not tested | |
-| [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | Not tested | |
-| [Promotor](http://aminet.net/util/cdity/Promotor.lha) | Not tested | |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | Not tested | |
-| [Publican](http://aminet.net/util/misc/Publican.lha) | Not tested | |
-| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | Not tested | |
-| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | Not tested | |
-| [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | Not tested | |
-| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | Not tested | |
-| [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | Not tested | |
-| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | Not tested | |
-| [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | Not tested | |
-| [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | Not tested | |
-| [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | Not tested | |
-| [Python152](http://aminet.net/dev/lang/Python152.lha) | Not tested | |
-| [Python16](http://aminet.net/dev/lang/Python16.lha) | Not tested | |
-| [Python20](http://aminet.net/dev/lang/Python20.lha) | Not tested | |
-| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | Not tested | |
-| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | Not tested | |
-| [QED098](http://aminet.net/mus/midi/QED098.lha) | Not tested | |
-| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | Working | |
-| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | Not tested | |
-| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | Not tested | |
-| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | Not tested | |
-| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | Not tested | |
-| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | Not tested | |
-| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | Not tested | |
-| [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | Not tested | |
-| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | Not tested | |
-| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | Not tested | |
-| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | Not tested | |
-| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | Working | |
-| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | Not tested | |
-| [RCON](http://aminet.net/util/shell/RCON.lha) | Not tested | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | Not tested | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | Not working | Broken script. Uses uncommented naked 'else'. Not a keyword. |
-| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | Working | |
-| [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | Not tested | |
-| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | Not tested | |
-| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | Not tested | |
-| [RExpand](http://aminet.net/text/misc/RExpand.lha) | Not tested | |
-| [RFS275](http://aminet.net/comm/fido/RFS275.lha) | Working | |
-| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | Not tested | |
-| [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | Not tested | |
-| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | Not tested | |
-| [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | Not tested | |
-| [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | Working | |
-| [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | Working | |
-| [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | Not tested | |
-| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | Not tested | |
-| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | Not tested | |
-| [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | Not tested | |
-| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | Not tested | |
-| [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | Not tested | |
-| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | Not tested | |
-| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | Not tested | |
-| [RalePitz](http://aminet.net/game/think/RalePitz.lha) | Not tested | |
-| [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | Not tested | |
-| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | Not tested | |
-| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | Not tested | |
-| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | Not tested | |
-| [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | Not tested | |
-| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | Not tested | |
-| [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | Not tested | |
-| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | Not tested | |
-| [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | Working | |
-| [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | Not tested | |
-| [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | Working | |
-| [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | Not tested | |
-| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | Not tested | |
-| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | Not tested | |
-| [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | Not tested | |
-| [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | Not tested | |
-| [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | Not tested | |
-| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | Not tested | |
-| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | Not tested | |
-| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | Working | |
-| [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | Working | |
-| [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | Working | |
-| [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | Not tested | |
-| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | Not tested | |
-| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | Not tested | |
-| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | Working | |
-| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | Not tested | |
-| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | Not tested | |
-| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | Not tested | |
-| [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | Not tested | |
-| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | Not tested | |
-| [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | Working | |
-| [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | Not tested | |
-| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | Not tested | |
-| [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | Working | |
-| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | Not tested | |
-| [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | Not tested | |
-| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | Not tested | |
-| [RubbDump](http://aminet.net/util/app/RubbDump.lha) | Not tested | |
-| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | Not tested | |
-| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | Not tested | |
-| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | Not tested | |
-| [Runner12](http://aminet.net/util/wb/Runner12.lha) | Not tested | |
-| [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | Not tested | |
-| [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | Not tested | |
-| [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | Working | |
-| [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | Not tested | |
-| [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | Not tested | |
-| [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | Not tested | |
-| [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | Working | |
-| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | Not tested | |
-| [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | Not tested | |
-| [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | Not tested | |
-| [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | Not tested | |
-| [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | Not tested | |
-| [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | Not tested | |
-| [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | Working | |
-| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | Not tested | |
-| [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | Not tested | |
-| [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | Not tested | |
-| [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | Not tested | |
-| [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | Not tested | |
-| [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | Not tested | |
-| [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | Not tested | |
-| [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | Not tested | |
-| [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | Not tested | |
-| [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | Not tested | |
-| [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | Not tested | |
-| [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | Not tested | |
-| [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | Working | |
-| [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | Working | |
-| [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | Working | |
-| [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | Working | |
-| [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | Working | |
-| [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | Working | |
-| [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | Working | |
-| [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | Working | |
-| [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | Working | |
-| [SOpt](http://aminet.net/dev/basic/SOpt.lha) | Not tested | |
-| [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | Not tested | |
-| [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | Not tested | |
-| [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | Not tested | |
-| [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | Not tested | |
-| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | Working | |
-| [SSClock](http://aminet.net/util/boot/SSClock.lha) | Not tested | |
-| [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | Not tested | |
-| [ST210](http://aminet.net/driver/print/ST210.lha) | Not tested | |
-| [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | Not tested | |
-| [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | Not tested | |
-| [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | Not tested | |
-| [STFax3035Upd](http://aminet.net/comm/misc/STFax3035Upd.lha) | Not tested | |
-| [STFax3036Upd](http://aminet.net/comm/misc/STFax3036Upd.lha) | Not tested | |
-| [STFax3036bUpd](http://aminet.net/comm/misc/STFax3036bUpd.lha) | Not tested | |
-| [STFax3037Upd](http://aminet.net/comm/misc/STFax3037Upd.lha) | Not tested | |
-| [STFax3038Upd](http://aminet.net/comm/misc/STFax3038Upd.lha) | Not tested | |
-| [STFax31Upd](http://aminet.net/comm/misc/STFax31Upd.lha) | Not tested | |
-| [STFax32bUpd](http://aminet.net/comm/misc/STFax32bUpd.lha) | Not tested | |
-| [STFax33bUpd](http://aminet.net/comm/misc/STFax33bUpd.lha) | Not tested | |
-| [STFax34Upd](http://aminet.net/comm/misc/STFax34Upd.lha) | Not tested | |
-| [STFax35Upd](http://aminet.net/comm/misc/STFax35Upd.lha) | Not tested | |
-| [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | Not tested | |
-| [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | Not tested | |
-| [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | Not tested | |
-| [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | Not tested | |
-| [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | Not tested | |
-| [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | Not tested | |
-| [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | Not tested | |
-| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | Not tested | |
-| [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | Not tested | |
-| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | Not tested | |
-| [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | Not tested | |
-| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | Not tested | |
-| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | Working | |
-| [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | Not tested | |
-| [Safe](http://aminet.net/util/virus/Safe.lha) | Not tested | |
-| [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | Not tested | |
-| [SamX26](http://aminet.net/mus/midi/SamX26.lha) | Not tested | |
-| [SampleE](http://aminet.net/mus/edit/SampleE.lha) | Not tested | |
-| [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | Working | |
-| [SavePage](http://aminet.net/comm/www/SavePage.lha) | Not tested | |
-| [Savvy](http://aminet.net/comm/net/Savvy.lha) | Not tested | |
-| [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | Not tested | |
-| [Scalos](http://aminet.net/util/wb/Scalos.lha) | Not tested | |
-| [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | Not tested | |
-| [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | Not tested | |
-| [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | Not tested | |
-| [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | Not tested | |
-| [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | Working | |
-| [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | Not tested | |
-| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | Not tested | |
-| [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | Not tested | |
-| [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | Working | |
-| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | Not tested | |
-| [Sched120](http://aminet.net/biz/misc/Sched120.lha) | Working | |
-| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | Not tested | |
-| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | Not tested | |
-| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | Not working | Broken script. Runaway prompt option. Works after fix. |
-| [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | Not tested | |
-| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | Not tested | |
-| [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | Working | |
-| [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | Not tested | |
-| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | Not tested | |
-| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | Not tested | |
-| [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | Not tested | |
-| [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | Not tested | |
-| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | Not tested | |
-| [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | Not tested | |
-| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | Not tested | |
-| [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | Not tested | |
-| [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | Not tested | |
-| [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | Not tested | |
-| [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | Not tested | |
-| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | Working | |
-| [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | Not tested | |
-| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | Not tested | |
-| [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | Not tested | |
-| [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | Not tested | |
-| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | Not tested | |
-| [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | Working | |
-| [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | Not tested | |
-| [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | Not tested | |
-| [SetDST](http://aminet.net/util/time/SetDST.lha) | Not tested | |
-| [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | Not tested | |
-| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | Not tested | |
-| [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | Not tested | |
-| [Shania](http://aminet.net/util/wb/Shania.lha) | Not tested | |
-| [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | Not tested | |
-| [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | Not tested | |
-| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | Not tested | |
-| [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | Not tested | |
-| [Shooter](http://aminet.net/game/demo/Shooter.lha) | Not tested | |
-| [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | Not tested | |
-| [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | Not tested | |
-| [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | Not tested | |
-| [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | Not tested | |
-| [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | Not tested | |
-| [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | Not tested | |
-| [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | Not tested | |
-| [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | Not tested | |
-| [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | Not tested | |
-| [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | Working | |
-| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | Not tested | |
-| [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | Not tested | |
-| [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | Not tested | |
-| [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | Not tested | |
-| [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | Not tested | |
-| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | Not tested | |
-| [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | Not tested | |
-| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | Not tested | |
-| [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | Not tested | |
-| [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | Not tested | |
-| [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | Not tested | |
-| [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | Not tested | |
-| [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | Not tested | |
-| [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | Not tested | |
-| [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | Not tested | |
-| [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | Not tested | |
-| [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | Not tested | |
-| [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | Not tested | |
-| [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | Not tested | |
-| [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | Not tested | |
-| [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | Not tested | |
-| [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | Working | |
-| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | Working | Sound isn't supported. |
-| [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | Not tested | |
-| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | Not tested | |
-| [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | Not tested | |
-| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | Not tested | |
-| [Snapper](http://aminet.net/util/misc/Snapper.lha) | Not tested | |
-| [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | Not tested | |
-| [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | Not tested | |
-| [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | Not tested | |
-| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | Not tested | |
-| [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | Not tested | |
-| [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | Working | |
-| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | Not tested | |
-| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | Working | |
-| [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | Not tested | |
-| [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | Not tested | |
-| [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | Not tested | |
-| [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | Not tested | |
-| [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | Not tested | |
-| [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | Not tested | |
-| [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | Not tested | |
-| [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | Not tested | |
-| [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | Not tested | |
-| [Spanish](http://aminet.net/text/misc/Spanish.lha) | Not tested | |
-| [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | Not tested | |
-| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | Not tested | |
-| [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | Not tested | |
-| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | Not tested | |
-| [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | Not tested | |
-| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | Not tested | |
-| [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | Not tested | |
-| [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | Not tested | |
-| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | Working | |
-| [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | Not tested | |
-| [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | Not tested | |
-| [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | Not tested | |
-| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | Not tested | |
-| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | Not tested | |
-| [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | Not tested | |
-| [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | Not tested | |
-| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | Not tested | |
-| [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | Not tested | |
-| [Startup](http://aminet.net/util/sys/Startup.lha) | Not tested | |
-| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | Not tested | |
-| [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | Not tested | |
-| [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | Not tested | |
-| [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | Not tested | |
-| [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | Not tested | |
-| [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | Not tested | |
-| [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | Not tested | |
-| [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | Not tested | |
-| [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | Not tested | |
-| [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | Not tested | |
-| [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | Not tested | |
-| [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | Not tested | |
-| [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | Not tested | |
-| [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | Not tested | |
-| [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | Not tested | |
-| [StormMesa_Demos3PPC](http://aminet.net/util/libs/StormMesa_Demos3PPC.lha) | Not tested | |
-| [StormMesa_Demos468K](http://aminet.net/util/libs/StormMesa_Demos468K.lha) | Not tested | |
-| [StormMesa_Demos4PPC](http://aminet.net/util/libs/StormMesa_Demos4PPC.lha) | Not tested | |
-| [StormMesa_Demos568K](http://aminet.net/util/libs/StormMesa_Demos568K.lha) | Not tested | |
-| [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | Not tested | |
-| [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | Not tested | |
-| [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | Not tested | |
-| [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | Not tested | |
-| [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | Not tested | |
-| [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | Not tested | |
-| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | Not tested | |
-| [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | Not tested | |
-| [Stroke](http://aminet.net/util/cdity/Stroke.lha) | Not tested | |
-| [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | Not tested | |
-| [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | Not tested | |
-| [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | Not tested | |
-| [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | Not tested | |
-| [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | Not tested | |
-| [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | Not tested | |
-| [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | Not tested | |
-| [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | Not tested | |
-| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | Not tested | |
-| [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | Not tested | |
-| [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | Not tested | |
-| [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | Not tested | |
-| [SunWindow](http://aminet.net/util/cdity/SunWindow.lha) | Not tested | |
-| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | Not tested | |
-| [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | Not tested | |
-| [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | Not tested | |
-| [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | Not tested | |
-| [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | Not tested | |
-| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | Not tested | |
-| [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | Not tested | |
-| [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | Not tested | |
-| [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | Not tested | |
-| [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | Not tested | |
-| [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | Not tested | |
-| [Swapper](http://aminet.net/game/think/Swapper.lha) | Working | |
-| [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | Not tested | |
-| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | Not tested | |
-| [Swedish](http://aminet.net/text/misc/Swedish.lha) | Not tested | |
-| [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | Not tested | |
-| [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | Not tested | |
-| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | Not tested | |
-| [SymBase](http://aminet.net/dev/amos/SymBase.lha) | Not tested | |
-| [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | Not tested | |
-| [SysLog](http://aminet.net/util/moni/SysLog.lha) | Not tested | |
-| [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | Not tested | |
-| [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | Not tested | |
-| [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | Working | |
-| [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | Working | |
-| [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | Not tested | |
-| [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | Not tested | |
-| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | Not tested | |
-| [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | Not tested | |
-| [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | Not tested | |
-| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | Not tested | |
-| [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | Not tested | |
-| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | Not tested | |
-| [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | Not tested | |
-| [TB-303](http://aminet.net/mus/misc/TB-303.lha) | Not tested | |
-| [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | Not tested | |
-| [TB4.0](http://aminet.net/util/misc/TB4.0.lha) | Not tested | |
-| [TBSource](http://aminet.net/dev/asm/TBSource.lha) | Not tested | |
-| [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | Working | |
-| [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | Working | |
-| [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | Not tested | |
-| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | Not tested | |
-| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | Not tested | |
-| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | Not tested | |
-| [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | Not tested | |
-| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | Not tested | |
-| [TGM](http://aminet.net/util/wb/TGM.lha) | Not tested | |
-| [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | Working | |
-| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | Not tested | |
-| [THE2](http://aminet.net/util/wb/THE2.lha) | Working | |
-| [THE](http://aminet.net/util/wb/THE.lha) | Not tested | |
-| [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | Not tested | |
-| [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | Not tested | |
-| [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | Working | |
-| [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | Working | |
-| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | Not tested | |
-| [TPP500](http://aminet.net/text/tex/TPP500.lha) | Not tested | |
-| [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | Not tested | |
-| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | Not tested | |
-| [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | Not tested | |
-| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | Working | |
-| [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | Not tested | |
-| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | Not tested | |
-| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | Not tested | |
-| [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | Working | |
-| [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | Not tested | |
-| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | Not tested | |
-| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | Not tested | |
-| [Tabs](http://aminet.net/comm/irc/Tabs.lha) | Not tested | |
-| [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | Not tested | |
-| [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | Not tested | |
-| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | Not tested | |
-| [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | Not tested | |
-| [Tango](http://aminet.net/comm/tcp/Tango.lha) | Not tested | |
-| [TaskForce](http://aminet.net/game/think/TaskForce.lha) | Not tested | |
-| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | Working | |
-| [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | Not tested | |
-| [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | Not tested | |
-| [Tellme](http://aminet.net/comm/irc/Tellme.lha) | Not tested | |
-| [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | Not tested | |
-| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | Not tested | |
-| [Text](http://aminet.net/comm/irc/Text.lha) | Not tested | |
-| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | Not tested | |
-| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | Not working | Broken if statement. |
-| [Textloader](http://aminet.net/text/edit/Textloader.lha) | Not working | Broken if statement. |
-| [Textra16](http://aminet.net/text/edit/Textra16.lha) | Not tested | |
-| [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | Not tested | |
-| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | Not tested | |
-| [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | Not tested | |
-| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | Not tested | |
-| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | Working | |
-| [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | Not tested | |
-| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | Not tested | |
-| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | Not tested | |
-| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | Not tested | |
-| [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | Not tested | |
-| [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | Not tested | |
-| [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | Not tested | |
-| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | Not tested | |
-| [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | Not tested | |
-| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | Not tested | |
-| [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | Not tested | |
-| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | Not tested | |
-| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | Not tested | |
-| [TossWord](http://aminet.net/game/think/TossWord.lha) | Not tested | |
-| [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | Not tested | |
-| [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | Not tested | |
-| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | Not tested | |
-| [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | Not tested | |
-| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | Not tested | |
-| [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | Not tested | |
-| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | Not tested | |
-| [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | Working | |
-| [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | Working | |
-| [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | Working | |
-| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | Not tested | |
-| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | Not tested | |
-| [Trashman](http://aminet.net/util/wb/Trashman.lha) | Not tested | |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | Not tested | |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | Not working | Broken script. Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is Working. |
-| [Trigger](http://aminet.net/comm/irc/Trigger.lha) | Not tested | |
-| [TritonPPC](http://aminet.net/util/libs/TritonPPC.lha) | Not tested | |
-| [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | Not tested | |
-| [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | Not tested | |
-| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | Not tested | |
-| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | Not tested | |
-| [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | Not tested | |
-| [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | Not tested | |
-| [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | Not tested | |
-| [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | Not tested | |
-| [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | Not tested | |
-| [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | Not tested | |
-| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | Not tested | |
-| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | Working | |
-| [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | Not tested | |
-| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | Not tested | |
-| [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | Not tested | |
-| [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | Not tested | |
-| [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | Not tested | |
-| [Twst207221](http://aminet.net/biz/dbase/Twst207221.lha) | Not tested | |
-| [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | Not tested | |
-| [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | Not tested | |
-| [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | Not tested | |
-| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | Not tested | |
-| [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | Not tested | |
-| [Typo](http://aminet.net/comm/irc/Typo.lha) | Not tested | |
-| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | Not tested | |
-| [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | Not tested | |
-| [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | Not tested | |
-| [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | Not tested | |
-| [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | Not tested | |
-| [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | Not tested | |
-| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | Not tested | |
-| [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | Not tested | |
-| [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | Not tested | |
-| [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | Not tested | |
-| [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | Not tested | |
-| [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | Not tested | |
-| [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | Not tested | |
-| [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | Not tested | |
-| [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | Not tested | |
-| [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | Not tested | |
-| [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | Not tested | |
-| [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | Not tested | |
-| [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | Not tested | |
-| [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | Working | |
-| [Ucode](http://aminet.net/text/show/Ucode.lha) | Not tested | |
-| [UniView](http://aminet.net/util/sys/UniView.lha) | Not tested | |
-| [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | Not tested | |
-| [UpBR](http://aminet.net/util/wb/UpBR.lha) | Not tested | |
-| [UpRate](http://aminet.net/mus/play/UpRate.lha) | Not tested | |
-| [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | Not tested | |
-| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | Not tested | |
-| [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | Not tested | |
-| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | Not tested | |
-| [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | Working | |
-| [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | Not tested | |
-| [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | Not tested | |
-| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | Not tested | |
-| [VKart](http://aminet.net/text/dtp/VKart.lha) | Not tested | |
-| [VKart](http://aminet.net/text/fwrit/VKart.lha) | Not tested | |
-| [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | Not tested | |
-| [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | Not tested | |
-| [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | Not tested | |
-| [VS122](http://aminet.net/util/misc/VS122.lha) | Not tested | |
-| [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | Not tested | |
-| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | Not tested | |
-| [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | Not tested | |
-| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | Not tested | |
-| [Vark15](http://aminet.net/util/wb/Vark15.lha) | Not tested | |
-| [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | Not tested | |
-| [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | Not tested | |
-| [Verbes](http://aminet.net/misc/edu/Verbes.lha) | Not tested | |
-| [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | Not tested | |
-| [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | Not tested | |
-| [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | Working | |
-| [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | Not tested | |
-| [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | Not tested | |
-| [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | Not tested | |
-| [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | Working | |
-| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | Working | |
-| [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | Not tested | |
-| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | Not tested | |
-| [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | Working | |
-| [VideoText](http://aminet.net/driver/other/VideoText.lha) | Not tested | |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | Not working | Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is Working. Fix sent to developer. |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | Working | This script probably doesn't work as intended. |
-| [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | Not tested | |
-| [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | Working | |
-| [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | Not tested | |
-| [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | Not tested | |
-| [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | Working | |
-| [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | Working | |
-| [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | Working | |
-| [Vim_8.1-ppc-morphos](http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha) | Working | |
-| [Vim_8.2-i386-aros](http://aminet.net/text/edit/Vim_8.2-i386-aros.lha) | Working | |
-| [Vim_8.2-ppc-amigaos](http://aminet.net/text/edit/Vim_8.2-ppc-amigaos.lha) | Working | |
-| [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | Working | |
-| [Vinci26](http://aminet.net/text/show/Vinci26.lha) | Not tested | |
-| [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | Not tested | |
-| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | Not tested | |
-| [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | Not tested | |
-| [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | Not tested | |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | Not tested | |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | Not working | Broken script. Embedded infos in dest option. |
-| [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | Not tested | |
-| [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | Not tested | |
-| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | Not tested | |
-| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | Working | |
-| [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | Not tested | |
-| [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | Not tested | |
-| [Visage](http://aminet.net/gfx/show/Visage.lha) | Not tested | |
-| [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | Not tested | |
-| [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | Not tested | |
-| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | Not tested | |
-| [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | Not tested | |
-| [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | Not tested | |
-| [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | Not tested | |
-| [Voyager](http://aminet.net/comm/www/Voyager.lha) | Working | |
-| [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | Not tested | |
-| [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | Not tested | |
-| [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | Working | |
-| [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | Not tested | |
-| [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | Not tested | |
-| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | Not tested | |
-| [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | Not tested | |
-| [WBStartup+](http://aminet.net/util/libs/WBStartup+.lha) | Not tested | |
-| [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | Not tested | |
-| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | Not working | Broken script. It doesn't work with the original installer either but it doesn't complain and continues as if everything is Working. Fix sent to the developer. It will be fixed it in a later release. |
-| [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | Not tested | |
-| [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | Not tested | |
-| [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | Not tested | |
-| [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | Not tested | |
-| [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | Not tested | |
-| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | Not tested | |
-| [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | Working | |
-| [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | Not tested | |
-| [Warhammer](http://aminet.net/game/role/Warhammer.lha) | Not tested | |
-| [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | Not tested | |
-| [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | Not tested | |
-| [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | Working | |
-| [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | Working | |
-| [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | Working | |
-| [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | Working | |
-| [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | Working | |
-| [WarpPNGdt](http://aminet.net/util/dtype/WarpPNGdt.lha) | Working | |
-| [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | Working | |
-| [WarpSCUMM_0_2_0](http://aminet.net/game/role/WarpSCUMM_0_2_0.lha) | Not tested | |
-| [WarpSDL_0_4usr](http://aminet.net/util/libs/WarpSDL_0_4usr.lha) | Not tested | |
-| [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | Working | |
-| [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | Not tested | |
-| [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | Not tested | |
-| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | Not tested | |
-| [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | Not tested | |
-| [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | Not tested | |
-| [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | Not tested | |
-| [WebChat](http://aminet.net/util/rexx/WebChat.lha) | Not tested | |
-| [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | Not tested | |
-| [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | Not tested | |
-| [WebView2](http://aminet.net/comm/www/WebView2.lha) | Not tested | |
-| [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | Not tested | |
-| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | Not tested | |
-| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Not tested | |
-| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | Not tested | |
-| [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | Not tested | |
-| [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | Not tested | |
-| [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | Not tested | |
-| [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | Not tested | |
-| [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | Not tested | |
-| [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | Not tested | |
-| [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | Working | |
-| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | Working | |
-| [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | Not tested | |
-| [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | Not tested | |
-| [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | Not tested | |
-| [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | Working | |
-| [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | Not tested | |
-| [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | Not tested | |
-| [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | Working | |
-| [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | Working | |
-| [WormWars](http://aminet.net/game/actio/WormWars.lha) | Working | |
-| [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | Not tested | |
-| [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | Not tested | |
-| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | Working | |
-| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | Not tested | |
-| [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | Not tested | |
-| [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | Not tested | |
-| [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | Not tested | |
-| [XDM20](http://aminet.net/util/arc/XDM20.lha) | Not tested | |
-| [XES](http://aminet.net/text/edit/XES.lha) | Not tested | |
-| [XIT](http://aminet.net/util/pack/XIT.lha) | Not tested | |
-| [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | Not tested | |
-| [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | Not tested | |
-| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | Not tested | |
-| [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | Not tested | |
-| [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | Not tested | |
-| [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | Not tested | |
-| [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | Not tested | |
-| [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | Not tested | |
-| [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | Not tested | |
-| [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | Not tested | |
-| [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | Not tested | |
-| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | Not tested | |
-| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | Not tested | |
-| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | Not tested | |
-| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | Not tested | |
-| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | Working | |
-| [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | Not tested | |
-| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | Not tested | |
-| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | Not tested | |
-| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | Not tested | |
-| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | Not tested | |
-| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | Not tested | |
-| [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | Not tested | |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | Not tested | |
-| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | Not tested | |
-| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | Not tested | |
-| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | Not tested | |
-| [YourFault](http://aminet.net/util/boot/YourFault.lha) | Not tested | |
-| [Z100](http://aminet.net/disk/misc/Z100.lha) | Not tested | |
-| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | Not tested | |
-| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | Not tested | |
-| [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | Not tested | |
-| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | Not tested | |
-| [Zoom](http://aminet.net/util/app/Zoom.lha) | Not tested | |
-| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | Working | |
-| [aavd15](http://aminet.net/util/wb/aavd15.lha) | Not tested | |
-| [abackup](http://aminet.net/disk/bakup/abackup.lha) | Not tested | |
-| [abacus220](http://aminet.net/game/board/abacus220.lha) | Not tested | |
-| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | Not tested | |
-| [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | Not tested | |
-| [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | Not tested | |
-| [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | Not tested | |
-| [acd_e](http://aminet.net/game/think/acd_e.lha) | Not tested | |
-| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | Not tested | |
-| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | Not tested | |
-| [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | Not tested | |
-| [actors](http://aminet.net/misc/imdb/actors.lha) | Not tested | |
-| [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | Not tested | |
-| [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | Not tested | |
-| [addressbook](http://aminet.net/util/misc/addressbook.lha) | Not tested | |
-| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | Not tested | |
-| [adoc](http://aminet.net/text/hyper/adoc.lha) | Not tested | |
-| [adocart](http://aminet.net/dev/misc/adocart.lha) | Working | |
-| [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | Not tested | |
-| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | Not tested | |
-| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | Not tested | |
-| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | Not tested | |
-| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | Not tested | |
-| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | Not tested | |
-| [afile](http://aminet.net/biz/dbase/afile.lha) | Working | |
-| [afind](http://aminet.net/util/misc/afind.lha) | Not tested | |
-| [ahelp](http://aminet.net/util/cli/ahelp.lha) | Not tested | |
-| [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | Not tested | |
-| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | Working | |
-| [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | Not tested | |
-| [aiss46](http://aminet.net/util/misc/aiss46.lha) | Not tested | |
-| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | Not tested | |
-| [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | Not tested | |
-| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | Not tested | |
-| [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | Not tested | |
-| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | Not tested | |
-| [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | Not tested | |
-| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | Not working | Broken script. Unterminated source option. |
-| [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | Not tested | |
-| [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | Not tested | |
-| [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | Not tested | |
-| [als_lib](http://aminet.net/util/libs/als_lib.lha) | Not tested | |
-| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | Not tested | |
-| [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | Not tested | |
-| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | Not tested | |
-| [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | Not tested | |
-| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | Working | |
-| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | Not tested | |
-| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | Not tested | |
-| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | Not tested | |
-| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | Not tested | |
-| [amimus21](http://aminet.net/misc/misc/amimus21.lha) | Not tested | |
-| [amindex](http://aminet.net/util/misc/amindex.lha) | Not tested | |
-| [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | Not tested | |
-| [amirc](http://aminet.net/comm/irc/amirc.lha) | Not tested | |
-| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | Not tested | |
-| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | Not tested | |
-| [amis_c](http://aminet.net/dev/c/amis_c.lha) | Not tested | |
-| [amis_html](http://aminet.net/comm/www/amis_html.lha) | Not tested | |
-| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | Working | |
-| [ampop140](http://aminet.net/comm/misc/ampop140.lha) | Not tested | |
-| [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | Not tested | |
-| [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | Not tested | |
-| [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | Not tested | |
-| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | Not tested | |
-| [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | Not tested | |
-| [amrss](http://aminet.net/comm/www/amrss.lha) | Working | |
-| [ams](http://aminet.net/util/dtype/ams.lha) | Not tested | |
-| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | Not tested | |
-| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | Not tested | |
-| [anes](http://aminet.net/misc/emu/anes.lha) | Not tested | |
-| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | Not tested | |
-| [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | Not tested | |
-| [aplay222](http://aminet.net/mus/play/aplay222.lha) | Not tested | |
-| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | Not tested | |
-| [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | Not tested | |
-| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | Not tested | |
-| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | Not tested | |
-| [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | Not tested | |
-| [as3_si](http://aminet.net/game/think/as3_si.lha) | Not tested | |
-| [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | Not tested | |
-| [ascview20](http://aminet.net/util/misc/ascview20.lha) | Not tested | |
-| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | Not tested | |
-| [asp2php-mos](http://aminet.net/comm/www/asp2php-mos.lha) | Not tested | |
-| [asp2php](http://aminet.net/comm/www/asp2php.lha) | Not tested | |
-| [asp2php_0.77.3](http://aminet.net/comm/www/asp2php_0.77.3.lha) | Not tested | |
-| [asp2php_0.77.3_mos](http://aminet.net/comm/www/asp2php_0.77.3_mos.lha) | Not tested | |
-| [asp2php_aos4](http://aminet.net/comm/www/asp2php_aos4.lha) | Not tested | |
-| [assmas](http://aminet.net/util/wb/assmas.lha) | Not tested | |
-| [astart](http://aminet.net/util/boot/astart.lha) | Not tested | |
-| [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | Not tested | |
-| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | Not tested | |
-| [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | Not tested | |
-| [autorun3](http://aminet.net/disk/misc/autorun3.lha) | Working | |
-| [autostart](http://aminet.net/disk/misc/autostart.lha) | Working | |
-| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | Not tested | |
-| [aview](http://aminet.net/util/misc/aview.lha) | Not working |  Broken script. Embedded infos in source option. |
-| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | Not tested | |
-| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | Not tested | |
-| [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | Not tested | |
-| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | Working | |
-| [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | Not tested | |
-| [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | Not tested | |
-| [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | Not tested | |
-| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | Not tested | |
-| [backclock](http://aminet.net/util/time/backclock.lha) | Not tested | |
-| [barney14a](http://aminet.net/comm/fido/barney14a.lha) | Working | |
-| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | Not tested | |
-| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | Not tested | |
-| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | Not tested | |
-| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | Not tested | |
-| [binstall](http://aminet.net/util/wb/binstall.lha) | Not tested | |
-| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | Working | |
-| [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | Not tested | |
-| [blitz](http://aminet.net/dev/lib/blitz.lha) | Not tested | |
-| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | Not tested | |
-| [bluepol](http://aminet.net/misc/math/bluepol.lha) | Working | |
-| [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | Not tested | |
-| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | Not tested | |
-| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | Not tested | |
-| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | Not tested | |
-| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | Not tested | |
-| [bs140](http://aminet.net/util/boot/bs140.lha) | Not tested | |
-| [bud111](http://aminet.net/biz/misc/bud111.lha) | Working | |
-| [bulder](http://aminet.net/game/misc/bulder.lha) | Not tested | |
-| [calculus](http://aminet.net/misc/math/calculus.lha) | Not tested | |
-| [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | Not tested | |
-| [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | Not tested | |
-| [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | Not tested | |
-| [capus2](http://aminet.net/dev/e/capus2.lha) | Not tested | |
-| [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | Not tested | |
-| [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | Not tested | |
-| [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | Not tested | |
-| [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | Not tested | |
-| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | Not tested | |
-| [cdp506](http://aminet.net/disk/misc/cdp506.lha) | Not tested | |
-| [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | Not tested | |
-| [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | Not tested | |
-| [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | Not tested | |
-| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | Not tested | |
-| [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | Not tested | |
-| [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | Not tested | |
-| [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | Working | |
-| [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | Not tested | |
-| [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | Not tested | |
-| [chimicad](http://aminet.net/misc/sci/chimicad.lha) | Not tested | |
-| [chktex](http://aminet.net/text/tex/chktex.lha) | Not tested | |
-| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | Not tested | |
-| [civhack](http://aminet.net/game/edit/civhack.lha) | Not tested | |
-| [civman](http://aminet.net/game/patch/civman.lha) | Not tested | |
-| [classaction](http://aminet.net/util/wb/classaction.lha) | Not tested | |
-| [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | Not tested | |
-| [clipboard](http://aminet.net/util/dopus/clipboard.lha) | Not tested | |
-| [clipper](http://aminet.net/util/wb/clipper.lha) | Not tested | |
-| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | Not tested | |
-| [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | Not tested | |
-| [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | Not tested | |
-| [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | Working | |
-| [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | Working | |
-| [comic](http://aminet.net/biz/dbase/comic.lha) | Working | |
-| [compare_module](http://aminet.net/util/dopus/compare_module.lha) | Not tested | |
-| [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | Not tested | |
-| [convertor](http://aminet.net/misc/math/convertor.lha) | Not tested | |
-| [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | Not tested | |
-| [cp6](http://aminet.net/comm/tcp/cp6.lha) | Not tested | |
-| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | Not tested | |
-| [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | Not tested | |
-| [ctask11](http://aminet.net/util/cli/ctask11.lha) | Not tested | |
-| [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | Not tested | |
-| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | Not tested | |
-| [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | Not tested | |
-| [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | Working | |
-| [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | Not tested | |
-| [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | Not tested | |
-| [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | Not tested | |
-| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | Not tested | |
-| [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | Not tested | |
-| [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | Not tested | |
-| [dad_pub](http://aminet.net/util/app/dad_pub.lha) | Not tested | |
-| [dada](http://aminet.net/game/board/dada.lha) | Not tested | |
-| [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | Not tested | |
-| [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | Working | |
-| [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | Not tested | |
-| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | Not tested | |
-| [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | Not tested | |
-| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | Not tested | |
-| [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | Not tested | |
-| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | Not tested | |
-| [deu](http://aminet.net/game/shoot/deu.lha) | Not tested | |
-| [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | Not tested | |
-| [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | Not tested | |
-| [devedie](http://aminet.net/gfx/show/devedie.lha) | Not tested | |
-| [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | Not tested | |
-| [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | Not tested | |
-| [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | Working | |
-| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | Not tested | |
-| [dilusr](http://aminet.net/util/misc/dilusr.lha) | Working | |
-| [discus](http://aminet.net/disk/cdrom/discus.lha) | Working | |
-| [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | Working | |
-| [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | Working | |
-| [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | Not tested | |
-| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | Not tested | |
-| [dma043](http://aminet.net/game/role/dma043.lha) | Not tested | |
-| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Not tested | |
-| [dmhd](http://aminet.net/game/patch/dmhd.lha) | Not tested | |
-| [dodrp](http://aminet.net/game/role/dodrp.lha) | Not tested | |
-| [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | Not tested | |
-| [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | Working | |
-| [dosxs](http://aminet.net/util/dir/dosxs.lha) | Not tested | |
-| [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | Not tested | |
-| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | Working | |
-| [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | Not tested | |
-| [dring](http://aminet.net/comm/misc/dring.lha) | Not tested | |
-| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | Not tested | |
-| [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | Not tested | |
-| [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | Not tested | |
-| [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | Not tested | |
-| [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | Not tested | |
-| [ds11](http://aminet.net/biz/dbase/ds11.lha) | Not tested | |
-| [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | Not tested | |
-| [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | Not tested | |
-| [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | Not tested | |
-| [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | Not tested | |
-| [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | Not tested | |
-| [dudemo](http://aminet.net/misc/sci/dudemo.lha) | Not tested | |
-| [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | Not tested | |
-| [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | Not tested | |
-| [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | Not tested | |
-| [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | Not tested | |
-| [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | Not tested | |
-| [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | Working | |
-| [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | Not tested | |
-| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | Not tested | |
-| [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | Not tested | |
-| [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | Not tested | |
-| [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | Not tested | |
-| [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | Not tested | |
-| [elCID22](http://aminet.net/comm/misc/elCID22.lha) | Not tested | |
-| [emperor](http://aminet.net/dev/gui/emperor.lha) | Not tested | |
-| [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | Not tested | |
-| [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | Not tested | |
-| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | Not tested | |
-| [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | Not tested | |
-| [epic4-mos](http://aminet.net/comm/irc/epic4-mos.lha) | Not tested | |
-| [epic4](http://aminet.net/comm/irc/epic4.lha) | Not tested | |
-| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | Not tested | |
-| [escape](http://aminet.net/game/think/escape.lha) | Working | |
-| [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | Working | |
-| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | Working | |
-| [event12](http://aminet.net/util/cdity/event12.lha) | Not tested | |
-| [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | Not tested | |
-| [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | Not tested | |
-| [execute64](http://aminet.net/misc/emu/execute64.lha) | Not tested | |
-| [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | Working | |
-| [eyangband](http://aminet.net/game/role/eyangband.lha) | Not tested | |
-| [ezcron4](http://aminet.net/util/time/ezcron4.lha) | Working | |
-| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | Working | |
-| [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | Not tested | |
-| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | Not tested | |
-| [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | Not tested | |
-| [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | Not tested | |
-| [f2c](http://aminet.net/dev/gcc/f2c.lha) | Not tested | |
-| [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | Not tested | |
-| [facts](http://aminet.net/comm/tcp/facts.lha) | Working | |
-| [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | Not tested | |
-| [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | Not tested | |
-| [fback](http://aminet.net/disk/bakup/fback.lha) | Not tested | |
-| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | Not tested | |
-| [fda](http://aminet.net/disk/cache/fda.lha) | Not tested | |
-| [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | Not tested | |
-| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | Not tested | |
-| [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | Not tested | |
-| [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | Not tested | |
-| [flite_device](http://aminet.net/mus/misc/flite_device.lha) | Working | |
-| [flm232](http://aminet.net/misc/misc/flm232.lha) | Not tested | |
-| [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | Not tested | |
-| [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | Not tested | |
-| [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | Not tested | |
-| [fnews10](http://aminet.net/comm/misc/fnews10.lha) | Not tested | |
-| [format171](http://aminet.net/util/sys/format171.lha) | Not tested | |
-| [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | Not tested | |
-| [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | Working | |
-| [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | Working | |
-| [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | Working | |
-| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | Not tested | |
-| [freedb](http://aminet.net/comm/tcp/freedb.lha) | Not tested | |
-| [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | Not tested | |
-| [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | Not tested | |
-| [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | Not tested | |
-| [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | Not tested | |
-| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | Not tested | |
-| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | Not tested | |
-| [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | Not tested | |
-| [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | Not tested | |
-| [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | Not tested | |
-| [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | Not tested | |
-| [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | Not tested | |
-| [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | Not tested | |
-| [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | Not tested | |
-| [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | Not tested | |
-| [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | Not tested | |
-| [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | Not tested | |
-| [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | Not tested | |
-| [fw9730r1](http://aminet.net/text/fwrit/fw9730r1.lha) | Not tested | |
-| [fxPAINT10Demo](http://aminet.net/gfx/edit/fxPAINT10Demo.lha) | Not tested | |
-| [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | Not tested | |
-| [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | Not tested | |
-| [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | Not tested | |
-| [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | Not tested | |
-| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Not tested | |
-| [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | Working | |
-| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Not tested | |
-| [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | Not tested | |
-| [getit](http://aminet.net/comm/tcp/getit.lha) | Not tested | |
-| [gfront11](http://aminet.net/dev/gui/gfront11.lha) | Not tested | |
-| [gfront12](http://aminet.net/dev/gui/gfront12.lha) | Not tested | |
-| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | Not working | Script broken beyond repair. It doesn't work with the CBM installer either. |
-| [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | Not tested | |
-| [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | Not tested | |
-| [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | Working | |
-| [glUAE](http://aminet.net/misc/emu/glUAE.lha) | Working | |
-| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | Not tested | |
-| [gms_10](http://aminet.net/comm/fido/gms_10.lha) | Not tested | |
-| [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | Not tested | |
-| [gms_user](http://aminet.net/dev/misc/gms_user.lha) | Not tested | |
-| [gng](http://aminet.net/comm/www/gng.lha) | Not tested | |
-| [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | Not tested | |
-| [goosa](http://aminet.net/dev/misc/goosa.lha) | Not tested | |
-| [gpatch](http://aminet.net/util/misc/gpatch.lha) | Not tested | |
-| [graal2a](http://aminet.net/game/role/graal2a.lha) | Not tested | |
-| [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | Not tested | |
-| [graphdq](http://aminet.net/misc/math/graphdq.lha) | Not tested | |
-| [grepppc](http://aminet.net/text/misc/grepppc.lha) | Not tested | |
-| [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | Not tested | |
-| [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | Not tested | |
-| [guardamy](http://aminet.net/comm/www/guardamy.lha) | Not tested | |
-| [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | Not tested | |
-| [guideformat](http://aminet.net/text/edit/guideformat.lha) | Not tested | |
-| [guifront10](http://aminet.net/dev/gui/guifront10.lha) | Not tested | |
-| [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | Not tested | |
-| [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | Not tested | |
-| [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | Not tested | |
-| [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | Not tested | |
-| [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | Not tested | |
-| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | Not tested | |
-| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | Not tested | |
-| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | Not tested | |
-| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | Not tested | |
-| [hatari-1.5](http://aminet.net/misc/emu/hatari-1.5.lha) | Not tested | |
-| [hboot201](http://aminet.net/util/boot/hboot201.lha) | Not tested | |
-| [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | Not tested | |
-| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | Not tested | |
-| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | Not tested | |
-| [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | Not tested | |
-| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | Working | |
-| [hlink2](http://aminet.net/util/cli/hlink2.lha) | Not tested | |
-| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | Not tested | |
-| [hnet](http://aminet.net/comm/net/hnet.lha) | Not tested | |
-| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | Not tested | |
-| [hp_control](http://aminet.net/text/print/hp_control.lha) | Not tested | |
-| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | Not tested | |
-| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | Not tested | |
-| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Not tested | |
-| [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | Not tested | |
-| [hsc](http://aminet.net/text/hyper/hsc.lha) | Not tested | |
-| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | Not tested | |
-| [hserv](http://aminet.net/comm/www/hserv.lha) | Not tested | |
-| [html-php](http://aminet.net/text/edit/html-php.lha) | Not tested | |
-| [html-text](http://aminet.net/text/misc/html-text.lha) | Not tested | |
-| [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | Not tested | |
-| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | Not tested | |
-| [httphandler](http://aminet.net/comm/www/httphandler.lha) | Working | |
-| [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | Not tested | |
-| [hubbub](http://aminet.net/util/libs/hubbub.lha) | Working | |
-| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | Not tested | |
-| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | Not tested | |
-| [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | Not tested | |
-| [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | Not tested | |
-| [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | Not tested | |
-| [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | Not tested | |
-| [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | Not tested | |
-| [icdb](http://aminet.net/biz/dbase/icdb.lha) | Not tested | |
-| [icearc150](http://aminet.net/util/arc/icearc150.lha) | Not tested | |
-| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | Not tested | |
-| [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | Not tested | |
-| [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | Not tested | |
-| [iecutil](http://aminet.net/misc/emu/iecutil.lha) | Not tested | |
-| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | Not tested | |
-| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | Not tested | |
-| [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | Not tested | |
-| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | Not tested | |
-| [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | Working | |
-| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | Not working | Broken script. Malformed if statement. Malformed procedure call. |
-| [ignition](http://aminet.net/biz/spread/ignition.lha) | Working | |
-| [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | Not tested | |
-| [imaged](http://aminet.net/gfx/misc/imaged.lha) | Not tested | |
-| [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | Not tested | |
-| [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | Not tested | |
-| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | Not tested | |
-| [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | Not tested | |
-| [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | Not tested | |
-| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | Not tested | |
-| [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | Not tested | |
-| [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | Not tested | |
-| [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | Not tested | |
-| [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | Not tested | |
-| [info](http://aminet.net/util/sys/info.lha) | Not tested | |
-| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | Not tested | |
-| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | Not tested | |
-| [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | Not tested | |
-| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | Not tested | |
-| [ircom](http://aminet.net/driver/other/ircom.lha) | Not tested | |
-| [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | Not tested | |
-| [iris](http://aminet.net/comm/mail/iris.lha) | Not tested | |
-| [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | Not tested | |
-| [irslave](http://aminet.net/util/misc/irslave.lha) | Not tested | |
-| [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | Not tested | |
-| [itacats](http://aminet.net/util/misc/itacats.lha) | Not tested | |
-| [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | Not tested | |
-| [jdl](http://aminet.net/game/role/jdl.lha) | Not tested | |
-| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | Not tested | |
-| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | Not tested | |
-| [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | Not tested | |
-| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | Working | |
-| [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | Not tested | |
-| [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | Not tested | |
-| [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | Not tested | |
-| [jst](http://aminet.net/game/patch/jst.lha) | Not tested | |
-| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | Not tested | |
-| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | Not tested | |
-| [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | Not tested | |
-| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | Not tested | |
-| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | Not tested | |
-| [kesc](http://aminet.net/util/boot/kesc.lha) | Not tested | |
-| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | Not tested | |
-| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | Not tested | |
-| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | Not tested | |
-| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | Not tested | |
-| [kms20](http://aminet.net/comm/ums/kms20.lha) | Not tested | |
-| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | Not tested | |
-| [kulthd](http://aminet.net/game/patch/kulthd.lha) | Not tested | |
-| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | Not tested | |
-| [lazymines](http://aminet.net/game/think/lazymines.lha) | Not tested | |
-| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | Working | |
-| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | Not tested | |
-| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | Not tested | |
-| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | Not tested | |
-| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | Not tested | |
-| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | Not tested | |
-| [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | Not tested | |
-| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | Not tested | |
-| [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | Not tested | |
-| [libsps](http://aminet.net/dev/lib/libsps.lha) | Not tested | |
-| [libtiff](http://aminet.net/dev/lib/libtiff.lha) | Not tested | |
-| [libtre](http://aminet.net/dev/lib/libtre.lha) | Not tested | |
-| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Not tested | |
-| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | Not tested | |
-| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | Not tested | |
-| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | Working | |
-| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | Not tested | |
-| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | Not tested | |
-| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | Not tested | |
-| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | Working | |
-| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | Not tested | |
-| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Not tested | |
-| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | Not tested | |
-| [ltris](http://aminet.net/game/think/ltris.lha) | Working | |
-| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | Not tested | |
-| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | Not tested | |
-| [lupe](http://aminet.net/util/wb/lupe.lha) | Not tested | |
-| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | Not tested | |
-| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | Not tested | |
-| [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | Not tested | |
-| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Not tested | |
-| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | Not tested | |
-| [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | Not tested | |
-| [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | Not tested | |
-| [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | Working | |
-| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | Not tested | |
-| [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | Working | |
-| [mackbd](http://aminet.net/driver/input/mackbd.lha) | Working | |
-| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | Not tested | |
-| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | Not tested | |
-| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | Not tested | |
-| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | Not tested | |
-| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | Not tested | |
-| [makecat](http://aminet.net/dev/c/makecat.lha) | Not tested | |
-| [mame030](http://aminet.net/misc/emu/mame030.lha) | Not tested | |
-| [mame040](http://aminet.net/misc/emu/mame040.lha) | Not tested | |
-| [mame060](http://aminet.net/misc/emu/mame060.lha) | Not tested | |
-| [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | Not tested | |
-| [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | Not tested | |
-| [man3801](http://aminet.net/util/misc/man3801.lha) | Not tested | |
-| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | Not tested | |
-| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | Not tested | |
-| [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | Not tested | |
-| [mathx132](http://aminet.net/misc/math/mathx132.lha) | Not tested | |
-| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | Not tested | |
-| [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | Not tested | |
-| [mbench](http://aminet.net/util/wb/mbench.lha) | Not tested | |
-| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | Not tested | |
-| [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | Not tested | |
-| [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | Not tested | |
-| [md2_14](http://aminet.net/comm/news/md2_14.lha) | Working | |
-| [md2v](http://aminet.net/comm/mail/md2v.lha) | Not tested | |
-| [meautostart](http://aminet.net/util/cdity/meautostart.lha) | Not tested | |
-| [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | Not tested | |
-| [meexchange](http://aminet.net/util/cdity/meexchange.lha) | Not tested | |
-| [memake](http://aminet.net/dev/misc/memake.lha) | Not tested | |
-| [mereset](http://aminet.net/util/cdity/mereset.lha) | Not tested | |
-| [meridian](http://aminet.net/util/cdity/meridian.lha) | Working | |
-| [messplus](http://aminet.net/comm/misc/messplus.lha) | Not tested | |
-| [metalweb](http://aminet.net/comm/www/metalweb.lha) | Not tested | |
-| [mewandel](http://aminet.net/util/cdity/mewandel.lha) | Not tested | |
-| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | Not tested | |
-| [mfs21](http://aminet.net/disk/misc/mfs21.lha) | Not tested | |
-| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | Not tested | |
-| [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | Working | |
-| [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | Not tested | |
-| [mi23](http://aminet.net/text/show/mi23.lha) | Not tested | |
-| [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | Not tested | |
-| [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | Not tested | |
-| [mirror](http://aminet.net/util/cli/mirror.lha) | Not tested | |
-| [mline115](http://aminet.net/mus/edit/mline115.lha) | Not tested | |
-| [mlink132](http://aminet.net/comm/net/mlink132.lha) | Not tested | |
-| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | Not tested | |
-| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | Not tested | |
-| [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | Not tested | |
-| [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | Not tested | |
-| [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | Not tested | |
-| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | Not tested | |
-| [mowersim](http://aminet.net/game/misc/mowersim.lha) | Not tested | |
-| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | Not tested | |
-| [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | Not tested | |
-| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Not tested | |
-| [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | Not tested | |
-| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | Not tested | |
-| [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | Not tested | |
-| [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | Not tested | |
-| [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | Not tested | |
-| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | Not tested | |
-| [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | Not tested | |
-| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | Not tested | |
-| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | Not tested | |
-| [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | Not tested | |
-| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | Not tested | |
-| [mtool22](http://aminet.net/util/dir/mtool22.lha) | Not tested | |
-| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | Not tested | |
-| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | Not tested | |
-| [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | Not tested | |
-| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | Not tested | |
-| [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | Not tested | |
-| [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | Not tested | |
-| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | Not tested | |
-| [mui_game](http://aminet.net/game/wb/mui_game.lha) | Not tested | |
-| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | Not tested | |
-| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | Working | |
-| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | Not tested | |
-| [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | Not tested | |
-| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | Not tested | |
-| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | Not tested | |
-| [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | Not tested | |
-| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | Not tested | |
-| [muita](http://aminet.net/comm/bbs/muita.lha) | Not tested | |
-| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | Not tested | |
-| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | Not tested | |
-| [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | Not tested | |
-| [mumo40](http://aminet.net/text/show/mumo40.lha) | Not tested | |
-| [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | Not tested | |
-| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | Not tested | |
-| [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | Not tested | |
-| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | Not tested | |
-| [mykinf](http://aminet.net/util/cli/mykinf.lha) | Not tested | |
-| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | Not tested | |
-| [nc21](http://aminet.net/comm/tcp/nc21.lha) | Not tested | |
-| [nc22](http://aminet.net/comm/tcp/nc22.lha) | Not tested | |
-| [nc23](http://aminet.net/comm/tcp/nc23.lha) | Not tested | |
-| [neon](http://aminet.net/dev/lib/neon.lha) | Working | |
-| [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | Working | |
-| [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | Not tested | |
-| [netsurf](http://aminet.net/comm/www/netsurf.lha) | Working | |
-| [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | Working | |
-| [newNET](http://aminet.net/comm/mail/newNET.lha) | Not tested | |
-| [newmastermind](http://aminet.net/game/think/newmastermind.lha) | Not tested | |
-| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | Not tested | |
-| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | Not working | Broken script and archive. It doesn't work with the CBM installer either. |
-| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | Working | |
-| [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | Not tested | |
-| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | Not tested | |
-| [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | Not tested | |
-| [nspark](http://aminet.net/util/arc/nspark.lha) | Working | |
-| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | Not tested | |
-| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | Not tested | |
-| [nucleus](http://aminet.net/util/misc/nucleus.lha) | Not tested | |
-| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | Not tested | |
-| [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | Not tested | |
-| [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | Not tested | |
-| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | Not tested | |
-| [obvious](http://aminet.net/game/data/obvious.lha) | Not tested | |
-| [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | Not tested | |
-| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | Not tested | |
-| [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | Not tested | |
-| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | Not tested | |
-| [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | Not tested | |
-| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | Not tested | |
-| [orexx](http://aminet.net/mus/play/orexx.lha) | Not tested | |
-| [org11](http://aminet.net/biz/misc/org11.lha) | Not tested | |
-| [organize](http://aminet.net/biz/misc/organize.lha) | Not tested | |
-| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | Not tested | |
-| [palis102](http://aminet.net/dev/misc/palis102.lha) | Not tested | |
-| [parent](http://aminet.net/util/dopus/parent.lha) | Not tested | |
-| [parserutils](http://aminet.net/util/libs/parserutils.lha) | Not tested | |
-| [pasmo](http://aminet.net/dev/cross/pasmo.lha) | Working | |
-| [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | Not tested | |
-| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | Not tested | |
-| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | Not tested | |
-| [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | Not tested | |
-| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | Not tested | |
-| [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | Not tested | |
-| [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | Not tested | |
-| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | Not tested | |
-| [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | Working | |
-| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | Not tested | |
-| [perl-mos-bin](http://aminet.net/dev/gg/perl-mos-bin.lha) | Not tested | |
-| [perl571](http://aminet.net/dev/gg/perl571.lha) | Not tested | |
-| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | Not tested | |
-| [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | Not tested | |
-| [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | Not tested | |
-| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | Not tested | |
-| [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | Not tested | |
-| [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | Not tested | |
-| [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | Not tested | |
-| [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | Not tested | |
-| [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | Not tested | |
-| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | Not tested | |
-| [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | Not tested | |
-| [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | Not tested | |
-| [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | Not tested | |
-| [pgs31b5](http://aminet.net/text/dtp/pgs31b5.lha) | Not tested | |
-| [pgs32b59](http://aminet.net/text/dtp/pgs32b59.lha) | Not tested | |
-| [pgs32b69](http://aminet.net/text/dtp/pgs32b69.lha) | Not tested | |
-| [pgs32b71](http://aminet.net/text/dtp/pgs32b71.lha) | Not tested | |
-| [pgs32b72](http://aminet.net/text/dtp/pgs32b72.lha) | Not tested | |
-| [pgs32b79](http://aminet.net/text/dtp/pgs32b79.lha) | Not tested | |
-| [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | Not tested | |
-| [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | Not tested | |
-| [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | Not tested | |
-| [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | Not tested | |
-| [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | Not tested | |
-| [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | Not tested | |
-| [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | Not tested | |
-| [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | Not tested | |
-| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | Not tested | |
-| [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | Not tested | |
-| [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | Not tested | |
-| [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | Not tested | |
-| [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | Not tested | |
-| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | Not tested | |
-| [piccat](http://aminet.net/gfx/misc/piccat.lha) | Not tested | |
-| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | Not tested | |
-| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | Not tested | |
-| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | Not tested | |
-| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | Working | |
-| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | Not tested | |
-| [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | Not tested | |
-| [play16start](http://aminet.net/mus/play/play16start.lha) | Not tested | |
-| [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | Not tested | |
-| [playpac](http://aminet.net/game/misc/playpac.lha) | Not tested | |
-| [plone](http://aminet.net/mus/play/plone.lha) | Not tested | |
-| [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | Not tested | |
-| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | Not tested | |
-| [pmdev](http://aminet.net/dev/gui/pmdev.lha) | Not tested | |
-| [pmuser](http://aminet.net/util/libs/pmuser.lha) | Not tested | |
-| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | Not tested | |
-| [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | Not tested | |
-| [polyed2](http://aminet.net/text/edit/polyed2.lha) | Not tested | |
-| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | Not tested | |
-| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | Not tested | |
-| [populoushd](http://aminet.net/game/patch/populoushd.lha) | Not tested | |
-| [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | Not tested | |
-| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Not tested | |
-| [posinstall](http://aminet.net/misc/os/posinstall.lha) | Not tested | |
-| [powersdl](http://aminet.net/util/libs/powersdl.lha) | Working | |
-| [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | Not tested | |
-| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Not tested | |
-| [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | Not tested | |
-| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | Not tested | |
-| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | Not tested | |
-| [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | Not tested | |
-| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | Not tested | |
-| [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | Not tested | |
-| [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | Not tested | |
-| [ppsei_1.4](http://aminet.net/gfx/conv/ppsei_1.4.lha) | Not tested | |
-| [preferences](http://aminet.net/util/libs/preferences.lha) | Not tested | |
-| [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | Not tested | |
-| [prism2](http://aminet.net/driver/net/prism2.lha) | Not tested | |
-| [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | Working | |
-| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | Not tested | |
-| [proasm192](http://aminet.net/dev/asm/proasm192.lha) | Not tested | |
-| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | Not tested | |
-| [proged24](http://aminet.net/text/edit/proged24.lha) | Not tested | |
-| [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | Not tested | |
-| [protris](http://aminet.net/game/wb/protris.lha) | Not tested | |
-| [prt42_50](http://aminet.net/text/print/prt42_50.lha) | Not tested | |
-| [prtman39](http://aminet.net/text/print/prtman39.lha) | Not tested | |
-| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | Not tested | |
-| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | Not tested | |
-| [pt14l](http://aminet.net/text/tex/pt14l.lha) | Not tested | |
-| [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | Not tested | |
-| [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | Not tested | |
-| [puzle_00](http://aminet.net/game/think/puzle_00.lha) | Not tested | |
-| [pv142](http://aminet.net/dev/debug/pv142.lha) | Not tested | |
-| [qc20](http://aminet.net/mus/edit/qc20.lha) | Not tested | |
-| [qdt](http://aminet.net/gfx/misc/qdt.lha) | Working | |
-| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | Not tested | |
-| [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | Not tested | |
-| [quip7e](http://aminet.net/util/cli/quip7e.lha) | Not tested | |
-| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | Not tested | |
-| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | Not tested | |
-| [r](http://aminet.net/util/cli/r.lha) | Working | |
-| [ra](http://aminet.net/util/libs/ra.lha) | Not tested | |
-| [racer](http://aminet.net/game/race/racer.lha) | Not tested | |
-| [racer_up](http://aminet.net/game/race/racer_up.lha) | Not tested | |
-| [rachmist](http://aminet.net/misc/math/rachmist.lha) | Not tested | |
-| [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | Working | |
-| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | Not tested | |
-| [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | Not tested | |
-| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | Not tested | |
-| [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | Not tested | |
-| [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | Not tested | |
-| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | Not tested | |
-| [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | Not tested | |
-| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | Not tested | |
-| [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | Working | |
-| [rdogz](http://aminet.net/game/shoot/rdogz.lha) | Working | |
-| [rebound](http://aminet.net/game/actio/rebound.lha) | Not tested | |
-| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | Not tested | |
-| [remote](http://aminet.net/dev/c/remote.lha) | Not tested | |
-| [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | Not tested | |
-| [resident260296](http://aminet.net/util/virus/resident260296.lha) | Not tested | |
-| [retgindx](http://aminet.net/misc/emu/retgindx.lha) | Not tested | |
-| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | Working | |
-| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | Not tested | |
-| [rmh](http://aminet.net/util/rexx/rmh.lha) | Not tested | |
-| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | Not tested | |
-| [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | Not tested | |
-| [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | Not tested | |
-| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | Not tested | |
-| [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | Not tested | |
-| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | Not tested | |
-| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | Not tested | |
-| [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | Not tested | |
-| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | Not tested | |
-| [runargs](http://aminet.net/util/wb/runargs.lha) | Not tested | |
-| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | Not tested | |
-| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | Not tested | |
-| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | Not tested | |
-| [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | Not tested | |
-| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | Not tested | |
-| [rxserial](http://aminet.net/util/rexx/rxserial.lha) | Not tested | |
-| [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | Not tested | |
-| [rxwb](http://aminet.net/util/libs/rxwb.lha) | Not tested | |
-| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | Not tested | |
-| [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | Not tested | |
-| [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | Not tested | |
-| [s3host](http://aminet.net/comm/misc/s3host.lha) | Not tested | |
-| [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | Not tested | |
-| [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | Not tested | |
-| [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | Not tested | |
-| [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | Not tested | |
-| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | Not tested | |
-| [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | Not tested | |
-| [scatter](http://aminet.net/misc/sci/scatter.lha) | Not tested | |
-| [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | Not tested | |
-| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | Not tested | |
-| [screensurf](http://aminet.net/util/cdity/screensurf.lha) | Not tested | |
-| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | Not tested | |
-| [sdate10](http://aminet.net/util/boot/sdate10.lha) | Not tested | |
-| [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | Not tested | |
-| [select18](http://aminet.net/util/cli/select18.lha) | Not tested | |
-| [select_gc](http://aminet.net/dev/gui/select_gc.lha) | Not tested | |
-| [setcmd](http://aminet.net/util/shell/setcmd.lha) | Working | |
-| [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | Not tested | |
-| [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | Not tested | |
-| [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | Not tested | |
-| [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | Not tested | |
-| [sgmls](http://aminet.net/dev/lang/sgmls.lha) | Not tested | |
-| [sguard](http://aminet.net/util/time/sguard.lha) | Not tested | |
-| [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | Not tested | |
-| [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | Not tested | |
-| [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | Not tested | |
-| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | Working | |
-| [showurl](http://aminet.net/comm/www/showurl.lha) | Not tested | |
-| [siWB](http://aminet.net/util/wb/siWB.lha) | Not tested | |
-| [side12](http://aminet.net/game/think/side12.lha) | Not tested | |
-| [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | Not tested | |
-| [silver_1](http://aminet.net/game/role/silver_1.lha) | Not tested | |
-| [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | Not tested | |
-| [size10](http://aminet.net/util/sys/size10.lha) | Not tested | |
-| [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | Not tested | |
-| [smail2](http://aminet.net/comm/mail/smail2.lha) | Not tested | |
-| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | Not tested | |
-| [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | Not tested | |
-| [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | Working | |
-| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | Not tested | |
-| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | Working | |
-| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | Not tested | |
-| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | Working | |
-| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | Not tested | |
-| [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | Not tested | |
-| [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | Not tested | |
-| [sofa](http://aminet.net/dev/lang/sofa.lha) | Not tested | |
-| [sokomond](http://aminet.net/game/think/sokomond.lha) | Not tested | |
-| [soliton200](http://aminet.net/game/think/soliton200.lha) | Not tested | |
-| [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | Not tested | |
-| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | Not tested | |
-| [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | Not tested | |
-| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | Not tested | |
-| [sphere32](http://aminet.net/game/think/sphere32.lha) | Not tested | |
-| [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | Not tested | |
-| [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | Not tested | |
-| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | Not tested | |
-| [sq101105](http://aminet.net/driver/media/sq101105.lha) | Not tested | |
-| [sq102105](http://aminet.net/driver/media/sq102105.lha) | Not tested | |
-| [sq105107](http://aminet.net/driver/media/sq105107.lha) | Not tested | |
-| [srec](http://aminet.net/gfx/misc/srec.lha) | Working | |
-| [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | Not tested | |
-| [ssutils](http://aminet.net/util/misc/ssutils.lha) | Not tested | |
-| [stardriv](http://aminet.net/text/print/stardriv.lha) | Not tested | |
-| [starter](http://aminet.net/util/boot/starter.lha) | Not tested | |
-| [startmem](http://aminet.net/util/boot/startmem.lha) | Not tested | |
-| [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | Not tested | |
-| [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | Not tested | |
-| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | Not tested | |
-| [strange68K](http://aminet.net/comm/www/strange68K.lha) | Not tested | |
-| [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | Working | |
-| [streamer](http://aminet.net/comm/www/streamer.lha) | Not tested | |
-| [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | Not tested | |
-| [sundtype](http://aminet.net/util/dtype/sundtype.lha) | Not tested | |
-| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | Not tested | |
-| [sv128e](http://aminet.net/dev/debug/sv128e.lha) | Not tested | |
-| [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | Not tested | |
-| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | Not tested | |
-| [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | Not tested | |
-| [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | Not tested | |
-| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | Not tested | |
-| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | Not tested | |
-| [targadtype](http://aminet.net/util/dtype/targadtype.lha) | Not tested | |
-| [taskba62](http://aminet.net/util/wb/taskba62.lha) | Not tested | |
-| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | Not tested | |
-| [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | Not tested | |
-| [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | Not tested | |
-| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | Not tested | |
-| [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | Not tested | |
-| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | Not tested | |
-| [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | Not tested | |
-| [telnet](http://aminet.net/comm/tcp/telnet.lha) | Not tested | |
-| [telser140](http://aminet.net/comm/tcp/telser140.lha) | Not tested | |
-| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | Not tested | |
-| [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | Not tested | |
-| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | Not tested | |
-| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | Not tested | |
-| [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | Not tested | |
-| [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | Not tested | |
-| [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | Working | |
-| [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | Not tested | |
-| [timepiece](http://aminet.net/util/wb/timepiece.lha) | Not tested | |
-| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | Not tested | |
-| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | Not tested | |
-| [tmaker](http://aminet.net/misc/edu/tmaker.lha) | Working | |
-| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | Not tested | |
-| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | Not tested | |
-| [tracks2](http://aminet.net/mus/edit/tracks2.lha) | Not tested | |
-| [transacheat](http://aminet.net/game/edit/transacheat.lha) | Not tested | |
-| [translator42](http://aminet.net/util/libs/translator42.lha) | Not tested | |
-| [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | Not tested | |
-| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | Not tested | |
-| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | Not tested | |
-| [trms20e](http://aminet.net/comm/term/trms20e.lha) | Not tested | |
-| [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | Not tested | |
-| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | Not tested | |
-| [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | Not tested | |
-| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Not tested | |
-| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | Not tested | |
-| [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | Not tested | |
-| [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | Not tested | |
-| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | Not tested | |
-| [ts25a](http://aminet.net/text/font/ts25a.lha) | Not tested | |
-| [ts25b](http://aminet.net/text/font/ts25b.lha) | Not tested | |
-| [ttflib](http://aminet.net/util/libs/ttflib.lha) | Not tested | |
-| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | Not tested | |
-| [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | Not tested | |
-| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | Not tested | |
-| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | Not tested | |
-| [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | Not tested | |
-| [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | Not tested | |
-| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | Not tested | |
-| [uade](http://aminet.net/mus/play/uade.lha) | Working | |
-| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | Not tested | |
-| [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | Not tested | |
-| [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | Not tested | |
-| [ui120](http://aminet.net/comm/misc/ui120.lha) | Not tested | |
-| [ui125](http://aminet.net/util/misc/ui125.lha) | Not tested | |
-| [ukacd](http://aminet.net/text/misc/ukacd.lha) | Not tested | |
-| [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | Not tested | |
-| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | Not tested | |
-| [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | Not tested | |
-| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | Not tested | |
-| [umszco](http://aminet.net/comm/ums/umszco.lha) | Not tested | |
-| [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | Not tested | |
-| [uninstall](http://aminet.net/util/rexx/uninstall.lha) | Not tested | |
-| [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | Not tested | |
-| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | Not tested | |
-| [upl121](http://aminet.net/comm/bbs/upl121.lha) | Not tested | |
-| [upl12](http://aminet.net/comm/bbs/upl12.lha) | Not tested | |
-| [urltext](http://aminet.net/dev/mui/urltext.lha) | Not tested | |
-| [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | Not tested | |
-| [usered13](http://aminet.net/comm/bbs/usered13.lha) | Not tested | |
-| [userid201](http://aminet.net/comm/mebbs/userid201.lha) | Not tested | |
-| [utgv1](http://aminet.net/game/role/utgv1.lha) | Not tested | |
-| [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | Not tested | |
-| [vahunz](http://aminet.net/dev/misc/vahunz.lha) | Not tested | |
-| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | Working | |
-| [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | Not tested | |
-| [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | Working | |
-| [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | Not tested | |
-| [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | Not tested | |
-| [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | Working | |
-| [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | Not tested | |
-| [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | Not tested | |
-| [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | Working | |
-| [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | Not tested | |
-| [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | Not tested | |
-| [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | Not tested | |
-| [version](http://aminet.net/util/dopus/version.lha) | Not tested | |
-| [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | Not tested | |
-| [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | Not tested | |
-| [viewfont](http://aminet.net/text/font/viewfont.lha) | Not tested | |
-| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | Not tested | |
-| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | Not tested | |
-| [visual113](http://aminet.net/gfx/misc/visual113.lha) | Not tested | |
-| [visual](http://aminet.net/gfx/misc/visual.lha) | Not tested | |
-| [visualed](http://aminet.net/dev/e/visualed.lha) | Not tested | |
-| [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | Not tested | |
-| [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | Not tested | |
-| [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | Not tested | |
-| [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | Not tested | |
-| [voktd](http://aminet.net/misc/edu/voktd.lha) | Not tested | |
-| [volchange](http://aminet.net/util/cdity/volchange.lha) | Working | |
-| [vscan31](http://aminet.net/util/virus/vscan31.lha) | Not tested | |
-| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | Not tested | |
-| [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | Not tested | |
-| [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | Not tested | |
-| [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | Working | |
-| [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | Not tested | |
-| [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | Not tested | |
-| [wbprint](http://aminet.net/text/print/wbprint.lha) | Not tested | |
-| [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | Not tested | |
-| [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | Not tested | |
-| [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | Not tested | |
-| [webalizer](http://aminet.net/util/cli/webalizer.lha) | Not tested | |
-| [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | Not tested | |
-| [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | Not tested | |
-| [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | Not tested | |
-| [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | Not tested | |
-| [webworld](http://aminet.net/comm/www/webworld.lha) | Not tested | |
-| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | Not tested | |
-| [wet](http://aminet.net/util/wb/wet.lha) | Working | |
-| [wet_update](http://aminet.net/util/wb/wet_update.lha) | Working | |
-| [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | Not tested | |
-| [whool](http://aminet.net/game/shoot/whool.lha) | Not tested | |
-| [widelands](http://aminet.net/game/strat/widelands.lha) | Working | |
-| [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | Not tested | |
-| [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | Not tested | |
-| [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | Not tested | |
-| [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | Not tested | |
-| [wkutils](http://aminet.net/util/cli/wkutils.lha) | Not tested | |
-| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | Not tested | |
-| [wordmania](http://aminet.net/text/misc/wordmania.lha) | Not tested | |
-| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | Not tested | |
-| [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | Not tested | |
-| [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | Not tested | |
-| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | Not tested | |
-| [xFX](http://aminet.net/util/arc/xFX.lha) | Not tested | |
-| [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | Working | |
-| [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | Working | |
-| [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | Not tested | |
-| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | Working | |
-| [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | Not tested | |
-| [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | Not tested | |
-| [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | Not tested | |
-| [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | Not tested | |
-| [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | Not tested | |
-| [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | Working | |
-| [xaf](http://aminet.net/comm/xeno/xaf.lha) | Not tested | |
-| [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | Not tested | |
-| [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | Not tested | |
-| [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | Not tested | |
-| [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | Not tested | |
-| [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | Working | |
-| [xfile](http://aminet.net/comm/xeno/xfile.lha) | Not tested | |
-| [xmp](http://aminet.net/mus/play/xmp.lha) | Working | |
-| [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | Not tested | |
-| [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | Not tested | |
-| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | Not tested | |
-| [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | Working | |
-| [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | Not tested | |
-| [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | Not tested | |
-| [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | Not tested | |
-| [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | Not tested | |
-| [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | Not tested | |
-| [xtru](http://aminet.net/game/patch/xtru.lha) | Not tested | |
-| [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | Not tested | |
-| [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | Not tested | |
-| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | Not tested | |
-| [yahzee](http://aminet.net/game/think/yahzee.lha) | Not tested | |
-| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | Working | |
-| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | Not tested | |
-| [yp](http://aminet.net/gfx/show/yp.lha) | Not tested | |
-| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | Not tested | |
-| [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | Not tested | |
-| [zbar](http://aminet.net/util/libs/zbar.lha) | Not tested | |
-| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | Working | |
-| [zlib125](http://aminet.net/dev/lib/zlib125.lha) | Not tested | |
-| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | Not tested | |
-| [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | Not tested | |
-| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | Not tested | |
-| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | Not tested | |
+| [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | UNKNOWN | |
+| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | UNKNOWN | |
+| [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | UNKNOWN | |
+| [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | UNKNOWN | |
+| [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | UNKNOWN | |
+| [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | UNKNOWN | |
+| [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | UNKNOWN | |
+| [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | UNKNOWN | |
+| [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | UNKNOWN | |
+| [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | UNKNOWN | |
+| [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | UNKNOWN | |
+| [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | UNKNOWN | |
+| [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | UNKNOWN | |
+| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | UNKNOWN | |
+| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | UNKNOWN | |
+| [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | UNKNOWN | |
+| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | |
+| [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | |
+| [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | UNKNOWN | |
+| [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | UNKNOWN | |
+| [Mine](http://aminet.net/game/think/Mine.lha) | UNKNOWN | |
+| [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | UNKNOWN | |
+| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | UNKNOWN | |
+| [Misc](http://aminet.net/util/misc/Misc.lha) | UNKNOWN | |
+| [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | UNKNOWN | |
+| [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | UNKNOWN | |
+| [ModePro](http://aminet.net/util/cdity/ModePro.lha) | UNKNOWN | |
+| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | UNKNOWN | |
+| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | |
+| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | UNKNOWN | |
+| [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | |
+| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | UNKNOWN | |
+| [Monitor](http://aminet.net/util/moni/Monitor.lha) | UNKNOWN | |
+| [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | UNKNOWN | |
+| [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | UNKNOWN | |
+| [Moods10](http://aminet.net/util/wb/Moods10.lha) | UNKNOWN | |
+| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | UNKNOWN | |
+| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | UNKNOWN | |
+| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | UNKNOWN | |
+| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | UNKNOWN | |
+| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | UNKNOWN | |
+| [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | UNKNOWN | |
+| [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | UNKNOWN | |
+| [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | UNKNOWN | |
+| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | UNKNOWN | |
+| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | FAILURE | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is SUCCESS. |
+| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | UNKNOWN | |
+| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | UNKNOWN | |
+| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | |
+| [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | UNKNOWN | |
+| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | UNKNOWN | |
+| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | UNKNOWN | |
+| [MyFont](http://aminet.net/util/cli/MyFont.lha) | UNKNOWN | |
+| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | |
+| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | UNKNOWN | |
+| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | UNKNOWN | |
+| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | UNKNOWN | |
+| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | UNKNOWN | |
+| [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | UNKNOWN | |
+| [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | UNKNOWN | |
+| [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | UNKNOWN | |
+| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | UNKNOWN | |
+| [NameDay](http://aminet.net/util/misc/NameDay.lha) | UNKNOWN | |
+| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | UNKNOWN | |
+| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | UNKNOWN | |
+| [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | UNKNOWN | |
+| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | UNKNOWN | |
+| [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | UNKNOWN | |
+| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | UNKNOWN | |
+| [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | |
+| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | |
+| [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | UNKNOWN | |
+| [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | |
+| [Netface](http://aminet.net/comm/misc/Netface.lha) | UNKNOWN | |
+| [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | |
+| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | UNKNOWN | |
+| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | UNKNOWN | |
+| [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | UNKNOWN | |
+| [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | UNKNOWN | |
+| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | UNKNOWN | |
+| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | UNKNOWN | |
+| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | UNKNOWN | |
+| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | UNKNOWN | |
+| [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | UNKNOWN | |
+| [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | UNKNOWN | |
+| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | |
+| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | UNKNOWN | |
+| [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | |
+| [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | UNKNOWN | |
+| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | UNKNOWN | |
+| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | |
+| [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | UNKNOWN | |
+| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | UNKNOWN | |
+| [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | UNKNOWN | |
+| [Noughts](http://aminet.net/game/think/Noughts.lha) | UNKNOWN | |
+| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | UNKNOWN | |
+| [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | UNKNOWN | |
+| [ON](http://aminet.net/comm/irc/ON.lha) | UNKNOWN | |
+| [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | |
+| [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | UNKNOWN | |
+| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | UNKNOWN | |
+| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | UNKNOWN | |
+| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | UNKNOWN | |
+| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | UNKNOWN | |
+| [Offset](http://aminet.net/dev/misc/Offset.lha) | UNKNOWN | |
+| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | UNKNOWN | |
+| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | FAILURE | Broken if statement |
+| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | UNKNOWN | |
+| [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | UNKNOWN | |
+| [OneLine](http://aminet.net/text/misc/OneLine.lha) | UNKNOWN | |
+| [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | |
+| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | |
+| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | UNKNOWN | |
+| [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | |
+| [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | UNKNOWN | |
+| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | UNKNOWN | |
+| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | UNKNOWN | |
+| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | UNKNOWN | |
+| [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | UNKNOWN | |
+| [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | UNKNOWN | |
+| [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | UNKNOWN | |
+| [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | UNKNOWN | |
+| [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | UNKNOWN | |
+| [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | UNKNOWN | |
+| [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | UNKNOWN | |
+| [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | UNKNOWN | |
+| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | |
+| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | UNKNOWN | |
+| [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | UNKNOWN | |
+| [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | UNKNOWN | |
+| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | UNKNOWN | |
+| [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | UNKNOWN | |
+| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | UNKNOWN | |
+| [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | UNKNOWN | |
+| [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | UNKNOWN | |
+| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | UNKNOWN | |
+| [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | UNKNOWN | |
+| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | UNKNOWN | |
+| [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | UNKNOWN | |
+| [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | UNKNOWN | |
+| [PCall175](http://aminet.net/comm/misc/PCall175.lha) | UNKNOWN | |
+| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | UNKNOWN | |
+| [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | UNKNOWN | |
+| [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | UNKNOWN | |
+| [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | UNKNOWN | |
+| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | UNKNOWN | |
+| [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | UNKNOWN | |
+| [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | UNKNOWN | |
+| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | UNKNOWN | |
+| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | UNKNOWN | |
+| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | UNKNOWN | |
+| [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | UNKNOWN | |
+| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | UNKNOWN | |
+| [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | UNKNOWN | |
+| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | UNKNOWN | |
+| [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | |
+| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | UNKNOWN | |
+| [PMU](http://aminet.net/misc/misc/PMU.lha) | UNKNOWN | |
+| [PManager](http://aminet.net/dev/misc/PManager.lha) | UNKNOWN | |
+| [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | UNKNOWN | |
+| [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | UNKNOWN | |
+| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | UNKNOWN | |
+| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | UNKNOWN | |
+| [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | UNKNOWN | |
+| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | UNKNOWN | |
+| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | UNKNOWN | |
+| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | |
+| [PPMC](http://aminet.net/util/pack/PPMC.lha) | UNKNOWN | |
+| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | UNKNOWN | |
+| [PPS](http://aminet.net/util/boot/PPS.lha) | UNKNOWN | |
+| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | UNKNOWN | |
+| [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | |
+| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | UNKNOWN | |
+| [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | UNKNOWN | |
+| [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | UNKNOWN | |
+| [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | UNKNOWN | |
+| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | UNKNOWN | |
+| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | UNKNOWN | |
+| [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | UNKNOWN | |
+| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | UNKNOWN | |
+| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | |
+| [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | UNKNOWN | |
+| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | UNKNOWN | |
+| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | UNKNOWN | |
+| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | UNKNOWN | |
+| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | UNKNOWN | |
+| [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | UNKNOWN | |
+| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | UNKNOWN | |
+| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | |
+| [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | UNKNOWN | |
+| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | UNKNOWN | |
+| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | UNKNOWN | |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | UNKNOWN | |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | Broken beyond the scope of this table. |
+| [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | UNKNOWN | |
+| [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | UNKNOWN | |
+| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | UNKNOWN | |
+| [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | |
+| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | UNKNOWN | |
+| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | UNKNOWN | |
+| [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | UNKNOWN | |
+| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | UNKNOWN | |
+| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | UNKNOWN | |
+| [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | UNKNOWN | |
+| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | UNKNOWN | |
+| [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | UNKNOWN | |
+| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | UNKNOWN | |
+| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | UNKNOWN | |
+| [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | UNKNOWN | |
+| [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | UNKNOWN | |
+| [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | UNKNOWN | |
+| [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | |
+| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | UNKNOWN | |
+| [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | UNKNOWN | |
+| [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | |
+| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | UNKNOWN | |
+| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | UNKNOWN | |
+| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | UNKNOWN | |
+| [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | |
+| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | UNKNOWN | |
+| [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | UNKNOWN | |
+| [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | UNKNOWN | |
+| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | UNKNOWN | |
+| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | UNKNOWN | |
+| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | |
+| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | UNKNOWN | |
+| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | UNKNOWN | |
+| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | UNKNOWN | |
+| [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | UNKNOWN | |
+| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | UNKNOWN | |
+| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | UNKNOWN | |
+| [Predator](http://aminet.net/misc/sci/Predator.lha) | UNKNOWN | |
+| [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | |
+| [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | UNKNOWN | |
+| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | UNKNOWN | |
+| [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | UNKNOWN | |
+| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | UNKNOWN | |
+| [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | UNKNOWN | |
+| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | UNKNOWN | |
+| [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | UNKNOWN | |
+| [Promotor](http://aminet.net/util/cdity/Promotor.lha) | UNKNOWN | |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | UNKNOWN | |
+| [Publican](http://aminet.net/util/misc/Publican.lha) | UNKNOWN | |
+| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | UNKNOWN | |
+| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | UNKNOWN | |
+| [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | UNKNOWN | |
+| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | UNKNOWN | |
+| [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | UNKNOWN | |
+| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | UNKNOWN | |
+| [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | UNKNOWN | |
+| [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | UNKNOWN | |
+| [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | UNKNOWN | |
+| [Python152](http://aminet.net/dev/lang/Python152.lha) | UNKNOWN | |
+| [Python16](http://aminet.net/dev/lang/Python16.lha) | UNKNOWN | |
+| [Python20](http://aminet.net/dev/lang/Python20.lha) | UNKNOWN | |
+| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | UNKNOWN | |
+| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | UNKNOWN | |
+| [QED098](http://aminet.net/mus/midi/QED098.lha) | UNKNOWN | |
+| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | |
+| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | UNKNOWN | |
+| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | UNKNOWN | |
+| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | UNKNOWN | |
+| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | UNKNOWN | |
+| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | UNKNOWN | |
+| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | UNKNOWN | |
+| [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | UNKNOWN | |
+| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | UNKNOWN | |
+| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | UNKNOWN | |
+| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | UNKNOWN | |
+| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | |
+| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | UNKNOWN | |
+| [RCON](http://aminet.net/util/shell/RCON.lha) | UNKNOWN | |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | UNKNOWN | |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | Broken script. Uses uncommented naked 'else'. Not a keyword. |
+| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | |
+| [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | UNKNOWN | |
+| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | UNKNOWN | |
+| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | UNKNOWN | |
+| [RExpand](http://aminet.net/text/misc/RExpand.lha) | UNKNOWN | |
+| [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | |
+| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | UNKNOWN | |
+| [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | UNKNOWN | |
+| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | UNKNOWN | |
+| [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | UNKNOWN | |
+| [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | |
+| [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | |
+| [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | UNKNOWN | |
+| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | UNKNOWN | |
+| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | UNKNOWN | |
+| [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | UNKNOWN | |
+| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | UNKNOWN | |
+| [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | UNKNOWN | |
+| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | UNKNOWN | |
+| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | UNKNOWN | |
+| [RalePitz](http://aminet.net/game/think/RalePitz.lha) | UNKNOWN | |
+| [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | UNKNOWN | |
+| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | UNKNOWN | |
+| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | UNKNOWN | |
+| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | UNKNOWN | |
+| [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | UNKNOWN | |
+| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | UNKNOWN | |
+| [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | UNKNOWN | |
+| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | UNKNOWN | |
+| [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | |
+| [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | UNKNOWN | |
+| [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | |
+| [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | UNKNOWN | |
+| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | UNKNOWN | |
+| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | UNKNOWN | |
+| [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | UNKNOWN | |
+| [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | UNKNOWN | |
+| [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | UNKNOWN | |
+| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | UNKNOWN | |
+| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | UNKNOWN | |
+| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | SUCCESS | |
+| [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | |
+| [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | SUCCESS | |
+| [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | UNKNOWN | |
+| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | UNKNOWN | |
+| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | UNKNOWN | |
+| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | |
+| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | UNKNOWN | |
+| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | UNKNOWN | |
+| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | UNKNOWN | |
+| [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | UNKNOWN | |
+| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | UNKNOWN | |
+| [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | |
+| [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | UNKNOWN | |
+| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | UNKNOWN | |
+| [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | |
+| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | UNKNOWN | |
+| [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | UNKNOWN | |
+| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | UNKNOWN | |
+| [RubbDump](http://aminet.net/util/app/RubbDump.lha) | UNKNOWN | |
+| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | UNKNOWN | |
+| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | UNKNOWN | |
+| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | UNKNOWN | |
+| [Runner12](http://aminet.net/util/wb/Runner12.lha) | UNKNOWN | |
+| [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | UNKNOWN | |
+| [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | UNKNOWN | |
+| [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS | |
+| [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | UNKNOWN | |
+| [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | UNKNOWN | |
+| [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | UNKNOWN | |
+| [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | |
+| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | UNKNOWN | |
+| [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | UNKNOWN | |
+| [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | UNKNOWN | |
+| [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | UNKNOWN | |
+| [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | UNKNOWN | |
+| [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | UNKNOWN | |
+| [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | |
+| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | UNKNOWN | |
+| [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | UNKNOWN | |
+| [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | UNKNOWN | |
+| [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | UNKNOWN | |
+| [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | UNKNOWN | |
+| [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | UNKNOWN | |
+| [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | UNKNOWN | |
+| [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | UNKNOWN | |
+| [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | UNKNOWN | |
+| [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | UNKNOWN | |
+| [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | UNKNOWN | |
+| [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | UNKNOWN | |
+| [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS | |
+| [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS | |
+| [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | SUCCESS | |
+| [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | SUCCESS | |
+| [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS | |
+| [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | SUCCESS | |
+| [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | |
+| [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | |
+| [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS | |
+| [SOpt](http://aminet.net/dev/basic/SOpt.lha) | UNKNOWN | |
+| [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | UNKNOWN | |
+| [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | UNKNOWN | |
+| [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | UNKNOWN | |
+| [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | UNKNOWN | |
+| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | |
+| [SSClock](http://aminet.net/util/boot/SSClock.lha) | UNKNOWN | |
+| [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | UNKNOWN | |
+| [ST210](http://aminet.net/driver/print/ST210.lha) | UNKNOWN | |
+| [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | UNKNOWN | |
+| [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | UNKNOWN | |
+| [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | UNKNOWN | |
+| [STFax3035Upd](http://aminet.net/comm/misc/STFax3035Upd.lha) | UNKNOWN | |
+| [STFax3036Upd](http://aminet.net/comm/misc/STFax3036Upd.lha) | UNKNOWN | |
+| [STFax3036bUpd](http://aminet.net/comm/misc/STFax3036bUpd.lha) | UNKNOWN | |
+| [STFax3037Upd](http://aminet.net/comm/misc/STFax3037Upd.lha) | UNKNOWN | |
+| [STFax3038Upd](http://aminet.net/comm/misc/STFax3038Upd.lha) | UNKNOWN | |
+| [STFax31Upd](http://aminet.net/comm/misc/STFax31Upd.lha) | UNKNOWN | |
+| [STFax32bUpd](http://aminet.net/comm/misc/STFax32bUpd.lha) | UNKNOWN | |
+| [STFax33bUpd](http://aminet.net/comm/misc/STFax33bUpd.lha) | UNKNOWN | |
+| [STFax34Upd](http://aminet.net/comm/misc/STFax34Upd.lha) | UNKNOWN | |
+| [STFax35Upd](http://aminet.net/comm/misc/STFax35Upd.lha) | UNKNOWN | |
+| [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | UNKNOWN | |
+| [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | UNKNOWN | |
+| [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | UNKNOWN | |
+| [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | UNKNOWN | |
+| [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | UNKNOWN | |
+| [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | UNKNOWN | |
+| [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | UNKNOWN | |
+| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | UNKNOWN | |
+| [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | UNKNOWN | |
+| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | UNKNOWN | |
+| [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | UNKNOWN | |
+| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | UNKNOWN | |
+| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | |
+| [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | UNKNOWN | |
+| [Safe](http://aminet.net/util/virus/Safe.lha) | UNKNOWN | |
+| [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | UNKNOWN | |
+| [SamX26](http://aminet.net/mus/midi/SamX26.lha) | UNKNOWN | |
+| [SampleE](http://aminet.net/mus/edit/SampleE.lha) | UNKNOWN | |
+| [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | |
+| [SavePage](http://aminet.net/comm/www/SavePage.lha) | UNKNOWN | |
+| [Savvy](http://aminet.net/comm/net/Savvy.lha) | UNKNOWN | |
+| [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | UNKNOWN | |
+| [Scalos](http://aminet.net/util/wb/Scalos.lha) | UNKNOWN | |
+| [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | UNKNOWN | |
+| [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | UNKNOWN | |
+| [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | UNKNOWN | |
+| [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | UNKNOWN | |
+| [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | |
+| [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | UNKNOWN | |
+| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | UNKNOWN | |
+| [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | UNKNOWN | |
+| [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | |
+| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | UNKNOWN | |
+| [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | |
+| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | UNKNOWN | |
+| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | UNKNOWN | |
+| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | Broken script. Runaway prompt option. Works after fix. |
+| [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | UNKNOWN | |
+| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | UNKNOWN | |
+| [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | |
+| [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | UNKNOWN | |
+| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | UNKNOWN | |
+| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | UNKNOWN | |
+| [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | UNKNOWN | |
+| [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | UNKNOWN | |
+| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | UNKNOWN | |
+| [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | UNKNOWN | |
+| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | UNKNOWN | |
+| [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | UNKNOWN | |
+| [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | UNKNOWN | |
+| [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | UNKNOWN | |
+| [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | UNKNOWN | |
+| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | |
+| [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | UNKNOWN | |
+| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | UNKNOWN | |
+| [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | UNKNOWN | |
+| [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | UNKNOWN | |
+| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | UNKNOWN | |
+| [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | |
+| [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | UNKNOWN | |
+| [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | UNKNOWN | |
+| [SetDST](http://aminet.net/util/time/SetDST.lha) | UNKNOWN | |
+| [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | UNKNOWN | |
+| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | UNKNOWN | |
+| [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | UNKNOWN | |
+| [Shania](http://aminet.net/util/wb/Shania.lha) | UNKNOWN | |
+| [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | UNKNOWN | |
+| [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | UNKNOWN | |
+| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | UNKNOWN | |
+| [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | UNKNOWN | |
+| [Shooter](http://aminet.net/game/demo/Shooter.lha) | UNKNOWN | |
+| [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | UNKNOWN | |
+| [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | UNKNOWN | |
+| [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | UNKNOWN | |
+| [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | UNKNOWN | |
+| [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | UNKNOWN | |
+| [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | UNKNOWN | |
+| [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | UNKNOWN | |
+| [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | UNKNOWN | |
+| [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | UNKNOWN | |
+| [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | |
+| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | UNKNOWN | |
+| [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | UNKNOWN | |
+| [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | UNKNOWN | |
+| [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | UNKNOWN | |
+| [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | UNKNOWN | |
+| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | UNKNOWN | |
+| [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | UNKNOWN | |
+| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | UNKNOWN | |
+| [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | UNKNOWN | |
+| [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | UNKNOWN | |
+| [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | UNKNOWN | |
+| [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | UNKNOWN | |
+| [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | UNKNOWN | |
+| [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | UNKNOWN | |
+| [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | UNKNOWN | |
+| [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | UNKNOWN | |
+| [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | UNKNOWN | |
+| [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | UNKNOWN | |
+| [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | UNKNOWN | |
+| [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | UNKNOWN | |
+| [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | UNKNOWN | |
+| [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | |
+| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | Sound isn't supported. |
+| [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | UNKNOWN | |
+| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | UNKNOWN | |
+| [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | UNKNOWN | |
+| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | UNKNOWN | |
+| [Snapper](http://aminet.net/util/misc/Snapper.lha) | UNKNOWN | |
+| [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | UNKNOWN | |
+| [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | UNKNOWN | |
+| [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | UNKNOWN | |
+| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | UNKNOWN | |
+| [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | UNKNOWN | |
+| [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | |
+| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | UNKNOWN | |
+| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | |
+| [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | UNKNOWN | |
+| [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | UNKNOWN | |
+| [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | UNKNOWN | |
+| [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | UNKNOWN | |
+| [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | UNKNOWN | |
+| [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | UNKNOWN | |
+| [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | UNKNOWN | |
+| [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | UNKNOWN | |
+| [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | UNKNOWN | |
+| [Spanish](http://aminet.net/text/misc/Spanish.lha) | UNKNOWN | |
+| [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | UNKNOWN | |
+| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | UNKNOWN | |
+| [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | UNKNOWN | |
+| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | UNKNOWN | |
+| [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | UNKNOWN | |
+| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | UNKNOWN | |
+| [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | UNKNOWN | |
+| [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | UNKNOWN | |
+| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | |
+| [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | UNKNOWN | |
+| [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | UNKNOWN | |
+| [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | UNKNOWN | |
+| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | UNKNOWN | |
+| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | UNKNOWN | |
+| [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | UNKNOWN | |
+| [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | UNKNOWN | |
+| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | UNKNOWN | |
+| [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | UNKNOWN | |
+| [Startup](http://aminet.net/util/sys/Startup.lha) | UNKNOWN | |
+| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | UNKNOWN | |
+| [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | UNKNOWN | |
+| [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | UNKNOWN | |
+| [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | UNKNOWN | |
+| [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | UNKNOWN | |
+| [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | UNKNOWN | |
+| [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | UNKNOWN | |
+| [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | UNKNOWN | |
+| [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | UNKNOWN | |
+| [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | UNKNOWN | |
+| [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | UNKNOWN | |
+| [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | UNKNOWN | |
+| [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | UNKNOWN | |
+| [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | UNKNOWN | |
+| [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | UNKNOWN | |
+| [StormMesa_Demos3PPC](http://aminet.net/util/libs/StormMesa_Demos3PPC.lha) | UNKNOWN | |
+| [StormMesa_Demos468K](http://aminet.net/util/libs/StormMesa_Demos468K.lha) | UNKNOWN | |
+| [StormMesa_Demos4PPC](http://aminet.net/util/libs/StormMesa_Demos4PPC.lha) | UNKNOWN | |
+| [StormMesa_Demos568K](http://aminet.net/util/libs/StormMesa_Demos568K.lha) | UNKNOWN | |
+| [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | UNKNOWN | |
+| [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | UNKNOWN | |
+| [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | UNKNOWN | |
+| [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | UNKNOWN | |
+| [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | UNKNOWN | |
+| [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | UNKNOWN | |
+| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | UNKNOWN | |
+| [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | UNKNOWN | |
+| [Stroke](http://aminet.net/util/cdity/Stroke.lha) | UNKNOWN | |
+| [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | UNKNOWN | |
+| [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | UNKNOWN | |
+| [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | UNKNOWN | |
+| [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | UNKNOWN | |
+| [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | UNKNOWN | |
+| [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | UNKNOWN | |
+| [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | UNKNOWN | |
+| [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | UNKNOWN | |
+| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | UNKNOWN | |
+| [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | UNKNOWN | |
+| [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | UNKNOWN | |
+| [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | UNKNOWN | |
+| [SunWindow](http://aminet.net/util/cdity/SunWindow.lha) | UNKNOWN | |
+| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | UNKNOWN | |
+| [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | UNKNOWN | |
+| [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | UNKNOWN | |
+| [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | UNKNOWN | |
+| [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | UNKNOWN | |
+| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | UNKNOWN | |
+| [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | UNKNOWN | |
+| [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | UNKNOWN | |
+| [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | UNKNOWN | |
+| [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | UNKNOWN | |
+| [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | UNKNOWN | |
+| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | |
+| [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | UNKNOWN | |
+| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | UNKNOWN | |
+| [Swedish](http://aminet.net/text/misc/Swedish.lha) | UNKNOWN | |
+| [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | UNKNOWN | |
+| [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | UNKNOWN | |
+| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | UNKNOWN | |
+| [SymBase](http://aminet.net/dev/amos/SymBase.lha) | UNKNOWN | |
+| [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | UNKNOWN | |
+| [SysLog](http://aminet.net/util/moni/SysLog.lha) | UNKNOWN | |
+| [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | UNKNOWN | |
+| [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | UNKNOWN | |
+| [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | |
+| [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | |
+| [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | UNKNOWN | |
+| [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | UNKNOWN | |
+| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | UNKNOWN | |
+| [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | UNKNOWN | |
+| [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | UNKNOWN | |
+| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | UNKNOWN | |
+| [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | UNKNOWN | |
+| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | UNKNOWN | |
+| [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | UNKNOWN | |
+| [TB-303](http://aminet.net/mus/misc/TB-303.lha) | UNKNOWN | |
+| [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | UNKNOWN | |
+| [TB4.0](http://aminet.net/util/misc/TB4.0.lha) | UNKNOWN | |
+| [TBSource](http://aminet.net/dev/asm/TBSource.lha) | UNKNOWN | |
+| [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | SUCCESS | |
+| [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | SUCCESS | |
+| [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | UNKNOWN | |
+| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | UNKNOWN | |
+| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | UNKNOWN | |
+| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | UNKNOWN | |
+| [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | UNKNOWN | |
+| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | UNKNOWN | |
+| [TGM](http://aminet.net/util/wb/TGM.lha) | UNKNOWN | |
+| [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | |
+| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | UNKNOWN | |
+| [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS | |
+| [THE](http://aminet.net/util/wb/THE.lha) | UNKNOWN | |
+| [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | UNKNOWN | |
+| [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | UNKNOWN | |
+| [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | |
+| [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | |
+| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | UNKNOWN | |
+| [TPP500](http://aminet.net/text/tex/TPP500.lha) | UNKNOWN | |
+| [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | UNKNOWN | |
+| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | UNKNOWN | |
+| [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | UNKNOWN | |
+| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | |
+| [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | UNKNOWN | |
+| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | UNKNOWN | |
+| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | UNKNOWN | |
+| [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS | |
+| [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | UNKNOWN | |
+| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | UNKNOWN | |
+| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | UNKNOWN | |
+| [Tabs](http://aminet.net/comm/irc/Tabs.lha) | UNKNOWN | |
+| [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | UNKNOWN | |
+| [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | UNKNOWN | |
+| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | UNKNOWN | |
+| [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | UNKNOWN | |
+| [Tango](http://aminet.net/comm/tcp/Tango.lha) | UNKNOWN | |
+| [TaskForce](http://aminet.net/game/think/TaskForce.lha) | UNKNOWN | |
+| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | |
+| [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | UNKNOWN | |
+| [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | UNKNOWN | |
+| [Tellme](http://aminet.net/comm/irc/Tellme.lha) | UNKNOWN | |
+| [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | UNKNOWN | |
+| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | UNKNOWN | |
+| [Text](http://aminet.net/comm/irc/Text.lha) | UNKNOWN | |
+| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | UNKNOWN | |
+| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | FAILURE | Broken if statement. |
+| [Textloader](http://aminet.net/text/edit/Textloader.lha) | FAILURE | Broken if statement. |
+| [Textra16](http://aminet.net/text/edit/Textra16.lha) | UNKNOWN | |
+| [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | UNKNOWN | |
+| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | UNKNOWN | |
+| [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | UNKNOWN | |
+| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | UNKNOWN | |
+| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | |
+| [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | UNKNOWN | |
+| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | UNKNOWN | |
+| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | UNKNOWN | |
+| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | UNKNOWN | |
+| [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | UNKNOWN | |
+| [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | UNKNOWN | |
+| [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | UNKNOWN | |
+| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | UNKNOWN | |
+| [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | UNKNOWN | |
+| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | UNKNOWN | |
+| [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | UNKNOWN | |
+| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | UNKNOWN | |
+| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | UNKNOWN | |
+| [TossWord](http://aminet.net/game/think/TossWord.lha) | UNKNOWN | |
+| [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | UNKNOWN | |
+| [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | UNKNOWN | |
+| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | UNKNOWN | |
+| [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | UNKNOWN | |
+| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | UNKNOWN | |
+| [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | UNKNOWN | |
+| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | UNKNOWN | |
+| [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | |
+| [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | |
+| [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | |
+| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | UNKNOWN | |
+| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | UNKNOWN | |
+| [Trashman](http://aminet.net/util/wb/Trashman.lha) | UNKNOWN | |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | UNKNOWN | |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | Broken script. Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is SUCCESS. |
+| [Trigger](http://aminet.net/comm/irc/Trigger.lha) | UNKNOWN | |
+| [TritonPPC](http://aminet.net/util/libs/TritonPPC.lha) | UNKNOWN | |
+| [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | UNKNOWN | |
+| [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | UNKNOWN | |
+| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | UNKNOWN | |
+| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | UNKNOWN | |
+| [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | UNKNOWN | |
+| [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | UNKNOWN | |
+| [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | UNKNOWN | |
+| [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | UNKNOWN | |
+| [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | UNKNOWN | |
+| [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | UNKNOWN | |
+| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | UNKNOWN | |
+| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS | |
+| [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | UNKNOWN | |
+| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | UNKNOWN | |
+| [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | UNKNOWN | |
+| [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | UNKNOWN | |
+| [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | UNKNOWN | |
+| [Twst207221](http://aminet.net/biz/dbase/Twst207221.lha) | UNKNOWN | |
+| [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | UNKNOWN | |
+| [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | UNKNOWN | |
+| [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | UNKNOWN | |
+| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | UNKNOWN | |
+| [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | UNKNOWN | |
+| [Typo](http://aminet.net/comm/irc/Typo.lha) | UNKNOWN | |
+| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | UNKNOWN | |
+| [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | UNKNOWN | |
+| [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | UNKNOWN | |
+| [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | UNKNOWN | |
+| [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | UNKNOWN | |
+| [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | UNKNOWN | |
+| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | UNKNOWN | |
+| [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | UNKNOWN | |
+| [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | UNKNOWN | |
+| [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | UNKNOWN | |
+| [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | UNKNOWN | |
+| [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | UNKNOWN | |
+| [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | UNKNOWN | |
+| [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | UNKNOWN | |
+| [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | UNKNOWN | |
+| [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | UNKNOWN | |
+| [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | UNKNOWN | |
+| [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | UNKNOWN | |
+| [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | UNKNOWN | |
+| [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | SUCCESS | |
+| [Ucode](http://aminet.net/text/show/Ucode.lha) | UNKNOWN | |
+| [UniView](http://aminet.net/util/sys/UniView.lha) | UNKNOWN | |
+| [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | UNKNOWN | |
+| [UpBR](http://aminet.net/util/wb/UpBR.lha) | UNKNOWN | |
+| [UpRate](http://aminet.net/mus/play/UpRate.lha) | UNKNOWN | |
+| [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | UNKNOWN | |
+| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | UNKNOWN | |
+| [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | UNKNOWN | |
+| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | UNKNOWN | |
+| [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS | |
+| [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | UNKNOWN | |
+| [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | UNKNOWN | |
+| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | UNKNOWN | |
+| [VKart](http://aminet.net/text/dtp/VKart.lha) | UNKNOWN | |
+| [VKart](http://aminet.net/text/fwrit/VKart.lha) | UNKNOWN | |
+| [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | UNKNOWN | |
+| [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | UNKNOWN | |
+| [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | UNKNOWN | |
+| [VS122](http://aminet.net/util/misc/VS122.lha) | UNKNOWN | |
+| [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | UNKNOWN | |
+| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | UNKNOWN | |
+| [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | UNKNOWN | |
+| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | UNKNOWN | |
+| [Vark15](http://aminet.net/util/wb/Vark15.lha) | UNKNOWN | |
+| [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | UNKNOWN | |
+| [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | UNKNOWN | |
+| [Verbes](http://aminet.net/misc/edu/Verbes.lha) | UNKNOWN | |
+| [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | UNKNOWN | |
+| [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | UNKNOWN | |
+| [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | |
+| [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | UNKNOWN | |
+| [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | UNKNOWN | |
+| [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | UNKNOWN | |
+| [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS | |
+| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS | |
+| [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | UNKNOWN | |
+| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | UNKNOWN | |
+| [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | |
+| [VideoText](http://aminet.net/driver/other/VideoText.lha) | UNKNOWN | |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is SUCCESS. Fix sent to developer. |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | SUCCESS | This script probably doesn't work as intended. |
+| [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | UNKNOWN | |
+| [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | |
+| [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | UNKNOWN | |
+| [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | UNKNOWN | |
+| [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | SUCCESS | |
+| [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | SUCCESS | |
+| [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | SUCCESS | |
+| [Vim_8.1-ppc-morphos](http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha) | SUCCESS | |
+| [Vim_8.2-i386-aros](http://aminet.net/text/edit/Vim_8.2-i386-aros.lha) | SUCCESS | |
+| [Vim_8.2-ppc-amigaos](http://aminet.net/text/edit/Vim_8.2-ppc-amigaos.lha) | SUCCESS | |
+| [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | SUCCESS | |
+| [Vinci26](http://aminet.net/text/show/Vinci26.lha) | UNKNOWN | |
+| [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | UNKNOWN | |
+| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | UNKNOWN | |
+| [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | UNKNOWN | |
+| [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | UNKNOWN | |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | UNKNOWN | |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | Broken script. Embedded infos in dest option. |
+| [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | UNKNOWN | |
+| [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | UNKNOWN | |
+| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | UNKNOWN | |
+| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | |
+| [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | UNKNOWN | |
+| [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | UNKNOWN | |
+| [Visage](http://aminet.net/gfx/show/Visage.lha) | UNKNOWN | |
+| [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | UNKNOWN | |
+| [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | UNKNOWN | |
+| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | UNKNOWN | |
+| [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | UNKNOWN | |
+| [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | UNKNOWN | |
+| [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | UNKNOWN | |
+| [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | |
+| [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | UNKNOWN | |
+| [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | UNKNOWN | |
+| [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS | |
+| [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | UNKNOWN | |
+| [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | UNKNOWN | |
+| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | UNKNOWN | |
+| [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | UNKNOWN | |
+| [WBStartup+](http://aminet.net/util/libs/WBStartup+.lha) | UNKNOWN | |
+| [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | UNKNOWN | |
+| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | FAILURE | Broken script. It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. |
+| [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | UNKNOWN | |
+| [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | UNKNOWN | |
+| [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | UNKNOWN | |
+| [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | UNKNOWN | |
+| [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | UNKNOWN | |
+| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | UNKNOWN | |
+| [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | |
+| [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | UNKNOWN | |
+| [Warhammer](http://aminet.net/game/role/Warhammer.lha) | UNKNOWN | |
+| [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | UNKNOWN | |
+| [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | UNKNOWN | |
+| [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | SUCCESS | |
+| [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | SUCCESS | |
+| [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | SUCCESS | |
+| [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | SUCCESS | |
+| [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | SUCCESS | |
+| [WarpPNGdt](http://aminet.net/util/dtype/WarpPNGdt.lha) | SUCCESS | |
+| [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | SUCCESS | |
+| [WarpSCUMM_0_2_0](http://aminet.net/game/role/WarpSCUMM_0_2_0.lha) | UNKNOWN | |
+| [WarpSDL_0_4usr](http://aminet.net/util/libs/WarpSDL_0_4usr.lha) | UNKNOWN | |
+| [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | SUCCESS | |
+| [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | UNKNOWN | |
+| [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | UNKNOWN | |
+| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | UNKNOWN | |
+| [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | UNKNOWN | |
+| [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | UNKNOWN | |
+| [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | UNKNOWN | |
+| [WebChat](http://aminet.net/util/rexx/WebChat.lha) | UNKNOWN | |
+| [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | UNKNOWN | |
+| [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | UNKNOWN | |
+| [WebView2](http://aminet.net/comm/www/WebView2.lha) | UNKNOWN | |
+| [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | UNKNOWN | |
+| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | UNKNOWN | |
+| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | UNKNOWN | |
+| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | UNKNOWN | |
+| [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | UNKNOWN | |
+| [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | UNKNOWN | |
+| [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | UNKNOWN | |
+| [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | UNKNOWN | |
+| [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | UNKNOWN | |
+| [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | UNKNOWN | |
+| [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS | |
+| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | |
+| [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | UNKNOWN | |
+| [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | UNKNOWN | |
+| [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | UNKNOWN | |
+| [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS | |
+| [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | UNKNOWN | |
+| [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | UNKNOWN | |
+| [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | |
+| [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | |
+| [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | |
+| [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | UNKNOWN | |
+| [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | UNKNOWN | |
+| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | |
+| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | UNKNOWN | |
+| [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | UNKNOWN | |
+| [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | UNKNOWN | |
+| [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | UNKNOWN | |
+| [XDM20](http://aminet.net/util/arc/XDM20.lha) | UNKNOWN | |
+| [XES](http://aminet.net/text/edit/XES.lha) | UNKNOWN | |
+| [XIT](http://aminet.net/util/pack/XIT.lha) | UNKNOWN | |
+| [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | UNKNOWN | |
+| [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | UNKNOWN | |
+| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | UNKNOWN | |
+| [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | UNKNOWN | |
+| [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | UNKNOWN | |
+| [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | UNKNOWN | |
+| [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | UNKNOWN | |
+| [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | UNKNOWN | |
+| [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | UNKNOWN | |
+| [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | UNKNOWN | |
+| [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | UNKNOWN | |
+| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | UNKNOWN | |
+| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | UNKNOWN | |
+| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | UNKNOWN | |
+| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | UNKNOWN | |
+| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | SUCCESS | |
+| [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | UNKNOWN | |
+| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | UNKNOWN | |
+| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | UNKNOWN | |
+| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | UNKNOWN | |
+| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | UNKNOWN | |
+| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | UNKNOWN | |
+| [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | UNKNOWN | |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | UNKNOWN | |
+| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | UNKNOWN | |
+| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | UNKNOWN | |
+| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | UNKNOWN | |
+| [YourFault](http://aminet.net/util/boot/YourFault.lha) | UNKNOWN | |
+| [Z100](http://aminet.net/disk/misc/Z100.lha) | UNKNOWN | |
+| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | UNKNOWN | |
+| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | UNKNOWN | |
+| [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | UNKNOWN | |
+| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | UNKNOWN | |
+| [Zoom](http://aminet.net/util/app/Zoom.lha) | UNKNOWN | |
+| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | |
+| [aavd15](http://aminet.net/util/wb/aavd15.lha) | UNKNOWN | |
+| [abackup](http://aminet.net/disk/bakup/abackup.lha) | UNKNOWN | |
+| [abacus220](http://aminet.net/game/board/abacus220.lha) | UNKNOWN | |
+| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | UNKNOWN | |
+| [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | UNKNOWN | |
+| [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | UNKNOWN | |
+| [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | UNKNOWN | |
+| [acd_e](http://aminet.net/game/think/acd_e.lha) | UNKNOWN | |
+| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | UNKNOWN | |
+| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | UNKNOWN | |
+| [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | UNKNOWN | |
+| [actors](http://aminet.net/misc/imdb/actors.lha) | UNKNOWN | |
+| [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | UNKNOWN | |
+| [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | UNKNOWN | |
+| [addressbook](http://aminet.net/util/misc/addressbook.lha) | UNKNOWN | |
+| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | UNKNOWN | |
+| [adoc](http://aminet.net/text/hyper/adoc.lha) | UNKNOWN | |
+| [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | |
+| [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | UNKNOWN | |
+| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | UNKNOWN | |
+| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | UNKNOWN | |
+| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | UNKNOWN | |
+| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | UNKNOWN | |
+| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | UNKNOWN | |
+| [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | |
+| [afind](http://aminet.net/util/misc/afind.lha) | UNKNOWN | |
+| [ahelp](http://aminet.net/util/cli/ahelp.lha) | UNKNOWN | |
+| [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | UNKNOWN | |
+| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | |
+| [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | UNKNOWN | |
+| [aiss46](http://aminet.net/util/misc/aiss46.lha) | UNKNOWN | |
+| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | UNKNOWN | |
+| [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | UNKNOWN | |
+| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | UNKNOWN | |
+| [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | UNKNOWN | |
+| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | UNKNOWN | |
+| [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | UNKNOWN | |
+| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | Broken script. Unterminated source option. |
+| [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | UNKNOWN | |
+| [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | UNKNOWN | |
+| [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | UNKNOWN | |
+| [als_lib](http://aminet.net/util/libs/als_lib.lha) | UNKNOWN | |
+| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | UNKNOWN | |
+| [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | UNKNOWN | |
+| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | UNKNOWN | |
+| [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | UNKNOWN | |
+| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | |
+| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | UNKNOWN | |
+| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | UNKNOWN | |
+| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | UNKNOWN | |
+| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | UNKNOWN | |
+| [amimus21](http://aminet.net/misc/misc/amimus21.lha) | UNKNOWN | |
+| [amindex](http://aminet.net/util/misc/amindex.lha) | UNKNOWN | |
+| [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | UNKNOWN | |
+| [amirc](http://aminet.net/comm/irc/amirc.lha) | UNKNOWN | |
+| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | UNKNOWN | |
+| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | UNKNOWN | |
+| [amis_c](http://aminet.net/dev/c/amis_c.lha) | UNKNOWN | |
+| [amis_html](http://aminet.net/comm/www/amis_html.lha) | UNKNOWN | |
+| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | |
+| [ampop140](http://aminet.net/comm/misc/ampop140.lha) | UNKNOWN | |
+| [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | UNKNOWN | |
+| [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | UNKNOWN | |
+| [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | UNKNOWN | |
+| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | UNKNOWN | |
+| [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | UNKNOWN | |
+| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | |
+| [ams](http://aminet.net/util/dtype/ams.lha) | UNKNOWN | |
+| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | UNKNOWN | |
+| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | UNKNOWN | |
+| [anes](http://aminet.net/misc/emu/anes.lha) | UNKNOWN | |
+| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | UNKNOWN | |
+| [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | UNKNOWN | |
+| [aplay222](http://aminet.net/mus/play/aplay222.lha) | UNKNOWN | |
+| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | UNKNOWN | |
+| [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | UNKNOWN | |
+| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | UNKNOWN | |
+| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | UNKNOWN | |
+| [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | UNKNOWN | |
+| [as3_si](http://aminet.net/game/think/as3_si.lha) | UNKNOWN | |
+| [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | UNKNOWN | |
+| [ascview20](http://aminet.net/util/misc/ascview20.lha) | UNKNOWN | |
+| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | UNKNOWN | |
+| [asp2php-mos](http://aminet.net/comm/www/asp2php-mos.lha) | UNKNOWN | |
+| [asp2php](http://aminet.net/comm/www/asp2php.lha) | UNKNOWN | |
+| [asp2php_0.77.3](http://aminet.net/comm/www/asp2php_0.77.3.lha) | UNKNOWN | |
+| [asp2php_0.77.3_mos](http://aminet.net/comm/www/asp2php_0.77.3_mos.lha) | UNKNOWN | |
+| [asp2php_aos4](http://aminet.net/comm/www/asp2php_aos4.lha) | UNKNOWN | |
+| [assmas](http://aminet.net/util/wb/assmas.lha) | UNKNOWN | |
+| [astart](http://aminet.net/util/boot/astart.lha) | UNKNOWN | |
+| [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | UNKNOWN | |
+| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | UNKNOWN | |
+| [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | UNKNOWN | |
+| [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | |
+| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | |
+| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | UNKNOWN | |
+| [aview](http://aminet.net/util/misc/aview.lha) | FAILURE |  Broken script. Embedded infos in source option. |
+| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | UNKNOWN | |
+| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | UNKNOWN | |
+| [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | UNKNOWN | |
+| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | |
+| [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | UNKNOWN | |
+| [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | UNKNOWN | |
+| [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | UNKNOWN | |
+| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | UNKNOWN | |
+| [backclock](http://aminet.net/util/time/backclock.lha) | UNKNOWN | |
+| [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | |
+| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | UNKNOWN | |
+| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | UNKNOWN | |
+| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | UNKNOWN | |
+| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | UNKNOWN | |
+| [binstall](http://aminet.net/util/wb/binstall.lha) | UNKNOWN | |
+| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | |
+| [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | UNKNOWN | |
+| [blitz](http://aminet.net/dev/lib/blitz.lha) | UNKNOWN | |
+| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | UNKNOWN | |
+| [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | |
+| [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | UNKNOWN | |
+| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | UNKNOWN | |
+| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | UNKNOWN | |
+| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | UNKNOWN | |
+| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | UNKNOWN | |
+| [bs140](http://aminet.net/util/boot/bs140.lha) | UNKNOWN | |
+| [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | |
+| [bulder](http://aminet.net/game/misc/bulder.lha) | UNKNOWN | |
+| [calculus](http://aminet.net/misc/math/calculus.lha) | UNKNOWN | |
+| [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | UNKNOWN | |
+| [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | UNKNOWN | |
+| [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | UNKNOWN | |
+| [capus2](http://aminet.net/dev/e/capus2.lha) | UNKNOWN | |
+| [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | UNKNOWN | |
+| [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | UNKNOWN | |
+| [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | UNKNOWN | |
+| [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | UNKNOWN | |
+| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | UNKNOWN | |
+| [cdp506](http://aminet.net/disk/misc/cdp506.lha) | UNKNOWN | |
+| [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | UNKNOWN | |
+| [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | UNKNOWN | |
+| [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | UNKNOWN | |
+| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | UNKNOWN | |
+| [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | UNKNOWN | |
+| [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | UNKNOWN | |
+| [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | |
+| [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | UNKNOWN | |
+| [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | UNKNOWN | |
+| [chimicad](http://aminet.net/misc/sci/chimicad.lha) | UNKNOWN | |
+| [chktex](http://aminet.net/text/tex/chktex.lha) | UNKNOWN | |
+| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | UNKNOWN | |
+| [civhack](http://aminet.net/game/edit/civhack.lha) | UNKNOWN | |
+| [civman](http://aminet.net/game/patch/civman.lha) | UNKNOWN | |
+| [classaction](http://aminet.net/util/wb/classaction.lha) | UNKNOWN | |
+| [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | UNKNOWN | |
+| [clipboard](http://aminet.net/util/dopus/clipboard.lha) | UNKNOWN | |
+| [clipper](http://aminet.net/util/wb/clipper.lha) | UNKNOWN | |
+| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | UNKNOWN | |
+| [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | UNKNOWN | |
+| [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | UNKNOWN | |
+| [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | |
+| [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | |
+| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | |
+| [compare_module](http://aminet.net/util/dopus/compare_module.lha) | UNKNOWN | |
+| [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | UNKNOWN | |
+| [convertor](http://aminet.net/misc/math/convertor.lha) | UNKNOWN | |
+| [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | UNKNOWN | |
+| [cp6](http://aminet.net/comm/tcp/cp6.lha) | UNKNOWN | |
+| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | UNKNOWN | |
+| [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | UNKNOWN | |
+| [ctask11](http://aminet.net/util/cli/ctask11.lha) | UNKNOWN | |
+| [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | UNKNOWN | |
+| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | UNKNOWN | |
+| [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | UNKNOWN | |
+| [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | SUCCESS | |
+| [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | UNKNOWN | |
+| [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | UNKNOWN | |
+| [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | UNKNOWN | |
+| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | UNKNOWN | |
+| [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | UNKNOWN | |
+| [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | UNKNOWN | |
+| [dad_pub](http://aminet.net/util/app/dad_pub.lha) | UNKNOWN | |
+| [dada](http://aminet.net/game/board/dada.lha) | UNKNOWN | |
+| [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | UNKNOWN | |
+| [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS | |
+| [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | UNKNOWN | |
+| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | UNKNOWN | |
+| [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | UNKNOWN | |
+| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | UNKNOWN | |
+| [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | UNKNOWN | |
+| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | UNKNOWN | |
+| [deu](http://aminet.net/game/shoot/deu.lha) | UNKNOWN | |
+| [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | UNKNOWN | |
+| [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | UNKNOWN | |
+| [devedie](http://aminet.net/gfx/show/devedie.lha) | UNKNOWN | |
+| [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | UNKNOWN | |
+| [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | UNKNOWN | |
+| [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | |
+| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | UNKNOWN | |
+| [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | |
+| [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | |
+| [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | |
+| [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | |
+| [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | UNKNOWN | |
+| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | UNKNOWN | |
+| [dma043](http://aminet.net/game/role/dma043.lha) | UNKNOWN | |
+| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | UNKNOWN | |
+| [dmhd](http://aminet.net/game/patch/dmhd.lha) | UNKNOWN | |
+| [dodrp](http://aminet.net/game/role/dodrp.lha) | UNKNOWN | |
+| [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | UNKNOWN | |
+| [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | |
+| [dosxs](http://aminet.net/util/dir/dosxs.lha) | UNKNOWN | |
+| [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | UNKNOWN | |
+| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | |
+| [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | UNKNOWN | |
+| [dring](http://aminet.net/comm/misc/dring.lha) | UNKNOWN | |
+| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | UNKNOWN | |
+| [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | UNKNOWN | |
+| [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | UNKNOWN | |
+| [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | UNKNOWN | |
+| [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | UNKNOWN | |
+| [ds11](http://aminet.net/biz/dbase/ds11.lha) | UNKNOWN | |
+| [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | UNKNOWN | |
+| [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | UNKNOWN | |
+| [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | UNKNOWN | |
+| [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | UNKNOWN | |
+| [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | UNKNOWN | |
+| [dudemo](http://aminet.net/misc/sci/dudemo.lha) | UNKNOWN | |
+| [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | UNKNOWN | |
+| [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | UNKNOWN | |
+| [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | UNKNOWN | |
+| [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | UNKNOWN | |
+| [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | UNKNOWN | |
+| [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | |
+| [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | UNKNOWN | |
+| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | UNKNOWN | |
+| [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | UNKNOWN | |
+| [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | UNKNOWN | |
+| [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | UNKNOWN | |
+| [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | UNKNOWN | |
+| [elCID22](http://aminet.net/comm/misc/elCID22.lha) | UNKNOWN | |
+| [emperor](http://aminet.net/dev/gui/emperor.lha) | UNKNOWN | |
+| [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | UNKNOWN | |
+| [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | UNKNOWN | |
+| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | UNKNOWN | |
+| [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | UNKNOWN | |
+| [epic4-mos](http://aminet.net/comm/irc/epic4-mos.lha) | UNKNOWN | |
+| [epic4](http://aminet.net/comm/irc/epic4.lha) | UNKNOWN | |
+| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | UNKNOWN | |
+| [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | |
+| [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | |
+| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | |
+| [event12](http://aminet.net/util/cdity/event12.lha) | UNKNOWN | |
+| [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | UNKNOWN | |
+| [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | UNKNOWN | |
+| [execute64](http://aminet.net/misc/emu/execute64.lha) | UNKNOWN | |
+| [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | |
+| [eyangband](http://aminet.net/game/role/eyangband.lha) | UNKNOWN | |
+| [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS | |
+| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS | |
+| [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | UNKNOWN | |
+| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | UNKNOWN | |
+| [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | UNKNOWN | |
+| [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | UNKNOWN | |
+| [f2c](http://aminet.net/dev/gcc/f2c.lha) | UNKNOWN | |
+| [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | UNKNOWN | |
+| [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS | |
+| [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | UNKNOWN | |
+| [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | UNKNOWN | |
+| [fback](http://aminet.net/disk/bakup/fback.lha) | UNKNOWN | |
+| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | UNKNOWN | |
+| [fda](http://aminet.net/disk/cache/fda.lha) | UNKNOWN | |
+| [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | UNKNOWN | |
+| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | UNKNOWN | |
+| [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | UNKNOWN | |
+| [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | UNKNOWN | |
+| [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | |
+| [flm232](http://aminet.net/misc/misc/flm232.lha) | UNKNOWN | |
+| [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | UNKNOWN | |
+| [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | UNKNOWN | |
+| [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | UNKNOWN | |
+| [fnews10](http://aminet.net/comm/misc/fnews10.lha) | UNKNOWN | |
+| [format171](http://aminet.net/util/sys/format171.lha) | UNKNOWN | |
+| [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | UNKNOWN | |
+| [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS | |
+| [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS | |
+| [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS | |
+| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | UNKNOWN | |
+| [freedb](http://aminet.net/comm/tcp/freedb.lha) | UNKNOWN | |
+| [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | UNKNOWN | |
+| [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | UNKNOWN | |
+| [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | UNKNOWN | |
+| [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | UNKNOWN | |
+| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | UNKNOWN | |
+| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | UNKNOWN | |
+| [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | UNKNOWN | |
+| [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | UNKNOWN | |
+| [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | UNKNOWN | |
+| [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | UNKNOWN | |
+| [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | UNKNOWN | |
+| [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | UNKNOWN | |
+| [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | UNKNOWN | |
+| [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | UNKNOWN | |
+| [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | UNKNOWN | |
+| [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | UNKNOWN | |
+| [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | UNKNOWN | |
+| [fw9730r1](http://aminet.net/text/fwrit/fw9730r1.lha) | UNKNOWN | |
+| [fxPAINT10Demo](http://aminet.net/gfx/edit/fxPAINT10Demo.lha) | UNKNOWN | |
+| [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | UNKNOWN | |
+| [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | UNKNOWN | |
+| [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | UNKNOWN | |
+| [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | UNKNOWN | |
+| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | UNKNOWN | |
+| [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | |
+| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | UNKNOWN | |
+| [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | UNKNOWN | |
+| [getit](http://aminet.net/comm/tcp/getit.lha) | UNKNOWN | |
+| [gfront11](http://aminet.net/dev/gui/gfront11.lha) | UNKNOWN | |
+| [gfront12](http://aminet.net/dev/gui/gfront12.lha) | UNKNOWN | |
+| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | Script broken beyond repair. It doesn't work with the CBM installer either. |
+| [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | UNKNOWN | |
+| [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | UNKNOWN | |
+| [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | |
+| [glUAE](http://aminet.net/misc/emu/glUAE.lha) | SUCCESS | |
+| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | UNKNOWN | |
+| [gms_10](http://aminet.net/comm/fido/gms_10.lha) | UNKNOWN | |
+| [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | UNKNOWN | |
+| [gms_user](http://aminet.net/dev/misc/gms_user.lha) | UNKNOWN | |
+| [gng](http://aminet.net/comm/www/gng.lha) | UNKNOWN | |
+| [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | UNKNOWN | |
+| [goosa](http://aminet.net/dev/misc/goosa.lha) | UNKNOWN | |
+| [gpatch](http://aminet.net/util/misc/gpatch.lha) | UNKNOWN | |
+| [graal2a](http://aminet.net/game/role/graal2a.lha) | UNKNOWN | |
+| [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | UNKNOWN | |
+| [graphdq](http://aminet.net/misc/math/graphdq.lha) | UNKNOWN | |
+| [grepppc](http://aminet.net/text/misc/grepppc.lha) | UNKNOWN | |
+| [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | UNKNOWN | |
+| [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | UNKNOWN | |
+| [guardamy](http://aminet.net/comm/www/guardamy.lha) | UNKNOWN | |
+| [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | UNKNOWN | |
+| [guideformat](http://aminet.net/text/edit/guideformat.lha) | UNKNOWN | |
+| [guifront10](http://aminet.net/dev/gui/guifront10.lha) | UNKNOWN | |
+| [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | UNKNOWN | |
+| [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | UNKNOWN | |
+| [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | UNKNOWN | |
+| [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | UNKNOWN | |
+| [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | UNKNOWN | |
+| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | UNKNOWN | |
+| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | UNKNOWN | |
+| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | UNKNOWN | |
+| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | UNKNOWN | |
+| [hatari-1.5](http://aminet.net/misc/emu/hatari-1.5.lha) | UNKNOWN | |
+| [hboot201](http://aminet.net/util/boot/hboot201.lha) | UNKNOWN | |
+| [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | UNKNOWN | |
+| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | UNKNOWN | |
+| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | UNKNOWN | |
+| [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | UNKNOWN | |
+| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | |
+| [hlink2](http://aminet.net/util/cli/hlink2.lha) | UNKNOWN | |
+| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | UNKNOWN | |
+| [hnet](http://aminet.net/comm/net/hnet.lha) | UNKNOWN | |
+| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | UNKNOWN | |
+| [hp_control](http://aminet.net/text/print/hp_control.lha) | UNKNOWN | |
+| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | UNKNOWN | |
+| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | UNKNOWN | |
+| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | UNKNOWN | |
+| [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | UNKNOWN | |
+| [hsc](http://aminet.net/text/hyper/hsc.lha) | UNKNOWN | |
+| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | UNKNOWN | |
+| [hserv](http://aminet.net/comm/www/hserv.lha) | UNKNOWN | |
+| [html-php](http://aminet.net/text/edit/html-php.lha) | UNKNOWN | |
+| [html-text](http://aminet.net/text/misc/html-text.lha) | UNKNOWN | |
+| [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | UNKNOWN | |
+| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | UNKNOWN | |
+| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | |
+| [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | UNKNOWN | |
+| [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | |
+| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | UNKNOWN | |
+| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | UNKNOWN | |
+| [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | UNKNOWN | |
+| [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | UNKNOWN | |
+| [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | UNKNOWN | |
+| [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | UNKNOWN | |
+| [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | UNKNOWN | |
+| [icdb](http://aminet.net/biz/dbase/icdb.lha) | UNKNOWN | |
+| [icearc150](http://aminet.net/util/arc/icearc150.lha) | UNKNOWN | |
+| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | UNKNOWN | |
+| [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | UNKNOWN | |
+| [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | UNKNOWN | |
+| [iecutil](http://aminet.net/misc/emu/iecutil.lha) | UNKNOWN | |
+| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | UNKNOWN | |
+| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | UNKNOWN | |
+| [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | UNKNOWN | |
+| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | UNKNOWN | |
+| [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | |
+| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | FAILURE | Broken script. Malformed if statement. Malformed procedure call. |
+| [ignition](http://aminet.net/biz/spread/ignition.lha) | SUCCESS | |
+| [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | UNKNOWN | |
+| [imaged](http://aminet.net/gfx/misc/imaged.lha) | UNKNOWN | |
+| [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | UNKNOWN | |
+| [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | UNKNOWN | |
+| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | UNKNOWN | |
+| [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | UNKNOWN | |
+| [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | UNKNOWN | |
+| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | UNKNOWN | |
+| [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | UNKNOWN | |
+| [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | UNKNOWN | |
+| [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | UNKNOWN | |
+| [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | UNKNOWN | |
+| [info](http://aminet.net/util/sys/info.lha) | UNKNOWN | |
+| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | UNKNOWN | |
+| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | UNKNOWN | |
+| [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | UNKNOWN | |
+| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | UNKNOWN | |
+| [ircom](http://aminet.net/driver/other/ircom.lha) | UNKNOWN | |
+| [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | UNKNOWN | |
+| [iris](http://aminet.net/comm/mail/iris.lha) | UNKNOWN | |
+| [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | UNKNOWN | |
+| [irslave](http://aminet.net/util/misc/irslave.lha) | UNKNOWN | |
+| [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | UNKNOWN | |
+| [itacats](http://aminet.net/util/misc/itacats.lha) | UNKNOWN | |
+| [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | UNKNOWN | |
+| [jdl](http://aminet.net/game/role/jdl.lha) | UNKNOWN | |
+| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | UNKNOWN | |
+| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | UNKNOWN | |
+| [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | UNKNOWN | |
+| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS | |
+| [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | UNKNOWN | |
+| [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | UNKNOWN | |
+| [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | UNKNOWN | |
+| [jst](http://aminet.net/game/patch/jst.lha) | UNKNOWN | |
+| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | UNKNOWN | |
+| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | UNKNOWN | |
+| [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | UNKNOWN | |
+| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | UNKNOWN | |
+| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | UNKNOWN | |
+| [kesc](http://aminet.net/util/boot/kesc.lha) | UNKNOWN | |
+| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | UNKNOWN | |
+| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | UNKNOWN | |
+| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | UNKNOWN | |
+| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | UNKNOWN | |
+| [kms20](http://aminet.net/comm/ums/kms20.lha) | UNKNOWN | |
+| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | UNKNOWN | |
+| [kulthd](http://aminet.net/game/patch/kulthd.lha) | UNKNOWN | |
+| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | UNKNOWN | |
+| [lazymines](http://aminet.net/game/think/lazymines.lha) | UNKNOWN | |
+| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | |
+| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | UNKNOWN | |
+| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | UNKNOWN | |
+| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | UNKNOWN | |
+| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | UNKNOWN | |
+| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | UNKNOWN | |
+| [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | UNKNOWN | |
+| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | UNKNOWN | |
+| [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | UNKNOWN | |
+| [libsps](http://aminet.net/dev/lib/libsps.lha) | UNKNOWN | |
+| [libtiff](http://aminet.net/dev/lib/libtiff.lha) | UNKNOWN | |
+| [libtre](http://aminet.net/dev/lib/libtre.lha) | UNKNOWN | |
+| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | UNKNOWN | |
+| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | UNKNOWN | |
+| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | UNKNOWN | |
+| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | |
+| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | UNKNOWN | |
+| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | UNKNOWN | |
+| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | UNKNOWN | |
+| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | |
+| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | UNKNOWN | |
+| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | UNKNOWN | |
+| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | UNKNOWN | |
+| [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | |
+| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | UNKNOWN | |
+| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | UNKNOWN | |
+| [lupe](http://aminet.net/util/wb/lupe.lha) | UNKNOWN | |
+| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | UNKNOWN | |
+| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | UNKNOWN | |
+| [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | UNKNOWN | |
+| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | UNKNOWN | |
+| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | UNKNOWN | |
+| [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | UNKNOWN | |
+| [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | UNKNOWN | |
+| [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | |
+| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | UNKNOWN | |
+| [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | |
+| [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | |
+| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | UNKNOWN | |
+| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | UNKNOWN | |
+| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | UNKNOWN | |
+| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | UNKNOWN | |
+| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | UNKNOWN | |
+| [makecat](http://aminet.net/dev/c/makecat.lha) | UNKNOWN | |
+| [mame030](http://aminet.net/misc/emu/mame030.lha) | UNKNOWN | |
+| [mame040](http://aminet.net/misc/emu/mame040.lha) | UNKNOWN | |
+| [mame060](http://aminet.net/misc/emu/mame060.lha) | UNKNOWN | |
+| [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | UNKNOWN | |
+| [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | UNKNOWN | |
+| [man3801](http://aminet.net/util/misc/man3801.lha) | UNKNOWN | |
+| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | UNKNOWN | |
+| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | UNKNOWN | |
+| [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | UNKNOWN | |
+| [mathx132](http://aminet.net/misc/math/mathx132.lha) | UNKNOWN | |
+| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | UNKNOWN | |
+| [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | UNKNOWN | |
+| [mbench](http://aminet.net/util/wb/mbench.lha) | UNKNOWN | |
+| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | UNKNOWN | |
+| [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | UNKNOWN | |
+| [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | UNKNOWN | |
+| [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | |
+| [md2v](http://aminet.net/comm/mail/md2v.lha) | UNKNOWN | |
+| [meautostart](http://aminet.net/util/cdity/meautostart.lha) | UNKNOWN | |
+| [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | UNKNOWN | |
+| [meexchange](http://aminet.net/util/cdity/meexchange.lha) | UNKNOWN | |
+| [memake](http://aminet.net/dev/misc/memake.lha) | UNKNOWN | |
+| [mereset](http://aminet.net/util/cdity/mereset.lha) | UNKNOWN | |
+| [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | |
+| [messplus](http://aminet.net/comm/misc/messplus.lha) | UNKNOWN | |
+| [metalweb](http://aminet.net/comm/www/metalweb.lha) | UNKNOWN | |
+| [mewandel](http://aminet.net/util/cdity/mewandel.lha) | UNKNOWN | |
+| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | UNKNOWN | |
+| [mfs21](http://aminet.net/disk/misc/mfs21.lha) | UNKNOWN | |
+| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | UNKNOWN | |
+| [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | |
+| [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | UNKNOWN | |
+| [mi23](http://aminet.net/text/show/mi23.lha) | UNKNOWN | |
+| [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | UNKNOWN | |
+| [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | UNKNOWN | |
+| [mirror](http://aminet.net/util/cli/mirror.lha) | UNKNOWN | |
+| [mline115](http://aminet.net/mus/edit/mline115.lha) | UNKNOWN | |
+| [mlink132](http://aminet.net/comm/net/mlink132.lha) | UNKNOWN | |
+| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | UNKNOWN | |
+| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | UNKNOWN | |
+| [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | UNKNOWN | |
+| [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | UNKNOWN | |
+| [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | UNKNOWN | |
+| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | UNKNOWN | |
+| [mowersim](http://aminet.net/game/misc/mowersim.lha) | UNKNOWN | |
+| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | UNKNOWN | |
+| [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | UNKNOWN | |
+| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | UNKNOWN | |
+| [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | UNKNOWN | |
+| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | UNKNOWN | |
+| [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | UNKNOWN | |
+| [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | UNKNOWN | |
+| [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | UNKNOWN | |
+| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | UNKNOWN | |
+| [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | UNKNOWN | |
+| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | UNKNOWN | |
+| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | UNKNOWN | |
+| [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | UNKNOWN | |
+| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | UNKNOWN | |
+| [mtool22](http://aminet.net/util/dir/mtool22.lha) | UNKNOWN | |
+| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | UNKNOWN | |
+| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | UNKNOWN | |
+| [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | UNKNOWN | |
+| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | UNKNOWN | |
+| [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | UNKNOWN | |
+| [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | UNKNOWN | |
+| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | UNKNOWN | |
+| [mui_game](http://aminet.net/game/wb/mui_game.lha) | UNKNOWN | |
+| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | UNKNOWN | |
+| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | |
+| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | UNKNOWN | |
+| [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | UNKNOWN | |
+| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | UNKNOWN | |
+| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | UNKNOWN | |
+| [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | UNKNOWN | |
+| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | UNKNOWN | |
+| [muita](http://aminet.net/comm/bbs/muita.lha) | UNKNOWN | |
+| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | UNKNOWN | |
+| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | UNKNOWN | |
+| [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | UNKNOWN | |
+| [mumo40](http://aminet.net/text/show/mumo40.lha) | UNKNOWN | |
+| [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | UNKNOWN | |
+| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | UNKNOWN | |
+| [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | UNKNOWN | |
+| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | UNKNOWN | |
+| [mykinf](http://aminet.net/util/cli/mykinf.lha) | UNKNOWN | |
+| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | UNKNOWN | |
+| [nc21](http://aminet.net/comm/tcp/nc21.lha) | UNKNOWN | |
+| [nc22](http://aminet.net/comm/tcp/nc22.lha) | UNKNOWN | |
+| [nc23](http://aminet.net/comm/tcp/nc23.lha) | UNKNOWN | |
+| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | |
+| [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | |
+| [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | UNKNOWN | |
+| [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | |
+| [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | |
+| [newNET](http://aminet.net/comm/mail/newNET.lha) | UNKNOWN | |
+| [newmastermind](http://aminet.net/game/think/newmastermind.lha) | UNKNOWN | |
+| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | UNKNOWN | |
+| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | Broken script and archive. It doesn't work with the CBM installer either. |
+| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | |
+| [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | UNKNOWN | |
+| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | UNKNOWN | |
+| [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | UNKNOWN | |
+| [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | |
+| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | UNKNOWN | |
+| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | UNKNOWN | |
+| [nucleus](http://aminet.net/util/misc/nucleus.lha) | UNKNOWN | |
+| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | UNKNOWN | |
+| [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | UNKNOWN | |
+| [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | UNKNOWN | |
+| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | UNKNOWN | |
+| [obvious](http://aminet.net/game/data/obvious.lha) | UNKNOWN | |
+| [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | UNKNOWN | |
+| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | UNKNOWN | |
+| [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | UNKNOWN | |
+| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | UNKNOWN | |
+| [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | UNKNOWN | |
+| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | UNKNOWN | |
+| [orexx](http://aminet.net/mus/play/orexx.lha) | UNKNOWN | |
+| [org11](http://aminet.net/biz/misc/org11.lha) | UNKNOWN | |
+| [organize](http://aminet.net/biz/misc/organize.lha) | UNKNOWN | |
+| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | UNKNOWN | |
+| [palis102](http://aminet.net/dev/misc/palis102.lha) | UNKNOWN | |
+| [parent](http://aminet.net/util/dopus/parent.lha) | UNKNOWN | |
+| [parserutils](http://aminet.net/util/libs/parserutils.lha) | UNKNOWN | |
+| [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | |
+| [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | UNKNOWN | |
+| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | UNKNOWN | |
+| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | UNKNOWN | |
+| [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | UNKNOWN | |
+| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | UNKNOWN | |
+| [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | UNKNOWN | |
+| [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | UNKNOWN | |
+| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | UNKNOWN | |
+| [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | |
+| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | UNKNOWN | |
+| [perl-mos-bin](http://aminet.net/dev/gg/perl-mos-bin.lha) | UNKNOWN | |
+| [perl571](http://aminet.net/dev/gg/perl571.lha) | UNKNOWN | |
+| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | UNKNOWN | |
+| [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | UNKNOWN | |
+| [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | UNKNOWN | |
+| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | UNKNOWN | |
+| [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | UNKNOWN | |
+| [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | UNKNOWN | |
+| [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | UNKNOWN | |
+| [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | UNKNOWN | |
+| [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | UNKNOWN | |
+| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | UNKNOWN | |
+| [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | UNKNOWN | |
+| [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | UNKNOWN | |
+| [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | UNKNOWN | |
+| [pgs31b5](http://aminet.net/text/dtp/pgs31b5.lha) | UNKNOWN | |
+| [pgs32b59](http://aminet.net/text/dtp/pgs32b59.lha) | UNKNOWN | |
+| [pgs32b69](http://aminet.net/text/dtp/pgs32b69.lha) | UNKNOWN | |
+| [pgs32b71](http://aminet.net/text/dtp/pgs32b71.lha) | UNKNOWN | |
+| [pgs32b72](http://aminet.net/text/dtp/pgs32b72.lha) | UNKNOWN | |
+| [pgs32b79](http://aminet.net/text/dtp/pgs32b79.lha) | UNKNOWN | |
+| [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | UNKNOWN | |
+| [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | UNKNOWN | |
+| [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | UNKNOWN | |
+| [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | UNKNOWN | |
+| [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | UNKNOWN | |
+| [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | UNKNOWN | |
+| [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | UNKNOWN | |
+| [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | UNKNOWN | |
+| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | UNKNOWN | |
+| [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | UNKNOWN | |
+| [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | UNKNOWN | |
+| [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | UNKNOWN | |
+| [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | UNKNOWN | |
+| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | UNKNOWN | |
+| [piccat](http://aminet.net/gfx/misc/piccat.lha) | UNKNOWN | |
+| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | UNKNOWN | |
+| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | UNKNOWN | |
+| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | UNKNOWN | |
+| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | |
+| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | UNKNOWN | |
+| [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | UNKNOWN | |
+| [play16start](http://aminet.net/mus/play/play16start.lha) | UNKNOWN | |
+| [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | UNKNOWN | |
+| [playpac](http://aminet.net/game/misc/playpac.lha) | UNKNOWN | |
+| [plone](http://aminet.net/mus/play/plone.lha) | UNKNOWN | |
+| [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | UNKNOWN | |
+| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | UNKNOWN | |
+| [pmdev](http://aminet.net/dev/gui/pmdev.lha) | UNKNOWN | |
+| [pmuser](http://aminet.net/util/libs/pmuser.lha) | UNKNOWN | |
+| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | UNKNOWN | |
+| [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | UNKNOWN | |
+| [polyed2](http://aminet.net/text/edit/polyed2.lha) | UNKNOWN | |
+| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | UNKNOWN | |
+| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | UNKNOWN | |
+| [populoushd](http://aminet.net/game/patch/populoushd.lha) | UNKNOWN | |
+| [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | UNKNOWN | |
+| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | UNKNOWN | |
+| [posinstall](http://aminet.net/misc/os/posinstall.lha) | UNKNOWN | |
+| [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | |
+| [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | UNKNOWN | |
+| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | UNKNOWN | |
+| [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | UNKNOWN | |
+| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | UNKNOWN | |
+| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | UNKNOWN | |
+| [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | UNKNOWN | |
+| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | UNKNOWN | |
+| [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | UNKNOWN | |
+| [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | UNKNOWN | |
+| [ppsei_1.4](http://aminet.net/gfx/conv/ppsei_1.4.lha) | UNKNOWN | |
+| [preferences](http://aminet.net/util/libs/preferences.lha) | UNKNOWN | |
+| [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | UNKNOWN | |
+| [prism2](http://aminet.net/driver/net/prism2.lha) | UNKNOWN | |
+| [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | |
+| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | UNKNOWN | |
+| [proasm192](http://aminet.net/dev/asm/proasm192.lha) | UNKNOWN | |
+| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | UNKNOWN | |
+| [proged24](http://aminet.net/text/edit/proged24.lha) | UNKNOWN | |
+| [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | UNKNOWN | |
+| [protris](http://aminet.net/game/wb/protris.lha) | UNKNOWN | |
+| [prt42_50](http://aminet.net/text/print/prt42_50.lha) | UNKNOWN | |
+| [prtman39](http://aminet.net/text/print/prtman39.lha) | UNKNOWN | |
+| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | UNKNOWN | |
+| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | UNKNOWN | |
+| [pt14l](http://aminet.net/text/tex/pt14l.lha) | UNKNOWN | |
+| [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | UNKNOWN | |
+| [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | UNKNOWN | |
+| [puzle_00](http://aminet.net/game/think/puzle_00.lha) | UNKNOWN | |
+| [pv142](http://aminet.net/dev/debug/pv142.lha) | UNKNOWN | |
+| [qc20](http://aminet.net/mus/edit/qc20.lha) | UNKNOWN | |
+| [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | |
+| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | UNKNOWN | |
+| [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | UNKNOWN | |
+| [quip7e](http://aminet.net/util/cli/quip7e.lha) | UNKNOWN | |
+| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | UNKNOWN | |
+| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | UNKNOWN | |
+| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | |
+| [ra](http://aminet.net/util/libs/ra.lha) | UNKNOWN | |
+| [racer](http://aminet.net/game/race/racer.lha) | UNKNOWN | |
+| [racer_up](http://aminet.net/game/race/racer_up.lha) | UNKNOWN | |
+| [rachmist](http://aminet.net/misc/math/rachmist.lha) | UNKNOWN | |
+| [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | |
+| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | UNKNOWN | |
+| [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | UNKNOWN | |
+| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | UNKNOWN | |
+| [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | UNKNOWN | |
+| [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | UNKNOWN | |
+| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | UNKNOWN | |
+| [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | UNKNOWN | |
+| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | UNKNOWN | |
+| [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | |
+| [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | |
+| [rebound](http://aminet.net/game/actio/rebound.lha) | UNKNOWN | |
+| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | UNKNOWN | |
+| [remote](http://aminet.net/dev/c/remote.lha) | UNKNOWN | |
+| [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | UNKNOWN | |
+| [resident260296](http://aminet.net/util/virus/resident260296.lha) | UNKNOWN | |
+| [retgindx](http://aminet.net/misc/emu/retgindx.lha) | UNKNOWN | |
+| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | |
+| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | UNKNOWN | |
+| [rmh](http://aminet.net/util/rexx/rmh.lha) | UNKNOWN | |
+| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | UNKNOWN | |
+| [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | UNKNOWN | |
+| [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | UNKNOWN | |
+| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | UNKNOWN | |
+| [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | UNKNOWN | |
+| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | UNKNOWN | |
+| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | UNKNOWN | |
+| [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | UNKNOWN | |
+| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | UNKNOWN | |
+| [runargs](http://aminet.net/util/wb/runargs.lha) | UNKNOWN | |
+| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | UNKNOWN | |
+| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | UNKNOWN | |
+| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | UNKNOWN | |
+| [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | UNKNOWN | |
+| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | UNKNOWN | |
+| [rxserial](http://aminet.net/util/rexx/rxserial.lha) | UNKNOWN | |
+| [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | UNKNOWN | |
+| [rxwb](http://aminet.net/util/libs/rxwb.lha) | UNKNOWN | |
+| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | UNKNOWN | |
+| [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | UNKNOWN | |
+| [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | UNKNOWN | |
+| [s3host](http://aminet.net/comm/misc/s3host.lha) | UNKNOWN | |
+| [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | UNKNOWN | |
+| [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | UNKNOWN | |
+| [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | UNKNOWN | |
+| [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | UNKNOWN | |
+| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | UNKNOWN | |
+| [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | UNKNOWN | |
+| [scatter](http://aminet.net/misc/sci/scatter.lha) | UNKNOWN | |
+| [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | UNKNOWN | |
+| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | UNKNOWN | |
+| [screensurf](http://aminet.net/util/cdity/screensurf.lha) | UNKNOWN | |
+| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | UNKNOWN | |
+| [sdate10](http://aminet.net/util/boot/sdate10.lha) | UNKNOWN | |
+| [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | UNKNOWN | |
+| [select18](http://aminet.net/util/cli/select18.lha) | UNKNOWN | |
+| [select_gc](http://aminet.net/dev/gui/select_gc.lha) | UNKNOWN | |
+| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | |
+| [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | UNKNOWN | |
+| [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | UNKNOWN | |
+| [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | UNKNOWN | |
+| [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | UNKNOWN | |
+| [sgmls](http://aminet.net/dev/lang/sgmls.lha) | UNKNOWN | |
+| [sguard](http://aminet.net/util/time/sguard.lha) | UNKNOWN | |
+| [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | UNKNOWN | |
+| [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | UNKNOWN | |
+| [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | UNKNOWN | |
+| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | |
+| [showurl](http://aminet.net/comm/www/showurl.lha) | UNKNOWN | |
+| [siWB](http://aminet.net/util/wb/siWB.lha) | UNKNOWN | |
+| [side12](http://aminet.net/game/think/side12.lha) | UNKNOWN | |
+| [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | UNKNOWN | |
+| [silver_1](http://aminet.net/game/role/silver_1.lha) | UNKNOWN | |
+| [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | UNKNOWN | |
+| [size10](http://aminet.net/util/sys/size10.lha) | UNKNOWN | |
+| [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | UNKNOWN | |
+| [smail2](http://aminet.net/comm/mail/smail2.lha) | UNKNOWN | |
+| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | UNKNOWN | |
+| [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | UNKNOWN | |
+| [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | |
+| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | UNKNOWN | |
+| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | |
+| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | UNKNOWN | |
+| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | |
+| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | UNKNOWN | |
+| [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | UNKNOWN | |
+| [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | UNKNOWN | |
+| [sofa](http://aminet.net/dev/lang/sofa.lha) | UNKNOWN | |
+| [sokomond](http://aminet.net/game/think/sokomond.lha) | UNKNOWN | |
+| [soliton200](http://aminet.net/game/think/soliton200.lha) | UNKNOWN | |
+| [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | UNKNOWN | |
+| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | UNKNOWN | |
+| [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | UNKNOWN | |
+| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | UNKNOWN | |
+| [sphere32](http://aminet.net/game/think/sphere32.lha) | UNKNOWN | |
+| [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | UNKNOWN | |
+| [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | UNKNOWN | |
+| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | UNKNOWN | |
+| [sq101105](http://aminet.net/driver/media/sq101105.lha) | UNKNOWN | |
+| [sq102105](http://aminet.net/driver/media/sq102105.lha) | UNKNOWN | |
+| [sq105107](http://aminet.net/driver/media/sq105107.lha) | UNKNOWN | |
+| [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | |
+| [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | UNKNOWN | |
+| [ssutils](http://aminet.net/util/misc/ssutils.lha) | UNKNOWN | |
+| [stardriv](http://aminet.net/text/print/stardriv.lha) | UNKNOWN | |
+| [starter](http://aminet.net/util/boot/starter.lha) | UNKNOWN | |
+| [startmem](http://aminet.net/util/boot/startmem.lha) | UNKNOWN | |
+| [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | UNKNOWN | |
+| [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | UNKNOWN | |
+| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | UNKNOWN | |
+| [strange68K](http://aminet.net/comm/www/strange68K.lha) | UNKNOWN | |
+| [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | SUCCESS | |
+| [streamer](http://aminet.net/comm/www/streamer.lha) | UNKNOWN | |
+| [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | UNKNOWN | |
+| [sundtype](http://aminet.net/util/dtype/sundtype.lha) | UNKNOWN | |
+| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | UNKNOWN | |
+| [sv128e](http://aminet.net/dev/debug/sv128e.lha) | UNKNOWN | |
+| [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | UNKNOWN | |
+| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | UNKNOWN | |
+| [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | UNKNOWN | |
+| [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | UNKNOWN | |
+| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | UNKNOWN | |
+| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | UNKNOWN | |
+| [targadtype](http://aminet.net/util/dtype/targadtype.lha) | UNKNOWN | |
+| [taskba62](http://aminet.net/util/wb/taskba62.lha) | UNKNOWN | |
+| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | UNKNOWN | |
+| [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | UNKNOWN | |
+| [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | UNKNOWN | |
+| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | UNKNOWN | |
+| [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | UNKNOWN | |
+| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | UNKNOWN | |
+| [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | UNKNOWN | |
+| [telnet](http://aminet.net/comm/tcp/telnet.lha) | UNKNOWN | |
+| [telser140](http://aminet.net/comm/tcp/telser140.lha) | UNKNOWN | |
+| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | UNKNOWN | |
+| [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | UNKNOWN | |
+| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | UNKNOWN | |
+| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | UNKNOWN | |
+| [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | UNKNOWN | |
+| [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | UNKNOWN | |
+| [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | |
+| [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | UNKNOWN | |
+| [timepiece](http://aminet.net/util/wb/timepiece.lha) | UNKNOWN | |
+| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | UNKNOWN | |
+| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | UNKNOWN | |
+| [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | |
+| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | UNKNOWN | |
+| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | UNKNOWN | |
+| [tracks2](http://aminet.net/mus/edit/tracks2.lha) | UNKNOWN | |
+| [transacheat](http://aminet.net/game/edit/transacheat.lha) | UNKNOWN | |
+| [translator42](http://aminet.net/util/libs/translator42.lha) | UNKNOWN | |
+| [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | UNKNOWN | |
+| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | UNKNOWN | |
+| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | UNKNOWN | |
+| [trms20e](http://aminet.net/comm/term/trms20e.lha) | UNKNOWN | |
+| [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | UNKNOWN | |
+| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | UNKNOWN | |
+| [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | UNKNOWN | |
+| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | UNKNOWN | |
+| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | UNKNOWN | |
+| [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | UNKNOWN | |
+| [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | UNKNOWN | |
+| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | UNKNOWN | |
+| [ts25a](http://aminet.net/text/font/ts25a.lha) | UNKNOWN | |
+| [ts25b](http://aminet.net/text/font/ts25b.lha) | UNKNOWN | |
+| [ttflib](http://aminet.net/util/libs/ttflib.lha) | UNKNOWN | |
+| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | UNKNOWN | |
+| [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | UNKNOWN | |
+| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | UNKNOWN | |
+| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | UNKNOWN | |
+| [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | UNKNOWN | |
+| [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | UNKNOWN | |
+| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | UNKNOWN | |
+| [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | |
+| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | UNKNOWN | |
+| [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | UNKNOWN | |
+| [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | UNKNOWN | |
+| [ui120](http://aminet.net/comm/misc/ui120.lha) | UNKNOWN | |
+| [ui125](http://aminet.net/util/misc/ui125.lha) | UNKNOWN | |
+| [ukacd](http://aminet.net/text/misc/ukacd.lha) | UNKNOWN | |
+| [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | UNKNOWN | |
+| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | UNKNOWN | |
+| [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | UNKNOWN | |
+| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | UNKNOWN | |
+| [umszco](http://aminet.net/comm/ums/umszco.lha) | UNKNOWN | |
+| [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | UNKNOWN | |
+| [uninstall](http://aminet.net/util/rexx/uninstall.lha) | UNKNOWN | |
+| [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | UNKNOWN | |
+| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | UNKNOWN | |
+| [upl121](http://aminet.net/comm/bbs/upl121.lha) | UNKNOWN | |
+| [upl12](http://aminet.net/comm/bbs/upl12.lha) | UNKNOWN | |
+| [urltext](http://aminet.net/dev/mui/urltext.lha) | UNKNOWN | |
+| [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | UNKNOWN | |
+| [usered13](http://aminet.net/comm/bbs/usered13.lha) | UNKNOWN | |
+| [userid201](http://aminet.net/comm/mebbs/userid201.lha) | UNKNOWN | |
+| [utgv1](http://aminet.net/game/role/utgv1.lha) | UNKNOWN | |
+| [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | UNKNOWN | |
+| [vahunz](http://aminet.net/dev/misc/vahunz.lha) | UNKNOWN | |
+| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | |
+| [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | UNKNOWN | |
+| [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | SUCCESS | |
+| [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | UNKNOWN | |
+| [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | UNKNOWN | |
+| [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | SUCCESS | |
+| [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | UNKNOWN | |
+| [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | UNKNOWN | |
+| [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | SUCCESS | |
+| [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | UNKNOWN | |
+| [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | UNKNOWN | |
+| [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | UNKNOWN | |
+| [version](http://aminet.net/util/dopus/version.lha) | UNKNOWN | |
+| [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | UNKNOWN | |
+| [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | UNKNOWN | |
+| [viewfont](http://aminet.net/text/font/viewfont.lha) | UNKNOWN | |
+| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | UNKNOWN | |
+| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | UNKNOWN | |
+| [visual113](http://aminet.net/gfx/misc/visual113.lha) | UNKNOWN | |
+| [visual](http://aminet.net/gfx/misc/visual.lha) | UNKNOWN | |
+| [visualed](http://aminet.net/dev/e/visualed.lha) | UNKNOWN | |
+| [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | UNKNOWN | |
+| [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | UNKNOWN | |
+| [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | UNKNOWN | |
+| [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | UNKNOWN | |
+| [voktd](http://aminet.net/misc/edu/voktd.lha) | UNKNOWN | |
+| [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | |
+| [vscan31](http://aminet.net/util/virus/vscan31.lha) | UNKNOWN | |
+| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | UNKNOWN | |
+| [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | UNKNOWN | |
+| [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | UNKNOWN | |
+| [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | |
+| [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | UNKNOWN | |
+| [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | UNKNOWN | |
+| [wbprint](http://aminet.net/text/print/wbprint.lha) | UNKNOWN | |
+| [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | UNKNOWN | |
+| [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | UNKNOWN | |
+| [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | UNKNOWN | |
+| [webalizer](http://aminet.net/util/cli/webalizer.lha) | UNKNOWN | |
+| [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | UNKNOWN | |
+| [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | UNKNOWN | |
+| [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | UNKNOWN | |
+| [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | UNKNOWN | |
+| [webworld](http://aminet.net/comm/www/webworld.lha) | UNKNOWN | |
+| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | UNKNOWN | |
+| [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | |
+| [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | |
+| [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | UNKNOWN | |
+| [whool](http://aminet.net/game/shoot/whool.lha) | UNKNOWN | |
+| [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | |
+| [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | UNKNOWN | |
+| [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | UNKNOWN | |
+| [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | UNKNOWN | |
+| [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | UNKNOWN | |
+| [wkutils](http://aminet.net/util/cli/wkutils.lha) | UNKNOWN | |
+| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | UNKNOWN | |
+| [wordmania](http://aminet.net/text/misc/wordmania.lha) | UNKNOWN | |
+| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | UNKNOWN | |
+| [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | UNKNOWN | |
+| [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | UNKNOWN | |
+| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | UNKNOWN | |
+| [xFX](http://aminet.net/util/arc/xFX.lha) | UNKNOWN | |
+| [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | |
+| [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | |
+| [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | UNKNOWN | |
+| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | |
+| [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | UNKNOWN | |
+| [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | UNKNOWN | |
+| [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | UNKNOWN | |
+| [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | UNKNOWN | |
+| [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | UNKNOWN | |
+| [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | SUCCESS | |
+| [xaf](http://aminet.net/comm/xeno/xaf.lha) | UNKNOWN | |
+| [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | UNKNOWN | |
+| [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | UNKNOWN | |
+| [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | UNKNOWN | |
+| [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | UNKNOWN | |
+| [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | |
+| [xfile](http://aminet.net/comm/xeno/xfile.lha) | UNKNOWN | |
+| [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | |
+| [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | UNKNOWN | |
+| [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | UNKNOWN | |
+| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | UNKNOWN | |
+| [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | SUCCESS | |
+| [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | UNKNOWN | |
+| [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | UNKNOWN | |
+| [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | UNKNOWN | |
+| [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | UNKNOWN | |
+| [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | UNKNOWN | |
+| [xtru](http://aminet.net/game/patch/xtru.lha) | UNKNOWN | |
+| [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | UNKNOWN | |
+| [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | UNKNOWN | |
+| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | UNKNOWN | |
+| [yahzee](http://aminet.net/game/think/yahzee.lha) | UNKNOWN | |
+| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | |
+| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | UNKNOWN | |
+| [yp](http://aminet.net/gfx/show/yp.lha) | UNKNOWN | |
+| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | UNKNOWN | |
+| [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | UNKNOWN | |
+| [zbar](http://aminet.net/util/libs/zbar.lha) | UNKNOWN | |
+| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | |
+| [zlib125](http://aminet.net/dev/lib/zlib125.lha) | UNKNOWN | |
+| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | UNKNOWN | |
+| [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | UNKNOWN | |
+| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | UNKNOWN | |
+| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | UNKNOWN | |
