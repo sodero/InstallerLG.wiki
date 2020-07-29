@@ -51,7 +51,7 @@
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | |
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | |
 | [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | |
-| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | ? | |
+| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | |
 | [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | ? | |
@@ -101,7 +101,7 @@
 | [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | ? | |
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | |
-| [ARC32](http://aminet.net/util/misc/ARC32.lha) | ? | |
+| [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | |
 | [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | |
 | [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | |
 | [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | |
@@ -147,7 +147,7 @@
 | [Action](http://aminet.net/util/misc/Action.lha) | ? | |
 | [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | |
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | |
-| [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | ? | |
+| [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | |
 | [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | |
 | [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | |
@@ -268,7 +268,7 @@
 | [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | ? | |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | |
-| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | ? | |
+| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | ? | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | |
@@ -951,7 +951,7 @@
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | ? | |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | ? | |
-| [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | ? | |
+| [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | ? | |
@@ -963,7 +963,7 @@
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | |
-| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | ? | |
+| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | ? | |
 | [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | |
 | [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | |
@@ -983,7 +983,7 @@
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | ? | |
 | [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | ? | |
-| [German](http://aminet.net/text/misc/German.lha) | ? | |
+| [German](http://aminet.net/text/misc/German.lha) | SUCCESS | |
 | [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | ? | |
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | |
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | |
@@ -1193,7 +1193,7 @@
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | |
-| [Irritator](http://aminet.net/util/wb/Irritator.lha) | ? | |
+| [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | ? | |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | |
@@ -1219,7 +1219,7 @@
 | [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | |
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | |
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | |
-| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | ? | |
+| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | |
 | [KaiClock](http://aminet.net/util/time/KaiClock.lha) | ? | |
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | ? | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | ? | |
@@ -1230,9 +1230,9 @@
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | |
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | |
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | |
-| [Klotz](http://aminet.net/game/wb/Klotz.lha) | ? | |
+| [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | |
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | |
-| [Knack116](http://aminet.net/util/arc/Knack116.lha) | ? | |
+| [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | |
 | [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | |
@@ -1267,7 +1267,7 @@
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | |
-| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | ? | |
+| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | |
 | [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | ? | |
 | [Ling](http://aminet.net/util/misc/Ling.lha) | ? | |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | |
@@ -1362,7 +1362,7 @@
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | Broken script, malpositioned parenthesis and naked '/'. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | |
-| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | ? | |
+| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | ? | |
 | [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | ? | |
 | [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | ? | |
@@ -2155,7 +2155,7 @@
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | ? | |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | |
-| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | ? | |
+| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | |
 | [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | ? | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | |
