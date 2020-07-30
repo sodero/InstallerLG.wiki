@@ -1206,8 +1206,6 @@
 | [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | ? | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | |
-| [JanoEditor](http://aminet.net/text/edit/JanoEditor.lha) | ? | |
-| [JanoEditor_MOS](http://aminet.net/text/edit/JanoEditor_MOS.lha) | ? | |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | |
 | [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | ? | |
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | |
@@ -1396,7 +1394,6 @@
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | ? | |
 | [MUIMine100](http://aminet.net/game/think/MUIMine100.lha) | ? | |
 | [MUIMine](http://aminet.net/game/think/MUIMine.lha) | ? | |
-| [MUIMine_v1.2_P](http://aminet.net/game/think/MUIMine_v1.2_P.lha) | ? | |
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | ? | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | |
@@ -2646,8 +2643,6 @@
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | |
 | [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | |
-| [epic4-mos](http://aminet.net/comm/irc/epic4-mos.lha) | ? | |
-| [epic4](http://aminet.net/comm/irc/epic4.lha) | ? | |
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | |
@@ -2681,7 +2676,6 @@
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | |
 | [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | |
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | |
-| [fnews10](http://aminet.net/comm/misc/fnews10.lha) | ? | |
 | [format171](http://aminet.net/util/sys/format171.lha) | ? | |
 | [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | ? | |
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS | |
@@ -2751,7 +2745,6 @@
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | |
-| [hatari-1.5](http://aminet.net/misc/emu/hatari-1.5.lha) | ? | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | ? | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | |
@@ -3095,7 +3088,6 @@
 | [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | |
 | [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | |
 | [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | |
-| [ppsei_1.4](http://aminet.net/gfx/conv/ppsei_1.4.lha) | ? | |
 | [preferences](http://aminet.net/util/libs/preferences.lha) | ? | |
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | |
 | [prism2](http://aminet.net/driver/net/prism2.lha) | ? | |
