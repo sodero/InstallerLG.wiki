@@ -1361,9 +1361,9 @@
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | Broken script, malpositioned parenthesis and naked '/'. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | |
-| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | ? | |
-| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | ? | |
-| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | ? | |
+| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | |
+| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | |
+| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | |
 | [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | ? | |
 | [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | ? | |
@@ -2348,7 +2348,7 @@
 | [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | |
 | [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | |
-| [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | ? | |
+| [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | SUCCESS | |
 | [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS | |
 | [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | ? | |
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | ? | |
@@ -2681,7 +2681,7 @@
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS | |
 | [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS | |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS | |
-| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | ? | |
+| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS | |
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | |
@@ -2956,7 +2956,7 @@
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | |
-| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | ? | |
+| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | ? | |
