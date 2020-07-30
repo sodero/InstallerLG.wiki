@@ -293,7 +293,7 @@
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | |
 | [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | |
-| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | ? | |
+| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | |
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | |
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | ? | |
@@ -1281,7 +1281,7 @@
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | ? | |
 | [Login](http://aminet.net/comm/irc/Login.lha) | ? | |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | |
-| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | ? | |
+| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | ? | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | |
@@ -1380,7 +1380,7 @@
 | [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | |
 | [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | |
 | [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | |
-| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | ? | |
+| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | |
 | [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | |
 | [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | |
 | [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | ? | |
@@ -1531,7 +1531,7 @@
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | ? | |
-| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | ? | |
+| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | |
 | [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | |
 | [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | |
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | |
@@ -2636,7 +2636,7 @@
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | |
-| [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | ? | |
+| [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | |
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | |
@@ -2648,7 +2648,7 @@
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | |
 | [epic4-mos](http://aminet.net/comm/irc/epic4-mos.lha) | ? | |
 | [epic4](http://aminet.net/comm/irc/epic4.lha) | ? | |
-| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | ? | |
+| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | |
@@ -2777,7 +2777,7 @@
 | [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | |
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | |
-| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | ? | |
+| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | |
 | [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | ? | |
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | |
@@ -2811,7 +2811,7 @@
 | [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | ? | |
 | [info](http://aminet.net/util/sys/info.lha) | ? | |
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | |
-| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | ? | |
+| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | ? | |
