@@ -1350,13 +1350,13 @@
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | |
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | |
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | ? | |
-| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | ? | |
+| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | |
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | |
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | |
-| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | ? | |
+| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | |
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | |
-| [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | ? | |
+| [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | Broken script, malpositioned parenthesis and naked '/'. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | |
@@ -1365,16 +1365,16 @@
 | [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | |
 | [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | |
-| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | ? | |
-| [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | ? | |
+| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | |
+| [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS | |
 | [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | ? | |
 | [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | ? | |
 | [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | ? | |
-| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | ? | |
+| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | |
 | [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | ? | |
 | [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | |
 | [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | |
-| [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | ? | |
+| [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | SUCCESS | |
 | [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | |
 | [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | |
 | [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | |
@@ -1386,7 +1386,7 @@
 | [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | |
 | [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | |
 | [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | |
-| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | ? | |
+| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | |
