@@ -2257,8 +2257,7 @@
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | Broken script. It doesn't work with the CBM installer either, but it doesn't complain and continues as if everything is SUCCESS. Fix sent to developer. |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | SUCCESS | This script probably doesn't work as intended. |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | Broken script. Unterminated (help). |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | |
