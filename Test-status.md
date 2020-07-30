@@ -33,7 +33,7 @@
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | |
-| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | ? | |
+| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | Broken script. Invalid option (dest) in (delete). |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | ? | |
@@ -63,7 +63,7 @@
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | ? | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | |
-| [AKCC](http://aminet.net/util/cli/AKCC.lha) | ? | |
+| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | Broken script, (set) among (copyfiles) options. |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | ? | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | |
@@ -2723,7 +2723,7 @@
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | |
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | |
 | [gng](http://aminet.net/comm/www/gng.lha) | ? | |
-| [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | ? | |
+| [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | Broken script. Embedded (choices) in (prompt). |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | |
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | |
@@ -2811,7 +2811,7 @@
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | |
 | [iris](http://aminet.net/comm/mail/iris.lha) | ? | |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | |
-| [irslave](http://aminet.net/util/misc/irslave.lha) | ? | |
+| [irslave](http://aminet.net/util/misc/irslave.lha) | FAILURE | Broken script. Misplaced (noreq). |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | |
 | [itacats](http://aminet.net/util/misc/itacats.lha) | ? | |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | |
