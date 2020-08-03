@@ -1559,7 +1559,7 @@
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | |
-| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | ? | |
+| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | |
@@ -1577,12 +1577,12 @@
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | ? | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | FAILURE | Broken if statement |
-| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | ? | |
+| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCCESS | |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | |
 | [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | |
-| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | ? | |
+| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCEESS | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | ? | |
