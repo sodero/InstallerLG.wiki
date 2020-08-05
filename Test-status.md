@@ -40,11 +40,6 @@
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | |
-| [AEPD11](http://aminet.net/dev/e/AEPD11.lha) | ? | |
-| [AEPD20](http://aminet.net/dev/e/AEPD20.lha) | ? | |
-| [AEPD22](http://aminet.net/dev/e/AEPD22.lha) | ? | |
-| [AEPD44](http://aminet.net/dev/e/AEPD44.lha) | ? | |
-| [AEPD45](http://aminet.net/dev/e/AEPD45.lha) | ? | |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | |
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | |
@@ -54,7 +49,7 @@
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | |
-| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | ? | |
+| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | |
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | |
 | [AGLaunch-07c](http://aminet.net/game/misc/AGLaunch-07c.lha) | ? | |
@@ -64,7 +59,7 @@
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | Broken script, (set) among (copyfiles) options. |
-| [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | ? | |
+| [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | |
 | [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | |
@@ -91,7 +86,7 @@
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | |
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | |
-| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | ? | |
+| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | ? | |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | ? | |
@@ -139,8 +134,8 @@
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | |
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | |
-| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | ? | |
-| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | ? | |
+| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | |
+| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | ? | |
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | |
@@ -154,8 +149,8 @@
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | |
-| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | ? | |
-| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | ? | |
+| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | |
+| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | |
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | ? | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | |
@@ -166,7 +161,7 @@
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | ? | |
-| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | ? | |
+| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | ? | |
 | [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | ? | |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | ? | |
@@ -179,10 +174,10 @@
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | ? | |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | Broken script. Source dir is the same as choice file. |
-| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | ? | |
+| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | |
-| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | ? | |
+| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | ? | |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | ? | |
@@ -200,7 +195,7 @@
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | |
-| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | ? | |
+| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | |
 | [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | |
@@ -315,7 +310,7 @@
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | |
-| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | ? | |
+| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | |
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | ? | |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | |
