@@ -55,7 +55,7 @@
 | [AGLaunch-07c](http://aminet.net/game/misc/AGLaunch-07c.lha) | ? | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | |
-| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | ? | |
+| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | Broken script, (set) among (copyfiles) options. |
@@ -160,28 +160,28 @@
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | |
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | |
-| [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | ? | |
+| [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | |
 | [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | |
-| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | ? | |
-| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | ? | |
-| [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | ? | |
+| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | |
+| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | |
+| [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | |
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | |
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | Broken script. Unmatched and malplaced parenthesis. |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | |
-| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | ? | |
+| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | Broken script. Source dir is the same as choice file. |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | |
-| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | ? | |
+| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | |
-| [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | ? | |
-| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | ? | |
+| [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | |
+| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | |
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | |
@@ -227,7 +227,7 @@
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | ? | |
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | |
-| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | ? | |
+| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | |
@@ -241,7 +241,7 @@
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | |
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | |
-| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | ? | |
+| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | |
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | ? | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | |
@@ -294,7 +294,7 @@
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | ? | |
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | |
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | |
-| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | ? | |
+| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | |
 | [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | ? | |
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | |
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | |
