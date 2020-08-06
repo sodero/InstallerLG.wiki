@@ -608,7 +608,6 @@
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | |
 | [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | |
-| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | ? | |
 | [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | Broken if statement. |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | |
@@ -1577,7 +1576,7 @@
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | |
 | [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | |
-| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCEESS | |
+| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | ? | |
@@ -2166,7 +2165,7 @@
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | Broken script. Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is SUCCESS. |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | Broken script. Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | |
 | [TritonPPC](http://aminet.net/util/libs/TritonPPC.lha) | ? | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | |
