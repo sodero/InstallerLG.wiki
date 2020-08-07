@@ -265,7 +265,7 @@
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | |
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | |
-| [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | ? | |
+| [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | |
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | ? | |
@@ -298,7 +298,7 @@
 | [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | ? | |
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | |
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | |
-| [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | ? | |
+| [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | |
