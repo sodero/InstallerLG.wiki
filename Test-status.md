@@ -242,7 +242,7 @@
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | |
 | [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | |
-| [Amster](http://aminet.net/comm/tcp/Amster.lha) | ? | |
+| [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | |
 | [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | |
@@ -596,7 +596,7 @@
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | |
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | |
-| [DRemind](http://aminet.net/util/time/DRemind.lha) | ? | |
+| [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | |
@@ -626,7 +626,7 @@
 | [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | ? | |
 | [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | ? | |
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | |
-| [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | ? | |
+| [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | |
@@ -641,7 +641,7 @@
 | Deluxe Music 2 | SUCCESS | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | |
-| [Detris](http://aminet.net/game/wb/Detris.lha) | ? | |
+| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | |
@@ -660,7 +660,7 @@
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | |
-| [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | ? | |
+| [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | |
 | [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | |
@@ -668,7 +668,7 @@
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | ? | |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | |
-| [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | ? | |
+| [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | |
@@ -712,16 +712,16 @@
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS | |
 | [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | |
-| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | ? | |
-| [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | ? | |
-| [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | ? | |
-| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | ? | |
-| [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | ? | |
-| [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | ? | |
-| [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | ? | |
-| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | ? | |
-| [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | ? | |
-| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | ? | |
+| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | |
+| [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | SUCCESS | |
+| [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | SUCCESS | |
+| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS | |
+| [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | SUCCESS | |
+| [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | SUCCESS | |
+| [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS | |
+| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | |
+| [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS | |
+| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | |
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | ? | |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | |
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | |
@@ -2460,7 +2460,7 @@
 | [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | |
-| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | ? | |
+| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | |
