@@ -1330,14 +1330,14 @@
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | |
 | [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | |
 | [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | |
-| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | ? | |
+| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | |
 | [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | |
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | |
 | [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | ? | |
 | [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | |
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | |
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | |
-| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | ? | |
+| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | |
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | |
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | |
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | |
@@ -2391,7 +2391,7 @@
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | ? | |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | |
-| [abackup](http://aminet.net/disk/bakup/abackup.lha) | ? | |
+| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | ? | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | |
