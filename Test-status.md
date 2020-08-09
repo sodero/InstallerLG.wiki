@@ -417,7 +417,7 @@
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | ? | |
 | [CP](http://aminet.net/misc/kids/CP.lha) | ? | |
 | [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | |
-| [CV101](http://aminet.net/util/boot/CV101.lha) | ? | |
+| [CV101](http://aminet.net/util/boot/CV101.lha) | SUCCESS | |
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | |
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | |
@@ -469,8 +469,8 @@
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | |
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | |
-| [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | ? | |
-| [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | ? | |
+| [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | |
+| [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | |
@@ -479,8 +479,8 @@
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | |
-| [Connexion](http://aminet.net/game/think/Connexion.lha) | ? | |
-| [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | ? | |
+| [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | |
+| [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS | |
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | |
 | [Convert](http://aminet.net/util/app/Convert.lha) | ? | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | |
@@ -504,7 +504,7 @@
 | [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | SUCCESS | |
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | |
-| [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | ? | |
+| [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | |
 | [CyberClock](http://aminet.net/util/time/CyberClock.lha) | ? | |
@@ -525,7 +525,7 @@
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | ? | |
 | [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | ? | |
 | [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | |
-| [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | ? | |
+| [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | ? | |
@@ -546,7 +546,7 @@
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS | |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | |
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | |
-| [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | ? | |
+| [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS | README isn't shown. Only images are supported by (showmedia) |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | |
@@ -656,7 +656,7 @@
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | |
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | |
-| [DirSize](http://aminet.net/util/cli/DirSize.lha) | ? | |
+| [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | |
@@ -672,7 +672,7 @@
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | |
-| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | ? | |
+| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | ? | |
 | [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | ? | |
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | |
@@ -695,7 +695,7 @@
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | |
-| [DzDir](http://aminet.net/util/dir/DzDir.lha) | ? | |
+| [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | |
 | [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | |
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | |
 | [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | |
@@ -772,7 +772,7 @@
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | |
-| [EqEd](http://aminet.net/misc/math/EqEd.lha) | ? | |
+| [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | ? | |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | |
@@ -780,7 +780,7 @@
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | ? | |
-| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | ? | |
+| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | |
@@ -864,7 +864,7 @@
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | |
 | [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | |
 | [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | ? | |
-| [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | ? | |
+| [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | |
 | [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | ? | |
 | [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | ? | |
 | [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | ? | |
@@ -898,7 +898,7 @@
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | |
 | [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | |
-| [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | ? | |
+| [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | |
@@ -919,7 +919,7 @@
 | [French](http://aminet.net/text/misc/French.lha) | ? | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | |
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | |
-| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | ? | |
+| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | ? | |
 | [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | |
@@ -942,7 +942,7 @@
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | |
-| [GList10](http://aminet.net/disk/misc/GList10.lha) | ? | |
+| [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | ? | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | |
@@ -982,7 +982,7 @@
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | |
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | |
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | |
-| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | ? | |
+| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | |
@@ -1010,7 +1010,7 @@
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | ? | |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | ? | |
-| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | ? | |
+| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | |
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | |
 | [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | |
 | [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | |
@@ -1072,7 +1072,7 @@
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | ? | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | |
-| [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | ? | |
+| [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | |
 | [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | |
@@ -1141,7 +1141,7 @@
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | |
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | |
-| [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | ? | |
+| [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | |
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | ? | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | |
@@ -1260,14 +1260,14 @@
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | |
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | |
-| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | ? | |
+| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | |
 | [Ling](http://aminet.net/util/misc/Ling.lha) | ? | |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | |
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | |
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | |
-| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | ? | |
+| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | |
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | |
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | ? | |
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | ? | |
@@ -1275,7 +1275,7 @@
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | |
-| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | ? | |
+| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | ? | |
