@@ -52,7 +52,6 @@
 | [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | |
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | |
-| [AGLaunch-07c](http://aminet.net/game/misc/AGLaunch-07c.lha) | ? | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | |
@@ -321,7 +320,6 @@
 | [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | |
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | |
 | [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | |
-| [BWap](http://aminet.net/comm/net/BWap.lha) | ? | |
 | [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | |
 | [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | |
 | [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | ? | |
