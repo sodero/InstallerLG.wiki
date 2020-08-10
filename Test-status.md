@@ -424,7 +424,7 @@
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | |
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | |
-| [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | ? | |
+| [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
 | [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | |
 | [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | |
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | ? | |
@@ -507,7 +507,7 @@
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | |
-| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | ? | |
+| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | |
 | [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | ? | |
 | [CyberClock_deu](http://aminet.net/util/time/CyberClock_deu.lha) | ? | |
@@ -666,7 +666,7 @@
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | |
-| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | ? | |
+| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | |
@@ -1065,7 +1065,7 @@
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | |
-| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | ? | |
+| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | |
@@ -1287,7 +1287,7 @@
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | |
 | [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | |
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | |
-| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | ? | |
+| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | ? | |
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | |
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | ? | |
@@ -1383,8 +1383,8 @@
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | |
-| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | ? | |
-| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | ? | |
+| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | |
+| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | |
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | ? | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | |
@@ -1392,15 +1392,15 @@
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | |
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | Broken if statement. |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | |
-| [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | ? | |
+| [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | |
-| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | ? | |
+| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | |
-| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | ? | |
+| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. |
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | |
@@ -1413,7 +1413,7 @@
 | [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS | |
 | [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | ? | |
 | [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | |
-| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | ? | |
+| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | SUCCESS | |
 | [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | ? | |
 | [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | |
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | |
@@ -1437,7 +1437,7 @@
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | ? | |
-| [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | ? | |
+| [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | |
 | [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | ? | |
 | [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | ? | |
 | [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | ? | |
@@ -1447,22 +1447,22 @@
 | [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | |
 | [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | ? | |
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | |
-| [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | ? | |
+| [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | |
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | |
-| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | ? | |
+| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | |
-| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | ? | |
+| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | |
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | |
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | |
 | [Messie](http://aminet.net/driver/other/Messie.lha) | ? | |
 | [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | |
 | [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | |
 | [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | ? | |
-| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | Script contains a bug that makes MorphOS crash when using the CBM installer (or rather after, when trying to delete files). It works after fix. |
+| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
 | [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | |
 | [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | ? | |
 | [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | ? | |
@@ -1483,7 +1483,7 @@
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | |
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | |
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | |
-| [Mine](http://aminet.net/game/think/Mine.lha) | ? | |
+| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | ? | |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | ? | |
@@ -1494,13 +1494,13 @@
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | |
 | [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | |
-| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | ? | |
+| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | |
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | |
 | [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | ? | |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | |
-| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | ? | |
+| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | |
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | |
 | [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | |
@@ -1518,18 +1518,18 @@
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | |
-| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | ? | |
+| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | |
 | [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | |
 | [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | |
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | |
-| [NameDay](http://aminet.net/util/misc/NameDay.lha) | ? | |
+| [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | |
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | |
-| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | ? | |
+| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | |
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | |
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | |
@@ -1538,13 +1538,13 @@
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | |
-| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | ? | |
-| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | ? | |
+| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | |
+| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | ? | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | |
 | [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | |
-| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | ? | |
+| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | |
@@ -1566,7 +1566,7 @@
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | ? | |
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | ? | |
-| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | ? | |
+| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | ? | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | FAILURE | Broken if statement |
@@ -1578,7 +1578,7 @@
 | [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | |
-| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | ? | |
+| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | |
 | [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | |
 | [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | |
@@ -1590,7 +1590,7 @@
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | |
 | [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | ? | |
 | [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | |
-| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | ? | |
+| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | |
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | |
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | |
 | [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | |
@@ -2698,7 +2698,7 @@
 | [getit](http://aminet.net/comm/tcp/getit.lha) | ? | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | |
-| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | Script broken beyond repair. It doesn't work with the CBM installer either. |
+| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | |
@@ -2966,7 +2966,7 @@
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | |
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | |
-| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | Broken script and archive. It doesn't work with the CBM installer either. |
+| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
 | [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | |
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | |
 | [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | |
