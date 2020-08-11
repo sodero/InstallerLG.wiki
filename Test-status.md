@@ -151,7 +151,7 @@
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | |
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | |
-| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | ? | |
+| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | |
@@ -272,7 +272,7 @@
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | |
-| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | ? | |
+| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | |
 | [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | |
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | |
@@ -311,7 +311,7 @@
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | |
-| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | ? | |
+| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | |
@@ -876,7 +876,7 @@
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | |
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | ? | |
-| [Famos](http://aminet.net/biz/dbase/Famos.lha) | FAILURE | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is SUCCESS. |
+| [Famos](http://aminet.net/biz/dbase/Famos.lha) | FAILURE | Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | |
 | [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | |
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | |
@@ -1506,7 +1506,7 @@
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | ? | |
-| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | FAILURE | Broken script. Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is SUCCESS. |
+| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | FAILURE | Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is SUCCESS. |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | |
@@ -1631,7 +1631,7 @@
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | |
-| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | ? | |
+| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | FAILURE |  Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | |
 | [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | |
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | |
@@ -1673,7 +1673,7 @@
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | ? | |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | |
-| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | ? | |
+| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | |
 | [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | |
@@ -1739,7 +1739,7 @@
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | ? | |
-| [RExpand](http://aminet.net/text/misc/RExpand.lha) | ? | |
+| [RExpand](http://aminet.net/text/misc/RExpand.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | |
 | [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | ? | |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | |
@@ -1779,7 +1779,7 @@
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | SUCCESS | |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | |
-| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | ? | |
+| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | |
@@ -1878,7 +1878,7 @@
 | [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | |
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | ? | |
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | |
-| [Scalos](http://aminet.net/util/wb/Scalos.lha) | ? | |
+| [Scalos](http://aminet.net/util/wb/Scalos.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | |
@@ -2162,7 +2162,7 @@
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | Broken script. Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | |
 | [TritonPPC](http://aminet.net/util/libs/TritonPPC.lha) | ? | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | |
@@ -2290,7 +2290,7 @@
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | ? | |
 | [WBStartup+](http://aminet.net/util/libs/WBStartup+.lha) | ? | |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | |
-| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | FAILURE | Broken script. It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. |
+| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | FAILURE | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. |
 | [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | |
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | |
