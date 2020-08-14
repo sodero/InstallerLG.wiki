@@ -642,7 +642,7 @@
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | |
-| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | |
+| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | Unterminated (dest). |
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | |
@@ -746,7 +746,7 @@
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | |
-| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | ? | |
+| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | Unterminated (choices). |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | Broken script. Runaway prompt. |
@@ -1430,7 +1430,7 @@
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | ? | |
-| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | |
+| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | FAILURE | Unterminated (dest). |
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | |
@@ -1640,11 +1640,11 @@
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | ? | |
 | [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | |
 | [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | |
-| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | ? | |
+| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | |
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | |
-| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | ? | |
+| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | |
@@ -1811,20 +1811,20 @@
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | |
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | |
-| [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | ? | |
+| [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | |
 | [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | ? | |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | |
-| [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | ? | |
+| [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | |
 | [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | ? | |
-| [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | ? | |
+| [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | SUCCESS | |
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | ? | |
 | [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | |
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | |
-| [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | ? | |
+| [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
 | [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS | |
 | [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS | |
 | [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | SUCCESS | |
@@ -1840,7 +1840,7 @@
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | |
-| [SSClock](http://aminet.net/util/boot/SSClock.lha) | ? | |
+| [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | ? | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | |
@@ -1935,17 +1935,17 @@
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | |
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | |
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | |
-| [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | ? | |
+| [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | |
 | [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | |
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | |
-| [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | ? | |
+| [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | FAILURE | Unterminated (welcome). |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | |
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | |
-| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | ? | |
+| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | |
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | |
-| [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | ? | |
+| [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | FAILURE | Unterminated (= ). |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | |
 | [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | |
 | [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | |
@@ -1955,7 +1955,7 @@
 | [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | |
 | [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | |
 | [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | |
-| [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | ? | |
+| [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | FAILURE | Unterminated (= ). |
 | [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | ? | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | |
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | |
@@ -1963,19 +1963,19 @@
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | |
-| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | ? | |
+| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | ? | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | ? | |
-| [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | ? | |
+| [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | ? | |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | |
-| [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | ? | |
-| [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | ? | |
-| [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | ? | |
+| [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | |
+| [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | |
+| [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | |
 | [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | |
 | [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | |
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | |
@@ -1983,20 +1983,20 @@
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | |
 | [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | |
 | [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | |
-| [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | ? | |
+| [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | ? | |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | |
-| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | ? | |
+| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | |
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | |
-| [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | ? | |
+| [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | |
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | |
-| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | ? | |
+| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | ? | |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | |
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | |
@@ -2005,7 +2005,7 @@
 | [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | |
 | [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | ? | |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | |
-| [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | ? | |
+| [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | |
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | |
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | |
 | [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | |
@@ -2027,7 +2027,7 @@
 | [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | |
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | ? | |
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | |
-| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | ? | |
+| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | |
 | [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | |
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | |
@@ -2042,7 +2042,6 @@
 | [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | ? | |
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | |
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | ? | |
-| [SunWindow](http://aminet.net/util/cdity/SunWindow.lha) | ? | |
 | [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | |
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | |
@@ -2057,8 +2056,8 @@
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | |
-| [Swedish](http://aminet.net/text/misc/Swedish.lha) | ? | |
-| [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | ? | |
+| [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | |
+| [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | |
 | [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | ? | |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | ? | |
