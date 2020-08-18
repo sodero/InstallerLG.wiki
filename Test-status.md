@@ -151,7 +151,7 @@
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | |
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | |
-| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | |
@@ -272,7 +272,7 @@
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | |
-| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | |
 | [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | |
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | |
@@ -311,7 +311,7 @@
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | |
-| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | |
@@ -505,7 +505,7 @@
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | |
-| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS | |
 | [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | |
 | [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | ? | |
 | [CyberClock_deu](http://aminet.net/util/time/CyberClock_deu.lha) | ? | |
@@ -664,7 +664,7 @@
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | |
-| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | |
@@ -1063,7 +1063,7 @@
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | |
-| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | |
@@ -1516,7 +1516,7 @@
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | |
-| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | |
 | [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | |
 | [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | |
@@ -1537,7 +1537,7 @@
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | |
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | |
-| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | ? | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | |
@@ -1631,7 +1631,7 @@
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | |
-| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | FAILURE |  Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | |
 | [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | |
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | |
@@ -1673,7 +1673,7 @@
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | ? | |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | |
-| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | SUCCESS | |
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | |
 | [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | |
@@ -1739,7 +1739,7 @@
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | ? | |
-| [RExpand](http://aminet.net/text/misc/RExpand.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | |
 | [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | ? | |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | |
@@ -1824,7 +1824,7 @@
 | [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | |
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | |
-| [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | SUCCESS | |
 | [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS | |
 | [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS | |
 | [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | SUCCESS | |
@@ -1878,7 +1878,7 @@
 | [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | |
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | ? | |
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | |
-| [Scalos](http://aminet.net/util/wb/Scalos.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | |
@@ -2135,7 +2135,7 @@
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | ? | |
-| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | ? | |
+| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS | |
@@ -2260,18 +2260,18 @@
 | [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | SUCCESS | |
 | [Vinci26](http://aminet.net/text/show/Vinci26.lha) | ? | |
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | |
-| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | ? | |
+| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | ? | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | Broken script. Embedded infos in dest option. |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | |
-| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | ? | |
+| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | |
 | [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | |
 | [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | ? | |
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | |
-| [Visage](http://aminet.net/gfx/show/Visage.lha) | ? | |
+| [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | |
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | |
