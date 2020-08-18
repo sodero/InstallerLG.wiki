@@ -678,7 +678,6 @@
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | |
 | [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | |
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | ? | |
-| [DoopsiDemo](http://aminet.net/game/role/DoopsiDemo.lha) | ? | |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | |
