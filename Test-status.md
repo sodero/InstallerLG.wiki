@@ -27,13 +27,13 @@
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | |
-| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | ? | |
+| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | |
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | |
-| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | Broken script. Invalid option (dest) in (delete). |
+| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | Invalid option (dest) in (delete). |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | ? | |
@@ -57,7 +57,7 @@
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | |
-| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | Broken script, (set) among (copyfiles) options. |
+| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | (set) among (copyfiles) options. |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | |
@@ -113,7 +113,7 @@
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | ? | |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | ? | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | |
-| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | Broken script. (set) among (copylib) options. |
+| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | (set) among (copylib) options. |
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | |
@@ -167,12 +167,12 @@
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | |
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | |
-| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | Broken script. Unmatched and malplaced parenthesis. |
+| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | Unmatched and malplaced parenthesis. |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | |
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | |
-| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | Broken script. Source dir is the same as choice file. |
+| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | Source dir is the same as choice file. |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | |
@@ -373,7 +373,7 @@
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | |
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | |
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | |
-| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | ? | |
+| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | FAILURE | Garbage in (dest). |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | |
 | [Bush](http://aminet.net/util/cli/Bush.lha) | ? | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | |
@@ -606,7 +606,7 @@
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | |
 | [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | |
-| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | Broken if statement. |
+| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | Invalid if statement. |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | |
 | [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | |
@@ -748,7 +748,7 @@
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | Unterminated (choices). |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | Broken script. Runaway prompt. |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | Unterminated (prompt). |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | |
@@ -1155,7 +1155,7 @@
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | |
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | |
-| [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | ? | |
+| [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | SUCCESS | |
 | [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | |
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | |
@@ -1166,12 +1166,12 @@
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | |
-| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | ? | |
+| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | |
-| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | ? | |
+| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | |
@@ -1186,19 +1186,19 @@
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | |
-| [Istar](http://aminet.net/dev/misc/Istar.lha) | ? | |
+| [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS | |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | |
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | |
-| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | FAILURE | Broken script. Unterminated tackon. |
-| [JLE](http://aminet.net/misc/misc/JLE.lha) | ? | |
+| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | FAILURE | Unterminated (tackon). |
+| [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | |
 | [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | ? | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | |
-| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | ? | |
+| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | |
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | |
@@ -1209,9 +1209,8 @@
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | |
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | |
-| [KaiClock](http://aminet.net/util/time/KaiClock.lha) | ? | |
-| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | ? | |
-| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | ? | |
+| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | |
+| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | |
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | |
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | |
@@ -1231,15 +1230,14 @@
 | [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | |
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | |
-| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | ? | |
+| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | ? | |
-| [LSD42](http://aminet.net/game/hint/LSD42.lha) | ? | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | |
-| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | ? | |
+| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | |
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | ? | |
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | |
@@ -1247,7 +1245,7 @@
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | ? | |
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | |
-| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | ? | |
+| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | |
@@ -1266,8 +1264,8 @@
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | |
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | |
-| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | ? | |
-| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | ? | |
+| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | |
+| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | |
 | [Login](http://aminet.net/comm/irc/Login.lha) | ? | |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | |
@@ -1275,11 +1273,11 @@
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | |
-| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | ? | |
+| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | |
 | [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | |
-| [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | ? | |
+| [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | |
 | [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | |
 | [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | |
@@ -1348,7 +1346,7 @@
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | |
-| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | Broken script, malpositioned parenthesis and naked '/'. |
+| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | Malpositioned parenthesis and naked '/'. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | |
@@ -1387,7 +1385,7 @@
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | |
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | Broken if statement. |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | Invalid if statement. |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | |
@@ -1418,7 +1416,7 @@
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | |
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | ? | |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | |
-| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | ? | |
+| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | |
@@ -1566,7 +1564,7 @@
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | ? | |
-| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | FAILURE | Broken if statement |
+| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | FAILURE | Invalid if statement |
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCCESS | |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | |
@@ -1733,7 +1731,7 @@
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | |
 | [RCON](http://aminet.net/util/shell/RCON.lha) | ? | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | Broken script. Uses uncommented naked 'else'. Not a keyword. |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | Uncommented naked 'else'. |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | |
@@ -1891,7 +1889,7 @@
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | ? | |
-| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | Broken script. Runaway prompt option. Works after fix. |
+| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | Unterminated (prompt). |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | |
@@ -1909,7 +1907,7 @@
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | |
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | |
-| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | ? | |
+| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | Binary garbage in script. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | ? | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | |
@@ -2124,8 +2122,8 @@
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | |
 | [Text](http://aminet.net/comm/irc/Text.lha) | ? | |
 | [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | ? | |
-| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | FAILURE | Broken if statement. |
-| [Textloader](http://aminet.net/text/edit/Textloader.lha) | FAILURE | Broken if statement. |
+| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | FAILURE | Invalid if statement. |
+| [Textloader](http://aminet.net/text/edit/Textloader.lha) | FAILURE | Invalid if statement. |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | |
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | |
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | |
@@ -2162,7 +2160,6 @@
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | |
-| [TritonPPC](http://aminet.net/util/libs/TritonPPC.lha) | ? | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | |
@@ -2187,7 +2184,7 @@
 | [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | |
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | |
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | |
-| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | ? | |
+| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | FAILURE | Unterminated (= ). |
 | [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | |
 | [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | ? | |
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | |
@@ -2224,7 +2221,7 @@
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | ? | |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | |
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | |
-| [VS122](http://aminet.net/util/misc/VS122.lha) | ? | |
+| [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS | |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | |
@@ -2245,7 +2242,7 @@
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | Broken script. Unterminated (help). |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | Unterminated (help). |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | |
@@ -2262,8 +2259,7 @@
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | ? | |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | Broken script. Embedded infos in dest option. |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | Embedded (infos) in dest option. |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | |
@@ -2383,7 +2379,7 @@
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | |
-| [Zoom](http://aminet.net/util/app/Zoom.lha) | ? | |
+| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | |
@@ -2422,7 +2418,7 @@
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | |
 | [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | |
 | [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | |
-| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | Broken script. Unterminated source option. |
+| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | Unterminated (source). |
 | [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | |
 | [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | ? | |
 | [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | |
@@ -2476,7 +2472,7 @@
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | |
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | |
-| [aview](http://aminet.net/util/misc/aview.lha) | FAILURE |  Broken script. Embedded infos in source option. |
+| [aview](http://aminet.net/util/misc/aview.lha) | FAILURE |  Embedded (infos) in (source). |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | |
@@ -2703,7 +2699,7 @@
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | |
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | |
 | [gng](http://aminet.net/comm/www/gng.lha) | ? | |
-| [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | Broken script. Embedded (choices) in (prompt). |
+| [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | Embedded (choices) in (prompt). |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | |
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | |
@@ -2768,7 +2764,7 @@
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | |
-| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | FAILURE | Broken script. Malformed if statement. Malformed procedure call. |
+| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | FAILURE | Malformed if statement. Malformed procedure call. |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | SUCCESS | |
 | [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | ? | |
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | ? | |
@@ -2791,7 +2787,7 @@
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | |
 | [iris](http://aminet.net/comm/mail/iris.lha) | ? | |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | |
-| [irslave](http://aminet.net/util/misc/irslave.lha) | FAILURE | Broken script. Misplaced (noreq). |
+| [irslave](http://aminet.net/util/misc/irslave.lha) | FAILURE | Misplaced (noreq). |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | |
 | [itacats](http://aminet.net/util/misc/itacats.lha) | ? | |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | |
@@ -3034,7 +3030,7 @@
 | [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | |
 | [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | |
-| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | Broken script. Runaway if statement. |
+| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | Runaway if statement. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | |
@@ -3085,7 +3081,7 @@
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | |
 | [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | |
-| [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | Broken script. (prompt) in (working). |
+| [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | (prompt) in (working). |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | |
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | |
