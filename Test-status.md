@@ -935,7 +935,7 @@
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | |
-| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | ? | |
+| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | |
@@ -2313,7 +2313,6 @@
 | [WebChat](http://aminet.net/util/rexx/WebChat.lha) | SUCCESS | |
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | ? | |
 | [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | ? | |
-| [WebRadio_sbar](http://aminet.net/util/wb/WebRadio_sbar.lha) | ? | |
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | |
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | |
