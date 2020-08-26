@@ -36,7 +36,7 @@
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | Invalid option (dest) in (delete). |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | |
-| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | ? | |
+| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | |
@@ -606,7 +606,7 @@
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | |
 | [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | |
-| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | Invalid if statement. |
+| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | Unterminated (<> ). |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | |
 | [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | |
@@ -874,8 +874,7 @@
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | |
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | |
-| [Famos](http://aminet.net/biz/dbase/Famos.lha) | ? | |
-| [Famos](http://aminet.net/biz/dbase/Famos.lha) | FAILURE | Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is OK. |
+| [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | |
 | [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | |
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | |
@@ -1328,7 +1327,7 @@
 | [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | |
 | [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | |
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | |
-| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | ? | |
+| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | |
 | [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | |
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | |
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | |
@@ -1384,8 +1383,7 @@
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | ? | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | Invalid if statement. |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | Unterminated (<> ). |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | |
@@ -1434,7 +1432,7 @@
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | ? | |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | |
 | [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | |
-| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | ? | |
+| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS | |
 | [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS | |
 | [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS | |
 | [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | ? | |
@@ -1480,7 +1478,7 @@
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | |
 | [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | |
-| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | ? | |
+| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | ? | |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | ? | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | |
@@ -1502,8 +1500,7 @@
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | |
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | |
-| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | ? | |
-| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | FAILURE | Runaway if statement. It doesn't work with the original installer either, but it doesn't complain and continues as if everything is SUCCESS. |
+| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | |
@@ -1563,8 +1560,7 @@
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | |
-| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | ? | |
-| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | FAILURE | Invalid if statement |
+| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | |
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCCESS | |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | |
@@ -1776,7 +1772,7 @@
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | SUCCESS | |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | |
-| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | FAILURE | Doesn't work with the CBM installer (44.10) either. Keyword 'default' used as variable name. |
+| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | |
@@ -2123,7 +2119,7 @@
 | [Text](http://aminet.net/comm/irc/Text.lha) | ? | |
 | [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | ? | |
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | FAILURE | Invalid if statement. |
-| [Textloader](http://aminet.net/text/edit/Textloader.lha) | FAILURE | Invalid if statement. |
+| [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | |
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | |
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | |
@@ -3029,7 +3025,7 @@
 | [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | |
 | [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | |
-| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | Runaway if statement. |
+| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | (startup) second argument. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | |
