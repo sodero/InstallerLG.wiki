@@ -353,7 +353,7 @@
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | |
-| [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | ? | |
+| [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | FAILURE | Options in (choices). |
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | |
@@ -910,20 +910,20 @@
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | |
-| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | ? | |
+| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | (all) in (dest). |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | |
 | [French](http://aminet.net/text/misc/French.lha) | ? | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | |
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | |
 | [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | |
-| [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | ? | |
+| [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | FAILURE | Unterminated (choices). |
 | [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | |
 | [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | ? | |
 | [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | |
 | [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | |
 | [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | |
-| [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | ? | |
+| [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | |
 | [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | |
 | [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | |
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | ? | |
@@ -940,11 +940,11 @@
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | |
-| [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | ? | |
+| [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | |
-| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | ? | |
+| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | |
@@ -970,7 +970,7 @@
 | [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | ? | |
 | [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | |
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | |
-| [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | ? | |
+| [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS | |
 | [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | ? | |
 | [German](http://aminet.net/text/misc/German.lha) | SUCCESS | |
@@ -994,10 +994,10 @@
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | ? | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | |
-| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | ? | |
-| [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | ? | |
+| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | |
+| [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | |
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | |
-| [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | ? | |
+| [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | |
@@ -1206,7 +1206,7 @@
 | [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | |
 | [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | |
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | |
-| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | |
+| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAILURE | (set) in (copyfiles). |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | |
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | |
@@ -1695,7 +1695,7 @@
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | ? | |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | (set) embedded in (choices). |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | ? | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | |
@@ -1708,7 +1708,7 @@
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | |
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | |
-| [Python20](http://aminet.net/dev/lang/Python20.lha) | ? | |
+| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | |
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | ? | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | ? | |
@@ -1761,7 +1761,7 @@
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | |
-| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | |
+| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | FAILURE | Embedded options in (choices). |
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | |
@@ -2142,9 +2142,9 @@
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | ? | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | |
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | ? | |
-| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | ? | |
+| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | FAILURE | Naked % in (complete). |
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | |
-| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | ? | |
+| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | Double application name in (startup). |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | |
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | |
@@ -2378,7 +2378,7 @@
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | |
-| [abacus220](http://aminet.net/game/board/abacus220.lha) | ? | |
+| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | |
@@ -2390,7 +2390,7 @@
 | [actors](http://aminet.net/misc/imdb/actors.lha) | ? | |
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | |
-| [addressbook](http://aminet.net/util/misc/addressbook.lha) | ? | |
+| [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | |
 | [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | |
@@ -2401,7 +2401,7 @@
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | |
-| [afind](http://aminet.net/util/misc/afind.lha) | ? | |
+| [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | (infos) in (copyfiles). |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | |
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | |
