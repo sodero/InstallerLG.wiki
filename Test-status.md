@@ -437,7 +437,7 @@
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | |
-| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | ? | |
+| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | |
@@ -1003,7 +1003,7 @@
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | |
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | |
-| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | ? | |
+| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | ? | |
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | |
@@ -1320,7 +1320,7 @@
 | [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | |
 | [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | |
 | [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | |
-| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | ? | |
+| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | |
 | [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | |
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | |
 | [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | |
@@ -2119,7 +2119,7 @@
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | |
 | [Text](http://aminet.net/comm/irc/Text.lha) | ? | |
 | [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | ? | |
-| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | FAILURE | Invalid if statement. |
+| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | SUCCESS | |
 | [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | |
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | |
