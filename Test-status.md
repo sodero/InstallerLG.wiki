@@ -677,7 +677,7 @@
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | ? | |
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | |
 | [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | |
-| [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | ? | |
+| [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS | |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | |
@@ -1722,7 +1722,7 @@
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | ? | |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | |
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | |
-| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | ? | |
+| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | |
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | |
 | [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | |
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | |
