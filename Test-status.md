@@ -89,7 +89,7 @@
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | |
-| [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | ? | |
+| [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | |
 | [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | |
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | |
 | [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | |
@@ -1005,7 +1005,7 @@
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | |
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | |
-| [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | ? | |
+| [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | |
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | |
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | |
 | [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | |
@@ -1015,10 +1015,10 @@
 | [HF1](http://aminet.net/game/2play/HF1.lha) | ? | |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | |
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | |
-| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | ? | |
+| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | |
 | [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | |
-| [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | ? | |
+| [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | |
 | [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | |
 | [HQMM](http://aminet.net/game/edit/HQMM.lha) | ? | |
 | [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | |
@@ -1067,7 +1067,7 @@
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | |
-| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | ? | |
+| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | |
@@ -1076,10 +1076,10 @@
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | |
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | |
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | |
-| [Homer15](http://aminet.net/util/wb/Homer15.lha) | ? | |
+| [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS | |
 | [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | |
-| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | ? | |
+| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | |
 | [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | |
@@ -1118,7 +1118,7 @@
 | [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | ? | |
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | |
 | [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | |
-| [IFX](http://aminet.net/util/cdity/IFX.lha) | ? | |
+| [IFX](http://aminet.net/util/cdity/IFX.lha) | SUCCESS | |
 | [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | |
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | |
@@ -1126,7 +1126,7 @@
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | |
-| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | ? | |
+| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | |
@@ -1140,11 +1140,11 @@
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | |
-| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | ? | |
+| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | |
 | [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | |
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | |
-| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | ? | |
+| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS | |
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS | |
 | [IconV9](http://aminet.net/dev/lang/IconV9.lha) | ? | |
 | [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | ? | |
