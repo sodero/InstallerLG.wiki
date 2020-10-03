@@ -1507,7 +1507,7 @@
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | |
-| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | ? | |
+| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | |
@@ -1562,7 +1562,7 @@
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | |
-| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCCESS | |
+| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | |
@@ -1577,7 +1577,7 @@
 | [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | |
 | [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | |
 | [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | |
-| [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | ? | |
+| [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS | |
 | [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | |
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | |
 | [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | ? | |
@@ -1602,7 +1602,7 @@
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | |
 | [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | |
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | |
-| [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | ? | |
+| [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | |
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | |
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | ? | |
@@ -1617,7 +1617,7 @@
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | |
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | |
-| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | ? | |
+| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | |
@@ -1642,11 +1642,11 @@
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | |
-| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | ? | |
+| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | |
-| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | ? | |
-| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | ? | |
+| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | |
+| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | Broken beyond the scope of this table. |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | |
@@ -1681,7 +1681,7 @@
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | |
-| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | ? | |
+| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | |
@@ -1714,9 +1714,9 @@
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | ? | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | ? | |
 | [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | |
-| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | ? | |
+| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | |
-| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | ? | |
+| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | |
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | ? | |
@@ -1732,10 +1732,10 @@
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | |
-| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | ? | |
+| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | |
-| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | ? | |
+| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | |
 | [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | |
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | |
@@ -1744,14 +1744,14 @@
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | |
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | |
-| [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | ? | |
+| [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | |
-| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | ? | |
+| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | |
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | |
-| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | ? | |
+| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | |
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | |
@@ -1767,7 +1767,7 @@
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | |
-| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | ? | |
+| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | |
 | [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | |
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | SUCCESS | |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | |
@@ -1865,7 +1865,7 @@
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | |
-| [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | ? | |
+| [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | |
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | |
@@ -1876,7 +1876,7 @@
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | |
-| [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | ? | |
+| [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS | |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | |
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | |
@@ -1891,13 +1891,13 @@
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | |
-| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | ? | |
+| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | |
-| [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | ? | |
+| [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | |
-| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | ? | |
+| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | ? | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | |
@@ -1915,8 +1915,8 @@
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | |
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | |
-| [Shania](http://aminet.net/util/wb/Shania.lha) | ? | |
-| [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | ? | |
+| [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | |
+| [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | |
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | |
@@ -3064,7 +3064,7 @@
 | [prism2](http://aminet.net/driver/net/prism2.lha) | ? | |
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | |
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | |
-| [proasm192](http://aminet.net/dev/asm/proasm192.lha) | ? | |
+| [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | |
 | [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | |
 | [proged24](http://aminet.net/text/edit/proged24.lha) | ? | |
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | |
@@ -3142,7 +3142,7 @@
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | ? | |
-| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | ? | |
+| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | |
