@@ -1807,7 +1807,7 @@
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | |
-| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | ? | |
+| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | |
 | [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | |
@@ -1828,14 +1828,14 @@
 | [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | |
 | [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | |
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS | |
-| [SOpt](http://aminet.net/dev/basic/SOpt.lha) | ? | |
+| [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS | |
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | |
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | |
-| [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | ? | |
+| [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | |
 | [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | |
@@ -1965,7 +1965,7 @@
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | ? | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | |
-| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | ? | |
+| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | |
@@ -1978,7 +1978,7 @@
 | [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | |
 | [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | |
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | |
-| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | ? | |
+| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS | |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | |
@@ -1994,10 +1994,10 @@
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | ? | |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | |
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | |
-| [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | ? | |
+| [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | SUCCESS | |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | ? | |
 | [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | |
-| [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | ? | |
+| [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS | |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | |
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | |
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | |
@@ -2053,9 +2053,9 @@
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | |
-| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | ? | |
+| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS | |
-| [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | ? | |
+| [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | |
 | [SysLog](http://aminet.net/util/moni/SysLog.lha) | ? | |
 | [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | |
 | [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | |
@@ -2118,7 +2118,7 @@
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | |
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | |
 | [Text](http://aminet.net/comm/irc/Text.lha) | ? | |
-| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | ? | |
+| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | |
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | SUCCESS | |
 | [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | |
@@ -2136,13 +2136,13 @@
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | |
-| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | ? | |
+| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | |
-| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | ? | |
+| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | |
 | [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | |
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | ? | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | |
-| [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | ? | |
+| [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | |
 | [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | FAILURE | Naked % in (complete). |
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | |
 | [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | Double application name in (startup). |
@@ -2215,7 +2215,7 @@
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | |
 | [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | |
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | |
-| [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | ? | |
+| [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS | |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | |
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | |
 | [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS | |
@@ -2344,7 +2344,7 @@
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | |
 | [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | |
-| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | ? | |
+| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | |
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | ? | |
@@ -2353,7 +2353,7 @@
 | [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | ? | |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | |
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | |
-| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | ? | |
+| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS | |
 | [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | |
 | [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | |
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | |
@@ -2370,7 +2370,7 @@
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | |
-| [Z100](http://aminet.net/disk/misc/Z100.lha) | ? | |
+| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | |
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | |
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | |
@@ -3345,7 +3345,7 @@
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | |
-| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | ? | |
+| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | |
 | [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | |
@@ -3384,7 +3384,7 @@
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | |
-| [yp](http://aminet.net/gfx/show/yp.lha) | ? | |
+| [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | |
 | [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | ? | |
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | |
@@ -3392,5 +3392,5 @@
 | [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | |
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | |
-| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | ? | |
+| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | |
 | [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | |
