@@ -860,7 +860,7 @@
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | ? | |
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | |
 | [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | |
-| [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | ? | |
+| [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | SUCCESS | |
 | [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | |
 | [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | ? | |
 | [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | ? | |
@@ -2128,7 +2128,7 @@
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | |
-| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | ? | |
+| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | |
@@ -2562,7 +2562,7 @@
 | [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | |
-| [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | ? | |
+| [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | |
 | [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | |
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | |
@@ -3196,7 +3196,7 @@
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | |
 | [starter](http://aminet.net/util/boot/starter.lha) | ? | |
-| [startmem](http://aminet.net/util/boot/startmem.lha) | ? | |
+| [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | |
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | ? | |
 | [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | |
