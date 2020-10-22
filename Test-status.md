@@ -527,11 +527,11 @@
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | |
-| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | ? | |
+| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | FAILURE | Reserved keyword (reboot) as variable name. |
 | [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | |
-| [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | ? | |
+| [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | SUCCESS | |
 | [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | ? | |
-| [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | ? | |
+| [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | SUCCESS | |
 | [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | ? | |
 | [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | |
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | |
@@ -1907,7 +1907,7 @@
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | Binary garbage in script. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | |
-| [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | ? | |
+| [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | |
@@ -2144,7 +2144,7 @@
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | ? | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | |
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | |
-| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | FAILURE | Naked % in (complete). |
+| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | SUCCESS | |
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | |
 | [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | Double application name in (startup). |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | |
@@ -2552,7 +2552,7 @@
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | |
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | |
-| [dada](http://aminet.net/game/board/dada.lha) | ? | |
+| [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | |
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS | |
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | |
@@ -3142,7 +3142,7 @@
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | |
-| [screensurf](http://aminet.net/util/cdity/screensurf.lha) | FAILURE | Naked '%' in (complete). |
+| [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | |
