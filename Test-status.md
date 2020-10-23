@@ -616,7 +616,7 @@
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | |
 | [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | ? | |
 | [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | |
-| [DccSend](http://aminet.net/comm/irc/DccSend.lha) | ? | |
+| [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | |
 | [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | |
 | [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | ? | |
@@ -697,7 +697,7 @@
 | [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | |
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | |
 | [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | |
-| [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | ? | |
+| [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS | |
 | [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | |
 | [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | ? | |
 | [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | ? | |
@@ -737,12 +737,12 @@
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | |
-| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | ? | |
+| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | |
 | [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | |
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | |
-| [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | ? | |
+| [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | |
@@ -777,7 +777,7 @@
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | |
-| [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | ? | |
+| [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | |
@@ -870,7 +870,7 @@
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | ? | |
 | [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | |
 | [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | |
-| [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | ? | |
+| [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS | |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | ? | |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | |
@@ -927,7 +927,7 @@
 | [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | |
 | [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | |
 | [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | |
-| [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | ? | |
+| [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | SUCCESS | |
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | |
@@ -991,8 +991,8 @@
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | |
-| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | ? | |
-| [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | ? | |
+| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | |
+| [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | |
@@ -2585,7 +2585,7 @@
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | |
-| [dring](http://aminet.net/comm/misc/dring.lha) | ? | |
+| [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS | |
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | |
@@ -2598,7 +2598,7 @@
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | |
 | [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | |
-| [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | ? | |
+| [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | SUCCESS | |
 | [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | ? | |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | |
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | |
@@ -2620,7 +2620,7 @@
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | |
-| [event12](http://aminet.net/util/cdity/event12.lha) | ? | |
+| [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | |
@@ -2705,7 +2705,7 @@
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | |
-| [guardamy](http://aminet.net/comm/www/guardamy.lha) | ? | |
+| [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS | |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | |
