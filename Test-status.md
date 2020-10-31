@@ -3125,7 +3125,7 @@
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | |
-| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | ? | |
+| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | |
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | |
 | [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | |
 | [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | |
