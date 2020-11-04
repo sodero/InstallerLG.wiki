@@ -1,0 +1,28 @@
+| Installer | Status           | Comment |
+| :-------  | :--------------- | :------ |
+| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | FAILURE | Unterminated (tackon). |
+| [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | |
+| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | |
+| [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | |
+| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | |
+| [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | |
+| [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | |
+| [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | |
+| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | |
+| [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | |
+| [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | |
+| [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | |
+| [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | |
+| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | |
+| [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | |
+| [jdl](http://aminet.net/game/role/jdl.lha) | ? | |
+| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | |
+| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | |
+| [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | |
+| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS | |
+| [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | ? | |
+| [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | ? | |
+| [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | ? | |
+| [jst](http://aminet.net/game/patch/jst.lha) | ? | |
+| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | ? | |
+| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | ? | |
