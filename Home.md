@@ -1,5 +1,5 @@
 Welcome to the InstallerLG wiki!
-
+# Test status
 [0-9](https://github.com/sodero/InstallerLG/wiki/0)
 [A](https://github.com/sodero/InstallerLG/wiki/A)
 [B](https://github.com/sodero/InstallerLG/wiki/B)
