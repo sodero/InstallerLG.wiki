@@ -1,0 +1,34 @@
+| Installer | Status           | Comment |
+| :-------  | :--------------- | :------ |
+| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | |
+| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | |
+| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | |
+| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAILURE | (set) in (copyfiles). |
+| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | |
+| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | |
+| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | |
+| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | |
+| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | |
+| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | |
+| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | |
+| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | |
+| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | |
+| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | |
+| [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | |
+| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | |
+| [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | |
+| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | |
+| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | |
+| [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | |
+| [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | |
+| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | |
+| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | |
+| [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | |
+| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | |
+| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | |
+| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | |
+| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | |
+| [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | |
+| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | |
+| [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | |
