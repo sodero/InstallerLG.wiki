@@ -51,4 +51,4 @@
 | [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | ? | |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | ? | |
 | [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | ? | |
-| [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | ? | |
+| [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | SUCCESS | nice background |
