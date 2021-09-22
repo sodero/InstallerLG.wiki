@@ -79,7 +79,6 @@
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | |
-| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | |
