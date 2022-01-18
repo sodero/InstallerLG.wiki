@@ -100,6 +100,7 @@
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | |
+| [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | |
 | [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | |
