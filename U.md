@@ -19,7 +19,7 @@
 | [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | ? | |
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | ? | |
 | [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | SUCCESS | |
-| [Ucode](http://aminet.net/text/show/Ucode.lha) | ? | |
+| [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS | |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | |
