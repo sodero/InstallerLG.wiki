@@ -10,6 +10,7 @@
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | |
+| [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | |
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | |
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | |
