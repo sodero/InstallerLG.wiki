@@ -79,5 +79,5 @@
 | [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | |
-| [lupe](http://aminet.net/util/wb/lupe.lha) | ? | |
+| [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | |
 | [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | |
