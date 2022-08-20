@@ -193,6 +193,7 @@
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | |
+| [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | |
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | |
