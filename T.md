@@ -79,7 +79,7 @@
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | PASS | |
 | [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | SUCCESS | PASS | |
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | PASS | |
-| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | ? | Double application name in (startup). |
+| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | FAIL | Double application name in (startup). Syntax: Install_TragicWB line 72: unexpected STR, expecting '(' at '""'. |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | ? | |
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | ? | |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | ? | |
