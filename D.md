@@ -104,7 +104,7 @@
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | |
-| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | ? | Unterminated (dest). |
+| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | FAIL | Unterminated (dest). Syntax: Dialup-Install line 290: unexpected '(', expecting ')'. |
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | ? | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | ? | |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | ? | |
