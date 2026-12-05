@@ -25,7 +25,7 @@
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | PASS | 4526 | 1997-05-29 | b26ce962 | 2026-12-05 | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | PASS | 2212 | 1996-12-18 | 09b3b206 | 2026-12-05 | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | 2449 | 2001-03-24 | fabc3056 | 2026-12-05 | |
-| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | | | | | |
+| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | 2559 | 1999-01-10 | a34ad8ce | 2026-12-05 | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | PASS | | | | | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | FAIL | | | | | Syntax: InstallPicasso96 line 3334: unexpected '(', expecting ')'. (+1 more) |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS | | | | | |
