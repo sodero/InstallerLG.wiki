@@ -94,4 +94,4 @@
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | 7357 | 1997-11-10 | 7e4612d9 | 2026-12-05 | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS | 2265 | 1996-04-01 | 2efec859 | 2026-12-05 | |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | PASS | 9572 | 1995-09-07 | 7bc8a9b7 | 2026-12-05 | |
-| [bulder](http://aminet.net/game/misc/bulder.lha) | ? | PASS | | | 3eab3852 | 2026-12-05 | |
+| [bulder](http://aminet.net/game/misc/bulder.lha) | ? | PASS | 2989 | 1995-02-28 | 3eab3852 | 2026-12-05 | |
