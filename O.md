@@ -5,7 +5,7 @@
 | [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS | |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | ? | |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS | |
-| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | ? | |
+| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | |
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | ? | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | ? | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | ? | |
