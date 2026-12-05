@@ -111,7 +111,7 @@
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | | | |
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | | | |
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | PASS | | | |
-| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS | | | |
+| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS | dc4980af | 2026-12-05 | |
 | [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS | | | |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | PASS | | | |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS | | | |
