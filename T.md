@@ -72,7 +72,7 @@
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | PASS | |
 | [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | PASS | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | PASS | |
-| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | ? | |
+| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | PASS | |
 | [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | ? | |
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | SUCCESS | ? | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | ? | |
