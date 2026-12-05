@@ -210,7 +210,7 @@
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS | |
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | PASS | |
 | [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | ? | |
-| [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | ? | |
+| [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | PASS | |
 | [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | ? | ? | |
 | [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | ? | ? | |
 | [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | ? | ? | |
