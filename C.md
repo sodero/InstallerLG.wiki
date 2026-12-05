@@ -183,7 +183,7 @@
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | 8522 | 1999-03-17 | 276cd4ed | 2026-12-05 | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | 7350 | 1997-08-12 | ea121d99 | 2026-12-05 | |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | 6930 | 1996-10-04 | f4ae1768 | 2026-12-05 | |
-| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | | | | | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
+| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | 2564 | 2001-09-09 | a54cbd7c | 2026-12-05 | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS | | | | | |
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | | | | | |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | ? | PASS | | | | | |
