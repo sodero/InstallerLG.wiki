@@ -127,7 +127,7 @@
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS | |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | PASS | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | |
-| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | ? | |
+| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | |
 | [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | ? | |
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | ? | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | ? | |
