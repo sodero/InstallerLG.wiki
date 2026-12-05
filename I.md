@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | ? | ? | |
+| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | ? | PASS | |
 | [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | ? | ? | |
 | [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | ? | ? | |
 | [IBrowse1.02-1.1-68020](http://aminet.net/comm/www/IBrowse1.02-1.1-68020.lha) | ? | ? | |
