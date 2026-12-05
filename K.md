@@ -25,7 +25,7 @@
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS | |
 | [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | ? | |
 | [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | PASS | |
-| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | ? | |
+| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | PASS | |
 | [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | ? | |
 | [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | ? | |
 | [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | ? | |
