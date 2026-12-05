@@ -88,7 +88,7 @@
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS | 7732 | 2015-03-27 | 881cf374 | 2026-12-05 | |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | 7799 | 1999-04-02 | 1dd5466c | 2026-12-05 | |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | 2019 | 1997-05-16 | 9ce125f8 | 2026-12-05 | |
-| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | | | 2aae2609 | 2026-12-05 | |
+| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | 7926 | 1996-10-10 | 2aae2609 | 2026-12-05 | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | | | a1006ae9 | 2026-12-05 | |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | | | d36a9415 | 2026-12-05 | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | | | 7e4612d9 | 2026-12-05 | |
