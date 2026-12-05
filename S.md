@@ -274,7 +274,7 @@
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS | PASS | 2373 | 2001-12-30 | 6553d3fe | 2026-12-05 | |
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS | 2276 | 1996-09-04 | ba811f97 | 2026-12-05 | |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS | 2130 | 1997-04-27 | a05b8ba0 | 2026-12-05 | |
-| [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS | | | | | |
+| [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS | 2429 | 1994-03-11 | 608c1c00 | 2026-12-05 | |
 | [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS | | | | | |
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | | | | | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? | | | | | |
