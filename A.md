@@ -36,7 +36,7 @@
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS | 8b0f3b93 | 2026-12-05 | |
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | cd994301 | 2026-12-05 | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS | 9be8ee44 | 2026-12-05 | |
-| [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | | | |
+| [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | 962060a4 | 2026-12-05 | |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | | | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS | | | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS | | | |
