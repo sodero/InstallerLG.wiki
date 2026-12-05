@@ -229,7 +229,7 @@
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS | 8927 | 1995-08-15 | 89dadab4 | 2026-12-05 | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS | 8778 | 1995-08-15 | 101d3123 | 2026-12-05 | |
 | [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS | 9692 | 2001-03-10 | b9994733 | 2026-12-05 | |
-| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | PASS | | | d1b90bb9 | 2026-12-05 | |
+| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | PASS | 10000 | 1997-05-26 | d1b90bb9 | 2026-12-05 | |
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | PASS | | | 2a17c46d | 2026-12-05 | |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | PASS | | | cef4a7b9 | 2026-12-05 | |
 | [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | SUCCESS | PASS | | | 9d15c3d2 | 2026-12-05 | |
