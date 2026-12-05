@@ -51,7 +51,7 @@
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | ? | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | |
-| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | ? | |
+| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | PASS | |
 | [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | ? | |
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | ? | |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | ? | |
