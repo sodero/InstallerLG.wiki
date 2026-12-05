@@ -143,7 +143,7 @@
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS | |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | |
-| [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | ? | |
+| [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS | |
 | [translator42](http://aminet.net/util/libs/translator42.lha) | ? | ? | |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | ? | |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | ? | |
