@@ -51,7 +51,7 @@
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS | |
 | [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS | |
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS | PASS | |
-| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | ? | |
+| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | PASS | |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | ? | |
 | [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | ? | |
 | [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | SUCCESS | ? | |
