@@ -19,7 +19,7 @@
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | PASS | 2985 | 2026-11-13 | a2313f62 | 2026-12-05 | |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS | 2168 | 1997-07-21 | 7daa2f35 | 2026-12-05 | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | PASS | 2539 | 2020-03-29 | 1e7a693b | 2026-12-05 | |
-| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | PASS | | | | | |
+| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | PASS | 2123 | 1998-04-03 | 2804bcfc | 2026-12-05 | |
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | PASS | | | | | |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS | | | | | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | | | | | |
