@@ -178,7 +178,7 @@
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | FAIL | Syntax: Install-DFADT line 47: unexpected SYM, expecting ')' at '#datatype'. |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | PASS | |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | PASS | |
-| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | ? | |
+| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | PASS | |
 | [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | |
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | PASS | |
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | |
