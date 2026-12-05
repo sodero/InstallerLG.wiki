@@ -90,7 +90,7 @@
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | FAIL | Syntax: Install-Trashman line 55: unexpected ')'. |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | FAIL | Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | FAIL | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
-| [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | ? | |
+| [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | PASS | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | ? | |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | ? | |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | ? | |
