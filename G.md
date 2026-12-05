@@ -113,7 +113,7 @@
 | [gng](http://aminet.net/comm/www/gng.lha) | ? | PASS | 3034 | 1999-09-18 | 39149696 | 2026-12-05 | |
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | ? | | | | | Embedded (choices) in (prompt). |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | PASS | 2349 | 2002-02-17 | c3412785 | 2026-12-05 | |
-| [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | PASS | | | | | |
+| [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | PASS | 5865 | 2002-09-22 | 6e00d3fe | 2026-12-05 | |
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | PASS | | | | | |
 | [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | PASS | | | | | |
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS | | | | | |
