@@ -80,7 +80,7 @@
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS | |
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | PASS | |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | PASS | |
-| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | ? | |
+| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS | |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | ? | |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS | ? | |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | ? | |
