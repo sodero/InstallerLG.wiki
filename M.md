@@ -328,7 +328,7 @@
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | 2596 | 2006-02-03 | f0e33129 | 2026-12-05 | |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | 2789 | 2006-02-03 | f7fb3d4e | 2026-12-05 | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | PASS | 2987 | 2006-02-03 | f6396a9a | 2026-12-05 | |
-| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | | | | | |
+| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | 2356 | 2005-07-10 | 12237771 | 2026-12-05 | |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | ? | PASS | | | | | |
 | [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | 2934 | 2002-04-14 | fcf518df | 2026-12-05 | |
 | [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | | | | | |
