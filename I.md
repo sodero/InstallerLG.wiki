@@ -35,7 +35,7 @@
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | Syntax: UnInstall-ISEP line 39: unexpected '('. |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | PASS | |
-| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | ? | |
+| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | PASS | |
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS | |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | ? | ? | |
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | ? | |
