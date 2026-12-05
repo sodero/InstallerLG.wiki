@@ -77,7 +77,7 @@
 | [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | PASS | 2640 | 2006-06-12 | 0fec878c | 2026-12-05 | |
 | [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | PASS | 2808 | 2006-03-02 | 5c2ebb0f | 2026-12-05 | |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | PASS | 3076 | 2005-02-20 | 703884f1 | 2026-12-05 | |
-| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | PASS | | | | | |
+| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | PASS | 2150 | 2000-03-02 | b1bd28ff | 2026-12-05 | |
 | [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS | PASS | | | | | |
 | [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | ? | PASS | | | | | |
 | [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | ? | PASS | | | | | |
