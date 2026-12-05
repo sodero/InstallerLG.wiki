@@ -34,7 +34,7 @@
 | [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | FAIL | 2900 | 2007-05-03 | d3bae6e0 | 2026-12-05 | Syntax: Instalador line 621: unexpected SET. |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | 2546 | 2007-04-04 | fff76bd0 | 2026-12-05 | |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | FAIL | 2826 | 2007-02-16 | e8f1f207 | 2026-12-05 | Syntax: Instalador line 527: unexpected SET. |
-| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | | | | | |
+| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | 2412 | 2006-11-12 | de37a4ed | 2026-12-05 | |
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS | | | | | |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS | | | | | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS | | | | | |
