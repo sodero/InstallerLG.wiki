@@ -25,7 +25,7 @@
 | [CFME](http://aminet.net/game/edit/CFME.lha) | ? | PASS | |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | ? | PASS | |
 | [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS | PASS | |
-| [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | ? | ? | |
+| [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | ? | FAIL | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. (+1 more) |
 | [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | ? | ? | |
 | [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | ? | ? | |
 | [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | ? | ? | |
