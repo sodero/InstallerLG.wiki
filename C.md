@@ -155,7 +155,7 @@
 | [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | SUCCESS | PASS | |
 | [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | ? | PASS | |
 | [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | PASS | |
-| [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | ? | |
+| [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | PASS | |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | ? | |
 | [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | PASS | |
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | ? | ? | |
