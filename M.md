@@ -333,7 +333,7 @@
 | [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | |
 | [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | |
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS | |
-| [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | ? | |
+| [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | ? | |
 | [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | ? | |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | ? | |
