@@ -198,7 +198,7 @@
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS | |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS | |
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | PASS | |
-| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | ? | |
+| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS | |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | ? | |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | ? | |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | ? | |
