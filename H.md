@@ -64,7 +64,7 @@
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS | |
-| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | ? | |
+| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS | |
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | ? | |
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | ? | |
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | ? | |
