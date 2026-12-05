@@ -357,7 +357,7 @@
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | ? | |
-| [anes](http://aminet.net/misc/emu/anes.lha) | ? | ? | |
+| [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | ? | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | ? | |
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | ? | |
