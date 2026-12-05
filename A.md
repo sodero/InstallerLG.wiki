@@ -107,7 +107,7 @@
 | [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | PASS | 46779231 | 2026-12-05 | |
 | [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | PASS | 95017c83 | 2026-12-05 | |
 | [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | PASS | b3a9af29 | 2026-12-05 | |
-| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | | | |
+| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | 0536a31b | 2026-12-05 | |
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | | | |
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | | | |
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | PASS | | | |
