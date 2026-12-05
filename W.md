@@ -47,6 +47,7 @@
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | ? | PASS | 2015 | 2001-08-01 | 1de66439 | 2026-12-05 | |
 | [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | ? | FAIL | 2100 | 1998-02-21 | e46f31f7 | 2026-12-05 | Syntax: WhizzHD-Install line 82: unexpected CAT. |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | ? | FAIL | 2082 | 1996-02-04 | c485d6e9 | 2026-12-05 | Syntax: WhizzHD-Install line 184: unexpected CAT. |
+| [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | ? | PASS | 192 | 2026-11-21 | 5ed855f6 | 2026-12-06 | |
 | [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS | PASS | 2474 | 2002-03-03 | eaee6bf3 | 2026-12-05 | |
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS | 2289 | 1997-10-21 | 806ff684 | 2026-12-05 | |
 | [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS | 3879 | 2001-07-22 | e185306f | 2026-12-05 | |
