@@ -66,7 +66,7 @@
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | PASS | |
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS | PASS | |
-| [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | ? | |
+| [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | ? | |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | ? | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | ? | |
