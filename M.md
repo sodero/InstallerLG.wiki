@@ -324,7 +324,7 @@
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | 2290 | 2002-04-23 | c5492bf6 | 2026-12-05 | |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL | 2508 | 1998-09-30 | e43b8d0f | 2026-12-05 | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | | | | | |
-| [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | | | | | |
+| [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | 2237 | 2002-06-16 | d160a416 | 2026-12-05 | |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | | | | | |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | | | | | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | PASS | | | | | |
