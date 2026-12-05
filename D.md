@@ -37,7 +37,7 @@
 | [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | PASS | 2138 | 1997-12-11 | 8afa7030 | 2026-12-05 | |
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | ? | PASS | 4301 | 1997-04-20 | ae1f6a31 | 2026-12-05 | |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | FAIL | 22595 | 2001-07-01 | 4e4ee907 | 2026-12-05 | Syntax: Install line 459: unexpected '(', expecting ')'. |
-| [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | PASS | | | | | |
+| [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | PASS | 2140 | 1995-09-07 | 9bddc2df | 2026-12-05 | |
 | [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS | | | | | |
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | PASS | | | | | |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | PASS | | | | | |
