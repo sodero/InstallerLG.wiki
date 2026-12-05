@@ -82,7 +82,7 @@
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | 2148 | 1994-05-19 | 32a69b9b | 2026-12-05 | |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS | 2632 | 1998-01-09 | 71e68268 | 2026-12-05 | |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | 1892 | 1995-12-21 | 125a3ad5 | 2026-12-05 | |
-| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | | | | | |
+| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | 2615 | 1999-01-23 | 6b4fc747 | 2026-12-05 | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | PASS | | | | | |
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | | | | | |
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | PASS | | | | | |
