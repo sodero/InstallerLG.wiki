@@ -29,7 +29,7 @@
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | PASS | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS | |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | ? | Unterminated (help). |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | FAIL | Unterminated (help). Syntax: Install ViewCSV line 30: unexpected DEFAULT. |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | ? | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | ? | |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | ? | |
