@@ -109,7 +109,7 @@
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | PASS | |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | PASS | |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | ? | |
-| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | ? | |
+| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | ? | |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | ? | |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | ? | |
