@@ -31,7 +31,7 @@
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | FAIL | 2159 | 1999-04-19 | 550f0fcb | 2026-12-05 | Syntax: Update-ETW line 133: unexpected '(', expecting ')'. |
 | [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | FAIL | 2336 | 1995-06-28 | 91ddd2b6 | 2026-12-05 | Syntax: Install-EasyVideo line 206: unexpected HELP. |
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | PASS | 2515 | 2007-09-23 | eae1d500 | 2026-12-05 | |
-| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | FAIL | | | | | Syntax: Instalador line 621: unexpected SET. |
+| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | FAIL | 2900 | 2007-05-03 | d3bae6e0 | 2026-12-05 | Syntax: Instalador line 621: unexpected SET. |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | | | | | |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | FAIL | | | | | Syntax: Instalador line 527: unexpected SET. |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | | | | | |
