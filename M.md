@@ -178,7 +178,7 @@
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | PASS | |
 | [Messie](http://aminet.net/driver/other/Messie.lha) | ? | PASS | |
 | [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | PASS | |
-| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | ? | |
+| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | PASS | |
 | [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | SUCCESS | ? | |
 | [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | ? | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
 | [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | ? | |
