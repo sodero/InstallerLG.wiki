@@ -169,7 +169,7 @@
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | |
-| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | ? | |
+| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | ? | |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | ? | |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | ? | |
