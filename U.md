@@ -19,7 +19,7 @@
 | [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | ? | PASS | 2071 | 2002-04-24 | 3ae0d89e | 2026-12-05 | |
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | ? | PASS | 1982 | 2002-04-24 | c91fa9c2 | 2026-12-05 | |
 | [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | SUCCESS | PASS | 2469 | 2011-10-06 | 7d7658d4 | 2026-12-05 | |
-| [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS | PASS | | | | | |
+| [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS | PASS | 2725 | 2002-03-24 | 06a2b76d | 2026-12-05 | |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS | | | | | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS | | | | | |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | | | | | |
