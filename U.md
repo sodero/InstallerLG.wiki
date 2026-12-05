@@ -40,7 +40,7 @@
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | PASS | |
 | [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS | |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | PASS | |
-| [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | ? | |
+| [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | ? | |
 | [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | ? | |
