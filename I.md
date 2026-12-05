@@ -122,7 +122,7 @@
 | [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS | |
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | ? | |
-| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | ? | |
+| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS | |
 | [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | ? | |
 | [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | ? | ? | |
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | ? | ? | |
