@@ -328,7 +328,7 @@
 | [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | ? | |
+| [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | PASS | |
 | [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | ? | |
 | [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | ? | |
 | [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | ? | |
