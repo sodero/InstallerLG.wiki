@@ -117,7 +117,7 @@
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | |
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS | |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | |
-| [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | ? | |
+| [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS | |
 | [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | |
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS | |
 | [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS | |
