@@ -89,7 +89,7 @@
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS | 2216 | 1997-12-24 | 97470f64 | 2026-12-05 | |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | PASS | 2470 | 1996-06-03 | 4d708b67 | 2026-12-05 | |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS | 2456 | 1995-07-27 | 60fb5d8e | 2026-12-05 | |
-| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | PASS | | | | | |
+| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | PASS | 2173 | 2020-04-12 | 25aae012 | 2026-12-05 | |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | PASS | | | | | |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | PASS | | | | | |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | FAIL | | | | | Syntax: Install_Isis line 126: unexpected PROMPT. |
