@@ -90,7 +90,7 @@
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | |
-| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | ? | |
+| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | ? | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | ? | |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | ? | |
