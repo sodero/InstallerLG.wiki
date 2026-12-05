@@ -335,7 +335,7 @@
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS | |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | PASS | |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | PASS | |
-| [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | ? | |
+| [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | PASS | |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | ? | |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | ? | |
 | [starter](http://aminet.net/util/boot/starter.lha) | ? | ? | |
