@@ -39,7 +39,7 @@
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | 2666 | 1999-11-21 | 887dcd45 | 2026-12-05 | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | FAIL | 2234 | 1996-10-14 | 047b8c83 | 2026-12-05 | Syntax: Install line 891: unexpected DEFAULT. |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | FAIL | 2123 | 1995-05-16 | 26234390 | 2026-12-05 | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
-| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | | | | | |
+| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | 2074 | 1996-06-21 | 9edd5c78 | 2026-12-05 | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | | | | | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | | | | | |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | PASS | | | | | |
