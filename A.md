@@ -178,7 +178,7 @@
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | ? | |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS | |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS | |
-| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | ? | |
+| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | PASS | |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | |
 | [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | ? | |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | ? | |
