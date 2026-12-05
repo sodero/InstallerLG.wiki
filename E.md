@@ -52,7 +52,7 @@
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | FAIL | Syntax: Install line 266: unexpected DEFAULT. |
-| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | ? | Unterminated (choices). |
+| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | FAIL | Unterminated (choices). Syntax: Install line 266: unexpected DEFAULT. |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | ? | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | ? | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | ? | Unterminated (prompt). |
