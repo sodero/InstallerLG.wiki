@@ -88,7 +88,7 @@
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | PASS | |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | PASS | |
 | [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | SUCCESS | PASS | |
-| [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | ? | |
+| [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | PASS | |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | PASS | |
 | [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | ? | |
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | ? | |
