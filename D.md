@@ -7,7 +7,7 @@
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS | |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | PASS | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS | PASS | README isn't shown. Only images are supported by (showmedia) |
-| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | ? | |
+| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS | |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | ? | |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | ? | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | ? | |
