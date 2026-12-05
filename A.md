@@ -174,7 +174,7 @@
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS | 5960 | 1998-03-14 | 89dee61c | 2026-12-05 | |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | FAIL | 3681 | 2007-07-10 | 5503b859 | 2026-12-05 | Syntax: Install line 54: unexpected DEST, expecting ALL. |
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | PASS | 9591 | 2001-01-31 | d843612b | 2026-12-05 | |
-| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | PASS | | | 2e2846ab | 2026-12-05 | |
+| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | PASS | 8733 | 2000-05-29 | 2e2846ab | 2026-12-05 | |
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | ? | | | | | |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS | | | b7e5eaa7 | 2026-12-05 | |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS | | | 348906d8 | 2026-12-05 | |
