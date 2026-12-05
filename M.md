@@ -325,7 +325,7 @@
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | FAIL | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | |
-| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | ? | |
+| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | ? | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | ? | |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | ? | |
