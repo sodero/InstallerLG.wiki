@@ -30,7 +30,7 @@
 | [WarpSCUMM_0_2_0](http://aminet.net/game/role/WarpSCUMM_0_2_0.lha) | ? | PASS | 2627 | 2008-11-25 | edb0d1f6 | 2026-12-05 | |
 | [WarpSDL_0_4usr](http://aminet.net/util/libs/WarpSDL_0_4usr.lha) | ? | PASS | 3062 | 2008-11-25 | 54162b48 | 2026-12-05 | |
 | [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | SUCCESS | PASS | 6120 | 2022-10-31 | a1728893 | 2026-12-05 | |
-| [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | ? | PASS | | | | | |
+| [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | ? | PASS | 7275 | 1999-05-25 | 09f3e624 | 2026-12-05 | |
 | [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | ? | PASS | | | | | |
 | [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | PASS | | | | | |
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | ? | PASS | | | | | |
