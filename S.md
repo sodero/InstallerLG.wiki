@@ -300,7 +300,7 @@
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS | 1755 | 1995-06-20 | 6c99e149 | 2026-12-05 | |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | PASS | 1959 | 1996-10-15 | c03820ec | 2026-12-05 | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS | | | | | |
-| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | PASS | | | | | |
+| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | PASS | 3457 | 2013-01-04 | 0e27c45f | 2026-12-05 | |
 | [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS | | | | | |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS | | | | | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | PASS | | | | | |
