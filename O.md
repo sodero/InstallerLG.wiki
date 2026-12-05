@@ -14,7 +14,7 @@
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | ? | FAIL | 2107 | 1996-11-13 | 4e2aff77 | 2026-12-05 | Syntax: Install-OnGo line 259: unexpected SYM, expecting ')' at 'SCREENKEY3'. |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | FAIL | 1983 | 1994-03-03 | 47305411 | 2026-12-05 | Syntax: OneFont.install line 48: unexpected PROMPT. |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | 1988 | 2002-05-09 | 0d75a9e7 | 2026-12-05 | |
-| [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | | | | | |
+| [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | 2288 | 2006-01-01 | c3abb809 | 2026-12-05 | |
 | [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | PASS | 2335 | 2000-03-24 | 741a8950 | 2026-12-05 | |
 | [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | PASS | | | | | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | PASS | | | | | |
