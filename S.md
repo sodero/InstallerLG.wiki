@@ -254,7 +254,7 @@
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS | |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | |
-| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | ? | |
+| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | ? | |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | ? | |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | ? | |
