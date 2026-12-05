@@ -97,7 +97,7 @@
 | [Executive](http://aminet.net/util/misc/Executive.lha) | ? | ? | |
 | [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | ? | PASS | |
 | [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | ? | ? | |
-| [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | ? | |
+| [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | PASS | |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | ? | ? | |
 | [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | ? | |
 | [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | ? | |
