@@ -58,7 +58,7 @@
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS | 2592 | 2010-11-22 | 54326c43 | 2026-12-05 | |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | 2432 | 2021-02-04 | 15d0637e | 2026-12-05 | |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | 2040 | 1997-02-12 | 611f5841 | 2026-12-05 | |
-| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | | | | | |
+| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | 2277 | 1994-10-17 | 02ed2b6f | 2026-12-05 | |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | | | | | |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | | | | | |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS | | | | | |
