@@ -187,7 +187,7 @@
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | PASS | |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | PASS | |
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | PASS | |
-| [play16start](http://aminet.net/mus/play/play16start.lha) | ? | ? | |
+| [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS | |
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | ? | |
 | [playpac](http://aminet.net/game/misc/playpac.lha) | ? | ? | |
 | [plone](http://aminet.net/mus/play/plone.lha) | ? | ? | |
