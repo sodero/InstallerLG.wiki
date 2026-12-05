@@ -86,7 +86,7 @@
 | [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | |
 | [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | PASS | |
 | [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | |
-| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | ? | |
+| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | |
 | [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | ? | |
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | ? | |
