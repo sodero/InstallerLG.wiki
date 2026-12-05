@@ -36,7 +36,7 @@
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS | PASS | 1842 | 1995-10-24 | 09e47b75 | 2026-12-05 | |
 | [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS | PASS | 2477 | 1997-09-17 | 36f66a6c | 2026-12-05 | |
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | PASS | 2375 | 1998-02-21 | 1736c377 | 2026-12-05 | |
-| [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | FAIL | | | | | Syntax: Install_SPLib line 16: unexpected SET. |
+| [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | FAIL | 2409 | 1997-08-16 | f5d2b17b | 2026-12-05 | Syntax: Install_SPLib line 16: unexpected SET. |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS | | | | | |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | | | | | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | | | | | |
