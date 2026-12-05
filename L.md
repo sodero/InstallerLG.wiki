@@ -55,7 +55,7 @@
 | [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS | 2454 | 1998-12-19 | 5c5f68c6 | 2026-12-05 | |
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | PASS | 2341 | 2016-08-18 | e6804d74 | 2026-12-05 | |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | FAIL | 2070 | 1996-06-06 | ba9e3b0c | 2026-12-05 | Syntax: install line 348: unexpected NOREQ. |
-| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | | | | | |
+| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | 1906 | 2000-06-21 | 3815c8e5 | 2026-12-05 | |
 | [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS | | | | | |
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | | | | | |
 | [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | | | | | |
