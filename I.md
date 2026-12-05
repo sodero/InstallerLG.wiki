@@ -77,7 +77,7 @@
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | 3226 | 1996-12-07 | 97cf7ddb | 2026-12-05 | |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS | 2563 | 1997-10-05 | 1382b823 | 2026-12-05 | |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | 2422 | 2019-02-13 | 5c9ddd91 | 2026-12-05 | |
-| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | PASS | | | af3d42cf | 2026-12-05 | |
+| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | PASS | 4162 | 2018-11-16 | af3d42cf | 2026-12-05 | |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | | | | | |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | | | | | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | PASS | | | | | |
