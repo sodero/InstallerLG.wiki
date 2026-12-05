@@ -74,7 +74,7 @@
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | ? | |
 | [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS | |
-| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | ? | |
+| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | PASS | |
 | [backclock](http://aminet.net/util/time/backclock.lha) | ? | ? | |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | ? | |
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | ? | |
