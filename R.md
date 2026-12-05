@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | :------ |
 | [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | |
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | |
-| [RCON](http://aminet.net/util/shell/RCON.lha) | ? | ? | |
+| [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | ? | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | ? | Uncommented naked 'else'. |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | ? | |
