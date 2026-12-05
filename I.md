@@ -68,7 +68,7 @@
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | PASS | 2193 | 1996-01-16 | 8761eeff | 2026-12-05 | |
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | PASS | 2323 | 2020-04-12 | ec8140fb | 2026-12-05 | |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS | 6507 | 1996-03-09 | 31481070 | 2026-12-05 | |
-| [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS | | | | | |
+| [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS | 2100 | 1997-02-23 | 4d31004c | 2026-12-05 | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | | | | | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | FAIL | | | | | Syntax: Install line 241: unexpected CHOICES. |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | FAIL | | | | | Syntax: InstallOpus line 1443: unexpected '(', expecting ')'. |
