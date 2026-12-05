@@ -10,7 +10,7 @@
 | [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS | |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | PASS | |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS | |
-| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | ? | |
+| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS | |
 | [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | ? | |
 | [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | ? | |
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | ? | ? | |
