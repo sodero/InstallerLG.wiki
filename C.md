@@ -86,7 +86,7 @@
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS | 2315 | 1994-07-10 | 2b14e154 | 2026-12-05 | |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS | 2652 | 1995-03-29 | 36fb8db7 | 2026-12-05 | |
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | 1962 | 2001-06-01 | 6cbe9e11 | 2026-12-05 | |
-| [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | | | | | |
+| [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | 1990 | 1998-03-14 | 09c5979d | 2026-12-05 | |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS | 2515 | 1998-10-22 | 86d6ab45 | 2026-12-05 | |
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | FAIL | 2155 | 2000-12-06 | 3340c1c0 | 2026-12-05 | Syntax: Instaluj Colonization PL line 173: unexpected HELP. |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | | | | | |
