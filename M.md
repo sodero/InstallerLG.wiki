@@ -166,7 +166,7 @@
 | [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | |
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | |
-| [Medication](http://aminet.net/driver/other/Medication.lha) | ? | ? | |
+| [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | ? | |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | ? | |
