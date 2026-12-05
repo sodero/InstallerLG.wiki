@@ -26,7 +26,7 @@
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | PASS | 1933 | 1995-06-05 | fc4246a9 | 2026-12-05 | |
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | PASS | 1901 | 1995-06-07 | 581272bf | 2026-12-05 | |
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | PASS | 2242 | 1998-08-05 | f6db7c04 | 2026-12-05 | |
-| [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | PASS | | | | | |
+| [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | PASS | 1916 | 1994-01-10 | 76b56693 | 2026-12-05 | |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | PASS | 2069 | 1997-04-02 | b8369ebd | 2026-12-05 | |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | PASS | | | | | |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | PASS | | | | | |
