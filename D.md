@@ -51,7 +51,7 @@
 | [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | PASS | 2031 | 1997-10-20 | 741a4031 | 2026-12-05 | |
 | [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | ? | FAIL | 2241 | 1997-11-15 | 2193b7b3 | 2026-12-05 | Syntax: Opus_Patch562-565 line 115: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | ? | FAIL | 2604 | 2008-05-23 | 659ab357 | 2026-12-05 | Syntax: Opus_Patch565-566 line 124: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
-| [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | ? | FAIL | | | | | Syntax: Opus_Patch56x-562 line 157: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
+| [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | ? | FAIL | 2439 | 1997-10-20 | 269412ae | 2026-12-05 | Syntax: Opus_Patch56x-562 line 157: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | ? | FAIL | | | | | Syntax: Opus_Patch580-581 line 102: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | FAIL | | | | | Syntax: Opus_Patch581-582 line 106: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | PASS | | | | | |
