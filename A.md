@@ -303,7 +303,7 @@
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS | 10644 | 1994-12-10 | 152e807c | 2026-12-05 | |
 | [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | | | | | |
 | [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | 8832 | 1995-11-08 | 3a772cd5 | 2026-12-05 | |
-| [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | | | 856d77b0 | 2026-12-05 | |
+| [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | 9375 | 1998-01-26 | 856d77b0 | 2026-12-05 | |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | | | 7438cf2d | 2026-12-05 | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | | | c2e3ec79 | 2026-12-05 | |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | | | f7048fb7 | 2026-12-05 | |
