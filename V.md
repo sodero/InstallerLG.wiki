@@ -10,7 +10,7 @@
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | FAIL | 3903 | 1996-07-26 | 09b7e06b | 2026-12-05 | Syntax: Install line 517: unexpected HELP. |
 | [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS | PASS | 2642 | 1994-12-16 | 030a7b8f | 2026-12-05 | |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | PASS | 2034 | 1995-11-03 | 27aa60c8 | 2026-12-05 | |
-| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS | | | | | |
+| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS | 2504 | 1997-11-10 | 3158d0a8 | 2026-12-05 | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | PASS | | | | | |
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS | | | | | |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | FAIL | | | | | Syntax: install-script line 98: unexpected '(', expecting ')'. |
