@@ -203,7 +203,7 @@
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | PASS | |
 | [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | PASS | |
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | |
-| [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | ? | |
+| [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | PASS | |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | |
 | [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | ? | |
 | [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | ? | ? | |
