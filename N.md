@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | PASS | 2123 | 1997-11-24 | d513ba17 | 2026-12-05 | |
-| [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | PASS | | | | | |
+| [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | PASS | 6244 | 1996-09-04 | 0aaf9556 | 2026-12-05 | |
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | PASS | | | | | |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | FAIL | | | | | Syntax: Install line 223: unexpected TACKON. |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | PASS | | | | | |
