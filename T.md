@@ -26,7 +26,7 @@
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | PASS | |
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | PASS | |
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | PASS | |
-| [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | ? | |
+| [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | PASS | |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | ? | |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | ? | |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | ? | |
