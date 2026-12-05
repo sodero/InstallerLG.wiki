@@ -14,7 +14,7 @@
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | PASS | |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | ? | PASS | |
 | [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | SUCCESS | PASS | |
-| [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | ? | ? | |
+| [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | ? | PASS | |
 | [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | ? | ? | |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | ? | |
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | ? | |
