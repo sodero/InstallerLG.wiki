@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | SUCCESS | PASS | | | | | |
+| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | SUCCESS | PASS | 4313 | 1999-02-04 | 8aded607 | 2026-12-05 | |
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | ? | PASS | | | | | |
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | ? | PASS | | | | | |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | | | | | |
