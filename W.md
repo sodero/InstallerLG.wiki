@@ -70,7 +70,7 @@
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | 2003 | 1995-02-23 | 49b9461d | 2026-12-05 | |
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS | 2525 | 2007-11-03 | 944f3d4b | 2026-12-05 | |
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | PASS | 1758 | 1998-05-06 | 06e6edae | 2026-12-05 | |
-| [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS | | | | | |
+| [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS | 2478 | 1998-09-24 | 72c38172 | 2026-12-05 | |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | PASS | | | | | |
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS | | | | | |
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS | | | | | |
