@@ -240,7 +240,7 @@
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | PASS | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | ? | |
-| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | ? | |
+| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | PASS | |
 | [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | ? | ? | |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | ? | ? | |
 | [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | ? | |
