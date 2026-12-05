@@ -109,7 +109,7 @@
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | PASS | |
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | SUCCESS | ? | Fixed failure (getversion). |
-| [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | ? | |
+| [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS | |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | ? | Binary garbage in script. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | ? | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | ? | |
