@@ -154,7 +154,7 @@
 | [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | ? | PASS | |
 | [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | PASS | |
 | [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | FAIL | Syntax: Installation line 18: unexpected '(', expecting ')'. |
-| [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | ? | |
+| [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | FAIL | Syntax: Installation line 19: unexpected '(', expecting ')'. |
 | [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | FAILURE | FAIL | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
 | [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS | PASS | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | ? | |
