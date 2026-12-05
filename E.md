@@ -100,7 +100,7 @@
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | PASS | |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | ? | PASS | |
 | [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | PASS | |
-| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | ? | |
+| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | PASS | |
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | PASS | |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | ? | |
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | ? | |
