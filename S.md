@@ -186,7 +186,7 @@
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | PASS | 2074 | 1997-01-06 | e5123def | 2026-12-05 | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS | PASS | 2514 | 2000-02-03 | 23d05184 | 2026-12-05 | |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | PASS | 2729 | 1998-09-06 | 94c5891d | 2026-12-05 | |
-| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | | | | | |
+| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | 1902 | 1998-04-29 | 1d7f6ce9 | 2026-12-05 | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS | | | | | |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | | | | | |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS | | | | | |
