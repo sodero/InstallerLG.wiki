@@ -24,5 +24,5 @@
 | [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | ? | PASS | |
 | [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | ? | FAIL | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
 | [jst](http://aminet.net/game/patch/jst.lha) | ? | PASS | |
-| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | ? | ? | |
+| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | ? | FAIL | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
 | [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | ? | ? | |
