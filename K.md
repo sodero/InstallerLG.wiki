@@ -8,7 +8,7 @@
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | |
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | |
-| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | ? | |
+| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | ? | |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | ? | |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | ? | |
