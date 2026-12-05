@@ -182,7 +182,7 @@
 | [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | SUCCESS | PASS | |
 | [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | PASS | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
 | [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | PASS | |
-| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | ? | ? | |
+| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | ? | PASS | |
 | [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | ? | ? | |
 | [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | ? | ? | |
 | [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | ? | ? | |
