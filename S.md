@@ -264,7 +264,7 @@
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS | PASS | 2625 | 2005-12-14 | 6099443f | 2026-12-05 | |
 | [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | PASS | 3887 | 1998-02-14 | 34f06df2 | 2026-12-05 | |
 | [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS | PASS | 2530 | 1996-10-29 | ff9f39e1 | 2026-12-05 | |
-| [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | PASS | | | | | |
+| [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | PASS | 2286 | 1996-10-05 | a42e551f | 2026-12-05 | |
 | [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | PASS | | | | | |
 | [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | PASS | | | | | |
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | PASS | | | | | |
