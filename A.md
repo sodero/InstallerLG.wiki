@@ -290,7 +290,7 @@
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | 11387 | 1995-05-02 | b04d2137 | 2026-12-05 | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | 12796 | 1999-08-23 | 096d39ea | 2026-12-05 | |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | 15191 | 1997-01-06 | d8152ef5 | 2026-12-05 | |
-| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS | | | 666ea730 | 2026-12-05 | |
+| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS | 11168 | 1996-08-17 | 666ea730 | 2026-12-05 | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | | | 5ffab025 | 2026-12-05 | |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | | | 5109d7fb | 2026-12-05 | |
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS | | | 50cab284 | 2026-12-05 | |
