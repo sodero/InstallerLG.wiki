@@ -102,7 +102,7 @@
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | PASS | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | PASS | |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | ? | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. |
-| [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | ? | |
+| [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | PASS | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | ? | |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | ? | |
 | [glUAE](http://aminet.net/misc/emu/glUAE.lha) | SUCCESS | ? | |
