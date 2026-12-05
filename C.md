@@ -62,7 +62,7 @@
 | [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | PASS | |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | PASS | |
-| [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | ? | |
+| [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS | |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | ? | |
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | ? | |
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | ? | |
