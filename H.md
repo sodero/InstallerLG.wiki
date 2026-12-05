@@ -96,7 +96,7 @@
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS | |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | ? | |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | ? | |
-| [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | ? | |
+| [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | |
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | ? | |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | ? | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | ? | |
