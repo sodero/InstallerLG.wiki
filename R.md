@@ -68,7 +68,7 @@
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | |
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | FAILURE | FAIL | (default) in (choices). Syntax: Install line 116: unexpected DEFAULT. |
-| [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | ? | |
+| [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | FAIL | Syntax: Install-Script line 235: unexpected SET. |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | ? | |
 | [r](http://aminet.net/util/cli/r.lha) | SUCCESS | ? | |
 | [ra](http://aminet.net/util/libs/ra.lha) | ? | ? | |
