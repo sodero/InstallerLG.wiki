@@ -205,7 +205,7 @@
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS | |
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | PASS | |
-| [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | ? | |
+| [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | PASS | |
 | [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? | |
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | ? | |
 | [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? | |
