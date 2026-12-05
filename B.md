@@ -56,7 +56,7 @@
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | PASS | |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | |
-| [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | ? | |
+| [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | PASS | |
 | [BootController](http://aminet.net/util/boot/BootController.lha) | ? | PASS | |
 | [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | ? | |
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | ? | |
