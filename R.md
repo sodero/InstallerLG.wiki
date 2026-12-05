@@ -105,7 +105,7 @@
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS | |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | ? | |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS | |
-| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | ? | |
+| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | ? | |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | ? | |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | ? | |
