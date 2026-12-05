@@ -71,7 +71,7 @@
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | ? | PASS | |
 | [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS | |
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS | |
-| [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | ? | |
+| [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | PASS | |
 | [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | |
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | ? | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | ? | |
