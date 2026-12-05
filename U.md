@@ -27,7 +27,7 @@
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | PASS | |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | PASS | |
-| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS | ? | |
+| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS | PASS | |
 | [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | ? | |
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | ? | |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | ? | |
