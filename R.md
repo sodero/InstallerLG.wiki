@@ -33,7 +33,7 @@
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS | |
-| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | ? | |
+| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | |
 | [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | ? | |
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | ? | |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | ? | |
