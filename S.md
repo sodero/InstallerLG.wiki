@@ -271,7 +271,7 @@
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | PASS | 4515 | 2008-07-13 | 5a3cc695 | 2026-12-05 | |
 | [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS | 3890 | 1996-11-15 | a7abdb0c | 2026-12-05 | |
 | [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS | PASS | 2406 | 2001-03-13 | 637479a1 | 2026-12-05 | |
-| [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS | PASS | | | | | |
+| [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS | PASS | 2373 | 2001-12-30 | 6553d3fe | 2026-12-05 | |
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS | | | | | |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS | | | | | |
 | [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS | | | | | |
