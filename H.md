@@ -21,7 +21,7 @@
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS | 1833 | 1997-08-09 | 9c00de58 | 2026-12-05 | |
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS | 2357 | 2001-03-13 | f3d85d60 | 2026-12-05 | |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | PASS | | | | | |
-| [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS | | | | | |
+| [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS | 2679 | 2016-05-02 | 88abda9d | 2026-12-05 | |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | PASS | | | | | |
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | PASS | | | | | |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS | PASS | | | | | |
