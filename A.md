@@ -110,7 +110,7 @@
 | [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | 2507 | 1996-11-24 | 0536a31b | 2026-12-05 | |
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | | | | | |
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | 3225 | 2010-06-02 | a964b078 | 2026-12-05 | |
-| [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | PASS | | | 4820d8de | 2026-12-05 | |
+| [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | PASS | 4511 | 2014-03-13 | 4820d8de | 2026-12-05 | |
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS | 2618 | 1999-08-28 | dc4980af | 2026-12-05 | |
 | [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS | | | 10d6cc2f | 2026-12-05 | |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | PASS | | | ce0050a5 | 2026-12-05 | |
