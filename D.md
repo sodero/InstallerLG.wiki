@@ -63,7 +63,7 @@
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | PASS | |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | |
 | [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | PASS | |
-| [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | ? | |
+| [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | PASS | |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | ? | |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | ? | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | ? | |
