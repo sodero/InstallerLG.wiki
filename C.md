@@ -201,7 +201,7 @@
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | PASS | |
-| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | ? | |
+| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | PASS | |
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | ? | |
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | ? | |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | |
