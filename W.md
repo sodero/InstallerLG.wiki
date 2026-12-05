@@ -83,7 +83,7 @@
 | [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | 11140 | 2019-03-04 | ce4ddd04 | 2026-12-05 | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | 6421 | 2022-07-14 | 56e554d0 | 2026-12-05 | |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | FAIL | 2169 | 1997-05-03 | 47bf93ae | 2026-12-05 | Syntax: Install line 163: unexpected NOREQ. |
-| [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS | | | | | |
+| [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS | 2466 | 1998-02-05 | 0e700a5b | 2026-12-05 | |
 | [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | ? | | | | | |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | PASS | | | | | |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS | | | | | |
