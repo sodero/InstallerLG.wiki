@@ -148,7 +148,7 @@
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | PASS | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS | |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | |
-| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | FAILURE | ? | Reserved keyword (reboot) as variable name. |
+| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | FAILURE | FAIL | Reserved keyword (reboot) as variable name. Syntax: Install_CV64-3D line 952: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | FAIL | Syntax: cgxv3_install line 602: unexpected PROMPT. |
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | SUCCESS | PASS | |
 | [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | ? | FAIL | Syntax: CGXV4_G-Rex_Update line 214: unexpected PROMPT. |
