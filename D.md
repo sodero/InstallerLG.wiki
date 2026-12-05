@@ -148,7 +148,7 @@
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | ? | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | |
-| [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | ? | |
+| [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS | |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | ? | |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | ? | |
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | ? | |
