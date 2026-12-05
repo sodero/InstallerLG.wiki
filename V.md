@@ -4,7 +4,7 @@
 | [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS | 2514 | 2001-03-13 | 70f71814 | 2026-12-05 | |
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS | 1772 | 1998-04-03 | 6b424b74 | 2026-12-05 | |
 | [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | FAIL | 2972 | 1997-07-01 | a6f56c74 | 2026-12-05 | Syntax: VirtualFloppy_V1.4/Deutsch/Install line 123: unexpected '(', expecting ')'. (+1 more) |
-| [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | PASS | | | | | |
+| [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | PASS | 2007 | 1997-05-21 | 8380a1be | 2026-12-05 | |
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS | PASS | | | | | |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | PASS | | | | | |
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | FAIL | | | | | Syntax: Install line 517: unexpected HELP. |
