@@ -69,7 +69,7 @@
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | PASS | |
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | |
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS | |
-| [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | ? | |
+| [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | PASS | |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | ? | |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | ? | |
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | ? | |
