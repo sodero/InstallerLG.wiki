@@ -51,7 +51,7 @@
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | PASS | |
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | PASS | |
-| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | ? | |
+| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | ? | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | ? | |
