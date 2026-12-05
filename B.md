@@ -86,7 +86,7 @@
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? | ab0dac6d | 2026-12-05 | |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | PASS | 579b2c30 | 2026-12-05 | |
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS | 881cf374 | 2026-12-05 | |
-| [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | | | |
+| [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | 1dd5466c | 2026-12-05 | |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | | | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | | | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | | | |
