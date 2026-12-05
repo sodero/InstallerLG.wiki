@@ -111,7 +111,7 @@
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | FAIL | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | |
-| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | ? | |
+| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | ? | |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | ? | |
