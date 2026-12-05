@@ -82,7 +82,7 @@
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | |
 | [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | ? | |
-| [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | ? | |
+| [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | FAIL | Syntax: Install line 163: unexpected NOREQ. |
 | [whool](http://aminet.net/game/shoot/whool.lha) | ? | ? | |
 | [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | ? | |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | ? | |
