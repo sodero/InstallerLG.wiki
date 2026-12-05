@@ -167,7 +167,7 @@
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | |
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | |
-| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | ? | |
+| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | ? | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | ? | |
