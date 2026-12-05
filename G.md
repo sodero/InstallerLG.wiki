@@ -126,6 +126,6 @@
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS | 2129 | 1994-07-14 | 3eb7d59d | 2026-12-05 | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | 2667 | 1997-10-07 | 01b80dcb | 2026-12-05 | |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | PASS | 2067 | 1997-10-07 | 428c25af | 2026-12-05 | |
-| [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS | | | | | |
+| [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS | 2456 | 1997-10-07 | 8d609482 | 2026-12-05 | |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | PASS | | | | | |
 | [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | ? | ? | | | | | |
