@@ -3,7 +3,7 @@
 | [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | PASS | |
 | [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | ? | PASS | |
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | PASS | |
-| [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | ? | |
+| [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | PASS | |
 | [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | ? | ? | |
 | [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | ? | ? | |
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | ? | ? | |
