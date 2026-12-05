@@ -100,7 +100,7 @@
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | PASS | |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | ? | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | PASS | |
-| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | ? | Sound isn't supported. |
+| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | PASS | Sound isn't supported. |
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | ? | |
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | ? | |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | ? | |
