@@ -309,7 +309,7 @@
 | [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | PASS | |
 | [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | PASS | |
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | |
-| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | ? | |
+| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | ? | |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | ? | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | ? | |
