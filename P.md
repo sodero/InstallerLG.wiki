@@ -79,7 +79,7 @@
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | FAIL | Syntax: PictureDT-V43/Install line 202: unexpected DEST, expecting ALL. |
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | PASS | |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | PASS | |
-| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | ? | |
+| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | |
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | ? | |
