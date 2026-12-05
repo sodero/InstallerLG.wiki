@@ -71,7 +71,7 @@
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | FAIL | Syntax: Install line 241: unexpected CHOICES. |
-| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | ? | |
+| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | FAIL | Syntax: InstallOpus line 1443: unexpected '(', expecting ')'. |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | ? | |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | ? | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | |
