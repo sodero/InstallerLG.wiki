@@ -38,7 +38,7 @@
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | FAIL | Syntax: Instalacja line 98: unexpected CHOICES. |
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS | |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | PASS | |
-| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | ? | |
+| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | PASS | |
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | ? | |
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | ? | |
 | [Login](http://aminet.net/comm/irc/Login.lha) | ? | ? | |
