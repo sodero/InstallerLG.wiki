@@ -128,7 +128,7 @@
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | PASS | f6cc3ab0 | 2026-12-05 | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | 0cce19ac | 2026-12-05 | |
 | [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | 76464464 | 2026-12-05 | |
-| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | | | |
+| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | fd7d90b6 | 2026-12-05 | |
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | PASS | | | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS | | | |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | PASS | | | |
