@@ -45,7 +45,7 @@
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | PASS | 8995 | 2017-04-02 | 9ec537c1 | 2026-12-05 | |
 | [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | PASS | 8593 | 2018-02-20 | a1028634 | 2026-12-05 | |
 | [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS | PASS | 7831 | 2026-05-25 | d98d023c | 2026-12-05 | |
-| [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | PASS | | | | | |
+| [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | PASS | 8468 | 2026-05-25 | 851116bc | 2026-12-05 | |
 | [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | PASS | | | | | |
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | ? | | | | | |
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | PASS | | | | | |
