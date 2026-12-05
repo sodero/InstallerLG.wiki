@@ -20,7 +20,7 @@
 | [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS | PASS | 2425 | 1997-10-13 | 1a3248fd | 2026-12-05 | |
 | [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | PASS | 2161 | 2000-01-12 | 20019623 | 2026-12-05 | |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | PASS | 2315 | 2000-03-27 | 08d6763a | 2026-12-05 | |
-| [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | ? | FAIL | | | | | Syntax: VersCheckInstallScript line 36: unexpected '(', expecting SYM or ')'. |
+| [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | ? | FAIL | 2242 | 1999-12-16 | 5b2f2816 | 2026-12-05 | Syntax: VersCheckInstallScript line 36: unexpected '(', expecting SYM or ')'. |
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | PASS | | | | | |
 | [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | SUCCESS | PASS | | | | | |
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS | PASS | | | | | |
