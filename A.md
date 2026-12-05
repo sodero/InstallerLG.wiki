@@ -110,6 +110,7 @@
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | ? | PASS | 785 | 2026-08-31 | 89f1b67b | 2026-12-06 | |
 | [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | ? | PASS | 1441 | 2026-12-04 | 88d169db | 2026-12-06 | |
 | [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | ? | PASS | 1472 | 2026-11-27 | af4ecfe6 | 2026-12-06 | |
+| [AmiNetXDuo-1.0.0-beta8](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-beta8.lha) | ? | PASS | 876 | 2026-10-09 | 85376754 | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | ? | PASS | 322 | 2026-09-07 | b0c5c190 | 2026-12-06 | |
