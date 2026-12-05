@@ -93,7 +93,7 @@
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | PASS | |
-| [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | ? | |
+| [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | PASS | |
 | [Executive](http://aminet.net/util/misc/Executive.lha) | ? | ? | |
 | [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | ? | ? | |
 | [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | ? | ? | |
