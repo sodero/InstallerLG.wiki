@@ -237,7 +237,7 @@
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | | | | | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | 2832 | 2003-01-01 | 017707db | 2026-12-05 | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | 4976 | 2021-10-27 | d83c9cf8 | 2026-12-05 | |
-| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | | | | | |
+| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | 2052 | 1997-10-14 | ac30f6b7 | 2026-12-05 | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | PASS | | | | | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | ? | | | | | |
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | PASS | | | | | |
