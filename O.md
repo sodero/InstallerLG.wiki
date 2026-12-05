@@ -9,7 +9,7 @@
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | |
-| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | ? | |
+| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | ? | |
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | ? | |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | ? | |
