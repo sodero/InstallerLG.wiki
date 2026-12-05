@@ -50,7 +50,7 @@
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | PASS | 2234 | 2003-02-07 | 1dc44c02 | 2026-12-05 | |
 | [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | PASS | 2273 | 2003-02-07 | 4681b4b4 | 2026-12-05 | |
 | [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | PASS | | | | | |
-| [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS | | | | | |
+| [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS | 2299 | 2003-02-07 | ae755f1a | 2026-12-05 | |
 | [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS | 2250 | 2003-02-07 | 3c76df6a | 2026-12-05 | |
 | [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | PASS | | | | | |
 | [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | PASS | | | | | |
