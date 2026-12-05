@@ -76,7 +76,7 @@
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS | |
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS | |
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS | |
-| [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | ? | |
+| [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS | |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | ? | ? | |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | ? | |
