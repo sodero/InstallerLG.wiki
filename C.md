@@ -125,7 +125,7 @@
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | FAIL | Syntax: Install Cut'n'Paste line 284: unexpected QUIET. |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS | |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | PASS | |
-| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | ? | |
+| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | ? | |
 | [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS | PASS | |
 | [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | PASS | |
