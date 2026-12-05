@@ -18,7 +18,7 @@
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS | |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | FAIL | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | |
-| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | ? | |
+| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS | |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS | |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | ? | |
