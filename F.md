@@ -81,7 +81,7 @@
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS | 2650 | 1998-11-17 | 28c9e2ef | 2026-12-05 | |
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | ? | PASS | 2583 | 1998-11-17 | 0f99a374 | 2026-12-05 | |
 | [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS | 2707 | 1998-12-13 | 590872ec | 2026-12-05 | |
-| [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | ? | PASS | | | | | |
+| [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | ? | PASS | 2006 | 1995-08-28 | 117c1d11 | 2026-12-05 | |
 | [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | ? | PASS | | | | | |
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | ? | PASS | | | | | |
 | [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | ? | PASS | | | | | |
