@@ -67,7 +67,7 @@
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | PASS | |
 | [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | PASS | |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | PASS | |
-| [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | ? | |
+| [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | PASS | |
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | ? | |
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | ? | |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | FAILURE | ? | Garbage in (dest). |
