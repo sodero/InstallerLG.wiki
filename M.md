@@ -210,7 +210,7 @@
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | PASS | 8332 | 2001-01-16 | f36c7af9 | 2026-12-05 | |
 | [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS | 2248 | 1994-07-28 | fad8370b | 2026-12-05 | |
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | PASS | 2129 | 1997-08-24 | fff3fafd | 2026-12-05 | |
-| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS | | | | | |
+| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS | 2245 | 1997-08-22 | eb523972 | 2026-12-05 | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | PASS | | | | | |
 | [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | PASS | | | | | |
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | PASS | | | | | |
