@@ -96,7 +96,7 @@
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | PASS | |
 | [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | PASS | |
-| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | ? | |
+| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS | |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | ? | |
 | Deluxe Music 2 | SUCCESS | ? | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | ? | |
