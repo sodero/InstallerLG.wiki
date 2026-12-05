@@ -190,7 +190,7 @@
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | PASS | |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | SUCCESS | PASS | |
-| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | ? | |
+| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS | |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | ? | |
 | [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | ? | |
