@@ -184,7 +184,7 @@
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS | |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | ? | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS | |
-| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | ? | |
+| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | ? | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | ? | |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | ? | |
