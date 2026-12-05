@@ -280,7 +280,7 @@
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS | |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS | |
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | ? | |
-| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | ? | |
+| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS | |
 | [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | PASS | |
 | [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | ? | |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | |
