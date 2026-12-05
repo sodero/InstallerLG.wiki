@@ -174,7 +174,7 @@
 | [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | ? | PASS | |
 | [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | ? | PASS | |
 | [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | ? | PASS | |
-| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | ? | ? | |
+| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | ? | PASS | |
 | [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | ? | ? | |
 | [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | ? | ? | |
 | [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | ? | ? | |
