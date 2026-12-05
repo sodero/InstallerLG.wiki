@@ -113,7 +113,7 @@
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | 9733 | 1996-10-29 | fd6171df | 2026-12-05 | |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | | | | | |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | PASS | | | | | |
-| [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | | | | | |
+| [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | 7333 | 1994-08-22 | 09b8b00a | 2026-12-05 | |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | | | | | |
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS | | | | | |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | | | | | |
