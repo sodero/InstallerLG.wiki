@@ -206,7 +206,7 @@
 | [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | PASS | 6443 | 1994-12-09 | a492d5cc | 2026-12-05 | |
 | [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | PASS | 9892 | 2004-04-18 | 427cd0b7 | 2026-12-05 | |
 | [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | PASS | 2502 | 2020-04-19 | af0112ea | 2026-12-05 | |
-| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | FAIL | | | 77d5e937 | 2026-12-05 | Syntax: install-smail line 73: unexpected DEFAULT. |
+| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | FAIL | 7868 | 1997-05-06 | 77d5e937 | 2026-12-05 | Syntax: install-smail line 73: unexpected DEFAULT. |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS | 10959 | 1997-09-28 | cb9f6b5a | 2026-12-05 | |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | PASS | | | 89669644 | 2026-12-05 | |
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | PASS | | | 6bde904c | 2026-12-05 | |
