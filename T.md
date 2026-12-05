@@ -84,7 +84,7 @@
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | PASS | 1835 | 1999-10-15 | 8010a794 | 2026-12-05 | |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | PASS | 2303 | 2020-03-13 | bd23064a | 2026-12-05 | |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | PASS | 1861 | 1994-09-25 | ee708050 | 2026-12-05 | |
-| [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | PASS | | | | | |
+| [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | PASS | 1885 | 1995-05-18 | 0410db53 | 2026-12-05 | |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | | | | | |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | PASS | | | | | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | FAIL | | | | | Syntax: Install-Trashman line 55: unexpected ')'. |
