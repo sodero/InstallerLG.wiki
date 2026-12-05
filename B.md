@@ -4,7 +4,7 @@
 | [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | PASS | 7778 | 1997-12-28 | 4bece8a1 | 2026-12-05 | |
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS | 8012 | 1998-02-06 | 53f180f6 | 2026-12-05 | |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS | 7815 | 1998-02-06 | cd645baf | 2026-12-05 | |
-| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS | | | 67454654 | 2026-12-05 | |
+| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS | 7833 | 1998-02-06 | 67454654 | 2026-12-05 | |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS | | | 61a519e6 | 2026-12-05 | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | PASS | | | ffcdb0d5 | 2026-12-05 | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS | | | 6160f50b | 2026-12-05 | |
