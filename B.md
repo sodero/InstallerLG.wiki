@@ -46,7 +46,7 @@
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | |
-| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | ? | |
+| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | ? | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | ? | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | ? | |
