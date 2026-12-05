@@ -24,7 +24,7 @@
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | PASS | 3494 | 2014-04-07 | b6b4f783 | 2026-12-05 | |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | PASS | 10417 | 2011-02-08 | 32cb5a16 | 2026-12-05 | |
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | PASS | 3216 | 2019-06-21 | beec0913 | 2026-12-05 | |
-| [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | ? | PASS | | | | | |
+| [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | ? | PASS | 20558 | 2012-02-12 | d220d313 | 2026-12-05 | |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | ? | PASS | | | | | |
 | [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | ? | PASS | | | | | |
 | [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | ? | PASS | | | | | |
