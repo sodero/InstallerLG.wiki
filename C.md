@@ -114,7 +114,7 @@
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | ? | PASS | 2164 | 1998-06-09 | 48773462 | 2026-12-05 | |
 | [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | ? | PASS | 4184 | 1998-06-04 | a3df4cc3 | 2026-12-05 | |
 | [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | ? | PASS | | | | | |
-| [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | PASS | | | | | |
+| [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | PASS | 3014 | 1998-04-02 | 779eacc1 | 2026-12-05 | |
 | [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | PASS | | | | | |
 | [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | ? | PASS | | | | | |
 | [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | PASS | | | | | |
