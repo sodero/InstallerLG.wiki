@@ -71,7 +71,7 @@
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | 6150 | 2025-08-19 | ba4c246b | 2026-12-05 | |
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | 6430 | 1995-06-20 | 1b94b9fb | 2026-12-05 | |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | 7186 | 2008-01-03 | 8beb4913 | 2026-12-05 | |
-| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS | | | | | |
+| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS | 1904 | 1999-02-09 | aa7e395a | 2026-12-05 | |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | | | | | |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | FAIL | | | | | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | | | | | |
