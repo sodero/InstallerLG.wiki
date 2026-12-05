@@ -103,7 +103,7 @@
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS | 2077 | 2001-02-23 | 0262d185 | 2026-12-05 | |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS | 2002 | 1994-04-17 | dbacfcc8 | 2026-12-05 | |
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | PASS | 2162 | 2001-05-28 | 9486ae77 | 2026-12-05 | |
-| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | | | | | |
+| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | 2129 | 2001-05-28 | 17b91557 | 2026-12-05 | |
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | | | | | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | PASS | | | | | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | | | | | |
