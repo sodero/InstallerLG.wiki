@@ -33,6 +33,7 @@
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS | 2151 | 1994-04-27 | 5cf412e1 | 2026-12-05 | |
 | [obvious](http://aminet.net/game/data/obvious.lha) | ? | PASS | 2233 | 2001-07-23 | 6607d939 | 2026-12-05 | |
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL | 2179 | 1997-11-21 | 9538d598 | 2026-12-05 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
+| [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | ? | PASS | 573 | 2026-08-18 | e21a3e1e | 2026-12-06 | |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS | 2192 | 1995-02-17 | 75906e54 | 2026-12-05 | |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | 3027 | 1998-02-08 | a27d0913 | 2026-12-05 | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
 | [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | ? | FAIL | 156 | 2026-11-24 | 70d7eb6c | 2026-12-06 | Syntax: Install line 124: unexpected '(', expecting ')'. |
