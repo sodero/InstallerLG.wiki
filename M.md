@@ -149,7 +149,7 @@
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | |
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS | |
-| [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | ? | |
+| [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | FAILURE | ? | Unterminated (dest). |
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | ? | |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | ? | |
