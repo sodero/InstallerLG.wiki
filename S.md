@@ -339,7 +339,7 @@
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | PASS | 2807 | 2002-04-15 | 6811dcec | 2026-12-05 | |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | 2073 | 1996-10-10 | 16b8d81d | 2026-12-05 | |
 | [starter](http://aminet.net/util/boot/starter.lha) | ? | PASS | 2545 | 1996-12-18 | 006cc610 | 2026-12-05 | |
-| [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | | | | | |
+| [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | 2350 | 1996-08-24 | 110d27b0 | 2026-12-05 | |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | PASS | | | | | |
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | ? | PASS | | | | | |
 | [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | PASS | | | | | |
