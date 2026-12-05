@@ -66,7 +66,7 @@
 | [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | PASS | 2153 | 1995-05-26 | 385d48f4 | 2026-12-05 | |
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | PASS | | | | | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | PASS | | | | | |
-| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | PASS | | | | | |
+| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | PASS | 2323 | 2020-04-12 | ec8140fb | 2026-12-05 | |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS | | | | | |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS | | | | | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | | | | | |
