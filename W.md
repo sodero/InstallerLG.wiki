@@ -9,7 +9,7 @@
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | PASS | 3173 | 2000-04-12 | 2eccee27 | 2026-12-05 | |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | PASS | 2618 | 1997-01-30 | ca864e61 | 2026-12-05 | |
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | ? | FAIL | 3678 | 2019-08-27 | 6b51b7af | 2026-12-05 | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 481: unexpected '(', expecting ')'. |
-| [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | PASS | | | | | |
+| [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | PASS | 4918 | 2007-08-19 | 1a840cad | 2026-12-05 | |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | PASS | | | | | |
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | | | | | |
 | [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | | | | | |
