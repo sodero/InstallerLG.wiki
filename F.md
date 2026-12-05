@@ -111,7 +111,7 @@
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | PASS | |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | ? | |
-| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | ? | (all) in (dest). |
+| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | FAIL | (all) in (dest). Syntax: Install line 104: unexpected '(', expecting ')'. |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | ? | |
 | [French](http://aminet.net/text/misc/French.lha) | ? | ? | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | ? | |
