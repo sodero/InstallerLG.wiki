@@ -284,7 +284,7 @@
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | dc943f96 | 2026-12-05 | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | 31abae74 | 2026-12-05 | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | 31abae74 | 2026-12-05 | |
-| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | | | |
+| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | c8343864 | 2026-12-05 | |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | | | Syntax: Install line 100: unexpected '(', expecting ')'. |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | | | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | | | |
