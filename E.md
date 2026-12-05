@@ -53,7 +53,7 @@
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | FAIL | Syntax: Install line 266: unexpected DEFAULT. |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | FAIL | Unterminated (choices). Syntax: Install line 266: unexpected DEFAULT. |
-| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | ? | |
+| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | ? | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | ? | Unterminated (prompt). |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | ? | |
