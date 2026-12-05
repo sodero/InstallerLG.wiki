@@ -296,7 +296,7 @@
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS | 7554 | 1996-08-10 | cd1e28d7 | 2026-12-05 | |
 | [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS | 1951 | 1998-04-13 | 563bd1b6 | 2026-12-05 | |
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | PASS | 2205 | 1998-02-25 | e27cd301 | 2026-12-05 | |
-| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS | | | | | |
+| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS | 2339 | 1998-02-17 | 34134376 | 2026-12-05 | |
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | FAIL | | | | | Syntax: Install ALS line 56: unexpected INFOS. |
 | [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | PASS | | | | | |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS | | | | | |
