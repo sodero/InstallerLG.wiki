@@ -285,7 +285,7 @@
 | [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS | |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | |
 | [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | |
-| [mi23](http://aminet.net/text/show/mi23.lha) | ? | ? | |
+| [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS | |
 | [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | ? | |
 | [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | ? | |
 | [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | ? | |
