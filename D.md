@@ -31,7 +31,7 @@
 | [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | PASS | |
 | [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | ? | PASS | |
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | ? | PASS | |
-| [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | ? | |
+| [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | PASS | |
 | [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | ? | ? | |
 | [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | ? | ? | |
 | [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | ? | |
