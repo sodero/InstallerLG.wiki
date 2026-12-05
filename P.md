@@ -216,7 +216,7 @@
 | [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | PASS | |
 | [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS | PASS | |
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | PASS | |
-| [prism2](http://aminet.net/driver/net/prism2.lha) | ? | ? | |
+| [prism2](http://aminet.net/driver/net/prism2.lha) | ? | PASS | |
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | ? | |
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | ? | |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | ? | |
