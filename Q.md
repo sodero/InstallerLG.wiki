@@ -8,7 +8,7 @@
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | PASS | 3244 | 1994-11-16 | 4c2cbea8 | 2026-12-05 | |
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS | 2266 | 2000-06-04 | 5e71a046 | 2026-12-05 | |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | PASS | 1953 | 1998-05-16 | c003537f | 2026-12-05 | |
-| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | FAILURE | FAIL | | | | | Variable name starting with '*'. Syntax: Installation line 8: unexpected '*', expecting SYM or DEFAULT. |
+| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | ? | FAIL | 2535 | 1994-07-30 | 44827c7a | 2026-12-05 | Variable name starting with '*'. Syntax: Installation line 8: unexpected '*', expecting SYM or DEFAULT. |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | PASS | | | | | |
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | PASS | | | | | |
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | PASS | | | | | |
