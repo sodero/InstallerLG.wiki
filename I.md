@@ -66,7 +66,7 @@
 | [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | PASS | |
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | ? | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | ? | |
-| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | ? | |
+| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | PASS | |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | ? | |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | ? | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | ? | |
