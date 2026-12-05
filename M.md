@@ -288,7 +288,7 @@
 | [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS | |
 | [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS | |
 | [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | PASS | |
-| [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | ? | |
+| [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | PASS | |
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | ? | |
 | [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | ? | |
 | [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | ? | |
