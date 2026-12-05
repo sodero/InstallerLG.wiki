@@ -283,7 +283,7 @@
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | PASS | 2803 | 1993-06-17 | e62f3067 | 2026-12-05 | |
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | PASS | 1950 | 1999-07-10 | e94f1179 | 2026-12-05 | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS | 2253 | 1993-11-22 | 1cfb333c | 2026-12-05 | |
-| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | | | | | |
+| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | 3454 | 2008-07-03 | 2d4c68fd | 2026-12-05 | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | | | | | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | | | | | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | | | | | |
