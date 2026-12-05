@@ -108,7 +108,7 @@
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | FAIL | Syntax: install line 29: unexpected HELP. |
-| [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | ? | |
+| [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS | |
 | [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | ? | |
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | ? | |
 | [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | ? | |
