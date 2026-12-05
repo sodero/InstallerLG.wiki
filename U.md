@@ -25,7 +25,7 @@
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | ? | |
-| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | ? | |
+| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | ? | |
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS | ? | |
 | [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | ? | |
