@@ -157,7 +157,7 @@
 | [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | PASS | |
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | ? | |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | ? | |
-| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | ? | |
+| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | PASS | |
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | ? | ? | |
 | [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | ? | ? | |
 | [Czech](http://aminet.net/text/misc/Czech.lha) | ? | ? | |
