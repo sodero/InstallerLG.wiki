@@ -37,7 +37,7 @@
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | cd994301 | 2026-12-05 | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS | 9be8ee44 | 2026-12-05 | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | 962060a4 | 2026-12-05 | |
-| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | | | |
+| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | 8335675a | 2026-12-05 | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS | | | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS | | | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | FAIL | | | (set) among (copyfiles) options. Syntax: Install_AKCC.script line 17: unexpected SET. |
