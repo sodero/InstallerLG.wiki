@@ -92,7 +92,7 @@
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | 1840 | 1999-11-18 | ebe7d233 | 2026-12-05 | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | 1984 | 1996-06-08 | 1c00e25a | 2026-12-05 | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | PASS | 2142 | 1994-05-06 | 44ffd6eb | 2026-12-05 | |
-| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL | | | | | Syntax: Install_HDPP line 92: unexpected SYM at 'source='. (+1 more) |
+| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL | 2135 | 2000-08-29 | 6326b958 | 2026-12-05 | Syntax: Install_HDPP line 92: unexpected SYM at 'source='. (+1 more) |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS | | | | | |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | PASS | | | | | |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | PASS | | | | | |
