@@ -134,7 +134,7 @@
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS | |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS | |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS | |
-| [iris](http://aminet.net/comm/mail/iris.lha) | ? | ? | |
+| [iris](http://aminet.net/comm/mail/iris.lha) | ? | PASS | |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | ? | |
 | [irslave](http://aminet.net/util/misc/irslave.lha) | FAILURE | ? | Misplaced (noreq). |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | ? | |
