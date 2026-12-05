@@ -269,7 +269,7 @@
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | ? | |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | PASS | |
-| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | ? | |
+| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | ? | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | ? | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | ? | |
