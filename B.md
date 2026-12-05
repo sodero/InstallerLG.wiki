@@ -60,7 +60,7 @@
 | [BootController](http://aminet.net/util/boot/BootController.lha) | ? | PASS | |
 | [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | ? | |
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | ? | |
-| [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | ? | |
+| [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | PASS | |
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | ? | |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | ? | |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | ? | |
