@@ -17,7 +17,7 @@
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | PASS | 2232 | 2002-11-05 | f1769bf7 | 2026-12-05 | |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | PASS | 2068 | 1995-10-21 | 4f07b50b | 2026-12-05 | |
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | PASS | 2985 | 2026-11-13 | a2313f62 | 2026-12-05 | |
-| [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS | | | | | |
+| [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS | 2168 | 1997-07-21 | 7daa2f35 | 2026-12-05 | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | PASS | | | | | |
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | PASS | | | | | |
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | PASS | | | | | |
