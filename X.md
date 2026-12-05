@@ -28,7 +28,7 @@
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | ? | PASS | |
 | [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | ? | PASS | |
 | [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | ? | PASS | |
-| [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | ? | ? | |
+| [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | ? | PASS | |
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | SUCCESS | ? | |
 | [xaf](http://aminet.net/comm/xeno/xaf.lha) | ? | ? | |
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | ? | ? | |
