@@ -73,7 +73,7 @@
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | ? | PASS | |
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | |
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | ? | |
-| [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | ? | |
+| [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | |
 | [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | ? | |
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | ? | |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | ? | |
