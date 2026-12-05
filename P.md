@@ -105,7 +105,7 @@
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS | |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | PASS | |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | PASS | |
-| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | ? | |
+| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | PASS | |
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | ? | |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | ? | |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | ? | |
