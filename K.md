@@ -22,7 +22,7 @@
 | [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS | |
-| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | ? | |
+| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS | |
 | [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | ? | |
 | [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | PASS | |
 | [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | ? | |
