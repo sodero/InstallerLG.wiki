@@ -56,7 +56,7 @@
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | FAIL | Syntax: Opus_Patch581-582 line 106: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | PASS | |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | FAIL | Syntax: Install_DRAFU line 59: unexpected SET. |
-| [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | ? | |
+| [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | PASS | |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | PASS | |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | ? | |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | ? | |
