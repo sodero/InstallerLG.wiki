@@ -119,7 +119,7 @@
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | |
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | ? | |
 | [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | |
-| [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | ? | |
+| [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS | |
 | [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS | |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | ? | |
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | ? | |
