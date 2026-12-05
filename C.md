@@ -76,7 +76,7 @@
 | [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | 2566 | 2001-06-05 | 0eb0225e | 2026-12-05 | |
 | [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | 2530 | 2001-08-17 | 23eaa217 | 2026-12-05 | |
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | 2685 | 1995-11-25 | f079aa3e | 2026-12-05 | |
-| [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS | | | | | |
+| [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS | 2733 | 1997-04-13 | 253934de | 2026-12-05 | |
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS | | | | | |
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | PASS | | | | | |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | PASS | | | | | |
