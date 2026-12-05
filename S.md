@@ -97,7 +97,7 @@
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | PASS | |
-| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | ? | |
+| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | ? | |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | ? | |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | ? | |
