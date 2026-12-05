@@ -203,7 +203,7 @@
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | PASS | |
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | SUCCESS | PASS | |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | ? | PASS | |
-| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | ? | |
+| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | PASS | |
 | [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS | ? | |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | ? | |
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | ? | |
