@@ -17,7 +17,7 @@
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS | |
 | [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS | |
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
-| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | ? | |
+| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | PASS | |
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | ? | |
 | [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS | ? | |
 | [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | ? | ? | |
