@@ -159,7 +159,7 @@
 | [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | PASS | |
 | [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | ? | PASS | |
 | [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | ? | PASS | |
-| [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | ? | ? | |
+| [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | ? | PASS | |
 | [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | ? | ? | |
 | [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | ? | ? | |
 | [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | ? | ? | |
