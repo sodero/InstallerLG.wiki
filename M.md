@@ -90,7 +90,7 @@
 | [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | PASS | |
 | [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | PASS | |
 | [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | ? | |
-| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | ? | |
+| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | PASS | |
 | [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | ? | |
 | [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | ? | |
 | [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | ? | |
