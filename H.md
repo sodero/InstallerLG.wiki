@@ -98,7 +98,7 @@
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | PASS | 4836 | 2007-12-01 | 465bbeec | 2026-12-05 | |
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | 2264 | 1996-01-25 | 5d3f3b60 | 2026-12-05 | |
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | 2181 | 1997-02-20 | a204e353 | 2026-12-05 | |
-| [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | | | | | |
+| [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | 2715 | 1996-04-09 | 612fe9f0 | 2026-12-05 | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS | | | | | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | FAIL | | | | | Syntax: HP_Control.install line 260: unexpected INFOS, expecting ALL. |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS | | | | | |
