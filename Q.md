@@ -17,6 +17,6 @@
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | PASS | 3027 | 2013-07-06 | eaab3a81 | 2026-12-05 | |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | 2650 | 2002-08-18 | 688c1168 | 2026-12-05 | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS | | | | | |
-| [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS | | | | | |
+| [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS | 1945 | 1993-09-03 | e128b802 | 2026-12-05 | |
 | [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | PASS | | | | | |
 | [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | FAIL | | | | | Syntax: Install_Deutsch line 135: unexpected '(', expecting ')'. (+1 more) |
