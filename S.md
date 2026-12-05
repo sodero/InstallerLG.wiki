@@ -285,7 +285,7 @@
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS | |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | |
-| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | ? | |
+| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | ? | |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | ? | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | ? | |
