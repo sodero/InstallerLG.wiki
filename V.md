@@ -58,7 +58,7 @@
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS | |
-| [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | ? | |
+| [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | PASS | |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | ? | |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | ? | |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | ? | ? | |
