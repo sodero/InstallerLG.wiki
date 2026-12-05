@@ -119,7 +119,7 @@
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | ? | FAIL | 13078 | 1996-08-24 | 28e06a60 | 2026-12-05 | (set) embedded in (choices). Syntax: Protracker-Install line 64: unexpected SET. (+1 more) |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | ? | PASS | 2205 | 1995-03-23 | 6c0453ae | 2026-12-05 | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | 2432 | 1996-07-13 | 7d94c5a2 | 2026-12-05 | |
-| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | | | | | |
+| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | 2360 | 2001-01-17 | 0944900f | 2026-12-05 | |
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | PASS | | | | | |
 | [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | | | | | |
 | [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | PASS | | | | | |
