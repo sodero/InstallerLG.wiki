@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | :------ |
 | [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | ? | PASS | |
 | [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | PASS | |
-| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | ? | |
+| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | PASS | |
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | PASS | |
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | ? | |
 | [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | ? | |
