@@ -161,7 +161,7 @@
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | PASS | |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS | |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | |
-| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | ? | |
+| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | PASS | |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | PASS | |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | |
 | [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | ? | |
