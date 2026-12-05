@@ -111,7 +111,7 @@
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | ? | PASS | |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | PASS | |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | |
-| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | ? | |
+| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | ? | |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | ? | |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | ? | |
