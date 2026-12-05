@@ -4,7 +4,7 @@
 | [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | ? | PASS | 2816 | 2006-08-16 | 86afb425 | 2026-12-05 | |
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | PASS | 2161 | 2003-08-03 | 76bd0bc9 | 2026-12-05 | |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | PASS | 2351 | 1998-04-14 | 095e3307 | 2026-12-05 | |
-| [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | ? | PASS | | | | | |
+| [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | ? | PASS | 2326 | 2000-01-09 | 19df5a08 | 2026-12-05 | |
 | [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | ? | FAIL | | | | | Syntax: Install-UMS line 1617: unexpected SET. |
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | ? | FAIL | | | | | Syntax: UMS-Install line 601: unexpected SET. |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | ? | FAIL | | | | | Syntax: UMS-Install line 601: unexpected SET. |
