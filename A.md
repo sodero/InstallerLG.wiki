@@ -180,7 +180,7 @@
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS | |
 | [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | PASS | |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | |
-| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | ? | |
+| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS | |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | ? | |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | ? | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | ? | |
