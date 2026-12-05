@@ -61,7 +61,7 @@
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS | 2659 | 1995-06-06 | c6b5a6a6 | 2026-12-05 | |
 | [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | | | | | |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | PASS | 8725 | 2003-07-20 | ef97e738 | 2026-12-05 | |
-| [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | PASS | | | | | |
+| [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | PASS | 4353 | 2002-01-08 | 7696c831 | 2026-12-05 | |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS | | | | | |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS | | | | | |
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | PASS | | | | | |
