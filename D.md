@@ -28,7 +28,7 @@
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS | |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL | Syntax: installation line 71: unexpected INFOS. |
 | [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | PASS | |
-| [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | ? | |
+| [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | PASS | |
 | [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | ? | ? | |
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | ? | ? | |
 | [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | ? | |
