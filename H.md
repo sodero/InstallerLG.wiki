@@ -58,7 +58,7 @@
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | Syntax: Install line 27: unexpected SET. |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | |
-| [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | ? | |
+| [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | ? | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | ? | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | ? | |
