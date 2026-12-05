@@ -273,7 +273,7 @@
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | PASS | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | PASS | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | PASS | |
-| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | ? | |
+| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | PASS | |
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS | PASS | |
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | ? | |
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | ? | |
