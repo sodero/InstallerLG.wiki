@@ -76,7 +76,7 @@
 | [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | ? | PASS | |
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | PASS | |
 | [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | ? | PASS | |
-| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | ? | |
+| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | PASS | |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | ? | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | ? | |
 | [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | ? | |
