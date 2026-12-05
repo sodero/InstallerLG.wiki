@@ -80,7 +80,7 @@
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | PASS | |
 | [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | PASS | |
 | [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | PASS | |
-| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | ? | |
+| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | PASS | |
 | [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | ? | |
 | [ARead](http://aminet.net/text/show/ARead.lha) | ? | ? | |
 | [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | ? | |
