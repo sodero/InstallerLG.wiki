@@ -49,7 +49,7 @@
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | ? | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | ? | |
-| [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | ? | |
+| [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | PASS | |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | FAILURE | ? | Options in (choices). |
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | ? | |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | ? | |
