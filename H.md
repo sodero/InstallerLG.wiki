@@ -31,6 +31,7 @@
 | [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS | PASS | 9709 | 2015-07-31 | 12ee79ac | 2026-12-05 | |
 | [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS | PASS | 10495 | 2017-05-23 | d3c6e00c | 2026-12-05 | |
 | [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS | PASS | 9842 | 2026-07-13 | d49c1a13 | 2026-12-05 | |
+| [HWP_Iconic](http://aminet.net/dev/hwood/HWP_Iconic.lha) | ? | PASS | 4753 | 2026-05-25 | 6aa93537 | 2026-12-06 | |
 | [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | PASS | 9431 | 2023-05-22 | be27e142 | 2026-12-05 | |
 | [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | PASS | 11776 | 2017-10-02 | 11dcb09a | 2026-12-05 | |
 | [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | ? | 8876 | 2024-10-09 | 20a9863d | 2026-12-05 | |
