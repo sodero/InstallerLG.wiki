@@ -31,7 +31,7 @@
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS | |
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | ? | |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | ? | |
-| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | ? | |
+| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | |
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | ? | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | ? | |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | ? | |
