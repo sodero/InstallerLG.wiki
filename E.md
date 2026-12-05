@@ -49,7 +49,7 @@
 | [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | |
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | PASS | |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | |
-| [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | ? | |
+| [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | ? | |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | ? | Unterminated (choices). |
