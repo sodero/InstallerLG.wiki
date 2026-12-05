@@ -87,7 +87,7 @@
 | [Installer](http://aminet.net/util/sys/Installer.lha) | ? | PASS | 13111 | 2011-06-03 | 818a4b9d | 2026-12-05 | |
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS | 6101 | 1995-04-13 | deeca866 | 2026-12-05 | |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS | 2216 | 1997-12-24 | 97470f64 | 2026-12-05 | |
-| [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | PASS | | | | | |
+| [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | PASS | 2470 | 1996-06-03 | 4d708b67 | 2026-12-05 | |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS | | | | | |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | PASS | | | | | |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | PASS | | | | | |
