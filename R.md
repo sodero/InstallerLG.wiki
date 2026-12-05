@@ -3,8 +3,8 @@
 | [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | 2487 | 2020-04-13 | 382617e3 | 2026-12-05 | |
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | 2787 | 2000-09-05 | 4c773638 | 2026-12-05 | |
 | [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | 2196 | 1994-04-03 | aadc6580 | 2026-12-05 | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | PASS | | | | | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | | | | | Uncommented naked 'else'. |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | PASS | 8824 | 1997-12-24 | ef76c82c | 2026-12-05 | |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | 8824 | 1997-12-24 | ef76c82c | 2026-12-05 | Uncommented naked 'else'. |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | PASS | | | | | |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | FAILURE | FAIL | | | | | (noreq) in (tackon). Syntax: Install_REDFiX line 390: unexpected '(', expecting ')'. |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | PASS | | | | | |
