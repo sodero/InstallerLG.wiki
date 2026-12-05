@@ -83,7 +83,7 @@
 | [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | PASS | |
 | [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | PASS | |
 | [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | ? | PASS | |
-| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | ? | |
+| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | PASS | |
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | ? | |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | ? | |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | ? | |
