@@ -23,7 +23,7 @@
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS | |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | |
-| [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | ? | |
+| [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | ? | |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | ? | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | ? | |
