@@ -17,7 +17,7 @@
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | FAIL | Syntax: HSML-Installer line 1311: unexpected SET. |
 | [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | FAIL | Syntax: HSML-Installer line 1311: unexpected SET. |
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | FAILURE | FAIL | Unterminated (prompt). Syntax: Install line 98: unexpected CHOICES. |
-| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | ? | |
+| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | PASS | |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | ? | |
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | ? | |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | ? | |
