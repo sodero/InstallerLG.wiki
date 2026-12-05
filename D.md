@@ -151,7 +151,7 @@
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS | |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | Syntax: Install_Translation line 118: unexpected NOREQ. |
-| [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | ? | |
+| [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | ? | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | ? | |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | ? | |
