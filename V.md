@@ -62,7 +62,7 @@
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS | |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | PASS | |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | ? | PASS | |
-| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | ? | |
+| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | PASS | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | ? | ? | |
 | [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | SUCCESS | ? | |
 | [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | ? | ? | |
