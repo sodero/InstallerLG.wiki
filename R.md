@@ -111,7 +111,7 @@
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS | |
 | [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | PASS | |
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | |
-| [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | ? | |
+| [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS | |
 | [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | ? | |
 | [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | ? | |
 | [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | ? | |
