@@ -168,7 +168,7 @@
 | [capus2](http://aminet.net/dev/e/capus2.lha) | ? | ? | |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS | |
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | |
-| [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | ? | |
+| [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | PASS | |
 | [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | ? | PASS | |
 | [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS | |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | ? | ? | |
