@@ -62,7 +62,7 @@
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | PASS | |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | PASS | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS | |
-| [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | ? | |
+| [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS | |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | ? | |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | ? | |
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | ? | |
