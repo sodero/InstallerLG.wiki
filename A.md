@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | PASS | 12048 | 1996-07-07 | 53f50d25 | 2026-12-05 | |
 | [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | PASS | 10681 | 1996-01-20 | 1ee13632 | 2026-12-05 | |
-| [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS | | | a5df9ffe | 2026-12-05 | |
+| [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS | 11770 | 1997-12-24 | a5df9ffe | 2026-12-05 | |
 | [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | PASS | | | 9ee91c96 | 2026-12-05 | |
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | | | a9d04073 | 2026-12-05 | |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS | | | 823154b5 | 2026-12-05 | |
