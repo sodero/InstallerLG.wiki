@@ -49,7 +49,7 @@
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | PASS | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | PASS | |
 | [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | ? | |
-| [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | ? | |
+| [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS | |
 | [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS | ? | |
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS | ? | |
 | [IconV9](http://aminet.net/dev/lang/IconV9.lha) | SUCCESS | ? | |
