@@ -31,7 +31,7 @@
 | [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | ? | PASS | |
 | [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | ? | PASS | |
 | [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | SUCCESS | PASS | |
-| [CManager](http://aminet.net/comm/misc/CManager.lha) | ? | ? | |
+| [CManager](http://aminet.net/comm/misc/CManager.lha) | ? | PASS | |
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | ? | ? | |
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | PASS | |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | ? | ? | |
