@@ -120,7 +120,7 @@
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS | 7804 | 2005-12-25 | 3ab0adb2 | 2026-12-05 | |
 | [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | 1917 | 1998-05-13 | 83ce6f29 | 2026-12-05 | |
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS | 2188 | 2000-01-11 | b2b18fb2 | 2026-12-05 | |
-| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS | | | | | |
+| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS | 2041 | 1997-09-15 | 42ffccba | 2026-12-05 | |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | PASS | | | | | |
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | | | | | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | PASS | | | | | |
