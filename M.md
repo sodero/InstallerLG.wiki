@@ -85,7 +85,7 @@
 | [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | PASS | |
 | [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | ? | PASS | |
 | [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | ? | |
-| [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | ? | |
+| [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | PASS | |
 | [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | SUCCESS | PASS | |
 | [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | ? | |
 | [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | ? | |
