@@ -208,7 +208,7 @@
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS | |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | PASS | |
-| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | ? | |
+| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS | |
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | ? | |
 | [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | ? | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | ? | |
