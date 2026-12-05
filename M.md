@@ -294,7 +294,7 @@
 | [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS | |
 | [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | PASS | |
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS | |
-| [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | ? | |
+| [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS | |
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | ? | |
 | [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | ? | |
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | ? | |
