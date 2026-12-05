@@ -108,7 +108,7 @@
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS | |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | ? | |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | |
-| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | ? | |
+| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | ? | |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | ? | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | ? | |
