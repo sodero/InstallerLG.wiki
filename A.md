@@ -159,7 +159,7 @@
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | PASS | | | 662614a0 | 2026-12-05 | Source dir is the same as choice file. |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | PASS | | | fa916a42 | 2026-12-05 | |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | PASS | 6657 | 2020-03-23 | 9197f275 | 2026-12-05 | |
-| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS | | | 9b9171a4 | 2026-12-05 | |
+| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS | 20780 | 2006-04-02 | 9b9171a4 | 2026-12-05 | |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | | | d91a84d5 | 2026-12-05 | |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | PASS | | | 25af2c1f | 2026-12-05 | |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | PASS | | | 82dc9eff | 2026-12-05 | |
