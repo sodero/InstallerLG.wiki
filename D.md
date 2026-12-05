@@ -204,7 +204,7 @@
 | [ds11](http://aminet.net/biz/dbase/ds11.lha) | ? | PASS | 2403 | 1996-01-03 | c2109679 | 2026-12-05 | |
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | PASS | 2397 | 1995-01-25 | 72e97272 | 2026-12-05 | |
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | 2401 | 1995-03-13 | e3786072 | 2026-12-05 | |
-| [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | PASS | | | | | |
+| [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | PASS | 2912 | 1997-02-15 | 952f787b | 2026-12-05 | |
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS | | | | | |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | FAIL | | | | | Syntax: Install_Dtr!Drop line 25: unexpected '(', expecting ')'. |
 | [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | PASS | | | | | |
