@@ -48,7 +48,7 @@
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | ? | FAIL | 11263 | 2026-10-31 | 3753ea16 | 2026-12-05 | Syntax: Install line 36: unexpected '/'. |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | ? | FAIL | 13980 | 2026-11-03 | f55d93d5 | 2026-12-05 | Syntax: Install line 36: unexpected '/'. |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | ? | FAIL | 22845 | 2026-10-31 | 41cd4fc2 | 2026-12-05 | Syntax: Install line 36: unexpected '/'. |
-| [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | | | | | |
+| [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | 4347 | 2003-10-12 | 58d660ba | 2026-12-05 | |
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | PASS | | | | | |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | | | | | |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | | | | | |
