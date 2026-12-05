@@ -6,7 +6,7 @@
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS | 3206 | 2020-09-07 | 434b003e | 2026-12-05 | |
 | [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS | 2199 | 1995-09-03 | 9627e99b | 2026-12-05 | |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | FAIL | 2779 | 1996-10-04 | 8076873c | 2026-12-05 | Syntax: Config_HFM line 51: unexpected DEFAULT. (+1 more) |
-| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | FAIL | | | | | Syntax: Install line 61: unexpected '(', expecting ')'. |
+| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | FAIL | 2349 | 1997-09-23 | 85995bcb | 2026-12-05 | Syntax: Install line 61: unexpected '(', expecting ')'. |
 | [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | PASS | | | | | |
 | [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS | | | | | |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | PASS | | | | | |
