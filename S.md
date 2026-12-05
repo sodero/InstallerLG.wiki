@@ -227,7 +227,7 @@
 | [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | ? | PASS | |
 | [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | PASS | |
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | ? | PASS | |
-| [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | ? | |
+| [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | PASS | |
 | [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | ? | |
 | [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | ? | |
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | ? | |
