@@ -77,7 +77,7 @@
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | PASS | 1943 | 1995-12-19 | 35dccf5c | 2026-12-05 | |
 | [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | PASS | 2725 | 1999-02-15 | 791e3c77 | 2026-12-05 | |
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS | PASS | 2859 | 2005-02-14 | c05712c4 | 2026-12-05 | |
-| [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | PASS | | | | | |
+| [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | PASS | 2146 | 2003-02-23 | 9af4acf7 | 2026-12-05 | |
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | PASS | | | | | |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | PASS | | | | | |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | PASS | | | | | |
