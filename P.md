@@ -230,6 +230,6 @@
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | 2061 | 1994-10-12 | 61aa7650 | 2026-12-05 | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | 2245 | 1996-02-07 | 5b5704f1 | 2026-12-05 | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | 2562 | 2012-08-06 | 9c5925ff | 2026-12-05 | |
-| [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS | | | | | |
+| [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS | 3313 | 2009-07-19 | 74552e1e | 2026-12-05 | |
 | [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS | | | | | |
 | [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | FAIL | | | | | (prompt) in (working). Syntax: InstallPV line 452: unexpected PROMPT. |
