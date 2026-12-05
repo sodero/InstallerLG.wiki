@@ -20,7 +20,7 @@
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | PASS | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS | |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | PASS | |
-| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | ? | |
+| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS | |
 | [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | ? | |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | ? | |
 | [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | ? | |
