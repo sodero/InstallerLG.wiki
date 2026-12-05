@@ -139,7 +139,7 @@
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS | |
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS | PASS | |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | |
-| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | ? | |
+| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | ? | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | ? | |
