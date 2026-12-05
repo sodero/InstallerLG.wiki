@@ -7,7 +7,7 @@
 | [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | PASS | 1905 | 1997-04-09 | d458ca52 | 2026-12-05 | |
 | [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | PASS | 2381 | 1995-01-04 | eb3be42b | 2026-12-05 | |
 | [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | PASS | 2793 | 1995-01-04 | cd13bf69 | 2026-12-05 | |
-| [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | PASS | | | | | |
+| [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | PASS | 2228 | 1997-05-08 | 1f1f842f | 2026-12-05 | |
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | SUCCESS | PASS | | | | | |
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS | | | | | |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS | | | | | |
