@@ -86,7 +86,7 @@
 | [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS | |
 | [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | ? | |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | PASS | |
-| [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | ? | |
+| [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS | |
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | ? | |
 | [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | ? | |
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | ? | |
