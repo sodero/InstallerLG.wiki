@@ -81,7 +81,7 @@
 | [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS | PASS | |
 | [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | ? | PASS | |
 | [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | ? | PASS | |
-| [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | ? | ? | |
+| [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | ? | PASS | |
 | [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | ? | |
 | [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | ? | PASS | |
 | [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | ? | |
