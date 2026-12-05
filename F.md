@@ -14,7 +14,7 @@
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | PASS | 2481 | 2001-10-03 | e5ee8aed | 2026-12-05 | |
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | FAIL | 2530 | 1998-06-09 | 91dd598c | 2026-12-05 | Syntax: akDT_Install line 159: unexpected DEST, expecting ALL. |
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | FAIL | 2161 | 1997-10-01 | 555fa59c | 2026-12-05 | Syntax: akDT_Install line 146: unexpected DEST, expecting ALL. |
-| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | | | | | |
+| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | 2544 | 1996-10-21 | b56d1724 | 2026-12-05 | |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS | 2299 | 1998-06-10 | 37a8e899 | 2026-12-05 | |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | FAIL | | | | | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | | | | | |
