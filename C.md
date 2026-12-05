@@ -85,7 +85,7 @@
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS | PASS | |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | ? | |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS | |
-| [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | ? | |
+| [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | ? | |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | ? | |
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | ? | |
