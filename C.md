@@ -59,7 +59,7 @@
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | PASS | |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS | |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS | |
-| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | ? | |
+| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | PASS | |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | ? | |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | ? | |
