@@ -288,7 +288,7 @@
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | Syntax: Install line 100: unexpected '(', expecting ')'. |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | |
-| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | ? | |
+| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | ? | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | |
