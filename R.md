@@ -51,7 +51,7 @@
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | |
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | PASS | |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | |
-| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | ? | |
+| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | ? | |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | ? | |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | ? | |
