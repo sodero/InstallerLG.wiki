@@ -97,7 +97,7 @@
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | PASS | |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | PASS | |
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | |
-| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | ? | |
+| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | ? | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | ? | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | ? | |
