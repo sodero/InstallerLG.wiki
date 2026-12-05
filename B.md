@@ -52,7 +52,7 @@
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | PASS | |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | FAILURE | FAIL | Options in (choices). Syntax: cgxv3_install line 602: unexpected PROMPT. |
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS | |
-| [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | ? | |
+| [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | PASS | |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | PASS | |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | |
