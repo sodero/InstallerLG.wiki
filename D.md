@@ -187,7 +187,7 @@
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | 2160 | 1993-07-27 | 0cfef20c | 2026-12-05 | Syntax: Install-djpegGUI line 77: unexpected HELP. |
 | [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | 2277 | 1995-06-30 | e203f82e | 2026-12-05 | |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | 2598 | 2026-09-25 | 3dde24a3 | 2026-12-05 | |
-| [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | | | | | |
+| [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | 2117 | 1999-07-15 | 6fcff02e | 2026-12-05 | |
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS | 2113 | 1996-09-03 | d81b06d6 | 2026-12-05 | |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? | 7202 | 2007-04-29 | 919af333 | 2026-12-05 | |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | PASS | | | | | |
