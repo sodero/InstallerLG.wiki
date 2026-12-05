@@ -51,7 +51,7 @@
 | [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | ? | PASS | 1805 | 1999-11-18 | b852f771 | 2026-12-05 | |
 | [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | ? | PASS | 1775 | 2000-02-20 | d9c48645 | 2026-12-05 | |
 | [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | PASS | 1760 | 2000-11-14 | e81e2d57 | 2026-12-05 | |
-| [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | PASS | | | | | |
+| [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | PASS | 1733 | 2002-01-27 | 9e5b4ae8 | 2026-12-05 | |
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS | PASS | | | | | |
 | [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | PASS | | | | | |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | ? | PASS | | | | | |
