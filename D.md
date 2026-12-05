@@ -207,6 +207,6 @@
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | PASS | |
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS | |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | FAIL | Syntax: Install_Dtr!Drop line 25: unexpected '(', expecting ')'. |
-| [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | ? | |
+| [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | PASS | |
 | [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | SUCCESS | PASS | |
 | [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | ? | PASS | |
