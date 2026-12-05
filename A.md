@@ -46,7 +46,7 @@
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | PASS | |
 | [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | PASS | |
 | [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | PASS | |
-| [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | ? | |
+| [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | PASS | |
 | [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | ? | |
 | [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | ? | |
 | [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | ? | ? | |
