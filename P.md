@@ -218,7 +218,7 @@
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | PASS | |
 | [prism2](http://aminet.net/driver/net/prism2.lha) | ? | PASS | |
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | PASS | |
-| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | ? | |
+| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS | |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | ? | |
 | [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | ? | |
 | [proged24](http://aminet.net/text/edit/proged24.lha) | ? | ? | |
