@@ -16,7 +16,7 @@
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | ? | |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | PASS | |
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | FAIL | Syntax: Install KLS line 55: unexpected HELP. |
-| [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | ? | |
+| [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | ? | |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | ? | |
 | [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | ? | |
