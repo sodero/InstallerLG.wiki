@@ -67,8 +67,8 @@
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | |
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | |
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | PASS | |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | ? | |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | ? | Broken beyond the scope of this table. |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | FAIL | Syntax: Install_PM5 line 79: unexpected SET. |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | FAIL | Broken beyond the scope of this table. Syntax: Install_PM5 line 79: unexpected SET. |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | ? | |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | ? | |
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | ? | |
