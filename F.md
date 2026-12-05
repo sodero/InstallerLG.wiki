@@ -10,7 +10,7 @@
 | [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS | 8848 | 1998-12-08 | 63d18366 | 2026-12-05 | |
 | [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS | 8923 | 1999-04-19 | 674a3af2 | 2026-12-05 | |
 | [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | ? | PASS | 8846 | 1999-04-19 | d012ed29 | 2026-12-05 | |
-| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS | | | | | |
+| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS | 8990 | 1997-10-23 | 1404d562 | 2026-12-05 | |
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | PASS | | | | | |
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | FAIL | | | | | Syntax: akDT_Install line 159: unexpected DEST, expecting ALL. |
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | FAIL | | | | | Syntax: akDT_Install line 146: unexpected DEST, expecting ALL. |
