@@ -33,7 +33,7 @@
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | 2028 | 1996-04-24 | 2c1190fb | 2026-12-05 | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | 2507 | 2008-01-16 | 27ec234e | 2026-12-05 | |
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | | | | | |
-| [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | | | | | Syntax: UnInstall-ISEP line 39: unexpected '('. |
+| [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | 2848 | 1999-08-27 | 018f36bb | 2026-12-05 | Syntax: UnInstall-ISEP line 39: unexpected '('. |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | PASS | | | | | |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | PASS | | | | | |
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS | | | | | |
