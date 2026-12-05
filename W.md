@@ -43,7 +43,7 @@
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS | |
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | PASS | |
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? | |
-| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | ? | |
+| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | PASS | |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | ? | ? | |
 | [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | ? | ? | |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | ? | ? | |
