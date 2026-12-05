@@ -246,7 +246,7 @@
 | [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | PASS | |
 | [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | |
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | |
-| [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | ? | |
+| [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | ? | |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | ? | |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | ? | |
