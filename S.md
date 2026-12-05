@@ -262,7 +262,7 @@
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | PASS | |
 | [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | PASS | |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS | PASS | |
-| [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | ? | |
+| [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | PASS | |
 | [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS | ? | |
 | [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | ? | |
 | [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | ? | |
