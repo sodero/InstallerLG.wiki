@@ -117,7 +117,7 @@
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | PASS | |
-| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | ? | |
+| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS | |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | ? | |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | ? | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | ? | |
