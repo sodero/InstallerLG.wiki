@@ -5,7 +5,7 @@
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS | |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS | |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS | |
-| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | ? | |
+| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | ? | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | ? | |
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | ? | |
