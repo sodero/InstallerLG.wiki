@@ -74,7 +74,7 @@
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | PASS | |
 | [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | PASS | |
 | [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | FAIL | (safe) in (cat). Syntax: InstallPicasso96 line 5073: unexpected SAFE. |
-| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | ? | |
+| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS | |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | ? | |
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | ? | |
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | ? | |
