@@ -63,7 +63,7 @@
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | |
-| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | ? | |
+| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | FAIL | Syntax: Install_RQ line 20: unexpected SET. |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | ? | |
