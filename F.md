@@ -147,7 +147,7 @@
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS | ? | | | | | |
 | [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS | PASS | 2559 | 2006-02-03 | 1947ea6b | 2026-12-05 | |
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | PASS | 2816 | 2006-02-03 | 28983b6d | 2026-12-05 | |
-| [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | PASS | | | | | |
+| [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | PASS | 2468 | 2001-12-17 | 8d8cc229 | 2026-12-05 | |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS | | | | | |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | ? | PASS | | | | | |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | ? | PASS | | | | | |
