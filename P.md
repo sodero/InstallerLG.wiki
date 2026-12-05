@@ -91,7 +91,7 @@
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | PASS | 2243 | 1995-07-06 | 4869f413 | 2026-12-05 | |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | PASS | 2175 | 2020-03-03 | 72a6f045 | 2026-12-05 | |
 | [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS | 2082 | 1996-01-27 | c116bf92 | 2026-12-05 | |
-| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | | | | | |
+| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | 2109 | 1995-04-06 | b1f54756 | 2026-12-05 | |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | | | | | |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | PASS | | | | | |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | FAIL | | | | | Syntax: Install_PowerCache line 910: unexpected PROMPT. |
