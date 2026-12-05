@@ -57,7 +57,7 @@
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | PASS | |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | FAIL | Syntax: Install_DRAFU line 59: unexpected SET. |
 | [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | ? | |
-| [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | ? | |
+| [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | PASS | |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | ? | |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | ? | |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | ? | |
