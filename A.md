@@ -123,7 +123,7 @@
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | PASS | |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | PASS | |
 | [Action](http://aminet.net/util/misc/Action.lha) | ? | PASS | |
-| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | ? | |
+| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | PASS | |
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | ? | |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | ? | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | ? | |
