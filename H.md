@@ -104,7 +104,7 @@
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS | |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | FAIL | Syntax: InstallHPAsm line 137: unexpected '(', expecting ')'. |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | |
-| [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | ? | |
+| [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS | |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | ? | |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | ? | |
 | [hserv](http://aminet.net/comm/www/hserv.lha) | ? | ? | |
