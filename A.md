@@ -302,7 +302,7 @@
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS | f8baf9fd | 2026-12-05 | |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS | 152e807c | 2026-12-05 | |
 | [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | | | |
-| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | | | |
+| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | 3a772cd5 | 2026-12-05 | |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | | | |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | | | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | | | |
