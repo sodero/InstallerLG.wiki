@@ -297,7 +297,7 @@
 | [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS | b4614888 | 2026-12-05 | |
 | [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | PASS | 65df1e7b | 2026-12-05 | |
 | [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | PASS | 664ea495 | 2026-12-05 | |
-| [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS | | | |
+| [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS | 15b07c4e | 2026-12-05 | |
 | [actors](http://aminet.net/misc/imdb/actors.lha) | ? | ? | | | |
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS | | | |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS | | | |
