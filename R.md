@@ -23,7 +23,7 @@
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | 1875 | 1999-02-15 | 0162c421 | 2026-12-05 | |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | 2056 | 2000-02-05 | c67a0edb | 2026-12-05 | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | 2310 | 2000-05-03 | 6f657964 | 2026-12-05 | |
-| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | | | | | |
+| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | 2856 | 2000-09-11 | dca1b86c | 2026-12-05 | |
 | [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | | | | | |
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | | | | | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | | | | | |
