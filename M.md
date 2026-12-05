@@ -61,7 +61,7 @@
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | |
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | FAIL | Syntax: Install line 103: unexpected CHOICES. |
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | PASS | |
-| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | ? | |
+| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | PASS | |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | ? | |
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | PASS | |
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | ? | |
