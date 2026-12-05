@@ -88,7 +88,7 @@
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | PASS | |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | PASS | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | PASS | |
-| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | ? | |
+| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | PASS | |
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | ? | |
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | ? | |
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? | |
