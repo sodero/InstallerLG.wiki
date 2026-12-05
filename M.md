@@ -255,7 +255,7 @@
 | [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS | |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | |
-| [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | ? | |
+| [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS | |
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | ? | |
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | ? | |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | ? | ? | |
