@@ -35,7 +35,7 @@
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
 | [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | |
-| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | ? | |
+| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | ? | |
 | [org11](http://aminet.net/biz/misc/org11.lha) | ? | ? | |
 | [organize](http://aminet.net/biz/misc/organize.lha) | ? | ? | |
