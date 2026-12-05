@@ -61,7 +61,7 @@
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | PASS | 2498 | 1996-11-24 | 70c5a528 | 2026-12-05 | |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | FAIL | 3851 | 2001-11-06 | 793754ee | 2026-12-05 | Syntax: MakeDrivers line 1554: unexpected DEFAULT. |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | PASS | 2279 | 1994-04-14 | 4e4cec75 | 2026-12-05 | |
-| [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | | | | | |
+| [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | 2706 | 1997-01-08 | 0ed3054c | 2026-12-05 | |
 | [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | PASS | | | | | |
 | [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | PASS | | | | | |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | PASS | | | | | |
