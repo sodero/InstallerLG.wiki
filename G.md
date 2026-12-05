@@ -55,7 +55,7 @@
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS | PASS | |
 | [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | PASS | |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | ? | PASS | |
-| [German](http://aminet.net/text/misc/German.lha) | SUCCESS | ? | |
+| [German](http://aminet.net/text/misc/German.lha) | SUCCESS | PASS | |
 | [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | ? | ? | |
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | ? | |
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | ? | |
