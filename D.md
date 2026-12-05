@@ -146,7 +146,7 @@
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS | |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | |
-| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | ? | |
+| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS | |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | |
