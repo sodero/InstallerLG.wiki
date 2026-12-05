@@ -156,7 +156,7 @@
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | PASS | 01f0ce48 | 2026-12-05 | |
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | PASS | 203166a2 | 2026-12-05 | |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | PASS | fe8c21e8 | 2026-12-05 | |
-| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | PASS | | | Source dir is the same as choice file. |
+| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | PASS | 662614a0 | 2026-12-05 | Source dir is the same as choice file. |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | PASS | fa916a42 | 2026-12-05 | |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | PASS | | | |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS | | | |
