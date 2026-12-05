@@ -56,7 +56,7 @@
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | PASS | 8216 | 1998-11-03 | e8089d1a | 2026-12-05 | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS | 2115 | 1999-08-23 | c450c1c5 | 2026-12-05 | |
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS | 13237 | 2001-10-21 | bb120276 | 2026-12-05 | |
-| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | | | | | |
+| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | 2281 | 2000-12-26 | c2006f5d | 2026-12-05 | |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS | | | | | |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | PASS | | | | | |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS | | | | | |
