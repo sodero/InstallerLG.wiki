@@ -83,7 +83,7 @@
 | [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | FAIL | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | FAIL | Syntax: Install_Examples line 53: unexpected '(', expecting ')'. |
 | [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | PASS | |
-| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | ? | |
+| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | FAIL | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | ? | |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | ? | |
 | [rebound](http://aminet.net/game/actio/rebound.lha) | ? | ? | |
