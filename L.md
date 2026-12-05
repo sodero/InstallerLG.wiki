@@ -77,7 +77,7 @@
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | PASS | |
 | [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | PASS | |
-| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | ? | |
+| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | PASS | |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | ? | |
 | [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | ? | |
 | [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | ? | |
