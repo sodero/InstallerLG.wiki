@@ -40,7 +40,7 @@
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | 3536 | 2005-03-23 | 7055751f | 2026-12-05 | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | 2120 | 1998-07-25 | 333dcbf2 | 2026-12-05 | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | 2154 | 1997-07-09 | 34c6cb6f | 2026-12-05 | |
-| [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | | | | | |
+| [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | 2347 | 2003-01-01 | bf9f3a4c | 2026-12-05 | |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS | | | | | |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS | | | | | |
 | [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | PASS | | | | | |
