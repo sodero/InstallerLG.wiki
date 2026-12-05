@@ -42,6 +42,7 @@
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | FAIL | 2123 | 1995-05-16 | 26234390 | 2026-12-05 | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | 2074 | 1996-06-21 | 9edd5c78 | 2026-12-05 | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | 1833 | 2002-08-04 | f555283e | 2026-12-05 | |
+| [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | ? | PASS | 2423 | 2021-01-19 | e921c811 | 2026-12-06 | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | 2436 | 1996-12-06 | 7d0e145d | 2026-12-05 | |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | PASS | 1876 | 1996-11-20 | 851202d1 | 2026-12-05 | |
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | PASS | 2195 | 1996-06-24 | bb234dec | 2026-12-05 | |
