@@ -72,7 +72,7 @@
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | PASS | 1758 | 1998-05-06 | 06e6edae | 2026-12-05 | |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS | 2478 | 1998-09-24 | 72c38172 | 2026-12-05 | |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | PASS | 2835 | 2000-05-25 | e5523e5c | 2026-12-05 | |
-| [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS | | | | | |
+| [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS | 2457 | 2003-08-24 | 6334327b | 2026-12-05 | |
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS | | | | | |
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS | | | | | |
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS | | | | | |
