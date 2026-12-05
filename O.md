@@ -38,4 +38,4 @@
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | 1934 | 1998-01-23 | b6e14b07 | 2026-12-05 | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | 2548 | 1994-01-21 | dfd749a6 | 2026-12-05 | |
 | [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS | 2492 | 1996-01-03 | abd50fd9 | 2026-12-05 | |
-| [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS | | | | | |
+| [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS | 2416 | 1995-05-25 | 16fe8dfe | 2026-12-05 | |
