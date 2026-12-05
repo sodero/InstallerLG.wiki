@@ -79,7 +79,7 @@
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | 2135 | 1996-02-29 | 867e915c | 2026-12-05 | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | 2140 | 1998-12-01 | c4181cd3 | 2026-12-05 | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS | 3236 | 2006-05-22 | f711de78 | 2026-12-05 | |
-| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | | | | | |
+| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | 1983 | 1995-03-07 | a1dddb2c | 2026-12-05 | |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | | | | | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | | | | | |
 | [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | | | | | |
