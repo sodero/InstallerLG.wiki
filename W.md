@@ -1,98 +1,98 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | ? | FAIL | Syntax: Install_W-INFO_d line 20: unexpected SET. (+1 more) |
-| [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | SUCCESS | PASS | |
-| [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS | PASS | |
-| [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS | |
-| [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | PASS | |
-| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | PASS | |
-| [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | PASS | |
-| [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | PASS | |
-| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | FAILURE | FAIL | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 481: unexpected '(', expecting ')'. |
-| [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | PASS | |
-| [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | PASS | |
-| [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | |
-| [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | |
-| [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | ? | PASS | |
-| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | |
-| [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | PASS | |
-| [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | ? | PASS | |
-| [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | PASS | |
-| [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | ? | PASS | |
-| [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | ? | PASS | |
-| [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | SUCCESS | PASS | |
-| [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | SUCCESS | PASS | |
-| [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | SUCCESS | PASS | |
-| [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | SUCCESS | PASS | |
-| [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | SUCCESS | PASS | |
-| [WarpPNGdt](http://aminet.net/util/dtype/WarpPNGdt.lha) | SUCCESS | PASS | |
-| [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | SUCCESS | PASS | |
-| [WarpSCUMM_0_2_0](http://aminet.net/game/role/WarpSCUMM_0_2_0.lha) | ? | PASS | |
-| [WarpSDL_0_4usr](http://aminet.net/util/libs/WarpSDL_0_4usr.lha) | ? | PASS | |
-| [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | SUCCESS | PASS | |
-| [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | ? | PASS | |
-| [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | ? | PASS | |
-| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | PASS | |
-| [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | ? | PASS | |
-| [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | SUCCESS | PASS | |
-| [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | ? | PASS | |
-| [WebChat](http://aminet.net/util/rexx/WebChat.lha) | SUCCESS | PASS | |
-| [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | ? | PASS | |
-| [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | SUCCESS | PASS | |
-| [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | PASS | |
-| [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS | |
-| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | PASS | |
-| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? | |
-| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | PASS | |
-| [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | ? | PASS | |
-| [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | ? | FAIL | Syntax: WhizzHD-Install line 82: unexpected CAT. |
-| [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | ? | FAIL | Syntax: WhizzHD-Install line 184: unexpected CAT. |
-| [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS | PASS | |
-| [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS | |
-| [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS | |
-| [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS | PASS | |
-| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | PASS | |
-| [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | PASS | |
-| [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | PASS | |
-| [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | SUCCESS | PASS | |
-| [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS | PASS | |
-| [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | ? | PASS | |
-| [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | SUCCESS | PASS | |
-| [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | PASS | |
-| [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | PASS | |
-| [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | PASS | |
-| [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS | |
-| [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS | |
-| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | PASS | |
-| [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS | |
-| [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS | |
-| [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | PASS | |
-| [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | |
-| [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS | |
-| [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | PASS | |
-| [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS | |
-| [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | PASS | |
-| [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS | |
-| [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS | |
-| [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS | |
-| [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS | |
-| [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS | |
-| [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | |
-| [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | |
-| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | |
-| [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | |
-| [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | |
-| [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | FAIL | Syntax: Install line 163: unexpected NOREQ. |
-| [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS | |
-| [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | ? | |
-| [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | PASS | |
-| [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS | |
-| [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS | |
-| [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | PASS | |
-| [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | PASS | |
-| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
-| [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | PASS | |
-| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | PASS | |
-| [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | PASS | |
-| [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | PASS | |
-| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | ? | FAIL | | | Syntax: Install_W-INFO_d line 20: unexpected SET. (+1 more) |
+| [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | SUCCESS | PASS | | | |
+| [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS | PASS | | | |
+| [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS | | | |
+| [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | PASS | | | |
+| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | PASS | | | |
+| [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | PASS | | | |
+| [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | PASS | | | |
+| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | FAILURE | FAIL | | | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 481: unexpected '(', expecting ')'. |
+| [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | PASS | | | |
+| [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | PASS | | | |
+| [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | | | |
+| [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | | | |
+| [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | ? | PASS | | | |
+| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | | | |
+| [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | PASS | | | |
+| [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | ? | PASS | | | |
+| [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | PASS | | | |
+| [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | ? | PASS | | | |
+| [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | ? | PASS | | | |
+| [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | SUCCESS | PASS | | | |
+| [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | SUCCESS | PASS | | | |
+| [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | SUCCESS | PASS | | | |
+| [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | SUCCESS | PASS | | | |
+| [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | SUCCESS | PASS | | | |
+| [WarpPNGdt](http://aminet.net/util/dtype/WarpPNGdt.lha) | SUCCESS | PASS | | | |
+| [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | SUCCESS | PASS | | | |
+| [WarpSCUMM_0_2_0](http://aminet.net/game/role/WarpSCUMM_0_2_0.lha) | ? | PASS | | | |
+| [WarpSDL_0_4usr](http://aminet.net/util/libs/WarpSDL_0_4usr.lha) | ? | PASS | | | |
+| [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | SUCCESS | PASS | | | |
+| [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | ? | PASS | | | |
+| [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | ? | PASS | | | |
+| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | PASS | | | |
+| [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | ? | PASS | | | |
+| [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | SUCCESS | PASS | | | |
+| [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | ? | PASS | | | |
+| [WebChat](http://aminet.net/util/rexx/WebChat.lha) | SUCCESS | PASS | | | |
+| [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | ? | PASS | | | |
+| [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | SUCCESS | PASS | | | |
+| [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | PASS | | | |
+| [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS | | | |
+| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | PASS | | | |
+| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? | | | |
+| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | PASS | | | |
+| [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | ? | PASS | | | |
+| [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | ? | FAIL | | | Syntax: WhizzHD-Install line 82: unexpected CAT. |
+| [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | ? | FAIL | | | Syntax: WhizzHD-Install line 184: unexpected CAT. |
+| [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS | PASS | | | |
+| [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS | | | |
+| [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS | | | |
+| [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS | PASS | | | |
+| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | PASS | | | |
+| [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | PASS | | | |
+| [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | PASS | | | |
+| [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | SUCCESS | PASS | | | |
+| [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS | PASS | | | |
+| [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | ? | PASS | | | |
+| [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | SUCCESS | PASS | | | |
+| [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | PASS | | | |
+| [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | PASS | | | |
+| [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | PASS | | | |
+| [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS | | | |
+| [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS | | | |
+| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | PASS | | | |
+| [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS | | | |
+| [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS | | | |
+| [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | PASS | | | |
+| [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | | | |
+| [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS | | | |
+| [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | PASS | | | |
+| [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS | | | |
+| [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | PASS | | | |
+| [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS | | | |
+| [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS | | | |
+| [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS | | | |
+| [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS | | | |
+| [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS | | | |
+| [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | | | |
+| [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | | | |
+| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | | | |
+| [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | | | |
+| [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | | | |
+| [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | FAIL | | | Syntax: Install line 163: unexpected NOREQ. |
+| [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS | | | |
+| [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | ? | | | |
+| [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | PASS | | | |
+| [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS | | | |
+| [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS | | | |
+| [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | PASS | | | |
+| [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | PASS | | | |
+| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | | | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
+| [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | PASS | | | |
+| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | PASS | | | |
+| [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | PASS | | | |
+| [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | PASS | | | |
+| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | PASS | | | |

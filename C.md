@@ -1,210 +1,210 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [CA36](http://aminet.net/util/wb/CA36.lha) | ? | PASS | |
-| [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS | |
-| [CASrc](http://aminet.net/util/wb/CASrc.lha) | ? | PASS | |
-| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | |
-| [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | |
-| [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS | |
-| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | |
-| [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | PASS | |
-| [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | |
-| [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS | |
-| [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | PASS | |
-| [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | FAILURE | FAIL | (infos) in (tackon). Syntax: Installer_script line 775: unexpected '(', expecting ')'. |
-| [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | ? | FAIL | Syntax: Installer_script line 821: unexpected '(', expecting ')'. |
-| [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | PASS | |
-| [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | FAIL | Syntax: Installer_script line 864: unexpected '(', expecting ')'. |
-| [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | PASS | |
-| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | |
-| [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | PASS | |
-| [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS | |
-| [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | PASS | |
-| [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | PASS | |
-| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | |
-| [CFME](http://aminet.net/game/edit/CFME.lha) | ? | PASS | |
-| [CFNC](http://aminet.net/game/data/CFNC.lha) | ? | PASS | |
-| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS | PASS | |
-| [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | ? | FAIL | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. (+1 more) |
-| [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | ? | FAIL | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. (+1 more) |
-| [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | ? | FAIL | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. (+1 more) |
-| [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | ? | PASS | |
-| [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | ? | PASS | |
-| [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | SUCCESS | PASS | |
-| [CManager](http://aminet.net/comm/misc/CManager.lha) | ? | PASS | |
-| [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | ? | PASS | |
-| [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | PASS | |
-| [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | ? | PASS | |
-| [CP](http://aminet.net/misc/kids/CP.lha) | ? | PASS | |
-| [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | PASS | |
-| [CV101](http://aminet.net/util/boot/CV101.lha) | SUCCESS | PASS | |
-| [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | |
-| [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | |
-| [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | |
-| [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | |
-| [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS | |
-| [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS | |
-| [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE | PASS | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
-| [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | PASS | |
-| [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | PASS | |
-| [Canon31](http://aminet.net/driver/print/Canon31.lha) | ? | PASS | |
-| [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | PASS | |
-| [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | ? | PASS | |
-| [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | ? | PASS | |
-| [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | ? | PASS | |
-| [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | SUCCESS | PASS | |
-| [Catapults](http://aminet.net/game/2play/Catapults.lha) | ? | PASS | |
-| [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | ? | PASS | |
-| [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | SUCCESS | PASS | |
-| [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | PASS | |
-| [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS | |
-| [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS | |
-| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | |
-| [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | PASS | |
-| [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | PASS | |
-| [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS | |
-| [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS | |
-| [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | PASS | |
-| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | PASS | |
-| [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | PASS | |
-| [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | ? | PASS | |
-| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | PASS | |
-| [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | SUCCESS | PASS | |
-| [Chooser](http://aminet.net/util/misc/Chooser.lha) | ? | PASS | |
-| [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | |
-| [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | PASS | |
-| [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | |
-| [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | |
-| [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | |
-| [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS | |
-| [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS | |
-| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | PASS | |
-| [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | PASS | |
-| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS | |
-| [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS | |
-| [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS | PASS | |
-| [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS | |
-| [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS | |
-| [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | |
-| [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | |
-| [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS | |
-| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | FAIL | Syntax: Instaluj Colonization PL line 173: unexpected HELP. |
-| [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | |
-| [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | |
-| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | |
-| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | |
-| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | Syntax: Install line 63: unexpected DEST, expecting ALL. |
-| [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | PASS | |
-| [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | |
-| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | |
-| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | PASS | |
-| [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | |
-| [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | PASS | |
-| [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS | PASS | |
-| [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | PASS | |
-| [Convert](http://aminet.net/util/app/Convert.lha) | ? | PASS | |
-| [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | PASS | |
-| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | PASS | |
-| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | PASS | |
-| [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS | PASS | |
-| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | PASS | |
-| [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | PASS | |
-| [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | ? | PASS | |
-| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | PASS | |
-| [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | ? | PASS | |
-| [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | ? | PASS | |
-| [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | ? | PASS | |
-| [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | PASS | |
-| [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | PASS | |
-| [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | ? | PASS | |
-| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | PASS | |
-| [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | ? | PASS | |
-| [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | ? | PASS | |
-| [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | ? | PASS | |
-| [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | SUCCESS | PASS | |
-| [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | FAIL | Syntax: Install Cut'n'Paste line 284: unexpected QUIET. |
-| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS | |
-| [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | PASS | |
-| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS | |
-| [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | PASS | |
-| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS | PASS | |
-| [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | PASS | |
-| [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | ? | PASS | |
-| [CyberClock_deu](http://aminet.net/util/time/CyberClock_deu.lha) | ? | PASS | |
-| [CyberClock_fra](http://aminet.net/util/time/CyberClock_fra.lha) | ? | PASS | |
-| [CyberClock_ita](http://aminet.net/util/time/CyberClock_ita.lha) | ? | PASS | |
-| [CyberClock_mag](http://aminet.net/util/time/CyberClock_mag.lha) | ? | PASS | |
-| [CyberClock_pol](http://aminet.net/util/time/CyberClock_pol.lha) | ? | PASS | |
-| [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | ? | PASS | |
-| [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | ? | PASS | |
-| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | ? | PASS | |
-| [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | ? | PASS | |
-| [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | ? | PASS | |
-| [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | ? | PASS | |
-| [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | ? | FAIL | Syntax: CGXV3_Install line 604: unexpected PROMPT. (+1 more) |
-| [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | ? | FAIL | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
-| [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | ? | FAIL | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
-| [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | FAIL | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
-| [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | PASS | |
-| [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS | |
-| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | |
-| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | FAILURE | FAIL | Reserved keyword (reboot) as variable name. Syntax: Install_CV64-3D line 952: unexpected REBOOT, expecting SYM or DEFAULT. |
-| [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | FAIL | Syntax: cgxv3_install line 602: unexpected PROMPT. |
-| [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | SUCCESS | PASS | |
-| [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | ? | FAIL | Syntax: CGXV4_G-Rex_Update line 214: unexpected PROMPT. |
-| [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | SUCCESS | PASS | |
-| [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | ? | PASS | |
-| [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | PASS | |
-| [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | PASS | |
-| [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | PASS | |
-| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | PASS | |
-| [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | ? | PASS | |
-| [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | ? | PASS | |
-| [Czech](http://aminet.net/text/misc/Czech.lha) | ? | PASS | |
-| [calculus](http://aminet.net/misc/math/calculus.lha) | ? | PASS | |
-| [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | PASS | |
-| [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | |
-| [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS | |
-| [capus2](http://aminet.net/dev/e/capus2.lha) | ? | FAIL | Syntax: Install-CxXref line 62: unexpected SYM, expecting ')' at 'Extras'. (+1 more) |
-| [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS | |
-| [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | |
-| [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | PASS | |
-| [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | ? | PASS | |
-| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS | |
-| [cdp506](http://aminet.net/disk/misc/cdp506.lha) | ? | PASS | |
-| [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | PASS | |
-| [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS | PASS | |
-| [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | ? | PASS | |
-| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL | Syntax: Install line 415: unexpected NOREQ. |
-| [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | PASS | |
-| [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS | |
-| [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | PASS | |
-| [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | |
-| [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
-| [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | |
-| [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | |
-| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
-| [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS | |
-| [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | |
-| [classaction](http://aminet.net/util/wb/classaction.lha) | ? | PASS | |
-| [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | PASS | |
-| [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | |
-| [clipper](http://aminet.net/util/wb/clipper.lha) | SUCCESS | PASS | |
-| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS | |
-| [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | FAIL | Syntax: InstallCNet_Dist line 616: unexpected HELP. |
-| [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | |
-| [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | |
-| [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | ? | |
-| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | |
-| [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS | |
-| [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | PASS | |
-| [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | |
-| [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | |
-| [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | PASS | |
-| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | PASS | |
-| [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | |
-| [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | PASS | |
-| [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | |
-| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | PASS | |
-| [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | ? | PASS | |
-| [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | SUCCESS | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [CA36](http://aminet.net/util/wb/CA36.lha) | ? | PASS | | | |
+| [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS | | | |
+| [CASrc](http://aminet.net/util/wb/CASrc.lha) | ? | PASS | | | |
+| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | | | |
+| [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | | | |
+| [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS | | | |
+| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | | | |
+| [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | PASS | | | |
+| [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | | | |
+| [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS | | | |
+| [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | PASS | | | |
+| [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | FAILURE | FAIL | | | (infos) in (tackon). Syntax: Installer_script line 775: unexpected '(', expecting ')'. |
+| [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | ? | FAIL | | | Syntax: Installer_script line 821: unexpected '(', expecting ')'. |
+| [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | PASS | | | |
+| [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | FAIL | | | Syntax: Installer_script line 864: unexpected '(', expecting ')'. |
+| [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | PASS | | | |
+| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | | | |
+| [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | PASS | | | |
+| [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS | | | |
+| [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | PASS | | | |
+| [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | PASS | | | |
+| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | | | |
+| [CFME](http://aminet.net/game/edit/CFME.lha) | ? | PASS | | | |
+| [CFNC](http://aminet.net/game/data/CFNC.lha) | ? | PASS | | | |
+| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS | PASS | | | |
+| [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | ? | FAIL | | | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. (+1 more) |
+| [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | ? | FAIL | | | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. (+1 more) |
+| [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | ? | FAIL | | | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. (+1 more) |
+| [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | ? | PASS | | | |
+| [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | ? | PASS | | | |
+| [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | SUCCESS | PASS | | | |
+| [CManager](http://aminet.net/comm/misc/CManager.lha) | ? | PASS | | | |
+| [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | ? | PASS | | | |
+| [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | PASS | | | |
+| [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | ? | PASS | | | |
+| [CP](http://aminet.net/misc/kids/CP.lha) | ? | PASS | | | |
+| [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | PASS | | | |
+| [CV101](http://aminet.net/util/boot/CV101.lha) | SUCCESS | PASS | | | |
+| [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | | | |
+| [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | | | |
+| [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | | | |
+| [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | | | |
+| [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS | | | |
+| [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS | | | |
+| [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE | PASS | | | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
+| [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | PASS | | | |
+| [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | PASS | | | |
+| [Canon31](http://aminet.net/driver/print/Canon31.lha) | ? | PASS | | | |
+| [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | PASS | | | |
+| [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | ? | PASS | | | |
+| [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | ? | PASS | | | |
+| [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | ? | PASS | | | |
+| [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | SUCCESS | PASS | | | |
+| [Catapults](http://aminet.net/game/2play/Catapults.lha) | ? | PASS | | | |
+| [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | ? | PASS | | | |
+| [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | SUCCESS | PASS | | | |
+| [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | PASS | | | |
+| [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS | | | |
+| [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS | | | |
+| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | | | |
+| [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | PASS | | | |
+| [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | PASS | | | |
+| [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS | | | |
+| [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS | | | |
+| [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | PASS | | | |
+| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | PASS | | | |
+| [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | PASS | | | |
+| [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | ? | PASS | | | |
+| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | PASS | | | |
+| [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | SUCCESS | PASS | | | |
+| [Chooser](http://aminet.net/util/misc/Chooser.lha) | ? | PASS | | | |
+| [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | | | |
+| [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | PASS | | | |
+| [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | | | |
+| [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | | | |
+| [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | | | |
+| [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS | | | |
+| [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS | | | |
+| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | PASS | | | |
+| [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | PASS | | | |
+| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS | | | |
+| [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS | | | |
+| [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS | PASS | | | |
+| [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS | | | |
+| [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS | | | |
+| [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | | | |
+| [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | | | |
+| [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS | | | |
+| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | FAIL | | | Syntax: Instaluj Colonization PL line 173: unexpected HELP. |
+| [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | | | |
+| [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | | | |
+| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | | | |
+| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | | | |
+| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | | | Syntax: Install line 63: unexpected DEST, expecting ALL. |
+| [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | PASS | | | |
+| [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | | | |
+| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | | | |
+| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | PASS | | | |
+| [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | | | |
+| [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | PASS | | | |
+| [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS | PASS | | | |
+| [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | PASS | | | |
+| [Convert](http://aminet.net/util/app/Convert.lha) | ? | PASS | | | |
+| [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | PASS | | | |
+| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | PASS | | | |
+| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | PASS | | | |
+| [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS | PASS | | | |
+| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | PASS | | | |
+| [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | PASS | | | |
+| [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | ? | PASS | | | |
+| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | PASS | | | |
+| [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | ? | PASS | | | |
+| [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | ? | PASS | | | |
+| [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | ? | PASS | | | |
+| [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | PASS | | | |
+| [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | PASS | | | |
+| [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | ? | PASS | | | |
+| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | PASS | | | |
+| [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | ? | PASS | | | |
+| [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | ? | PASS | | | |
+| [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | ? | PASS | | | |
+| [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | SUCCESS | PASS | | | |
+| [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | FAIL | | | Syntax: Install Cut'n'Paste line 284: unexpected QUIET. |
+| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS | | | |
+| [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | PASS | | | |
+| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS | | | |
+| [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | PASS | | | |
+| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS | PASS | | | |
+| [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | PASS | | | |
+| [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | ? | PASS | | | |
+| [CyberClock_deu](http://aminet.net/util/time/CyberClock_deu.lha) | ? | PASS | | | |
+| [CyberClock_fra](http://aminet.net/util/time/CyberClock_fra.lha) | ? | PASS | | | |
+| [CyberClock_ita](http://aminet.net/util/time/CyberClock_ita.lha) | ? | PASS | | | |
+| [CyberClock_mag](http://aminet.net/util/time/CyberClock_mag.lha) | ? | PASS | | | |
+| [CyberClock_pol](http://aminet.net/util/time/CyberClock_pol.lha) | ? | PASS | | | |
+| [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | ? | PASS | | | |
+| [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | ? | PASS | | | |
+| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | ? | PASS | | | |
+| [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | ? | PASS | | | |
+| [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | ? | PASS | | | |
+| [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | ? | PASS | | | |
+| [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | ? | FAIL | | | Syntax: CGXV3_Install line 604: unexpected PROMPT. (+1 more) |
+| [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | ? | FAIL | | | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
+| [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | ? | FAIL | | | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
+| [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | FAIL | | | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
+| [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | PASS | | | |
+| [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS | | | |
+| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | | | |
+| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | FAILURE | FAIL | | | Reserved keyword (reboot) as variable name. Syntax: Install_CV64-3D line 952: unexpected REBOOT, expecting SYM or DEFAULT. |
+| [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | FAIL | | | Syntax: cgxv3_install line 602: unexpected PROMPT. |
+| [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | SUCCESS | PASS | | | |
+| [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | ? | FAIL | | | Syntax: CGXV4_G-Rex_Update line 214: unexpected PROMPT. |
+| [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | SUCCESS | PASS | | | |
+| [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | ? | PASS | | | |
+| [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | PASS | | | |
+| [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | PASS | | | |
+| [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | PASS | | | |
+| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | PASS | | | |
+| [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | ? | PASS | | | |
+| [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | ? | PASS | | | |
+| [Czech](http://aminet.net/text/misc/Czech.lha) | ? | PASS | | | |
+| [calculus](http://aminet.net/misc/math/calculus.lha) | ? | PASS | | | |
+| [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | PASS | | | |
+| [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | | | |
+| [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS | | | |
+| [capus2](http://aminet.net/dev/e/capus2.lha) | ? | FAIL | | | Syntax: Install-CxXref line 62: unexpected SYM, expecting ')' at 'Extras'. (+1 more) |
+| [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS | | | |
+| [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | | | |
+| [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | PASS | | | |
+| [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | ? | PASS | | | |
+| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS | | | |
+| [cdp506](http://aminet.net/disk/misc/cdp506.lha) | ? | PASS | | | |
+| [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | PASS | | | |
+| [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS | PASS | | | |
+| [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | ? | PASS | | | |
+| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL | | | Syntax: Install line 415: unexpected NOREQ. |
+| [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | PASS | | | |
+| [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS | | | |
+| [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | PASS | | | |
+| [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | | | |
+| [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | | | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
+| [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | | | |
+| [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | | | |
+| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | | | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
+| [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS | | | |
+| [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | | | |
+| [classaction](http://aminet.net/util/wb/classaction.lha) | ? | PASS | | | |
+| [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | PASS | | | |
+| [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | | | |
+| [clipper](http://aminet.net/util/wb/clipper.lha) | SUCCESS | PASS | | | |
+| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS | | | |
+| [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | FAIL | | | Syntax: InstallCNet_Dist line 616: unexpected HELP. |
+| [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | | | |
+| [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | | | |
+| [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | ? | | | |
+| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | | | |
+| [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS | | | |
+| [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | PASS | | | |
+| [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | | | |
+| [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | | | |
+| [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | PASS | | | |
+| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | PASS | | | |
+| [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | | | |
+| [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | PASS | | | |
+| [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | | | |
+| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | PASS | | | |
+| [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | ? | PASS | | | |
+| [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | SUCCESS | PASS | | | |

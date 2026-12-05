@@ -1,235 +1,235 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | ? | PASS | |
-| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | PASS | |
-| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | PASS | |
-| [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | PASS | |
-| [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | PASS | |
-| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | PASS | |
-| [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | PASS | |
-| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS | |
-| [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | PASS | |
-| [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS | |
-| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS | |
-| [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | PASS | |
-| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | FAIL | Syntax: ConfigPC2Amiga line 319: unexpected RESIDENT. (+1 more) |
-| [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | ? | PASS | |
-| [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | PASS | |
-| [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | PASS | |
-| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | FAILURE | FAIL | Unterminated (source) in (copyfiles). Syntax: Install line 135: unexpected PATTERN, expecting ALL. |
-| [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS | |
-| [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS | |
-| [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | FAIL | Syntax: ProcessEvents13.install line 197: unexpected DEFAULT. |
-| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | PASS | |
-| [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS | |
-| [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | PASS | |
-| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | FAIL | Syntax: PGP-Installer-Script line 473: unexpected SYM, expecting ')' at 'advancedcpu'. |
-| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | |
-| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | PASS | |
-| [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | PASS | |
-| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS | |
-| [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | PASS | |
-| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | PASS | |
-| [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | PASS | |
-| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | PASS | |
-| [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | PASS | |
-| [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | PASS | |
-| [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | FAIL | Syntax: Install_PNG-Box line 32: unexpected SET. |
-| [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | PASS | |
-| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | PASS | |
-| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | PASS | |
-| [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS | |
-| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS | |
-| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | PASS | |
-| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | PASS | |
-| [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | PASS | |
-| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | FAIL | Syntax: Install_PPMS line 140: unexpected COMMAND. |
-| [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | PASS | |
-| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | PASS | |
-| [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | PASS | |
-| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | PASS | |
-| [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | PASS | |
-| [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | PASS | |
-| [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS | PASS | |
-| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | PASS | |
-| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | PASS | |
-| [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | PASS | |
-| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | PASS | |
-| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | PASS | |
-| [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | PASS | |
-| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | |
-| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | PASS | |
-| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS | |
-| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
-| [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS | |
-| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | |
-| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | |
-| [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | |
-| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | |
-| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | PASS | |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | FAIL | Syntax: Install_PM5 line 79: unexpected SET. |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | FAIL | Broken beyond the scope of this table. Syntax: Install_PM5 line 79: unexpected SET. |
-| [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | PASS | |
-| [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | PASS | |
-| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | PASS | |
-| [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | PASS | |
-| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | FAIL | (safe) in (cat). Syntax: InstallPicasso96 line 5073: unexpected SAFE. |
-| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS | |
-| [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | PASS | |
-| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | FAIL | Syntax: PictureDT-V43/Install line 202: unexpected DEST, expecting ALL. |
-| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | PASS | |
-| [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | PASS | |
-| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | |
-| [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | |
-| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | |
-| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | ? | |
-| [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | ? | |
-| [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | ? | |
-| [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | PASS | |
-| [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | PASS | |
-| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | SUCCESS | PASS | |
-| [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | PASS | |
-| [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | PASS | |
-| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS | |
-| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | |
-| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | |
-| [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | PASS | |
-| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | FAIL | Syntax: Install_PowerCache line 910: unexpected PROMPT. |
-| [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | PASS | |
-| [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | PASS | |
-| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | FAIL | Syntax: AMINET14 line 33: unexpected SET. (+2 more) |
-| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | PASS | |
-| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | |
-| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | |
-| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | PASS | |
-| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS | |
-| [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | PASS | |
-| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | PASS | |
-| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | PASS | |
-| [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | PASS | |
-| [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | PASS | |
-| [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | PASS | |
-| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | |
-| [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS | |
-| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL | Syntax: Install_PPW line 15: unexpected SYM at 'force'. |
-| [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | PASS | |
-| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | |
-| [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | PASS | |
-| [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | PASS | |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | FAIL | (set) embedded in (choices). Syntax: Protracker-Install line 64: unexpected SET. (+1 more) |
-| [Publican](http://aminet.net/util/misc/Publican.lha) | ? | PASS | |
-| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | |
-| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | |
-| [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | PASS | |
-| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | |
-| [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | PASS | |
-| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | PASS | |
-| [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | PASS | |
-| [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | ? | PASS | |
-| [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS | |
-| [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | PASS | |
-| [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | PASS | |
-| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | PASS | |
-| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | PASS | |
-| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS | |
-| [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | PASS | |
-| [parent](http://aminet.net/util/dopus/parent.lha) | ? | PASS | |
-| [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS | |
-| [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | PASS | |
-| [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS | |
-| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | |
-| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | PASS | |
-| [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | PASS | |
-| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | |
-| [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | PASS | |
-| [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | PASS | |
-| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | PASS | |
-| [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | PASS | |
-| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | PASS | |
-| [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? | |
-| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | PASS | |
-| [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | PASS | |
-| [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | ? | PASS | |
-| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | PASS | |
-| [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | ? | PASS | |
-| [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | ? | PASS | |
-| [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | ? | PASS | |
-| [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | ? | PASS | |
-| [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | ? | PASS | |
-| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | ? | PASS | |
-| [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | ? | PASS | |
-| [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | ? | PASS | |
-| [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | ? | PASS | |
-| [pgs31b5](http://aminet.net/text/dtp/pgs31b5.lha) | ? | PASS | |
-| [pgs32b59](http://aminet.net/text/dtp/pgs32b59.lha) | ? | PASS | |
-| [pgs32b69](http://aminet.net/text/dtp/pgs32b69.lha) | ? | PASS | |
-| [pgs32b71](http://aminet.net/text/dtp/pgs32b71.lha) | ? | PASS | |
-| [pgs32b72](http://aminet.net/text/dtp/pgs32b72.lha) | ? | PASS | |
-| [pgs32b79](http://aminet.net/text/dtp/pgs32b79.lha) | ? | PASS | |
-| [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | ? | PASS | |
-| [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | ? | PASS | |
-| [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | ? | PASS | |
-| [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | ? | PASS | |
-| [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | ? | PASS | |
-| [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | ? | PASS | |
-| [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | ? | PASS | |
-| [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | ? | PASS | |
-| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | ? | PASS | |
-| [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | ? | PASS | |
-| [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | ? | PASS | |
-| [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | ? | PASS | |
-| [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | PASS | |
-| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | PASS | |
-| [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | PASS | |
-| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | FAIL | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' at 'pine-install'. |
-| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS | |
-| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | PASS | |
-| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | PASS | |
-| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | PASS | |
-| [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | PASS | |
-| [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS | |
-| [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | PASS | |
-| [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS | |
-| [plone](http://aminet.net/mus/play/plone.lha) | ? | PASS | |
-| [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | PASS | |
-| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | PASS | |
-| [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | PASS | |
-| [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | PASS | |
-| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS | |
-| [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS | |
-| [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | PASS | |
-| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS | |
-| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS | |
-| [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS | |
-| [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | PASS | |
-| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | |
-| [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS | |
-| [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | PASS | |
-| [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | PASS | |
-| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? | |
-| [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | PASS | |
-| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? | |
-| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | PASS | |
-| [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | PASS | |
-| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | ? | |
-| [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | ? | |
-| [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | PASS | |
-| [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS | PASS | |
-| [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | PASS | |
-| [prism2](http://aminet.net/driver/net/prism2.lha) | ? | PASS | |
-| [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | PASS | |
-| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS | |
-| [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | PASS | |
-| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS | |
-| [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS | |
-| [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | PASS | |
-| [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | PASS | |
-| [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS | |
-| [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | |
-| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | |
-| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | |
-| [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
-| [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | |
-| [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS | |
-| [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS | |
-| [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | FAIL | (prompt) in (working). Syntax: InstallPV line 452: unexpected PROMPT. |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | ? | PASS | | | |
+| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | PASS | | | |
+| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | PASS | | | |
+| [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | PASS | | | |
+| [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | PASS | | | |
+| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | PASS | | | |
+| [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | PASS | | | |
+| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS | | | |
+| [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | PASS | | | |
+| [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS | | | |
+| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS | | | |
+| [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | PASS | | | |
+| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | FAIL | | | Syntax: ConfigPC2Amiga line 319: unexpected RESIDENT. (+1 more) |
+| [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | ? | PASS | | | |
+| [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | PASS | | | |
+| [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | PASS | | | |
+| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | FAILURE | FAIL | | | Unterminated (source) in (copyfiles). Syntax: Install line 135: unexpected PATTERN, expecting ALL. |
+| [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS | | | |
+| [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS | | | |
+| [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | FAIL | | | Syntax: ProcessEvents13.install line 197: unexpected DEFAULT. |
+| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | PASS | | | |
+| [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS | | | |
+| [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | PASS | | | |
+| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | FAIL | | | Syntax: PGP-Installer-Script line 473: unexpected SYM, expecting ')' at 'advancedcpu'. |
+| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | | | |
+| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | PASS | | | |
+| [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | PASS | | | |
+| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS | | | |
+| [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | PASS | | | |
+| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | PASS | | | |
+| [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | PASS | | | |
+| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | PASS | | | |
+| [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | PASS | | | |
+| [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | PASS | | | |
+| [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | FAIL | | | Syntax: Install_PNG-Box line 32: unexpected SET. |
+| [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | PASS | | | |
+| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | PASS | | | |
+| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | PASS | | | |
+| [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS | | | |
+| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS | | | |
+| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | PASS | | | |
+| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | PASS | | | |
+| [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | PASS | | | |
+| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | FAIL | | | Syntax: Install_PPMS line 140: unexpected COMMAND. |
+| [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | PASS | | | |
+| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | PASS | | | |
+| [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | PASS | | | |
+| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | PASS | | | |
+| [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | PASS | | | |
+| [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | PASS | | | |
+| [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS | PASS | | | |
+| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | PASS | | | |
+| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | PASS | | | |
+| [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | PASS | | | |
+| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | PASS | | | |
+| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | PASS | | | |
+| [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | PASS | | | |
+| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | | | |
+| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | PASS | | | |
+| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS | | | |
+| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | | | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
+| [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS | | | |
+| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | | | |
+| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | | | |
+| [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | | | |
+| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | | | |
+| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | PASS | | | |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | FAIL | | | Syntax: Install_PM5 line 79: unexpected SET. |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | FAIL | | | Broken beyond the scope of this table. Syntax: Install_PM5 line 79: unexpected SET. |
+| [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | PASS | | | |
+| [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | PASS | | | |
+| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | PASS | | | |
+| [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | PASS | | | |
+| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | FAIL | | | (safe) in (cat). Syntax: InstallPicasso96 line 5073: unexpected SAFE. |
+| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS | | | |
+| [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | PASS | | | |
+| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | FAIL | | | Syntax: PictureDT-V43/Install line 202: unexpected DEST, expecting ALL. |
+| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | PASS | | | |
+| [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | PASS | | | |
+| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | | | |
+| [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | | | |
+| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | | | |
+| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | ? | | | |
+| [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | ? | | | |
+| [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | ? | | | |
+| [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | PASS | | | |
+| [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | PASS | | | |
+| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | SUCCESS | PASS | | | |
+| [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | PASS | | | |
+| [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | PASS | | | |
+| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS | | | |
+| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | | | |
+| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | | | |
+| [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | PASS | | | |
+| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | FAIL | | | Syntax: Install_PowerCache line 910: unexpected PROMPT. |
+| [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | PASS | | | |
+| [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | PASS | | | |
+| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | FAIL | | | Syntax: AMINET14 line 33: unexpected SET. (+2 more) |
+| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | PASS | | | |
+| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | | | |
+| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | | | |
+| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | PASS | | | |
+| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS | | | |
+| [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | PASS | | | |
+| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | PASS | | | |
+| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | PASS | | | |
+| [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | PASS | | | |
+| [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | PASS | | | |
+| [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | PASS | | | |
+| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | | | |
+| [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS | | | |
+| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL | | | Syntax: Install_PPW line 15: unexpected SYM at 'force'. |
+| [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | PASS | | | |
+| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | | | |
+| [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | PASS | | | |
+| [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | PASS | | | |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | FAIL | | | (set) embedded in (choices). Syntax: Protracker-Install line 64: unexpected SET. (+1 more) |
+| [Publican](http://aminet.net/util/misc/Publican.lha) | ? | PASS | | | |
+| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | | | |
+| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | | | |
+| [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | PASS | | | |
+| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | | | |
+| [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | PASS | | | |
+| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | PASS | | | |
+| [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | PASS | | | |
+| [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | ? | PASS | | | |
+| [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS | | | |
+| [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | PASS | | | |
+| [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | PASS | | | |
+| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | PASS | | | |
+| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | PASS | | | |
+| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS | | | |
+| [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | PASS | | | |
+| [parent](http://aminet.net/util/dopus/parent.lha) | ? | PASS | | | |
+| [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS | | | |
+| [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | PASS | | | |
+| [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS | | | |
+| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | | | |
+| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | PASS | | | |
+| [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | PASS | | | |
+| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | | | |
+| [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | PASS | | | |
+| [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | PASS | | | |
+| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | PASS | | | |
+| [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | PASS | | | |
+| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | PASS | | | |
+| [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? | | | |
+| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | PASS | | | |
+| [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | PASS | | | |
+| [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | ? | PASS | | | |
+| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | PASS | | | |
+| [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | ? | PASS | | | |
+| [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | ? | PASS | | | |
+| [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | ? | PASS | | | |
+| [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | ? | PASS | | | |
+| [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | ? | PASS | | | |
+| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | ? | PASS | | | |
+| [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | ? | PASS | | | |
+| [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | ? | PASS | | | |
+| [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | ? | PASS | | | |
+| [pgs31b5](http://aminet.net/text/dtp/pgs31b5.lha) | ? | PASS | | | |
+| [pgs32b59](http://aminet.net/text/dtp/pgs32b59.lha) | ? | PASS | | | |
+| [pgs32b69](http://aminet.net/text/dtp/pgs32b69.lha) | ? | PASS | | | |
+| [pgs32b71](http://aminet.net/text/dtp/pgs32b71.lha) | ? | PASS | | | |
+| [pgs32b72](http://aminet.net/text/dtp/pgs32b72.lha) | ? | PASS | | | |
+| [pgs32b79](http://aminet.net/text/dtp/pgs32b79.lha) | ? | PASS | | | |
+| [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | ? | PASS | | | |
+| [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | ? | PASS | | | |
+| [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | ? | PASS | | | |
+| [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | ? | PASS | | | |
+| [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | ? | PASS | | | |
+| [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | ? | PASS | | | |
+| [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | ? | PASS | | | |
+| [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | ? | PASS | | | |
+| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | ? | PASS | | | |
+| [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | ? | PASS | | | |
+| [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | ? | PASS | | | |
+| [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | ? | PASS | | | |
+| [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | PASS | | | |
+| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | PASS | | | |
+| [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | PASS | | | |
+| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | FAIL | | | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' at 'pine-install'. |
+| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS | | | |
+| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | PASS | | | |
+| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | PASS | | | |
+| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | PASS | | | |
+| [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | PASS | | | |
+| [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS | | | |
+| [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | PASS | | | |
+| [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS | | | |
+| [plone](http://aminet.net/mus/play/plone.lha) | ? | PASS | | | |
+| [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | PASS | | | |
+| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | PASS | | | |
+| [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | PASS | | | |
+| [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | PASS | | | |
+| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS | | | |
+| [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS | | | |
+| [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | PASS | | | |
+| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS | | | |
+| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS | | | |
+| [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS | | | |
+| [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | PASS | | | |
+| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | | | |
+| [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS | | | |
+| [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | PASS | | | |
+| [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | PASS | | | |
+| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? | | | |
+| [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | PASS | | | |
+| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? | | | |
+| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | PASS | | | |
+| [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | PASS | | | |
+| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | ? | | | |
+| [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | ? | | | |
+| [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | PASS | | | |
+| [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS | PASS | | | |
+| [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | PASS | | | |
+| [prism2](http://aminet.net/driver/net/prism2.lha) | ? | PASS | | | |
+| [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | PASS | | | |
+| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS | | | |
+| [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | PASS | | | |
+| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS | | | |
+| [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS | | | |
+| [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | PASS | | | |
+| [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | PASS | | | |
+| [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS | | | |
+| [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | | | |
+| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | | | |
+| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | | | |
+| [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | | | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
+| [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | | | |
+| [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS | | | |
+| [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS | | | |
+| [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | FAIL | | | (prompt) in (working). Syntax: InstallPV line 452: unexpected PROMPT. |

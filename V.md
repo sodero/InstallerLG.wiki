@@ -1,93 +1,93 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS | PASS | |
-| [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS | |
-| [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS | |
-| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | FAIL | Syntax: VirtualFloppy_V1.4/Deutsch/Install line 123: unexpected '(', expecting ')'. (+1 more) |
-| [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | PASS | |
-| [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS | PASS | |
-| [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | PASS | |
-| [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | FAIL | Syntax: Install line 517: unexpected HELP. |
-| [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS | PASS | |
-| [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | PASS | |
-| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS | |
-| [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | PASS | |
-| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS | |
-| [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | FAIL | Syntax: install-script line 98: unexpected '(', expecting ')'. |
-| [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS | |
-| [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS | |
-| [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | PASS | |
-| [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS | PASS | |
-| [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | PASS | |
-| [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | PASS | |
-| [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | ? | FAIL | Syntax: VersCheckInstallScript line 36: unexpected '(', expecting SYM or ')'. |
-| [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | PASS | |
-| [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | SUCCESS | PASS | |
-| [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS | PASS | |
-| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS | PASS | |
-| [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | PASS | |
-| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS | |
-| [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | PASS | |
-| [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS | |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | FAIL | Unterminated (help). Syntax: Install ViewCSV line 30: unexpected DEFAULT. |
-| [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | PASS | |
-| [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | PASS | |
-| [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | PASS | |
-| [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | ? | PASS | |
-| [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | SUCCESS | ? | |
-| [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | SUCCESS | ? | |
-| [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | SUCCESS | ? | |
-| [Vim_8.1-ppc-morphos](http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha) | SUCCESS | ? | |
-| [Vim_8.2-i386-aros](http://aminet.net/text/edit/Vim_8.2-i386-aros.lha) | SUCCESS | ? | |
-| [Vim_8.2-ppc-amigaos](http://aminet.net/text/edit/Vim_8.2-ppc-amigaos.lha) | SUCCESS | ? | |
-| [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | SUCCESS | ? | |
-| [Vinci26](http://aminet.net/text/show/Vinci26.lha) | ? | PASS | |
-| [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | PASS | |
-| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | PASS | |
-| [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS | |
-| [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS | |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | FAIL | Embedded (infos) in dest option. Syntax: install-script line 98: unexpected '(', expecting ')'. |
-| [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS | |
-| [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS | |
-| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | PASS | |
-| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | PASS | |
-| [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | ? | PASS | |
-| [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | PASS | |
-| [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | PASS | |
-| [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS | |
-| [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS | |
-| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | |
-| [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS | |
-| [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | PASS | |
-| [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS | |
-| [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | PASS | |
-| [vahunz](http://aminet.net/dev/misc/vahunz.lha) | ? | PASS | |
-| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | PASS | |
-| [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | ? | PASS | |
-| [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | SUCCESS | PASS | |
-| [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | ? | PASS | |
-| [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | ? | PASS | |
-| [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | SUCCESS | PASS | |
-| [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | ? | PASS | |
-| [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | ? | PASS | |
-| [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | SUCCESS | PASS | |
-| [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | ? | PASS | |
-| [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS | |
-| [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS | |
-| [version](http://aminet.net/util/dopus/version.lha) | SUCCESS | PASS | |
-| [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS | |
-| [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | |
-| [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | |
-| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS | |
-| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | |
-| [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | |
-| [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | |
-| [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | |
-| [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | ? | ? | |
-| [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | ? | PASS | |
-| [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS | PASS | |
-| [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | ? | FAIL | Syntax: Install_Vokabi2 line 295: unexpected SYM, expecting '(' or ')' at '#AtLeast20'. |
-| [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | PASS | |
-| [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | PASS | |
-| [vscan31](http://aminet.net/util/virus/vscan31.lha) | ? | PASS | |
-| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS | PASS | | | |
+| [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS | | | |
+| [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS | | | |
+| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | FAIL | | | Syntax: VirtualFloppy_V1.4/Deutsch/Install line 123: unexpected '(', expecting ')'. (+1 more) |
+| [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | PASS | | | |
+| [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS | PASS | | | |
+| [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | PASS | | | |
+| [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | FAIL | | | Syntax: Install line 517: unexpected HELP. |
+| [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS | PASS | | | |
+| [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | PASS | | | |
+| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS | | | |
+| [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | PASS | | | |
+| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS | | | |
+| [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | FAIL | | | Syntax: install-script line 98: unexpected '(', expecting ')'. |
+| [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS | | | |
+| [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS | | | |
+| [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | PASS | | | |
+| [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS | PASS | | | |
+| [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | PASS | | | |
+| [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | PASS | | | |
+| [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | ? | FAIL | | | Syntax: VersCheckInstallScript line 36: unexpected '(', expecting SYM or ')'. |
+| [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | PASS | | | |
+| [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | SUCCESS | PASS | | | |
+| [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS | PASS | | | |
+| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS | PASS | | | |
+| [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | PASS | | | |
+| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS | | | |
+| [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | PASS | | | |
+| [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS | | | |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | FAIL | | | Unterminated (help). Syntax: Install ViewCSV line 30: unexpected DEFAULT. |
+| [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | PASS | | | |
+| [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | PASS | | | |
+| [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | PASS | | | |
+| [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | ? | PASS | | | |
+| [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | SUCCESS | ? | | | |
+| [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | SUCCESS | ? | | | |
+| [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | SUCCESS | ? | | | |
+| [Vim_8.1-ppc-morphos](http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha) | SUCCESS | ? | | | |
+| [Vim_8.2-i386-aros](http://aminet.net/text/edit/Vim_8.2-i386-aros.lha) | SUCCESS | ? | | | |
+| [Vim_8.2-ppc-amigaos](http://aminet.net/text/edit/Vim_8.2-ppc-amigaos.lha) | SUCCESS | ? | | | |
+| [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | SUCCESS | ? | | | |
+| [Vinci26](http://aminet.net/text/show/Vinci26.lha) | ? | PASS | | | |
+| [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | PASS | | | |
+| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | PASS | | | |
+| [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS | | | |
+| [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS | | | |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | FAIL | | | Embedded (infos) in dest option. Syntax: install-script line 98: unexpected '(', expecting ')'. |
+| [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS | | | |
+| [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS | | | |
+| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | PASS | | | |
+| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | PASS | | | |
+| [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | ? | PASS | | | |
+| [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | PASS | | | |
+| [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | PASS | | | |
+| [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS | | | |
+| [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS | | | |
+| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | | | |
+| [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS | | | |
+| [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | PASS | | | |
+| [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS | | | |
+| [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | PASS | | | |
+| [vahunz](http://aminet.net/dev/misc/vahunz.lha) | ? | PASS | | | |
+| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | PASS | | | |
+| [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | ? | PASS | | | |
+| [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | SUCCESS | PASS | | | |
+| [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | ? | PASS | | | |
+| [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | ? | PASS | | | |
+| [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | SUCCESS | PASS | | | |
+| [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | ? | PASS | | | |
+| [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | ? | PASS | | | |
+| [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | SUCCESS | PASS | | | |
+| [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | ? | PASS | | | |
+| [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS | | | |
+| [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS | | | |
+| [version](http://aminet.net/util/dopus/version.lha) | SUCCESS | PASS | | | |
+| [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS | | | |
+| [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | | | |
+| [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | | | |
+| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS | | | |
+| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | | | |
+| [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | | | |
+| [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | | | |
+| [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | | | |
+| [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | ? | ? | | | |
+| [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | ? | PASS | | | |
+| [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS | PASS | | | |
+| [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | ? | FAIL | | | Syntax: Install_Vokabi2 line 295: unexpected SYM, expecting '(' or ')' at '#AtLeast20'. |
+| [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | PASS | | | |
+| [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | PASS | | | |
+| [vscan31](http://aminet.net/util/virus/vscan31.lha) | ? | PASS | | | |
+| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | ? | PASS | | | |

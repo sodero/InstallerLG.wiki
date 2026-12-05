@@ -1,131 +1,131 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | PASS | |
-| [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | ? | PASS | |
-| [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | PASS | |
-| [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | PASS | |
-| [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | PASS | |
-| [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | PASS | |
-| [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | PASS | |
-| [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | PASS | |
-| [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | SUCCESS | PASS | |
-| [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS | |
-| [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS | |
-| [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS | |
-| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS | |
-| [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | |
-| [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | PASS | |
-| [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS | |
-| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | |
-| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | |
-| [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | |
-| [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS | |
-| [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | PASS | |
-| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | |
-| [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | PASS | |
-| [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | PASS | |
-| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | |
-| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | |
-| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | PASS | |
-| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | FAIL | Syntax: InstallPicasso96 line 3334: unexpected '(', expecting ')'. (+1 more) |
-| [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS | |
-| [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | PASS | |
-| [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS | |
-| [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | PASS | |
-| [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS | |
-| [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS | |
-| [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | PASS | |
-| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | PASS | |
-| [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | ? | PASS | |
-| [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | FAIL | Syntax: InstallPicasso96 line 2858: unexpected '(', expecting ')'. |
-| [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | FAIL | Syntax: Install_Rtgmaster line 56: unexpected SET. |
-| [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | ? | PASS | |
-| [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | ? | PASS | |
-| [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | ? | PASS | |
-| [GeoWorld-Upd04](http://aminet.net/misc/edu/GeoWorld-Upd04.lha) | ? | PASS | |
-| [GeoWorld-Upd05](http://aminet.net/misc/edu/GeoWorld-Upd05.lha) | ? | PASS | |
-| [GeoWorld-Upd06](http://aminet.net/misc/edu/GeoWorld-Upd06.lha) | ? | PASS | |
-| [GeoWorld-Upd07](http://aminet.net/misc/edu/GeoWorld-Upd07.lha) | ? | PASS | |
-| [GeoWorld-Upd08](http://aminet.net/misc/edu/GeoWorld-Upd08.lha) | ? | PASS | |
-| [GeoWorld-Upd09](http://aminet.net/misc/edu/GeoWorld-Upd09.lha) | ? | PASS | |
-| [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | ? | PASS | |
-| [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | ? | PASS | |
-| [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | PASS | |
-| [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | PASS | |
-| [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS | PASS | |
-| [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | PASS | |
-| [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | ? | PASS | |
-| [German](http://aminet.net/text/misc/German.lha) | SUCCESS | PASS | |
-| [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | ? | PASS | |
-| [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | PASS | |
-| [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS | |
-| [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS | |
-| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | PASS | |
-| [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | |
-| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | ? | |
-| [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | ? | |
-| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | |
-| [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS | PASS | |
-| [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS | |
-| [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | |
-| [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | |
-| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | |
-| [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS | |
-| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | |
-| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | |
-| [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | |
-| [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | |
-| [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | |
-| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | |
-| [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | PASS | |
-| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS | |
-| [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | |
-| [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS | |
-| [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | |
-| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | |
-| [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | PASS | |
-| [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | |
-| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | PASS | |
-| [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | PASS | |
-| [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | PASS | |
-| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | PASS | |
-| [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | PASS | |
-| [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | PASS | |
-| [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? | |
-| [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | PASS | |
-| [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | PASS | |
-| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? | |
-| [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | PASS | |
-| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? | |
-| [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | PASS | |
-| [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS | |
-| [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | PASS | |
-| [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | PASS | |
-| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | FAIL | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. Syntax: Install line 489: unexpected QUIET. |
-| [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | PASS | |
-| [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | PASS | |
-| [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | PASS | |
-| [glUAE](http://aminet.net/misc/emu/glUAE.lha) | SUCCESS | ? | |
-| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | PASS | |
-| [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | PASS | |
-| [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | PASS | |
-| [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | |
-| [gng](http://aminet.net/comm/www/gng.lha) | ? | PASS | |
-| [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | ? | Embedded (choices) in (prompt). |
-| [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | PASS | |
-| [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | PASS | |
-| [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | PASS | |
-| [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | PASS | |
-| [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS | |
-| [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | PASS | |
-| [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS | |
-| [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS | |
-| [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS | PASS | |
-| [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS | |
-| [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | FAIL | Syntax: GuideFormat.install line 189: unexpected SET. |
-| [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS | |
-| [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | |
-| [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | PASS | |
-| [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS | |
-| [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | PASS | |
-| [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | ? | ? | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | PASS | | | |
+| [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | ? | PASS | | | |
+| [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | PASS | | | |
+| [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | PASS | | | |
+| [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | PASS | | | |
+| [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | PASS | | | |
+| [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | PASS | | | |
+| [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | PASS | | | |
+| [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | SUCCESS | PASS | | | |
+| [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS | | | |
+| [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS | | | |
+| [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS | | | |
+| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS | | | |
+| [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | | | |
+| [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | PASS | | | |
+| [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS | | | |
+| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | | | |
+| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | | | |
+| [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | | | |
+| [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS | | | |
+| [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | PASS | | | |
+| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | | | |
+| [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | PASS | | | |
+| [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | PASS | | | |
+| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | | | |
+| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | | | |
+| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | PASS | | | |
+| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | FAIL | | | Syntax: InstallPicasso96 line 3334: unexpected '(', expecting ')'. (+1 more) |
+| [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS | | | |
+| [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | PASS | | | |
+| [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS | | | |
+| [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | PASS | | | |
+| [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS | | | |
+| [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS | | | |
+| [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | PASS | | | |
+| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | PASS | | | |
+| [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | ? | PASS | | | |
+| [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | FAIL | | | Syntax: InstallPicasso96 line 2858: unexpected '(', expecting ')'. |
+| [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | FAIL | | | Syntax: Install_Rtgmaster line 56: unexpected SET. |
+| [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | ? | PASS | | | |
+| [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | ? | PASS | | | |
+| [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | ? | PASS | | | |
+| [GeoWorld-Upd04](http://aminet.net/misc/edu/GeoWorld-Upd04.lha) | ? | PASS | | | |
+| [GeoWorld-Upd05](http://aminet.net/misc/edu/GeoWorld-Upd05.lha) | ? | PASS | | | |
+| [GeoWorld-Upd06](http://aminet.net/misc/edu/GeoWorld-Upd06.lha) | ? | PASS | | | |
+| [GeoWorld-Upd07](http://aminet.net/misc/edu/GeoWorld-Upd07.lha) | ? | PASS | | | |
+| [GeoWorld-Upd08](http://aminet.net/misc/edu/GeoWorld-Upd08.lha) | ? | PASS | | | |
+| [GeoWorld-Upd09](http://aminet.net/misc/edu/GeoWorld-Upd09.lha) | ? | PASS | | | |
+| [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | ? | PASS | | | |
+| [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | ? | PASS | | | |
+| [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | PASS | | | |
+| [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | PASS | | | |
+| [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS | PASS | | | |
+| [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | PASS | | | |
+| [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | ? | PASS | | | |
+| [German](http://aminet.net/text/misc/German.lha) | SUCCESS | PASS | | | |
+| [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | ? | PASS | | | |
+| [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | PASS | | | |
+| [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS | | | |
+| [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS | | | |
+| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | PASS | | | |
+| [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | | | |
+| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | ? | | | |
+| [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | ? | | | |
+| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | | | |
+| [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS | PASS | | | |
+| [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS | | | |
+| [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | | | |
+| [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | | | |
+| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | | | |
+| [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS | | | |
+| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | | | |
+| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | | | |
+| [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | | | |
+| [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | | | |
+| [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | | | |
+| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | | | |
+| [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | PASS | | | |
+| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS | | | |
+| [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | | | |
+| [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS | | | |
+| [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | | | |
+| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | | | |
+| [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | PASS | | | |
+| [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | | | |
+| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | PASS | | | |
+| [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | PASS | | | |
+| [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | PASS | | | |
+| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | PASS | | | |
+| [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | PASS | | | |
+| [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | PASS | | | |
+| [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? | | | |
+| [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | PASS | | | |
+| [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | PASS | | | |
+| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? | | | |
+| [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | PASS | | | |
+| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? | | | |
+| [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | PASS | | | |
+| [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS | | | |
+| [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | PASS | | | |
+| [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | PASS | | | |
+| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | FAIL | | | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. Syntax: Install line 489: unexpected QUIET. |
+| [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | PASS | | | |
+| [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | PASS | | | |
+| [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | PASS | | | |
+| [glUAE](http://aminet.net/misc/emu/glUAE.lha) | SUCCESS | ? | | | |
+| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | PASS | | | |
+| [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | PASS | | | |
+| [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | PASS | | | |
+| [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | | | |
+| [gng](http://aminet.net/comm/www/gng.lha) | ? | PASS | | | |
+| [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | ? | | | Embedded (choices) in (prompt). |
+| [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | PASS | | | |
+| [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | PASS | | | |
+| [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | PASS | | | |
+| [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | PASS | | | |
+| [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS | | | |
+| [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | PASS | | | |
+| [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS | | | |
+| [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS | | | |
+| [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS | PASS | | | |
+| [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS | | | |
+| [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | FAIL | | | Syntax: GuideFormat.install line 189: unexpected SET. |
+| [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS | | | |
+| [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | | | |
+| [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | PASS | | | |
+| [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS | | | |
+| [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | PASS | | | |
+| [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | ? | ? | | | |

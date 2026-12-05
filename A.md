@@ -1,389 +1,389 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | PASS | |
-| [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | PASS | |
-| [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS | |
-| [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | PASS | |
-| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | |
-| [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS | |
-| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | PASS | |
-| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | PASS | |
-| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS | |
-| [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | PASS | |
-| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | PASS | |
-| [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS | |
-| [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS | |
-| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | FAILURE | FAIL | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
-| [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS | |
-| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | PASS | |
-| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | FAIL | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
-| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS | |
-| [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | PASS | |
-| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | PASS | |
-| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS | |
-| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | PASS | |
-| [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | FAIL | Syntax: Install_AEMail line 515: unexpected HELP. |
-| [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL | Syntax: InstallAEP line 197: unexpected '+', expecting ')'. |
-| [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | PASS | |
-| [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS | |
-| [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS | |
-| [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | PASS | |
-| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | PASS | |
-| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | PASS | |
-| [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | PASS | |
-| [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS | |
-| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | PASS | |
-| [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS | |
-| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | |
-| [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS | |
-| [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | |
-| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | |
-| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS | |
-| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS | |
-| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | FAIL | (set) among (copyfiles) options. Syntax: Install_AKCC.script line 17: unexpected SET. |
-| [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | PASS | |
-| [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS | |
-| [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | PASS | |
-| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | PASS | |
-| [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | PASS | |
-| [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | PASS | |
-| [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | FAIL | Syntax: Install Real 3D Demo line 93: unexpected DEST, expecting ALL. |
-| [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | PASS | |
-| [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | ? | FAIL | Syntax: CyberGfx_Install line 59: unexpected PROMPT. |
-| [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | ? | PASS | |
-| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | PASS | |
-| [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | ? | FAIL | Syntax: CyberGfx_Install line 68: unexpected PROMPT. |
-| [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | ? | PASS | |
-| [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | PASS | |
-| [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | ? | PASS | |
-| [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | ? | PASS | |
-| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | ? | PASS | |
-| [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | ? | PASS | |
-| [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | ? | PASS | |
-| [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | ? | FAIL | Syntax: HotHelp 3 line 351: unexpected CAT. |
-| [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | ? | PASS | |
-| [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | PASS | |
-| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? | |
-| [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS | |
-| [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS | |
-| [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS | |
-| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS | |
-| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | PASS | |
-| [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | PASS | |
-| [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | PASS | |
-| [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | PASS | |
-| [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | PASS | |
-| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS | |
-| [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | PASS | |
-| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | |
-| [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | FAIL | (default) in (choices). Syntax: Install line 110: unexpected DEFAULT. |
-| [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | PASS | |
-| [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | PASS | |
-| [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | PASS | |
-| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | PASS | |
-| [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | PASS | |
-| [ARead](http://aminet.net/text/show/ARead.lha) | ? | FAIL | Syntax: Install line 43: unexpected HELP. |
-| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | |
-| [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | PASS | |
-| [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | |
-| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | |
-| [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | |
-| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | |
-| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | |
-| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | |
-| [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | |
-| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | |
-| [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAILURE | FAIL | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or ')' at '"Installer program to create a regist...'. (+1 more) |
-| [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | PASS | |
-| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS | |
-| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | FAIL | (set) among (copylib) options. Syntax: ASwarmII-Install line 101: unexpected SET. |
-| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | |
-| [AT](http://aminet.net/util/time/AT.lha) | ? | PASS | |
-| [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | |
-| [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | |
-| [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | |
-| [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | |
-| [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | PASS | |
-| [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | PASS | |
-| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | PASS | |
-| [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | PASS | |
-| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | |
-| [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | |
-| [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | |
-| [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | PASS | |
-| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS | |
-| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS | |
-| [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | PASS | |
-| [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS | |
-| [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | FAIL | Syntax: Install-AXsh line 76: unexpected SET. |
-| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | PASS | |
-| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | PASS | |
-| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | PASS | |
-| [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | PASS | |
-| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | PASS | |
-| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | PASS | |
-| [Action](http://aminet.net/util/misc/Action.lha) | ? | PASS | |
-| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | PASS | |
-| [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS | |
-| [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | PASS | |
-| [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | |
-| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | |
-| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | |
-| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | PASS | |
-| [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS | |
-| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | PASS | |
-| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | PASS | |
-| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | |
-| [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | |
-| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | |
-| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS | |
-| [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | FAIL | Syntax: Install line 170: unexpected '(', expecting ')'. |
-| [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | FAIL | Syntax: Install line 170: unexpected '(', expecting ')'. |
-| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | PASS | |
-| [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | PASS | |
-| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS | |
-| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | |
-| [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | PASS | |
-| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | |
-| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | PASS | |
-| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | PASS | |
-| [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | PASS | |
-| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | PASS | |
-| [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | PASS | |
-| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | PASS | |
-| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | FAIL | Unmatched and malplaced parenthesis. Syntax: Install English line 354: unexpected '(', expecting ')'. |
-| [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | PASS | |
-| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | PASS | |
-| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | PASS | |
-| [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | PASS | |
-| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | PASS | Source dir is the same as choice file. |
-| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | PASS | |
-| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | PASS | |
-| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS | |
-| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | |
-| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | PASS | |
-| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | PASS | |
-| [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | |
-| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | PASS | |
-| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | |
-| [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | PASS | |
-| [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | PASS | |
-| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS | |
-| [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS | |
-| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS | |
-| [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS | |
-| [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | FAIL | Syntax: Install line 54: unexpected DEST, expecting ALL. |
-| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | PASS | |
-| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | PASS | |
-| [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | ? | |
-| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS | |
-| [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS | |
-| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | PASS | |
-| [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | |
-| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS | |
-| [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS | |
-| [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | PASS | |
-| [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS | |
-| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | |
-| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | |
-| [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | FAIL | Syntax: Install_AmiTCP line 140: unexpected '(', expecting ')'. |
-| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | FAIL | Syntax: Install_AmiTCP line 144: unexpected '(', expecting ')'. |
-| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | FAIL | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
-| [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | FAIL | Syntax: Patch_AmiTCP_4.1 line 70: unexpected INT, expecting '(' or ')' at '0'. |
-| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | PASS | |
-| [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS | PASS | |
-| [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS | PASS | |
-| [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | PASS | |
-| [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | PASS | |
-| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | PASS | |
-| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | PASS | |
-| [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | PASS | |
-| [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | PASS | |
-| [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | PASS | |
-| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | PASS | |
-| [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | FAIL | Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
-| [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | PASS | |
-| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | PASS | |
-| [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | PASS | |
-| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | PASS | |
-| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | FAIL | Syntax: install-smail line 73: unexpected DEFAULT. |
-| [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS | |
-| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | PASS | |
-| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | PASS | |
-| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | PASS | |
-| [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS | |
-| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | PASS | |
-| [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? | |
-| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS | |
-| [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | PASS | |
-| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | |
-| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | |
-| [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | |
-| [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | |
-| [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | FAIL | Syntax: Files_for_install/rmh/install line 7: unexpected HELP. (+1 more) |
-| [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS | |
-| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS | |
-| [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | PASS | |
-| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | PASS | |
-| [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | PASS | |
-| [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS | |
-| [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS | |
-| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS | |
-| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | PASS | |
-| [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | PASS | |
-| [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | PASS | |
-| [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | SUCCESS | PASS | |
-| [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | ? | PASS | |
-| [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS | PASS | |
-| [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | PASS | |
-| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | PASS | |
-| [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | PASS | |
-| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | PASS | |
-| [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | ? | PASS | |
-| [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS | PASS | |
-| [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | ? | PASS | |
-| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | ? | PASS | |
-| [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | PASS | |
-| [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | PASS | |
-| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | PASS | |
-| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | PASS | |
-| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS | |
-| [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | PASS | |
-| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | |
-| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | Syntax: Install line 43: unexpected '(', expecting ')'. |
-| [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | |
-| [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS | |
-| [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | |
-| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS | |
-| [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS | |
-| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | PASS | |
-| [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | PASS | |
-| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | PASS | |
-| [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | PASS | |
-| [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | ? | PASS | |
-| [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | ? | PASS | |
-| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | PASS | |
-| [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS | PASS | |
-| [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | PASS | |
-| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | PASS | |
-| [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | |
-| [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | PASS | |
-| [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | PASS | |
-| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | |
-| [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | PASS | |
-| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | PASS | |
-| [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | PASS | |
-| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | PASS | |
-| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS | PASS | |
-| [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | PASS | |
-| [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | PASS | |
-| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | PASS | |
-| [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS | PASS | |
-| [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | PASS | |
-| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS | |
-| [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | |
-| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | |
-| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | Syntax: Install line 100: unexpected '(', expecting ')'. |
-| [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | |
-| [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | |
-| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | |
-| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | |
-| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS | |
-| [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | |
-| [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | |
-| [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS | |
-| [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS | |
-| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | PASS | |
-| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | PASS | |
-| [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS | |
-| [actors](http://aminet.net/misc/imdb/actors.lha) | ? | ? | |
-| [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS | |
-| [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS | |
-| [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | |
-| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | |
-| [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | |
-| [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | |
-| [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | |
-| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | |
-| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | |
-| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | |
-| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | |
-| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | |
-| [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | |
-| [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | FAIL | (infos) in (copyfiles). Syntax: AFind.install line 795: unexpected INFOS, expecting ALL. |
-| [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS | |
-| [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS | |
-| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | PASS | |
-| [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS | |
-| [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS | |
-| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS | |
-| [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | FAIL | Unterminated (source). Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | PASS | |
-| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | PASS | |
-| [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS | |
-| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS | |
-| [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS | |
-| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | |
-| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS | |
-| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | |
-| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | FAIL | Syntax: AmigaNCP-22/AmigaNCP-22/Install-AmigaNCP line 141: unexpected EXECUTE. |
-| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS | |
-| [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS | |
-| [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS | |
-| [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | |
-| [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | |
-| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS | |
-| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | |
-| [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | PASS | |
-| [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | PASS | |
-| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | PASS | |
-| [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | PASS | |
-| [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | PASS | |
-| [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | PASS | |
-| [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | PASS | |
-| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | |
-| [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | ? | |
-| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | |
-| [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | |
-| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | |
-| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | |
-| [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | |
-| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | |
-| [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | |
-| [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | ? | |
-| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | |
-| [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS | |
-| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS | |
-| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | PASS | |
-| [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | PASS | |
-| [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | PASS | |
-| [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | PASS | |
-| [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS | |
-| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | FAIL | Syntax: Install line 45: unexpected '(', expecting ')'. |
-| [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | |
-| [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | |
-| [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS | |
-| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS | |
-| [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS | |
-| [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | PASS | |
-| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | |
-| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | PASS | |
-| [aview](http://aminet.net/util/misc/aview.lha) | FAILURE | FAIL | Embedded (infos) in (source). Syntax: AView.install line 561: unexpected INFOS, expecting ALL. |
-| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | |
-| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS | |
-| [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS | |
-| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | PASS | |
-| [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | PASS | |
-| [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | PASS | |
-| [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | PASS | |
-| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | PASS | | | |
+| [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | PASS | | | |
+| [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS | | | |
+| [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | PASS | | | |
+| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | | | |
+| [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS | | | |
+| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | PASS | | | |
+| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | PASS | | | |
+| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS | | | |
+| [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | PASS | | | |
+| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | PASS | | | |
+| [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS | | | |
+| [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS | | | |
+| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | FAILURE | FAIL | | | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
+| [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS | | | |
+| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | PASS | | | |
+| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | FAIL | | | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
+| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS | | | |
+| [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | PASS | | | |
+| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | PASS | | | |
+| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS | | | |
+| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | PASS | | | |
+| [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | FAIL | | | Syntax: Install_AEMail line 515: unexpected HELP. |
+| [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL | | | Syntax: InstallAEP line 197: unexpected '+', expecting ')'. |
+| [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | PASS | | | |
+| [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS | | | |
+| [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS | | | |
+| [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | PASS | | | |
+| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | PASS | | | |
+| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | PASS | | | |
+| [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | PASS | | | |
+| [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS | | | |
+| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | PASS | | | |
+| [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS | | | |
+| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | | | |
+| [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS | | | |
+| [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | | | |
+| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | | | |
+| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS | | | |
+| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS | | | |
+| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | FAIL | | | (set) among (copyfiles) options. Syntax: Install_AKCC.script line 17: unexpected SET. |
+| [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | PASS | | | |
+| [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS | | | |
+| [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | PASS | | | |
+| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | PASS | | | |
+| [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | PASS | | | |
+| [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | PASS | | | |
+| [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | FAIL | | | Syntax: Install Real 3D Demo line 93: unexpected DEST, expecting ALL. |
+| [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | PASS | | | |
+| [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | ? | FAIL | | | Syntax: CyberGfx_Install line 59: unexpected PROMPT. |
+| [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | ? | PASS | | | |
+| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | PASS | | | |
+| [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | ? | FAIL | | | Syntax: CyberGfx_Install line 68: unexpected PROMPT. |
+| [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | ? | PASS | | | |
+| [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | PASS | | | |
+| [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | ? | PASS | | | |
+| [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | ? | PASS | | | |
+| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | ? | PASS | | | |
+| [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | ? | PASS | | | |
+| [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | ? | PASS | | | |
+| [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | ? | FAIL | | | Syntax: HotHelp 3 line 351: unexpected CAT. |
+| [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | ? | PASS | | | |
+| [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | PASS | | | |
+| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? | | | |
+| [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS | | | |
+| [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS | | | |
+| [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS | | | |
+| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS | | | |
+| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | PASS | | | |
+| [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | PASS | | | |
+| [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | PASS | | | |
+| [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | PASS | | | |
+| [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | PASS | | | |
+| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS | | | |
+| [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | PASS | | | |
+| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | | | |
+| [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | FAIL | | | (default) in (choices). Syntax: Install line 110: unexpected DEFAULT. |
+| [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | PASS | | | |
+| [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | PASS | | | |
+| [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | PASS | | | |
+| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | PASS | | | |
+| [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | PASS | | | |
+| [ARead](http://aminet.net/text/show/ARead.lha) | ? | FAIL | | | Syntax: Install line 43: unexpected HELP. |
+| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | | | |
+| [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | PASS | | | |
+| [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | | | |
+| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | | | |
+| [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | | | |
+| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | | | |
+| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | | | |
+| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | | | |
+| [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | | | |
+| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | | | |
+| [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAILURE | FAIL | | | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or ')' at '"Installer program to create a regist...'. (+1 more) |
+| [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | PASS | | | |
+| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS | | | |
+| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | FAIL | | | (set) among (copylib) options. Syntax: ASwarmII-Install line 101: unexpected SET. |
+| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | | | |
+| [AT](http://aminet.net/util/time/AT.lha) | ? | PASS | | | |
+| [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | | | |
+| [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | | | |
+| [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | | | |
+| [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | | | |
+| [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | PASS | | | |
+| [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | PASS | | | |
+| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | PASS | | | |
+| [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | PASS | | | |
+| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | | | |
+| [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | | | |
+| [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | | | |
+| [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | PASS | | | |
+| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS | | | |
+| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS | | | |
+| [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | PASS | | | |
+| [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS | | | |
+| [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | FAIL | | | Syntax: Install-AXsh line 76: unexpected SET. |
+| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | PASS | | | |
+| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | PASS | | | |
+| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | PASS | | | |
+| [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | PASS | | | |
+| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | PASS | | | |
+| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | PASS | | | |
+| [Action](http://aminet.net/util/misc/Action.lha) | ? | PASS | | | |
+| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | PASS | | | |
+| [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS | | | |
+| [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | PASS | | | |
+| [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | | | |
+| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | | | |
+| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | | | |
+| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | PASS | | | |
+| [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS | | | |
+| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | PASS | | | |
+| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | PASS | | | |
+| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | | | |
+| [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | | | |
+| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | | | |
+| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS | | | |
+| [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | FAIL | | | Syntax: Install line 170: unexpected '(', expecting ')'. |
+| [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | FAIL | | | Syntax: Install line 170: unexpected '(', expecting ')'. |
+| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | PASS | | | |
+| [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | PASS | | | |
+| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS | | | |
+| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | | | |
+| [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | PASS | | | |
+| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | | | |
+| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | PASS | | | |
+| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | PASS | | | |
+| [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | PASS | | | |
+| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | PASS | | | |
+| [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | PASS | | | |
+| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | PASS | | | |
+| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | FAIL | | | Unmatched and malplaced parenthesis. Syntax: Install English line 354: unexpected '(', expecting ')'. |
+| [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | PASS | | | |
+| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | PASS | | | |
+| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | PASS | | | |
+| [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | PASS | | | |
+| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | PASS | | | Source dir is the same as choice file. |
+| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | PASS | | | |
+| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | PASS | | | |
+| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS | | | |
+| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | | | |
+| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | PASS | | | |
+| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | PASS | | | |
+| [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | | | |
+| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | PASS | | | |
+| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | | | |
+| [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | PASS | | | |
+| [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | PASS | | | |
+| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS | | | |
+| [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS | | | |
+| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS | | | |
+| [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS | | | |
+| [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | FAIL | | | Syntax: Install line 54: unexpected DEST, expecting ALL. |
+| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | PASS | | | |
+| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | PASS | | | |
+| [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | ? | | | |
+| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS | | | |
+| [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS | | | |
+| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | PASS | | | |
+| [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | | | |
+| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS | | | |
+| [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS | | | |
+| [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | PASS | | | |
+| [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS | | | |
+| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | | | |
+| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | | | |
+| [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 140: unexpected '(', expecting ')'. |
+| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 144: unexpected '(', expecting ')'. |
+| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
+| [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | FAIL | | | Syntax: Patch_AmiTCP_4.1 line 70: unexpected INT, expecting '(' or ')' at '0'. |
+| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | PASS | | | |
+| [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS | PASS | | | |
+| [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS | PASS | | | |
+| [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | PASS | | | |
+| [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | PASS | | | |
+| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | PASS | | | |
+| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | PASS | | | |
+| [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | PASS | | | |
+| [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | PASS | | | |
+| [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | PASS | | | |
+| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | PASS | | | |
+| [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | FAIL | | | Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
+| [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | PASS | | | |
+| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | PASS | | | |
+| [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | PASS | | | |
+| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | PASS | | | |
+| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | FAIL | | | Syntax: install-smail line 73: unexpected DEFAULT. |
+| [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS | | | |
+| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | PASS | | | |
+| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | PASS | | | |
+| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | PASS | | | |
+| [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS | | | |
+| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | PASS | | | |
+| [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? | | | |
+| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS | | | |
+| [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | PASS | | | |
+| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | | | |
+| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | | | |
+| [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | | | |
+| [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | | | |
+| [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | FAIL | | | Syntax: Files_for_install/rmh/install line 7: unexpected HELP. (+1 more) |
+| [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS | | | |
+| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS | | | |
+| [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | PASS | | | |
+| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | PASS | | | |
+| [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | PASS | | | |
+| [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS | | | |
+| [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS | | | |
+| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS | | | |
+| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | PASS | | | |
+| [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | PASS | | | |
+| [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | PASS | | | |
+| [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | SUCCESS | PASS | | | |
+| [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | ? | PASS | | | |
+| [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS | PASS | | | |
+| [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | PASS | | | |
+| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | PASS | | | |
+| [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | PASS | | | |
+| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | PASS | | | |
+| [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | ? | PASS | | | |
+| [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS | PASS | | | |
+| [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | ? | PASS | | | |
+| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | ? | PASS | | | |
+| [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | PASS | | | |
+| [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | PASS | | | |
+| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | PASS | | | |
+| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | PASS | | | |
+| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS | | | |
+| [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | PASS | | | |
+| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | | | |
+| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | | | Syntax: Install line 43: unexpected '(', expecting ')'. |
+| [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | | | |
+| [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS | | | |
+| [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | | | |
+| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS | | | |
+| [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS | | | |
+| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | PASS | | | |
+| [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | PASS | | | |
+| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | PASS | | | |
+| [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | PASS | | | |
+| [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | ? | PASS | | | |
+| [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | ? | PASS | | | |
+| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | PASS | | | |
+| [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS | PASS | | | |
+| [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | PASS | | | |
+| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | PASS | | | |
+| [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | | | |
+| [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | PASS | | | |
+| [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | PASS | | | |
+| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | | | |
+| [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | PASS | | | |
+| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | PASS | | | |
+| [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | PASS | | | |
+| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | PASS | | | |
+| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS | PASS | | | |
+| [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | PASS | | | |
+| [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | PASS | | | |
+| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | PASS | | | |
+| [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS | PASS | | | |
+| [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | PASS | | | |
+| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS | | | |
+| [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | | | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | | | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | | | |
+| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | | | |
+| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | | | Syntax: Install line 100: unexpected '(', expecting ')'. |
+| [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | | | |
+| [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | | | |
+| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | | | |
+| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | | | |
+| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS | | | |
+| [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | | | |
+| [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | | | |
+| [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS | | | |
+| [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS | | | |
+| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | PASS | | | |
+| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | PASS | | | |
+| [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS | | | |
+| [actors](http://aminet.net/misc/imdb/actors.lha) | ? | ? | | | |
+| [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS | | | |
+| [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS | | | |
+| [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | | | |
+| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | | | |
+| [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | | | |
+| [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | | | |
+| [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | | | |
+| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | | | |
+| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | | | |
+| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | | | |
+| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | | | |
+| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | | | |
+| [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | | | |
+| [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | FAIL | | | (infos) in (copyfiles). Syntax: AFind.install line 795: unexpected INFOS, expecting ALL. |
+| [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS | | | |
+| [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS | | | |
+| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | PASS | | | |
+| [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS | | | |
+| [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS | | | |
+| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS | | | |
+| [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | FAIL | | | Unterminated (source). Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | PASS | | | |
+| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | PASS | | | |
+| [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS | | | |
+| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS | | | |
+| [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS | | | |
+| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | | | |
+| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS | | | |
+| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | | | |
+| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | FAIL | | | Syntax: AmigaNCP-22/AmigaNCP-22/Install-AmigaNCP line 141: unexpected EXECUTE. |
+| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS | | | |
+| [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS | | | |
+| [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS | | | |
+| [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | | | |
+| [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | | | |
+| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS | | | |
+| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | | | |
+| [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | PASS | | | |
+| [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | PASS | | | |
+| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | PASS | | | |
+| [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | PASS | | | |
+| [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | PASS | | | |
+| [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | PASS | | | |
+| [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | PASS | | | |
+| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | | | |
+| [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | ? | | | |
+| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | | | |
+| [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | | | |
+| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | | | |
+| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | | | |
+| [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | | | |
+| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | | | |
+| [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | | | |
+| [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | ? | | | |
+| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | | | |
+| [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS | | | |
+| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS | | | |
+| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | PASS | | | |
+| [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | PASS | | | |
+| [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | PASS | | | |
+| [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | PASS | | | |
+| [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS | | | |
+| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | FAIL | | | Syntax: Install line 45: unexpected '(', expecting ')'. |
+| [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | | | |
+| [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | | | |
+| [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS | | | |
+| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS | | | |
+| [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS | | | |
+| [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | PASS | | | |
+| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | | | |
+| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | PASS | | | |
+| [aview](http://aminet.net/util/misc/aview.lha) | FAILURE | FAIL | | | Embedded (infos) in (source). Syntax: AView.install line 561: unexpected INFOS, expecting ALL. |
+| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | | | |
+| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS | | | |
+| [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS | | | |
+| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | PASS | | | |
+| [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | PASS | | | |
+| [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | PASS | | | |
+| [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | PASS | | | |
+| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | PASS | | | |

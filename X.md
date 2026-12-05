@@ -1,54 +1,54 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | SUCCESS | PASS | |
-| [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | ? | PASS | |
-| [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | ? | PASS | |
-| [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | |
-| [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | |
-| [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | |
-| [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | |
-| [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | |
-| [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | PASS | |
-| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | PASS | |
-| [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | PASS | |
-| [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | PASS | |
-| [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | ? | PASS | |
-| [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | SUCCESS | PASS | |
-| [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | ? | PASS | |
-| [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | ? | PASS | |
-| [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | PASS | |
-| [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | PASS | |
-| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS | PASS | |
-| [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS | PASS | |
-| [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | PASS | |
-| [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | PASS | |
-| [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | PASS | |
-| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | PASS | |
-| [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | ? | PASS | |
-| [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | ? | PASS | |
-| [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | ? | PASS | |
-| [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | ? | PASS | |
-| [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | ? | PASS | |
-| [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | SUCCESS | PASS | |
-| [xaf](http://aminet.net/comm/xeno/xaf.lha) | ? | PASS | |
-| [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | ? | PASS | |
-| [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS | PASS | |
-| [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | ? | PASS | |
-| [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | PASS | |
-| [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS | |
-| [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | PASS | |
-| [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | PASS | |
-| [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | |
-| [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | PASS | |
-| [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | PASS | |
-| [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | PASS | |
-| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | PASS | |
-| [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | SUCCESS | PASS | |
-| [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | PASS | |
-| [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | ? | PASS | |
-| [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | ? | PASS | |
-| [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | ? | FAIL | Syntax: install line 513: unexpected '(', expecting ')'. |
-| [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | ? | PASS | |
-| [xtru](http://aminet.net/game/patch/xtru.lha) | ? | PASS | |
-| [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | ? | PASS | |
-| [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | SUCCESS | PASS | nice background |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | SUCCESS | PASS | | | |
+| [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | ? | PASS | | | |
+| [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | ? | PASS | | | |
+| [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | | | |
+| [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | | | |
+| [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | | | |
+| [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | | | |
+| [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | | | |
+| [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | PASS | | | |
+| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | PASS | | | |
+| [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | PASS | | | |
+| [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | PASS | | | |
+| [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | ? | PASS | | | |
+| [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | SUCCESS | PASS | | | |
+| [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | ? | PASS | | | |
+| [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | ? | PASS | | | |
+| [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | PASS | | | |
+| [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | PASS | | | |
+| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS | PASS | | | |
+| [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS | PASS | | | |
+| [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | PASS | | | |
+| [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | PASS | | | |
+| [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | PASS | | | |
+| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | PASS | | | |
+| [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | ? | PASS | | | |
+| [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | ? | PASS | | | |
+| [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | ? | PASS | | | |
+| [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | ? | PASS | | | |
+| [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | ? | PASS | | | |
+| [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | SUCCESS | PASS | | | |
+| [xaf](http://aminet.net/comm/xeno/xaf.lha) | ? | PASS | | | |
+| [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | ? | PASS | | | |
+| [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS | PASS | | | |
+| [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | ? | PASS | | | |
+| [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | PASS | | | |
+| [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS | | | |
+| [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | PASS | | | |
+| [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | PASS | | | |
+| [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | | | |
+| [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | PASS | | | |
+| [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | PASS | | | |
+| [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | PASS | | | |
+| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | PASS | | | |
+| [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | SUCCESS | PASS | | | |
+| [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | PASS | | | |
+| [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | ? | PASS | | | |
+| [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | ? | PASS | | | |
+| [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | ? | FAIL | | | Syntax: install line 513: unexpected '(', expecting ')'. |
+| [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | ? | PASS | | | |
+| [xtru](http://aminet.net/game/patch/xtru.lha) | ? | PASS | | | |
+| [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | ? | PASS | | | |
+| [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | SUCCESS | PASS | | | nice background |

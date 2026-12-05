@@ -1,54 +1,54 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | PASS | |
-| [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | ? | PASS | |
-| [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | PASS | |
-| [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | PASS | |
-| [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | ? | PASS | |
-| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | ? | FAIL | Syntax: Install-UMS line 1617: unexpected SET. |
-| [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | ? | FAIL | Syntax: UMS-Install line 601: unexpected SET. |
-| [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | ? | FAIL | Syntax: UMS-Install line 601: unexpected SET. |
-| [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | SUCCESS | PASS | |
-| [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | ? | PASS | |
-| [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | ? | PASS | |
-| [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | ? | PASS | |
-| [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | ? | PASS | |
-| [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | ? | PASS | |
-| [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | ? | PASS | |
-| [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | ? | PASS | |
-| [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | ? | PASS | |
-| [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | ? | PASS | |
-| [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | SUCCESS | PASS | |
-| [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS | PASS | |
-| [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS | |
-| [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS | |
-| [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | |
-| [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS | |
-| [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | PASS | |
-| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS | |
-| [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | PASS | |
-| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS | PASS | |
-| [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | PASS | |
-| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | FAIL | Syntax: Install line 20: unexpected NOT. |
-| [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | FAIL | Syntax: Install line 20: unexpected NOT. |
-| [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | PASS | |
-| [ui120](http://aminet.net/comm/misc/ui120.lha) | ? | PASS | |
-| [ui125](http://aminet.net/util/misc/ui125.lha) | ? | PASS | |
-| [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | PASS | |
-| [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | ? | PASS | |
-| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? | |
-| [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | PASS | |
-| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS | |
-| [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | PASS | |
-| [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS | |
-| [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | |
-| [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS | |
-| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS | |
-| [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS | |
-| [upl12](http://aminet.net/comm/bbs/upl12.lha) | ? | PASS | |
-| [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | PASS | |
-| [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | ? | PASS | |
-| [usered13](http://aminet.net/comm/bbs/usered13.lha) | ? | PASS | |
-| [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | PASS | |
-| [utgv1](http://aminet.net/game/role/utgv1.lha) | SUCCESS | PASS | |
-| [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | PASS | | | |
+| [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | ? | PASS | | | |
+| [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | PASS | | | |
+| [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | PASS | | | |
+| [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | ? | PASS | | | |
+| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | ? | FAIL | | | Syntax: Install-UMS line 1617: unexpected SET. |
+| [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | ? | FAIL | | | Syntax: UMS-Install line 601: unexpected SET. |
+| [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | ? | FAIL | | | Syntax: UMS-Install line 601: unexpected SET. |
+| [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | SUCCESS | PASS | | | |
+| [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | ? | PASS | | | |
+| [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | ? | PASS | | | |
+| [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | ? | PASS | | | |
+| [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | ? | PASS | | | |
+| [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | ? | PASS | | | |
+| [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | ? | PASS | | | |
+| [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | ? | PASS | | | |
+| [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | ? | PASS | | | |
+| [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | ? | PASS | | | |
+| [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | SUCCESS | PASS | | | |
+| [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS | PASS | | | |
+| [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS | | | |
+| [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS | | | |
+| [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | | | |
+| [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS | | | |
+| [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | PASS | | | |
+| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS | | | |
+| [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | PASS | | | |
+| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS | PASS | | | |
+| [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | PASS | | | |
+| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | FAIL | | | Syntax: Install line 20: unexpected NOT. |
+| [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | FAIL | | | Syntax: Install line 20: unexpected NOT. |
+| [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | PASS | | | |
+| [ui120](http://aminet.net/comm/misc/ui120.lha) | ? | PASS | | | |
+| [ui125](http://aminet.net/util/misc/ui125.lha) | ? | PASS | | | |
+| [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | PASS | | | |
+| [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | ? | PASS | | | |
+| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? | | | |
+| [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | PASS | | | |
+| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS | | | |
+| [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | PASS | | | |
+| [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS | | | |
+| [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | | | |
+| [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS | | | |
+| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS | | | |
+| [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS | | | |
+| [upl12](http://aminet.net/comm/bbs/upl12.lha) | ? | PASS | | | |
+| [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | PASS | | | |
+| [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | ? | PASS | | | |
+| [usered13](http://aminet.net/comm/bbs/usered13.lha) | ? | PASS | | | |
+| [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | PASS | | | |
+| [utgv1](http://aminet.net/game/role/utgv1.lha) | SUCCESS | PASS | | | |
+| [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | ? | PASS | | | |

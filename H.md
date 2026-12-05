@@ -1,119 +1,119 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS | |
-| [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | FAIL | Syntax: Install-HDEnv line 135: unexpected SYM at 'newnam'. |
-| [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | PASS | |
-| [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS | |
-| [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS | |
-| [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | FAIL | Syntax: Config_HFM line 51: unexpected DEFAULT. (+1 more) |
-| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | FAIL | Syntax: Install line 61: unexpected '(', expecting ')'. |
-| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | PASS | |
-| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS | |
-| [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | PASS | |
-| [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | PASS | |
-| [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | PASS | |
-| [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS | PASS | |
-| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | FAIL | Syntax: HSML-Installer line 1311: unexpected SET. |
-| [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | FAIL | Syntax: HSML-Installer line 1311: unexpected SET. |
-| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | FAIL | Syntax: HSML-Installer line 1311: unexpected SET. |
-| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | FAILURE | FAIL | Unterminated (prompt). Syntax: Install line 98: unexpected CHOICES. |
-| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | PASS | |
-| [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS | |
-| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS | |
-| [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | PASS | |
-| [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS | |
-| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | PASS | |
-| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | PASS | |
-| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS | PASS | |
-| [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS | PASS | |
-| [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS | PASS | |
-| [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS | PASS | |
-| [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS | PASS | |
-| [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS | PASS | |
-| [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | PASS | |
-| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | PASS | |
-| [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | ? | |
-| [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | PASS | |
-| [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | PASS | |
-| [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS | PASS | |
-| [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | PASS | |
-| [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | ? | |
-| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | PASS | |
-| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | |
-| [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | PASS | |
-| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | PASS | |
-| [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | PASS | |
-| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | PASS | |
-| [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS | PASS | |
-| [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | PASS | |
-| [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | PASS | |
-| [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | ? | |
-| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | PASS | |
-| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | |
-| [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | PASS | |
-| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | |
-| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | |
-| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | |
-| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | |
-| [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS | |
-| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | Syntax: Install line 27: unexpected SET. |
-| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | |
-| [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | |
-| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | |
-| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | |
-| [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | |
-| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | |
-| [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS | |
-| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS | |
-| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS | |
-| [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | PASS | |
-| [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | FAIL | Syntax: HB.install line 22: unexpected '('. |
-| [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS | PASS | |
-| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | PASS | |
-| [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS | |
-| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | PASS | |
-| [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | PASS | |
-| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | PASS | |
-| [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | PASS | |
-| [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | ? | PASS | |
-| [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | ? | PASS | |
-| [HydraBBSu2](http://aminet.net/comm/bbs/HydraBBSu2.lha) | ? | PASS | |
-| [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | ? | PASS | |
-| [HydraBBSu4](http://aminet.net/comm/bbs/HydraBBSu4.lha) | ? | PASS | |
-| [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | PASS | |
-| [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | PASS | |
-| [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | ? | PASS | |
-| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | PASS | |
-| [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | PASS | |
-| [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | FAIL | Syntax: HyperInstall line 38: unexpected DEFAULT. |
-| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS | |
-| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | |
-| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | |
-| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | |
-| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | |
-| [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | PASS | |
-| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL | Syntax: Install_HDPP line 92: unexpected SYM at 'source='. (+1 more) |
-| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS | |
-| [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | PASS | |
-| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | PASS | |
-| [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | |
-| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | |
-| [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | |
-| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS | |
-| [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | FAIL | Syntax: HP_Control.install line 260: unexpected INFOS, expecting ALL. |
-| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS | |
-| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | FAIL | Syntax: InstallHPAsm line 137: unexpected '(', expecting ')'. |
-| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | |
-| [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS | |
-| [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS | |
-| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | PASS | |
-| [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS | |
-| [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS | |
-| [html-text](http://aminet.net/text/misc/html-text.lha) | ? | PASS | |
-| [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | PASS | |
-| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | PASS | |
-| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | PASS | |
-| [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | PASS | |
-| [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | PASS | |
-| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | PASS | |
-| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS | | | |
+| [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | FAIL | | | Syntax: Install-HDEnv line 135: unexpected SYM at 'newnam'. |
+| [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | PASS | | | |
+| [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS | | | |
+| [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS | | | |
+| [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | FAIL | | | Syntax: Config_HFM line 51: unexpected DEFAULT. (+1 more) |
+| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | FAIL | | | Syntax: Install line 61: unexpected '(', expecting ')'. |
+| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | PASS | | | |
+| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS | | | |
+| [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | PASS | | | |
+| [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | PASS | | | |
+| [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | PASS | | | |
+| [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS | PASS | | | |
+| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | FAIL | | | Syntax: HSML-Installer line 1311: unexpected SET. |
+| [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | FAIL | | | Syntax: HSML-Installer line 1311: unexpected SET. |
+| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | FAIL | | | Syntax: HSML-Installer line 1311: unexpected SET. |
+| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | FAILURE | FAIL | | | Unterminated (prompt). Syntax: Install line 98: unexpected CHOICES. |
+| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | PASS | | | |
+| [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS | | | |
+| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS | | | |
+| [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | PASS | | | |
+| [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS | | | |
+| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | PASS | | | |
+| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | PASS | | | |
+| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS | PASS | | | |
+| [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS | PASS | | | |
+| [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS | PASS | | | |
+| [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS | PASS | | | |
+| [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS | PASS | | | |
+| [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS | PASS | | | |
+| [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | PASS | | | |
+| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | PASS | | | |
+| [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | ? | | | |
+| [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | PASS | | | |
+| [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | PASS | | | |
+| [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS | PASS | | | |
+| [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | PASS | | | |
+| [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | ? | | | |
+| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | PASS | | | |
+| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | | | |
+| [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | PASS | | | |
+| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | PASS | | | |
+| [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | PASS | | | |
+| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | PASS | | | |
+| [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS | PASS | | | |
+| [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | PASS | | | |
+| [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | PASS | | | |
+| [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | ? | | | |
+| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | PASS | | | |
+| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | | | |
+| [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | PASS | | | |
+| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | | | |
+| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | | | |
+| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | | | |
+| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | | | |
+| [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS | | | |
+| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | | | Syntax: Install line 27: unexpected SET. |
+| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | | | |
+| [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | | | |
+| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | | | |
+| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | | | |
+| [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | | | |
+| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | | | |
+| [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS | | | |
+| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS | | | |
+| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS | | | |
+| [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | PASS | | | |
+| [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | FAIL | | | Syntax: HB.install line 22: unexpected '('. |
+| [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS | PASS | | | |
+| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | PASS | | | |
+| [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS | | | |
+| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | PASS | | | |
+| [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | PASS | | | |
+| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | PASS | | | |
+| [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | PASS | | | |
+| [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | ? | PASS | | | |
+| [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | ? | PASS | | | |
+| [HydraBBSu2](http://aminet.net/comm/bbs/HydraBBSu2.lha) | ? | PASS | | | |
+| [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | ? | PASS | | | |
+| [HydraBBSu4](http://aminet.net/comm/bbs/HydraBBSu4.lha) | ? | PASS | | | |
+| [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | PASS | | | |
+| [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | PASS | | | |
+| [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | ? | PASS | | | |
+| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | PASS | | | |
+| [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | PASS | | | |
+| [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | FAIL | | | Syntax: HyperInstall line 38: unexpected DEFAULT. |
+| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS | | | |
+| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | | | |
+| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | | | |
+| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | | | |
+| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | | | |
+| [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | PASS | | | |
+| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL | | | Syntax: Install_HDPP line 92: unexpected SYM at 'source='. (+1 more) |
+| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS | | | |
+| [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | PASS | | | |
+| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | PASS | | | |
+| [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | | | |
+| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | | | |
+| [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | | | |
+| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS | | | |
+| [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | FAIL | | | Syntax: HP_Control.install line 260: unexpected INFOS, expecting ALL. |
+| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS | | | |
+| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | FAIL | | | Syntax: InstallHPAsm line 137: unexpected '(', expecting ')'. |
+| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | | | |
+| [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS | | | |
+| [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS | | | |
+| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | PASS | | | |
+| [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS | | | |
+| [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS | | | |
+| [html-text](http://aminet.net/text/misc/html-text.lha) | ? | PASS | | | |
+| [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | PASS | | | |
+| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | PASS | | | |
+| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | PASS | | | |
+| [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | PASS | | | |
+| [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | PASS | | | |
+| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | PASS | | | |
+| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | ? | PASS | | | |

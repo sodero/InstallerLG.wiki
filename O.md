@@ -1,41 +1,41 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | FAIL | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
-| [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | PASS | |
-| [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS | |
-| [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | ? | |
-| [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS | |
-| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | |
-| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | |
-| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | |
-| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | |
-| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | |
-| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | PASS | |
-| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | FAIL | Syntax: Install-OnGo line 259: unexpected SYM, expecting ')' at 'SCREENKEY3'. |
-| [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | FAIL | Syntax: OneFont.install line 48: unexpected PROMPT. |
-| [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | |
-| [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | |
-| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | PASS | |
-| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | PASS | |
-| [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | PASS | |
-| [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS | |
-| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | PASS | |
-| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS | |
-| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS | |
-| [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS | |
-| [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | PASS | |
-| [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | PASS | |
-| [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | PASS | |
-| [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS | PASS | |
-| [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | PASS | |
-| [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS | |
-| [obvious](http://aminet.net/game/data/obvious.lha) | ? | PASS | |
-| [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
-| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS | |
-| [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
-| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | |
-| [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | |
-| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | |
-| [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | |
-| [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS | |
-| [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | FAIL | | | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
+| [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | PASS | | | |
+| [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS | | | |
+| [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | ? | | | |
+| [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS | | | |
+| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | | | |
+| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | | | |
+| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | | | |
+| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | | | |
+| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | | | |
+| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | PASS | | | |
+| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | FAIL | | | Syntax: Install-OnGo line 259: unexpected SYM, expecting ')' at 'SCREENKEY3'. |
+| [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | FAIL | | | Syntax: OneFont.install line 48: unexpected PROMPT. |
+| [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | | | |
+| [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | | | |
+| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | PASS | | | |
+| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | PASS | | | |
+| [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | PASS | | | |
+| [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS | | | |
+| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | PASS | | | |
+| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS | | | |
+| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS | | | |
+| [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS | | | |
+| [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | PASS | | | |
+| [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | PASS | | | |
+| [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | PASS | | | |
+| [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS | PASS | | | |
+| [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | PASS | | | |
+| [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS | | | |
+| [obvious](http://aminet.net/game/data/obvious.lha) | ? | PASS | | | |
+| [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL | | | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
+| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS | | | |
+| [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | | | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
+| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | | | |
+| [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | | | |
+| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | | | |
+| [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | | | |
+| [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS | | | |
+| [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS | | | |

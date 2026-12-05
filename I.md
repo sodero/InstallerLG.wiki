@@ -1,141 +1,141 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | ? | PASS | |
-| [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | ? | PASS | |
-| [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | ? | PASS | |
-| [IBrowse1.02-1.1-68020](http://aminet.net/comm/www/IBrowse1.02-1.1-68020.lha) | ? | PASS | |
-| [IBrowse1.1-1.11-68000](http://aminet.net/comm/www/IBrowse1.1-1.11-68000.lha) | ? | PASS | |
-| [IBrowse1.1-1.11-68020](http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha) | ? | PASS | |
-| [IBrowse1.x-1.22-68000](http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha) | ? | PASS | |
-| [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | ? | PASS | |
-| [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | PASS | |
-| [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | ? | PASS | |
-| [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | PASS | |
-| [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | PASS | |
-| [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | ? | PASS | |
-| [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | ? | FAIL | Syntax: Install_Translation line 122: unexpected NOREQ. |
-| [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | ? | PASS | |
-| [ICS101](http://aminet.net/driver/other/ICS101.lha) | ? | PASS | |
-| [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | SUCCESS | PASS | |
-| [ICS](http://aminet.net/driver/other/ICS.lha) | ? | PASS | |
-| [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | ? | PASS | |
-| [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | ? | PASS | |
-| [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | ? | PASS | |
-| [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | SUCCESS | PASS | |
-| [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | PASS | |
-| [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | PASS | |
-| [IFX](http://aminet.net/util/cdity/IFX.lha) | SUCCESS | PASS | |
-| [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | PASS | |
-| [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | PASS | |
-| [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | PASS | |
-| [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS | |
-| [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | FAIL | Syntax: Install line 223: unexpected TACKON. (+1 more) |
-| [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | |
-| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | |
-| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | |
-| [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | Syntax: UnInstall-ISEP line 39: unexpected '('. |
-| [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | PASS | |
-| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | PASS | |
-| [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS | |
-| [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | ? | PASS | |
-| [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | PASS | |
-| [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | PASS | |
-| [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | ? | PASS | |
-| [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | PASS | |
-| [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | PASS | |
-| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | PASS | |
-| [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | PASS | |
-| [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | PASS | |
-| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | PASS | |
-| [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | PASS | |
-| [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | PASS | |
-| [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS | |
-| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS | PASS | |
-| [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS | PASS | |
-| [IconV9](http://aminet.net/dev/lang/IconV9.lha) | SUCCESS | PASS | |
-| [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | ? | PASS | |
-| [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | SUCCESS | PASS | |
-| [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS | PASS | |
-| [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | PASS | |
-| [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS | |
-| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS | |
-| [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | PASS | |
-| [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unexpected IN. |
-| [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | SUCCESS | PASS | |
-| [ImageFX](http://apps.amistore.net/imagefx/) | SUCCESS | ? | https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1 |
-| [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | PASS | |
-| [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | PASS | |
-| [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | PASS | |
-| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | PASS | |
-| [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS | |
-| [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS | |
-| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | |
-| [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | FAIL | Syntax: Install line 241: unexpected CHOICES. |
-| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | FAIL | Syntax: InstallOpus line 1443: unexpected '(', expecting ')'. |
-| [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL | Syntax: Install_AmiTCP line 57: unexpected DEFAULT. |
-| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | |
-| [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | |
-| [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS | |
-| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | |
-| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | PASS | |
-| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | |
-| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | |
-| [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | PASS | |
-| [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | FAIL | Syntax: Install line 2: unexpected '/', expecting '('. (+1 more) |
-| [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS | |
-| [Installer](http://aminet.net/util/misc/Installer.lha) | ? | ? | |
-| [Installer](http://aminet.net/util/sys/Installer.lha) | ? | ? | |
-| [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS | |
-| [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS | |
-| [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | PASS | |
-| [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS | |
-| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | PASS | |
-| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | PASS | |
-| [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | PASS | |
-| [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | FAIL | Syntax: Install_Isis line 126: unexpected PROMPT. |
-| [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS | PASS | |
-| [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | PASS | |
-| [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS | |
-| [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | PASS | |
-| [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS | |
-| [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | PASS | |
-| [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | ? | ? | |
-| [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | PASS | |
-| [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | ? | ? | |
-| [icdb](http://aminet.net/biz/dbase/icdb.lha) | ? | PASS | |
-| [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | PASS | |
-| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS | |
-| [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS | |
-| [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | PASS | |
-| [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | |
-| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | |
-| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS | |
-| [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS | |
-| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS | |
-| [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | ? | |
-| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | FAILURE | FAIL | Malformed if statement. Malformed procedure call. Syntax: ignition-Installation line 221: unexpected SYM, expecting ')' at '\|f-file'. |
-| [ignition](http://aminet.net/biz/spread/ignition.lha) | SUCCESS | PASS | |
-| [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | ? | PASS | |
-| [imaged](http://aminet.net/gfx/misc/imaged.lha) | SUCCESS | PASS | |
-| [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | ? | PASS | |
-| [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | ? | ? | |
-| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | |
-| [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS | |
-| [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | PASS | |
-| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS | |
-| [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | PASS | |
-| [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | ? | PASS | |
-| [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | ? | PASS | |
-| [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | ? | PASS | |
-| [info](http://aminet.net/util/sys/info.lha) | ? | PASS | |
-| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | PASS | |
-| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | PASS | |
-| [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS | |
-| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS | |
-| [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS | |
-| [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS | |
-| [iris](http://aminet.net/comm/mail/iris.lha) | ? | PASS | |
-| [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | FAIL | Syntax: Install line 457: unexpected NOREQ. |
-| [irslave](http://aminet.net/util/misc/irslave.lha) | FAILURE | FAIL | Misplaced (noreq). Syntax: Install line 295: unexpected NOREQ. |
-| [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | ? | |
-| [itacats](http://aminet.net/util/misc/itacats.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | ? | PASS | | | |
+| [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | ? | PASS | | | |
+| [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | ? | PASS | | | |
+| [IBrowse1.02-1.1-68020](http://aminet.net/comm/www/IBrowse1.02-1.1-68020.lha) | ? | PASS | | | |
+| [IBrowse1.1-1.11-68000](http://aminet.net/comm/www/IBrowse1.1-1.11-68000.lha) | ? | PASS | | | |
+| [IBrowse1.1-1.11-68020](http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha) | ? | PASS | | | |
+| [IBrowse1.x-1.22-68000](http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha) | ? | PASS | | | |
+| [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | ? | PASS | | | |
+| [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | PASS | | | |
+| [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | ? | PASS | | | |
+| [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | PASS | | | |
+| [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | PASS | | | |
+| [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | ? | PASS | | | |
+| [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | ? | FAIL | | | Syntax: Install_Translation line 122: unexpected NOREQ. |
+| [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | ? | PASS | | | |
+| [ICS101](http://aminet.net/driver/other/ICS101.lha) | ? | PASS | | | |
+| [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | SUCCESS | PASS | | | |
+| [ICS](http://aminet.net/driver/other/ICS.lha) | ? | PASS | | | |
+| [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | ? | PASS | | | |
+| [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | ? | PASS | | | |
+| [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | ? | PASS | | | |
+| [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | SUCCESS | PASS | | | |
+| [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | PASS | | | |
+| [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | PASS | | | |
+| [IFX](http://aminet.net/util/cdity/IFX.lha) | SUCCESS | PASS | | | |
+| [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | PASS | | | |
+| [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | PASS | | | |
+| [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | PASS | | | |
+| [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS | | | |
+| [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | FAIL | | | Syntax: Install line 223: unexpected TACKON. (+1 more) |
+| [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | | | |
+| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | | | |
+| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | | | |
+| [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | | | Syntax: UnInstall-ISEP line 39: unexpected '('. |
+| [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | PASS | | | |
+| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | PASS | | | |
+| [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS | | | |
+| [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | ? | PASS | | | |
+| [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | PASS | | | |
+| [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | PASS | | | |
+| [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | ? | PASS | | | |
+| [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | PASS | | | |
+| [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | PASS | | | |
+| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | PASS | | | |
+| [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | PASS | | | |
+| [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | PASS | | | |
+| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | PASS | | | |
+| [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | PASS | | | |
+| [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | PASS | | | |
+| [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS | | | |
+| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS | PASS | | | |
+| [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS | PASS | | | |
+| [IconV9](http://aminet.net/dev/lang/IconV9.lha) | SUCCESS | PASS | | | |
+| [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | ? | PASS | | | |
+| [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | SUCCESS | PASS | | | |
+| [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS | PASS | | | |
+| [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | PASS | | | |
+| [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS | | | |
+| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS | | | |
+| [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | PASS | | | |
+| [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL | | | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unexpected IN. |
+| [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | SUCCESS | PASS | | | |
+| [ImageFX](http://apps.amistore.net/imagefx/) | SUCCESS | ? | | | https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1 |
+| [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | PASS | | | |
+| [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | PASS | | | |
+| [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | PASS | | | |
+| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | PASS | | | |
+| [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS | | | |
+| [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS | | | |
+| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | | | |
+| [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | FAIL | | | Syntax: Install line 241: unexpected CHOICES. |
+| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | FAIL | | | Syntax: InstallOpus line 1443: unexpected '(', expecting ')'. |
+| [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 57: unexpected DEFAULT. |
+| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | | | |
+| [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | | | |
+| [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS | | | |
+| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | | | |
+| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | PASS | | | |
+| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | | | |
+| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | | | |
+| [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | PASS | | | |
+| [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | FAIL | | | Syntax: Install line 2: unexpected '/', expecting '('. (+1 more) |
+| [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS | | | |
+| [Installer](http://aminet.net/util/misc/Installer.lha) | ? | ? | | | |
+| [Installer](http://aminet.net/util/sys/Installer.lha) | ? | ? | | | |
+| [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS | | | |
+| [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS | | | |
+| [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | PASS | | | |
+| [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS | | | |
+| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | PASS | | | |
+| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | PASS | | | |
+| [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | PASS | | | |
+| [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | FAIL | | | Syntax: Install_Isis line 126: unexpected PROMPT. |
+| [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS | PASS | | | |
+| [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | PASS | | | |
+| [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS | | | |
+| [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | PASS | | | |
+| [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS | | | |
+| [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | PASS | | | |
+| [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | ? | ? | | | |
+| [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | PASS | | | |
+| [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | ? | ? | | | |
+| [icdb](http://aminet.net/biz/dbase/icdb.lha) | ? | PASS | | | |
+| [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | PASS | | | |
+| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS | | | |
+| [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS | | | |
+| [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | PASS | | | |
+| [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | | | |
+| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | | | |
+| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS | | | |
+| [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS | | | |
+| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS | | | |
+| [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | ? | | | |
+| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | FAILURE | FAIL | | | Malformed if statement. Malformed procedure call. Syntax: ignition-Installation line 221: unexpected SYM, expecting ')' at '\|f-file'. |
+| [ignition](http://aminet.net/biz/spread/ignition.lha) | SUCCESS | PASS | | | |
+| [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | ? | PASS | | | |
+| [imaged](http://aminet.net/gfx/misc/imaged.lha) | SUCCESS | PASS | | | |
+| [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | ? | PASS | | | |
+| [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | ? | ? | | | |
+| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | | | |
+| [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS | | | |
+| [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | PASS | | | |
+| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS | | | |
+| [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | PASS | | | |
+| [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | ? | PASS | | | |
+| [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | ? | PASS | | | |
+| [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | ? | PASS | | | |
+| [info](http://aminet.net/util/sys/info.lha) | ? | PASS | | | |
+| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | PASS | | | |
+| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | PASS | | | |
+| [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS | | | |
+| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS | | | |
+| [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS | | | |
+| [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS | | | |
+| [iris](http://aminet.net/comm/mail/iris.lha) | ? | PASS | | | |
+| [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | FAIL | | | Syntax: Install line 457: unexpected NOREQ. |
+| [irslave](http://aminet.net/util/misc/irslave.lha) | FAILURE | FAIL | | | Misplaced (noreq). Syntax: Install line 295: unexpected NOREQ. |
+| [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | ? | | | |
+| [itacats](http://aminet.net/util/misc/itacats.lha) | ? | PASS | | | |

@@ -1,7 +1,7 @@
 Welcome to the InstallerLG wiki!
 # Test status
 Installers from Aminet, tested with InstallerLG. Each page has one row per
-archive and two test columns:
+archive:
 
 * **Execution**: full run of the installer. SUCCESS means that it ran to the
   end and the installed result was checked and found OK. FAILURE otherwise,
@@ -11,6 +11,14 @@ archive and two test columns:
   of them has a syntax error, ? if not tested or not testable (no installer
   script found, archive not available). The first syntax error is noted last
   in the Comment column, after `Syntax:`.
+* **Checksum**: the first 8 hex digits of the SHA-256 of the archive that was
+  tested (`sha256sum Name.lha | cut -c1-8`). A new value means the archive on
+  Aminet has been replaced.
+* **Tested**: date of the last syntax test.
+
+Execution is reset to ? when the archive is replaced, or when the syntax test
+starts failing, since the old result no longer applies. Comments are kept.
+New Aminet uploads with installers are added as they appear.
 
 [0-9](https://github.com/sodero/InstallerLG/wiki/0)
 [A](https://github.com/sodero/InstallerLG/wiki/A)

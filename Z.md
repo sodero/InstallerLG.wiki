@@ -1,17 +1,17 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | PASS | |
-| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | PASS | |
-| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS | |
-| [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | PASS | |
-| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | Syntax: Install line 1007: unexpected DEFAULT. |
-| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | PASS | |
-| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | |
-| [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | PASS | |
-| [zbar](http://aminet.net/util/libs/zbar.lha) | ? | PASS | |
-| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | PASS | |
-| [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | PASS | |
-| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | |
-| [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | PASS | |
-| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | PASS | |
-| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | PASS | | | |
+| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | PASS | | | |
+| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS | | | |
+| [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | PASS | | | |
+| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | | | Syntax: Install line 1007: unexpected DEFAULT. |
+| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | PASS | | | |
+| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | | | |
+| [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | PASS | | | |
+| [zbar](http://aminet.net/util/libs/zbar.lha) | ? | PASS | | | |
+| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | PASS | | | |
+| [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | PASS | | | |
+| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | | | |
+| [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | PASS | | | |
+| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | PASS | | | |
+| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | PASS | | | |

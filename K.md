@@ -1,34 +1,34 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | PASS | |
-| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | PASS | |
-| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS | |
-| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAILURE | FAIL | (set) in (copyfiles). Syntax: Install_KFracPlus.script line 9: unexpected SET. |
-| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | |
-| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | |
-| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | |
-| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | |
-| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
-| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
-| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
-| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
-| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | |
-| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS | |
-| [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | PASS | |
-| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | FAIL | Syntax: Install KLS line 55: unexpected HELP. |
-| [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | |
-| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | |
-| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS | |
-| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | |
-| [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS | |
-| [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS | |
-| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS | |
-| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | PASS | |
-| [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | PASS | |
-| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | PASS | |
-| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | PASS | |
-| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | PASS | |
-| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | PASS | |
-| [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | PASS | |
-| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | PASS | |
-| [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | PASS | | | |
+| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | PASS | | | |
+| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS | | | |
+| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAILURE | FAIL | | | (set) in (copyfiles). Syntax: Install_KFracPlus.script line 9: unexpected SET. |
+| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | | | |
+| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | | | |
+| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | | | |
+| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | | | |
+| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | | | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
+| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | FAIL | | | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
+| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | | | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
+| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | FAIL | | | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
+| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | | | |
+| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS | | | |
+| [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | PASS | | | |
+| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | FAIL | | | Syntax: Install KLS line 55: unexpected HELP. |
+| [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | | | |
+| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | | | |
+| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS | | | |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | | | |
+| [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS | | | |
+| [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS | | | |
+| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS | | | |
+| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | PASS | | | |
+| [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | PASS | | | |
+| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | PASS | | | |
+| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | PASS | | | |
+| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | PASS | | | |
+| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | PASS | | | |
+| [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | PASS | | | |
+| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | PASS | | | |
+| [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | PASS | | | |

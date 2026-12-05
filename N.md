@@ -1,66 +1,66 @@
-| Installer | Execution        | Syntax | Comment |
-| :-------  | :--------------- | :----- | :------ |
-| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | PASS | |
-| [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | PASS | |
-| [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | PASS | |
-| [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | FAIL | Syntax: Install line 223: unexpected TACKON. |
-| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | PASS | |
-| [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | PASS | |
-| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS | |
-| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | PASS | |
-| [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS | |
-| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | PASS | |
-| [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | ? | |
-| [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | PASS | |
-| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | PASS | |
-| [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | PASS | |
-| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | PASS | |
-| [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | PASS | |
-| [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | PASS | |
-| [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS | |
-| [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | PASS | |
-| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | PASS | |
-| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | PASS | |
-| [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS | |
-| [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | |
-| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS | |
-| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | FAIL | Syntax: Install line 325: unexpected ')', expecting '('. |
-| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | PASS | |
-| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS | |
-| [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS | |
-| [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | PASS | |
-| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | PASS | |
-| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS | |
-| [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | PASS | |
-| [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS | |
-| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | |
-| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | |
-| [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS | |
-| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | |
-| [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | |
-| [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | |
-| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | |
-| [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | |
-| [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS | |
-| [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS | |
-| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | PASS | |
-| [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | PASS | |
-| [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | PASS | |
-| [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | PASS | |
-| [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | PASS | |
-| [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | |
-| [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | |
-| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS | |
-| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | PASS | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
-| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | PASS | |
-| [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | PASS | |
-| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS | |
-| [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS | |
-| [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | |
-| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | |
-| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | |
-| [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | |
-| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | |
-| [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS | |
-| [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | PASS | |
-| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | PASS | |
+| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
+| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | PASS | | | |
+| [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | PASS | | | |
+| [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | PASS | | | |
+| [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | FAIL | | | Syntax: Install line 223: unexpected TACKON. |
+| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | PASS | | | |
+| [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | PASS | | | |
+| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS | | | |
+| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | PASS | | | |
+| [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS | | | |
+| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | PASS | | | |
+| [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | ? | | | |
+| [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | PASS | | | |
+| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | PASS | | | |
+| [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | PASS | | | |
+| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | PASS | | | |
+| [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | PASS | | | |
+| [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | PASS | | | |
+| [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS | | | |
+| [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | PASS | | | |
+| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | PASS | | | |
+| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | PASS | | | |
+| [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS | | | |
+| [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | | | |
+| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS | | | |
+| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | FAIL | | | Syntax: Install line 325: unexpected ')', expecting '('. |
+| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | PASS | | | |
+| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS | | | |
+| [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS | | | |
+| [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | PASS | | | |
+| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | PASS | | | |
+| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS | | | |
+| [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | PASS | | | |
+| [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS | | | |
+| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | | | |
+| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | | | |
+| [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS | | | |
+| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | | | |
+| [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | | | |
+| [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | | | |
+| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | | | |
+| [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | | | |
+| [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS | | | |
+| [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS | | | |
+| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | PASS | | | |
+| [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | PASS | | | |
+| [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | PASS | | | |
+| [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | PASS | | | |
+| [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | PASS | | | |
+| [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | | | |
+| [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | | | |
+| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS | | | |
+| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | PASS | | | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
+| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | PASS | | | |
+| [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | PASS | | | |
+| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS | | | |
+| [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS | | | |
+| [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | | | |
+| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | | | |
+| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | | | |
+| [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | | | |
+| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | | | |
+| [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS | | | |
+| [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | PASS | | | |
+| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | PASS | | | |
