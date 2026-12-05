@@ -48,7 +48,7 @@
 | [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | PASS | 8468 | 2026-05-25 | 851116bc | 2026-12-05 | |
 | [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | PASS | 7295 | 2026-05-31 | 023f19b1 | 2026-12-05 | |
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | ? | | | | | |
-| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | PASS | | | | | |
+| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | PASS | 6063 | 2026-05-11 | 2c50a3bf | 2026-12-05 | |
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | | | | | |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | PASS | | | | | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | | | | | |
