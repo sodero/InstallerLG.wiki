@@ -109,7 +109,7 @@
 | [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | PASS | |
 | [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | |
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | |
-| [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | ? | |
+| [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | |
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | ? | |
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | ? | |
 | [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | ? | |
