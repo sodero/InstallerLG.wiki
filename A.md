@@ -187,7 +187,7 @@
 | [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | 26d193eb | 2026-12-05 | |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | 862845f4 | 2026-12-05 | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | FAIL | 651e25b2 | 2026-12-05 | Syntax: Install_AmiTCP line 140: unexpected '(', expecting ')'. |
-| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 144: unexpected '(', expecting ')'. |
+| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | FAIL | add9452c | 2026-12-05 | Syntax: Install_AmiTCP line 144: unexpected '(', expecting ')'. |
 | [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
 | [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | FAIL | | | Syntax: Patch_AmiTCP_4.1 line 70: unexpected INT, expecting '(' or ')' at '0'. |
 | [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | PASS | | | |
