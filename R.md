@@ -22,6 +22,7 @@
 | [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | ? | PASS | 467 | 2026-10-31 | 6a13c5d3 | 2026-12-06 | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | 2738 | 1999-01-14 | 2d3bd75e | 2026-12-05 | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | 1875 | 1999-02-15 | 0162c421 | 2026-12-05 | |
+| [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | ? | PASS | 674 | 2026-11-27 | 70b45e1e | 2026-12-06 | |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | 2056 | 2000-02-05 | c67a0edb | 2026-12-05 | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | 2310 | 2000-05-03 | 6f657964 | 2026-12-05 | |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | 2856 | 2000-09-11 | dca1b86c | 2026-12-05 | |
