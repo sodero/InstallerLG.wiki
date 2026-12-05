@@ -33,7 +33,7 @@
 | [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | PASS | |
 | [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | ? | |
 | [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | ? | |
-| [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | ? | |
+| [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | PASS | |
 | [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | ? | |
 | [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS | ? | |
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | ? | |
