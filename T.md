@@ -97,7 +97,7 @@
 | [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | PASS | |
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | ? | PASS | |
 | [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | ? | PASS | |
-| [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | ? | ? | |
+| [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | ? | PASS | |
 | [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | ? | ? | |
 | [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | SUCCESS | ? | |
 | [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | ? | ? | |
