@@ -10,7 +10,7 @@
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | PASS | |
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | PASS | |
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | |
-| [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | ? | |
+| [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS | |
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | |
 | [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | |
 | [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | ? | |
