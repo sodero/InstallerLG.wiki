@@ -43,7 +43,7 @@
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | 2281 | 1998-02-25 | cb423734 | 2026-12-05 | |
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | 2318 | 1998-11-17 | 5ede284e | 2026-12-05 | |
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS | 1915 | 1999-05-24 | 13c449f4 | 2026-12-05 | |
-| [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS | | | 746ab30f | 2026-12-05 | |
+| [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS | 7748 | 2000-09-11 | 746ab30f | 2026-12-05 | |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE | PASS | | | d24b903d | 2026-12-05 | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
 | [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | PASS | | | e399a6bd | 2026-12-05 | |
 | [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | PASS | | | f9d1d390 | 2026-12-05 | |
