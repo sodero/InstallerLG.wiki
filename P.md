@@ -112,7 +112,7 @@
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS | |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL | Syntax: Install_PPW line 15: unexpected SYM at 'force'. |
-| [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | ? | |
+| [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | PASS | |
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | ? | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | ? | |
