@@ -3,7 +3,7 @@
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | |
 | [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | |
-| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | ? | |
+| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | ? | |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | ? | |
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | ? | |
