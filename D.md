@@ -191,7 +191,7 @@
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS | |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? | |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | PASS | |
-| [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | ? | |
+| [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | PASS | |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | ? | |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | ? | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | ? | |
