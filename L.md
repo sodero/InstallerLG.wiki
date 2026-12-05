@@ -58,7 +58,7 @@
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | 1906 | 2000-06-21 | 3815c8e5 | 2026-12-05 | |
 | [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS | 2260 | 1997-02-27 | d1c3ce67 | 2026-12-05 | |
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | 2245 | 1998-06-20 | 60861584 | 2026-12-05 | |
-| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | | | | | |
+| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | 2634 | 2011-12-15 | 983fffb7 | 2026-12-05 | |
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS | | | | | |
 | [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS | | | | | |
 | [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | PASS | | | | | |
