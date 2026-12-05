@@ -115,7 +115,7 @@
 | [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | PASS | 1891 | 2003-04-20 | 8a432006 | 2026-12-05 | |
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | PASS | 3221 | 2001-03-24 | 3a20862b | 2026-12-05 | |
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | PASS | 2279 | 2003-11-09 | 61d6028b | 2026-12-05 | |
-| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | FAILURE | FAIL | | | | | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
+| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | ? | FAIL | 1996 | 1998-01-07 | fcef69c5 | 2026-12-05 | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | PASS | | | | | |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS | | | | | |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | PASS | | | | | |
