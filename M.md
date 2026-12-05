@@ -127,7 +127,7 @@
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS | 1941 | 1998-03-25 | 1eaadf48 | 2026-12-05 | |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | PASS | 2875 | 1995-12-24 | c83e8b03 | 2026-12-05 | |
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | PASS | 2123 | 1995-08-14 | 3b3fce63 | 2026-12-05 | |
-| [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | PASS | | | | | |
+| [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | PASS | 2082 | 1997-05-24 | 1c2b4039 | 2026-12-05 | |
 | [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS | PASS | | | | | |
 | [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | SUCCESS | PASS | | | | | |
 | [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | PASS | | | | | |
