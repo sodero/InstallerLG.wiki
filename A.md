@@ -359,7 +359,7 @@
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | c1a98480 | 2026-12-05 | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | 19117ae3 | 2026-12-05 | |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | 4c767335 | 2026-12-05 | |
-| [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | | | |
+| [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | 7be87757 | 2026-12-05 | |
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | ? | 6d23b4f4 | 2026-12-05 | |
 | [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | 0e315f0e | 2026-12-05 | |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS | 455de4d8 | 2026-12-05 | |
