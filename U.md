@@ -14,7 +14,7 @@
 | [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | ? | PASS | 1957 | 2002-04-24 | 7d45a3b1 | 2026-12-05 | |
 | [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | ? | PASS | 1996 | 2002-04-24 | d31a00a1 | 2026-12-05 | |
 | [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | ? | PASS | 1980 | 2002-04-24 | 9a495666 | 2026-12-05 | |
-| [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | ? | PASS | | | | | |
+| [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | ? | PASS | 2031 | 2002-04-24 | 5292c3ec | 2026-12-05 | |
 | [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | ? | PASS | | | | | |
 | [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | ? | PASS | | | | | |
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | ? | PASS | | | | | |
