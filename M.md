@@ -75,7 +75,7 @@
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | PASS | |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | ? | |
 | [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | PASS | |
-| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | ? | |
+| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | PASS | |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | ? | |
 | [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | ? | |
 | [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS | ? | |
