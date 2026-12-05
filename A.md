@@ -3,7 +3,7 @@
 | [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | PASS | |
 | [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | PASS | |
 | [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS | |
-| [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | ? | |
+| [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | PASS | |
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | ? | |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | ? | |
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | ? | |
