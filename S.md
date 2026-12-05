@@ -238,7 +238,7 @@
 | [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | ? | PASS | |
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | ? | PASS | |
 | [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | ? | PASS | |
-| [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | ? | ? | |
+| [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | ? | PASS | |
 | [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | ? | ? | |
 | [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | SUCCESS | ? | |
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | ? | |
