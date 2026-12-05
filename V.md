@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | :------ |
 | [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS | PASS | |
 | [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS | |
-| [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | ? | |
+| [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS | |
 | [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | ? | |
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | ? | |
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS | ? | |
