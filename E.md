@@ -19,7 +19,7 @@
 | [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | PASS | |
 | [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | SUCCESS | PASS | |
 | [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | SUCCESS | PASS | |
-| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS | ? | |
+| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS | PASS | |
 | [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | SUCCESS | ? | |
 | [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | SUCCESS | ? | |
 | [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS | ? | |
