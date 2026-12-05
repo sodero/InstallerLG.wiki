@@ -34,7 +34,7 @@
 | [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | PASS | 2333 | 2002-10-13 | 1c362e2f | 2026-12-05 | |
 | [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | ? | PASS | 2480 | 2002-10-13 | 5c1644de | 2026-12-05 | |
 | [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | ? | PASS | 2329 | 2002-10-13 | 32c988c2 | 2026-12-05 | |
-| [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | PASS | | | | | |
+| [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | PASS | 2138 | 1997-12-11 | 8afa7030 | 2026-12-05 | |
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | ? | PASS | | | | | |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | FAIL | | | | | Syntax: Install line 459: unexpected '(', expecting ')'. |
 | [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | PASS | | | | | |
