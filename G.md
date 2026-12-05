@@ -70,7 +70,7 @@
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | |
-| [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | ? | |
+| [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | |
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | ? | |
