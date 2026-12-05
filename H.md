@@ -99,7 +99,7 @@
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | |
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | |
-| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | ? | |
+| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | ? | |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | ? | |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | ? | |
