@@ -13,7 +13,7 @@
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | PASS | |
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | |
 | [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | |
-| [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | ? | ? | |
+| [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | ? | PASS | |
 | [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | ? | |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | ? | |
 | [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | ? | ? | |
