@@ -129,7 +129,7 @@
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | PASS | |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | ? | PASS | |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | ? | PASS | |
-| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | ? | |
+| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | FAIL | Syntax: Install_FDA-upd line 151: unexpected SAFE. |
 | [fda](http://aminet.net/disk/cache/fda.lha) | ? | ? | |
 | [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | ? | |
 | [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | ? | |
