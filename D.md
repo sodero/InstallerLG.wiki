@@ -147,7 +147,7 @@
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | 2144 | 1995-03-20 | 550205a2 | 2026-12-05 | |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | 2534 | 1994-01-08 | a048ad49 | 2026-12-05 | |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS | 2538 | 2002-01-20 | 7e514b72 | 2026-12-05 | |
-| [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | | | | | |
+| [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | 2530 | 2001-01-29 | 3bba1772 | 2026-12-05 | |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS | | | | | |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | | | | | |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | | | | | Syntax: Install_Translation line 118: unexpected NOREQ. |
