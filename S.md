@@ -158,7 +158,7 @@
 | [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | ? | FAIL | 2002 | 1997-09-05 | 46cd9e60 | 2026-12-05 | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
 | [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS | PASS | 2105 | 1996-02-07 | 5b981fdc | 2026-12-05 | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | PASS | 2264 | 1995-05-11 | 5a86176a | 2026-12-05 | |
-| [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | 2960 | 2020-03-20 | af2567de | 2026-12-05 | |
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | PASS | | | | | Sound isn't supported. |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS | | | | | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | | | | | |
