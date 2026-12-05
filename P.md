@@ -100,7 +100,7 @@
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | FAIL | Syntax: AMINET14 line 33: unexpected SET. (+2 more) |
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | PASS | |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | |
-| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | ? | |
+| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | ? | |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | ? | |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | ? | |
