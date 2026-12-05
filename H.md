@@ -39,7 +39,7 @@
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | PASS | |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | ? | |
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | ? | |
-| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | ? | |
+| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | ? | |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | ? | |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | ? | |
