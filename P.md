@@ -180,7 +180,7 @@
 | [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | ? | PASS | |
 | [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | PASS | |
 | [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | PASS | |
-| [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | ? | |
+| [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | PASS | |
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | ? | (startup) second argument. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | ? | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | ? | |
