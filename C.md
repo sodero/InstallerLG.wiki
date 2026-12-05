@@ -99,7 +99,7 @@
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | ? | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | |
-| [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | ? | |
+| [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | PASS | |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS | ? | |
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | ? | |
 | [Convert](http://aminet.net/util/app/Convert.lha) | ? | ? | |
