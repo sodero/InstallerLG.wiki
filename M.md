@@ -56,7 +56,7 @@
 | [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | 2360 | 1998-03-17 | b8a726ee | 2026-12-05 | |
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | 6794 | 1997-09-18 | 2e2822e5 | 2026-12-05 | |
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | 4746 | 2021-11-08 | 79ca1d2f | 2026-12-05 | |
-| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | | | | | |
+| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | 2181 | 1999-01-15 | ee6985e9 | 2026-12-05 | |
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | 3264 | 2000-06-10 | 14f11b18 | 2026-12-05 | |
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | 2182 | 1995-10-20 | 8c0d72b6 | 2026-12-05 | |
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | FAIL | | | | | Syntax: Install line 103: unexpected CHOICES. |
