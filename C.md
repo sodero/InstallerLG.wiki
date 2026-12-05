@@ -71,7 +71,7 @@
 | [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | PASS | 2096 | 2000-11-21 | a2f905f3 | 2026-12-05 | |
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | SUCCESS | PASS | 7243 | 2001-01-29 | 1c97464d | 2026-12-05 | |
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | ? | PASS | 3213 | 1995-01-19 | bda5e92f | 2026-12-05 | |
-| [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | | | | | |
+| [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | 9064 | 1996-10-04 | 968c4004 | 2026-12-05 | |
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | PASS | | | | | |
 | [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | | | | | |
 | [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | | | | | |
