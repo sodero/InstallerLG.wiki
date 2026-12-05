@@ -13,7 +13,7 @@
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | FAIL | 1861 | 1995-04-28 | 9d3b88ce | 2026-12-05 | Syntax: Install-GenMailer line 87: unexpected SET. |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | PASS | 2749 | 2003-11-16 | 32b4d4be | 2026-12-05 | |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | PASS | 9761 | 2017-05-18 | 4555dce6 | 2026-12-05 | |
-| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | PASS | | | | | |
+| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | PASS | 2485 | 2000-11-17 | 01347fde | 2026-12-05 | |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS | | | | | |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | PASS | | | | | |
 | [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | PASS | | | | | |
