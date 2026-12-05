@@ -6,7 +6,7 @@
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | FAIL | 8380 | 1998-07-14 | 8f603825 | 2026-12-05 | Syntax: Install line 223: unexpected TACKON. |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | PASS | 2513 | 1997-07-05 | 8c5e825d | 2026-12-05 | |
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | PASS | 2241 | 1999-08-09 | 6c2f2845 | 2026-12-05 | |
-| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS | | | | | |
+| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS | 2134 | 2001-03-10 | 283fde27 | 2026-12-05 | |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | PASS | | | | | |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS | | | | | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | PASS | | | | | |
