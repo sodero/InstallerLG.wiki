@@ -14,4 +14,4 @@
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | 2315 | 1997-02-11 | 1ee666f5 | 2026-12-05 | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | PASS | 2916 | 1997-04-02 | 77d5baf5 | 2026-12-05 | |
 | [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | PASS | | | | | |
-| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | PASS | | | | | |
+| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | PASS | 2608 | 2012-09-09 | 9ef1532d | 2026-12-05 | |
