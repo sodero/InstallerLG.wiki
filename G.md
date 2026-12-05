@@ -22,7 +22,7 @@
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | PASS | |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | |
-| [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | ? | |
+| [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | PASS | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | PASS | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | |
