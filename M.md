@@ -244,7 +244,7 @@
 | [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | ? | PASS | 2181 | 1997-05-06 | 89b280b4 | 2026-12-05 | |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | ? | PASS | 7320 | 1998-06-15 | 7eeac60a | 2026-12-05 | |
 | [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | PASS | 2852 | 1999-06-10 | f5a1035a | 2026-12-05 | |
-| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | | | | | |
+| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | 2369 | 1999-06-10 | 32594a59 | 2026-12-05 | |
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | 2026 | 1996-02-10 | 54b54ba0 | 2026-12-05 | |
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | | | | | |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | | | | | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
