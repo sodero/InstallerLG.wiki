@@ -353,7 +353,7 @@
 | [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | PASS | e241afb5 | 2026-12-05 | |
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | 2cec8c44 | 2026-12-05 | |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | ? | 2f210139 | 2026-12-05 | |
-| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | | | |
+| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | 84749115 | 2026-12-05 | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | | | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | | | |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | | | |
