@@ -32,7 +32,7 @@
 | [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | SUCCESS | PASS | 6120 | 2022-10-31 | a1728893 | 2026-12-05 | |
 | [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | ? | PASS | 7275 | 1999-05-25 | 09f3e624 | 2026-12-05 | |
 | [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | ? | PASS | 8402 | 1999-05-25 | 671a96d7 | 2026-12-05 | |
-| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | PASS | | | | | |
+| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | PASS | 8402 | 2001-12-19 | a510d3e5 | 2026-12-05 | |
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | ? | PASS | | | | | |
 | [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | SUCCESS | PASS | | | | | |
 | [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | ? | PASS | | | | | |
