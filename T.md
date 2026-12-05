@@ -15,7 +15,7 @@
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | PASS | |
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | PASS | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | PASS | |
-| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | ? | |
+| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | PASS | |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | ? | ? | |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | ? | |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | ? | |
