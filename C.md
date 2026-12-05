@@ -73,7 +73,7 @@
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | ? | PASS | 3213 | 1995-01-19 | bda5e92f | 2026-12-05 | |
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | 9064 | 1996-10-04 | 968c4004 | 2026-12-05 | |
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | PASS | 34686 | 1997-06-14 | 76b275c7 | 2026-12-05 | |
-| [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | | | | | |
+| [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | 2566 | 2001-06-05 | 0eb0225e | 2026-12-05 | |
 | [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | | | | | |
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | | | | | |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS | | | | | |
