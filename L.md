@@ -33,7 +33,7 @@
 | [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | PASS | |
 | [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS | |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS | |
-| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | ? | |
+| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | PASS | |
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | ? | |
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | ? | |
