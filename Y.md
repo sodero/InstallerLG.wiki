@@ -13,7 +13,7 @@
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS | |
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS | |
-| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | ? | |
+| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | FAIL | Syntax: Install Yak line 1103: unexpected DEST, expecting ALL. |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | ? | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | ? | |
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | ? | |
