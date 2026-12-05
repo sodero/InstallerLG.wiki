@@ -9,7 +9,7 @@
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | 2605 | 1996-11-20 | a2e3a2ac | 2026-12-05 | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | 2274 | 1998-04-12 | be859055 | 2026-12-05 | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | 2469 | 1996-11-26 | e917a0fd | 2026-12-05 | |
-| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | | | | | |
+| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | 2229 | 1997-12-09 | c03d9ac2 | 2026-12-05 | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | PASS | | | | | |
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | FAIL | | | | | Syntax: Install-OnGo line 259: unexpected SYM, expecting ')' at 'SCREENKEY3'. |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | FAIL | | | | | Syntax: OneFont.install line 48: unexpected PROMPT. |
