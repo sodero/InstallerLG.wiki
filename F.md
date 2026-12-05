@@ -94,7 +94,7 @@
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | PASS | |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | PASS | |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | PASS | |
-| [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | ? | |
+| [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS | |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | ? | |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | ? | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | ? | |
