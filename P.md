@@ -113,7 +113,7 @@
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS | 1877 | 1996-08-14 | 45afc78d | 2026-12-05 | |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL | 2101 | 1999-09-20 | 59edc1d4 | 2026-12-05 | Syntax: Install_PPW line 15: unexpected SYM at 'force'. |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | PASS | 1936 | 1997-12-21 | 4884b193 | 2026-12-05 | |
-| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | | | | | |
+| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | 2002 | 2001-12-30 | 644be2b8 | 2026-12-05 | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | PASS | | | | | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | PASS | | | | | |
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | FAIL | | | | | (set) embedded in (choices). Syntax: Protracker-Install line 64: unexpected SET. (+1 more) |
