@@ -58,7 +58,7 @@
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | FAIL | Unterminated (prompt). Syntax: Install-EasyVideo line 251: unexpected HELP. |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | ? | |
-| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | ? | |
+| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS | |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | ? | |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | ? | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | ? | |
