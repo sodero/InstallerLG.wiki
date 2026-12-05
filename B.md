@@ -15,7 +15,7 @@
 | [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS | |
 | [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | ? | |
 | [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | PASS | |
-| [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | ? | |
+| [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | PASS | |
 | [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | ? | |
 | [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | ? | |
 | [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | ? | |
