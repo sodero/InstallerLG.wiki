@@ -253,7 +253,7 @@
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | |
-| [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | ? | |
+| [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS | |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | |
 | [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | ? | |
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | ? | |
