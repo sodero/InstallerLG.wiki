@@ -4,7 +4,7 @@
 | [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | FAIL | 2318 | 1996-04-11 | 0288b69a | 2026-12-05 | Syntax: Install-HDEnv line 135: unexpected SYM at 'newnam'. |
 | [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | PASS | | | | | |
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS | 3206 | 2020-09-07 | 434b003e | 2026-12-05 | |
-| [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS | | | | | |
+| [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS | 2199 | 1995-09-03 | 9627e99b | 2026-12-05 | |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | FAIL | | | | | Syntax: Config_HFM line 51: unexpected DEFAULT. (+1 more) |
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | FAIL | | | | | Syntax: Install line 61: unexpected '(', expecting ')'. |
 | [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | PASS | | | | | |
