@@ -102,7 +102,7 @@
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | FAIL | Syntax: Install_RTGMaster line 59: unexpected SET. |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | FAIL | Syntax: install_rtgmaster line 56: unexpected SET. |
-| [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | ? | |
+| [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS | |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | ? | |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | ? | ? | |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | ? | |
