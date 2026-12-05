@@ -3,7 +3,7 @@
 | [BAH](http://aminet.net/text/edit/BAH.lha) | ? | PASS | |
 | [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | ? | |
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | ? | |
-| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | ? | |
+| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS | |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | ? | |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | ? | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | ? | |
