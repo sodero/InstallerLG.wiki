@@ -8,7 +8,7 @@
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | PASS | 2057 | 1997-12-24 | cbc6f555 | 2026-12-05 | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS | PASS | 9124 | 2003-04-19 | 3c790e5f | 2026-12-05 | README isn't shown. Only images are supported by (showmedia) |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS | 2105 | 1996-10-10 | 329c4856 | 2026-12-05 | |
-| [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS | | | | | |
+| [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS | 2115 | 1997-06-11 | 7b551fe1 | 2026-12-05 | |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | ? | | | | | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | PASS | | | | | |
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS | | | | | |
