@@ -15,7 +15,7 @@
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS | 1988 | 1997-12-24 | 504f7473 | 2026-12-05 | |
 | [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | PASS | 2404 | 2008-05-18 | fc2cfcbb | 2026-12-05 | |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS | 2059 | 2002-08-06 | 486c084c | 2026-12-05 | |
-| [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS | | | | | |
+| [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS | 2481 | 1996-10-10 | e832de2c | 2026-12-05 | |
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL | 3285 | 1994-12-13 | 3f6ea0b3 | 2026-12-05 | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | PASS | | | | | |
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | PASS | | | | | |
