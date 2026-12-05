@@ -4,7 +4,7 @@
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS | 08b5b8ba | 2026-12-05 | |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | ? | PASS | 7b190e90 | 2026-12-05 | |
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | e9137517 | 2026-12-05 | |
-| [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | | | |
+| [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | eabab6dc | 2026-12-05 | |
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS | | | |
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | | | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | PASS | | | |
