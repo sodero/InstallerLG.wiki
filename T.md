@@ -131,7 +131,7 @@
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | FAIL | Syntax: Update-term4.7 line 67: unexpected ')', expecting end of file. |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | PASS | |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | PASS | |
-| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | ? | |
+| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | PASS | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | ? | |
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | ? | |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | ? | |
