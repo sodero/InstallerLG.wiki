@@ -77,7 +77,7 @@
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | SUCCESS | PASS | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | PASS | |
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | PASS | |
-| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | SUCCESS | ? | |
+| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | SUCCESS | PASS | |
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | ? | |
 | [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | ? | Double application name in (startup). |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | ? | |
