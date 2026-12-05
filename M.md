@@ -313,7 +313,7 @@
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS | 2014 | 1994-09-28 | e738672f | 2026-12-05 | |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | 2311 | 1996-03-27 | 797f8264 | 2026-12-05 | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | | | | | |
-| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS | | | | | |
+| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS | 1918 | 1995-04-28 | 36dd9591 | 2026-12-05 | |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | | | | | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | PASS | | | | | |
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | | | | | |
