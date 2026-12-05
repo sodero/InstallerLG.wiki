@@ -40,7 +40,7 @@
 | [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | PASS | 2494 | 2001-10-25 | 9edf86c3 | 2026-12-05 | |
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | PASS | 2379 | 2003-11-09 | 11046a61 | 2026-12-05 | |
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | PASS | 2425 | 1997-06-07 | 72a8655b | 2026-12-05 | |
-| [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | FAIL | | | | | Syntax: Install_TabulaturEd line 75: unexpected SET. |
+| [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | FAIL | 2157 | 1996-11-20 | ef70fc57 | 2026-12-05 | Syntax: Install_TabulaturEd line 75: unexpected SET. |
 | [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | PASS | | | | | |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS | PASS | | | | | |
 | [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | PASS | | | | | |
