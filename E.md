@@ -111,7 +111,7 @@
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | ? | PASS | 1702 | 1999-07-30 | b6bf6120 | 2026-12-05 | |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | PASS | 2341 | 2003-05-18 | 71b94e28 | 2026-12-05 | |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | 9733 | 1996-10-29 | fd6171df | 2026-12-05 | |
-| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | | | | | |
+| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | 2289 | 1994-01-27 | 2246d646 | 2026-12-05 | |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | PASS | | | | | |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | 7333 | 1994-08-22 | 09b8b00a | 2026-12-05 | |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | | | | | |
