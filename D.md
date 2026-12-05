@@ -200,7 +200,7 @@
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | PASS | 2060 | 1997-05-11 | a40ca70b | 2026-12-05 | |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | PASS | 2102 | 1997-01-14 | 54851541 | 2026-12-05 | |
 | [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | ? | PASS | 2049 | 1997-05-11 | d4bbd989 | 2026-12-05 | |
-| [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | ? | PASS | | | | | |
+| [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | ? | PASS | 2083 | 1997-05-11 | 2f3414a5 | 2026-12-05 | |
 | [ds11](http://aminet.net/biz/dbase/ds11.lha) | ? | PASS | | | | | |
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | PASS | | | | | |
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | | | | | |
