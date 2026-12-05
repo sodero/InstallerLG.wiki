@@ -121,7 +121,7 @@
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | PASS | |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | PASS | |
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | PASS | |
-| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | ? | |
+| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | PASS | |
 | [Action](http://aminet.net/util/misc/Action.lha) | ? | ? | |
 | [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | ? | |
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | ? | |
