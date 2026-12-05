@@ -216,7 +216,7 @@
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | PASS | |
 | [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | PASS | |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | PASS | |
-| [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | ? | |
+| [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | PASS | |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | ? | |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | ? | |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | |
