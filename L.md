@@ -62,7 +62,7 @@
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS | |
 | [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS | |
 | [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | PASS | |
-| [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | ? | |
+| [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | PASS | |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | ? | |
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | ? | |
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? | |
