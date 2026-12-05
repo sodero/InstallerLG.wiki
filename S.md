@@ -188,7 +188,7 @@
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | PASS | 2729 | 1998-09-06 | 94c5891d | 2026-12-05 | |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | 1902 | 1998-04-29 | 1d7f6ce9 | 2026-12-05 | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS | 1967 | 1998-04-29 | f952f392 | 2026-12-05 | |
-| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | | | | | |
+| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | 2760 | 2001-09-09 | eb676c90 | 2026-12-05 | |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS | | | | | |
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | | | | | |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | | | | | |
