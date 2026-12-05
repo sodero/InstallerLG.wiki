@@ -374,7 +374,7 @@
 | [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS | |
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | ? | |
-| [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | ? | |
+| [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS | |
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | PASS | |
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | ? | |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | ? | |
