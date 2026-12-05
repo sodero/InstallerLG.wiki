@@ -53,7 +53,7 @@
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | PASS | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | |
-| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | ? | |
+| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | ? | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | ? | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | ? | |
