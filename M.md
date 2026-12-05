@@ -312,7 +312,7 @@
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS | |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | |
-| [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | ? | |
+| [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | |
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | ? | |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | ? | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | ? | |
