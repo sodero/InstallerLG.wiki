@@ -29,7 +29,7 @@
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | PASS | |
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | PASS | |
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS | |
-| [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | ? | |
+| [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | FAIL | Syntax: Install line 223: unexpected TACKON. (+1 more) |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | |
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | |
