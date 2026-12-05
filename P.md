@@ -63,7 +63,7 @@
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | ? | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | |
-| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | ? | |
+| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | ? | |
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | ? | |
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | ? | |
