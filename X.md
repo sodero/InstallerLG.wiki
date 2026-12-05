@@ -30,7 +30,7 @@
 | [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | ? | PASS | |
 | [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | ? | PASS | |
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | SUCCESS | PASS | |
-| [xaf](http://aminet.net/comm/xeno/xaf.lha) | ? | ? | |
+| [xaf](http://aminet.net/comm/xeno/xaf.lha) | ? | PASS | |
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | ? | ? | |
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS | PASS | |
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | ? | ? | |
