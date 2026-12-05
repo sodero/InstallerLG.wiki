@@ -309,7 +309,7 @@
 | [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | PASS | 2051 | 1996-07-02 | 4e980847 | 2026-12-05 | |
 | [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | PASS | 1799 | 1995-06-20 | 9a13e060 | 2026-12-05 | |
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | 2335 | 1997-02-18 | 737adc3e | 2026-12-05 | |
-| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | | | | | |
+| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | 2036 | 1996-12-02 | 5b07f757 | 2026-12-05 | |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS | | | | | |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | | | | | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | | | | | |
