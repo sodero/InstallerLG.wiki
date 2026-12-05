@@ -39,7 +39,7 @@
 | [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | PASS | |
 | [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | PASS | |
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | PASS | |
-| [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | ? | |
+| [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | PASS | |
 | [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | ? | |
 | [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | ? | |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS | ? | |
