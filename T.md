@@ -47,7 +47,7 @@
 | [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | PASS | |
 | [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | PASS | |
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | ? | ? | |
-| [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | SUCCESS | ? | |
+| [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | SUCCESS | PASS | |
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | ? | ? | |
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | ? | |
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | ? | |
