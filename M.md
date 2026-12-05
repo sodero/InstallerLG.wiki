@@ -208,7 +208,7 @@
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | 1744 | 1995-11-12 | 9921dd84 | 2026-12-05 | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS | 2161 | 1996-02-07 | 45c5d9ca | 2026-12-05 | |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | PASS | | | | | |
-| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS | | | | | |
+| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS | 2248 | 1994-07-28 | fad8370b | 2026-12-05 | |
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | PASS | | | | | |
 | [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS | | | | | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | PASS | | | | | |
