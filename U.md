@@ -23,7 +23,7 @@
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS | 2605 | 1998-02-17 | bbc2d599 | 2026-12-05 | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS | 2563 | 1997-06-06 | c17655ed | 2026-12-05 | |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | 2428 | 1999-09-10 | 13a3ba6a | 2026-12-05 | |
-| [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS | | | | | |
+| [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS | 2489 | 2000-07-05 | 0b1c1b1b | 2026-12-05 | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | PASS | | | | | |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS | | | | | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | PASS | | | | | |
