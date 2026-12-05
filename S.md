@@ -32,7 +32,7 @@
 | [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS | PASS | 1826 | 1995-10-24 | ee2233eb | 2026-12-05 | |
 | [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | SUCCESS | PASS | 1852 | 1996-01-10 | a589f38f | 2026-12-05 | |
 | [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | PASS | 1831 | 1995-12-20 | b9e7b2f6 | 2026-12-05 | |
-| [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | PASS | | | | | |
+| [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | PASS | 1896 | 1995-12-20 | f1d8d696 | 2026-12-05 | |
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS | PASS | | | | | |
 | [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS | PASS | | | | | |
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | PASS | | | | | |
