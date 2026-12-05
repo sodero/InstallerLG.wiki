@@ -161,7 +161,7 @@
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | |
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | PASS | Sound isn't supported. |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | ? | |
-| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | ? | |
+| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | ? | |
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | ? | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | ? | |
