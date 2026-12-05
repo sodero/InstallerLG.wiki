@@ -188,7 +188,7 @@
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | 2059 | 1994-06-03 | 9a8d7424 | 2026-12-05 | |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | ? | PASS | 4071 | 2002-05-05 | 80b2aa53 | 2026-12-05 | |
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | PASS | 8141 | 1997-04-06 | 326b0ee9 | 2026-12-05 | |
-| [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | | | | | |
+| [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | 7968 | 2002-11-06 | 79cff26c | 2026-12-05 | |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | SUCCESS | PASS | | | | | |
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS | | | | | |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | FAIL | | | | | Syntax: InstallCNet_Dist line 616: unexpected HELP. |
