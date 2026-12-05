@@ -229,7 +229,7 @@
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS | |
 | [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS | |
-| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | ? | |
+| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | PASS | |
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | PASS | |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | ? | |
 | [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | SUCCESS | ? | |
