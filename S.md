@@ -170,7 +170,7 @@
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | | | | | |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | 2535 | 2000-01-22 | e61a4324 | 2026-12-05 | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | | | | | |
-| [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | 2795 | 2020-03-18 | 353f21eb | 2026-12-05 | |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | PASS | | | | | |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | | | | | |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | PASS | | | | | |
