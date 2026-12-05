@@ -124,7 +124,7 @@
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | PASS | |
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | ? | |
-| [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | ? | |
+| [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | ? | |
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | ? | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | ? | |
