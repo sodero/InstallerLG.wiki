@@ -29,7 +29,7 @@
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | PASS | |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS | |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | PASS | |
-| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | ? | |
+| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | PASS | |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | ? | |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | ? | |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | ? | |
