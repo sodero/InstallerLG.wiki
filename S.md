@@ -177,7 +177,7 @@
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | PASS | |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | PASS | |
 | [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | PASS | |
-| [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | ? | |
+| [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | PASS | |
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | ? | |
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | ? | |
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | ? | |
