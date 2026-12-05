@@ -52,7 +52,7 @@
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS | |
 | [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS | PASS | |
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS | PASS | |
-| [IconV9](http://aminet.net/dev/lang/IconV9.lha) | SUCCESS | ? | |
+| [IconV9](http://aminet.net/dev/lang/IconV9.lha) | SUCCESS | PASS | |
 | [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | ? | PASS | |
 | [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | SUCCESS | PASS | |
 | [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS | ? | |
