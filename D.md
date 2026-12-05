@@ -163,7 +163,7 @@
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | ? | |
 | [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | ? | |
-| [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | ? | |
+| [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | PASS | |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS | ? | |
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | ? | |
 | [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | ? | |
