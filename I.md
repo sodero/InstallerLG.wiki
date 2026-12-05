@@ -131,7 +131,7 @@
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | PASS | |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | PASS | |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS | |
-| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | ? | |
+| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS | |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS | |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS | |
 | [iris](http://aminet.net/comm/mail/iris.lha) | ? | ? | |
