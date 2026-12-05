@@ -58,7 +58,7 @@
 | [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS | PASS | 2009 | 1996-09-12 | c22000f6 | 2026-12-05 | |
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | PASS | 3105 | 2025-05-19 | b9b50e01 | 2026-12-05 | |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS | 13564 | 2026-11-26 | 2ccdd67a | 2026-12-05 | |
-| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS | | | | | |
+| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS | 2213 | 1997-04-25 | 367db34f | 2026-12-05 | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | PASS | | | | | |
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL | | | | | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unexpected IN. |
 | [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | SUCCESS | PASS | | | | | |
