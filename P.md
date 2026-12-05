@@ -211,7 +211,7 @@
 | [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? | 8868 | 2006-06-26 | 64c7ec99 | 2026-12-05 | |
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | PASS | 5911 | 2007-02-19 | c97c1f3d | 2026-12-05 | |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | PASS | 2196 | 1996-02-13 | 7ce62f3a | 2026-12-05 | |
-| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | ? | | | | | |
+| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | PASS | 2109 | 1998-08-12 | c764ab43 | 2026-12-05 | |
 | [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | ? | | | | | |
 | [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | PASS | | | | | |
 | [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS | PASS | | | | | |
