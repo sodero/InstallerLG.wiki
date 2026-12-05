@@ -5,7 +5,7 @@
 | [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | PASS | |
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | PASS | |
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | PASS | |
-| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | ? | |
+| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | PASS | |
 | [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | ? | |
 | [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | ? | |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | ? | |
