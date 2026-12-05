@@ -42,7 +42,7 @@
 | [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | PASS | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | ? | |
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | ? | |
-| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | ? | |
+| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | PASS | |
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | SUCCESS | ? | |
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | ? | |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | ? | ? | |
