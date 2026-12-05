@@ -282,8 +282,8 @@
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | ? | |
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS | |
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | ? | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | ? | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | ? | |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | ? | |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | ? | |
