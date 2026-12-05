@@ -71,7 +71,7 @@
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | PASS | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | ? | |
-| [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | ? | |
+| [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | PASS | |
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | ? | |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | ? | |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | ? | |
