@@ -194,7 +194,7 @@
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | PASS | |
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | |
-| [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | ? | |
+| [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | PASS | |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | PASS | |
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | |
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | ? | |
