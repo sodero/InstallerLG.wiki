@@ -105,6 +105,7 @@
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS | 5059 | 2020-12-11 | be92feae | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
+| [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | ? | PASS | 322 | 2026-09-07 | b0c5c190 | 2026-12-06 | |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | 11630 | 2026-07-30 | 87371036 | 2026-12-05 | |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | 7638 | 1999-08-18 | 28744fec | 2026-12-05 | |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | 8886 | 2001-06-05 | 1c3a6573 | 2026-12-05 | |
