@@ -149,7 +149,7 @@
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | FAIL | Syntax: Installation line 18: unexpected '(', expecting ')'. |
 | [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | FAIL | Syntax: Installation line 19: unexpected '(', expecting ')'. |
 | [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | FAIL | Syntax: Installation line 18: unexpected '(', expecting ')'. |
-| [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | ? | |
+| [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS | |
 | [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | FAILURE | ? | Unterminated (= ). |
 | [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | ? | ? | |
 | [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | ? | |
