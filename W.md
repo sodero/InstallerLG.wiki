@@ -78,7 +78,7 @@
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS | 4174 | 2012-09-26 | 127d2d44 | 2026-12-05 | |
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS | | | | | |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | 2551 | 1997-06-25 | 5d82e931 | 2026-12-05 | |
-| [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | | | | | |
+| [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | 2785 | 2000-05-28 | 0e51f09e | 2026-12-05 | |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | | | | | |
 | [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | | | | | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | | | | | |
