@@ -31,7 +31,7 @@
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | |
-| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | ? | |
+| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | ? | |
 | [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | ? | |
 | [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | ? | |
