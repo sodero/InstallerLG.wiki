@@ -137,7 +137,7 @@
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | |
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS | |
-| [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | ? | |
+| [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | FAIL | Syntax: Install line 170: unexpected '(', expecting ')'. |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | ? | |
 | [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | ? | |
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | ? | |
