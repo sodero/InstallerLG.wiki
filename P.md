@@ -140,7 +140,7 @@
 | [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | |
 | [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | PASS | |
 | [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | PASS | |
-| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | ? | |
+| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | |
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | ? | |
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | ? | |
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | ? | |
