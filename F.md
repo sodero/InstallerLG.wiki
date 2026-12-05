@@ -16,7 +16,7 @@
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | FAIL | Syntax: akDT_Install line 146: unexpected DEST, expecting ALL. |
 | [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS | |
-| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | ? | |
+| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | FAIL | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | ? | |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | |
