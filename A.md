@@ -355,7 +355,7 @@
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | ? | 13939 | 2008-01-30 | 2f210139 | 2026-12-05 | |
 | [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | 15338 | 2024-08-01 | 84749115 | 2026-12-05 | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | 9090 | 1994-04-27 | f1f0e80f | 2026-12-05 | |
-| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | | | ae138dba | 2026-12-05 | |
+| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | 2607 | 2011-07-07 | ae138dba | 2026-12-05 | |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | | | c1a98480 | 2026-12-05 | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | | | 19117ae3 | 2026-12-05 | |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | | | 4c767335 | 2026-12-05 | |
