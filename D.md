@@ -135,7 +135,7 @@
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | PASS | |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | ? | PASS | |
 | [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | ? | PASS | |
-| [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | ? | |
+| [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | PASS | |
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | ? | PASS | |
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | |
 | [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS | |
