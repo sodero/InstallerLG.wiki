@@ -33,7 +33,7 @@
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | |
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | |
-| [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | ? | |
+| [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | Syntax: UnInstall-ISEP line 39: unexpected '('. |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | ? | |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | ? | |
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | ? | |
