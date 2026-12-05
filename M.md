@@ -25,7 +25,7 @@
 | [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | ? | | | | | |
 | [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS | 2375 | 1997-07-15 | 4e9fbe00 | 2026-12-05 | |
 | [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS | | | | | |
-| [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | PASS | 4337 | 1997-03-21 | a8d35c85 | 2026-12-05 | |
 | [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | PASS | | | | | |
 | [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS | PASS | | | | | |
 | [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS | PASS | | | | | |
