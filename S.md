@@ -40,7 +40,7 @@
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS | 2355 | 1994-12-02 | fd07d4cb | 2026-12-05 | |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | 2343 | 2000-03-02 | d36d1dba | 2026-12-05 | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | 5577 | 2025-02-16 | 6965ea2b | 2026-12-05 | |
-| [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | PASS | | | | | |
+| [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | PASS | 2044 | 1998-04-14 | fee83736 | 2026-12-05 | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | | | | | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL | | | | | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | PASS | | | | | |
