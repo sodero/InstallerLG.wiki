@@ -244,7 +244,7 @@
 | [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | ? | PASS | |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | ? | PASS | |
 | [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | PASS | |
-| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | ? | |
+| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | |
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | ? | |
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | ? | |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | ? | |
