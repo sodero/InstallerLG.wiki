@@ -6,7 +6,7 @@
 | [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | ? | PASS | 2046 | 1996-12-27 | cbbf99c2 | 2026-12-05 | |
 | [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | ? | PASS | 2001 | 1996-12-27 | 52a71828 | 2026-12-05 | |
 | [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | ? | PASS | 10707 | 2010-11-04 | e22e324d | 2026-12-05 | |
-| [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | ? | PASS | | | | | |
+| [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | ? | PASS | 8823 | 1998-12-08 | dd5c7651 | 2026-12-05 | |
 | [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS | | | | | |
 | [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS | | | | | |
 | [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | ? | PASS | | | | | |
