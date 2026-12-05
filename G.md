@@ -76,7 +76,7 @@
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | |
-| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | ? | |
+| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | ? | |
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | ? | |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | ? | |
