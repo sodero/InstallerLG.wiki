@@ -75,7 +75,7 @@
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | PASS | |
 | [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | PASS | |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | ? | |
-| [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | ? | ? | |
+| [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | ? | PASS | |
 | [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | ? | ? | |
 | [HydraBBSu2](http://aminet.net/comm/bbs/HydraBBSu2.lha) | ? | ? | |
 | [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | ? | ? | |
