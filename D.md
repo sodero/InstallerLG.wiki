@@ -39,7 +39,7 @@
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | FAIL | Syntax: Install line 459: unexpected '(', expecting ')'. |
 | [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | PASS | |
 | [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS | |
-| [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | ? | |
+| [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | PASS | |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | ? | |
 | [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | ? | |
 | [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | ? | ? | |
