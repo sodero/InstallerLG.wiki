@@ -154,7 +154,7 @@
 | [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | ? | FAIL | Syntax: CGXV4_G-Rex_Update line 214: unexpected PROMPT. |
 | [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | SUCCESS | ? | |
 | [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | ? | PASS | |
-| [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | ? | |
+| [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | PASS | |
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | ? | |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | ? | |
 | [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | ? | |
