@@ -138,7 +138,7 @@
 | [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | PASS | 3092 | 2010-10-17 | de6be270 | 2026-12-05 | |
 | [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS | 1855 | 1995-06-20 | a04e33b4 | 2026-12-05 | |
 | [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | | | | | |
-| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | PASS | | | | | |
+| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | PASS | 2151 | 1997-12-30 | b058ae73 | 2026-12-05 | |
 | [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | PASS | | | | | |
 | [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | | | | | |
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | PASS | | | | | |
