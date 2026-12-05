@@ -201,7 +201,7 @@
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | PASS | 2240a2b7 | 2026-12-05 | |
 | [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | PASS | b5b1699a | 2026-12-05 | |
 | [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | PASS | db89e06d | 2026-12-05 | |
-| [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | FAIL | | | Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
+| [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | FAIL | 62403fc8 | 2026-12-05 | Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | PASS | | | |
 | [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | PASS | | | |
 | [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | PASS | | | |
