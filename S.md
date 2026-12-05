@@ -295,7 +295,7 @@
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | FAIL | Syntax: Install_SFTrans line 297: unexpected SET. |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS | |
 | [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | ? | PASS | |
-| [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS | ? | |
+| [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS | PASS | |
 | [sguard](http://aminet.net/util/time/sguard.lha) | ? | ? | |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | ? | |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | ? | |
