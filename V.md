@@ -72,7 +72,7 @@
 | [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | ? | PASS | |
 | [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | SUCCESS | PASS | |
 | [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | ? | PASS | |
-| [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | ? | |
+| [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS | |
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS | |
 | [version](http://aminet.net/util/dopus/version.lha) | SUCCESS | ? | |
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | ? | |
