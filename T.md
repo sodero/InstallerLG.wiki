@@ -93,7 +93,7 @@
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | PASS | 2284 | 2002-11-06 | d74ebf98 | 2026-12-05 | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | PASS | 2712 | 1995-09-24 | d679a609 | 2026-12-05 | |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | PASS | 2751 | 1994-04-09 | 08774367 | 2026-12-05 | |
-| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | PASS | | | | | |
+| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | PASS | 4433 | 1997-01-29 | 19fcf3f6 | 2026-12-05 | |
 | [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | PASS | | | | | |
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | ? | PASS | | | | | |
 | [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | ? | PASS | | | | | |
