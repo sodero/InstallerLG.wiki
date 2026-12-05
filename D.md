@@ -71,7 +71,7 @@
 | [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | ? | | | | | Unterminated (<> ). |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | PASS | 2425 | 1997-05-20 | f26dea43 | 2026-12-05 | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | PASS | 2451 | 1998-01-23 | c752ce45 | 2026-12-05 | |
-| [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | PASS | | | | | |
+| [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | PASS | 2479 | 1997-09-09 | ab98bcee | 2026-12-05 | |
 | [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | ? | PASS | | | | | |
 | [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | ? | PASS | | | | | |
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | PASS | | | | | |
