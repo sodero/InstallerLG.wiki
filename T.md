@@ -141,7 +141,7 @@
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | PASS | |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | PASS | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS | |
-| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | ? | |
+| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | ? | |
 | [translator42](http://aminet.net/util/libs/translator42.lha) | ? | ? | |
