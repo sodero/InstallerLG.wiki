@@ -108,7 +108,7 @@
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS | |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | PASS | |
 | [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS | |
-| [html-php](http://aminet.net/text/edit/html-php.lha) | ? | ? | |
+| [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS | |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | ? | ? | |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | ? | |
 | [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | ? | |
