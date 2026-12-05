@@ -75,7 +75,7 @@
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | |
-| [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | ? | |
+| [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | ? | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | ? | |
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | ? | |
