@@ -5,7 +5,7 @@
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS | |
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAILURE | FAIL | (set) in (copyfiles). Syntax: Install_KFracPlus.script line 9: unexpected SET. |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | |
-| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | ? | |
+| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | ? | |
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | ? | |
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | ? | |
