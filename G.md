@@ -35,7 +35,7 @@
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS | 1990 | 1997-12-17 | 819fc496 | 2026-12-05 | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS | 2203 | 1999-03-19 | 8aa20d0f | 2026-12-05 | |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | PASS | 2094 | 1994-09-26 | 0bd214b8 | 2026-12-05 | |
-| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | PASS | | | | | |
+| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | PASS | 2030 | 1999-11-12 | e308c2a3 | 2026-12-05 | |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | ? | PASS | | | | | |
 | [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | FAIL | | | | | Syntax: InstallPicasso96 line 2858: unexpected '(', expecting ')'. |
 | [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | FAIL | | | | | Syntax: Install_Rtgmaster line 56: unexpected SET. |
