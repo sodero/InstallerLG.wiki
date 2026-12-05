@@ -57,7 +57,7 @@
 | [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS | |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS | |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | |
-| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | ? | |
+| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | ? | |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | ? | |
