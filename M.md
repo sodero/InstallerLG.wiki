@@ -314,7 +314,7 @@
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | |
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | ? | |
-| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | ? | |
+| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | ? | |
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | ? | |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | ? | |
