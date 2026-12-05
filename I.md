@@ -41,7 +41,7 @@
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | PASS | |
 | [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | PASS | |
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | ? | PASS | |
-| [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | ? | |
+| [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | PASS | |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | ? | |
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | ? | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | ? | |
