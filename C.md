@@ -55,7 +55,7 @@
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | SUCCESS | PASS | 4615 | 1997-12-24 | 586723b6 | 2026-12-05 | |
 | [Catapults](http://aminet.net/game/2play/Catapults.lha) | ? | PASS | 2178 | 1995-03-31 | eba8cd91 | 2026-12-05 | |
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | ? | PASS | 3202 | 1994-05-13 | 06849209 | 2026-12-05 | |
-| [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | SUCCESS | PASS | | | | | |
+| [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | SUCCESS | PASS | 2695 | 1996-11-10 | f6a48079 | 2026-12-05 | |
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | PASS | | | | | |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS | | | | | |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS | | | | | |
