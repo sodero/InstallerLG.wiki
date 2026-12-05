@@ -105,7 +105,7 @@
 | [Convert](http://aminet.net/util/app/Convert.lha) | ? | PASS | 7000 | 1995-09-11 | dbf1e339 | 2026-12-05 | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | PASS | 2670 | 2001-09-14 | f738f41b | 2026-12-05 | |
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | PASS | 4899 | 1999-04-23 | d4fa2a57 | 2026-12-05 | |
-| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | PASS | | | | | |
+| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | PASS | 7527 | 1997-07-09 | 726a070c | 2026-12-05 | |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS | PASS | | | | | |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | PASS | | | | | |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | PASS | | | | | |
