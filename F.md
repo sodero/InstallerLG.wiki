@@ -78,7 +78,7 @@
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | PASS | 2244 | 1996-03-19 | 91f09ba7 | 2026-12-05 | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | PASS | 2983 | 1998-12-12 | 2fc801cb | 2026-12-05 | |
 | [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | PASS | 2881 | 1998-12-12 | b78fefcb | 2026-12-05 | |
-| [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS | | | | | |
+| [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS | 2650 | 1998-11-17 | 28c9e2ef | 2026-12-05 | |
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | ? | PASS | | | | | |
 | [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS | | | | | |
 | [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | ? | PASS | | | | | |
