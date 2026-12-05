@@ -104,7 +104,7 @@
 | [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | ? | ? | 8212 | 2006-06-26 | 38c87a26 | 2026-12-05 | |
 | [icdb](http://aminet.net/biz/dbase/icdb.lha) | ? | PASS | 2245 | 1997-02-27 | 947e6e78 | 2026-12-05 | |
 | [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | PASS | 2592 | 1997-03-18 | 31a1f817 | 2026-12-05 | |
-| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS | | | | | |
+| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS | 2914 | 2010-11-29 | 7dc177e3 | 2026-12-05 | |
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS | | | | | |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | PASS | | | | | |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | | | | | |
