@@ -143,7 +143,7 @@
 | [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | 3959 | 1996-12-29 | bac904a6 | 2026-12-05 | |
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | PASS | 2091 | 2006-07-06 | 41940a33 | 2026-12-05 | |
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | PASS | 2350 | 2001-05-15 | 61283b4b | 2026-12-05 | |
-| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | PASS | | | | | |
+| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | PASS | 2424 | 2009-10-12 | 89adfc8e | 2026-12-05 | |
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | PASS | | | | | |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | PASS | | | | | |
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? | | | | | |
