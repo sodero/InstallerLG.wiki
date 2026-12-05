@@ -95,7 +95,7 @@
 | [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | FAIL | 1967 | 1999-02-11 | e43d276b | 2026-12-05 | Syntax: Install line 57: unexpected STR, expecting ')' at '"addition-to-user-startup"'. |
 | [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | PASS | 2824 | 1997-02-18 | 671a2441 | 2026-12-05 | |
 | [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | ? | PASS | 2524 | 2000-12-11 | f524fc45 | 2026-12-05 | |
-| [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | PASS | | | | | |
+| [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | PASS | 2674 | 2001-12-17 | 78ddc8f2 | 2026-12-05 | |
 | [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | PASS | | | | | |
 | [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | PASS | | | | | |
 | [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | PASS | | | | | |
