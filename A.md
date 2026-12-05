@@ -105,7 +105,7 @@
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | 8886 | 2001-06-05 | 1c3a6573 | 2026-12-05 | |
 | [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | PASS | | | 4bb41b26 | 2026-12-05 | |
 | [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | PASS | 7114 | 2001-01-15 | 46779231 | 2026-12-05 | |
-| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | PASS | | | 95017c83 | 2026-12-05 | |
+| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | PASS | 6789 | 2001-11-24 | 95017c83 | 2026-12-05 | |
 | [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | PASS | | | b3a9af29 | 2026-12-05 | |
 | [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | | | 0536a31b | 2026-12-05 | |
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | | | | | |
