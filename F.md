@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | ? | PASS | | | | | |
+| [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | ? | PASS | 2284 | 1998-11-24 | 4bfb2d17 | 2026-12-05 | |
 | [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | ? | PASS | | | | | |
 | [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | ? | PASS | | | | | |
 | [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | ? | PASS | | | | | |
