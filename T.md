@@ -64,7 +64,7 @@
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | PASS | 2312 | 1998-02-25 | fdb1ba77 | 2026-12-05 | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | PASS | 2356 | 1998-02-25 | 0cbaaf72 | 2026-12-05 | |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | PASS | 2296 | 1996-06-20 | 32da8d9e | 2026-12-05 | |
-| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | PASS | | | | | |
+| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | PASS | 1948 | 1994-09-17 | fa41fbc0 | 2026-12-05 | |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | PASS | | | | | |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS | PASS | | | | | |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | PASS | | | | | |
