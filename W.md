@@ -90,7 +90,7 @@
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS | 2599 | 1995-07-08 | d9c8660c | 2026-12-05 | |
 | [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | PASS | 2149 | 1996-03-29 | 8772846f | 2026-12-05 | |
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | PASS | 2207 | 1997-09-08 | 020c5a56 | 2026-12-05 | |
-| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | | | | | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
+| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | 1941 | 1995-08-08 | 6ecbd4de | 2026-12-05 | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | PASS | | | | | |
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | PASS | | | | | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | PASS | | | | | |
