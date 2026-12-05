@@ -240,7 +240,7 @@
 | [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | ? | PASS | |
 | [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | ? | PASS | |
 | [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | ? | PASS | |
-| [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | SUCCESS | ? | |
+| [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | SUCCESS | PASS | |
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | ? | |
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | SUCCESS | ? | |
 | [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | |
