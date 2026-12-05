@@ -130,7 +130,7 @@
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | 2106 | 1996-07-05 | b5197d34 | 2026-12-05 | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | 2218 | 1995-07-06 | d937b568 | 2026-12-05 | |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | FAIL | 2475 | 2000-04-16 | 72505762 | 2026-12-05 | Syntax: Execute64.install line 559: unexpected INFOS, expecting ALL. |
-| [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | PASS | | | | | |
+| [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | PASS | 2218 | 2015-12-26 | cf5acac0 | 2026-12-05 | |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? | | | | | |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS | PASS | | | | | |
 | [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS | PASS | | | | | |
