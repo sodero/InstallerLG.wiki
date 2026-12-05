@@ -50,7 +50,7 @@
 | [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS | PASS | 2474 | 2002-03-03 | eaee6bf3 | 2026-12-05 | |
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS | 2289 | 1997-10-21 | 806ff684 | 2026-12-05 | |
 | [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS | | | | | |
-| [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS | PASS | | | | | |
+| [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS | PASS | 4140 | 2014-05-28 | 16497bfc | 2026-12-05 | |
 | [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | PASS | 2188 | 1994-05-12 | 0a1a7564 | 2026-12-05 | |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | PASS | | | | | |
 | [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | PASS | | | | | |
