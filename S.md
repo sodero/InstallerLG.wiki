@@ -110,7 +110,7 @@
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | SUCCESS | ? | Fixed failure (getversion). |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS | |
-| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | ? | Binary garbage in script. |
+| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | FAIL | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | ? | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | ? | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | ? | |
