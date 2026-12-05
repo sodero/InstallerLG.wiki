@@ -81,7 +81,7 @@
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS | |
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | ? | PASS | |
 | [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS | |
-| [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | ? | ? | |
+| [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | ? | PASS | |
 | [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | ? | ? | |
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | ? | ? | |
 | [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | ? | ? | |
