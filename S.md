@@ -270,7 +270,7 @@
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | PASS | |
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | PASS | |
 | [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS | |
-| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS | ? | |
+| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS | PASS | |
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS | ? | |
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | ? | |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | ? | |
