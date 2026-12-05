@@ -33,7 +33,7 @@
 | [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | SUCCESS | PASS | |
 | [CManager](http://aminet.net/comm/misc/CManager.lha) | ? | ? | |
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | ? | ? | |
-| [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | ? | |
+| [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | PASS | |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | ? | ? | |
 | [CP](http://aminet.net/misc/kids/CP.lha) | ? | ? | |
 | [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | ? | |
