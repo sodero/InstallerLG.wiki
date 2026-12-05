@@ -271,7 +271,7 @@
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | PASS | |
 | [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | PASS | |
-| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | ? | |
+| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | PASS | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | ? | |
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | ? | |
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS | ? | |
