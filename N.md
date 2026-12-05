@@ -52,6 +52,7 @@
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | 2116 | 1997-07-04 | d5d3103a | 2026-12-05 | |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | 2062 | 2000-11-11 | 47d8581d | 2026-12-05 | |
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS | 8856 | 2003-11-09 | 3dbaba58 | 2026-12-05 | |
+| [nfs-handler_rs](http://aminet.net/comm/net/nfs-handler_rs.lha) | ? | PASS | 371 | 2026-10-12 | 4e387bd9 | 2026-12-06 | |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | PASS | 2635 | 2013-02-12 | 96d0279f | 2026-12-05 | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
 | [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | PASS | 1900 | 1994-10-25 | a25fde72 | 2026-12-05 | |
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | PASS | 2473 | 2002-06-26 | 7f06411e | 2026-12-05 | |
