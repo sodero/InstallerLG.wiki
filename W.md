@@ -49,7 +49,7 @@
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | ? | FAIL | Syntax: WhizzHD-Install line 184: unexpected CAT. |
 | [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS | PASS | |
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS | |
-| [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | ? | |
+| [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS | |
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS | ? | |
 | [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | ? | |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | ? | |
