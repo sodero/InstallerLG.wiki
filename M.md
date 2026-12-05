@@ -67,7 +67,7 @@
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS | |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | PASS | |
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | ? | |
-| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | ? | |
+| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | ? | |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | ? | |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | ? | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. |
