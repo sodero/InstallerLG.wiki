@@ -203,7 +203,7 @@
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS | |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | PASS | |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | |
-| [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | ? | |
+| [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS | |
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | ? | |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | ? | |
 | [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? | |
