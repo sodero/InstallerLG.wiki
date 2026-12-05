@@ -38,7 +38,7 @@
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | |
-| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | ? | |
+| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | ? | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | ? | (set) among (copyfiles) options. |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | ? | |
