@@ -94,7 +94,7 @@
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | PASS | |
-| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | ? | |
+| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | FAIL | Syntax: Install_PowerCache line 910: unexpected PROMPT. |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | ? | |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | ? | |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | ? | |
