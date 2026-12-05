@@ -145,7 +145,7 @@
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | |
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS | |
-| [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | FAILURE | ? | Unterminated (= ). |
+| [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | FAILURE | FAIL | Unterminated (= ). Syntax: Installation line 19: unexpected '(', expecting ')'. |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | ? | |
 | [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | ? | |
 | [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | ? | |
