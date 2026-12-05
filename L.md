@@ -6,7 +6,7 @@
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS | 2873 | 2007-03-18 | be55bc3d | 2026-12-05 | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | PASS | 2102 | 1996-07-01 | c463624e | 2026-12-05 | |
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | 3402 | 1998-11-07 | 01b2e904 | 2026-12-05 | |
-| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | | | | | |
+| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | 2088 | 1996-03-14 | cb0ef202 | 2026-12-05 | |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | | | | | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | | | | | |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | | | | | |
