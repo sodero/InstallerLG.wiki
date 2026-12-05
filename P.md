@@ -123,7 +123,7 @@
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | PASS | 2609 | 2000-03-29 | b97a9fad | 2026-12-05 | |
 | [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | 2363 | 2000-05-21 | 00546ae5 | 2026-12-05 | |
 | [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | PASS | | | | | |
-| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | PASS | | | | | |
+| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | PASS | 4387 | 2007-08-26 | 5a544e06 | 2026-12-05 | |
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | PASS | | | | | |
 | [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | ? | PASS | | | | | |
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS | | | | | |
