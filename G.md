@@ -106,7 +106,7 @@
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | PASS | |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | PASS | |
 | [glUAE](http://aminet.net/misc/emu/glUAE.lha) | SUCCESS | ? | |
-| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | ? | |
+| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | PASS | |
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | PASS | |
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | PASS | |
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | |
