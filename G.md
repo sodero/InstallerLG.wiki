@@ -72,7 +72,7 @@
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | 3035 | 1999-06-07 | bc961cf1 | 2026-12-05 | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS | 3105 | 1997-09-28 | 25ff32ec | 2026-12-05 | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | | | | | |
-| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | | | | | |
+| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | 2297 | 1997-11-10 | c2d7088a | 2026-12-05 | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | | | | | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | | | | | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | | | | | |
