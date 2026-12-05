@@ -287,7 +287,7 @@
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | |
-| [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | ? | |
+| [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | ? | |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | ? | |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | ? | |
