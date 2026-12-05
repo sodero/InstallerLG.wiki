@@ -326,7 +326,7 @@
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | FAIL | Syntax: Installiere_Sort line 91: unexpected '(', expecting ')'. (+1 more) |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | |
-| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | ? | |
+| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | ? | |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | ? | |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | ? | |
