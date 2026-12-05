@@ -38,7 +38,7 @@
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS | 2092 | 1996-12-04 | 9da08724 | 2026-12-05 | |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | 2030 | 1996-05-03 | 8af60c8e | 2026-12-05 | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | 3536 | 2005-03-23 | 7055751f | 2026-12-05 | |
-| [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | | | | | |
+| [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | 2120 | 1998-07-25 | 333dcbf2 | 2026-12-05 | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | | | | | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | | | | | |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS | | | | | |
