@@ -71,7 +71,7 @@
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | FAIL | 2419 | 1997-04-14 | 158f6e8b | 2026-12-05 | Broken beyond the scope of this table. Syntax: Install_PM5 line 79: unexpected SET. |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | PASS | 2250 | 1999-10-14 | 35d82410 | 2026-12-05 | |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | PASS | 2152 | 1995-11-12 | ce1cccc6 | 2026-12-05 | |
-| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | PASS | | | | | |
+| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | PASS | 2917 | 1997-05-26 | 6bb8062b | 2026-12-05 | |
 | [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | PASS | | | | | |
 | [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | FAIL | | | | | (safe) in (cat). Syntax: InstallPicasso96 line 5073: unexpected SAFE. |
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS | | | | | |
