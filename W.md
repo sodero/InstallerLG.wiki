@@ -95,4 +95,4 @@
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | PASS | 3031 | 2000-08-16 | aaddc8a0 | 2026-12-05 | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | PASS | 2279 | 1996-02-12 | e50632c5 | 2026-12-05 | |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | PASS | 2586 | 2012-10-02 | efc9681e | 2026-12-05 | |
-| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | PASS | | | | | |
+| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | PASS | 2809 | 1995-03-01 | f8d7fe64 | 2026-12-05 | |
