@@ -7,7 +7,7 @@
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS | |
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | PASS | |
-| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | ? | |
+| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | PASS | |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS | |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | ? | |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | ? | |
