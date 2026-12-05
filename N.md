@@ -39,7 +39,7 @@
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | |
-| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | ? | |
+| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | ? | |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | ? | |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | ? | |
