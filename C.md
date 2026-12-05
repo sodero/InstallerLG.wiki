@@ -8,7 +8,7 @@
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS | eae063e8 | 2026-12-05 | |
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | e06588cb | 2026-12-05 | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | PASS | 677600bc | 2026-12-05 | |
-| [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | | | |
+| [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | 9563aa27 | 2026-12-05 | |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS | | | |
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | PASS | | | |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | FAILURE | FAIL | | | (infos) in (tackon). Syntax: Installer_script line 775: unexpected '(', expecting ')'. |
