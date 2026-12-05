@@ -121,7 +121,7 @@
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS | 2473 | 2018-04-17 | 32dea513 | 2026-12-05 | |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS | 2269 | 2005-02-18 | 2cebe22e | 2026-12-05 | |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS | PASS | 2869 | 2000-02-21 | 9804515f | 2026-12-05 | |
-| [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS | | | | | |
+| [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS | 2148 | 1996-06-13 | 14b44d52 | 2026-12-05 | |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | FAIL | | | | | Syntax: GuideFormat.install line 189: unexpected SET. |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS | | | | | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | | | | | |
