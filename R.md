@@ -18,7 +18,7 @@
 | [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | PASS | 1914 | 1996-01-20 | 62f7e4e6 | 2026-12-05 | |
 | [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | PASS | 3161 | 2011-11-30 | 1d440f1c | 2026-12-05 | |
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | PASS | 2024 | 1997-02-20 | 2f9d0848 | 2026-12-05 | |
-| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | | | | | |
+| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | 2019 | 1996-11-14 | 4310c2cd | 2026-12-05 | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | | | | | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | | | | | |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | | | | | |
