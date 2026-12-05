@@ -9,7 +9,7 @@
 | [TB4.0](http://aminet.net/util/misc/TB4.0.lha) | SUCCESS | ? | |
 | [TBSource](http://aminet.net/dev/asm/TBSource.lha) | ? | PASS | |
 | [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | SUCCESS | PASS | |
-| [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | SUCCESS | ? | |
+| [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | SUCCESS | PASS | |
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | ? | ? | |
 | [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | ? | |
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | ? | |
