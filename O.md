@@ -33,7 +33,7 @@
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS | |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
-| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | ? | |
+| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | ? | |
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | ? | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | ? | |
