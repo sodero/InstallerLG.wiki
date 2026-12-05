@@ -194,7 +194,7 @@
 | [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS | |
 | [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS | |
 | [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS | |
-| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | ? | |
+| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | PASS | |
 | [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | ? | |
 | [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | ? | |
 | [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | ? | |
