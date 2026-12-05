@@ -118,7 +118,7 @@
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | PASS | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS | |
-| [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | ? | |
+| [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | PASS | |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | ? | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | ? | |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | ? | |
