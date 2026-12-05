@@ -35,7 +35,7 @@
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | FAIL | Syntax: Instalador line 527: unexpected SET. |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | |
-| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | ? | |
+| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS | |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | ? | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | ? | |
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | ? | |
