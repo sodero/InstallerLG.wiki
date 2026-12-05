@@ -139,7 +139,7 @@
 | [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | ? | PASS | |
 | [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | ? | PASS | |
 | [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | ? | PASS | |
-| [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | ? | ? | |
+| [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | ? | PASS | |
 | [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | ? | ? | |
 | [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | ? | ? | |
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | ? | ? | |
