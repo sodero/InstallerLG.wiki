@@ -48,7 +48,7 @@
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | |
-| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | ? | |
+| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | |
 | [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | PASS | |
