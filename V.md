@@ -26,7 +26,7 @@
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS | PASS | |
 | [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS | PASS | |
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | PASS | |
-| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | ? | |
+| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | ? | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | ? | |
 | [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | ? | Unterminated (help). |
