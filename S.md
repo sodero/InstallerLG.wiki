@@ -290,7 +290,7 @@
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS | |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS | |
-| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | ? | |
+| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | PASS | |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | ? | |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | ? | |
