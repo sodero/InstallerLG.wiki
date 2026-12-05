@@ -64,7 +64,7 @@
 | [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | PASS | |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS | |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS | |
-| [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | ? | |
+| [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | PASS | |
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | ? | |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | ? | |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | ? | ? | |
