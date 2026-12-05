@@ -182,7 +182,7 @@
 | [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | 3444 | 2008-11-09 | 5aae720f | 2026-12-05 | |
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | PASS | 2266 | 1997-10-08 | ec9d2c5b | 2026-12-05 | |
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | | | | | |
-| [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | | | | | |
+| [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | 4546 | 2015-01-15 | e737ba73 | 2026-12-05 | |
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | ? | PASS | | | | | |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | | | | | Syntax: Install-djpegGUI line 77: unexpected HELP. |
 | [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | | | | | |
