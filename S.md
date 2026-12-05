@@ -70,7 +70,7 @@
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | 5689 | 2009-04-08 | 193fb7eb | 2026-12-05 | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | 2895 | 1999-04-23 | bdf73af9 | 2026-12-05 | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | PASS | 6694 | 2001-01-07 | bb334e41 | 2026-12-05 | |
-| [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | | | | | |
+| [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | 7302 | 2002-06-23 | b8edeb6e | 2026-12-05 | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | PASS | | | | | |
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | PASS | | | | | |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | PASS | | | | | |
