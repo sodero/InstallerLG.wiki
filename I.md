@@ -25,7 +25,7 @@
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | PASS | |
 | [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | PASS | |
 | [IFX](http://aminet.net/util/cdity/IFX.lha) | SUCCESS | PASS | |
-| [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | ? | |
+| [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | PASS | |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | ? | |
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | ? | |
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | ? | |
