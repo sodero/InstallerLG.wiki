@@ -110,7 +110,7 @@
 | [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS | |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS | |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | ? | PASS | |
-| [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | ? | |
+| [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | PASS | |
 | [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | ? | |
 | [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | ? | |
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | ? | |
