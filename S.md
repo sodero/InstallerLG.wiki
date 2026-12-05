@@ -156,7 +156,7 @@
 | [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | FAIL | Syntax: Installation line 18: unexpected '(', expecting ')'. |
 | [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | ? | |
 | [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | FAILURE | ? | Unterminated (= ). |
-| [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS | ? | |
+| [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS | PASS | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | ? | |
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | ? | |
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | ? | Sound isn't supported. |
