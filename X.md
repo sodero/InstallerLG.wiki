@@ -49,6 +49,6 @@
 | [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | ? | PASS | |
 | [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | ? | FAIL | Syntax: install line 513: unexpected '(', expecting ')'. |
 | [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | ? | PASS | |
-| [xtru](http://aminet.net/game/patch/xtru.lha) | ? | ? | |
+| [xtru](http://aminet.net/game/patch/xtru.lha) | ? | PASS | |
 | [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | ? | ? | |
 | [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | SUCCESS | ? | nice background |
