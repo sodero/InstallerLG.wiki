@@ -123,7 +123,7 @@
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS | PASS | |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS | |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | FAIL | Syntax: GuideFormat.install line 189: unexpected SET. |
-| [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | ? | |
+| [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | ? | |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | ? | |
