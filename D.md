@@ -127,7 +127,7 @@
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | PASS | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | FAIL | Syntax: MakeBoot line 206: unexpected SYM, expecting ')' at 'localecode'. |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | PASS | |
-| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | ? | |
+| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | ? | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | ? | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | ? | |
