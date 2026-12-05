@@ -24,7 +24,7 @@
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS | |
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | ? | |
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | ? | |
-| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | ? | |
+| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | ? | |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | ? | |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | ? | |
