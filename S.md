@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | ? | PASS | 2634 | 1996-06-05 | 05cb7b0d | 2026-12-05 | |
-| [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS | PASS | 3030 | 2026-11-11 | 38a18097 | 2026-12-05 | |
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | SUCCESS | PASS | | | | | |
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | PASS | | | | | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? | | | | | |
