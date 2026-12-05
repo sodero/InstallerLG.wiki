@@ -165,7 +165,7 @@
 | [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | PASS | 7330 | 1996-02-03 | 5310c1f2 | 2026-12-05 | |
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | 3176 | 2005-07-20 | 5d520409 | 2026-12-05 | |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS | 3366 | 1993-09-03 | baef3a70 | 2026-12-05 | |
-| [capus2](http://aminet.net/dev/e/capus2.lha) | ? | FAIL | | | | | Syntax: Install-CxXref line 62: unexpected SYM, expecting ')' at 'Extras'. (+1 more) |
+| [capus2](http://aminet.net/dev/e/capus2.lha) | ? | FAIL | 2449 | 1995-04-12 | 38c1d343 | 2026-12-05 | Syntax: Install-CxXref line 62: unexpected SYM, expecting ')' at 'Extras'. (+1 more) |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS | | | | | |
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | | | | | |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | PASS | | | | | |
