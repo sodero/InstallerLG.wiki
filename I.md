@@ -93,7 +93,7 @@
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | PASS | 2319 | 1997-06-06 | 52dfcb52 | 2026-12-05 | |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | PASS | 2079 | 1999-08-31 | 903dff11 | 2026-12-05 | |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | FAIL | 2433 | 1998-12-14 | eb14fcc7 | 2026-12-05 | Syntax: Install_Isis line 126: unexpected PROMPT. |
-| [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS | PASS | | | | | |
+| [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS | PASS | 2235 | 2000-10-29 | 2f31b543 | 2026-12-05 | |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | PASS | | | | | |
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS | | | | | |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | PASS | | | | | |
