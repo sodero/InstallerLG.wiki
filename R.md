@@ -16,7 +16,7 @@
 | [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | PASS | |
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | PASS | |
 | [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | PASS | |
-| [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | ? | |
+| [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | PASS | |
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | ? | |
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | ? | |
