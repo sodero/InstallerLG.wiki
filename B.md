@@ -62,7 +62,7 @@
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | PASS | |
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | PASS | |
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | PASS | |
-| [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | ? | |
+| [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | PASS | |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | ? | |
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | ? | |
 | [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | ? | |
