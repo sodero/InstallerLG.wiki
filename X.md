@@ -37,7 +37,7 @@
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | PASS | 4006 | 2014-08-26 | 6ab754f9 | 2026-12-05 | |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS | 20913 | 2003-10-18 | 4147a2b2 | 2026-12-05 | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | PASS | 3059 | 2014-09-12 | 05d5774e | 2026-12-05 | |
-| [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | PASS | | | | | |
+| [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | PASS | 1986 | 1995-04-17 | 2e0fd6bc | 2026-12-05 | |
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | 2364 | 1997-04-25 | 71166429 | 2026-12-05 | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | PASS | | | | | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | PASS | | | | | |
