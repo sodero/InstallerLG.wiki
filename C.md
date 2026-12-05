@@ -173,7 +173,7 @@
 | [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS | |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | ? | PASS | |
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | PASS | |
-| [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS | ? | |
+| [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS | PASS | |
 | [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | ? | ? | |
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | ? | |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | ? | |
