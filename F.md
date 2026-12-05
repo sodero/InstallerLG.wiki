@@ -23,7 +23,7 @@
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS | |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | PASS | |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | PASS | |
-| [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | ? | |
+| [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | PASS | |
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | ? | ? | |
 | [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | ? | ? | |
 | [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | ? | |
