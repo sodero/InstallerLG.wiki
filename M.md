@@ -5,7 +5,7 @@
 | [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | PASS | 2106 | 1998-03-25 | e4adddc8 | 2026-12-05 | |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | PASS | 2090 | 1999-06-20 | 3040781d | 2026-12-05 | |
 | [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | PASS | 2134 | 2002-07-07 | c2c84e96 | 2026-12-05 | |
-| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | PASS | | | | | |
+| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | PASS | 2075 | 2002-06-23 | f719056a | 2026-12-05 | |
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | PASS | | | | | |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | PASS | | | | | |
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | PASS | | | | | |
