@@ -14,7 +14,7 @@
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS | |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS | |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | |
-| [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | ? | |
+| [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | PASS | |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | ? | |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | ? | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | |
