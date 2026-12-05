@@ -3,8 +3,8 @@
 | [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | |
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | |
 | [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | ? | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | ? | Uncommented naked 'else'. |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | PASS | |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | Uncommented naked 'else'. |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | ? | |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | FAILURE | ? | (noreq) in (tackon). |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | ? | |
