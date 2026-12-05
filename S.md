@@ -349,7 +349,7 @@
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | ? | PASS | |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | PASS | |
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | |
-| [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | ? | |
+| [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS | |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | ? | |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | ? | |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | ? | |
