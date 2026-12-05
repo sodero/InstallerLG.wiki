@@ -30,7 +30,7 @@
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | PASS | |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | PASS | |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | PASS | |
-| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | ? | |
+| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | PASS | |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | ? | |
 | [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | ? | ? | |
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | ? | |
