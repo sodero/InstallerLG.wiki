@@ -220,7 +220,7 @@
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | PASS | |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | |
-| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | ? | |
+| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS | |
 | [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | |
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | ? | |
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | ? | |
