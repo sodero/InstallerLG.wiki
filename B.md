@@ -12,7 +12,7 @@
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS | 1080a097 | 2026-12-05 | |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS | e1292997 | 2026-12-05 | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | PASS | | | |
-| [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS | | | |
+| [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS | 16293434 | 2026-12-05 | |
 | [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | PASS | | | |
 | [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | PASS | | | |
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | PASS | | | |
