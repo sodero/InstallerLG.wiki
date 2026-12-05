@@ -93,7 +93,7 @@
 | [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | PASS | |
 | [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | PASS | |
 | [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | FAIL | Syntax: Install line 57: unexpected STR, expecting ')' at '"addition-to-user-startup"'. |
-| [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | ? | |
+| [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | PASS | |
 | [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | ? | ? | |
 | [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | ? | |
 | [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | ? | |
