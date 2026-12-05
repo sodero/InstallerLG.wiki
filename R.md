@@ -7,7 +7,7 @@
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | Uncommented naked 'else'. |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | PASS | |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | FAILURE | FAIL | (noreq) in (tackon). Syntax: Install_REDFiX line 390: unexpected '(', expecting ')'. |
-| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | ? | |
+| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | PASS | |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | ? | |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | ? | |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | ? | |
