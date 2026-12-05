@@ -57,7 +57,7 @@
 | [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | PASS | |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | PASS | |
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | PASS | |
-| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | ? | |
+| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | PASS | |
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS | ? | |
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | ? | |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | ? | |
