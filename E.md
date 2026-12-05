@@ -79,7 +79,7 @@
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | 2126 | 1996-06-27 | d8b9759c | 2026-12-05 | |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | 2134 | 1995-08-21 | e4774c23 | 2026-12-05 | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | 8636 | 1989-10-20 | e71f46ef | 2026-12-05 | |
-| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | PASS | | | | | |
+| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | PASS | 2152 | 1998-04-29 | 4f565fd2 | 2026-12-05 | |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS | | | | | |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | PASS | | | | | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS | | | | | |
