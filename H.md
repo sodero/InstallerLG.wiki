@@ -56,7 +56,7 @@
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS | |
-| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | ? | |
+| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | Syntax: Install line 27: unexpected SET. |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | ? | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | ? | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | ? | |
