@@ -19,6 +19,6 @@
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS | 2803 | 1999-05-30 | c4afa3c3 | 2026-12-05 | |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | PASS | 2361 | 1998-07-25 | 4fd32800 | 2026-12-05 | |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | PASS | 2534 | 2016-08-18 | 4ec83b2c | 2026-12-05 | |
-| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | PASS | | | | | |
+| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | PASS | 7036 | 1999-12-14 | d752849e | 2026-12-05 | |
 | [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | PASS | | | | | |
 | [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | ? | PASS | | | | | |
