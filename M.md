@@ -20,7 +20,7 @@
 | [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | PASS | |
 | [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | PASS | |
 | [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS | PASS | |
-| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | ? | |
+| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | PASS | |
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | ? | |
 | [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | ? | |
 | [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | ? | |
