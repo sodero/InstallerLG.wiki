@@ -43,7 +43,7 @@
 | [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | ? | PASS | 2219 | 2003-08-15 | 679219e1 | 2026-12-05 | |
 | [FS_Nightfall](http://aminet.net/game/data/FS_Nightfall.lha) | ? | PASS | 2216 | 2003-02-07 | 41895cee | 2026-12-05 | |
 | [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | ? | PASS | 2224 | 2003-02-07 | d9351052 | 2026-12-05 | |
-| [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | PASS | | | | | |
+| [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | PASS | 2207 | 2003-02-07 | 078da24a | 2026-12-05 | |
 | [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | ? | PASS | | | | | |
 | [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | PASS | | | | | |
 | [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | PASS | | | | | |
