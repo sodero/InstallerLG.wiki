@@ -33,7 +33,7 @@
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS | 2059 | 1994-03-23 | dfa08bcf | 2026-12-05 | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | PASS | 8896 | 2011-01-12 | e86abf02 | 2026-12-05 | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS | | | | | |
-| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | | | | | |
+| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | 1923 | 1998-04-12 | 614b6fc0 | 2026-12-05 | |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | | | | | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS | | | | | |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | | | | | |
