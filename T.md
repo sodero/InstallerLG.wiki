@@ -52,7 +52,7 @@
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | PASS | 2259 | 2001-09-14 | 18e85a93 | 2026-12-05 | |
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | PASS | 2272 | 2001-09-14 | fbea6dfb | 2026-12-05 | |
 | [Text](http://aminet.net/comm/irc/Text.lha) | ? | PASS | 2445 | 2003-11-09 | f5394061 | 2026-12-05 | |
-| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | PASS | | | | | |
+| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | PASS | 2061 | 1997-09-17 | 390afb7d | 2026-12-05 | |
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | SUCCESS | PASS | | | | | |
 | [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | PASS | | | | | |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | PASS | | | | | |
