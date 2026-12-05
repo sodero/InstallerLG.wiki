@@ -71,7 +71,7 @@
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | 2158 | 2002-01-27 | 0ba82f50 | 2026-12-05 | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | 3035 | 1999-06-07 | bc961cf1 | 2026-12-05 | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS | 3105 | 1997-09-28 | 25ff32ec | 2026-12-05 | |
-| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | | | | | |
+| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | 1716 | 1997-01-17 | 318f222e | 2026-12-05 | |
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | 2297 | 1997-11-10 | c2d7088a | 2026-12-05 | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | | | | | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | | | | | |
