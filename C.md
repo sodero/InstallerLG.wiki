@@ -102,7 +102,7 @@
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | PASS | |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS | ? | |
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | PASS | |
-| [Convert](http://aminet.net/util/app/Convert.lha) | ? | ? | |
+| [Convert](http://aminet.net/util/app/Convert.lha) | ? | PASS | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | ? | |
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | ? | |
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | ? | |
