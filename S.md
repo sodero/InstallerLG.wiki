@@ -251,7 +251,7 @@
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | FAIL | 1762 | 1999-07-02 | c3e287b1 | 2026-12-05 | Syntax: Install_SViewII line 157: unexpected SET. (+1 more) |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS | 1691 | 1999-07-02 | c6b7b9e1 | 2026-12-05 | |
 | [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS | 1670 | 1998-08-24 | 8814759b | 2026-12-05 | |
-| [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | | | | | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
+| [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | 2072 | 2002-07-25 | 33e32bd9 | 2026-12-05 | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS | | | | | |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | | | | | |
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | | | | | |
