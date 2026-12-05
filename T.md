@@ -36,7 +36,7 @@
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | PASS | |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS | PASS | |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | ? | ? | |
-| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | ? | |
+| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | PASS | |
 | [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | ? | |
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | ? | |
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | ? | |
