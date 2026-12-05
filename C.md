@@ -92,7 +92,7 @@
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | 6794 | 1995-11-24 | cbcb9ef5 | 2026-12-05 | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | 3219 | 1996-02-07 | 7dabe474 | 2026-12-05 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | 1976 | 1995-02-03 | ae569f44 | 2026-12-05 | |
-| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | | | | | |
+| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | 2501 | 1996-10-03 | 226fb315 | 2026-12-05 | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | | | | | Syntax: Install line 63: unexpected DEST, expecting ALL. |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | PASS | | | | | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | | | | | |
