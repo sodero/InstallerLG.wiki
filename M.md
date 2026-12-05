@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | ? | |
+| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | PASS | |
 | [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | ? | |
 | [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | ? | |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | ? | |
