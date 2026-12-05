@@ -107,7 +107,7 @@
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | 2140 | 2000-05-19 | 8a95d443 | 2026-12-05 | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | PASS | 4422 | 1997-08-09 | 259a3ed5 | 2026-12-05 | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | 3076 | 1995-06-21 | 51a90d56 | 2026-12-05 | |
-| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | PASS | | | | | |
+| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | PASS | 1453 | 2001-10-21 | 342f6dc0 | 2026-12-05 | |
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | FAIL | | | | | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | | | | | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | | | | | |
