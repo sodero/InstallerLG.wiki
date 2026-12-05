@@ -9,7 +9,7 @@
 | [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | PASS | 2288 | 2002-06-30 | 50d669b1 | 2026-12-05 | |
 | [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS | 2692 | 1995-03-27 | 3fc1243f | 2026-12-05 | |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | PASS | 2699 | 1997-02-22 | 706bf866 | 2026-12-05 | |
-| [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS | | | | | |
+| [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS | 2685 | 1997-05-13 | bfef2483 | 2026-12-05 | |
 | [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS | | | | | |
 | [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | PASS | | | | | |
 | [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | FAIL | | | | | Syntax: ConfigPC2Amiga line 319: unexpected RESIDENT. (+1 more) |
