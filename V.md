@@ -82,7 +82,7 @@
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | 1983 | 1995-03-07 | a1dddb2c | 2026-12-05 | |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | 2104 | 1996-05-31 | b99d156b | 2026-12-05 | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | 2222 | 1994-03-15 | 8b1b1dc5 | 2026-12-05 | |
-| [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | | | | | |
+| [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | 2451 | 1996-03-27 | 6fe389fa | 2026-12-05 | |
 | [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | ? | ? | | | | | |
 | [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | ? | PASS | | | | | |
 | [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS | PASS | | | | | |
