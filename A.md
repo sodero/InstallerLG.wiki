@@ -133,7 +133,7 @@
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS | 09d70e3a | 2026-12-05 | |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | PASS | | | |
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | PASS | b3d460f1 | 2026-12-05 | |
-| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | | | |
+| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | 902ddd78 | 2026-12-05 | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | | | |
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | | | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS | | | |
