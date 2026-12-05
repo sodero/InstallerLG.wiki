@@ -207,4 +207,4 @@
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | |
 | [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | PASS | |
 | [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | ? | PASS | |
-| [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | SUCCESS | ? | |
+| [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | SUCCESS | PASS | |
