@@ -123,7 +123,7 @@
 | [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS | |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | ? | PASS | |
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | PASS | |
-| [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | ? | |
+| [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | PASS | |
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | ? | ? | |
 | [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS | ? | |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | ? | |
