@@ -141,7 +141,7 @@
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS | |
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | FAILURE | PASS | Unterminated (welcome). |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | |
-| [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | ? | |
+| [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | PASS | |
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | ? | |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | ? | |
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | ? | |
