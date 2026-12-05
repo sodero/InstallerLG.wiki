@@ -116,7 +116,7 @@
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
-| [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | ? | |
+| [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | ? | |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | ? | |
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | ? | |
