@@ -43,7 +43,7 @@
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | 2347 | 2003-01-01 | bf9f3a4c | 2026-12-05 | |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS | 2313 | 2003-01-01 | 0553531a | 2026-12-05 | |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS | 2209 | 2002-12-22 | dd336b3e | 2026-12-05 | |
-| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | PASS | | | | | |
+| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | PASS | 2880 | 2012-04-07 | 1435df86 | 2026-12-05 | |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | PASS | | | | | |
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | PASS | | | | | |
 | [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | PASS | | | | | |
