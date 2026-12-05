@@ -15,7 +15,7 @@
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | FAIL | Syntax: Install_Quill line 54: unexpected PROMPT. |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS | |
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | PASS | |
-| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | ? | |
+| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS | |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS | |
 | [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | ? | |
