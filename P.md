@@ -98,7 +98,7 @@
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | PASS | |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | PASS | |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | FAIL | Syntax: AMINET14 line 33: unexpected SET. (+2 more) |
-| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | ? | |
+| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | PASS | |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | ? | |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | ? | |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | ? | |
