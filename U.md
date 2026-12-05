@@ -51,4 +51,4 @@
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | ? | PASS | |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | PASS | |
 | [utgv1](http://aminet.net/game/role/utgv1.lha) | SUCCESS | PASS | |
-| [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | ? | ? | |
+| [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | ? | PASS | |
