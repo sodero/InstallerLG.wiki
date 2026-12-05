@@ -44,7 +44,7 @@
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | PASS | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | ? | |
-| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | ? | |
+| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | PASS | |
 | [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | ? | |
 | [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | ? | |
 | [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | ? | |
