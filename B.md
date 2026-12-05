@@ -41,7 +41,7 @@
 | [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | 2bb56335 | 2026-12-05 | |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | f39be065 | 2026-12-05 | |
 | [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS | ecec4408 | 2026-12-05 | |
-| [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | | | |
+| [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | b98f03d9 | 2026-12-05 | |
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | PASS | | | |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | | | |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | | | |
