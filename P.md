@@ -99,7 +99,7 @@
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | PASS | 2677 | 1993-09-24 | ae92d04e | 2026-12-05 | |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | FAIL | 2040 | 1996-11-17 | edafff2f | 2026-12-05 | Syntax: AMINET14 line 33: unexpected SET. (+2 more) |
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | PASS | 2123 | 1999-10-14 | e7e91c8b | 2026-12-05 | |
-| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | | | | | |
+| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | 4178 | 1999-03-19 | b23d103d | 2026-12-05 | |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | | | | | |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | PASS | | | | | |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS | | | | | |
