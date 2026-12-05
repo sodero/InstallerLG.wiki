@@ -73,7 +73,7 @@
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | PASS | 83f376db | 2026-12-05 | |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | PASS | 6187f2c0 | 2026-12-05 | |
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | PASS | | | |
-| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS | | | |
+| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS | b32d2575 | 2026-12-05 | |
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | PASS | | | |
 | [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | | | |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | FAIL | | | (default) in (choices). Syntax: Install line 110: unexpected DEFAULT. |
