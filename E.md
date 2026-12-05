@@ -107,7 +107,7 @@
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | PASS | |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | PASS | |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | PASS | |
-| [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | ? | |
+| [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | PASS | |
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | ? | ? | |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | ? | |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | ? | |
