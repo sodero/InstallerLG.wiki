@@ -115,5 +115,5 @@
 | [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | PASS | |
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | PASS | |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | PASS | |
-| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | ? | |
+| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | PASS | |
 | [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | ? | ? | |
