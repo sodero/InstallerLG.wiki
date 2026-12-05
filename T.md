@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | ? | ? | |
+| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | ? | PASS | |
 | [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | ? | ? | |
 | [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | ? | ? | |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | ? | ? | |
