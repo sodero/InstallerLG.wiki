@@ -47,8 +47,8 @@
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | 3567c96c | 2026-12-05 | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | 705996da | 2026-12-05 | |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | 16f6d7cc | 2026-12-05 | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | PASS | | | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | | | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | PASS | 28c3a78f | 2026-12-05 | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | 28c3a78f | 2026-12-05 | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | PASS | | | |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | ? | FAIL | 806c0c87 | 2026-12-05 | Options in (choices). Syntax: cgxv3_install line 602: unexpected PROMPT. |
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS | | | |
