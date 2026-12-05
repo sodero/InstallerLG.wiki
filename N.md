@@ -63,4 +63,4 @@
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS | |
 | [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | PASS | |
-| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | ? | |
+| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | PASS | |
