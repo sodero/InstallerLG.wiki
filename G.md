@@ -25,7 +25,7 @@
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | ? | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | PASS | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | |
-| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | ? | |
+| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | PASS | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | ? | |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | ? | |
