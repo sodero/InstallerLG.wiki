@@ -156,7 +156,7 @@
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | 1857 | 1996-04-25 | 30e26e81 | 2026-12-05 | |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | PASS | 1898 | 1997-05-17 | 3f23fab0 | 2026-12-05 | |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | PASS | 2565 | 1998-06-02 | 358bc27d | 2026-12-05 | |
-| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | PASS | | | | | |
+| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | PASS | 2791 | 1996-06-14 | c9524fa5 | 2026-12-05 | |
 | [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS | PASS | | | | | |
 | [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS | PASS | | | | | |
 | [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS | PASS | | | | | |
