@@ -62,7 +62,7 @@
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | PASS | 2186 | 2020-04-24 | f1f02163 | 2026-12-05 | |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | PASS | 2553 | 2007-10-17 | 9d0506d9 | 2026-12-05 | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS | 3094 | 1998-03-27 | f22fefb1 | 2026-12-05 | |
-| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS | | | | | |
+| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS | 3072 | 1998-03-27 | b91bebd3 | 2026-12-05 | |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | PASS | | | | | |
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | PASS | | | | | |
 | [Emperor](http://aminet.net/dev/c/Emperor.lha) | ? | PASS | | | | | |
