@@ -92,7 +92,7 @@
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | PASS | |
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS | |
-| [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | ? | |
+| [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | PASS | |
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | ? | |
 | [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | ? | |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | ? | |
