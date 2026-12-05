@@ -128,7 +128,7 @@
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | |
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | ? | |
-| [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | ? | |
+| [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | ? | |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | ? | |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? | |
