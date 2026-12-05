@@ -331,7 +331,7 @@
 | [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | PASS | |
 | [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | PASS | |
 | [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS | |
-| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | ? | |
+| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS | |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | ? | |
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | ? | |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | ? | |
