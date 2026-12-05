@@ -129,7 +129,7 @@
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | PASS | 4283 | 1997-04-09 | 4d2c739d | 2026-12-05 | |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS | 4718 | 1999-02-04 | 9d161bb5 | 2026-12-05 | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | PASS | 2297 | 1999-01-22 | 3e7ad678 | 2026-12-05 | |
-| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS | | | | | |
+| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS | 2282 | 1997-02-26 | f886dfd0 | 2026-12-05 | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS | | | | | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | PASS | | | | | |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | PASS | | | | | |
