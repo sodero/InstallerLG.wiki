@@ -228,7 +228,7 @@
 | [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | PASS | 5016 | 2015-06-03 | f8035743 | 2026-12-05 | |
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | ? | PASS | 3900 | 2015-06-03 | 8f2913cf | 2026-12-05 | |
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | PASS | 2302 | 1998-03-21 | 17e31496 | 2026-12-05 | |
-| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | PASS | | | | | |
+| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | PASS | 1996 | 1997-11-17 | f25a302b | 2026-12-05 | |
 | [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | PASS | | | | | |
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | | | | | |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS | | | | | |
