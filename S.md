@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | ? | ? | |
+| [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | ? | PASS | |
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS | ? | |
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | SUCCESS | ? | |
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | ? | |
