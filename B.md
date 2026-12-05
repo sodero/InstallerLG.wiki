@@ -92,6 +92,6 @@
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | 7883 | 2008-12-18 | a1006ae9 | 2026-12-05 | |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | 3262 | 1995-12-19 | d36a9415 | 2026-12-05 | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | 7357 | 1997-11-10 | 7e4612d9 | 2026-12-05 | |
-| [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS | | | 2efec859 | 2026-12-05 | |
+| [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS | 2265 | 1996-04-01 | 2efec859 | 2026-12-05 | |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | PASS | | | 7bc8a9b7 | 2026-12-05 | |
 | [bulder](http://aminet.net/game/misc/bulder.lha) | ? | PASS | | | 3eab3852 | 2026-12-05 | |
