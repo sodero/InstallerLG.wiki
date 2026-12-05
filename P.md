@@ -232,4 +232,4 @@
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS | |
 | [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS | |
-| [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | ? | (prompt) in (working). |
+| [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | FAIL | (prompt) in (working). Syntax: InstallPV line 452: unexpected PROMPT. |
