@@ -103,7 +103,7 @@
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | |
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | |
-| [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | ? | |
+| [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | ? | Unterminated (dest). |
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | ? | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | ? | |
