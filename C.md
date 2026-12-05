@@ -72,7 +72,7 @@
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | SUCCESS | PASS | |
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | ? | PASS | |
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | |
-| [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | ? | |
+| [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | PASS | |
 | [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | |
 | [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | |
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | |
