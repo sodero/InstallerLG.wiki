@@ -341,7 +341,7 @@
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS | 13563ff4 | 2026-12-05 | |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS | 1cf40775 | 2026-12-05 | |
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | e6c575d6 | 2026-12-05 | |
-| [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | | | |
+| [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | 7cfb7b0b | 2026-12-05 | |
 | [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS | | | |
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | | | |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | PASS | | | |
