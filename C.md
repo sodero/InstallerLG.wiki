@@ -24,7 +24,7 @@
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | ? | PASS | |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | ? | ? | |
-| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS | ? | |
+| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS | PASS | |
 | [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | ? | ? | |
 | [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | ? | ? | |
 | [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | ? | ? | |
