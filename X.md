@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | SUCCESS | ? | |
+| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | SUCCESS | PASS | |
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | ? | ? | |
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | ? | ? | |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | ? | |
