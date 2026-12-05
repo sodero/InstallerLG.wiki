@@ -311,7 +311,7 @@
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | 2335 | 1997-02-18 | 737adc3e | 2026-12-05 | |
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | 2036 | 1996-12-02 | 5b07f757 | 2026-12-05 | |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS | 2014 | 1994-09-28 | e738672f | 2026-12-05 | |
-| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | | | | | |
+| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | 2311 | 1996-03-27 | 797f8264 | 2026-12-05 | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | | | | | |
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS | | | | | |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | | | | | |
