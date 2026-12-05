@@ -190,7 +190,7 @@
 | [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | ? | PASS | 2232 | 2000-04-22 | e230d43c | 2026-12-05 | |
 | [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | ? | PASS | 2270 | 2000-04-22 | c0f1c64f | 2026-12-05 | |
 | [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | ? | PASS | 2238 | 2000-04-22 | 11480055 | 2026-12-05 | |
-| [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | PASS | | | | | |
+| [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | PASS | 2267 | 2000-04-22 | e47d81f5 | 2026-12-05 | |
 | [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS | | | | | |
 | [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS | | | | | |
 | [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS | | | | | |
