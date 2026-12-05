@@ -124,7 +124,7 @@
 | [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | PASS | |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | PASS | |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS | |
-| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | ? | |
+| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | ? | |
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS | ? | |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | ? | |
