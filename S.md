@@ -191,7 +191,7 @@
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS | |
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | |
-| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | ? | |
+| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | PASS | |
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | ? | |
