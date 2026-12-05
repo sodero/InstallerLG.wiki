@@ -4,7 +4,7 @@
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | ? | PASS | 2276 | 2001-09-14 | 0e6aa8c2 | 2026-12-05 | |
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | ? | PASS | 2205 | 2001-09-14 | d9d8a446 | 2026-12-05 | |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | 3178 | 2005-04-29 | 191b1c9f | 2026-12-05 | |
-| [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | | | | | |
+| [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | 4746 | 2001-05-15 | c61f5c56 | 2026-12-05 | |
 | [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | | | | | |
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | | | | | |
 | [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | | | | | |
@@ -32,7 +32,7 @@
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | SUCCESS | PASS | | | | | |
 | [xaf](http://aminet.net/comm/xeno/xaf.lha) | ? | PASS | | | | | |
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | ? | PASS | | | | | |
-| [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS | PASS | | | | | |
+| [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS | PASS | 4746 | 2001-05-15 | c61f5c56 | 2026-12-05 | |
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | ? | PASS | | | | | |
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | PASS | | | | | |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS | | | | | |
