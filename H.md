@@ -83,7 +83,7 @@
 | [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | PASS | 1876 | 1999-07-17 | 600ec8b0 | 2026-12-05 | |
 | [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | PASS | 1862 | 1999-07-31 | 6a4df97b | 2026-12-05 | |
 | [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | ? | PASS | 1840 | 1999-08-06 | a47046bc | 2026-12-05 | |
-| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | PASS | | | | | |
+| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | PASS | 1840 | 1999-08-09 | 85b631f2 | 2026-12-05 | |
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | PASS | | | | | |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | FAIL | | | | | Syntax: HyperInstall line 38: unexpected DEFAULT. |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS | | | | | |
