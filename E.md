@@ -19,7 +19,7 @@
 | [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | PASS | 2323 | 1998-04-21 | 5fee7d43 | 2026-12-05 | |
 | [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | SUCCESS | PASS | 2427 | 1998-04-21 | 2f562dc3 | 2026-12-05 | |
 | [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | SUCCESS | PASS | 2368 | 1998-04-23 | 04b3da2d | 2026-12-05 | |
-| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS | PASS | | | | | |
+| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS | PASS | 2358 | 1998-04-23 | 9cc771a1 | 2026-12-05 | |
 | [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | SUCCESS | PASS | | | | | |
 | [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | SUCCESS | PASS | | | | | |
 | [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS | PASS | | | | | |
