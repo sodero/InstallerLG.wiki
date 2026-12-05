@@ -174,7 +174,7 @@
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | PASS | |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | PASS | |
-| [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | ? | |
+| [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | PASS | |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | ? | |
 | [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | ? | |
 | [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | ? | |
