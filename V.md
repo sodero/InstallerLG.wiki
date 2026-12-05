@@ -74,7 +74,7 @@
 | [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | ? | PASS | 3737 | 2020-12-02 | c0211c7b | 2026-12-05 | |
 | [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS | 3770 | 2020-12-02 | 3c51b7b8 | 2026-12-05 | |
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS | 2938 | 1994-11-04 | 26235847 | 2026-12-05 | |
-| [version](http://aminet.net/util/dopus/version.lha) | SUCCESS | PASS | | | | | |
+| [version](http://aminet.net/util/dopus/version.lha) | SUCCESS | PASS | 2289 | 2002-11-05 | 4e9731ad | 2026-12-05 | |
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS | | | | | |
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | | | | | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | | | | | |
