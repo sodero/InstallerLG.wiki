@@ -50,7 +50,7 @@
 | [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | ? | PASS | |
 | [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | PASS | |
 | [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | ? | FAIL | Syntax: Opus_Patch562-565 line 115: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
-| [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | ? | ? | |
+| [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | ? | FAIL | Syntax: Opus_Patch565-566 line 124: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | ? | ? | |
 | [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | ? | ? | |
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | ? | |
