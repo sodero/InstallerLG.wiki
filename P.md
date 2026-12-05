@@ -7,7 +7,7 @@
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | PASS | |
 | [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | PASS | |
 | [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | PASS | |
-| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | ? | |
+| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS | |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | ? | |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | ? | |
 | [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | ? | |
