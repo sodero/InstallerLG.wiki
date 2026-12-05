@@ -15,7 +15,7 @@
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS | |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | SUCCESS | ? | |
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | ? | PASS | |
-| [DITO41](http://aminet.net/misc/edu/DITO41.lha) | ? | ? | |
+| [DITO41](http://aminet.net/misc/edu/DITO41.lha) | ? | PASS | |
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | ? | ? | |
 | [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | ? | ? | |
 | [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | ? | ? | |
