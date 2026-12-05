@@ -13,7 +13,7 @@
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | PASS | |
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS | |
-| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | ? | |
+| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | PASS | |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS | |
 | [jdl](http://aminet.net/game/role/jdl.lha) | ? | ? | |
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | ? | |
