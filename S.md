@@ -185,7 +185,7 @@
 | [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | PASS | |
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | PASS | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS | PASS | |
-| [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | ? | |
+| [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | PASS | |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | ? | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | ? | |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | ? | |
