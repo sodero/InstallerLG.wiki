@@ -16,7 +16,7 @@
 | [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | SUCCESS | PASS | |
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | ? | PASS | |
 | [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | ? | PASS | |
-| [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | ? | |
+| [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | PASS | |
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | ? | |
 | [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS | ? | |
 | [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS | ? | |
