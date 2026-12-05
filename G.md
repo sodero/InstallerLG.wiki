@@ -42,7 +42,7 @@
 | [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | ? | PASS | |
 | [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | ? | ? | |
 | [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | ? | PASS | |
-| [GeoWorld-Upd04](http://aminet.net/misc/edu/GeoWorld-Upd04.lha) | ? | ? | |
+| [GeoWorld-Upd04](http://aminet.net/misc/edu/GeoWorld-Upd04.lha) | ? | PASS | |
 | [GeoWorld-Upd05](http://aminet.net/misc/edu/GeoWorld-Upd05.lha) | ? | ? | |
 | [GeoWorld-Upd06](http://aminet.net/misc/edu/GeoWorld-Upd06.lha) | ? | ? | |
 | [GeoWorld-Upd07](http://aminet.net/misc/edu/GeoWorld-Upd07.lha) | ? | ? | |
