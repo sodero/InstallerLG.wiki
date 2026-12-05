@@ -40,7 +40,7 @@
 | [CV101](http://aminet.net/util/boot/CV101.lha) | SUCCESS | PASS | fa2f1950 | 2026-12-05 | |
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | 42c22341 | 2026-12-05 | |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | | | |
-| [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | | | |
+| [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | cb423734 | 2026-12-05 | |
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | | | |
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS | | | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS | | | |
