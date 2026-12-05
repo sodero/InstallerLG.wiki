@@ -251,7 +251,7 @@
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | ? | |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | |
-| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | ? | |
+| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | ? | ? | |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | ? | |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | ? | |
