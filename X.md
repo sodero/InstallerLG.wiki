@@ -20,7 +20,7 @@
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | PASS | |
 | [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS | PASS | |
 | [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS | PASS | |
-| [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | ? | |
+| [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | PASS | |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | ? | |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | ? | |
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | ? | |
