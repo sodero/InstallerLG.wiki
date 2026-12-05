@@ -304,7 +304,7 @@
 | [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | | | |
 | [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | 3a772cd5 | 2026-12-05 | |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | 856d77b0 | 2026-12-05 | |
-| [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | | | |
+| [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | 7438cf2d | 2026-12-05 | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | | | |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | | | |
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | | | |
