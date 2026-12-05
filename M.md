@@ -170,7 +170,7 @@
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | 1910 | 1995-02-07 | 01f35932 | 2026-12-05 | |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | | | |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | 2285 | 1997-03-30 | 5450b1d4 | 2026-12-05 | |
-| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | | | | | |
+| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | 1467 | 1997-12-24 | cd8006fa | 2026-12-05 | |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | | | | | |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS | | | | | |
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | PASS | | | | | |
