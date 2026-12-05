@@ -79,7 +79,7 @@
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | |
-| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | ? | |
+| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | PASS | |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS | |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | PASS | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | ? | |
