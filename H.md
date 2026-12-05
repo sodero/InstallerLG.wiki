@@ -23,7 +23,7 @@
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | PASS | |
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS | |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | PASS | |
-| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | ? | |
+| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | PASS | |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS | ? | |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS | ? | |
 | [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS | ? | |
