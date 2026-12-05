@@ -172,7 +172,7 @@
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | PASS | 2235 | 1997-12-10 | 670ea7ef | 2026-12-05 | |
 | [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | 8354 | 2005-02-18 | efce4b6c | 2026-12-05 | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS | 2803 | 1998-05-13 | dff87025 | 2026-12-05 | |
-| [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | | | | | |
+| [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | 2454 | 1997-12-24 | 3e60ca41 | 2026-12-05 | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | PASS | | | | | |
 | [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | PASS | | | | | |
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | FAIL | | | | | Syntax: Install-DFADT line 47: unexpected SYM, expecting ')' at '#datatype'. |
