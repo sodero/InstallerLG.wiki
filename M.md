@@ -163,7 +163,7 @@
 | [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | SUCCESS | PASS | 1830 | 1996-06-14 | 9fb8f9b1 | 2026-12-05 | |
 | [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS | PASS | 2438 | 1996-06-14 | 3ed0b39b | 2026-12-05 | |
 | [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | PASS | 2178 | 1995-02-14 | 27679813 | 2026-12-05 | |
-| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | | | | | |
+| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | 2197 | 1996-06-14 | 9311f4e7 | 2026-12-05 | |
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | | | | | |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | | | | | |
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | | | | | |
