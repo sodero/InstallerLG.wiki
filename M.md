@@ -18,7 +18,7 @@
 | [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS | PASS | 9318 | 2006-02-03 | 5c937add | 2026-12-05 | |
 | [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | SUCCESS | PASS | 8243 | 1999-01-17 | 0237056f | 2026-12-05 | |
 | [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | PASS | 4869 | 1998-01-05 | 51d1b57f | 2026-12-05 | |
-| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | PASS | | | | | |
+| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | PASS | 4832 | 1998-01-05 | 8bdcab5f | 2026-12-05 | |
 | [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS | PASS | | | | | |
 | [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | PASS | | | | | |
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | PASS | | | | | |
