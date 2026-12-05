@@ -11,7 +11,7 @@
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | ? | |
-| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | ? | |
+| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | FAIL | Syntax: Install-OnGo line 259: unexpected SYM, expecting ')' at 'SCREENKEY3'. |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | ? | |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | ? | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | ? | |
