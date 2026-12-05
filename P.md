@@ -147,7 +147,7 @@
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | PASS | |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | PASS | |
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? | |
-| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | ? | |
+| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | PASS | |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | ? | |
 | [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | ? | ? | |
 | [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | ? | |
