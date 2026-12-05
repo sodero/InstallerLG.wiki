@@ -17,7 +17,7 @@
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | PASS | |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | FAIL | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
-| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | ? | |
+| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | ? | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | ? | |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | ? | |
