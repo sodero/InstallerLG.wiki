@@ -23,7 +23,7 @@
 | [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | SUCCESS | PASS | 2399 | 1998-04-23 | 1d31d992 | 2026-12-05 | |
 | [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | SUCCESS | PASS | 2341 | 1998-04-23 | 0271903d | 2026-12-05 | |
 | [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS | PASS | 2344 | 2000-10-29 | 5c95e93d | 2026-12-05 | |
-| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | PASS | | | | | |
+| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | PASS | 2208 | 2002-04-28 | d060bc38 | 2026-12-05 | |
 | [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS | PASS | | | | | |
 | [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | PASS | | | | | |
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | PASS | | | | | |
