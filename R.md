@@ -78,7 +78,7 @@
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | PASS | 2434 | 1995-11-19 | e3c9ca03 | 2026-12-05 | |
 | [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS | 2096 | 1999-07-20 | eaa298f1 | 2026-12-05 | |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | FAIL | 2199 | 1997-12-03 | 42dd62ed | 2026-12-05 | Syntax: Install_RayStorm line 51: unexpected '(', expecting ')'. |
-| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | FAIL | | | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
+| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | FAIL | 2397 | 1999-05-11 | 1aaba327 | 2026-12-05 | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | FAIL | | | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | FAIL | | | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | FAIL | | | | | Syntax: Install_Examples line 53: unexpected '(', expecting ')'. |
