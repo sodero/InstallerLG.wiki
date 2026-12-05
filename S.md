@@ -278,7 +278,7 @@
 | [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS | |
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? | |
-| [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | ? | |
+| [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | PASS | |
 | [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | ? | |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | ? | |
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | ? | |
