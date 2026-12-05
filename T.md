@@ -158,7 +158,7 @@
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | PASS | |
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | PASS | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | PASS | |
-| [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | ? | |
+| [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | PASS | |
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | ? | |
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | ? | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | ? | |
