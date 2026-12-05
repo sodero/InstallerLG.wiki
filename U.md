@@ -9,7 +9,7 @@
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | ? | FAIL | Syntax: UMS-Install line 601: unexpected SET. |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | ? | FAIL | Syntax: UMS-Install line 601: unexpected SET. |
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | SUCCESS | PASS | |
-| [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | ? | ? | |
+| [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | ? | PASS | |
 | [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | ? | ? | |
 | [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | ? | ? | |
 | [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | ? | ? | |
