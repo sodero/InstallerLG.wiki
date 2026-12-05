@@ -117,7 +117,7 @@
 | [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | PASS | |
 | [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | PASS | |
 | [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | ? | PASS | |
-| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | ? | |
+| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | PASS | |
 | [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | ? | ? | |
 | [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | ? | ? | |
 | [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | ? | ? | |
