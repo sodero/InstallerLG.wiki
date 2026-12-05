@@ -165,7 +165,7 @@
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | PASS | 82dc9eff | 2026-12-05 | |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | 44737fe7 | 2026-12-05 | |
 | [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | PASS | f58a1c7a | 2026-12-05 | |
-| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | | | |
+| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | fe6b69d3 | 2026-12-05 | |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | PASS | | | |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | PASS | | | |
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS | | | |
