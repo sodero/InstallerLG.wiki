@@ -250,7 +250,7 @@
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | 2651 | 1997-09-13 | 3e8cef80 | 2026-12-05 | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS | 2044 | 1998-08-19 | d3525a78 | 2026-12-05 | |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | 3551 | 1998-06-02 | 4c88940b | 2026-12-05 | |
-| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | | | | | |
+| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | 2668 | 1996-12-18 | 2261981f | 2026-12-05 | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | | | | | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | | | | | |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS | | | | | |
