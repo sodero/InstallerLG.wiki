@@ -246,7 +246,7 @@
 | [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | PASS | |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | PASS | |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | PASS | |
-| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | ? | |
+| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | PASS | |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | ? | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | ? | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | ? | |
