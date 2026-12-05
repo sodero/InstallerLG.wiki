@@ -95,7 +95,7 @@
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | 2501 | 1996-10-03 | 226fb315 | 2026-12-05 | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | 2584 | 1997-04-09 | 0fe8128d | 2026-12-05 | Syntax: Install line 63: unexpected DEST, expecting ALL. |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | PASS | 2148 | 1997-12-24 | 717deb78 | 2026-12-05 | |
-| [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | | | | | |
+| [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | 2354 | 2001-02-04 | a5a7dca7 | 2026-12-05 | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | | | | | |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | PASS | | | | | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | | | | | |
