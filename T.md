@@ -144,7 +144,7 @@
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS | 2178 | 1995-09-30 | 02f86a72 | 2026-12-05 | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | | | | | |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS | | | | | |
-| [translator42](http://aminet.net/util/libs/translator42.lha) | ? | PASS | | | | | |
+| [translator42](http://aminet.net/util/libs/translator42.lha) | ? | PASS | 5627 | 1995-06-30 | 3eb7bc44 | 2026-12-05 | |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | PASS | | | | | |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | PASS | | | | | |
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | PASS | | | | | |
