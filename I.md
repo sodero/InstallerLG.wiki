@@ -103,7 +103,7 @@
 | [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | PASS | |
 | [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | ? | ? | |
 | [icdb](http://aminet.net/biz/dbase/icdb.lha) | ? | PASS | |
-| [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | ? | |
+| [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | PASS | |
 | [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | ? | |
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | ? | |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | ? | |
