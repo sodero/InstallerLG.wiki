@@ -51,7 +51,7 @@
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | 9216 | 1997-05-28 | 28c3a78f | 2026-12-05 | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | PASS | 9162 | 1997-03-15 | b3f54d02 | 2026-12-05 | |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | ? | FAIL | 10126 | 2008-12-05 | 806c0c87 | 2026-12-05 | Options in (choices). Syntax: cgxv3_install line 602: unexpected PROMPT. |
-| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS | | | b977821b | 2026-12-05 | |
+| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS | 7741 | 1996-05-24 | b977821b | 2026-12-05 | |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | PASS | | | 86a94509 | 2026-12-05 | |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | PASS | | | d693e4ae | 2026-12-05 | |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | | | 9021bebd | 2026-12-05 | |
