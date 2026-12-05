@@ -54,7 +54,7 @@
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS | |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | |
-| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | ? | |
+| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | ? | |
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS | |
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | ? | |
