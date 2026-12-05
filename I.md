@@ -131,7 +131,7 @@
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | PASS | 2603 | 2008-08-27 | 21cbb969 | 2026-12-05 | |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | PASS | 6393 | 1995-06-20 | 58c89f57 | 2026-12-05 | |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS | 2086 | 1995-12-01 | 20a3fd42 | 2026-12-05 | |
-| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS | | | | | |
+| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS | 7098 | 2013-04-21 | c96a2cb1 | 2026-12-05 | |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS | | | | | |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS | | | | | |
 | [iris](http://aminet.net/comm/mail/iris.lha) | ? | PASS | | | | | |
