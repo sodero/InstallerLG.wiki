@@ -286,7 +286,7 @@
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | 31abae74 | 2026-12-05 | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | c8343864 | 2026-12-05 | |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | | | Syntax: Install line 100: unexpected '(', expecting ')'. |
-| [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | | | |
+| [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | 6b49ba9d | 2026-12-05 | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | | | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | | | |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | | | |
