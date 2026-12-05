@@ -23,7 +23,7 @@
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | ? | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | ? | |
-| [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | ? | |
+| [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL | Syntax: InstallAEP line 197: unexpected '+', expecting ')'. |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | ? | |
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | ? | |
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | ? | |
