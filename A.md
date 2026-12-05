@@ -178,7 +178,7 @@
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | ? | | | | | |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS | 2066 | 1996-07-07 | b7e5eaa7 | 2026-12-05 | |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS | 2052 | 1997-11-10 | 348906d8 | 2026-12-05 | |
-| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | PASS | | | 98d775c4 | 2026-12-05 | |
+| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | PASS | 2146 | 1998-01-07 | 98d775c4 | 2026-12-05 | |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | | | 1c0edf07 | 2026-12-05 | |
 | [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS | | | 38952bb3 | 2026-12-05 | |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS | | | cc62c156 | 2026-12-05 | |
