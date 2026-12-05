@@ -34,7 +34,7 @@
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | PASS | |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | ? | PASS | |
 | [ui125](http://aminet.net/util/misc/ui125.lha) | ? | PASS | |
-| [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | ? | |
+| [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | PASS | |
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | ? | ? | |
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? | |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | ? | |
