@@ -29,7 +29,7 @@
 | [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS | PASS | |
 | [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | PASS | |
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | ? | |
-| [obvious](http://aminet.net/game/data/obvious.lha) | ? | ? | |
+| [obvious](http://aminet.net/game/data/obvious.lha) | ? | PASS | |
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | ? | |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | ? | |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | ? | |
