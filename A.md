@@ -363,7 +363,7 @@
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | ? | 6d23b4f4 | 2026-12-05 | |
 | [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | 0e315f0e | 2026-12-05 | |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS | 455de4d8 | 2026-12-05 | |
-| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS | | | |
+| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS | 73684951 | 2026-12-05 | |
 | [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | PASS | | | |
 | [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | PASS | | | |
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | PASS | | | |
