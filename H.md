@@ -40,6 +40,7 @@
 | [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | PASS | 9005 | 2026-05-25 | 94c7dbbc | 2026-12-05 | |
 | [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS | PASS | 9483 | 2026-05-03 | d35b13ca | 2026-12-05 | |
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | PASS | 8578 | 2023-05-22 | 37f6d790 | 2026-12-05 | |
+| [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | ? | PASS | 8496 | 2023-12-11 | 3be575b7 | 2026-12-06 | |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | ? | | | | | |
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | PASS | 8704 | 2020-12-08 | 148cd3b4 | 2026-12-05 | |
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | 10812 | 2024-09-11 | b18ffdd1 | 2026-12-05 | |
