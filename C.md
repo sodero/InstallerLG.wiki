@@ -164,7 +164,7 @@
 | [calculus](http://aminet.net/misc/math/calculus.lha) | ? | PASS | |
 | [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | PASS | |
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | |
-| [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | ? | |
+| [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS | |
 | [capus2](http://aminet.net/dev/e/capus2.lha) | ? | ? | |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | ? | |
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | ? | |
