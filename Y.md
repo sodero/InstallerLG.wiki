@@ -11,7 +11,7 @@
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | FAIL | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS | |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | ? | |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | ? | |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | ? | |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | ? | |
