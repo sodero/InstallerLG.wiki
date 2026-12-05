@@ -65,7 +65,7 @@
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | PASS | 6e081b85 | 2026-12-05 | |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | PASS | b9efcec5 | 2026-12-05 | |
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | PASS | 4641c334 | 2026-12-05 | |
-| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | PASS | | | |
+| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | PASS | 78bd7d3e | 2026-12-05 | |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | PASS | | | |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | PASS | | | |
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | PASS | | | |
