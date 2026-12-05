@@ -91,7 +91,7 @@
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | FAIL | Syntax: Instaluj Colonization PL line 173: unexpected HELP. |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | ? | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | |
-| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | ? | |
+| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | ? | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | ? | |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | ? | |
