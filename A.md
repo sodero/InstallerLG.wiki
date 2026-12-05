@@ -144,7 +144,7 @@
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS | e7d0fb75 | 2026-12-05 | |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | e1971cad | 2026-12-05 | |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | PASS | e79a7f35 | 2026-12-05 | |
-| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | | | |
+| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | 337fadcc | 2026-12-05 | |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | PASS | | | |
 | [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | PASS | | | |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | PASS | | | |
