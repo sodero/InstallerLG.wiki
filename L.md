@@ -52,7 +52,7 @@
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | 2106 | 2002-08-06 | 5ae201ad | 2026-12-05 | |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | 7779 | 2022-05-01 | f865cba1 | 2026-12-05 | |
 | [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | PASS | 2320 | 1994-09-16 | cfff50d4 | 2026-12-05 | |
-| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS | | | | | |
+| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS | 2454 | 1998-12-19 | 5c5f68c6 | 2026-12-05 | |
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | PASS | | | | | |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | FAIL | | | | | Syntax: install line 348: unexpected NOREQ. |
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | | | | | |
