@@ -9,7 +9,7 @@
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS | 2134 | 2001-03-10 | 283fde27 | 2026-12-05 | |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | PASS | 2259 | 2003-12-18 | 2ab3f4cd | 2026-12-05 | |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS | 2103 | 1995-02-07 | ec002b53 | 2026-12-05 | |
-| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | PASS | | | | | |
+| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | PASS | 1876 | 1995-07-05 | 04e64ec5 | 2026-12-05 | |
 | [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | ? | | | | | |
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | PASS | | | | | |
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | PASS | | | | | |
