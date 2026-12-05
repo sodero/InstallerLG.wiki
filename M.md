@@ -203,7 +203,7 @@
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | PASS | 2148 | 1996-08-05 | eee50a58 | 2026-12-05 | |
 | [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | 2286 | 1994-01-25 | d7498045 | 2026-12-05 | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | PASS | 2015 | 1998-03-02 | 9d3a971b | 2026-12-05 | |
-| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | PASS | | | | | |
+| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | PASS | 2290 | 1994-07-01 | 866827d8 | 2026-12-05 | |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | | | | | |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | | | | | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS | | | | | |
