@@ -76,7 +76,7 @@
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | ? | |
-| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | ? | |
+| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | ? | |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | ? | |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | ? | |
