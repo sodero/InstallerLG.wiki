@@ -45,7 +45,7 @@
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | PASS | |
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | PASS | |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS | |
-| [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | ? | |
+| [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | ? | Embedded (infos) in dest option. |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | ? | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | ? | |
