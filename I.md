@@ -80,7 +80,7 @@
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | FAIL | Syntax: InstallerGen_Project line 1: unexpected SYM, expecting '(' at 'InstallerGen'. |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | |
-| [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | ? | |
+| [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | PASS | |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | ? | |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | ? | |
 | [Installer](http://aminet.net/util/misc/Installer.lha) | ? | ? | |
