@@ -88,7 +88,7 @@
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | FAIL | Syntax: HyperInstall line 38: unexpected DEFAULT. |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS | |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | |
-| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | ? | |
+| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | ? | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | ? | |
