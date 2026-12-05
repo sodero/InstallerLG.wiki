@@ -58,7 +58,7 @@
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | |
 | [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS | |
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | |
-| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | ? | |
+| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | |
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | ? | |
 | [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | ? | |
 | [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | ? | |
