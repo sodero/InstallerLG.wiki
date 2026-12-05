@@ -59,7 +59,7 @@
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | Syntax: Install line 27: unexpected SET. |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | |
-| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | ? | |
+| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | ? | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | ? | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | ? | |
