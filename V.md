@@ -53,7 +53,7 @@
 | [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | PASS | |
 | [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | ? | PASS | |
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | PASS | |
-| [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | ? | |
+| [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | PASS | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | ? | |
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | ? | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | ? | |
