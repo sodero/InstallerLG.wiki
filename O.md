@@ -10,6 +10,7 @@
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | 2274 | 1998-04-12 | be859055 | 2026-12-05 | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | 2469 | 1996-11-26 | e917a0fd | 2026-12-05 | |
 | [OctoControlSpeak](http://aminet.net/comm/misc/OctoControlSpeak.lha) | ? | PASS | 887 | 2026-07-21 | ec805fcc | 2026-12-06 | |
+| [OctoControlSpeak_EN](http://aminet.net/comm/misc/OctoControlSpeak_EN.lha) | ? | PASS | 627 | 2026-07-21 | f9d52054 | 2026-12-06 | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | 2229 | 1997-12-09 | c03d9ac2 | 2026-12-05 | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | PASS | 2256 | 1996-03-01 | 65d213be | 2026-12-05 | |
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | ? | FAIL | 2107 | 1996-11-13 | 4e2aff77 | 2026-12-05 | Syntax: Install-OnGo line 259: unexpected SYM, expecting ')' at 'SCREENKEY3'. |
