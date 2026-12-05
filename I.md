@@ -95,7 +95,7 @@
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | ? | |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS | ? | |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | PASS | |
-| [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | ? | |
+| [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS | |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | ? | |
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | ? | |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | ? | |
