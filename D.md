@@ -134,7 +134,7 @@
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | PASS | 2181 | 1997-03-21 | b093ad84 | 2026-12-05 | |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | PASS | 2966 | 1995-10-31 | d0a1d007 | 2026-12-05 | |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | ? | PASS | 2021 | 1997-06-30 | 6006fb00 | 2026-12-05 | |
-| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | ? | PASS | | | | | |
+| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | ? | PASS | 1891 | 1997-06-30 | a8e33ae5 | 2026-12-05 | |
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | PASS | | | | | |
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | ? | PASS | | | | | |
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | | | | | |
