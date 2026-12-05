@@ -11,7 +11,7 @@
 | [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | SUCCESS | PASS | 1872 | 1996-09-11 | bbfce74b | 2026-12-05 | |
 | [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | SUCCESS | PASS | 1880 | 1996-09-11 | 38e49f47 | 2026-12-05 | |
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | ? | PASS | 2381 | 1996-06-30 | 3ac23386 | 2026-12-05 | |
-| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | PASS | | | | | |
+| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | PASS | 2362 | 1996-06-30 | 53c22bfe | 2026-12-05 | |
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | PASS | | | | | |
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | PASS | | | | | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | PASS | | | | | |
