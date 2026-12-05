@@ -64,7 +64,7 @@
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | 2475 | 1996-03-21 | 3cb8e7f3 | 2026-12-05 | |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS | 2202 | 1996-07-17 | b66aad98 | 2026-12-05 | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | PASS | 2416 | 1996-07-17 | b66aad98 | 2026-12-05 | |
-| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | | | | | |
+| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | 6763 | 1996-11-29 | 2523fd1f | 2026-12-05 | |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS | PASS | | | | | |
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS | | | | | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | | | | | |
