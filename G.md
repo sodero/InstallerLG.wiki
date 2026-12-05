@@ -71,7 +71,7 @@
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | ? | |
-| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | ? | |
+| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | |
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | ? | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | ? | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | ? | |
