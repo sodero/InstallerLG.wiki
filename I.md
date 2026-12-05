@@ -107,7 +107,7 @@
 | [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS | 2914 | 2010-11-29 | 7dc177e3 | 2026-12-05 | |
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS | 1937 | 1999-02-20 | 6b8ec716 | 2026-12-05 | |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | PASS | 2440 | 1998-07-09 | ee633832 | 2026-12-05 | |
-| [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | | | | | |
+| [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | 2539 | 1997-09-01 | fdeb85d3 | 2026-12-05 | |
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | | | | | |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS | | | | | |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS | | | | | |
