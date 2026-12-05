@@ -17,7 +17,7 @@
 | [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | ? | PASS | |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | ? | PASS | |
 | [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | SUCCESS | PASS | |
-| [ICS](http://aminet.net/driver/other/ICS.lha) | ? | ? | |
+| [ICS](http://aminet.net/driver/other/ICS.lha) | ? | PASS | |
 | [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | ? | PASS | |
 | [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | ? | PASS | |
 | [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | ? | PASS | |
