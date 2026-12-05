@@ -218,7 +218,7 @@
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | PASS | |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | PASS | |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | ? | |
-| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | ? | |
+| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | |
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | ? | |
 | [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | |
