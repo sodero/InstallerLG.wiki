@@ -191,7 +191,7 @@
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | PASS | 1914 | 1995-11-12 | 42476a12 | 2026-12-05 | |
 | [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS | 2247 | 1999-11-12 | a3eba0a1 | 2026-12-05 | |
 | [plone](http://aminet.net/mus/play/plone.lha) | ? | PASS | 2676 | 2000-10-22 | 16d6bacd | 2026-12-05 | |
-| [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | PASS | | | | | |
+| [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | PASS | 2051 | 1998-02-05 | c8522b0e | 2026-12-05 | |
 | [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | PASS | 2459 | 2012-08-29 | 528fc8f2 | 2026-12-05 | |
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | PASS | | | | | |
 | [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | PASS | | | | | |
