@@ -100,7 +100,7 @@
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | PASS | 8251 | 1999-02-15 | 48a06df3 | 2026-12-05 | |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS | 2524 | 2006-02-03 | 298b3992 | 2026-12-05 | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | PASS | 2080 | 1994-11-10 | 7932368f | 2026-12-05 | |
-| [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | PASS | | | | | |
+| [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | PASS | 2588 | 1995-10-13 | 0a3b7ead | 2026-12-05 | |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | FAIL | | | | | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. Syntax: Install line 489: unexpected QUIET. |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | PASS | | | | | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | PASS | | | | | |
