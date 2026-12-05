@@ -196,7 +196,7 @@
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | PASS | |
 | [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | PASS | |
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS | |
-| [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | ? | |
+| [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS | |
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | ? | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | ? | |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | ? | |
