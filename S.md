@@ -44,7 +44,7 @@
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | 2213 | 1999-03-03 | 99cd50c5 | 2026-12-05 | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL | 6377 | 1996-01-15 | 032beebd | 2026-12-05 | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | PASS | 2427 | 1998-05-02 | 2b65c1ed | 2026-12-05 | |
-| [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | PASS | | | | | |
+| [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | PASS | 2578 | 1998-07-08 | 645300dd | 2026-12-05 | |
 | [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | ? | PASS | | | | | |
 | [STFax3035Upd](http://aminet.net/comm/misc/STFax3035Upd.lha) | ? | PASS | | | | | |
 | [STFax3036Upd](http://aminet.net/comm/misc/STFax3036Upd.lha) | ? | PASS | | | | | |
