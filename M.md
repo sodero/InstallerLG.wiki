@@ -6,7 +6,7 @@
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | PASS | |
 | [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | PASS | |
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | PASS | |
-| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | ? | |
+| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | PASS | |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | ? | |
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | ? | |
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | ? | |
