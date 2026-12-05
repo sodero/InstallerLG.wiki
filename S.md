@@ -102,7 +102,7 @@
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS | 2043 | 1998-11-19 | 54abe9d7 | 2026-12-05 | |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | 2116 | 1998-03-29 | c772da06 | 2026-12-05 | |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS | 2978 | 1997-04-11 | c9c4ae4e | 2026-12-05 | |
-| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | | | | | |
+| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | 2342 | 1997-01-06 | e7267f07 | 2026-12-05 | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | FAIL | | | | | Syntax: Install.deutsch line 6: unexpected SET. (+1 more) |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | PASS | | | | | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | PASS | | | | | |
