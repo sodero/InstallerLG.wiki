@@ -156,7 +156,7 @@
 | [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | ? | PASS | |
 | [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | ? | PASS | |
 | [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | ? | PASS | |
-| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | ? | ? | |
+| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | ? | PASS | |
 | [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | ? | ? | |
 | [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | ? | ? | |
 | [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | ? | ? | |
