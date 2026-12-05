@@ -197,7 +197,7 @@
 | [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | PASS | ae48c63d | 2026-12-05 | |
 | [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | PASS | 402d30af | 2026-12-05 | |
 | [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | PASS | 57143d68 | 2026-12-05 | |
-| [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | PASS | | | |
+| [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | PASS | a3b52e02 | 2026-12-05 | |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | PASS | | | |
 | [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | PASS | | | |
 | [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | PASS | | | |
