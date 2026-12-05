@@ -337,7 +337,7 @@
 | [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | PASS | |
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | PASS | |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | ? | |
-| [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | ? | |
+| [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | |
 | [starter](http://aminet.net/util/boot/starter.lha) | ? | ? | |
 | [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | ? | |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | ? | |
