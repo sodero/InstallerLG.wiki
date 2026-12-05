@@ -348,7 +348,7 @@
 | [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS | 5618 | 2020-12-21 | 7d4e5b49 | 2026-12-05 | |
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | ? | PASS | 2570 | 2009-08-11 | 05d881f9 | 2026-12-05 | |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | PASS | 2768 | 1997-03-02 | d101b609 | 2026-12-05 | |
-| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | | | | | |
+| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | 2121 | 2005-02-18 | 261b25f4 | 2026-12-05 | |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS | | | | | |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS | | | | | |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS | | | | | |
