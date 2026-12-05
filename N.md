@@ -34,7 +34,7 @@
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | PASS | 8896 | 2011-01-12 | e86abf02 | 2026-12-05 | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS | 7454 | 1999-06-30 | 719c42eb | 2026-12-05 | |
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | 1923 | 1998-04-12 | 614b6fc0 | 2026-12-05 | |
-| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | | | | | |
+| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | 2307 | 2020-04-15 | 3b41c2b2 | 2026-12-05 | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS | | | | | |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | | | | | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | | | | | |
