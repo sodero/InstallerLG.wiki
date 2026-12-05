@@ -100,7 +100,7 @@
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | PASS | 2553 | 2000-03-07 | 6c0f6cca | 2026-12-05 | |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | ? | PASS | 2400 | 2001-12-09 | 3c8c0cd9 | 2026-12-05 | |
 | [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | PASS | 2670 | 2000-04-24 | 79031655 | 2026-12-05 | |
-| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | PASS | | | | | |
+| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | PASS | 2276 | 1997-09-20 | 60a279d4 | 2026-12-05 | |
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | PASS | | | | | |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | PASS | | | | | |
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | PASS | | | | | |
