@@ -121,7 +121,7 @@
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | 2022 | 2005-05-28 | 0a8501c8 | 2026-12-05 | |
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS | 2053 | 1998-07-09 | 346aff1a | 2026-12-05 | |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS | 1995 | 1998-07-09 | c02c8afd | 2026-12-05 | |
-| [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | PASS | | | | | |
+| [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | PASS | 2173 | 1999-05-02 | c1d57e07 | 2026-12-05 | |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | PASS | | | | | |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS | | | | | |
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | | | | | |
