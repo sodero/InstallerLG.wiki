@@ -82,7 +82,7 @@
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | PASS | |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | ? | |
-| [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | ? | |
+| [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS | |
 | [Installer](http://aminet.net/util/misc/Installer.lha) | ? | ? | |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | ? | ? | |
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | ? | |
