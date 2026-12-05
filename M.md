@@ -24,7 +24,7 @@
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | PASS | |
 | [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | ? | |
 | [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS | |
-| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | ? | |
+| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS | |
 | [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | ? | |
 | [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | ? | |
 | [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS | ? | |
