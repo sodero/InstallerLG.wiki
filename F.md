@@ -152,7 +152,7 @@
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | ? | PASS | |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | ? | PASS | |
 | [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL | Syntax: install-ftree line 83: unexpected SYM at 'icons'. |
-| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | ? | ? | |
+| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | ? | PASS | |
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | ? | |
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | ? | |
 | [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | ? | ? | |
