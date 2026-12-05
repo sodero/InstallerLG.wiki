@@ -14,7 +14,7 @@
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | PASS | |
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | FAIL | Syntax: akDT_Install line 159: unexpected DEST, expecting ALL. |
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | FAIL | Syntax: akDT_Install line 146: unexpected DEST, expecting ALL. |
-| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | ? | |
+| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS | |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | ? | |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | ? | |
