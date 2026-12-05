@@ -226,7 +226,7 @@
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS | 17217 | 2022-08-20 | 884a2b0e | 2026-12-05 | |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS | 2466 | 1994-02-01 | f8a4d7f2 | 2026-12-05 | |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | PASS | 2301 | 1996-04-03 | 63f7765d | 2026-12-05 | |
-| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | | | | | |
+| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | 2023 | 1996-10-04 | 2f7a5de0 | 2026-12-05 | |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | | | | | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | | | | | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | | | | | |
