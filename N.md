@@ -36,7 +36,7 @@
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | 1923 | 1998-04-12 | 614b6fc0 | 2026-12-05 | |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | 2307 | 2020-04-15 | 3b41c2b2 | 2026-12-05 | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS | 2092 | 1996-12-04 | 9da08724 | 2026-12-05 | |
-| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | | | | | |
+| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | 2030 | 1996-05-03 | 8af60c8e | 2026-12-05 | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | | | | | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | | | | | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | | | | | |
