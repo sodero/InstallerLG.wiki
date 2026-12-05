@@ -9,7 +9,7 @@
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | ? | |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | |
-| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | ? | |
+| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | ? | |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | ? | |
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | ? | |
