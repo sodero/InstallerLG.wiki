@@ -29,7 +29,7 @@
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | PASS | 2561 | 1996-09-01 | 313cf2a9 | 2026-12-05 | |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | PASS | 1994 | 1999-04-20 | 5b4294b3 | 2026-12-05 | |
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | FAIL | 2159 | 1999-04-19 | 550f0fcb | 2026-12-05 | Syntax: Update-ETW line 133: unexpected '(', expecting ')'. |
-| [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | FAIL | | | | | Syntax: Install-EasyVideo line 206: unexpected HELP. |
+| [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | FAIL | 2336 | 1995-06-28 | 91ddd2b6 | 2026-12-05 | Syntax: Install-EasyVideo line 206: unexpected HELP. |
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | PASS | | | | | |
 | [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | FAIL | | | | | Syntax: Instalador line 621: unexpected SET. |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | | | | | |
