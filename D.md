@@ -144,7 +144,7 @@
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | PASS | 2676 | 1995-06-24 | 4d8886e6 | 2026-12-05 | |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | PASS | 2408 | 2002-03-11 | e99e944b | 2026-12-05 | |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS | 4671 | 2001-06-03 | 7a77d74e | 2026-12-05 | |
-| [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | | | | | |
+| [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | 2144 | 1995-03-20 | 550205a2 | 2026-12-05 | |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | | | | | |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS | | | | | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | | | | | |
