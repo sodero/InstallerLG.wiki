@@ -44,7 +44,7 @@
 | [FS_Nightfall](http://aminet.net/game/data/FS_Nightfall.lha) | ? | PASS | |
 | [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | ? | PASS | |
 | [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | PASS | |
-| [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | ? | ? | |
+| [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | ? | PASS | |
 | [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | ? | |
 | [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | ? | |
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | ? | |
