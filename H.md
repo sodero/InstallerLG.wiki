@@ -6,7 +6,7 @@
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS | |
 | [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS | |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | FAIL | Syntax: Config_HFM line 51: unexpected DEFAULT. (+1 more) |
-| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | ? | |
+| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | FAIL | Syntax: Install line 61: unexpected '(', expecting ')'. |
 | [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | ? | |
 | [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | ? | |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | ? | |
