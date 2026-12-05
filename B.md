@@ -89,7 +89,7 @@
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | ? | |
-| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | ? | |
+| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | ? | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | ? | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | ? | |
