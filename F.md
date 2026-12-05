@@ -145,7 +145,7 @@
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS | ? | |
 | [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS | ? | |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS | ? | |
-| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS | ? | |
+| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS | PASS | |
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | ? | |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | ? | |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | ? | |
