@@ -26,7 +26,7 @@
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | PASS | |
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | ? | PASS | |
 | [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | ? | PASS | |
-| [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | ? | |
+| [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | PASS | |
 | [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | ? | ? | |
 | [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | ? | ? | |
 | [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | ? | ? | |
