@@ -60,7 +60,7 @@
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | 2040 | 1997-02-12 | 611f5841 | 2026-12-05 | |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | 2277 | 1994-10-17 | 02ed2b6f | 2026-12-05 | |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | 2535 | 1996-07-14 | be0e2c18 | 2026-12-05 | |
-| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | | | | | |
+| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | 2456 | 2005-02-22 | e6744014 | 2026-12-05 | |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS | | | | | |
 | [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | PASS | | | | | |
 | [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | PASS | | | | | |
