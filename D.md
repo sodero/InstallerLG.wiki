@@ -46,7 +46,7 @@
 | [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | PASS | 2121 | 1997-10-20 | 79573361 | 2026-12-05 | |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | ? | PASS | 1972 | 1997-10-20 | 38bc02b2 | 2026-12-05 | |
 | [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | ? | PASS | 2059 | 1997-10-27 | 317b4a6c | 2026-12-05 | |
-| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS | | | | | |
+| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS | 2225 | 1997-10-20 | f687ad10 | 2026-12-05 | |
 | [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | ? | PASS | | | | | |
 | [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | PASS | | | | | |
 | [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | ? | FAIL | | | | | Syntax: Opus_Patch562-565 line 115: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
