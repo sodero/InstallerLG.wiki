@@ -55,7 +55,7 @@
 | [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | 2333 | 1996-12-28 | 0e9ead32 | 2026-12-05 | |
 | [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | | | | | |
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | 6794 | 1997-09-18 | 2e2822e5 | 2026-12-05 | |
-| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | | | | | |
+| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | 4746 | 2021-11-08 | 79ca1d2f | 2026-12-05 | |
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | | | | | |
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | | | | | |
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | | | | | |
