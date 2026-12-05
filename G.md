@@ -127,5 +127,5 @@
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | PASS | |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS | |
-| [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | ? | |
+| [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | PASS | |
 | [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | ? | ? | |
