@@ -88,7 +88,7 @@
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | PASS | |
 | [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | |
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | ? | |
-| [remote](http://aminet.net/dev/c/remote.lha) | ? | ? | |
+| [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | ? | |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | ? | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | ? | |
