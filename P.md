@@ -143,7 +143,7 @@
 | [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | |
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | PASS | |
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | PASS | |
-| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | ? | |
+| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | PASS | |
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | ? | |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | ? | |
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? | |
