@@ -39,7 +39,7 @@
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS | |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | PASS | |
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | PASS | |
-| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | ? | |
+| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | PASS | |
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | ? | |
 | [Login](http://aminet.net/comm/irc/Login.lha) | ? | ? | |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | ? | |
