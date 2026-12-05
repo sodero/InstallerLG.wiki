@@ -110,7 +110,7 @@
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | PASS | |
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | PASS | |
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | |
-| [gng](http://aminet.net/comm/www/gng.lha) | ? | ? | |
+| [gng](http://aminet.net/comm/www/gng.lha) | ? | PASS | |
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | ? | Embedded (choices) in (prompt). |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | ? | |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | ? | |
