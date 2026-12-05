@@ -62,7 +62,7 @@
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | 2527 | 1997-06-15 | 2578a6f7 | 2026-12-05 | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | 2241 | 2000-04-20 | bd11b918 | 2026-12-05 | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | 2360 | 1998-05-18 | 0d236c2e | 2026-12-05 | |
-| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | | | | | |
+| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | 2191 | 1998-05-18 | d23a570e | 2026-12-05 | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS | | | | | |
 | [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS | | | | | |
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS | | | | | |
