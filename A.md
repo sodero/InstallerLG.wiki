@@ -313,7 +313,7 @@
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | 9717 | 2000-10-04 | b1dbdff1 | 2026-12-05 | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | 10460 | 1998-01-26 | bd254c46 | 2026-12-05 | |
 | [afind](http://aminet.net/util/misc/afind.lha) | ? | FAIL | 11994 | 2003-04-27 | 45f73496 | 2026-12-05 | (infos) in (copyfiles). Syntax: AFind.install line 795: unexpected INFOS, expecting ALL. |
-| [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS | | | 2a8b0663 | 2026-12-05 | |
+| [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS | 9483 | 1994-07-25 | 2a8b0663 | 2026-12-05 | |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS | | | eed8202c | 2026-12-05 | |
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | PASS | | | 7013c271 | 2026-12-05 | |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS | | | 964fa047 | 2026-12-05 | |
