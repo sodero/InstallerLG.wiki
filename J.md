@@ -4,7 +4,7 @@
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | PASS | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | FAIL | Syntax: Install_JPEG-Box line 32: unexpected SET. |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS | |
-| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | ? | |
+| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | ? | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | ? | |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | ? | |
