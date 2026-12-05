@@ -34,7 +34,7 @@
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | ? | PASS | |
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS | PASS | |
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | ? | PASS | |
-| [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | ? | |
+| [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | PASS | |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | ? | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | ? | |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | ? | |
