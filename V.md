@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS | ? | |
+| [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS | PASS | |
 | [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | ? | |
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | ? | |
 | [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | ? | |
