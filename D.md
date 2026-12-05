@@ -101,7 +101,7 @@
 | Deluxe Music 2 | SUCCESS | ? | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | |
-| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | ? | |
+| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | ? | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | ? | |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | ? | Unterminated (dest). |
