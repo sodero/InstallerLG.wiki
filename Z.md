@@ -5,7 +5,7 @@
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | PASS | |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | ? | |
-| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | ? | |
+| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | PASS | |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | ? | |
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | ? | |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | ? | |
