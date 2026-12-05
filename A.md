@@ -66,7 +66,7 @@
 | [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? | |
 | [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS | |
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS | |
-| [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | ? | |
+| [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS | |
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | ? | |
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | ? | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | ? | |
