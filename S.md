@@ -165,7 +165,7 @@
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | 2018 | 1996-05-12 | 9d02f674 | 2026-12-05 | |
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | 2531 | 2002-01-05 | 054db74f | 2026-12-05 | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | 2889 | 2000-12-17 | e53aebeb | 2026-12-05 | |
-| [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | | | | | |
+| [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | 4277 | 2000-04-19 | 276f7144 | 2026-12-05 | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | FAIL | | | | | Syntax: Install_SoftCinema line 379: unexpected CAT. |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | | | | | |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | | | | | |
