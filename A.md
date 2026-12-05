@@ -26,7 +26,7 @@
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL | Syntax: InstallAEP line 197: unexpected '+', expecting ')'. |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | PASS | |
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS | |
-| [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | ? | |
+| [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS | |
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | ? | |
 | [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | ? | |
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | ? | |
