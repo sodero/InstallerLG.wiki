@@ -21,7 +21,7 @@
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS | |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | ? | |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | PASS | |
-| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | ? | |
+| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | ? | ? | |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | ? | ? | |
 | [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS | ? | |
