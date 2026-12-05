@@ -144,7 +144,7 @@
 | [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | ? | FAIL | 9702 | 2008-12-05 | f5d84467 | 2026-12-05 | Syntax: CGXV3_Install line 604: unexpected PROMPT. (+1 more) |
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | ? | FAIL | 8463 | 2008-12-05 | ffc54bb3 | 2026-12-05 | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
 | [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | ? | FAIL | 9037 | 2008-12-05 | 266ae530 | 2026-12-05 | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
-| [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | FAIL | | | | | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
+| [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | FAIL | 9455 | 2008-12-05 | 935cab39 | 2026-12-05 | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | PASS | | | | | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS | | | | | |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | | | | | |
