@@ -106,7 +106,7 @@
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | PASS | 2226 | 1997-07-24 | c83536ea | 2026-12-05 | |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | PASS | 2343 | 1996-08-21 | 3695117a | 2026-12-05 | |
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | PASS | 4266 | 2000-01-22 | 14339cbb | 2026-12-05 | |
-| [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | PASS | | | | | |
+| [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | PASS | 1920 | 1996-09-03 | ed70192a | 2026-12-05 | |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | PASS | | | | | |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | PASS | | | | | |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | | | | | |
