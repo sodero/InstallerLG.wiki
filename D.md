@@ -112,7 +112,7 @@
 | [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | ? | PASS | |
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | ? | FAIL | Syntax: InstallSfx line 21: unexpected PROMPT. |
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS | |
-| [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | ? | |
+| [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | PASS | |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | ? | |
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | ? | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | ? | |
