@@ -55,7 +55,7 @@
 | [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | |
 | [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | |
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | |
-| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | ? | |
+| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | |
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | |
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | |
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | ? | |
