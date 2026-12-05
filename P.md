@@ -223,7 +223,7 @@
 | [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS | |
 | [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS | |
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | PASS | |
-| [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | ? | |
+| [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | PASS | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | ? | |
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | ? | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | ? | |
