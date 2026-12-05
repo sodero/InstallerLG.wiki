@@ -89,7 +89,7 @@
 | [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | 2709 | 1997-04-24 | 762eb47a | 2026-12-05 | |
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS | 2026 | 1996-03-07 | c871d82f | 2026-12-05 | |
 | [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | 2486 | 1997-10-11 | 86f37033 | 2026-12-05 | |
-| [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | | | | | |
+| [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | 2798 | 2012-09-25 | eba06203 | 2026-12-05 | |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | | | | | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | | | | | |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | | | | | |
