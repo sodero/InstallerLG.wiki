@@ -162,7 +162,7 @@
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | PASS | 2889 | 2000-01-03 | 0a95ca47 | 2026-12-05 | Sound isn't supported. |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS | 2422 | 1996-12-05 | ce7c3671 | 2026-12-05 | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | 2057 | 1997-12-16 | 4e7977c5 | 2026-12-05 | |
-| [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | | | | | |
+| [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | 2018 | 1996-05-12 | 9d02f674 | 2026-12-05 | |
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | | | | | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | | | | | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | | | | | |
