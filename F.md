@@ -53,7 +53,7 @@
 | [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS | |
 | [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS | |
 | [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | PASS | |
-| [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | ? | |
+| [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | PASS | |
 | [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | PASS | |
 | [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | ? | PASS | |
 | [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | ? | PASS | |
