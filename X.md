@@ -9,7 +9,7 @@
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | 2158 | 1997-02-05 | 86031874 | 2026-12-05 | |
 | [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | 2364 | 1997-04-25 | 71166429 | 2026-12-05 | |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | PASS | 2113 | 1997-12-01 | baa75309 | 2026-12-05 | |
-| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | PASS | | | | | |
+| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | PASS | 2925 | 1995-06-21 | 193ebd63 | 2026-12-05 | |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | PASS | | | | | |
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | PASS | | | | | |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | ? | PASS | | | | | |
