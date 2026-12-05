@@ -233,7 +233,7 @@
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | ? | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | ? | |
-| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | ? | |
+| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | ? | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | ? | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | |
