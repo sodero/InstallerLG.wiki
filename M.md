@@ -141,7 +141,7 @@
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | |
-| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | ? | |
+| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | ? | |
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | ? | |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | ? | |
