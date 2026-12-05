@@ -61,7 +61,7 @@
 | [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | PASS | |
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | PASS | |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | PASS | |
-| [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | ? | |
+| [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS | |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | ? | |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | ? | |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | ? | |
