@@ -31,7 +31,7 @@
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS | |
 | [obvious](http://aminet.net/game/data/obvious.lha) | ? | PASS | |
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
-| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | ? | |
+| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS | |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
 | [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | ? | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | ? | |
