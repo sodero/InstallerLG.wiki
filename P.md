@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
 | [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | ? | PASS | |
-| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | ? | |
+| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | PASS | |
 | [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | ? | |
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | ? | |
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | ? | |
