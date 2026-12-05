@@ -111,7 +111,7 @@
 | [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS | 2383 | 2002-04-15 | 3480c910 | 2026-12-05 | |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | ? | PASS | 1983 | 1996-10-31 | f927f0d1 | 2026-12-05 | |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | PASS | 2474 | 1997-12-10 | 59eda528 | 2026-12-05 | |
-| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | PASS | | | | | |
+| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | PASS | 1912 | 1997-09-05 | e0e18203 | 2026-12-05 | |
 | [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | PASS | | | | | |
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | PASS | | | | | |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | PASS | | | | | |
