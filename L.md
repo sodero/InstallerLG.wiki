@@ -46,7 +46,7 @@
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | ? | |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | ? | |
-| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | ? | |
+| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | ? | |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | ? | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | ? | |
