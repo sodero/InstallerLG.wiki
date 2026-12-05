@@ -125,7 +125,7 @@
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | ? | |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | |
-| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | ? | |
+| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | |
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | ? | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | ? | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | ? | |
