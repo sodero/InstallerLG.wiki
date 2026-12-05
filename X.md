@@ -26,7 +26,7 @@
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | PASS | |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | ? | PASS | |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | ? | PASS | |
-| [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | ? | ? | |
+| [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | ? | PASS | |
 | [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | ? | ? | |
 | [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | ? | ? | |
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | SUCCESS | ? | |
