@@ -64,6 +64,7 @@
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | 1906 | 1998-05-03 | ba979966 | 2026-12-05 | |
 | [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | ? | PASS | 272 | 2026-11-09 | 9e25bf2a | 2026-12-06 | |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | | | | | |
+| [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | ? | PASS | 2969 | 2023-04-29 | 1707f81c | 2026-12-06 | |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | 2414 | 2000-02-26 | 704a011d | 2026-12-05 | |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | 2166 | 1997-06-18 | bed65e3e | 2026-12-05 | |
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | FAIL | 2676 | 1996-04-28 | 06b0a040 | 2026-12-05 | Syntax: Install_RQ line 20: unexpected SET. |
