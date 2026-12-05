@@ -117,7 +117,7 @@
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS | |
 | [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | PASS | |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | PASS | |
-| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | ? | |
+| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | PASS | |
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | FAILURE | FAIL | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. Syntax: Install-D line 401: unexpected DEFAULT. (+1 more) |
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | ? | |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | ? | |
