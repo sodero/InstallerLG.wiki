@@ -114,7 +114,7 @@
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | |
-| [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | ? | |
+| [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | ? | |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | ? | |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | ? | |
