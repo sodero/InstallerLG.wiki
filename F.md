@@ -66,7 +66,7 @@
 | [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | ? | PASS | 2202 | 1995-10-11 | c4515aa7 | 2026-12-05 | |
 | [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | ? | PASS | 6002 | 1996-02-13 | 58d5c9d7 | 2026-12-05 | |
 | [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | ? | PASS | 6019 | 1995-03-20 | b7cbe67e | 2026-12-05 | |
-| [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | ? | PASS | | | | | |
+| [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | ? | PASS | 5998 | 1995-01-06 | 6c67e59c | 2026-12-05 | |
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | ? | PASS | | | | | |
 | [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | PASS | | | | | |
 | [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS | | | | | |
