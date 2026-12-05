@@ -101,7 +101,7 @@
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | PASS | |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | |
-| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | ? | |
+| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | PASS | |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | ? | |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | ? | |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | ? | |
