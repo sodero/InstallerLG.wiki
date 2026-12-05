@@ -45,7 +45,7 @@
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | PASS | 2561 | 2000-06-10 | 7655e7bf | 2026-12-05 | |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | 2011 | 1997-05-21 | 3f8d2e4e | 2026-12-05 | |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS | 1915 | 2000-10-10 | ce75205e | 2026-12-05 | |
-| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | | | | | |
+| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | 1948 | 2000-07-05 | b75feec2 | 2026-12-05 | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | | | | | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | | | | | |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | | | | | |
