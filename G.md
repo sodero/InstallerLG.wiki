@@ -112,7 +112,7 @@
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | |
 | [gng](http://aminet.net/comm/www/gng.lha) | ? | PASS | |
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | ? | Embedded (choices) in (prompt). |
-| [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | ? | |
+| [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | PASS | |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | ? | |
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | ? | |
 | [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | ? | |
