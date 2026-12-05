@@ -175,7 +175,7 @@
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | 2627 | 2020-03-25 | fc4074ac | 2026-12-05 | |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | PASS | 2749 | 1997-05-12 | f92823cb | 2026-12-05 | |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | PASS | 2061 | 1996-08-10 | a64e6595 | 2026-12-05 | |
-| [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | PASS | | | | | |
+| [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | PASS | 2412 | 1997-06-06 | 3f227fd1 | 2026-12-05 | |
 | [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | PASS | | | | | |
 | [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | PASS | | | | | |
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS | | | | | |
