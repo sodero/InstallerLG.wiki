@@ -41,7 +41,7 @@
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | 42c22341 | 2026-12-05 | |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | | | |
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | cb423734 | 2026-12-05 | |
-| [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | | | |
+| [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | 5ede284e | 2026-12-05 | |
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS | | | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS | | | |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE | PASS | | | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
