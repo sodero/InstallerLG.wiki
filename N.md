@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | ? | |
+| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | PASS | |
 | [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | ? | |
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | ? | |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | ? | |
