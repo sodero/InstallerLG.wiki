@@ -13,7 +13,7 @@
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | PASS | 2984 | 2001-03-15 | 7716ecd5 | 2026-12-05 | |
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | PASS | 2293 | 1997-09-04 | 160e962a | 2026-12-05 | |
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | FAIL | 2164 | 1995-09-03 | 3b2adf58 | 2026-12-05 | Syntax: Install_Quill line 54: unexpected PROMPT. |
-| [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS | | | | | |
+| [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS | 2408 | 1993-12-03 | d267b7f6 | 2026-12-05 | |
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | PASS | | | | | |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | | | | | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS | | | | | |
