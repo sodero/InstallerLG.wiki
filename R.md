@@ -105,7 +105,7 @@
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS | 2462 | 1996-11-08 | 79d94ebb | 2026-12-05 | |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | PASS | 3082 | 2012-12-29 | 580bac4f | 2026-12-05 | |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS | 2596 | 2002-01-20 | 4497ea9d | 2026-12-05 | |
-| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | | | | | |
+| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | 3483 | 2006-02-03 | 10a6f7fb | 2026-12-05 | |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | | | | | |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | FAIL | | | | | Syntax: install line 29: unexpected HELP. |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS | | | | | |
