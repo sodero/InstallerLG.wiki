@@ -102,7 +102,7 @@
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | |
-| [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | ? | |
+| [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | |
 | [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | ? | |
 | [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | ? | |
 | [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | ? | |
