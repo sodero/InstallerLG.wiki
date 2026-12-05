@@ -26,7 +26,7 @@
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS | |
 | [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | FAIL | Syntax: Install line 325: unexpected ')', expecting '('. |
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | PASS | |
-| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | ? | |
+| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | ? | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | ? | |
 | [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | ? | |
