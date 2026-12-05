@@ -243,7 +243,7 @@
 | [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | SUCCESS | PASS | 2150 | 1997-12-03 | c5436fc1 | 2026-12-05 | |
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | PASS | 2537 | 1998-10-25 | fa93c34c | 2026-12-05 | |
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | SUCCESS | PASS | 2853 | 2002-06-16 | cb4a7411 | 2026-12-05 | |
-| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | | | | | |
+| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | 3582 | 1993-08-03 | 8c1498eb | 2026-12-05 | |
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | PASS | | | | | |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | PASS | | | | | |
 | [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS | | | | | |
