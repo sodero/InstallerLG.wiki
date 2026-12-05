@@ -110,7 +110,7 @@
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | PASS | |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | PASS | |
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | ? | PASS | |
-| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | ? | |
+| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | PASS | |
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | ? | ? | |
 | [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | ? | ? | |
 | [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | ? | ? | |
