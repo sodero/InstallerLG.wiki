@@ -99,7 +99,7 @@
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | ? | FAIL | 7497 | 1994-02-06 | 5930d0ae | 2026-12-05 | (set) among (copylib) options. Syntax: ASwarmII-Install line 101: unexpected SET. |
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | 2526 | 2000-05-07 | f80b2006 | 2026-12-05 | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | PASS | 8671 | 2000-01-03 | ec8ab03f | 2026-12-05 | |
-| [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | | | d06b9fbd | 2026-12-05 | |
+| [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | 8444 | 1994-11-01 | d06b9fbd | 2026-12-05 | |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | | | 87371036 | 2026-12-05 | |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | | | 28744fec | 2026-12-05 | |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | | | 1c3a6573 | 2026-12-05 | |
