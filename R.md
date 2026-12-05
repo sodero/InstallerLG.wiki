@@ -90,7 +90,7 @@
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS | |
 | [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | |
-| [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | ? | |
+| [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | ? | |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | ? | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | ? | |
