@@ -266,7 +266,7 @@
 | [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS | PASS | 2530 | 1996-10-29 | ff9f39e1 | 2026-12-05 | |
 | [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | PASS | 2286 | 1996-10-05 | a42e551f | 2026-12-05 | |
 | [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | PASS | 3110 | 2001-05-05 | 05838277 | 2026-12-05 | |
-| [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | PASS | 2548 | 2019-02-22 | d6136ce9 | 2026-12-05 | |
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | PASS | | | | | |
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | PASS | | | | | |
 | [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS | | | | | |
