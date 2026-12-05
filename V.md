@@ -44,7 +44,7 @@
 | [Vinci26](http://aminet.net/text/show/Vinci26.lha) | ? | PASS | |
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | PASS | |
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | PASS | |
-| [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | ? | |
+| [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | ? | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | ? | Embedded (infos) in dest option. |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | ? | |
