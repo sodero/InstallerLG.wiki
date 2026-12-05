@@ -251,7 +251,7 @@
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | PASS | | | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | 1c71ca07 | 2026-12-05 | |
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | | | Syntax: Install line 43: unexpected '(', expecting ')'. |
-| [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | | | |
+| [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | e3bbce82 | 2026-12-05 | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS | | | |
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | | | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS | | | |
