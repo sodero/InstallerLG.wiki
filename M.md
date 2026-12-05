@@ -20,7 +20,7 @@
 | [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | PASS | 4869 | 1998-01-05 | 51d1b57f | 2026-12-05 | |
 | [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | PASS | 4832 | 1998-01-05 | 8bdcab5f | 2026-12-05 | |
 | [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS | PASS | 8181 | 1998-01-05 | b160e607 | 2026-12-05 | |
-| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | PASS | 18779 | 2000-10-18 | dcc3e277 | 2026-12-05 | |
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | PASS | | | | | |
 | [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | ? | | | | | |
 | [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS | | | | | |
