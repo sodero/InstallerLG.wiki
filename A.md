@@ -129,7 +129,7 @@
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | |
 | [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | |
 | [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | |
-| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | ? | |
+| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | PASS | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | ? | |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | ? | |
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | ? | |
