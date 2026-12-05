@@ -15,7 +15,7 @@
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | PASS | |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | PASS | |
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | ? | |
-| [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | ? | |
+| [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | PASS | |
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | ? | |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | ? | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | ? | |
