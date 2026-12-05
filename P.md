@@ -189,7 +189,7 @@
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | PASS | 2698 | 1996-12-18 | 16b62a96 | 2026-12-05 | |
 | [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS | 2228 | 1999-04-09 | 62b852fe | 2026-12-05 | |
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | PASS | 1914 | 1995-11-12 | 42476a12 | 2026-12-05 | |
-| [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS | | | | | |
+| [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS | 2247 | 1999-11-12 | a3eba0a1 | 2026-12-05 | |
 | [plone](http://aminet.net/mus/play/plone.lha) | ? | PASS | | | | | |
 | [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | PASS | | | | | |
 | [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | PASS | | | | | |
