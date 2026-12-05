@@ -335,7 +335,7 @@
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS | 7903 | 1998-03-10 | 830f6cd5 | 2026-12-05 | |
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | 9496 | 1998-06-24 | e05aa7d1 | 2026-12-05 | |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS | | | 3efa73c8 | 2026-12-05 | |
-| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | | | a8f23e3a | 2026-12-05 | |
+| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | 11891 | 1995-12-17 | a8f23e3a | 2026-12-05 | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | FAIL | | | bea45d12 | 2026-12-05 | Syntax: AmigaNCP-22/AmigaNCP-22/Install-AmigaNCP line 141: unexpected EXECUTE. |
 | [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS | | | 9e0bf62a | 2026-12-05 | |
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS | | | 13563ff4 | 2026-12-05 | |
