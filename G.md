@@ -10,7 +10,7 @@
 | [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | PASS | |
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | SUCCESS | PASS | |
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS | |
-| [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | ? | |
+| [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS | |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | ? | |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | ? | |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | ? | |
