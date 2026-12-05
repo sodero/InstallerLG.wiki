@@ -58,7 +58,7 @@
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | 2400 | 2001-04-02 | 390d72cd | 2026-12-05 | |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | PASS | 2649 | 1998-12-09 | bb4d804c | 2026-12-05 | |
 | [BootController](http://aminet.net/util/boot/BootController.lha) | ? | PASS | 2180 | 1995-11-04 | 04c5adc4 | 2026-12-05 | |
-| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | PASS | | | 9829a7a5 | 2026-12-05 | |
+| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | PASS | 2143 | 1998-05-08 | 9829a7a5 | 2026-12-05 | |
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | PASS | | | 64b2d44d | 2026-12-05 | |
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | PASS | | | 152c12c4 | 2026-12-05 | |
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | PASS | | | 10491f58 | 2026-12-05 | |
