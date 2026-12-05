@@ -4,7 +4,7 @@
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | PASS | |
 | [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | PASS | |
 | [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS | PASS | |
-| [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | ? | |
+| [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | PASS | |
 | [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | ? | ? | |
 | [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | ? | ? | |
 | [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | ? | ? | |
