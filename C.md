@@ -59,7 +59,7 @@
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | PASS | 2428 | 1997-09-14 | e0c57145 | 2026-12-05 | |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS | 2218 | 1997-09-14 | 4e2bdcff | 2026-12-05 | |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS | 2659 | 1995-06-06 | c6b5a6a6 | 2026-12-05 | |
-| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | | | | | |
+| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | 8919 | 1997-03-06 | c12e7ac3 | 2026-12-05 | |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | PASS | 8725 | 2003-07-20 | ef97e738 | 2026-12-05 | |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | PASS | 4353 | 2002-01-08 | 7696c831 | 2026-12-05 | |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS | | | | | |
