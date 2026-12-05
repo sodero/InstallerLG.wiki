@@ -107,7 +107,7 @@
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS | 1848 | 1998-09-24 | 34d65d1d | 2026-12-05 | |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS | 2114 | 1998-09-24 | 9df9be75 | 2026-12-05 | |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | PASS | 2172 | 1995-04-16 | d259fa47 | 2026-12-05 | |
-| [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS | | | | | |
+| [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS | 2850 | 2006-02-03 | f33a204e | 2026-12-05 | |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS | | | | | |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | ? | PASS | | | | | |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | PASS | | | | | |
