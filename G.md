@@ -82,7 +82,7 @@
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS | |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | |
-| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | ? | |
+| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | ? | |
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | ? | |
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | ? | |
