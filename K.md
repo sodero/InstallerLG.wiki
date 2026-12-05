@@ -11,7 +11,7 @@
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
-| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | ? | |
+| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | ? | |
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | ? | |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | ? | |
