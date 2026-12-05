@@ -56,7 +56,7 @@
 | [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | ? | PASS | 4959 | 1998-09-27 | bf5860c1 | 2026-12-05 | |
 | [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | SUCCESS | PASS | 2284 | 2020-03-31 | 5fddf999 | 2026-12-05 | |
 | [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS | PASS | 2009 | 1996-09-12 | c22000f6 | 2026-12-05 | |
-| [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | PASS | | | | | |
+| [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | PASS | 3105 | 2025-05-19 | b9b50e01 | 2026-12-05 | |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS | | | | | |
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS | | | | | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | PASS | | | | | |
