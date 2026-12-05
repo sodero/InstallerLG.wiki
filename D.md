@@ -97,7 +97,7 @@
 | [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | PASS | |
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS | |
-| [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | ? | |
+| [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | FAIL | Syntax: Install-DT_II line 966: unexpected '(', expecting ')'. |
 | Deluxe Music 2 | SUCCESS | ? | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | ? | |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | ? | |
