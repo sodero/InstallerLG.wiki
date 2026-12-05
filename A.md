@@ -67,7 +67,7 @@
 | [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS | 1820 | 1996-01-15 | 45da7109 | 2026-12-05 | |
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS | 11484 | 2000-04-09 | a9e5f916 | 2026-12-05 | |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS | 11475 | 2000-08-07 | 00d8be69 | 2026-12-05 | |
-| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS | | | 64614088 | 2026-12-05 | |
+| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS | 13212 | 2002-05-05 | 64614088 | 2026-12-05 | |
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | PASS | | | 2d92e424 | 2026-12-05 | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | PASS | | | df528757 | 2026-12-05 | |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | PASS | | | 83f376db | 2026-12-05 | |
