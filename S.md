@@ -84,7 +84,7 @@
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | PASS | |
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS | PASS | |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | PASS | |
-| [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | ? | |
+| [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | PASS | |
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | ? | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | ? | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | ? | |
