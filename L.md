@@ -36,7 +36,7 @@
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | PASS | 2360 | 1997-12-08 | 23e9da3e | 2026-12-05 | |
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | 2505 | 1996-01-31 | 41dfb2c0 | 2026-12-05 | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | FAIL | 2976 | 2001-06-16 | c63e99a9 | 2026-12-05 | Syntax: Instalacja line 98: unexpected CHOICES. |
-| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS | | | | | |
+| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS | 2381 | 1998-03-17 | 1f03de04 | 2026-12-05 | |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | PASS | | | | | |
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | PASS | | | | | |
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | PASS | | | | | |
