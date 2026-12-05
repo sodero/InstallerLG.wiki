@@ -18,7 +18,7 @@
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | ? | |
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS | |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | ? | |
-| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | ? | |
+| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | PASS | |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | ? | |
 | [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | ? | |
 | [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | ? | ? | |
