@@ -88,7 +88,7 @@
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | FAIL | 2500 | 1994-05-19 | cfb65cab | 2026-12-05 | Syntax: HyperInstall line 38: unexpected DEFAULT. |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS | 1714 | 1997-05-25 | b38c2521 | 2026-12-05 | |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | 2723 | 1997-02-19 | 734b11df | 2026-12-05 | |
-| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | | | | | |
+| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | 1842 | 1999-10-28 | b8101c17 | 2026-12-05 | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | | | | | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | | | | | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | PASS | | | | | |
