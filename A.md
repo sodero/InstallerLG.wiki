@@ -192,7 +192,7 @@
 | [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | FAIL | Syntax: Patch_AmiTCP_4.1 line 70: unexpected INT, expecting '(' or ')' at '0'. |
 | [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | PASS | |
 | [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS | PASS | |
-| [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS | ? | |
+| [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS | PASS | |
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | ? | |
 | [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | ? | |
 | [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | ? | |
