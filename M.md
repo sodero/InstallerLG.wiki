@@ -266,7 +266,7 @@
 | [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS | |
 | [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | PASS | |
 | [mbench](http://aminet.net/util/wb/mbench.lha) | ? | ? | |
-| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | FAILURE | ? | Naked 'nofail' and 'force'. |
+| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | FAILURE | FAIL | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | ? | |
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | ? | |
 | [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | ? | |
