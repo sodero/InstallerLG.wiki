@@ -46,7 +46,7 @@
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | ? | |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE | ? | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
 | [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | PASS | |
-| [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | ? | |
+| [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | PASS | |
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | ? | ? | |
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | ? | |
 | [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | ? | ? | |
