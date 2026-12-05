@@ -88,7 +88,7 @@
 | [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | ? | PASS | |
 | [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | SUCCESS | ? | |
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | ? | |
-| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | ? | |
+| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | PASS | |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS | ? | |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | ? | |
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | ? | |
