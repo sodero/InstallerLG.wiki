@@ -201,7 +201,7 @@
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | 5789 | 2000-01-07 | c9ec7b46 | 2026-12-05 | |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | 2848 | 2000-02-26 | 840bd5a6 | 2026-12-05 | |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | PASS | 2546 | 1996-05-14 | f0736c10 | 2026-12-05 | |
-| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | PASS | | | | | |
+| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | PASS | 2401 | 2005-02-18 | 4adf640f | 2026-12-05 | |
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | | | | | |
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | PASS | | | | | |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | | | | | |
