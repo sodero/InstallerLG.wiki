@@ -196,7 +196,7 @@
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | | | 2f0dcca5 | 2026-12-05 | |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | PASS | 2261 | 1999-10-20 | 88186645 | 2026-12-05 | |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | PASS | 3077 | 1996-06-13 | e98d04db | 2026-12-05 | |
-| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | | | | | |
+| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | 2811 | 2002-05-05 | 31c3bddf | 2026-12-05 | |
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | PASS | | | | | |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS | PASS | | | | | |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | PASS | | | | | |
