@@ -107,7 +107,7 @@
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | PASS | 2206 | 1995-06-28 | 6ec06ced | 2026-12-05 | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | PASS | 2441 | 1997-03-28 | fd70829e | 2026-12-05 | |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | PASS | 2505 | 1996-11-18 | bc86d7a3 | 2026-12-05 | |
-| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | | | | | |
+| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | 7694 | 2026-09-04 | d333b5fa | 2026-12-05 | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | SUCCESS | ? | | | | | Fixed failure (getversion). |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS | | | | | |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | FAIL | | | | | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
