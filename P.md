@@ -121,7 +121,7 @@
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | |
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | ? | |
-| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | ? | |
+| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | |
 | [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | ? | |
 | [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | ? | |
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | ? | |
