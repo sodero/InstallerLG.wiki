@@ -342,7 +342,7 @@
 | [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS | 3054 | 1998-10-21 | 1cf40775 | 2026-12-05 | |
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | 10164 | 1998-10-20 | e6c575d6 | 2026-12-05 | |
 | [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | 13865 | 2000-06-26 | 7cfb7b0b | 2026-12-05 | |
-| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS | | | 7b44ffa6 | 2026-12-05 | |
+| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS | 2987 | 1998-01-23 | 7b44ffa6 | 2026-12-05 | |
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | | | a84680d0 | 2026-12-05 | |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | PASS | | | 9bd9a3c6 | 2026-12-05 | |
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | PASS | | | fc7b0468 | 2026-12-05 | |
