@@ -62,7 +62,7 @@
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | PASS | |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | PASS | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | PASS | |
-| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | ? | |
+| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | PASS | |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | ? | |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | ? | |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | ? | |
