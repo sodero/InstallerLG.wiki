@@ -148,6 +148,7 @@
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | PASS | 1878 | 2000-02-08 | 450e05be | 2026-12-05 | |
 | [format171](http://aminet.net/util/sys/format171.lha) | ? | PASS | 2376 | 1998-02-28 | 5a04e301 | 2026-12-05 | |
 | [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | ? | PASS | 2266 | 1995-02-01 | a86a2d1d | 2026-12-05 | |
+| [fpc-3.2.2-arm-aros](http://aminet.net/dev/lang/fpc-3.2.2-arm-aros.lha) | ? | PASS | 2661 | 2021-05-23 | 0df515cb | 2026-12-06 | |
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS | ? | | | | | |
 | [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS | ? | | | | | |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS | ? | | | | | |
