@@ -45,7 +45,7 @@
 | [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | ? | PASS | 2028 | 1997-09-16 | ee6860d3 | 2026-12-05 | |
 | [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | PASS | 2121 | 1997-10-20 | 79573361 | 2026-12-05 | |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | ? | PASS | | | | | |
-| [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | ? | PASS | | | | | |
+| [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | ? | PASS | 2059 | 1997-10-27 | 317b4a6c | 2026-12-05 | |
 | [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS | | | | | |
 | [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | ? | PASS | | | | | |
 | [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | PASS | | | | | |
