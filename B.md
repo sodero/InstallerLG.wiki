@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | :------- | :--------- | :------ |
 | [BAH](http://aminet.net/text/edit/BAH.lha) | ? | PASS | | | |
-| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | PASS | | | |
+| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | PASS | 4bece8a1 | 2026-12-05 | |
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS | | | |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS | | | |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS | | | |
