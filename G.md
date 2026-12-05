@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | ? | |
+| [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | PASS | |
 | [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | ? | ? | |
 | [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | ? | |
 | [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | ? | |
