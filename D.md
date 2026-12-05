@@ -203,7 +203,7 @@
 | [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | ? | PASS | |
 | [ds11](http://aminet.net/biz/dbase/ds11.lha) | ? | PASS | |
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | PASS | |
-| [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | ? | |
+| [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | |
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | ? | |
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | ? | |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | ? | |
