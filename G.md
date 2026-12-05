@@ -62,7 +62,7 @@
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS | |
 | [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | PASS | |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | |
-| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS | |
+| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | ? | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | ? | |
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS | PASS | |
