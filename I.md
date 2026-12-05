@@ -106,7 +106,7 @@
 | [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | PASS | |
 | [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS | |
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS | |
-| [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | ? | |
+| [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | PASS | |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | |
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS | |
