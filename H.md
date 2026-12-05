@@ -13,7 +13,7 @@
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | PASS | |
 | [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | PASS | |
 | [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS | PASS | |
-| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | ? | |
+| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | FAIL | Syntax: HSML-Installer line 1311: unexpected SET. |
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | ? | |
 | [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | ? | |
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | FAILURE | ? | Unterminated (prompt). |
