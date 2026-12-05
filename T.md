@@ -120,7 +120,7 @@
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS | |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | PASS | |
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | PASS | |
-| [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | ? | |
+| [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | PASS | |
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | ? | |
 | [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | ? | |
 | [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | ? | |
