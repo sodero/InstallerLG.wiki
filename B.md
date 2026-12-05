@@ -23,7 +23,7 @@
 | [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | ? | PASS | |
 | [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | ? | PASS | |
 | [Background](http://aminet.net/util/wb/Background.lha) | ? | PASS | |
-| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | ? | |
+| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | FAIL | Syntax: Backup_Restore/Backup_Src_V3.20.lha.d/Install/Install-Backup line 238: unexpected STR, expecting '(' or ')' at ''newpath''. (+1 more) |
 | [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | PASS | |
 | [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS | |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | ? | |
