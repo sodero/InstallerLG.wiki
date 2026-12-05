@@ -57,7 +57,7 @@
 | [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | PASS | 1642 | 1995-06-02 | 19adb982 | 2026-12-05 | |
 | [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | ? | PASS | 1706 | 1995-09-02 | b3980fcf | 2026-12-05 | |
 | [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | ? | PASS | 1732 | 1995-09-17 | bf99d773 | 2026-12-05 | |
-| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | ? | PASS | | | d6ff6b4a | 2026-12-05 | |
+| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | ? | PASS | 1711 | 1995-09-17 | d6ff6b4a | 2026-12-05 | |
 | [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | ? | PASS | | | 8e22445a | 2026-12-05 | |
 | [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | ? | PASS | | | 1158fa88 | 2026-12-05 | |
 | [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | ? | FAIL | | | 1415406e | 2026-12-05 | Syntax: HotHelp 3 line 351: unexpected CAT. |
