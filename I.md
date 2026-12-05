@@ -79,7 +79,7 @@
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | 2422 | 2019-02-13 | 5c9ddd91 | 2026-12-05 | |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | PASS | 4162 | 2018-11-16 | af3d42cf | 2026-12-05 | |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | 2481 | 1996-01-30 | 2efe0fc9 | 2026-12-05 | |
-| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | | | | | |
+| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | 5561 | 2026-12-02 | 62dd3708 | 2026-12-05 | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | PASS | | | | | |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | FAIL | | | | | Syntax: Install line 2: unexpected '/', expecting '('. (+1 more) |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS | | | | | |
