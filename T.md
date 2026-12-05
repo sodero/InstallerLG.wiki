@@ -18,7 +18,7 @@
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | PASS | |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | ? | PASS | |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | PASS | |
-| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | ? | |
+| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | PASS | |
 | [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS | ? | |
 | [THE](http://aminet.net/util/wb/THE.lha) | ? | ? | |
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | ? | ? | |
