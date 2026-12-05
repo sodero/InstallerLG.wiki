@@ -312,7 +312,7 @@
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | |
-| [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | ? | (infos) in (copyfiles). |
+| [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | FAIL | (infos) in (copyfiles). Syntax: AFind.install line 795: unexpected INFOS, expecting ALL. |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | ? | |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | ? | |
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | ? | |
