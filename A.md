@@ -92,7 +92,7 @@
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | |
-| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | ? | |
+| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | |
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAILURE | ? | (set a "a" "b" "c") |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | ? | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | ? | |
