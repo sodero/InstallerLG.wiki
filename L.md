@@ -11,7 +11,7 @@
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | |
-| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | ? | |
+| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | |
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | ? | |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | ? | |
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | ? | |
