@@ -53,7 +53,7 @@
 | [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | ? | PASS | |
 | [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | ? | PASS | |
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | SUCCESS | ? | |
-| [Catapults](http://aminet.net/game/2play/Catapults.lha) | ? | ? | |
+| [Catapults](http://aminet.net/game/2play/Catapults.lha) | ? | PASS | |
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | ? | ? | |
 | [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | SUCCESS | ? | |
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | ? | |
