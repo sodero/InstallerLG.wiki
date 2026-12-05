@@ -66,7 +66,7 @@
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | FAIL | 2676 | 1996-04-28 | 06b0a040 | 2026-12-05 | Syntax: Install_RQ line 20: unexpected SET. |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | 2029 | 1995-01-29 | 0583d992 | 2026-12-05 | |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | 2259 | 1999-04-13 | f2115207 | 2026-12-05 | |
-| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | | | | | |
+| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | 2186 | 1999-05-15 | 9fabddae | 2026-12-05 | |
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | FAILURE | FAIL | | | | | (default) in (choices). Syntax: Install line 116: unexpected DEFAULT. |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | FAIL | | | | | Syntax: Install-Script line 235: unexpected SET. |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | | | | | |
