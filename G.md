@@ -109,7 +109,7 @@
 | [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | PASS | 9550 | 2011-12-15 | 772f7227 | 2026-12-05 | |
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | PASS | 1938 | 1994-11-30 | 050baaac | 2026-12-05 | |
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | PASS | 2654 | 1998-10-28 | 82cdf72d | 2026-12-05 | |
-| [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | | | | | |
+| [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | 2509 | 1998-10-28 | b59f98b3 | 2026-12-05 | |
 | [gng](http://aminet.net/comm/www/gng.lha) | ? | PASS | | | | | |
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | ? | | | | | Embedded (choices) in (prompt). |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | PASS | | | | | |
