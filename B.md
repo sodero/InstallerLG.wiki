@@ -54,7 +54,7 @@
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS | b977821b | 2026-12-05 | |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | PASS | 86a94509 | 2026-12-05 | |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | PASS | d693e4ae | 2026-12-05 | |
-| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | | | |
+| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | 9021bebd | 2026-12-05 | |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | | | |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | PASS | | | |
 | [BootController](http://aminet.net/util/boot/BootController.lha) | ? | PASS | | | |
