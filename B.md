@@ -87,7 +87,7 @@
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | ? | |
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS | |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | |
-| [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | ? | |
+| [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | ? | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | ? | |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | ? | |
