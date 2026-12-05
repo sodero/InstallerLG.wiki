@@ -285,7 +285,7 @@
 | [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS | 2741 | 1996-04-02 | 0d7f3c81 | 2026-12-05 | |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | | | | | |
 | [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | | | | | |
-| [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS | | | | | |
+| [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS | 8110 | 1994-12-17 | 2249f85a | 2026-12-05 | |
 | [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS | | | | | |
 | [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | PASS | | | | | |
 | [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | PASS | | | | | |
