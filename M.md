@@ -121,7 +121,7 @@
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | FAILURE | FAIL | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. Syntax: Install-D line 401: unexpected DEFAULT. (+1 more) |
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | ? | |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | PASS | |
-| [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | ? | |
+| [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS | |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | ? | |
 | [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | ? | |
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | ? | |
