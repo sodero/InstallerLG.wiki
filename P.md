@@ -182,7 +182,7 @@
 | [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | PASS | |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | PASS | |
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | FAIL | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' at 'pine-install'. |
-| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | ? | |
+| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | ? | |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | ? | |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | ? | |
