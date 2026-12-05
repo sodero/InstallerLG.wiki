@@ -23,7 +23,7 @@
 | [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | ? | PASS | 2099 | 1996-02-10 | 85d058fb | 2026-12-05 | |
 | [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | SUCCESS | PASS | 40994 | 1999-10-31 | 7b613901 | 2026-12-05 | |
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | PASS | 3623 | 1997-12-29 | 251c5bd5 | 2026-12-05 | |
-| [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | PASS | | | | | |
+| [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | PASS | 2191 | 1998-05-12 | 55fc868b | 2026-12-05 | |
 | [IFX](http://aminet.net/util/cdity/IFX.lha) | SUCCESS | PASS | | | | | |
 | [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | PASS | | | | | |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | PASS | | | | | |
