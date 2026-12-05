@@ -30,7 +30,7 @@
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | PASS | 2067 | 2002-08-06 | cf94c074 | 2026-12-05 | |
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS | 2369 | 1996-08-22 | f8b58359 | 2026-12-05 | |
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | FAIL | 2730 | 2002-12-15 | f7d2c23e | 2026-12-05 | Syntax: Install line 223: unexpected TACKON. (+1 more) |
-| [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | | | | | |
+| [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | 2028 | 1996-04-24 | 2c1190fb | 2026-12-05 | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | 2507 | 2008-01-16 | 27ec234e | 2026-12-05 | |
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | | | | | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | | | | | Syntax: UnInstall-ISEP line 39: unexpected '('. |
