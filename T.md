@@ -8,7 +8,7 @@
 | [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | ? | ? | | | | | |
 | [TB4.0](http://aminet.net/util/misc/TB4.0.lha) | SUCCESS | ? | | | | | |
 | [TBSource](http://aminet.net/dev/asm/TBSource.lha) | ? | PASS | 2493 | 1993-11-18 | 04620937 | 2026-12-05 | |
-| [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | SUCCESS | PASS | | | | | |
+| [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | SUCCESS | PASS | 1872 | 1996-09-11 | bbfce74b | 2026-12-05 | |
 | [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | SUCCESS | PASS | | | | | |
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | ? | PASS | | | | | |
 | [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | PASS | | | | | |
