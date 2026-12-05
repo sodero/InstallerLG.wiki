@@ -19,7 +19,7 @@
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | ? | |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | ? | |
-| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | ? | |
+| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | ? | |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | ? | |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | ? | |
