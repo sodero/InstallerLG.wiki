@@ -196,7 +196,7 @@
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | ? | |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | |
-| [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | ? | |
+| [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS | |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | ? | |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | ? | |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | ? | |
