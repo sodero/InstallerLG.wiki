@@ -96,7 +96,7 @@
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | PASS | 2255 | 1998-02-10 | 26e83ca2 | 2026-12-05 | |
 | [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS | 2224 | 1997-10-02 | f0979520 | 2026-12-05 | |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | PASS | 2408 | 1997-08-10 | 5cd5fe0b | 2026-12-05 | |
-| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | | | | | |
+| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | 2289 | 2002-05-25 | 02bc186f | 2026-12-05 | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | PASS | | | | | |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | PASS | | | | | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | PASS | | | | | |
