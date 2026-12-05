@@ -8,7 +8,7 @@
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | 3402 | 1998-11-07 | 01b2e904 | 2026-12-05 | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | 2088 | 1996-03-14 | cb0ef202 | 2026-12-05 | |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | 2177 | 1994-11-02 | f120f786 | 2026-12-05 | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
-| [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | | | | | |
+| [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | 2425 | 2006-12-27 | d796fbdb | 2026-12-05 | |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | | | | | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | | | | | |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | | | | | |
