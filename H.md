@@ -105,7 +105,7 @@
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | FAIL | 2435 | 1994-10-13 | 9d61547b | 2026-12-05 | Syntax: InstallHPAsm line 137: unexpected '(', expecting ')'. |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | 1846 | 1998-11-19 | 6d96227d | 2026-12-05 | |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS | 1848 | 1998-09-24 | 34d65d1d | 2026-12-05 | |
-| [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS | | | | | |
+| [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS | 2114 | 1998-09-24 | 9df9be75 | 2026-12-05 | |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | PASS | 2172 | 1995-04-16 | d259fa47 | 2026-12-05 | |
 | [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS | | | | | |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS | | | | | |
