@@ -310,7 +310,7 @@
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | |
-| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | ? | |
+| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | ? | |
 | [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | ? | (infos) in (copyfiles). |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | ? | |
