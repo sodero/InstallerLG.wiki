@@ -116,7 +116,7 @@
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | 2002 | 2001-12-30 | 644be2b8 | 2026-12-05 | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | PASS | 2228 | 1999-06-29 | 64357c71 | 2026-12-05 | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | PASS | 2144 | 1994-03-09 | ada51d5e | 2026-12-05 | |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | FAIL | | | | | (set) embedded in (choices). Syntax: Protracker-Install line 64: unexpected SET. (+1 more) |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | ? | FAIL | 13078 | 1996-08-24 | 28e06a60 | 2026-12-05 | (set) embedded in (choices). Syntax: Protracker-Install line 64: unexpected SET. (+1 more) |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | ? | PASS | 2205 | 1995-03-23 | 6c0453ae | 2026-12-05 | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | | | | | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | | | | | |
