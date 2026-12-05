@@ -82,7 +82,7 @@
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | |
-| [visualed](http://aminet.net/dev/e/visualed.lha) | ? | ? | |
+| [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | |
 | [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | ? | ? | |
 | [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | ? | ? | |
 | [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS | ? | |
