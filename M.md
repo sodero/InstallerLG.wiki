@@ -38,7 +38,7 @@
 | [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | SUCCESS | PASS | |
 | [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | SUCCESS | PASS | |
 | [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | SUCCESS | PASS | |
-| [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS | ? | |
+| [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS | PASS | |
 | [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | ? | |
 | [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | ? | |
 | [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | ? | |
