@@ -136,6 +136,6 @@
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS | |
 | [iris](http://aminet.net/comm/mail/iris.lha) | ? | PASS | |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | FAIL | Syntax: Install line 457: unexpected NOREQ. |
-| [irslave](http://aminet.net/util/misc/irslave.lha) | FAILURE | ? | Misplaced (noreq). |
+| [irslave](http://aminet.net/util/misc/irslave.lha) | FAILURE | FAIL | Misplaced (noreq). Syntax: Install line 295: unexpected NOREQ. |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | ? | |
 | [itacats](http://aminet.net/util/misc/itacats.lha) | ? | ? | |
