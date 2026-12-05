@@ -68,7 +68,7 @@
 | [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | ? | PASS | |
 | [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | ? | PASS | |
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | ? | PASS | |
-| [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | ? | |
+| [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | PASS | |
 | [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS | |
 | [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS | ? | |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS | |
