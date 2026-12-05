@@ -102,7 +102,7 @@
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | PASS | |
-| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | ? | |
+| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS | |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | ? | |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | ? | |
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | ? | |
