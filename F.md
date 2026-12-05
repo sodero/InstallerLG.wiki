@@ -90,7 +90,7 @@
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | PASS | |
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | PASS | |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS | ? | |
-| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | ? | |
+| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | PASS | |
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | ? | |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | ? | |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | ? | |
