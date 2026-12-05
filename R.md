@@ -21,7 +21,7 @@
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | 2019 | 1996-11-14 | 4310c2cd | 2026-12-05 | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | 2738 | 1999-01-14 | 2d3bd75e | 2026-12-05 | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | 1875 | 1999-02-15 | 0162c421 | 2026-12-05 | |
-| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | | | | | |
+| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | 2056 | 2000-02-05 | c67a0edb | 2026-12-05 | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | | | | | |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | | | | | |
 | [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | | | | | |
