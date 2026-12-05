@@ -66,7 +66,7 @@
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | PASS | 3105 | 2010-03-22 | 5c13176b | 2026-12-05 | |
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | PASS | 2576 | 2012-10-13 | fe76d647 | 2026-12-05 | |
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? | 2744 | 2013-05-13 | e1fca0bf | 2026-12-05 | |
-| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS | | | | | |
+| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS | 2419 | 2009-11-29 | 86d84ccf | 2026-12-05 | |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | | | | | |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | | | | | |
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | | | | | |
