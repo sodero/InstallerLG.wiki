@@ -68,7 +68,7 @@
 | [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | PASS | |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | PASS | |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | PASS | |
-| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | ? | |
+| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | PASS | |
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | PASS | |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | FAILURE | FAIL | Garbage in (dest). Syntax: BurnGUI_Install line 137: unexpected SYM at 'destç'. |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | ? | |
