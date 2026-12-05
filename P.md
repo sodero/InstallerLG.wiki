@@ -52,7 +52,7 @@
 | [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | PASS | |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS | PASS | |
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | PASS | |
-| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | ? | |
+| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | PASS | |
 | [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | ? | |
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | ? | |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | ? | |
