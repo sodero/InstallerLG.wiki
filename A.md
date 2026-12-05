@@ -31,7 +31,7 @@
 | [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | PASS | 175dddb0 | 2026-12-05 | |
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | PASS | cf22fbdc | 2026-12-05 | |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | PASS | 820e003b | 2026-12-05 | |
-| [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS | | | |
+| [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS | 6a459c15 | 2026-12-05 | |
 | [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | PASS | | | |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS | | | |
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | | | |
