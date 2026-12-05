@@ -153,7 +153,7 @@
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | PASS | 926372e0 | 2026-12-05 | |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | ? | FAIL | 86eb1ec7 | 2026-12-05 | Unmatched and malplaced parenthesis. Syntax: Install English line 354: unexpected '(', expecting ')'. |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | PASS | 9cd43cb9 | 2026-12-05 | |
-| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | PASS | | | |
+| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | PASS | 01f0ce48 | 2026-12-05 | |
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | PASS | | | |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | PASS | | | |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | PASS | | | Source dir is the same as choice file. |
