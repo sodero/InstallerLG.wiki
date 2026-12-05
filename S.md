@@ -305,7 +305,7 @@
 | [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | PASS | |
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS | |
-| [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | ? | |
+| [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS | |
 | [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | SUCCESS | PASS | |
 | [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS | |
