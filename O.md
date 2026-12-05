@@ -19,7 +19,7 @@
 | [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | PASS | 2598 | 1997-05-21 | 1947a08b | 2026-12-05 | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | PASS | 5403 | 2018-01-18 | 0aa62aa3 | 2026-12-05 | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS | 2105 | 1995-08-15 | 159c71b9 | 2026-12-05 | |
-| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | PASS | | | | | |
+| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | PASS | 2426 | 1998-07-08 | 8791df7f | 2026-12-05 | |
 | [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS | | | | | |
 | [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS | 1917 | 1998-05-28 | 8a8a5fd5 | 2026-12-05 | |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS | | | | | |
