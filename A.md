@@ -322,7 +322,7 @@
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | ? | |
+| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS | |
 | [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | ? | |
 | [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | ? | Unterminated (source). |
 | [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | ? | |
