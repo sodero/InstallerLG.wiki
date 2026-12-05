@@ -163,7 +163,7 @@
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | PASS | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | PASS | |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | PASS | |
-| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | ? | |
+| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | PASS | |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | ? | |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | ? | ? | |
 | [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | ? | |
