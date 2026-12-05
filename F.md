@@ -37,7 +37,7 @@
 | [FS_MultiPack02](http://aminet.net/game/data/FS_MultiPack02.lha) | ? | PASS | 2210 | 2003-08-15 | f4f0f307 | 2026-12-05 | |
 | [FS_MultiPack03](http://aminet.net/game/data/FS_MultiPack03.lha) | ? | PASS | 2212 | 2003-08-15 | 27384f4c | 2026-12-05 | |
 | [FS_MultiPack04](http://aminet.net/game/data/FS_MultiPack04.lha) | ? | PASS | 2247 | 2003-08-15 | 7a7c32ab | 2026-12-05 | |
-| [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | ? | PASS | | | | | |
+| [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | ? | PASS | 2218 | 2003-08-15 | 57cde195 | 2026-12-05 | |
 | [FS_MultiPack06](http://aminet.net/game/data/FS_MultiPack06.lha) | ? | PASS | 2207 | 2003-08-15 | 6b83e3d2 | 2026-12-05 | |
 | [FS_MultiPack07](http://aminet.net/game/data/FS_MultiPack07.lha) | ? | PASS | | | | | |
 | [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | ? | PASS | | | | | |
