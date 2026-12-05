@@ -73,7 +73,7 @@
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS | 3105 | 1997-09-28 | 25ff32ec | 2026-12-05 | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | 1716 | 1997-01-17 | 318f222e | 2026-12-05 | |
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | 2297 | 1997-11-10 | c2d7088a | 2026-12-05 | |
-| [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | | | | | |
+| [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | 2698 | 1995-08-15 | 5278cc98 | 2026-12-05 | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | 2619 | 1995-08-15 | 89cb0378 | 2026-12-05 | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | | | | | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | | | | | |
