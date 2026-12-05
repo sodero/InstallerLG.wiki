@@ -43,7 +43,7 @@
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | PASS | 2291 | 1996-06-06 | 42a28499 | 2026-12-05 | |
 | [Login](http://aminet.net/comm/irc/Login.lha) | ? | PASS | 1903 | 2002-11-06 | b9247b2c | 2026-12-05 | |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | PASS | 2561 | 2000-06-10 | 7655e7bf | 2026-12-05 | |
-| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | | | | | |
+| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | 2011 | 1997-05-21 | 3f8d2e4e | 2026-12-05 | |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS | | | | | |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | | | | | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | | | | | |
