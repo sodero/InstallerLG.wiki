@@ -94,7 +94,7 @@
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | PASS | 2487 | 1996-03-29 | a20bcceb | 2026-12-05 | |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | PASS | 2034 | 1997-07-02 | 7e563315 | 2026-12-05 | |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | PASS | 2255 | 1998-02-10 | 26e83ca2 | 2026-12-05 | |
-| [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS | | | | | |
+| [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS | 2224 | 1997-10-02 | f0979520 | 2026-12-05 | |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | PASS | | | | | |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | | | | | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | PASS | | | | | |
