@@ -121,7 +121,7 @@
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | PASS | 2895 | 1996-11-17 | 84d735be | 2026-12-05 | |
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | PASS | 1949 | 1995-08-24 | d2ba1bfe | 2026-12-05 | |
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | PASS | 3516 | 2007-12-25 | a86adbf7 | 2026-12-05 | |
-| [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | PASS | | | | | |
+| [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | PASS | 1949 | 1997-06-24 | ea8588f4 | 2026-12-05 | |
 | [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | ? | | | | | |
 | [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | PASS | | | | | |
 | [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | PASS | | | | | |
