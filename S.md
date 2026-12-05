@@ -34,7 +34,7 @@
 | [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | PASS | |
 | [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | PASS | |
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS | PASS | |
-| [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS | ? | |
+| [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS | PASS | |
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | ? | |
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | ? | |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | ? | |
