@@ -99,7 +99,7 @@
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS | 2697 | 1999-06-29 | 275e1b21 | 2026-12-05 | |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | FAIL | 12144 | 2000-08-07 | b5410eba | 2026-12-05 | Syntax: Install-DT_II line 966: unexpected '(', expecting ')'. |
 | Deluxe Music 2 | SUCCESS | ? | | | | | Full version. The Aminet archive lacks an installer |
-| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | | | | | |
+| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | 3378 | 2006-05-22 | 3b619865 | 2026-12-05 | |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | | | | | |
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | | | | | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | | | | | |
