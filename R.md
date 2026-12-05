@@ -54,7 +54,7 @@
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | 1851 | 1995-02-06 | c73f8a5e | 2026-12-05 | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS | 2258 | 1994-04-04 | 9f23c594 | 2026-12-05 | |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | 2245 | 2003-11-09 | a0c8da45 | 2026-12-05 | |
-| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL | | | | | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
+| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL | 2090 | 1997-10-25 | 681c292d | 2026-12-05 | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | PASS | | | | | |
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS | | | | | |
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | PASS | | | | | |
