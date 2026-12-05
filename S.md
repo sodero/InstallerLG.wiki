@@ -69,7 +69,7 @@
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | |
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | |
-| [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | ? | |
+| [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | PASS | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | ? | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | ? | |
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | ? | |
