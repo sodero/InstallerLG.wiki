@@ -49,6 +49,7 @@
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | 1948 | 2000-07-05 | b75feec2 | 2026-12-05 | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | 2297 | 1996-01-11 | e8b76636 | 2026-12-05 | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | 2493 | 2020-04-04 | fdba5060 | 2026-12-05 | |
+| [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | ? | PASS | 3866 | 2026-07-01 | 4fb5c55e | 2026-12-06 | |
 | [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | ? | PASS | 776 | 2026-11-08 | d6e3c92e | 2026-12-06 | |
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | FAIL | 1100 | 2026-11-25 | 43005e9a | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | FAIL | 768 | 2026-11-25 | 773b187a | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
