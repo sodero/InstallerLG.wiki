@@ -66,7 +66,7 @@
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | PASS | 2193 | 1997-05-06 | bc181637 | 2026-12-05 | |
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | PASS | 3123 | 2001-09-23 | ee12eaeb | 2026-12-05 | |
 | [Emperor](http://aminet.net/dev/c/Emperor.lha) | ? | PASS | 2481 | 2002-10-13 | 2ad27fb2 | 2026-12-05 | |
-| [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | ? | PASS | | | | | |
+| [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | ? | PASS | 7447 | 2002-06-23 | ff12d206 | 2026-12-05 | |
 | [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | ? | PASS | | | | | |
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | ? | PASS | | | | | |
 | [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS | | | | | |
