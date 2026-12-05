@@ -306,7 +306,7 @@
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | |
-| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | ? | |
+| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | |
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | ? | |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | ? | |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | ? | |
