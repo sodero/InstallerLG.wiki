@@ -125,7 +125,7 @@
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | 2716 | 2006-08-18 | 348e74f2 | 2026-12-05 | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | PASS | 3122 | 2005-04-20 | 9ab7aad8 | 2026-12-05 | |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | 10104 | 2019-01-27 | f36bf44c | 2026-12-05 | |
-| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | | | | | |
+| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | 2405 | 2006-02-02 | f65360a4 | 2026-12-05 | |
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | | | | | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | | | | | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | | | | | |
