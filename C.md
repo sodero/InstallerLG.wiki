@@ -105,7 +105,7 @@
 | [Convert](http://aminet.net/util/app/Convert.lha) | ? | PASS | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | PASS | |
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | PASS | |
-| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | ? | |
+| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | PASS | |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS | ? | |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | ? | |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | ? | |
