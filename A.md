@@ -112,7 +112,7 @@
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | a964b078 | 2026-12-05 | |
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | PASS | 4820d8de | 2026-12-05 | |
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS | dc4980af | 2026-12-05 | |
-| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS | | | |
+| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS | 10d6cc2f | 2026-12-05 | |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | PASS | | | |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS | | | |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | FAIL | | | Syntax: Install-AXsh line 76: unexpected SET. |
