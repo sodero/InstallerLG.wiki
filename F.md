@@ -98,7 +98,7 @@
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | PASS | |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | PASS | |
-| [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | ? | |
+| [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | PASS | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | PASS | |
 | [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | PASS | Sound isn't supported. |
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | PASS | |
