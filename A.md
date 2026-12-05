@@ -144,7 +144,7 @@
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS | |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | PASS | |
-| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | ? | |
+| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | ? | |
 | [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | ? | |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | ? | |
