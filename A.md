@@ -364,7 +364,7 @@
 | [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS | |
 | [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS | |
-| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | ? | |
+| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | PASS | |
 | [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | ? | |
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | ? | |
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | ? | |
