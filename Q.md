@@ -19,4 +19,4 @@
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS | |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS | |
 | [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | PASS | |
-| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | ? | |
+| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | FAIL | Syntax: Install_Deutsch line 135: unexpected '(', expecting ')'. (+1 more) |
