@@ -325,7 +325,7 @@
 | [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS | |
 | [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | FAIL | Unterminated (source). Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | ? | |
+| [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | ? | ? | |
 | [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | ? | |
 | [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | ? | |
