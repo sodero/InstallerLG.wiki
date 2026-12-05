@@ -76,7 +76,7 @@
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | 2698 | 1995-08-15 | 5278cc98 | 2026-12-05 | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | 2619 | 1995-08-15 | 89cb0378 | 2026-12-05 | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | 2279 | 1999-11-05 | 6bc94250 | 2026-12-05 | |
-| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | | | | | |
+| [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | 2540 | 2000-03-22 | c38e4d11 | 2026-12-05 | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | PASS | | | | | |
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS | | | | | |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | | | | | |
