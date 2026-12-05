@@ -90,7 +90,7 @@
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | |
-| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | ? | |
+| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | ? | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | ? | |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | ? | |
