@@ -193,7 +193,7 @@
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | PASS | |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | PASS | |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | PASS | |
-| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | ? | |
+| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | PASS | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | ? | |
 | [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS | ? | |
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | ? | |
