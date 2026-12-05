@@ -20,7 +20,7 @@
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | PASS | 2472 | 2007-01-01 | dd44ecc2 | 2026-12-05 | |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | PASS | 3960 | 1997-07-04 | 30baebf4 | 2026-12-05 | |
 | [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS | PASS | 3954 | 2013-01-05 | 11ff0db0 | 2026-12-05 | |
-| [THE](http://aminet.net/util/wb/THE.lha) | ? | PASS | | | | | |
+| [THE](http://aminet.net/util/wb/THE.lha) | ? | PASS | 3176 | 2000-04-10 | bf00ffae | 2026-12-05 | |
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | ? | PASS | | | | | |
 | [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | PASS | | | | | |
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | PASS | | | | | |
