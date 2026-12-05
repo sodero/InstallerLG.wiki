@@ -88,7 +88,7 @@
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | PASS | |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | PASS | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS | |
-| [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | ? | |
+| [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS | |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | ? | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | ? | |
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | ? | |
