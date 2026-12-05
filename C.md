@@ -22,7 +22,7 @@
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | ? | |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | PASS | |
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | |
-| [CFME](http://aminet.net/game/edit/CFME.lha) | ? | ? | |
+| [CFME](http://aminet.net/game/edit/CFME.lha) | ? | PASS | |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | ? | ? | |
 | [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS | ? | |
 | [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | ? | ? | |
