@@ -56,7 +56,7 @@
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | PASS | |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | FAIL | Syntax: install line 348: unexpected NOREQ. |
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | ? | |
-| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | ? | |
+| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS | |
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | ? | |
 | [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | ? | |
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | ? | |
