@@ -52,7 +52,7 @@
 | [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | PASS | 1885 | 1997-12-12 | 71b4d290 | 2026-12-05 | |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS | PASS | 2125 | 1997-07-02 | ee423273 | 2026-12-05 | |
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | PASS | 1923 | 1997-03-17 | 200e9799 | 2026-12-05 | |
-| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | PASS | | | | | |
+| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | PASS | 2153 | 1997-08-20 | cf6c7e2c | 2026-12-05 | |
 | [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | PASS | | | | | |
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | PASS | | | | | |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | PASS | | | | | |
