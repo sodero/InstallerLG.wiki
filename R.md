@@ -113,5 +113,5 @@
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | 2266 | 2001-12-17 | d3146508 | 2026-12-05 | |
 | [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS | 3380 | 2006-02-03 | 122ae663 | 2026-12-05 | |
 | [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | PASS | 3149 | 2006-02-03 | 411287f8 | 2026-12-05 | |
-| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | FAIL | | | | | Syntax: install line 7: unexpected HELP. |
+| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | FAIL | 2188 | 1999-05-26 | 76c5c97e | 2026-12-05 | Syntax: install line 7: unexpected HELP. |
 | [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | PASS | | | | | |
