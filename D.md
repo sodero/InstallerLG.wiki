@@ -196,7 +196,7 @@
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | PASS | 3162 | 2022-11-03 | 72ea41cc | 2026-12-05 | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | PASS | 7532 | 1996-04-28 | f986f980 | 2026-12-05 | |
 | [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS | PASS | 2567 | 2000-01-24 | 0328d25e | 2026-12-05 | |
-| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | PASS | | | | | |
+| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | PASS | 2082 | 1997-01-14 | 30e7d452 | 2026-12-05 | |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | PASS | | | | | |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | PASS | | | | | |
 | [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | ? | PASS | | | | | |
