@@ -93,7 +93,7 @@
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | ? | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | ? | |
-| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | ? | |
+| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS | |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | ? | |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | ? | |
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | ? | |
