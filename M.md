@@ -270,7 +270,7 @@
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | PASS | 2207 | 1997-10-28 | 61a2d67c | 2026-12-05 | |
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS | 2855 | 1998-01-06 | 71a91c0a | 2026-12-05 | |
 | [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | PASS | | | | | |
-| [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS | | | | | |
+| [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS | 2024 | 2002-09-01 | 9a168419 | 2026-12-05 | |
 | [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | PASS | | | | | |
 | [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS | | | | | |
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | | | | | |
