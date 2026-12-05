@@ -299,7 +299,7 @@
 | [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | PASS | 664ea495 | 2026-12-05 | |
 | [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS | 15b07c4e | 2026-12-05 | |
 | [actors](http://aminet.net/misc/imdb/actors.lha) | ? | ? | | | |
-| [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS | | | |
+| [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS | f8baf9fd | 2026-12-05 | |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS | | | |
 | [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | | | |
 | [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | | | |
