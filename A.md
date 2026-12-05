@@ -16,7 +16,7 @@
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | FAILURE | FAIL | | | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS | | | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | PASS | | | |
-| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | FAIL | | | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
+| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | ? | FAIL | d824d36f | 2026-12-05 | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS | | | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | PASS | | | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | PASS | | | |
