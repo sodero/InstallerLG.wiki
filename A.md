@@ -135,7 +135,7 @@
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | PASS | |
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | |
-| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | ? | |
+| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | ? | |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | ? | |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | ? | |
