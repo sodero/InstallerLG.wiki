@@ -118,7 +118,7 @@
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | FAILURE | FAIL | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | PASS | |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS | |
-| [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | ? | |
+| [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | PASS | |
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | ? | |
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | ? | |
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | ? | |
