@@ -226,7 +226,7 @@
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS | |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS | |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | ? | |
-| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | ? | |
+| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | ? | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | ? | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | |
