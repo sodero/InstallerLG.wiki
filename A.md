@@ -236,7 +236,7 @@
 | [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | ? | PASS | |
 | [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS | PASS | |
 | [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | PASS | |
-| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | ? | |
+| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | PASS | |
 | [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | ? | |
 | [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | ? | |
 | [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | ? | ? | |
