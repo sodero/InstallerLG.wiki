@@ -30,7 +30,7 @@
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS | 2463 | 1998-07-17 | b2dd3d05 | 2026-12-05 | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | PASS | 5983 | 1995-10-03 | 1556a5f6 | 2026-12-05 | |
 | [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | PASS | 2601 | 2007-09-03 | b408a71f | 2026-12-05 | |
-| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS | | | | | |
+| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS | 2059 | 1994-03-23 | dfa08bcf | 2026-12-05 | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | PASS | | | | | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS | | | | | |
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | | | | | |
