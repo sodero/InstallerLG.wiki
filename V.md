@@ -88,6 +88,6 @@
 | [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS | PASS | |
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | ? | FAIL | Syntax: Install_Vokabi2 line 295: unexpected SYM, expecting '(' or ')' at '#AtLeast20'. |
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | PASS | |
-| [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | ? | |
+| [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | PASS | |
 | [vscan31](http://aminet.net/util/virus/vscan31.lha) | ? | ? | |
 | [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | ? | ? | |
