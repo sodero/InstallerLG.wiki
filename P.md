@@ -12,7 +12,7 @@
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS | |
 | [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS | |
 | [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | PASS | |
-| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | ? | |
+| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | FAIL | Syntax: ConfigPC2Amiga line 319: unexpected RESIDENT. (+1 more) |
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | ? | ? | |
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | ? | |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | ? | |
