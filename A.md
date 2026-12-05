@@ -351,7 +351,7 @@
 | [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | PASS | |
 | [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | PASS | |
 | [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | PASS | |
-| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | ? | |
+| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | ? | |
 | [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | ? | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | ? | |
