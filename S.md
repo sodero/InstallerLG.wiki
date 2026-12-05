@@ -6,7 +6,7 @@
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | PASS | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? | |
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | PASS | |
-| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | ? | |
+| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | PASS | |
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | ? | |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | ? | |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? | |
