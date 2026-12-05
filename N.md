@@ -37,7 +37,7 @@
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS | |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | |
-| [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | ? | |
+| [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | ? | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | ? | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | ? | |
