@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | ? | PASS | | | | | |
-| [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | ? | PASS | | | | | |
+| [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | ? | PASS | 8367 | 1999-05-22 | fa375cca | 2026-12-05 | |
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS | PASS | | | | | |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | PASS | | | | | |
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS | | | | | |
