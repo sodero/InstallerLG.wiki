@@ -13,7 +13,7 @@
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | PASS | 2052 | 1996-08-02 | 20973e2b | 2026-12-05 | |
 | [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | PASS | 1746 | 1996-06-24 | 00f450bc | 2026-12-05 | |
 | [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS | PASS | | | | | |
-| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | FAIL | | | | | Syntax: HSML-Installer line 1311: unexpected SET. |
+| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | FAIL | 4065 | 2012-02-17 | e4b30d37 | 2026-12-05 | Syntax: HSML-Installer line 1311: unexpected SET. |
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | FAIL | | | | | Syntax: HSML-Installer line 1311: unexpected SET. |
 | [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | FAIL | | | | | Syntax: HSML-Installer line 1311: unexpected SET. |
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | FAILURE | FAIL | | | | | Unterminated (prompt). Syntax: Install line 98: unexpected CHOICES. |
