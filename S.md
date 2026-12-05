@@ -95,7 +95,7 @@
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | Syntax: InstallDT line 38: unexpected SYM, expecting ')' at '#datatype'. |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | |
-| [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | ? | |
+| [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | ? | |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | ? | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | ? | |
