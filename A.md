@@ -184,7 +184,7 @@
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS | 9559 | 2001-03-10 | cc62c156 | 2026-12-05 | |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | PASS | 7231 | 2003-03-08 | 40059913 | 2026-12-05 | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS | 2709 | 2003-01-25 | 669e8d93 | 2026-12-05 | |
-| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | | | 26d193eb | 2026-12-05 | |
+| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | 6985 | 2001-12-17 | 26d193eb | 2026-12-05 | |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | | | 862845f4 | 2026-12-05 | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | FAIL | | | 651e25b2 | 2026-12-05 | Syntax: Install_AmiTCP line 140: unexpected '(', expecting ')'. |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | FAIL | | | add9452c | 2026-12-05 | Syntax: Install_AmiTCP line 144: unexpected '(', expecting ')'. |
