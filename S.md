@@ -290,7 +290,7 @@
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | 2619 | 2002-05-24 | ace35ab1 | 2026-12-05 | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS | 2184 | 1997-07-29 | 2cdc1237 | 2026-12-05 | |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS | 2323 | 2001-01-24 | 0d397a1f | 2026-12-05 | |
-| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | PASS | | | | | |
+| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | PASS | 2557 | 2020-04-08 | a52edd44 | 2026-12-05 | |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS | | | | | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | FAIL | | | | | Syntax: Install_SFTrans line 297: unexpected SET. |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS | | | | | |
