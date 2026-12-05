@@ -275,7 +275,7 @@
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS | |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS | |
 | [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS | |
-| [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | ? | |
+| [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS | |
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? | |
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | ? | |
