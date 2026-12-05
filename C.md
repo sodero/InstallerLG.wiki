@@ -66,7 +66,7 @@
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS | |
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | PASS | |
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | ? | |
-| [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | ? | |
+| [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | PASS | |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | ? | PASS | |
 | [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | ? | |
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | SUCCESS | ? | |
