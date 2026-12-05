@@ -101,7 +101,7 @@
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | PASS | 2925 | 2011-12-24 | 85898fca | 2026-12-05 | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | PASS | 7070 | 2002-01-27 | 69a42fea | 2026-12-05 | |
 | [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | PASS | 7809 | 2004-03-01 | 6e22b4c2 | 2026-12-05 | Sound isn't supported. |
-| [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | PASS | | | | | |
+| [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | PASS | 3579 | 2016-04-28 | da0ebcae | 2026-12-05 | |
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | PASS | | | | | |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | | | | | |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS | | | | | |
