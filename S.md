@@ -181,7 +181,7 @@
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS | 2529 | 2013-09-09 | 5f827e4f | 2026-12-05 | |
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | PASS | 2445 | 2013-09-09 | 0e226b9d | 2026-12-05 | |
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | PASS | 2611 | 2013-09-09 | f9c048cc | 2026-12-05 | |
-| [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | PASS | | | | | |
+| [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | PASS | 2549 | 1995-11-03 | b474025c | 2026-12-05 | |
 | [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | PASS | | | | | |
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | PASS | | | | | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS | PASS | | | | | |
