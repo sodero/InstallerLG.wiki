@@ -88,7 +88,7 @@
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | PASS | |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS | |
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS | |
-| [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | ? | |
+| [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | PASS | |
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | ? | |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | ? | |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | ? | |
