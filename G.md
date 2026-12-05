@@ -50,7 +50,7 @@
 | [GeoWorld-Upd09](http://aminet.net/misc/edu/GeoWorld-Upd09.lha) | ? | PASS | |
 | [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | ? | PASS | |
 | [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | ? | PASS | |
-| [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | ? | |
+| [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | PASS | |
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | PASS | |
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS | ? | |
 | [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | ? | |
