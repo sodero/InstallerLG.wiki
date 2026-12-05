@@ -104,7 +104,7 @@
 | [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | ? | PASS | 8086 | 2002-02-08 | eeab13a7 | 2026-12-05 | |
 | [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS | PASS | 8086 | 2002-02-08 | eeab13a7 | 2026-12-05 | |
 | [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | ? | PASS | 2395 | 1998-02-06 | 7edfb754 | 2026-12-05 | |
-| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | ? | PASS | | | | | |
+| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | ? | PASS | 2302 | 1997-06-03 | 0d988f0a | 2026-12-05 | |
 | [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | ? | PASS | | | | | |
 | [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | ? | PASS | | | | | |
 | [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | ? | PASS | | | | | |
