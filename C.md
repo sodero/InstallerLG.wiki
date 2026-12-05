@@ -93,7 +93,7 @@
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | 3219 | 1996-02-07 | 7dabe474 | 2026-12-05 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | 1976 | 1995-02-03 | ae569f44 | 2026-12-05 | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | 2501 | 1996-10-03 | 226fb315 | 2026-12-05 | |
-| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | | | | | Syntax: Install line 63: unexpected DEST, expecting ALL. |
+| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | 2584 | 1997-04-09 | 0fe8128d | 2026-12-05 | Syntax: Install line 63: unexpected DEST, expecting ALL. |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | PASS | | | | | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | | | | | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | | | | | |
