@@ -92,7 +92,7 @@
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | |
-| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | ? | |
+| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | ? | |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | ? | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | ? | |
