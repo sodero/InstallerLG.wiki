@@ -73,7 +73,7 @@
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS | |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | PASS | |
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS | |
-| [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | ? | |
+| [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS | |
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS | |
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | ? | |
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | ? | |
