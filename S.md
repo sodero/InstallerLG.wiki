@@ -352,6 +352,6 @@
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS | 2408 | 1997-05-17 | 16a4559d | 2026-12-05 | |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS | 2498 | 2008-11-24 | 66c111f3 | 2026-12-05 | |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS | 2189 | 1997-10-07 | 2bee7f50 | 2026-12-05 | |
-| [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS | | | | | |
+| [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS | 2249 | 1998-02-23 | b6565348 | 2026-12-05 | |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS | | | | | |
 | [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS | | | | | |
