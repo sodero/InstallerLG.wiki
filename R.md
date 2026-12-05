@@ -94,7 +94,7 @@
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS | |
-| [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | ? | |
+| [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | ? | |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | ? | |
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | ? | |
