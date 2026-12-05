@@ -11,7 +11,7 @@
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | FAIL | 7037 | 2014-04-19 | db652d60 | 2026-12-05 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS | 2408 | 2001-04-18 | 196f1217 | 2026-12-05 | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS | 2507 | 2002-07-13 | ee76b755 | 2026-12-05 | |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | | | | | |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | 2804 | 2002-05-11 | 54593604 | 2026-12-05 | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS | | | | | |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | FAIL | | | | | Syntax: Install Yak line 1103: unexpected DEST, expecting ALL. |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | PASS | | | | | |
