@@ -167,7 +167,7 @@
 | [pgs32b72](http://aminet.net/text/dtp/pgs32b72.lha) | ? | PASS | |
 | [pgs32b79](http://aminet.net/text/dtp/pgs32b79.lha) | ? | PASS | |
 | [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | ? | PASS | |
-| [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | ? | ? | |
+| [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | ? | PASS | |
 | [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | ? | ? | |
 | [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | ? | ? | |
 | [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | ? | ? | |
