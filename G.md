@@ -27,7 +27,7 @@
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | PASS | |
-| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | ? | |
+| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | FAIL | Syntax: InstallPicasso96 line 3334: unexpected '(', expecting ')'. (+1 more) |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS | |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | PASS | |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS | |
