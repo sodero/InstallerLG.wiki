@@ -12,7 +12,7 @@
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | |
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | ? | |
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | ? | |
-| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | ? | |
+| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | |
 | [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | ? | |
 | [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | ? | |
 | [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS | ? | |
