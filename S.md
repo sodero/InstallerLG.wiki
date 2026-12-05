@@ -310,7 +310,7 @@
 | [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | 2245 | 1994-11-18 | d4f98978 | 2026-12-05 | |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS | 2407 | 1996-01-23 | ec15b5c4 | 2026-12-05 | |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS | 1979 | 1993-12-02 | 113610a2 | 2026-12-05 | |
-| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | | | | | |
+| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | 1977 | 1993-12-02 | b4f59c4e | 2026-12-05 | |
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | ? | PASS | | | | | |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | PASS | | | | | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | ? | PASS | | | | | |
