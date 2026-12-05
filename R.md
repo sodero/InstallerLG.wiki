@@ -70,7 +70,7 @@
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | FAILURE | FAIL | (default) in (choices). Syntax: Install line 116: unexpected DEFAULT. |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | FAIL | Syntax: Install-Script line 235: unexpected SET. |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | |
-| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | ? | |
+| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | |
 | [ra](http://aminet.net/util/libs/ra.lha) | ? | ? | |
 | [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | ? | |
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | ? | |
