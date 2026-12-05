@@ -80,4 +80,4 @@
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | PASS | 2818 | 2010-06-03 | edf846d9 | 2026-12-05 | |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | PASS | 3069 | 2001-02-10 | 642fab94 | 2026-12-05 | |
 | [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | PASS | 3485 | 2022-10-16 | bfa86618 | 2026-12-05 | |
-| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | PASS | | | | | |
+| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | PASS | 2893 | 2011-04-12 | c689b534 | 2026-12-05 | |
