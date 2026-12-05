@@ -35,7 +35,7 @@
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS | |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | PASS | |
-| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | ? | |
+| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | PASS | |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | ? | ? | |
 | [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | ? | |
 | [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | ? | |
