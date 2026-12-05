@@ -93,7 +93,7 @@
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | |
-| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | ? | |
+| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | Syntax: Install line 63: unexpected DEST, expecting ALL. |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | ? | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | ? | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | ? | |
