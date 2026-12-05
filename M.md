@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | PASS | 2176 | 1997-11-28 | aa3efb40 | 2026-12-05 | |
 | [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | PASS | 2382 | 1999-06-20 | b2251d21 | 2026-12-05 | |
-| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | PASS | | | | | |
+| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | PASS | 2106 | 1998-03-25 | e4adddc8 | 2026-12-05 | |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | PASS | | | | | |
 | [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | PASS | | | | | |
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | PASS | | | | | |
