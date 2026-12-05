@@ -127,7 +127,7 @@
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS | d2433ba3 | 2026-12-05 | |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | PASS | f6cc3ab0 | 2026-12-05 | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | | | |
-| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | | | |
+| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | 76464464 | 2026-12-05 | |
 | [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | | | |
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | PASS | | | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS | | | |
