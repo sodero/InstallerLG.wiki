@@ -131,6 +131,7 @@
 | [ami2ha-0.3.1](http://aminet.net/comm/tcp/ami2ha-0.3.1.lha) | ? | PASS | 618 | 2026-08-30 | a798e17f | 2026-12-06 | |
 | [ami2ha-0.4](http://aminet.net/comm/tcp/ami2ha-0.4.lha) | ? | PASS | 661 | 2026-09-07 | b9f97418 | 2026-12-06 | |
 | [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | ? | PASS | 481 | 2026-10-15 | 568584db | 2026-12-06 | |
+| [amilisp](http://aminet.net/dev/lang/amilisp.lha) | ? | FAIL | 862 | 2026-10-30 | f0503ffc | 2026-12-06 | Syntax: gadtools.lisp line 74: unexpected '*'. (+8 more) |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | ? | PASS | 1028 | 2026-10-23 | 4b6fbf8a | 2026-12-06 | |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | ? | PASS | 322 | 2026-09-07 | b0c5c190 | 2026-12-06 | |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | 11630 | 2026-07-30 | 87371036 | 2026-12-05 | |
