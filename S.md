@@ -87,7 +87,7 @@
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | PASS | |
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS | |
-| [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | ? | |
+| [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | PASS | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | ? | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | ? | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | ? | |
