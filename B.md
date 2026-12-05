@@ -6,7 +6,7 @@
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS | cd645baf | 2026-12-05 | |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS | 67454654 | 2026-12-05 | |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS | 61a519e6 | 2026-12-05 | |
-| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | PASS | | | |
+| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | PASS | ffcdb0d5 | 2026-12-05 | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS | | | |
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | PASS | | | |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS | | | |
