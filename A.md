@@ -224,7 +224,7 @@
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS | |
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | PASS | |
-| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | ? | |
+| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | PASS | |
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | ? | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | ? | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | ? | |
