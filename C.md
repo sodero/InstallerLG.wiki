@@ -187,6 +187,7 @@
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | 2564 | 2001-09-09 | a54cbd7c | 2026-12-05 | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS | 9559 | 1999-04-12 | 1743c587 | 2026-12-05 | |
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | 2059 | 1994-06-03 | 9a8d7424 | 2026-12-05 | |
+| [clamiga](http://aminet.net/dev/basic/clamiga.lha) | ? | FAIL | 887 | 2026-08-12 | 41051cb7 | 2026-12-06 | Syntax: gadtools.lisp line 69: unexpected '*'. |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | ? | PASS | 4071 | 2002-05-05 | 80b2aa53 | 2026-12-05 | |
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | PASS | 8141 | 1997-04-06 | 326b0ee9 | 2026-12-05 | |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | 7968 | 2002-11-06 | 79cff26c | 2026-12-05 | |
