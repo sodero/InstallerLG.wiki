@@ -156,7 +156,7 @@
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | PASS | |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | PASS | |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | PASS | |
-| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | ? | |
+| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | PASS | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | ? | |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | ? | |
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | ? | |
