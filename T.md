@@ -119,7 +119,7 @@
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | PASS | 1951 | 1998-05-28 | f656d540 | 2026-12-05 | |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS | 2977 | 1997-03-02 | 76b7f2b9 | 2026-12-05 | |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | PASS | 2895 | 1996-11-17 | 84d735be | 2026-12-05 | |
-| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | PASS | | | | | |
+| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | PASS | 1949 | 1995-08-24 | d2ba1bfe | 2026-12-05 | |
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | PASS | | | | | |
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | PASS | | | | | |
 | [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | ? | | | | | |
