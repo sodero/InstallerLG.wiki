@@ -351,7 +351,7 @@
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS | |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | ? | |
-| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | ? | |
+| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS | |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | ? | |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | ? | |
 | [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | ? | |
