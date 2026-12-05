@@ -12,7 +12,7 @@
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | PASS | 2272 | 2001-05-20 | 651a8595 | 2026-12-05 | |
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | PASS | 2984 | 2001-03-15 | 7716ecd5 | 2026-12-05 | |
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | PASS | 2293 | 1997-09-04 | 160e962a | 2026-12-05 | |
-| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | FAIL | | | | | Syntax: Install_Quill line 54: unexpected PROMPT. |
+| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | FAIL | 2164 | 1995-09-03 | 3b2adf58 | 2026-12-05 | Syntax: Install_Quill line 54: unexpected PROMPT. |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS | | | | | |
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | PASS | | | | | |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | | | | | |
