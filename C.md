@@ -184,7 +184,7 @@
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | ? | |
-| [civhack](http://aminet.net/game/edit/civhack.lha) | ? | ? | |
+| [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS | |
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | ? | ? | |
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | ? | |
