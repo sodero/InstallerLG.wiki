@@ -30,7 +30,7 @@
 | [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | ? | FAIL | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. (+1 more) |
 | [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | ? | PASS | |
 | [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | ? | ? | |
-| [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | SUCCESS | ? | |
+| [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | SUCCESS | PASS | |
 | [CManager](http://aminet.net/comm/misc/CManager.lha) | ? | ? | |
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | ? | ? | |
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | ? | |
