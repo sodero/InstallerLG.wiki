@@ -91,7 +91,7 @@
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS | |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | ? | |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | ? | |
-| [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | ? | |
+| [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | PASS | |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | ? | |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS | ? | |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | ? | |
