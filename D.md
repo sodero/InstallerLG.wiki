@@ -205,7 +205,7 @@
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | PASS | |
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | |
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | ? | |
-| [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | ? | |
+| [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS | |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | ? | |
 | [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | ? | |
 | [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | SUCCESS | ? | |
