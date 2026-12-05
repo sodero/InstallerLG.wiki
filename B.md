@@ -61,7 +61,7 @@
 | [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | PASS | 2143 | 1998-05-08 | 9829a7a5 | 2026-12-05 | |
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | PASS | 2053 | 1997-09-08 | 64b2d44d | 2026-12-05 | |
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | PASS | 2165 | 1996-06-15 | 152c12c4 | 2026-12-05 | |
-| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | PASS | | | 10491f58 | 2026-12-05 | |
+| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | PASS | 2777 | 1993-11-22 | 10491f58 | 2026-12-05 | |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | PASS | | | 6e081b85 | 2026-12-05 | |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | PASS | | | b9efcec5 | 2026-12-05 | |
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | PASS | | | 4641c334 | 2026-12-05 | |
