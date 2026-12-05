@@ -82,7 +82,7 @@
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | |
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | |
-| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | PASS | |
+| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | ? | |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | PASS | |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | ? | |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | PASS | |
