@@ -18,7 +18,7 @@
 | [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS | 2481 | 1996-10-10 | e832de2c | 2026-12-05 | |
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL | 3285 | 1994-12-13 | 3f6ea0b3 | 2026-12-05 | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | PASS | 2241 | 1996-10-15 | 3a664f6c | 2026-12-05 | |
-| [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | PASS | | | | | |
+| [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | PASS | 4057 | 2009-03-13 | 9e311145 | 2026-12-05 | |
 | [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS | PASS | | | | | |
 | [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | ? | PASS | | | | | |
 | [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | ? | PASS | | | | | |
