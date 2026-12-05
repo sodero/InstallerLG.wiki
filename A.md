@@ -317,7 +317,7 @@
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS | eed8202c | 2026-12-05 | |
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | PASS | 7013c271 | 2026-12-05 | |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS | 964fa047 | 2026-12-05 | |
-| [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS | | | |
+| [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS | ab14f157 | 2026-12-05 | |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
