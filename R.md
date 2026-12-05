@@ -107,7 +107,7 @@
 | [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS | |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | |
-| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | ? | |
+| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | FAIL | Syntax: install line 29: unexpected HELP. |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | ? | |
 | [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | ? | |
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | ? | |
