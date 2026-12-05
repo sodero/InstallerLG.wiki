@@ -21,7 +21,7 @@
 | [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | SUCCESS | PASS | |
 | [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS | PASS | |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS | |
-| [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | ? | |
+| [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS | |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | ? | |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | ? | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | ? | |
