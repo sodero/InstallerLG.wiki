@@ -3,7 +3,7 @@
 | [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | PASS | 4731 | 1996-05-02 | 73d24dab | 2026-12-05 | |
 | [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | ? | PASS | 1964 | 1997-05-13 | 1af52bb2 | 2026-12-05 | |
 | [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | PASS | 3566 | 1999-04-25 | f7306cc0 | 2026-12-05 | |
-| [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | PASS | | | | | |
+| [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | PASS | 1920 | 1997-04-09 | 03e67b7e | 2026-12-05 | |
 | [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | PASS | | | | | |
 | [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | PASS | | | | | |
 | [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | PASS | | | | | |
