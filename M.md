@@ -33,7 +33,7 @@
 | [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS | PASS | |
 | [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | SUCCESS | ? | |
 | [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | SUCCESS | PASS | |
-| [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | SUCCESS | ? | |
+| [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | SUCCESS | PASS | |
 | [MCC_SettingsWi](http://aminet.net/dev/mui/MCC_SettingsWi.lha) | SUCCESS | PASS | |
 | [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | SUCCESS | ? | |
 | [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | SUCCESS | ? | |
