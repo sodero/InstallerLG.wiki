@@ -19,7 +19,7 @@
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | FAILURE | FAIL | Unterminated (prompt). Syntax: Install line 98: unexpected CHOICES. |
 | [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | PASS | |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS | |
-| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | ? | |
+| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS | |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | ? | |
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | ? | |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | ? | |
