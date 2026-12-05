@@ -25,7 +25,7 @@
 | [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS | |
 | [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | PASS | |
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS | |
-| [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | ? | |
+| [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS | |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | ? | |
 | [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | ? | |
 | [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | ? | |
