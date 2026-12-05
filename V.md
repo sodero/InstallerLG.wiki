@@ -32,7 +32,7 @@
 | [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | ? | FAIL | 3442 | 2014-03-09 | e0695f77 | 2026-12-05 | Unterminated (help). Syntax: Install ViewCSV line 30: unexpected DEFAULT. |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | PASS | 2336 | 1998-10-25 | ddfdcf62 | 2026-12-05 | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | PASS | 2348 | 2000-02-03 | 9682ebe1 | 2026-12-05 | |
-| [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | PASS | | | | | |
+| [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | PASS | 2329 | 1998-04-06 | d5535222 | 2026-12-05 | |
 | [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | ? | PASS | | | | | |
 | [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | SUCCESS | ? | | | | | |
 | [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | SUCCESS | ? | | | | | |
