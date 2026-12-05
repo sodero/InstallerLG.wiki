@@ -294,7 +294,7 @@
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | 5ffab025 | 2026-12-05 | |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | 5109d7fb | 2026-12-05 | |
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS | 50cab284 | 2026-12-05 | |
-| [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS | | | |
+| [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS | b4614888 | 2026-12-05 | |
 | [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | PASS | | | |
 | [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | PASS | | | |
 | [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS | | | |
