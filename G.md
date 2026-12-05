@@ -97,7 +97,7 @@
 | [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? | |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | PASS | |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? | |
-| [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | ? | |
+| [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | PASS | |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | PASS | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | PASS | |
