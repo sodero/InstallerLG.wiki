@@ -41,7 +41,7 @@
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | |
-| [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | ? | |
+| [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS | |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | ? | |
 | [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | ? | |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | ? | |
