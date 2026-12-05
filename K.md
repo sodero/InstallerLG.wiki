@@ -12,7 +12,7 @@
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | FAIL | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
-| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | ? | |
+| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | |
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | ? | |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | ? | |
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | ? | |
