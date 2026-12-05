@@ -162,7 +162,7 @@
 | [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | ? | PASS | 3020 | 1999-03-05 | e1c820f6 | 2026-12-05 | |
 | [Czech](http://aminet.net/text/misc/Czech.lha) | ? | PASS | 2099 | 1997-10-27 | 4016a3bf | 2026-12-05 | |
 | [calculus](http://aminet.net/misc/math/calculus.lha) | ? | PASS | 7877 | 2003-11-02 | e5a0c9f9 | 2026-12-05 | |
-| [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | PASS | | | | | |
+| [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | PASS | 7330 | 1996-02-03 | 5310c1f2 | 2026-12-05 | |
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | | | | | |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS | | | | | |
 | [capus2](http://aminet.net/dev/e/capus2.lha) | ? | FAIL | | | | | Syntax: Install-CxXref line 62: unexpected SYM, expecting ')' at 'Extras'. (+1 more) |
