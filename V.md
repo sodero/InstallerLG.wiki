@@ -49,7 +49,7 @@
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | FAIL | Embedded (infos) in dest option. Syntax: install-script line 98: unexpected '(', expecting ')'. |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS | |
-| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | ? | |
+| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | PASS | |
 | [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | ? | |
 | [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | ? | ? | |
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | ? | |
