@@ -377,7 +377,7 @@
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS | |
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | PASS | |
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | |
-| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | ? | |
+| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | PASS | |
 | [aview](http://aminet.net/util/misc/aview.lha) | FAILURE | ? | Embedded (infos) in (source). |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | ? | |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | ? | |
