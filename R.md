@@ -51,7 +51,7 @@
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | 4347 | 2003-10-12 | 58d660ba | 2026-12-05 | |
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | PASS | 2809 | 1997-04-03 | b21b3535 | 2026-12-05 | |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | 18940 | 1997-02-25 | 0a70c72f | 2026-12-05 | |
-| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | | | | | |
+| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | 1851 | 1995-02-06 | c73f8a5e | 2026-12-05 | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS | | | | | |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | | | | | |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL | | | | | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
