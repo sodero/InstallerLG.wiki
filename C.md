@@ -179,7 +179,7 @@
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | PASS | |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS | |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | ? | |
-| [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | ? | |
+| [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | ? | |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | ? | |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | ? | ? | |
