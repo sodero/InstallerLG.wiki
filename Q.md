@@ -18,5 +18,5 @@
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS | |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS | |
-| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | ? | |
+| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | PASS | |
 | [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | ? | |
