@@ -171,7 +171,7 @@
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | | | |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | 2285 | 1997-03-30 | 5450b1d4 | 2026-12-05 | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | 1467 | 1997-12-24 | cd8006fa | 2026-12-05 | |
-| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | | | | | |
+| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | 2106 | 1997-06-20 | f6aa44b8 | 2026-12-05 | |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS | | | | | |
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | PASS | | | | | |
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | PASS | | | | | |
