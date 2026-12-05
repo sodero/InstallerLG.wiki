@@ -18,7 +18,7 @@
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | 1851 | 1998-10-31 | 14942032 | 2026-12-05 | |
 | [Latin](http://aminet.net/text/misc/Latin.lha) | ? | PASS | 2063 | 1996-05-03 | 1c57ede7 | 2026-12-05 | |
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | 2362 | 1996-03-29 | e214c90f | 2026-12-05 | |
-| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | | | | | |
+| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | 2344 | 1996-03-24 | e54627d0 | 2026-12-05 | |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS | | | | | |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | PASS | | | | | |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | | | | | |
