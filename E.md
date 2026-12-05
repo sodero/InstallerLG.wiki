@@ -38,7 +38,7 @@
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS | 2475 | 2007-04-06 | 2fe92810 | 2026-12-05 | |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS | 2649 | 2007-03-12 | 15f33d8d | 2026-12-05 | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS | 2412 | 2006-06-10 | 792e63f1 | 2026-12-05 | |
-| [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS | | | | | |
+| [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS | 2225 | 1998-01-30 | c820684a | 2026-12-05 | |
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS | | | | | |
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | | | | | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | FAIL | | | | | Syntax: Install line 42: unexpected '(', expecting ')'. |
