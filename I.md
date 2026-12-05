@@ -48,7 +48,7 @@
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | PASS | |
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | PASS | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | PASS | |
-| [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | ? | |
+| [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | PASS | |
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS | |
 | [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS | PASS | |
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS | ? | |
