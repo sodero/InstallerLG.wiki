@@ -160,7 +160,7 @@
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | PASS | fa916a42 | 2026-12-05 | |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | PASS | 9197f275 | 2026-12-05 | |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS | | | |
-| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | | | |
+| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | d91a84d5 | 2026-12-05 | |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | PASS | | | |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | PASS | | | |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | | | |
