@@ -183,7 +183,7 @@
 | [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS | 38952bb3 | 2026-12-05 | |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS | cc62c156 | 2026-12-05 | |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | PASS | 40059913 | 2026-12-05 | |
-| [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS | | | |
+| [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS | 669e8d93 | 2026-12-05 | |
 | [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | | | |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | | | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 140: unexpected '(', expecting ')'. |
