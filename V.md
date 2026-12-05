@@ -29,7 +29,7 @@
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS | 2350 | 1996-05-09 | f24fdca5 | 2026-12-05 | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | PASS | 2429 | 1995-05-29 | 0adc966d | 2026-12-05 | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS | 2954 | 1998-06-01 | b1ca12dc | 2026-12-05 | |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | FAIL | | | | | Unterminated (help). Syntax: Install ViewCSV line 30: unexpected DEFAULT. |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | ? | FAIL | 3442 | 2014-03-09 | e0695f77 | 2026-12-05 | Unterminated (help). Syntax: Install ViewCSV line 30: unexpected DEFAULT. |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | PASS | | | | | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | PASS | | | | | |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | PASS | | | | | |
