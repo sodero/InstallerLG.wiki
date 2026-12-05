@@ -108,6 +108,7 @@
 | [AWeb_APL34_full_040](http://aminet.net/comm/www/AWeb_APL34_full_040.lha) | ? | PASS | 3128 | 2020-07-25 | 0e7ae52e | 2026-12-06 | |
 | [AWeb_APL34_full_060](http://aminet.net/comm/www/AWeb_APL34_full_060.lha) | ? | PASS | 2901 | 2020-07-25 | 325b277f | 2026-12-06 | |
 | [AWeb_APL34_full_MOS](http://aminet.net/comm/www/AWeb_APL34_full_MOS.lha) | ? | PASS | 2612 | 2020-07-25 | 64f53e1d | 2026-12-06 | |
+| [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | ? | PASS | 528 | 2026-08-30 | 388e32d9 | 2026-12-06 | |
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS | 5059 | 2020-12-11 | be92feae | 2026-12-06 | |
 | [AmiBlocks-AmiCC23-free](http://aminet.net/dev/c/AmiBlocks-AmiCC23-free.lha) | ? | PASS | 1045 | 2026-08-14 | 9ef125a2 | 2026-12-06 | |
 | [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | ? | PASS | 403 | 2026-11-20 | 6ded31ee | 2026-12-06 | |
