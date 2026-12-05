@@ -140,7 +140,7 @@
 | [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | ? | PASS | 2125 | 2000-10-09 | 6d5c329e | 2026-12-05 | |
 | [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | ? | PASS | 2085 | 2000-04-07 | 8aaeca3e | 2026-12-05 | |
 | [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | ? | PASS | 2067 | 2000-04-07 | fa225f6a | 2026-12-05 | |
-| [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | ? | PASS | | | | | |
+| [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | ? | PASS | 2010 | 1998-02-23 | 693cdf8e | 2026-12-05 | |
 | [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | ? | FAIL | | | | | Syntax: CGXV3_Install line 604: unexpected PROMPT. (+1 more) |
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | ? | FAIL | | | | | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
 | [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | ? | FAIL | | | | | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
