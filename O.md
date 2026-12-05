@@ -27,7 +27,7 @@
 | [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | PASS | |
 | [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | PASS | |
 | [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS | PASS | |
-| [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | ? | |
+| [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | PASS | |
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | ? | |
 | [obvious](http://aminet.net/game/data/obvious.lha) | ? | ? | |
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | ? | |
