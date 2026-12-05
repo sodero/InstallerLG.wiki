@@ -200,7 +200,7 @@
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | PASS | 2152 | 1995-06-08 | 3f33fdf6 | 2026-12-05 | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS | 1950 | 1995-09-21 | 712a3717 | 2026-12-05 | |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS | 2114 | 1998-03-26 | 5cd755e3 | 2026-12-05 | |
-| [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS | | | | | |
+| [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS | 2041 | 1998-11-03 | b7701359 | 2026-12-05 | |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | PASS | | | | | |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | | | | | |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS | | | | | |
