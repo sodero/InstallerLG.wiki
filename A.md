@@ -194,7 +194,7 @@
 | [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS | PASS | |
 | [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS | PASS | |
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | ? | |
-| [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | ? | |
+| [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | PASS | |
 | [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | ? | |
 | [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | ? | |
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | ? | |
