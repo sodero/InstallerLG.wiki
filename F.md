@@ -96,7 +96,7 @@
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | PASS | |
 | [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS | |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | PASS | |
-| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | ? | |
+| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | ? | |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | ? | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | ? | |
