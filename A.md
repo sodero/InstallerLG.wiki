@@ -171,7 +171,7 @@
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | ? | |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS | |
 | [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS | |
-| [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | ? | |
+| [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS | |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | ? | |
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | ? | |
 | [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | ? | |
