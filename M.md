@@ -323,7 +323,7 @@
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | ? | |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | ? | |
-| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | ? | |
+| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | ? | |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | ? | |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | ? | |
