@@ -16,7 +16,7 @@
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS | |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS | PASS | |
 | [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | PASS | |
-| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | ? | |
+| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | PASS | |
 | [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | SUCCESS | ? | |
 | [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | SUCCESS | ? | |
 | [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS | ? | |
