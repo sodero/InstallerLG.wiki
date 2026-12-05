@@ -76,7 +76,7 @@
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS | |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS | |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | PASS | |
-| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | ? | |
+| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS | |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | ? | |
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | ? | |
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | ? | |
