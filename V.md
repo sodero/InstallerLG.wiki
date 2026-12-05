@@ -79,7 +79,7 @@
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | ? | |
-| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | ? | |
+| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | ? | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | |
 | [visualed](http://aminet.net/dev/e/visualed.lha) | ? | ? | |
