@@ -1,136 +1,136 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | PASS | | | |
-| [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | PASS | | | |
-| [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | PASS | | | |
-| [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS | PASS | | | |
-| [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | PASS | | | |
-| [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | ? | PASS | | | |
-| [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | ? | PASS | | | |
-| [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | ? | PASS | | | |
-| [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | ? | PASS | | | |
-| [EDm_game](http://aminet.net/game/role/EDm_game.lha) | ? | ? | | | |
-| [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | PASS | | | |
-| [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | ? | PASS | | | |
-| [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | ? | ? | | | |
-| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS | | | |
-| [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS | PASS | | | |
-| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | PASS | | | |
-| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | PASS | | | |
-| [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | SUCCESS | PASS | | | |
-| [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | SUCCESS | PASS | | | |
-| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS | PASS | | | |
-| [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | SUCCESS | PASS | | | |
-| [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | SUCCESS | PASS | | | |
-| [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS | PASS | | | |
-| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | PASS | | | |
-| [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS | PASS | | | |
-| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | PASS | | | |
-| [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | PASS | | | |
-| [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | PASS | | | |
-| [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | FAIL | | | Syntax: Update-ETW line 133: unexpected '(', expecting ')'. |
-| [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | FAIL | | | Syntax: Install-EasyVideo line 206: unexpected HELP. |
-| [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | PASS | | | |
-| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | FAIL | | | Syntax: Instalador line 621: unexpected SET. |
-| [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | | | |
-| [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | FAIL | | | Syntax: Instalador line 527: unexpected SET. |
-| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | | | |
-| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS | | | |
-| [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS | | | |
-| [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS | | | |
-| [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS | | | |
-| [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS | | | |
-| [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | | | |
-| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | FAIL | | | Syntax: Install line 42: unexpected '(', expecting ')'. |
-| [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | PASS | | | |
-| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | PASS | | | |
-| [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | PASS | | | |
-| [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | PASS | | | |
-| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | | | |
-| [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | PASS | | | |
-| [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | | | |
-| [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | | | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
-| [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | | | |
-| [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | FAIL | | | Syntax: Install line 266: unexpected DEFAULT. |
-| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | FAIL | | | Unterminated (choices). Syntax: Install line 266: unexpected DEFAULT. |
-| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS | | | |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | FAIL | | | Syntax: Install-EasyVideo line 251: unexpected HELP. |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | FAIL | | | Unterminated (prompt). Syntax: Install-EasyVideo line 251: unexpected HELP. |
-| [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS | | | |
-| [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | FAIL | | | Syntax: Install line 266: unexpected DEFAULT. |
-| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS | | | |
-| [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | PASS | | | |
-| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | PASS | | | |
-| [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS | | | |
-| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS | | | |
-| [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | PASS | | | |
-| [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | PASS | | | |
-| [Emperor](http://aminet.net/dev/c/Emperor.lha) | ? | PASS | | | |
-| [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | ? | PASS | | | |
-| [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | ? | PASS | | | |
-| [EngClock86](http://aminet.net/util/time/EngClock86.lha) | ? | PASS | | | |
-| [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS | | | |
-| [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS | | | |
-| [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | PASS | | | |
-| [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | | | |
-| [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS | | | |
-| [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | | | |
-| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | PASS | | | |
-| [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | | | |
-| [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | | | |
-| [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | | | |
-| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | PASS | | | |
-| [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS | | | |
-| [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | PASS | | | |
-| [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS | | | |
-| [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | PASS | | | |
-| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | PASS | | | |
-| [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | FAIL | | | Syntax: install line 682: unexpected SAFE. |
-| [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | FAIL | | | Syntax: Install line 682: unexpected SAFE. |
-| [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | FAIL | | | Syntax: Install_EvilsDOOM_DEMO line 65: unexpected INCLUDE. |
-| [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS | | | |
-| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS | | | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | | | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | | | |
-| [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | PASS | | | |
-| [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | PASS | | | |
-| [Executive](http://aminet.net/util/misc/Executive.lha) | ? | PASS | | | |
-| [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | ? | PASS | | | |
-| [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | ? | PASS | | | |
-| [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | PASS | | | |
-| [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | ? | PASS | | | |
-| [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | PASS | | | |
-| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | PASS | | | |
-| [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | PASS | | | |
-| [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | PASS | | | |
-| [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | PASS | | | |
-| [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | PASS | | | |
-| [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | PASS | | | |
-| [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | PASS | | | |
-| [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | PASS | | | |
-| [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | ? | PASS | | | |
-| [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | PASS | | | |
-| [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | | | |
-| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | | | |
-| [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | PASS | | | |
-| [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | | | |
-| [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | | | |
-| [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS | | | |
-| [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | | | |
-| [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS | | | |
-| [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | | | |
-| [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS | | | |
-| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS | | | |
-| [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | PASS | | | |
-| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | | | |
-| [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | PASS | | | |
-| [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | | | |
-| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | | | |
-| [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | | | |
-| [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | | | |
-| [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | | | |
-| [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | FAIL | | | Syntax: Execute64.install line 559: unexpected INFOS, expecting ALL. |
-| [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | PASS | | | |
-| [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? | | | |
-| [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS | PASS | | | |
-| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | PASS | | | | | |
+| [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | PASS | | | | | |
+| [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | PASS | | | | | |
+| [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS | PASS | | | | | |
+| [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | PASS | | | | | |
+| [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | ? | PASS | | | | | |
+| [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | ? | PASS | | | | | |
+| [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | ? | PASS | | | | | |
+| [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | ? | PASS | | | | | |
+| [EDm_game](http://aminet.net/game/role/EDm_game.lha) | ? | ? | | | | | |
+| [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | PASS | | | | | |
+| [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | ? | PASS | | | | | |
+| [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | ? | ? | | | | | |
+| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS | | | | | |
+| [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS | PASS | | | | | |
+| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | PASS | | | | | |
+| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | PASS | | | | | |
+| [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | SUCCESS | PASS | | | | | |
+| [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | SUCCESS | PASS | | | | | |
+| [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS | PASS | | | | | |
+| [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | SUCCESS | PASS | | | | | |
+| [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | SUCCESS | PASS | | | | | |
+| [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS | PASS | | | | | |
+| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | PASS | | | | | |
+| [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS | PASS | | | | | |
+| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | PASS | | | | | |
+| [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | PASS | | | | | |
+| [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | PASS | | | | | |
+| [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | FAIL | | | | | Syntax: Update-ETW line 133: unexpected '(', expecting ')'. |
+| [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | FAIL | | | | | Syntax: Install-EasyVideo line 206: unexpected HELP. |
+| [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | PASS | | | | | |
+| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | FAIL | | | | | Syntax: Instalador line 621: unexpected SET. |
+| [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | | | | | |
+| [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | FAIL | | | | | Syntax: Instalador line 527: unexpected SET. |
+| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | | | | | |
+| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS | | | | | |
+| [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS | | | | | |
+| [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS | | | | | |
+| [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS | | | | | |
+| [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS | | | | | |
+| [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | | | | | |
+| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | FAIL | | | | | Syntax: Install line 42: unexpected '(', expecting ')'. |
+| [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | PASS | | | | | |
+| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | PASS | | | | | |
+| [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | PASS | | | | | |
+| [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | PASS | | | | | |
+| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | | | | | |
+| [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | PASS | | | | | |
+| [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | | | | | |
+| [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | | | | | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
+| [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | | | | | |
+| [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | FAIL | | | | | Syntax: Install line 266: unexpected DEFAULT. |
+| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | FAIL | | | | | Unterminated (choices). Syntax: Install line 266: unexpected DEFAULT. |
+| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS | | | | | |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | FAIL | | | | | Syntax: Install-EasyVideo line 251: unexpected HELP. |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | FAIL | | | | | Unterminated (prompt). Syntax: Install-EasyVideo line 251: unexpected HELP. |
+| [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS | | | | | |
+| [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | FAIL | | | | | Syntax: Install line 266: unexpected DEFAULT. |
+| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS | | | | | |
+| [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | PASS | | | | | |
+| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | PASS | | | | | |
+| [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS | | | | | |
+| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS | | | | | |
+| [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | PASS | | | | | |
+| [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | PASS | | | | | |
+| [Emperor](http://aminet.net/dev/c/Emperor.lha) | ? | PASS | | | | | |
+| [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | ? | PASS | | | | | |
+| [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | ? | PASS | | | | | |
+| [EngClock86](http://aminet.net/util/time/EngClock86.lha) | ? | PASS | | | | | |
+| [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS | | | | | |
+| [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS | | | | | |
+| [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | PASS | | | | | |
+| [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | | | | | |
+| [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS | | | | | |
+| [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | | | | | |
+| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | PASS | | | | | |
+| [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | | | | | |
+| [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | | | | | |
+| [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | | | | | |
+| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | PASS | | | | | |
+| [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS | | | | | |
+| [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | PASS | | | | | |
+| [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS | | | | | |
+| [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | PASS | | | | | |
+| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | PASS | | | | | |
+| [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | FAIL | | | | | Syntax: install line 682: unexpected SAFE. |
+| [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | FAIL | | | | | Syntax: Install line 682: unexpected SAFE. |
+| [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | FAIL | | | | | Syntax: Install_EvilsDOOM_DEMO line 65: unexpected INCLUDE. |
+| [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS | | | | | |
+| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS | | | | | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | | | | | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | | | | | |
+| [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | PASS | | | | | |
+| [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | PASS | | | | | |
+| [Executive](http://aminet.net/util/misc/Executive.lha) | ? | PASS | | | | | |
+| [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | ? | PASS | | | | | |
+| [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | ? | PASS | | | | | |
+| [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | PASS | | | | | |
+| [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | ? | PASS | | | | | |
+| [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | PASS | | | | | |
+| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | PASS | | | | | |
+| [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | PASS | | | | | |
+| [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | PASS | | | | | |
+| [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | PASS | | | | | |
+| [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | PASS | | | | | |
+| [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | PASS | | | | | |
+| [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | PASS | | | | | |
+| [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | PASS | | | | | |
+| [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | ? | PASS | | | | | |
+| [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | PASS | | | | | |
+| [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | | | | | |
+| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | | | | | |
+| [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | PASS | | | | | |
+| [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | | | | | |
+| [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | | | | | |
+| [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS | | | | | |
+| [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | | | | | |
+| [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS | | | | | |
+| [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | | | | | |
+| [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS | | | | | |
+| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS | | | | | |
+| [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | PASS | | | | | |
+| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | | | | | |
+| [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | PASS | | | | | |
+| [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | | | | | |
+| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | | | | | |
+| [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | | | | | |
+| [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | | | | | |
+| [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | | | | | |
+| [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | FAIL | | | | | Syntax: Execute64.install line 559: unexpected INFOS, expecting ALL. |
+| [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | PASS | | | | | |
+| [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? | | | | | |
+| [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS | PASS | | | | | |
+| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS | PASS | | | | | |

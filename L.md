@@ -1,83 +1,83 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | PASS | | | |
-| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | PASS | | | |
-| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | PASS | | | |
-| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS | | | |
-| [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | PASS | | | |
-| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | | | |
-| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | | | |
-| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | | | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
-| [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | | | |
-| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | | | |
-| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | | | |
-| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | | | |
-| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | | | |
-| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS | | | |
-| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | PASS | | | |
-| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | | | |
-| [Latin](http://aminet.net/text/misc/Latin.lha) | ? | PASS | | | |
-| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | | | |
-| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | | | |
-| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS | | | |
-| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | PASS | | | |
-| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | | | |
-| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | PASS | | | |
-| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | PASS | | | |
-| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | PASS | | | |
-| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | PASS | | | |
-| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS | | | |
-| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | PASS | | | |
-| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | PASS | | | |
-| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | FAIL | | | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
-| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | PASS | | | |
-| [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS | | | |
-| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS | | | |
-| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | PASS | | | |
-| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | | | |
-| [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | FAIL | | | Syntax: Instalacja line 98: unexpected CHOICES. |
-| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS | | | |
-| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | PASS | | | |
-| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | PASS | | | |
-| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | PASS | | | |
-| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | PASS | | | |
-| [Login](http://aminet.net/comm/irc/Login.lha) | ? | PASS | | | |
-| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | PASS | | | |
-| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | | | |
-| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS | | | |
-| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | | | |
-| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | | | |
-| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | | | |
-| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | | | |
-| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | | | |
-| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | | | |
-| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | PASS | | | |
-| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS | | | |
-| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | PASS | | | |
-| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | FAIL | | | Syntax: install line 348: unexpected NOREQ. |
-| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | | | |
-| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS | | | |
-| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | | | |
-| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | | | |
-| [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS | | | |
-| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS | | | |
-| [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | PASS | | | |
-| [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | PASS | | | |
-| [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | PASS | | | |
-| [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | PASS | | | |
-| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? | | | |
-| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS | | | |
-| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | | | |
-| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | | | |
-| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | | | |
-| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | | | |
-| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS | | | |
-| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | | | |
-| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | FAIL | | | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
-| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | | | |
-| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | PASS | | | |
-| [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | PASS | | | |
-| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | PASS | | | |
-| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | PASS | | | |
-| [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | PASS | | | |
-| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | PASS | | | | | |
+| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | PASS | | | | | |
+| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | PASS | | | | | |
+| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS | | | | | |
+| [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | PASS | | | | | |
+| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | | | | | |
+| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | | | | | |
+| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | | | | | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
+| [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | | | | | |
+| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | | | | | |
+| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | | | | | |
+| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | | | | | |
+| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | | | | | |
+| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS | | | | | |
+| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | PASS | | | | | |
+| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | | | | | |
+| [Latin](http://aminet.net/text/misc/Latin.lha) | ? | PASS | | | | | |
+| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | | | | | |
+| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | | | | | |
+| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS | | | | | |
+| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | PASS | | | | | |
+| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | | | | | |
+| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | PASS | | | | | |
+| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | PASS | | | | | |
+| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | PASS | | | | | |
+| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | PASS | | | | | |
+| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS | | | | | |
+| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | PASS | | | | | |
+| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | PASS | | | | | |
+| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | FAIL | | | | | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
+| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | PASS | | | | | |
+| [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS | | | | | |
+| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS | | | | | |
+| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | PASS | | | | | |
+| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | | | | | |
+| [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | FAIL | | | | | Syntax: Instalacja line 98: unexpected CHOICES. |
+| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS | | | | | |
+| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | PASS | | | | | |
+| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | PASS | | | | | |
+| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | PASS | | | | | |
+| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | PASS | | | | | |
+| [Login](http://aminet.net/comm/irc/Login.lha) | ? | PASS | | | | | |
+| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | PASS | | | | | |
+| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | | | | | |
+| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS | | | | | |
+| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | | | | | |
+| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | | | | | |
+| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | | | | | |
+| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | | | | | |
+| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | | | | | |
+| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | | | | | |
+| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | PASS | | | | | |
+| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS | | | | | |
+| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | PASS | | | | | |
+| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | FAIL | | | | | Syntax: install line 348: unexpected NOREQ. |
+| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | | | | | |
+| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS | | | | | |
+| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | | | | | |
+| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | | | | | |
+| [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS | | | | | |
+| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS | | | | | |
+| [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | PASS | | | | | |
+| [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | PASS | | | | | |
+| [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | PASS | | | | | |
+| [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | PASS | | | | | |
+| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? | | | | | |
+| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS | | | | | |
+| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | | | | | |
+| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | | | | | |
+| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | | | | | |
+| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | | | | | |
+| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS | | | | | |
+| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | | | | | |
+| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | FAIL | | | | | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
+| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | | | | | |
+| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | PASS | | | | | |
+| [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | PASS | | | | | |
+| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | PASS | | | | | |
+| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | PASS | | | | | |
+| [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | PASS | | | | | |
+| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | PASS | | | | | |

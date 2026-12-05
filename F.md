@@ -1,168 +1,168 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | ? | PASS | | | |
-| [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | ? | PASS | | | |
-| [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | ? | PASS | | | |
-| [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | ? | PASS | | | |
-| [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | ? | PASS | | | |
-| [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | ? | PASS | | | |
-| [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | ? | PASS | | | |
-| [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS | | | |
-| [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS | | | |
-| [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | ? | PASS | | | |
-| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS | | | |
-| [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | PASS | | | |
-| [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 159: unexpected DEST, expecting ALL. |
-| [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | FAIL | | | Syntax: akDT_Install line 146: unexpected DEST, expecting ALL. |
-| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | | | |
-| [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS | | | |
-| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
-| [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | | | |
-| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS | | | |
-| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | | | |
-| [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS | | | |
-| [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | PASS | | | |
-| [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | PASS | | | |
-| [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | PASS | | | |
-| [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | ? | PASS | | | |
-| [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | ? | PASS | | | |
-| [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | PASS | | | |
-| [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | ? | PASS | | | |
-| [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | ? | PASS | | | |
-| [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | ? | PASS | | | |
-| [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | ? | PASS | | | |
-| [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | ? | PASS | | | |
-| [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | ? | PASS | | | |
-| [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | ? | PASS | | | |
-| [FS_MultiPack02](http://aminet.net/game/data/FS_MultiPack02.lha) | ? | PASS | | | |
-| [FS_MultiPack03](http://aminet.net/game/data/FS_MultiPack03.lha) | ? | PASS | | | |
-| [FS_MultiPack04](http://aminet.net/game/data/FS_MultiPack04.lha) | ? | PASS | | | |
-| [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | ? | PASS | | | |
-| [FS_MultiPack06](http://aminet.net/game/data/FS_MultiPack06.lha) | ? | PASS | | | |
-| [FS_MultiPack07](http://aminet.net/game/data/FS_MultiPack07.lha) | ? | PASS | | | |
-| [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | ? | PASS | | | |
-| [FS_Nightfall](http://aminet.net/game/data/FS_Nightfall.lha) | ? | PASS | | | |
-| [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | ? | PASS | | | |
-| [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | PASS | | | |
-| [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | ? | PASS | | | |
-| [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | PASS | | | |
-| [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | PASS | | | |
-| [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | PASS | | | |
-| [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | PASS | | | |
-| [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | PASS | | | |
-| [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS | | | |
-| [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS | | | |
-| [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | PASS | | | |
-| [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | PASS | | | |
-| [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | PASS | | | |
-| [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | ? | PASS | | | |
-| [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | ? | PASS | | | |
-| [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | PASS | | | |
-| [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | ? | PASS | | | |
-| [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | PASS | | | |
-| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | PASS | | | |
-| [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | SUCCESS | PASS | | | |
-| [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | PASS | | | |
-| [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | ? | PASS | | | |
-| [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | ? | PASS | | | |
-| [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | ? | PASS | | | |
-| [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | ? | PASS | | | |
-| [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | ? | PASS | | | |
-| [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | PASS | | | |
-| [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS | | | |
-| [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS | PASS | | | |
-| [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS | | | |
-| [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | PASS | | | |
-| [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | PASS | | | |
-| [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS | | | |
-| [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | PASS | | | |
-| [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | PASS | | | |
-| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | PASS | | | |
-| [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS | | | |
-| [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | ? | PASS | | | |
-| [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS | | | |
-| [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | ? | PASS | | | |
-| [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | ? | PASS | | | |
-| [FatePL](http://aminet.net/game/role/FatePL.lha) | ? | PASS | | | |
-| [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | ? | PASS | | | |
-| [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | ? | PASS | | | |
-| [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | SUCCESS | PASS | | | |
-| [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | PASS | | | |
-| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | PASS | | | |
-| [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS | ? | | | |
-| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | PASS | | | |
-| [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | PASS | | | |
-| [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | PASS | | | |
-| [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | PASS | | | |
-| [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS | | | |
-| [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | PASS | | | |
-| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | | | |
-| [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | PASS | | | |
-| [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | PASS | | | |
-| [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | PASS | | | |
-| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | PASS | | | Sound isn't supported. |
-| [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | PASS | | | |
-| [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | PASS | | | |
-| [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | | | |
-| [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS | | | |
-| [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | | | |
-| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | | | |
-| [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS | | | |
-| [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | | | |
-| [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | PASS | | | |
-| [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | PASS | | | |
-| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | FAIL | | | (all) in (dest). Syntax: Install line 104: unexpected '(', expecting ')'. |
-| [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS | | | |
-| [French](http://aminet.net/text/misc/French.lha) | ? | PASS | | | |
-| [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | PASS | | | |
-| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS | | | |
-| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | | | |
-| [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS | | | |
-| [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | FAILURE | FAIL | | | Unterminated (choices). Syntax: INSTALL line 225: unexpected HELP. |
-| [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS | | | |
-| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS | | | |
-| [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | ? | PASS | | | |
-| [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | PASS | | | |
-| [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | PASS | | | |
-| [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | ? | PASS | | | |
-| [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS | PASS | | | |
-| [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | PASS | | | |
-| [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | ? | PASS | | | |
-| [fback](http://aminet.net/disk/bakup/fback.lha) | ? | PASS | | | |
-| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | FAIL | | | Syntax: Install_FDA-upd line 151: unexpected SAFE. |
-| [fda](http://aminet.net/disk/cache/fda.lha) | ? | FAIL | | | Syntax: Install_FDA line 447: unexpected SAFE. |
-| [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS | | | |
-| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS | | | |
-| [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | FAIL | | | Syntax: Install-Flashback line 46: unexpected HELP. |
-| [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS | | | |
-| [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | PASS | | | |
-| [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | PASS | | | |
-| [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | FAIL | | | Syntax: Install-FMQWK line 112: unexpected SAFE. |
-| [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | PASS | | | |
-| [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | PASS | | | |
-| [format171](http://aminet.net/util/sys/format171.lha) | ? | PASS | | | |
-| [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | ? | PASS | | | |
-| [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS | ? | | | |
-| [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS | ? | | | |
-| [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS | ? | | | |
-| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS | PASS | | | |
-| [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | PASS | | | |
-| [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | PASS | | | |
-| [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS | | | |
-| [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | ? | PASS | | | |
-| [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | ? | PASS | | | |
-| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL | | | Syntax: install-ftree line 83: unexpected SYM at 'icons'. |
-| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | ? | PASS | | | |
-| [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | PASS | | | |
-| [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | PASS | | | |
-| [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | ? | PASS | | | |
-| [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | PASS | | | |
-| [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | ? | PASS | | | |
-| [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | ? | PASS | | | |
-| [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | ? | PASS | | | |
-| [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | ? | PASS | | | |
-| [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | ? | PASS | | | |
-| [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | ? | PASS | | | |
-| [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | ? | PASS | | | |
-| [fw9730r1](http://aminet.net/text/fwrit/fw9730r1.lha) | ? | PASS | | | |
-| [fxPAINT10Demo](http://aminet.net/gfx/edit/fxPAINT10Demo.lha) | ? | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | ? | PASS | | | | | |
+| [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | ? | PASS | | | | | |
+| [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | ? | PASS | | | | | |
+| [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | ? | PASS | | | | | |
+| [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | ? | PASS | | | | | |
+| [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | ? | PASS | | | | | |
+| [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | ? | PASS | | | | | |
+| [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS | | | | | |
+| [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS | | | | | |
+| [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | ? | PASS | | | | | |
+| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS | | | | | |
+| [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | PASS | | | | | |
+| [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | FAIL | | | | | Syntax: akDT_Install line 159: unexpected DEST, expecting ALL. |
+| [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | FAIL | | | | | Syntax: akDT_Install line 146: unexpected DEST, expecting ALL. |
+| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | | | | | |
+| [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS | | | | | |
+| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | FAIL | | | | | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
+| [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | | | | | |
+| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS | | | | | |
+| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | | | | | |
+| [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS | | | | | |
+| [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | PASS | | | | | |
+| [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | PASS | | | | | |
+| [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | PASS | | | | | |
+| [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | ? | PASS | | | | | |
+| [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | ? | PASS | | | | | |
+| [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | PASS | | | | | |
+| [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | ? | PASS | | | | | |
+| [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | ? | PASS | | | | | |
+| [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | ? | PASS | | | | | |
+| [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | ? | PASS | | | | | |
+| [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | ? | PASS | | | | | |
+| [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | ? | PASS | | | | | |
+| [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | ? | PASS | | | | | |
+| [FS_MultiPack02](http://aminet.net/game/data/FS_MultiPack02.lha) | ? | PASS | | | | | |
+| [FS_MultiPack03](http://aminet.net/game/data/FS_MultiPack03.lha) | ? | PASS | | | | | |
+| [FS_MultiPack04](http://aminet.net/game/data/FS_MultiPack04.lha) | ? | PASS | | | | | |
+| [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | ? | PASS | | | | | |
+| [FS_MultiPack06](http://aminet.net/game/data/FS_MultiPack06.lha) | ? | PASS | | | | | |
+| [FS_MultiPack07](http://aminet.net/game/data/FS_MultiPack07.lha) | ? | PASS | | | | | |
+| [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | ? | PASS | | | | | |
+| [FS_Nightfall](http://aminet.net/game/data/FS_Nightfall.lha) | ? | PASS | | | | | |
+| [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | ? | PASS | | | | | |
+| [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | PASS | | | | | |
+| [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | ? | PASS | | | | | |
+| [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | PASS | | | | | |
+| [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | PASS | | | | | |
+| [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | PASS | | | | | |
+| [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | PASS | | | | | |
+| [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | PASS | | | | | |
+| [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS | | | | | |
+| [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS | | | | | |
+| [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | PASS | | | | | |
+| [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | PASS | | | | | |
+| [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | PASS | | | | | |
+| [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | ? | PASS | | | | | |
+| [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | ? | PASS | | | | | |
+| [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | PASS | | | | | |
+| [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | ? | PASS | | | | | |
+| [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | PASS | | | | | |
+| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | PASS | | | | | |
+| [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | SUCCESS | PASS | | | | | |
+| [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | PASS | | | | | |
+| [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | ? | PASS | | | | | |
+| [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | ? | PASS | | | | | |
+| [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | ? | PASS | | | | | |
+| [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | ? | PASS | | | | | |
+| [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | ? | PASS | | | | | |
+| [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | PASS | | | | | |
+| [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS | | | | | |
+| [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS | PASS | | | | | |
+| [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS | | | | | |
+| [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | PASS | | | | | |
+| [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | PASS | | | | | |
+| [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS | | | | | |
+| [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | PASS | | | | | |
+| [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | PASS | | | | | |
+| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | PASS | | | | | |
+| [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS | | | | | |
+| [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | ? | PASS | | | | | |
+| [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS | | | | | |
+| [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | ? | PASS | | | | | |
+| [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | ? | PASS | | | | | |
+| [FatePL](http://aminet.net/game/role/FatePL.lha) | ? | PASS | | | | | |
+| [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | ? | PASS | | | | | |
+| [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | ? | PASS | | | | | |
+| [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | SUCCESS | PASS | | | | | |
+| [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | PASS | | | | | |
+| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | PASS | | | | | |
+| [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS | ? | | | | | |
+| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | PASS | | | | | |
+| [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | PASS | | | | | |
+| [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | PASS | | | | | |
+| [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | PASS | | | | | |
+| [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS | | | | | |
+| [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | PASS | | | | | |
+| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | | | | | |
+| [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | PASS | | | | | |
+| [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | PASS | | | | | |
+| [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | PASS | | | | | |
+| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | PASS | | | | | Sound isn't supported. |
+| [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | PASS | | | | | |
+| [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | PASS | | | | | |
+| [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | | | | | |
+| [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS | | | | | |
+| [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | | | | | |
+| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | | | | | |
+| [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS | | | | | |
+| [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | | | | | |
+| [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | PASS | | | | | |
+| [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | PASS | | | | | |
+| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | FAIL | | | | | (all) in (dest). Syntax: Install line 104: unexpected '(', expecting ')'. |
+| [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS | | | | | |
+| [French](http://aminet.net/text/misc/French.lha) | ? | PASS | | | | | |
+| [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | PASS | | | | | |
+| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS | | | | | |
+| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | | | | | |
+| [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS | | | | | |
+| [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | FAILURE | FAIL | | | | | Unterminated (choices). Syntax: INSTALL line 225: unexpected HELP. |
+| [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS | | | | | |
+| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS | | | | | |
+| [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | ? | PASS | | | | | |
+| [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | PASS | | | | | |
+| [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | PASS | | | | | |
+| [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | ? | PASS | | | | | |
+| [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS | PASS | | | | | |
+| [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | PASS | | | | | |
+| [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | ? | PASS | | | | | |
+| [fback](http://aminet.net/disk/bakup/fback.lha) | ? | PASS | | | | | |
+| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | FAIL | | | | | Syntax: Install_FDA-upd line 151: unexpected SAFE. |
+| [fda](http://aminet.net/disk/cache/fda.lha) | ? | FAIL | | | | | Syntax: Install_FDA line 447: unexpected SAFE. |
+| [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS | | | | | |
+| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS | | | | | |
+| [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | FAIL | | | | | Syntax: Install-Flashback line 46: unexpected HELP. |
+| [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS | | | | | |
+| [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | PASS | | | | | |
+| [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | PASS | | | | | |
+| [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | FAIL | | | | | Syntax: Install-FMQWK line 112: unexpected SAFE. |
+| [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | PASS | | | | | |
+| [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | PASS | | | | | |
+| [format171](http://aminet.net/util/sys/format171.lha) | ? | PASS | | | | | |
+| [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | ? | PASS | | | | | |
+| [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS | ? | | | | | |
+| [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS | ? | | | | | |
+| [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS | ? | | | | | |
+| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS | PASS | | | | | |
+| [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | PASS | | | | | |
+| [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | PASS | | | | | |
+| [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS | | | | | |
+| [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | ? | PASS | | | | | |
+| [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | ? | PASS | | | | | |
+| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL | | | | | Syntax: install-ftree line 83: unexpected SYM at 'icons'. |
+| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | ? | PASS | | | | | |
+| [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | PASS | | | | | |
+| [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | PASS | | | | | |
+| [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | ? | PASS | | | | | |
+| [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | PASS | | | | | |
+| [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | ? | PASS | | | | | |
+| [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | ? | PASS | | | | | |
+| [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | ? | PASS | | | | | |
+| [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | ? | PASS | | | | | |
+| [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | ? | PASS | | | | | |
+| [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | ? | PASS | | | | | |
+| [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | ? | PASS | | | | | |
+| [fw9730r1](http://aminet.net/text/fwrit/fw9730r1.lha) | ? | PASS | | | | | |
+| [fxPAINT10Demo](http://aminet.net/gfx/edit/fxPAINT10Demo.lha) | ? | PASS | | | | | |

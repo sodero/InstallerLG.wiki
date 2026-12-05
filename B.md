@@ -1,97 +1,97 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [BAH](http://aminet.net/text/edit/BAH.lha) | ? | PASS | fc7aeffc | 2026-12-05 | |
-| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | PASS | 4bece8a1 | 2026-12-05 | |
-| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS | 53f180f6 | 2026-12-05 | |
-| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS | cd645baf | 2026-12-05 | |
-| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS | 67454654 | 2026-12-05 | |
-| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS | 61a519e6 | 2026-12-05 | |
-| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | PASS | ffcdb0d5 | 2026-12-05 | |
-| [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS | 6160f50b | 2026-12-05 | |
-| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | PASS | e04320b8 | 2026-12-05 | |
-| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS | 1080a097 | 2026-12-05 | |
-| [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS | e1292997 | 2026-12-05 | |
-| [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | PASS | 167852d7 | 2026-12-05 | |
-| [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS | 16293434 | 2026-12-05 | |
-| [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | PASS | 32ddb854 | 2026-12-05 | |
-| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | PASS | 9b0503a8 | 2026-12-05 | |
-| [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | PASS | 0c11a981 | 2026-12-05 | |
-| [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | PASS | d2665508 | 2026-12-05 | |
-| [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | PASS | 61845a12 | 2026-12-05 | |
-| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | PASS | 333022eb | 2026-12-05 | |
-| [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | ? | PASS | 6e69ac6d | 2026-12-05 | |
-| [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | ? | PASS | 9c36b195 | 2026-12-05 | |
-| [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | ? | PASS | b97c04ad | 2026-12-05 | |
-| [Background](http://aminet.net/util/wb/Background.lha) | ? | PASS | 7cfb6a43 | 2026-12-05 | |
-| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | FAIL | 50762fe4 | 2026-12-05 | Syntax: Backup_Restore/Backup_Src_V3.20.lha.d/Install/Install-Backup line 238: unexpected STR, expecting '(' or ')' at ''newpath''. (+1 more) |
-| [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | PASS | c2f05a76 | 2026-12-05 | |
-| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS | 06cf5964 | 2026-12-05 | |
-| [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | PASS | 3ebe302c | 2026-12-05 | |
-| [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | PASS | d9a02808 | 2026-12-05 | |
-| [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | PASS | 485461c6 | 2026-12-05 | |
-| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | PASS | 6a828a2b | 2026-12-05 | |
-| [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | PASS | 816f4dfb | 2026-12-05 | |
-| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS | d6b889da | 2026-12-05 | |
-| [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | PASS | 039f0505 | 2026-12-05 | |
-| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | PASS | 52500221 | 2026-12-05 | |
-| [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | PASS | 985b1be1 | 2026-12-05 | |
-| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | PASS | 49af822e | 2026-12-05 | |
-| [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | PASS | 9e7b5797 | 2026-12-05 | |
-| [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | PASS | d94d771c | 2026-12-05 | |
-| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | 2bb56335 | 2026-12-05 | |
-| [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | f39be065 | 2026-12-05 | |
-| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS | ecec4408 | 2026-12-05 | |
-| [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | b98f03d9 | 2026-12-05 | |
-| [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | PASS | 0242cbfb | 2026-12-05 | |
-| [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | 21b1228b | 2026-12-05 | |
-| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | 3567c96c | 2026-12-05 | |
-| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | 705996da | 2026-12-05 | |
-| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | 16f6d7cc | 2026-12-05 | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | PASS | 28c3a78f | 2026-12-05 | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | 28c3a78f | 2026-12-05 | |
-| [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | PASS | b3f54d02 | 2026-12-05 | |
-| [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | ? | FAIL | 806c0c87 | 2026-12-05 | Options in (choices). Syntax: cgxv3_install line 602: unexpected PROMPT. |
-| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS | b977821b | 2026-12-05 | |
-| [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | PASS | 86a94509 | 2026-12-05 | |
-| [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | PASS | d693e4ae | 2026-12-05 | |
-| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | 9021bebd | 2026-12-05 | |
-| [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | 390d72cd | 2026-12-05 | |
-| [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | PASS | bb4d804c | 2026-12-05 | |
-| [BootController](http://aminet.net/util/boot/BootController.lha) | ? | PASS | 04c5adc4 | 2026-12-05 | |
-| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | PASS | 9829a7a5 | 2026-12-05 | |
-| [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | PASS | 64b2d44d | 2026-12-05 | |
-| [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | PASS | 152c12c4 | 2026-12-05 | |
-| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | PASS | 10491f58 | 2026-12-05 | |
-| [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | PASS | 6e081b85 | 2026-12-05 | |
-| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | PASS | b9efcec5 | 2026-12-05 | |
-| [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | PASS | 4641c334 | 2026-12-05 | |
-| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | PASS | 78bd7d3e | 2026-12-05 | |
-| [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | PASS | 24638ffd | 2026-12-05 | |
-| [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | PASS | 831ef822 | 2026-12-05 | |
-| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | PASS | e4b25d48 | 2026-12-05 | |
-| [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | PASS | 4c59eac4 | 2026-12-05 | |
-| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | ? | FAIL | d1427314 | 2026-12-05 | Garbage in (dest). Syntax: BurnGUI_Install line 137: unexpected SYM at 'destç'. |
-| [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | PASS | 84c2a52a | 2026-12-05 | |
-| [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | 45d01460 | 2026-12-05 | |
-| [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS | 5a1b63ac | 2026-12-05 | |
-| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | PASS | c80ddd18 | 2026-12-05 | |
-| [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS | e0b166e0 | 2026-12-05 | |
-| [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | PASS | b23a234e | 2026-12-05 | |
-| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS | ec952d62 | 2026-12-05 | |
-| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | f1270b69 | 2026-12-05 | |
-| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS | 31509fe4 | 2026-12-05 | |
-| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL | be3addac | 2026-12-05 | Syntax: Install line 49: unexpected SYM, expecting ')' at '#datatype'. |
-| [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS | 8e3e28f1 | 2026-12-05 | |
-| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | PASS | 49318d40 | 2026-12-05 | |
-| [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? | ab0dac6d | 2026-12-05 | |
-| [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | PASS | 579b2c30 | 2026-12-05 | |
-| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS | 881cf374 | 2026-12-05 | |
-| [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | 1dd5466c | 2026-12-05 | |
-| [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | 9ce125f8 | 2026-12-05 | |
-| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | 2aae2609 | 2026-12-05 | |
-| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | a1006ae9 | 2026-12-05 | |
-| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | d36a9415 | 2026-12-05 | |
-| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | 7e4612d9 | 2026-12-05 | |
-| [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS | 2efec859 | 2026-12-05 | |
-| [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | PASS | 7bc8a9b7 | 2026-12-05 | |
-| [bulder](http://aminet.net/game/misc/bulder.lha) | ? | PASS | 3eab3852 | 2026-12-05 | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [BAH](http://aminet.net/text/edit/BAH.lha) | ? | PASS | | | fc7aeffc | 2026-12-05 | |
+| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | PASS | | | 4bece8a1 | 2026-12-05 | |
+| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS | | | 53f180f6 | 2026-12-05 | |
+| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS | | | cd645baf | 2026-12-05 | |
+| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS | | | 67454654 | 2026-12-05 | |
+| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS | | | 61a519e6 | 2026-12-05 | |
+| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | PASS | | | ffcdb0d5 | 2026-12-05 | |
+| [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS | | | 6160f50b | 2026-12-05 | |
+| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | PASS | | | e04320b8 | 2026-12-05 | |
+| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS | | | 1080a097 | 2026-12-05 | |
+| [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS | | | e1292997 | 2026-12-05 | |
+| [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | PASS | | | 167852d7 | 2026-12-05 | |
+| [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS | | | 16293434 | 2026-12-05 | |
+| [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | PASS | | | 32ddb854 | 2026-12-05 | |
+| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | PASS | | | 9b0503a8 | 2026-12-05 | |
+| [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | PASS | | | 0c11a981 | 2026-12-05 | |
+| [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | PASS | | | d2665508 | 2026-12-05 | |
+| [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | PASS | | | 61845a12 | 2026-12-05 | |
+| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | PASS | | | 333022eb | 2026-12-05 | |
+| [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | ? | PASS | | | 6e69ac6d | 2026-12-05 | |
+| [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | ? | PASS | | | 9c36b195 | 2026-12-05 | |
+| [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | ? | PASS | | | b97c04ad | 2026-12-05 | |
+| [Background](http://aminet.net/util/wb/Background.lha) | ? | PASS | | | 7cfb6a43 | 2026-12-05 | |
+| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | FAIL | | | 50762fe4 | 2026-12-05 | Syntax: Backup_Restore/Backup_Src_V3.20.lha.d/Install/Install-Backup line 238: unexpected STR, expecting '(' or ')' at ''newpath''. (+1 more) |
+| [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | PASS | | | c2f05a76 | 2026-12-05 | |
+| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS | | | 06cf5964 | 2026-12-05 | |
+| [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | PASS | | | 3ebe302c | 2026-12-05 | |
+| [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | PASS | | | d9a02808 | 2026-12-05 | |
+| [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | PASS | | | 485461c6 | 2026-12-05 | |
+| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | PASS | | | 6a828a2b | 2026-12-05 | |
+| [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | PASS | | | 816f4dfb | 2026-12-05 | |
+| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS | | | d6b889da | 2026-12-05 | |
+| [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | PASS | | | 039f0505 | 2026-12-05 | |
+| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | PASS | | | 52500221 | 2026-12-05 | |
+| [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | PASS | | | 985b1be1 | 2026-12-05 | |
+| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | PASS | | | 49af822e | 2026-12-05 | |
+| [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | PASS | | | 9e7b5797 | 2026-12-05 | |
+| [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | PASS | | | d94d771c | 2026-12-05 | |
+| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | | | 2bb56335 | 2026-12-05 | |
+| [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | | | f39be065 | 2026-12-05 | |
+| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS | | | ecec4408 | 2026-12-05 | |
+| [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | | | b98f03d9 | 2026-12-05 | |
+| [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | PASS | | | 0242cbfb | 2026-12-05 | |
+| [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | | | 21b1228b | 2026-12-05 | |
+| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | | | 3567c96c | 2026-12-05 | |
+| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | | | 705996da | 2026-12-05 | |
+| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | | | 16f6d7cc | 2026-12-05 | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | PASS | | | 28c3a78f | 2026-12-05 | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | | | 28c3a78f | 2026-12-05 | |
+| [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | PASS | | | b3f54d02 | 2026-12-05 | |
+| [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | ? | FAIL | | | 806c0c87 | 2026-12-05 | Options in (choices). Syntax: cgxv3_install line 602: unexpected PROMPT. |
+| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS | | | b977821b | 2026-12-05 | |
+| [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | PASS | | | 86a94509 | 2026-12-05 | |
+| [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | PASS | | | d693e4ae | 2026-12-05 | |
+| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | | | 9021bebd | 2026-12-05 | |
+| [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | | | 390d72cd | 2026-12-05 | |
+| [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | PASS | | | bb4d804c | 2026-12-05 | |
+| [BootController](http://aminet.net/util/boot/BootController.lha) | ? | PASS | | | 04c5adc4 | 2026-12-05 | |
+| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | PASS | | | 9829a7a5 | 2026-12-05 | |
+| [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | PASS | | | 64b2d44d | 2026-12-05 | |
+| [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | PASS | | | 152c12c4 | 2026-12-05 | |
+| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | PASS | | | 10491f58 | 2026-12-05 | |
+| [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | PASS | | | 6e081b85 | 2026-12-05 | |
+| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | PASS | | | b9efcec5 | 2026-12-05 | |
+| [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | PASS | | | 4641c334 | 2026-12-05 | |
+| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | PASS | | | 78bd7d3e | 2026-12-05 | |
+| [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | PASS | | | 24638ffd | 2026-12-05 | |
+| [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | PASS | | | 831ef822 | 2026-12-05 | |
+| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | PASS | | | e4b25d48 | 2026-12-05 | |
+| [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | PASS | | | 4c59eac4 | 2026-12-05 | |
+| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | ? | FAIL | | | d1427314 | 2026-12-05 | Garbage in (dest). Syntax: BurnGUI_Install line 137: unexpected SYM at 'destç'. |
+| [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | PASS | | | 84c2a52a | 2026-12-05 | |
+| [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | | | 45d01460 | 2026-12-05 | |
+| [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS | | | 5a1b63ac | 2026-12-05 | |
+| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | PASS | | | c80ddd18 | 2026-12-05 | |
+| [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS | | | e0b166e0 | 2026-12-05 | |
+| [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | PASS | | | b23a234e | 2026-12-05 | |
+| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS | | | ec952d62 | 2026-12-05 | |
+| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | | | f1270b69 | 2026-12-05 | |
+| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS | | | 31509fe4 | 2026-12-05 | |
+| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL | | | be3addac | 2026-12-05 | Syntax: Install line 49: unexpected SYM, expecting ')' at '#datatype'. |
+| [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS | | | 8e3e28f1 | 2026-12-05 | |
+| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | PASS | | | 49318d40 | 2026-12-05 | |
+| [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? | | | ab0dac6d | 2026-12-05 | |
+| [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | PASS | | | 579b2c30 | 2026-12-05 | |
+| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS | | | 881cf374 | 2026-12-05 | |
+| [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | | | 1dd5466c | 2026-12-05 | |
+| [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | | | 9ce125f8 | 2026-12-05 | |
+| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | | | 2aae2609 | 2026-12-05 | |
+| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | | | a1006ae9 | 2026-12-05 | |
+| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | | | d36a9415 | 2026-12-05 | |
+| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | | | 7e4612d9 | 2026-12-05 | |
+| [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS | | | 2efec859 | 2026-12-05 | |
+| [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | PASS | | | 7bc8a9b7 | 2026-12-05 | |
+| [bulder](http://aminet.net/game/misc/bulder.lha) | ? | PASS | | | 3eab3852 | 2026-12-05 | |

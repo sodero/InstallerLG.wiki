@@ -1,357 +1,357 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | ? | PASS | | | |
-| [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS | PASS | | | |
-| [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | SUCCESS | PASS | | | |
-| [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | PASS | | | |
-| [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? | | | |
-| [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | PASS | | | |
-| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | PASS | | | |
-| [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | PASS | | | |
-| [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS | | | |
-| [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? | | | |
-| [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | FAIL | | | Syntax: Install-GenMailer line 87: unexpected SET. |
-| [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | PASS | | | |
-| [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | PASS | | | |
-| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | PASS | | | |
-| [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS | | | |
-| [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | PASS | | | |
-| [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | PASS | | | |
-| [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | ? | PASS | | | |
-| [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | SUCCESS | PASS | | | |
-| [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | PASS | | | |
-| [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | ? | PASS | | | |
-| [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | PASS | | | |
-| [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | PASS | | | |
-| [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | PASS | | | |
-| [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | SUCCESS | PASS | | | |
-| [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS | PASS | | | |
-| [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS | PASS | | | |
-| [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | SUCCESS | PASS | | | |
-| [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | SUCCESS | PASS | | | |
-| [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS | PASS | | | |
-| [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | SUCCESS | PASS | | | |
-| [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | PASS | | | |
-| [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | PASS | | | |
-| [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS | PASS | | | |
-| [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS | PASS | | | |
-| [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | PASS | | | |
-| [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | FAIL | | | Syntax: Install_SPLib line 16: unexpected SET. |
-| [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS | | | |
-| [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | | | |
-| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | | | |
-| [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | PASS | | | |
-| [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | | | |
-| [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL | | | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
-| [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | PASS | | | |
-| [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | PASS | | | |
-| [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | ? | PASS | | | |
-| [STFax3035Upd](http://aminet.net/comm/misc/STFax3035Upd.lha) | ? | PASS | | | |
-| [STFax3036Upd](http://aminet.net/comm/misc/STFax3036Upd.lha) | ? | PASS | | | |
-| [STFax3036bUpd](http://aminet.net/comm/misc/STFax3036bUpd.lha) | ? | PASS | | | |
-| [STFax3037Upd](http://aminet.net/comm/misc/STFax3037Upd.lha) | ? | PASS | | | |
-| [STFax3038Upd](http://aminet.net/comm/misc/STFax3038Upd.lha) | ? | PASS | | | |
-| [STFax31Upd](http://aminet.net/comm/misc/STFax31Upd.lha) | ? | PASS | | | |
-| [STFax32bUpd](http://aminet.net/comm/misc/STFax32bUpd.lha) | ? | PASS | | | |
-| [STFax33bUpd](http://aminet.net/comm/misc/STFax33bUpd.lha) | ? | PASS | | | |
-| [STFax34Upd](http://aminet.net/comm/misc/STFax34Upd.lha) | ? | PASS | | | |
-| [STFax35Upd](http://aminet.net/comm/misc/STFax35Upd.lha) | ? | PASS | | | |
-| [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | ? | PASS | | | |
-| [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | ? | PASS | | | |
-| [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | ? | PASS | | | |
-| [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | ? | PASS | | | |
-| [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | ? | PASS | | | |
-| [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | ? | PASS | | | |
-| [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | ? | PASS | | | |
-| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS | | | |
-| [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS | | | |
-| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | | | |
-| [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | | | |
-| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | | | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
-| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | | | |
-| [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | PASS | | | |
-| [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | | | |
-| [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | PASS | | | |
-| [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | PASS | | | |
-| [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | PASS | | | |
-| [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | PASS | | | |
-| [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | PASS | | | |
-| [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS | PASS | | | |
-| [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | PASS | | | |
-| [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | PASS | | | |
-| [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | PASS | | | |
-| [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | PASS | | | |
-| [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | PASS | | | |
-| [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS | PASS | | | |
-| [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | PASS | | | |
-| [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | PASS | | | |
-| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS | | | |
-| [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS | | | |
-| [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | PASS | | | |
-| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | | | |
-| [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | PASS | | | |
-| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | | | |
-| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | FAIL | | | Unterminated (prompt). Syntax: InstallScion line 1220: unexpected HELP. |
-| [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | | | Syntax: InstallDT line 38: unexpected SYM, expecting ')' at '#datatype'. |
-| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | | | |
-| [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | | | |
-| [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | | | |
-| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | PASS | | | |
-| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS | | | |
-| [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | PASS | | | |
-| [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS | | | |
-| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | | | |
-| [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS | | | |
-| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | | | |
-| [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | FAIL | | | Syntax: Install.deutsch line 6: unexpected SET. (+1 more) |
-| [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | PASS | | | |
-| [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | PASS | | | |
-| [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | PASS | | | |
-| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | | | |
-| [SDL 2](https://www.morphos-storage.net/?id=1715242) | SUCCESS | ? | | | Fixed failure (getversion). |
-| [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS | | | |
-| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | FAIL | | | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
-| [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS | | | |
-| [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | | | |
-| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | | | |
-| [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | | | |
-| [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | | | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
-| [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | | | |
-| [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS | | | |
-| [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | | | |
-| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS | | | |
-| [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS | | | |
-| [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | PASS | | | |
-| [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | PASS | | | |
-| [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS | | | |
-| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | | | |
-| [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS | | | |
-| [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS | PASS | | | |
-| [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS | | | |
-| [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | PASS | | | |
-| [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS | | | |
-| [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS | | | |
-| [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | PASS | | | |
-| [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS | | | |
-| [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | PASS | | | |
-| [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | PASS | | | |
-| [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | PASS | | | |
-| [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | PASS | | | |
-| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS | | | |
-| [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS | | | |
-| [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | FAILURE | PASS | | | Unterminated (welcome). |
-| [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | | | |
-| [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | PASS | | | |
-| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | | | |
-| [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | | | |
-| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS | | | |
-| [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | FAILURE | FAIL | | | Unterminated (= ). Syntax: Installation line 19: unexpected '(', expecting ')'. |
-| [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | FAIL | | | Syntax: Installation line 18: unexpected '(', expecting ')'. |
-| [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | FAIL | | | Syntax: Installation line 19: unexpected '(', expecting ')'. |
-| [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | FAIL | | | Syntax: Installation line 18: unexpected '(', expecting ')'. |
-| [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS | | | |
-| [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | FAILURE | FAIL | | | Unterminated (= ). Syntax: Installation line 18: unexpected '(', expecting ')'. |
-| [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | ? | PASS | | | |
-| [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | PASS | | | |
-| [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | FAIL | | | Syntax: Installation line 18: unexpected '(', expecting ')'. |
-| [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | FAIL | | | Syntax: Installation line 19: unexpected '(', expecting ')'. |
-| [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | FAILURE | FAIL | | | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
-| [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS | PASS | | | |
-| [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | PASS | | | |
-| [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | | | |
-| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | PASS | | | Sound isn't supported. |
-| [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS | | | |
-| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | | | |
-| [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | | | |
-| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | | | |
-| [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | | | |
-| [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | | | |
-| [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | FAIL | | | Syntax: Install_SoftCinema line 379: unexpected CAT. |
-| [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | | | |
-| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | | | |
-| [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | | | |
-| [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | | | |
-| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | PASS | | | |
-| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | | | |
-| [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | PASS | | | |
-| [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | PASS | | | |
-| [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | PASS | | | |
-| [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | PASS | | | |
-| [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | PASS | | | |
-| [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS | | | |
-| [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | PASS | | | |
-| [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | PASS | | | |
-| [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | PASS | | | |
-| [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | PASS | | | |
-| [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | PASS | | | |
-| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS | PASS | | | |
-| [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | PASS | | | |
-| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | | | |
-| [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS | | | |
-| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | | | |
-| [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS | | | |
-| [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | | | |
-| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | | | |
-| [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | PASS | | | |
-| [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | | | |
-| [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | PASS | | | |
-| [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | PASS | | | |
-| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | | | |
-| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | PASS | | | |
-| [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS | PASS | | | |
-| [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | PASS | | | |
-| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | PASS | | | |
-| [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | SUCCESS | PASS | | | |
-| [Startup](http://aminet.net/util/sys/Startup.lha) | ? | PASS | | | |
-| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | PASS | | | |
-| [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS | PASS | | | |
-| [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | PASS | | | |
-| [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | PASS | | | |
-| [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS | | | |
-| [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | PASS | | | |
-| [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | PASS | | | |
-| [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | PASS | | | |
-| [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | ? | PASS | | | |
-| [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | ? | PASS | | | |
-| [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | ? | PASS | | | |
-| [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | ? | PASS | | | |
-| [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | ? | PASS | | | |
-| [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | ? | PASS | | | |
-| [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | ? | PASS | | | |
-| [StormMesa_Demos3PPC](http://aminet.net/util/libs/StormMesa_Demos3PPC.lha) | ? | PASS | | | |
-| [StormMesa_Demos468K](http://aminet.net/util/libs/StormMesa_Demos468K.lha) | ? | PASS | | | |
-| [StormMesa_Demos4PPC](http://aminet.net/util/libs/StormMesa_Demos4PPC.lha) | ? | PASS | | | |
-| [StormMesa_Demos568K](http://aminet.net/util/libs/StormMesa_Demos568K.lha) | ? | PASS | | | |
-| [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | ? | PASS | | | |
-| [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | ? | PASS | | | |
-| [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | ? | PASS | | | |
-| [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | PASS | | | |
-| [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | ? | PASS | | | |
-| [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | PASS | | | |
-| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | PASS | | | |
-| [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | PASS | | | |
-| [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | | | |
-| [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS | | | |
-| [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | PASS | | | |
-| [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | FAIL | | | Syntax: Install-StudioUpdate line 622: unexpected INT, expecting '(' or ')' at '1'. |
-| [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | ? | PASS | | | |
-| [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | ? | PASS | | | |
-| [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | ? | PASS | | | |
-| [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | ? | PASS | | | |
-| [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | ? | PASS | | | |
-| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | ? | PASS | | | |
-| [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | SUCCESS | PASS | | | |
-| [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | PASS | | | |
-| [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | SUCCESS | PASS | | | |
-| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | | | |
-| [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | PASS | | | |
-| [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | PASS | | | |
-| [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS | | | |
-| [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | ? | | | |
-| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | FAIL | | | Syntax: Install_SViewII line 157: unexpected SET. (+1 more) |
-| [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS | | | |
-| [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS | | | |
-| [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | | | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
-| [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS | | | |
-| [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | | | |
-| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | | | |
-| [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS | | | |
-| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS | | | |
-| [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | PASS | | | |
-| [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | PASS | | | |
-| [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | PASS | | | |
-| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | PASS | | | |
-| [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS | PASS | | | |
-| [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | PASS | | | |
-| [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS | PASS | | | |
-| [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | PASS | | | |
-| [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | PASS | | | |
-| [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | PASS | | | |
-| [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | PASS | | | |
-| [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | PASS | | | |
-| [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS | | | |
-| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS | PASS | | | |
-| [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS | PASS | | | |
-| [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS | | | |
-| [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS | | | |
-| [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS | | | |
-| [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS | | | |
-| [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | | | |
-| [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? | | | |
-| [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | PASS | | | |
-| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | FAIL | | | Syntax: Install_6.55_Patch line 1300: unexpected HELP. |
-| [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | PASS | | | |
-| [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | PASS | | | |
-| [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS | | | |
-| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | | | |
-| [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | | | |
-| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | | | |
-| [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | | | |
-| [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | | | |
-| [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS | | | |
-| [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS | | | |
-| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | PASS | | | |
-| [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS | | | |
-| [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | FAIL | | | Syntax: Install_SFTrans line 297: unexpected SET. |
-| [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS | | | |
-| [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | ? | PASS | | | |
-| [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS | PASS | | | |
-| [sguard](http://aminet.net/util/time/sguard.lha) | ? | PASS | | | |
-| [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS | | | |
-| [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | PASS | | | |
-| [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS | | | |
-| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | PASS | | | |
-| [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS | | | |
-| [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS | | | |
-| [side12](http://aminet.net/game/think/side12.lha) | ? | PASS | | | |
-| [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS | | | |
-| [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS | | | |
-| [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | SUCCESS | PASS | | | |
-| [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | | | |
-| [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS | | | |
-| [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS | | | |
-| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | | | |
-| [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | ? | PASS | | | |
-| [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | PASS | | | |
-| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | ? | PASS | | | |
-| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | PASS | | | |
-| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | ? | PASS | | | |
-| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | PASS | | | |
-| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | ? | PASS | | | |
-| [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | ? | FAIL | | | Syntax: socklink_install line 78: unexpected ')'. |
-| [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | PASS | | | |
-| [sofa](http://aminet.net/dev/lang/sofa.lha) | ? | FAIL | | | Syntax: install line 423: unexpected NOREQ. |
-| [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS | | | |
-| [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | | | |
-| [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | FAIL | | | Syntax: Installiere_Sort line 91: unexpected '(', expecting ')'. (+1 more) |
-| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | | | |
-| [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | | | |
-| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | | | |
-| [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | FAIL | | | Syntax: INSTALL_spheres line 35: unexpected SET. |
-| [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | | | |
-| [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | PASS | | | |
-| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS | | | |
-| [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS | | | |
-| [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS | | | |
-| [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | PASS | | | |
-| [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | PASS | | | |
-| [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | PASS | | | |
-| [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | PASS | | | |
-| [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | | | |
-| [starter](http://aminet.net/util/boot/starter.lha) | ? | PASS | | | |
-| [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | | | |
-| [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | PASS | | | |
-| [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | ? | PASS | | | |
-| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | PASS | | | |
-| [strange68K](http://aminet.net/comm/www/strange68K.lha) | ? | PASS | | | |
-| [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | SUCCESS | PASS | | | |
-| [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS | | | |
-| [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | ? | PASS | | | |
-| [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | PASS | | | |
-| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | | | |
-| [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS | | | |
-| [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS | | | |
-| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS | | | |
-| [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS | | | |
-| [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS | | | |
-| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | ? | PASS | | | | | |
+| [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | SUCCESS | PASS | | | | | |
+| [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | PASS | | | | | |
+| [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? | | | | | |
+| [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | PASS | | | | | |
+| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | PASS | | | | | |
+| [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | PASS | | | | | |
+| [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS | | | | | |
+| [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? | | | | | |
+| [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | FAIL | | | | | Syntax: Install-GenMailer line 87: unexpected SET. |
+| [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | PASS | | | | | |
+| [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | PASS | | | | | |
+| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | PASS | | | | | |
+| [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS | | | | | |
+| [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | PASS | | | | | |
+| [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | PASS | | | | | |
+| [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | ? | PASS | | | | | |
+| [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | SUCCESS | PASS | | | | | |
+| [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | PASS | | | | | |
+| [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | ? | PASS | | | | | |
+| [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | PASS | | | | | |
+| [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | PASS | | | | | |
+| [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | PASS | | | | | |
+| [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | SUCCESS | PASS | | | | | |
+| [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS | PASS | | | | | |
+| [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS | PASS | | | | | |
+| [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | SUCCESS | PASS | | | | | |
+| [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | SUCCESS | PASS | | | | | |
+| [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS | PASS | | | | | |
+| [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | SUCCESS | PASS | | | | | |
+| [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | PASS | | | | | |
+| [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | PASS | | | | | |
+| [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS | PASS | | | | | |
+| [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS | PASS | | | | | |
+| [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | PASS | | | | | |
+| [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | FAIL | | | | | Syntax: Install_SPLib line 16: unexpected SET. |
+| [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS | | | | | |
+| [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | | | | | |
+| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | | | | | |
+| [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | PASS | | | | | |
+| [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | | | | | |
+| [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL | | | | | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
+| [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | PASS | | | | | |
+| [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | PASS | | | | | |
+| [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | ? | PASS | | | | | |
+| [STFax3035Upd](http://aminet.net/comm/misc/STFax3035Upd.lha) | ? | PASS | | | | | |
+| [STFax3036Upd](http://aminet.net/comm/misc/STFax3036Upd.lha) | ? | PASS | | | | | |
+| [STFax3036bUpd](http://aminet.net/comm/misc/STFax3036bUpd.lha) | ? | PASS | | | | | |
+| [STFax3037Upd](http://aminet.net/comm/misc/STFax3037Upd.lha) | ? | PASS | | | | | |
+| [STFax3038Upd](http://aminet.net/comm/misc/STFax3038Upd.lha) | ? | PASS | | | | | |
+| [STFax31Upd](http://aminet.net/comm/misc/STFax31Upd.lha) | ? | PASS | | | | | |
+| [STFax32bUpd](http://aminet.net/comm/misc/STFax32bUpd.lha) | ? | PASS | | | | | |
+| [STFax33bUpd](http://aminet.net/comm/misc/STFax33bUpd.lha) | ? | PASS | | | | | |
+| [STFax34Upd](http://aminet.net/comm/misc/STFax34Upd.lha) | ? | PASS | | | | | |
+| [STFax35Upd](http://aminet.net/comm/misc/STFax35Upd.lha) | ? | PASS | | | | | |
+| [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | ? | PASS | | | | | |
+| [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | ? | PASS | | | | | |
+| [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | ? | PASS | | | | | |
+| [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | ? | PASS | | | | | |
+| [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | ? | PASS | | | | | |
+| [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | ? | PASS | | | | | |
+| [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | ? | PASS | | | | | |
+| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS | | | | | |
+| [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS | | | | | |
+| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | | | | | |
+| [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | | | | | |
+| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | | | | | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
+| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | | | | | |
+| [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | PASS | | | | | |
+| [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | | | | | |
+| [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | PASS | | | | | |
+| [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | PASS | | | | | |
+| [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | PASS | | | | | |
+| [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | PASS | | | | | |
+| [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | PASS | | | | | |
+| [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS | PASS | | | | | |
+| [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | PASS | | | | | |
+| [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | PASS | | | | | |
+| [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | PASS | | | | | |
+| [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | PASS | | | | | |
+| [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | PASS | | | | | |
+| [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS | PASS | | | | | |
+| [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | PASS | | | | | |
+| [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | PASS | | | | | |
+| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS | | | | | |
+| [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS | | | | | |
+| [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | PASS | | | | | |
+| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | | | | | |
+| [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | PASS | | | | | |
+| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | | | | | |
+| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | FAIL | | | | | Unterminated (prompt). Syntax: InstallScion line 1220: unexpected HELP. |
+| [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | | | | | Syntax: InstallDT line 38: unexpected SYM, expecting ')' at '#datatype'. |
+| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | | | | | |
+| [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | | | | | |
+| [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | | | | | |
+| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | PASS | | | | | |
+| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS | | | | | |
+| [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | PASS | | | | | |
+| [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS | | | | | |
+| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | | | | | |
+| [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS | | | | | |
+| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | | | | | |
+| [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | FAIL | | | | | Syntax: Install.deutsch line 6: unexpected SET. (+1 more) |
+| [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | PASS | | | | | |
+| [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | PASS | | | | | |
+| [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | PASS | | | | | |
+| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | | | | | |
+| [SDL 2](https://www.morphos-storage.net/?id=1715242) | SUCCESS | ? | | | | | Fixed failure (getversion). |
+| [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS | | | | | |
+| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | FAIL | | | | | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
+| [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS | | | | | |
+| [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | | | | | |
+| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | | | | | |
+| [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | | | | | |
+| [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | | | | | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
+| [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | | | | | |
+| [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS | | | | | |
+| [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | | | | | |
+| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS | | | | | |
+| [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS | | | | | |
+| [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | PASS | | | | | |
+| [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | PASS | | | | | |
+| [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS | | | | | |
+| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | | | | | |
+| [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS | | | | | |
+| [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS | PASS | | | | | |
+| [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS | | | | | |
+| [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | PASS | | | | | |
+| [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS | | | | | |
+| [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS | | | | | |
+| [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | PASS | | | | | |
+| [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS | | | | | |
+| [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | PASS | | | | | |
+| [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | PASS | | | | | |
+| [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | PASS | | | | | |
+| [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | PASS | | | | | |
+| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS | | | | | |
+| [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS | | | | | |
+| [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | FAILURE | PASS | | | | | Unterminated (welcome). |
+| [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | | | | | |
+| [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | PASS | | | | | |
+| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | | | | | |
+| [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | | | | | |
+| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS | | | | | |
+| [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | FAILURE | FAIL | | | | | Unterminated (= ). Syntax: Installation line 19: unexpected '(', expecting ')'. |
+| [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | FAIL | | | | | Syntax: Installation line 18: unexpected '(', expecting ')'. |
+| [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | FAIL | | | | | Syntax: Installation line 19: unexpected '(', expecting ')'. |
+| [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | FAIL | | | | | Syntax: Installation line 18: unexpected '(', expecting ')'. |
+| [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS | | | | | |
+| [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | FAILURE | FAIL | | | | | Unterminated (= ). Syntax: Installation line 18: unexpected '(', expecting ')'. |
+| [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | ? | PASS | | | | | |
+| [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | PASS | | | | | |
+| [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | FAIL | | | | | Syntax: Installation line 18: unexpected '(', expecting ')'. |
+| [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | FAIL | | | | | Syntax: Installation line 19: unexpected '(', expecting ')'. |
+| [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | FAILURE | FAIL | | | | | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
+| [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS | PASS | | | | | |
+| [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | PASS | | | | | |
+| [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | PASS | | | | | Sound isn't supported. |
+| [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS | | | | | |
+| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | | | | | |
+| [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | | | | | |
+| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | | | | | |
+| [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | | | | | |
+| [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | | | | | |
+| [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | FAIL | | | | | Syntax: Install_SoftCinema line 379: unexpected CAT. |
+| [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | | | | | |
+| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | | | | | |
+| [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | | | | | |
+| [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | PASS | | | | | |
+| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | PASS | | | | | |
+| [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | PASS | | | | | |
+| [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | PASS | | | | | |
+| [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | PASS | | | | | |
+| [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | PASS | | | | | |
+| [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS | | | | | |
+| [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | PASS | | | | | |
+| [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | PASS | | | | | |
+| [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | PASS | | | | | |
+| [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | PASS | | | | | |
+| [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | PASS | | | | | |
+| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS | PASS | | | | | |
+| [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | PASS | | | | | |
+| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | | | | | |
+| [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS | | | | | |
+| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | | | | | |
+| [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS | | | | | |
+| [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | | | | | |
+| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | | | | | |
+| [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | PASS | | | | | |
+| [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | | | | | |
+| [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | PASS | | | | | |
+| [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | PASS | | | | | |
+| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | | | | | |
+| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | PASS | | | | | |
+| [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS | PASS | | | | | |
+| [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | PASS | | | | | |
+| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | PASS | | | | | |
+| [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | SUCCESS | PASS | | | | | |
+| [Startup](http://aminet.net/util/sys/Startup.lha) | ? | PASS | | | | | |
+| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | PASS | | | | | |
+| [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS | PASS | | | | | |
+| [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | PASS | | | | | |
+| [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | PASS | | | | | |
+| [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS | | | | | |
+| [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | PASS | | | | | |
+| [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | PASS | | | | | |
+| [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | PASS | | | | | |
+| [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | ? | PASS | | | | | |
+| [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos3PPC](http://aminet.net/util/libs/StormMesa_Demos3PPC.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos468K](http://aminet.net/util/libs/StormMesa_Demos468K.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos4PPC](http://aminet.net/util/libs/StormMesa_Demos4PPC.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos568K](http://aminet.net/util/libs/StormMesa_Demos568K.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | ? | PASS | | | | | |
+| [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | PASS | | | | | |
+| [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | ? | PASS | | | | | |
+| [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | PASS | | | | | |
+| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | PASS | | | | | |
+| [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | PASS | | | | | |
+| [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | | | | | |
+| [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS | | | | | |
+| [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | PASS | | | | | |
+| [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | FAIL | | | | | Syntax: Install-StudioUpdate line 622: unexpected INT, expecting '(' or ')' at '1'. |
+| [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | ? | PASS | | | | | |
+| [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | ? | PASS | | | | | |
+| [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | ? | PASS | | | | | |
+| [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | ? | PASS | | | | | |
+| [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | ? | PASS | | | | | |
+| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | ? | PASS | | | | | |
+| [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | SUCCESS | PASS | | | | | |
+| [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | PASS | | | | | |
+| [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | SUCCESS | PASS | | | | | |
+| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | | | | | |
+| [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | PASS | | | | | |
+| [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | PASS | | | | | |
+| [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS | | | | | |
+| [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | ? | | | | | |
+| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | FAIL | | | | | Syntax: Install_SViewII line 157: unexpected SET. (+1 more) |
+| [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS | | | | | |
+| [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS | | | | | |
+| [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | | | | | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
+| [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS | | | | | |
+| [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | | | | | |
+| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | | | | | |
+| [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS | | | | | |
+| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS | | | | | |
+| [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | PASS | | | | | |
+| [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | PASS | | | | | |
+| [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | PASS | | | | | |
+| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | PASS | | | | | |
+| [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS | PASS | | | | | |
+| [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | PASS | | | | | |
+| [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS | PASS | | | | | |
+| [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | PASS | | | | | |
+| [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | PASS | | | | | |
+| [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | PASS | | | | | |
+| [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | PASS | | | | | |
+| [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS | | | | | |
+| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS | PASS | | | | | |
+| [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS | PASS | | | | | |
+| [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS | | | | | |
+| [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS | | | | | |
+| [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS | | | | | |
+| [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS | | | | | |
+| [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | | | | | |
+| [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? | | | | | |
+| [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | PASS | | | | | |
+| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | FAIL | | | | | Syntax: Install_6.55_Patch line 1300: unexpected HELP. |
+| [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | PASS | | | | | |
+| [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | PASS | | | | | |
+| [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS | | | | | |
+| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | | | | | |
+| [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | | | | | |
+| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | | | | | |
+| [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | | | | | |
+| [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | | | | | |
+| [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS | | | | | |
+| [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS | | | | | |
+| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | PASS | | | | | |
+| [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS | | | | | |
+| [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | FAIL | | | | | Syntax: Install_SFTrans line 297: unexpected SET. |
+| [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS | | | | | |
+| [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | ? | PASS | | | | | |
+| [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS | PASS | | | | | |
+| [sguard](http://aminet.net/util/time/sguard.lha) | ? | PASS | | | | | |
+| [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS | | | | | |
+| [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | PASS | | | | | |
+| [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS | | | | | |
+| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | PASS | | | | | |
+| [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS | | | | | |
+| [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS | | | | | |
+| [side12](http://aminet.net/game/think/side12.lha) | ? | PASS | | | | | |
+| [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS | | | | | |
+| [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS | | | | | |
+| [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | SUCCESS | PASS | | | | | |
+| [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | | | | | |
+| [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS | | | | | |
+| [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS | | | | | |
+| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | | | | | |
+| [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | ? | PASS | | | | | |
+| [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | PASS | | | | | |
+| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | ? | PASS | | | | | |
+| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | PASS | | | | | |
+| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | ? | PASS | | | | | |
+| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | PASS | | | | | |
+| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | ? | PASS | | | | | |
+| [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | ? | FAIL | | | | | Syntax: socklink_install line 78: unexpected ')'. |
+| [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | PASS | | | | | |
+| [sofa](http://aminet.net/dev/lang/sofa.lha) | ? | FAIL | | | | | Syntax: install line 423: unexpected NOREQ. |
+| [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS | | | | | |
+| [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | | | | | |
+| [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | FAIL | | | | | Syntax: Installiere_Sort line 91: unexpected '(', expecting ')'. (+1 more) |
+| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | | | | | |
+| [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | | | | | |
+| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | | | | | |
+| [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | FAIL | | | | | Syntax: INSTALL_spheres line 35: unexpected SET. |
+| [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | | | | | |
+| [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | PASS | | | | | |
+| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS | | | | | |
+| [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS | | | | | |
+| [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS | | | | | |
+| [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | PASS | | | | | |
+| [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | PASS | | | | | |
+| [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | PASS | | | | | |
+| [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | PASS | | | | | |
+| [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | | | | | |
+| [starter](http://aminet.net/util/boot/starter.lha) | ? | PASS | | | | | |
+| [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | | | | | |
+| [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | PASS | | | | | |
+| [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | ? | PASS | | | | | |
+| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | PASS | | | | | |
+| [strange68K](http://aminet.net/comm/www/strange68K.lha) | ? | PASS | | | | | |
+| [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | SUCCESS | PASS | | | | | |
+| [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS | | | | | |
+| [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | ? | PASS | | | | | |
+| [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | PASS | | | | | |
+| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | | | | | |
+| [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS | | | | | |
+| [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS | | | | | |
+| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS | | | | | |
+| [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS | | | | | |
+| [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS | | | | | |
+| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS | | | | | |

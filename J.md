@@ -1,28 +1,28 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | FAILURE | FAIL | | | Unterminated (tackon). Syntax: JKFFDisp-Install line 161: unexpected '(', expecting ')'. |
-| [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | PASS | | | |
-| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | FAIL | | | Syntax: Install_JPEG-Box line 32: unexpected SET. |
-| [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS | | | |
-| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | | | |
-| [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS | | | |
-| [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS | | | |
-| [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL | | | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
-| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | PASS | | | |
-| [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | PASS | | | |
-| [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS | | | |
-| [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | PASS | | | |
-| [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS | | | |
-| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | PASS | | | |
-| [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS | | | |
-| [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS | | | |
-| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL | | | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
-| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | PASS | | | |
-| [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | PASS | | | |
-| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS | PASS | | | |
-| [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | ? | PASS | | | |
-| [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | ? | PASS | | | |
-| [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | ? | FAIL | | | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
-| [jst](http://aminet.net/game/patch/jst.lha) | ? | PASS | | | |
-| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | ? | FAIL | | | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
-| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | ? | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | FAILURE | FAIL | | | | | Unterminated (tackon). Syntax: JKFFDisp-Install line 161: unexpected '(', expecting ')'. |
+| [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | PASS | | | | | |
+| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | FAIL | | | | | Syntax: Install_JPEG-Box line 32: unexpected SET. |
+| [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS | | | | | |
+| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | | | | | |
+| [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS | | | | | |
+| [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS | | | | | |
+| [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL | | | | | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
+| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | PASS | | | | | |
+| [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | PASS | | | | | |
+| [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS | | | | | |
+| [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | PASS | | | | | |
+| [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS | | | | | |
+| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | PASS | | | | | |
+| [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS | | | | | |
+| [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS | | | | | |
+| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL | | | | | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
+| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | PASS | | | | | |
+| [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | PASS | | | | | |
+| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS | PASS | | | | | |
+| [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | ? | PASS | | | | | |
+| [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | ? | PASS | | | | | |
+| [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | ? | FAIL | | | | | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
+| [jst](http://aminet.net/game/patch/jst.lha) | ? | PASS | | | | | |
+| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | ? | FAIL | | | | | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
+| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | ? | PASS | | | | | |

@@ -1,212 +1,212 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | ? | PASS | | | |
-| [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | ? | PASS | | | |
-| [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS | PASS | | | |
-| [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | PASS | | | |
-| [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS | | | |
-| [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | PASS | | | |
-| [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS | PASS | | | README isn't shown. Only images are supported by (showmedia) |
-| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS | | | |
-| [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS | | | |
-| [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | ? | | | |
-| [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | PASS | | | |
-| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS | | | |
-| [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS | | | |
-| [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | SUCCESS | ? | | | |
-| [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | ? | PASS | | | |
-| [DITO41](http://aminet.net/misc/edu/DITO41.lha) | ? | PASS | | | |
-| [DITO](http://aminet.net/misc/edu/DITO.lha) | ? | PASS | | | |
-| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | ? | ? | | | |
-| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | ? | ? | | | |
-| [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | ? | PASS | | | |
-| [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | ? | PASS | | | |
-| [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | ? | PASS | | | |
-| [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS | | | |
-| [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | PASS | | | |
-| [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS | | | |
-| [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS | | | |
-| [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL | | | Syntax: installation line 71: unexpected INFOS. |
-| [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | PASS | | | |
-| [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | PASS | | | |
-| [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | ? | PASS | | | |
-| [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | ? | PASS | | | |
-| [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | PASS | | | |
-| [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | ? | PASS | | | |
-| [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | ? | PASS | | | |
-| [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | PASS | | | |
-| [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | ? | PASS | | | |
-| [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | FAIL | | | Syntax: Install line 459: unexpected '(', expecting ')'. |
-| [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | PASS | | | |
-| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS | | | |
-| [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | PASS | | | |
-| [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | PASS | | | |
-| [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | PASS | | | |
-| [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | ? | PASS | | | |
-| [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | PASS | | | |
-| [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | ? | PASS | | | |
-| [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | ? | PASS | | | |
-| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS | | | |
-| [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | ? | PASS | | | |
-| [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | PASS | | | |
-| [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | ? | FAIL | | | Syntax: Opus_Patch562-565 line 115: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
-| [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | ? | FAIL | | | Syntax: Opus_Patch565-566 line 124: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
-| [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | ? | FAIL | | | Syntax: Opus_Patch56x-562 line 157: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
-| [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | ? | FAIL | | | Syntax: Opus_Patch580-581 line 102: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
-| [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | FAIL | | | Syntax: Opus_Patch581-582 line 106: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
-| [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | PASS | | | |
-| [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | FAIL | | | Syntax: Install_DRAFU line 59: unexpected SET. |
-| [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | PASS | | | |
-| [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | PASS | | | |
-| [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | PASS | | | |
-| [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | FAIL | | | Syntax: MakeDrivers line 1554: unexpected DEFAULT. |
-| [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | PASS | | | |
-| [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | | | |
-| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | PASS | | | |
-| [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | PASS | | | |
-| [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | PASS | | | |
-| [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | PASS | | | |
-| [Danish](http://aminet.net/text/misc/Danish.lha) | ? | PASS | | | |
-| [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | FAIL | | | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
-| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | ? | | | Unterminated (<> ). |
-| [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | PASS | | | |
-| [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | PASS | | | |
-| [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | PASS | | | |
-| [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | ? | PASS | | | |
-| [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | ? | PASS | | | |
-| [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | PASS | | | |
-| [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | ? | PASS | | | |
-| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | PASS | | | |
-| [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | PASS | | | |
-| [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | PASS | | | |
-| [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | PASS | | | |
-| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | ? | PASS | | | |
-| [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | ? | PASS | | | |
-| [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | ? | PASS | | | |
-| [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | ? | FAIL | | | Syntax: Install DebugLib line 57: unexpected STR at '"assigns"'. |
-| [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | ? | PASS | | | |
-| [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | PASS | | | |
-| [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | PASS | | | |
-| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS | | | |
-| [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS | | | |
-| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS | | | |
-| [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | PASS | | | |
-| [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS | | | |
-| [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | PASS | | | |
-| [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | PASS | | | |
-| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | | | |
-| [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | PASS | | | |
-| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS | | | |
-| [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | FAIL | | | Syntax: Install-DT_II line 966: unexpected '(', expecting ')'. |
-| Deluxe Music 2 | SUCCESS | ? | | | Full version. The Aminet archive lacks an installer |
-| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | | | |
-| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | | | |
-| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | | | |
-| [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | | | |
-| [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | | | |
-| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | FAIL | | | Unterminated (dest). Syntax: Dialup-Install line 290: unexpected '(', expecting ')'. |
-| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | FAIL | | | Syntax: InstallGame line 22: unexpected PROMPT. (+1 more) |
-| [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | FAIL | | | Syntax: Update line 21: unexpected PROMPT. |
-| [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | FAIL | | | Syntax: InstallEditor line 21: unexpected PROMPT. |
-| [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | FAIL | | | Syntax: InstallGfx line 21: unexpected PROMPT. |
-| [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | ? | PASS | | | |
-| [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | ? | FAIL | | | Syntax: InstallSfx line 21: unexpected PROMPT. |
-| [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS | | | |
-| [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | PASS | | | |
-| [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | PASS | | | |
-| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | | | |
-| [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | | | |
-| [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | PASS | | | |
-| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS | | | |
-| [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | PASS | | | |
-| [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS | | | |
-| [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | PASS | | | |
-| [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | | | |
-| [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | | | |
-| [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS | | | |
-| [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | PASS | | | |
-| [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | FAIL | | | Syntax: MakeBoot line 206: unexpected SYM, expecting ')' at 'localecode'. |
-| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | PASS | | | |
-| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS | | | |
-| [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | PASS | | | |
-| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS | | | |
-| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS | | | |
-| [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | PASS | | | |
-| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | PASS | | | |
-| [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | ? | PASS | | | |
-| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | ? | PASS | | | |
-| [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | PASS | | | |
-| [DonSimon](http://aminet.net/game/think/DonSimon.lha) | ? | PASS | | | |
-| [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | | | |
-| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS | | | |
-| [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS | PASS | | | |
-| [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS | | | |
-| [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | PASS | | | |
-| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | PASS | | | |
-| [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS | | | |
-| [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | | | |
-| [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | | | |
-| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS | | | |
-| [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | | | |
-| [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS | | | |
-| [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | | | |
-| [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | | | Syntax: Install_Translation line 118: unexpected NOREQ. |
-| [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | | | |
-| [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | | | |
-| [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS | | | |
-| [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | | | |
-| [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS | | | |
-| [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | FAIL | | | Syntax: Install dCN!mULTiTOP line 94: unexpected '(', expecting ')'. |
-| [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | | | |
-| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | | | |
-| [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | PASS | | | |
-| [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | | | |
-| [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | PASS | | | |
-| [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | PASS | | | |
-| [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | PASS | | | |
-| [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS | PASS | | | |
-| [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | PASS | | | |
-| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | PASS | | | |
-| [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | PASS | | | |
-| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS | | | |
-| [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | PASS | | | |
-| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | | | |
-| [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS | | | |
-| [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | | | |
-| [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | PASS | | | |
-| [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | PASS | | | |
-| [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | FAIL | | | Syntax: Install-DFADT line 47: unexpected SYM, expecting ')' at '#datatype'. |
-| [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | PASS | | | |
-| [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | PASS | | | |
-| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | PASS | | | |
-| [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | | | |
-| [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | PASS | | | |
-| [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | | | |
-| [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | | | |
-| [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | ? | PASS | | | |
-| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | | | Syntax: Install-djpegGUI line 77: unexpected HELP. |
-| [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | | | |
-| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | | | |
-| [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | | | |
-| [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS | | | |
-| [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? | | | |
-| [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | PASS | | | |
-| [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | PASS | | | |
-| [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | PASS | | | |
-| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | PASS | | | |
-| [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | PASS | | | |
-| [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS | PASS | | | |
-| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | PASS | | | |
-| [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | PASS | | | |
-| [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | PASS | | | |
-| [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | ? | PASS | | | |
-| [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | ? | PASS | | | |
-| [ds11](http://aminet.net/biz/dbase/ds11.lha) | ? | PASS | | | |
-| [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | PASS | | | |
-| [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | | | |
-| [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | PASS | | | |
-| [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS | | | |
-| [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | FAIL | | | Syntax: Install_Dtr!Drop line 25: unexpected '(', expecting ')'. |
-| [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | PASS | | | |
-| [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | SUCCESS | PASS | | | |
-| [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | ? | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | ? | PASS | | | | | |
+| [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | ? | PASS | | | | | |
+| [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS | PASS | | | | | |
+| [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | PASS | | | | | |
+| [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS | | | | | |
+| [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | PASS | | | | | |
+| [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS | PASS | | | | | README isn't shown. Only images are supported by (showmedia) |
+| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS | | | | | |
+| [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS | | | | | |
+| [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | ? | | | | | |
+| [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | PASS | | | | | |
+| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS | | | | | |
+| [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS | | | | | |
+| [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | SUCCESS | ? | | | | | |
+| [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | ? | PASS | | | | | |
+| [DITO41](http://aminet.net/misc/edu/DITO41.lha) | ? | PASS | | | | | |
+| [DITO](http://aminet.net/misc/edu/DITO.lha) | ? | PASS | | | | | |
+| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | ? | ? | | | | | |
+| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | ? | ? | | | | | |
+| [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | ? | PASS | | | | | |
+| [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | ? | PASS | | | | | |
+| [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | ? | PASS | | | | | |
+| [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS | | | | | |
+| [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | PASS | | | | | |
+| [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS | | | | | |
+| [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS | | | | | |
+| [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL | | | | | Syntax: installation line 71: unexpected INFOS. |
+| [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | PASS | | | | | |
+| [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | PASS | | | | | |
+| [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | ? | PASS | | | | | |
+| [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | ? | PASS | | | | | |
+| [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | PASS | | | | | |
+| [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | ? | PASS | | | | | |
+| [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | ? | PASS | | | | | |
+| [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | PASS | | | | | |
+| [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | ? | PASS | | | | | |
+| [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | FAIL | | | | | Syntax: Install line 459: unexpected '(', expecting ')'. |
+| [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | PASS | | | | | |
+| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS | | | | | |
+| [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | PASS | | | | | |
+| [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | PASS | | | | | |
+| [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | PASS | | | | | |
+| [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | ? | PASS | | | | | |
+| [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | PASS | | | | | |
+| [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | ? | PASS | | | | | |
+| [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | ? | PASS | | | | | |
+| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS | | | | | |
+| [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | ? | PASS | | | | | |
+| [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | PASS | | | | | |
+| [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | ? | FAIL | | | | | Syntax: Opus_Patch562-565 line 115: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
+| [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | ? | FAIL | | | | | Syntax: Opus_Patch565-566 line 124: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
+| [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | ? | FAIL | | | | | Syntax: Opus_Patch56x-562 line 157: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
+| [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | ? | FAIL | | | | | Syntax: Opus_Patch580-581 line 102: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
+| [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | FAIL | | | | | Syntax: Opus_Patch581-582 line 106: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
+| [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | PASS | | | | | |
+| [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | FAIL | | | | | Syntax: Install_DRAFU line 59: unexpected SET. |
+| [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | PASS | | | | | |
+| [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | PASS | | | | | |
+| [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | PASS | | | | | |
+| [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | FAIL | | | | | Syntax: MakeDrivers line 1554: unexpected DEFAULT. |
+| [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | PASS | | | | | |
+| [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | | | | | |
+| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | PASS | | | | | |
+| [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | PASS | | | | | |
+| [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | PASS | | | | | |
+| [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | PASS | | | | | |
+| [Danish](http://aminet.net/text/misc/Danish.lha) | ? | PASS | | | | | |
+| [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | FAIL | | | | | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
+| [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | ? | | | | | Unterminated (<> ). |
+| [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | PASS | | | | | |
+| [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | PASS | | | | | |
+| [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | PASS | | | | | |
+| [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | ? | PASS | | | | | |
+| [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | ? | PASS | | | | | |
+| [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | PASS | | | | | |
+| [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | ? | PASS | | | | | |
+| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | PASS | | | | | |
+| [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | PASS | | | | | |
+| [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | PASS | | | | | |
+| [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | PASS | | | | | |
+| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | ? | PASS | | | | | |
+| [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | ? | PASS | | | | | |
+| [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | ? | PASS | | | | | |
+| [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | ? | FAIL | | | | | Syntax: Install DebugLib line 57: unexpected STR at '"assigns"'. |
+| [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | ? | PASS | | | | | |
+| [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | PASS | | | | | |
+| [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | PASS | | | | | |
+| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS | | | | | |
+| [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS | | | | | |
+| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS | | | | | |
+| [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | PASS | | | | | |
+| [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS | | | | | |
+| [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | PASS | | | | | |
+| [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | PASS | | | | | |
+| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | | | | | |
+| [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | PASS | | | | | |
+| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS | | | | | |
+| [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | FAIL | | | | | Syntax: Install-DT_II line 966: unexpected '(', expecting ')'. |
+| Deluxe Music 2 | SUCCESS | ? | | | | | Full version. The Aminet archive lacks an installer |
+| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | | | | | |
+| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | | | | | |
+| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | | | | | |
+| [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | | | | | |
+| [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | | | | | |
+| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | FAIL | | | | | Unterminated (dest). Syntax: Dialup-Install line 290: unexpected '(', expecting ')'. |
+| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | FAIL | | | | | Syntax: InstallGame line 22: unexpected PROMPT. (+1 more) |
+| [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | FAIL | | | | | Syntax: Update line 21: unexpected PROMPT. |
+| [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | FAIL | | | | | Syntax: InstallEditor line 21: unexpected PROMPT. |
+| [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | FAIL | | | | | Syntax: InstallGfx line 21: unexpected PROMPT. |
+| [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | ? | PASS | | | | | |
+| [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | ? | FAIL | | | | | Syntax: InstallSfx line 21: unexpected PROMPT. |
+| [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS | | | | | |
+| [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | PASS | | | | | |
+| [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | PASS | | | | | |
+| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | | | | | |
+| [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | | | | | |
+| [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | PASS | | | | | |
+| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS | | | | | |
+| [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | PASS | | | | | |
+| [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS | | | | | |
+| [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | PASS | | | | | |
+| [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | | | | | |
+| [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | | | | | |
+| [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS | | | | | |
+| [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | PASS | | | | | |
+| [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | FAIL | | | | | Syntax: MakeBoot line 206: unexpected SYM, expecting ')' at 'localecode'. |
+| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | PASS | | | | | |
+| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS | | | | | |
+| [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | PASS | | | | | |
+| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS | | | | | |
+| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS | | | | | |
+| [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | PASS | | | | | |
+| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | PASS | | | | | |
+| [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | ? | PASS | | | | | |
+| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | ? | PASS | | | | | |
+| [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | PASS | | | | | |
+| [DonSimon](http://aminet.net/game/think/DonSimon.lha) | ? | PASS | | | | | |
+| [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | | | | | |
+| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS | | | | | |
+| [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS | PASS | | | | | |
+| [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS | | | | | |
+| [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | PASS | | | | | |
+| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | PASS | | | | | |
+| [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS | | | | | |
+| [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | | | | | |
+| [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | | | | | |
+| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS | | | | | |
+| [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | | | | | |
+| [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS | | | | | |
+| [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | | | | | |
+| [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | | | | | Syntax: Install_Translation line 118: unexpected NOREQ. |
+| [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | | | | | |
+| [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | | | | | |
+| [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS | | | | | |
+| [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | | | | | |
+| [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS | | | | | |
+| [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | FAIL | | | | | Syntax: Install dCN!mULTiTOP line 94: unexpected '(', expecting ')'. |
+| [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | | | | | |
+| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | | | | | |
+| [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | PASS | | | | | |
+| [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | | | | | |
+| [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | PASS | | | | | |
+| [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | PASS | | | | | |
+| [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | PASS | | | | | |
+| [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS | PASS | | | | | |
+| [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | PASS | | | | | |
+| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | PASS | | | | | |
+| [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | PASS | | | | | |
+| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS | | | | | |
+| [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | PASS | | | | | |
+| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | | | | | |
+| [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS | | | | | |
+| [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | | | | | |
+| [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | PASS | | | | | |
+| [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | PASS | | | | | |
+| [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | FAIL | | | | | Syntax: Install-DFADT line 47: unexpected SYM, expecting ')' at '#datatype'. |
+| [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | PASS | | | | | |
+| [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | PASS | | | | | |
+| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | PASS | | | | | |
+| [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | | | | | |
+| [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | PASS | | | | | |
+| [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | | | | | |
+| [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | | | | | |
+| [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | ? | PASS | | | | | |
+| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | | | | | Syntax: Install-djpegGUI line 77: unexpected HELP. |
+| [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | | | | | |
+| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | | | | | |
+| [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | | | | | |
+| [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS | | | | | |
+| [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? | | | | | |
+| [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | PASS | | | | | |
+| [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | PASS | | | | | |
+| [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | PASS | | | | | |
+| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | PASS | | | | | |
+| [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | PASS | | | | | |
+| [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS | PASS | | | | | |
+| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | PASS | | | | | |
+| [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | PASS | | | | | |
+| [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | PASS | | | | | |
+| [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | ? | PASS | | | | | |
+| [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | ? | PASS | | | | | |
+| [ds11](http://aminet.net/biz/dbase/ds11.lha) | ? | PASS | | | | | |
+| [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | PASS | | | | | |
+| [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | | | | | |
+| [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | PASS | | | | | |
+| [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS | | | | | |
+| [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | FAIL | | | | | Syntax: Install_Dtr!Drop line 25: unexpected '(', expecting ')'. |
+| [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | PASS | | | | | |
+| [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | SUCCESS | PASS | | | | | |
+| [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | ? | PASS | | | | | |

@@ -11,6 +11,8 @@ archive:
   of them has a syntax error, ? if not tested or not testable (no installer
   script found, archive not available). The first syntax error is noted last
   in the Comment column, after `Syntax:`.
+* **Downloads**: download count on Aminet, when the row was last tested.
+* **Released**: the package's date on Aminet, i.e. how old it is.
 * **Checksum**: the first 8 hex digits of the SHA-256 of the archive that was
   tested (`sha256sum Name.lha | cut -c1-8`). A new value means the archive on
   Aminet has been replaced.

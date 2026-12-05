@@ -1,341 +1,341 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | PASS | | | |
-| [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | PASS | | | |
-| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | PASS | | | |
-| [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | PASS | | | |
-| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | PASS | | | |
-| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | PASS | | | |
-| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | PASS | | | |
-| [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | PASS | | | |
-| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | PASS | | | |
-| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | | | |
-| [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS | | | |
-| [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | | | |
-| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | | | |
-| [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | ? | | | |
-| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | PASS | | | |
-| [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS | PASS | | | |
-| [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | SUCCESS | PASS | | | |
-| [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | PASS | | | |
-| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | PASS | | | |
-| [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS | PASS | | | |
-| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | PASS | | | |
-| [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | PASS | | | |
-| [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | ? | | | |
-| [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS | | | |
-| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS | | | |
-| [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | PASS | | | |
-| [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | PASS | | | |
-| [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS | PASS | | | |
-| [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS | PASS | | | |
-| [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | SUCCESS | PASS | | | |
-| [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS | PASS | | | |
-| [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | SUCCESS | ? | | | |
-| [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | SUCCESS | PASS | | | |
-| [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | SUCCESS | PASS | | | |
-| [MCC_SettingsWi](http://aminet.net/dev/mui/MCC_SettingsWi.lha) | SUCCESS | PASS | | | |
-| [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | SUCCESS | PASS | | | |
-| [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | SUCCESS | PASS | | | |
-| [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | SUCCESS | PASS | | | |
-| [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS | PASS | | | |
-| [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | PASS | | | |
-| [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | ? | | | |
-| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | PASS | | | |
-| [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | ? | | | |
-| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | PASS | | | |
-| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | PASS | | | |
-| [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | PASS | | | |
-| [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | PASS | | | |
-| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | PASS | | | |
-| [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | PASS | | | |
-| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | PASS | | | |
-| [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | PASS | | | |
-| [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | PASS | | | |
-| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | | | |
-| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | | | |
-| [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | | | |
-| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | | | |
-| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | | | |
-| [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | | | |
-| [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | | | |
-| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | FAIL | | | Syntax: Install line 103: unexpected CHOICES. |
-| [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | PASS | | | |
-| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | PASS | | | |
-| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | PASS | | | |
-| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | PASS | | | |
-| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS | | | |
-| [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | PASS | | | |
-| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | PASS | | | |
-| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | | | |
-| [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | PASS | | | |
-| [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | PASS | | | |
-| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | FAIL | | | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
-| [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | PASS | | | |
-| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | PASS | | | |
-| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | PASS | | | |
-| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | PASS | | | |
-| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | PASS | | | |
-| [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | PASS | | | |
-| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | PASS | | | |
-| [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS | PASS | | | |
-| [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | ? | PASS | | | |
-| [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | ? | PASS | | | |
-| [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | ? | PASS | | | |
-| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | PASS | | | |
-| [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | ? | PASS | | | |
-| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | PASS | | | |
-| [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | PASS | | | |
-| [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | SUCCESS | PASS | | | |
-| [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | PASS | | | |
-| [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | PASS | | | |
-| [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | PASS | | | |
-| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | PASS | | | |
-| [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | PASS | | | |
-| [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | FAIL | | | Syntax: Install line 57: unexpected STR, expecting ')' at '"addition-to-user-startup"'. |
-| [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | PASS | | | |
-| [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | ? | PASS | | | |
-| [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | PASS | | | |
-| [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | PASS | | | |
-| [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | PASS | | | |
-| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | PASS | | | |
-| [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | PASS | | | |
-| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS | | | |
-| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS | | | |
-| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | PASS | | | |
-| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | | | |
-| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | | | |
-| [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | PASS | | | |
-| [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | | | |
-| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | PASS | | | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | FAIL | | | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
-| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | | | |
-| [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | | | |
-| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | | | |
-| [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | | | |
-| [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS | | | |
-| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS | | | |
-| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | PASS | | | |
-| [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | PASS | | | |
-| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | PASS | | | |
-| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | FAILURE | FAIL | | | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. Syntax: Install-D line 401: unexpected DEFAULT. (+1 more) |
-| [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | PASS | | | |
-| [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | PASS | | | |
-| [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS | | | |
-| [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | PASS | | | |
-| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS | | | |
-| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS | | | |
-| [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | PASS | | | |
-| [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | PASS | | | |
-| [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | PASS | | | |
-| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS | PASS | | | |
-| [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | SUCCESS | PASS | | | |
-| [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | PASS | | | |
-| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | SUCCESS | PASS | | | |
-| [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | ? | PASS | | | |
-| [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | PASS | | | |
-| [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | PASS | | | |
-| [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | PASS | | | |
-| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS | | | |
-| [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS | PASS | | | |
-| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | | | |
-| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | | | |
-| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | | | |
-| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | | | |
-| [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS | | | |
-| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | FAIL | | | Syntax: MakeCD_3.2b/Goodies/NSDPatch/Install line 223: unexpected TACKON. |
-| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | | | |
-| [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | | | |
-| [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | | | |
-| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | | | |
-| [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS | | | |
-| [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | | | |
-| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | FAILURE | FAIL | | | Unterminated (dest). Syntax: Install line 99: unexpected '(', expecting ')'. |
-| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | | | |
-| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | PASS | | | |
-| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | | | |
-| [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | PASS | | | |
-| [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | PASS | | | |
-| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | PASS | | | |
-| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS | PASS | | | |
-| [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS | PASS | | | |
-| [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS | PASS | | | |
-| [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | SUCCESS | PASS | | | |
-| [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS | PASS | | | |
-| [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | PASS | | | |
-| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | | | |
-| [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | | | |
-| [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | | | |
-| [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | | | |
-| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | | | |
-| [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | |
-| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | | | |
-| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | | | |
-| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | | | |
-| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS | | | |
-| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | PASS | | | |
-| [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | PASS | | | |
-| [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | PASS | | | |
-| [Messie](http://aminet.net/driver/other/Messie.lha) | ? | PASS | | | |
-| [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | PASS | | | |
-| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | PASS | | | |
-| [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | SUCCESS | PASS | | | |
-| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | PASS | | | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
-| [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | PASS | | | |
-| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | ? | PASS | | | |
-| [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | ? | PASS | | | |
-| [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | ? | PASS | | | |
-| [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | ? | PASS | | | |
-| [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | ? | PASS | | | |
-| [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | ? | PASS | | | |
-| [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | ? | PASS | | | |
-| [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | ? | PASS | | | |
-| [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | PASS | | | |
-| [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS | | | |
-| [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS | | | |
-| [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS | | | |
-| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | PASS | | | |
-| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | PASS | | | |
-| [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | PASS | | | |
-| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | PASS | | | |
-| [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | PASS | | | |
-| [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | PASS | | | |
-| [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | PASS | | | |
-| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | | | |
-| [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | PASS | | | |
-| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | PASS | | | |
-| [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | | | |
-| [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | | | |
-| [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS | | | |
-| [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | PASS | | | |
-| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS | | | |
-| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | PASS | | | |
-| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS | | | |
-| [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | PASS | | | |
-| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | PASS | | | |
-| [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | PASS | | | |
-| [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | PASS | | | |
-| [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | PASS | | | |
-| [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | PASS | | | |
-| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | PASS | | | |
-| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | | | |
-| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | | | |
-| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS | | | |
-| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | | | |
-| [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | PASS | | | |
-| [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS | | | |
-| [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS | | | |
-| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | PASS | | | |
-| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | | | |
-| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | | | |
-| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | | | |
-| [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | | | |
-| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | | | |
-| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | | | |
-| [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | FAIL | | | Syntax: MyFont.install line 48: unexpected PROMPT. |
-| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | | | |
-| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | | | |
-| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | | | |
-| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | | | |
-| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | | | |
-| [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | PASS | | | |
-| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | ? | | | |
-| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | PASS | | | |
-| [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | ? | PASS | | | |
-| [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | ? | PASS | | | |
-| [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | PASS | | | |
-| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | | | |
-| [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | | | |
-| [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | | | |
-| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | | | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
-| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS | | | |
-| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | | | |
-| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | | | |
-| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | | | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
-| [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | | | |
-| [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS | | | |
-| [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | | | |
-| [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS | | | |
-| [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS | | | |
-| [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS | | | |
-| [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS | | | |
-| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL | | | Syntax: Install line 47: unexpected SYM, expecting ')' at '#datatype'. |
-| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | PASS | | | |
-| [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | PASS | | | |
-| [mathx132](http://aminet.net/misc/math/mathx132.lha) | ? | PASS | | | |
-| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS | | | |
-| [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | PASS | | | |
-| [mbench](http://aminet.net/util/wb/mbench.lha) | ? | PASS | | | |
-| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | FAILURE | FAIL | | | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
-| [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | PASS | | | |
-| [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS | | | |
-| [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | PASS | | | |
-| [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS | | | |
-| [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | PASS | | | |
-| [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS | | | |
-| [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | | | |
-| [memake](http://aminet.net/dev/misc/memake.lha) | ? | PASS | | | |
-| [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | PASS | | | |
-| [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | PASS | | | |
-| [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS | | | |
-| [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS | | | |
-| [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | PASS | | | |
-| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS | | | |
-| [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | PASS | | | |
-| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS | | | |
-| [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | | | |
-| [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | | | |
-| [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS | | | |
-| [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS | | | |
-| [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | PASS | | | |
-| [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | PASS | | | |
-| [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | PASS | | | |
-| [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | PASS | | | |
-| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS | | | |
-| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | PASS | | | |
-| [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS | | | |
-| [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS | | | |
-| [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | PASS | | | |
-| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS | | | |
-| [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | FAIL | | | Syntax: Install ALS line 56: unexpected INFOS. |
-| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | PASS | | | |
-| [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS | | | |
-| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? | | | |
-| [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | PASS | | | |
-| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS | | | |
-| [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | PASS | | | |
-| [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | FAIL | | | Syntax: MPLS_Patch_v1.4_DEMO/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
-| [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | FAIL | | | Syntax: MPLS_Patch_v1.85/Install/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
-| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | PASS | | | |
-| [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | PASS | | | |
-| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | | | |
-| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | | | |
-| [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS | | | |
-| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | | | |
-| [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | | | |
-| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS | | | |
-| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | | | |
-| [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | PASS | | | |
-| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | | | |
-| [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | | | |
-| [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | | | |
-| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | | | |
-| [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | | | |
-| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | | | |
-| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | FAIL | | | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
-| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | | | |
-| [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | | | |
-| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | | | |
-| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | | | |
-| [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | PASS | | | |
-| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | | | |
-| [muita](http://aminet.net/comm/bbs/muita.lha) | ? | PASS | | | |
-| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | | | |
-| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | | | |
-| [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS | | | |
-| [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | | | |
-| [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | PASS | | | |
-| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | | | |
-| [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS | | | |
-| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS | | | |
-| [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | PASS | | | | | |
+| [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | PASS | | | | | |
+| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | PASS | | | | | |
+| [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | PASS | | | | | |
+| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | PASS | | | | | |
+| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | PASS | | | | | |
+| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | PASS | | | | | |
+| [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | PASS | | | | | |
+| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | PASS | | | | | |
+| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | | | | | |
+| [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS | | | | | |
+| [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | | | | | |
+| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | | | | | |
+| [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | ? | | | | | |
+| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS | PASS | | | | | |
+| [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | SUCCESS | PASS | | | | | |
+| [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | PASS | | | | | |
+| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | PASS | | | | | |
+| [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | PASS | | | | | |
+| [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | ? | | | | | |
+| [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS | | | | | |
+| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS | | | | | |
+| [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | PASS | | | | | |
+| [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS | PASS | | | | | |
+| [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS | PASS | | | | | |
+| [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | SUCCESS | PASS | | | | | |
+| [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS | PASS | | | | | |
+| [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | SUCCESS | ? | | | | | |
+| [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | SUCCESS | PASS | | | | | |
+| [MCC_SettingsWi](http://aminet.net/dev/mui/MCC_SettingsWi.lha) | SUCCESS | PASS | | | | | |
+| [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | SUCCESS | PASS | | | | | |
+| [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | ? | | | | | |
+| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | ? | | | | | |
+| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | PASS | | | | | |
+| [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | PASS | | | | | |
+| [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | PASS | | | | | |
+| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | | | | | |
+| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | | | | | |
+| [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | | | | | |
+| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | | | | | |
+| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | | | | | |
+| [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | | | | | |
+| [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | | | | | |
+| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | FAIL | | | | | Syntax: Install line 103: unexpected CHOICES. |
+| [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | PASS | | | | | |
+| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | PASS | | | | | |
+| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | PASS | | | | | |
+| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | PASS | | | | | |
+| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS | | | | | |
+| [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | PASS | | | | | |
+| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | PASS | | | | | |
+| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | | | | | |
+| [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | PASS | | | | | |
+| [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | PASS | | | | | |
+| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | FAIL | | | | | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
+| [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | PASS | | | | | |
+| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | PASS | | | | | |
+| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | PASS | | | | | |
+| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | PASS | | | | | |
+| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | PASS | | | | | |
+| [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | PASS | | | | | |
+| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | PASS | | | | | |
+| [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS | PASS | | | | | |
+| [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | ? | PASS | | | | | |
+| [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | ? | PASS | | | | | |
+| [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | ? | PASS | | | | | |
+| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | PASS | | | | | |
+| [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | ? | PASS | | | | | |
+| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | PASS | | | | | |
+| [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | PASS | | | | | |
+| [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | SUCCESS | PASS | | | | | |
+| [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | PASS | | | | | |
+| [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | PASS | | | | | |
+| [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | PASS | | | | | |
+| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | PASS | | | | | |
+| [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | PASS | | | | | |
+| [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | FAIL | | | | | Syntax: Install line 57: unexpected STR, expecting ')' at '"addition-to-user-startup"'. |
+| [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | PASS | | | | | |
+| [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | ? | PASS | | | | | |
+| [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | PASS | | | | | |
+| [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | PASS | | | | | |
+| [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | PASS | | | | | |
+| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | PASS | | | | | |
+| [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | PASS | | | | | |
+| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS | | | | | |
+| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS | | | | | |
+| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | PASS | | | | | |
+| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | | | | | |
+| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | | | | | |
+| [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | PASS | | | | | |
+| [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | | | | | |
+| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | PASS | | | | | |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | FAIL | | | | | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
+| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | | | | | |
+| [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | | | | | |
+| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | | | | | |
+| [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | | | | | |
+| [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS | | | | | |
+| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS | | | | | |
+| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | PASS | | | | | |
+| [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | PASS | | | | | |
+| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | PASS | | | | | |
+| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | FAILURE | FAIL | | | | | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. Syntax: Install-D line 401: unexpected DEFAULT. (+1 more) |
+| [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | PASS | | | | | |
+| [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | PASS | | | | | |
+| [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS | | | | | |
+| [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | PASS | | | | | |
+| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS | | | | | |
+| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS | | | | | |
+| [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | PASS | | | | | |
+| [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | PASS | | | | | |
+| [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | PASS | | | | | |
+| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS | PASS | | | | | |
+| [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | SUCCESS | PASS | | | | | |
+| [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | PASS | | | | | |
+| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | SUCCESS | PASS | | | | | |
+| [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | ? | PASS | | | | | |
+| [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | PASS | | | | | |
+| [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | PASS | | | | | |
+| [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | PASS | | | | | |
+| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS | | | | | |
+| [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS | PASS | | | | | |
+| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | | | | | |
+| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | | | | | |
+| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | | | | | |
+| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | | | | | |
+| [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS | | | | | |
+| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | FAIL | | | | | Syntax: MakeCD_3.2b/Goodies/NSDPatch/Install line 223: unexpected TACKON. |
+| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | | | | | |
+| [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | | | | | |
+| [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | | | | | |
+| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | | | | | |
+| [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS | | | | | |
+| [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | | | | | |
+| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | FAILURE | FAIL | | | | | Unterminated (dest). Syntax: Install line 99: unexpected '(', expecting ')'. |
+| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | | | | | |
+| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | PASS | | | | | |
+| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | | | | | |
+| [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | PASS | | | | | |
+| [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | PASS | | | | | |
+| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | PASS | | | | | |
+| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS | PASS | | | | | |
+| [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS | PASS | | | | | |
+| [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS | PASS | | | | | |
+| [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | SUCCESS | PASS | | | | | |
+| [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS | PASS | | | | | |
+| [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | PASS | | | | | |
+| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | | | | | |
+| [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | | | | | |
+| [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | | | | | |
+| [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | | | | | |
+| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | | | | | |
+| [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | | | |
+| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | | | | | |
+| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | | | | | |
+| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | | | | | |
+| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS | | | | | |
+| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | PASS | | | | | |
+| [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | PASS | | | | | |
+| [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | PASS | | | | | |
+| [Messie](http://aminet.net/driver/other/Messie.lha) | ? | PASS | | | | | |
+| [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | PASS | | | | | |
+| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | PASS | | | | | |
+| [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | SUCCESS | PASS | | | | | |
+| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | PASS | | | | | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
+| [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | PASS | | | | | |
+| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | ? | PASS | | | | | |
+| [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | ? | PASS | | | | | |
+| [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | ? | PASS | | | | | |
+| [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | ? | PASS | | | | | |
+| [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | ? | PASS | | | | | |
+| [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | ? | PASS | | | | | |
+| [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | ? | PASS | | | | | |
+| [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | ? | PASS | | | | | |
+| [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | PASS | | | | | |
+| [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS | | | | | |
+| [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS | | | | | |
+| [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS | | | | | |
+| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | PASS | | | | | |
+| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | PASS | | | | | |
+| [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | PASS | | | | | |
+| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | PASS | | | | | |
+| [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | PASS | | | | | |
+| [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | PASS | | | | | |
+| [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | PASS | | | | | |
+| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | | | | | |
+| [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | PASS | | | | | |
+| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | PASS | | | | | |
+| [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | | | | | |
+| [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | | | | | |
+| [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS | | | | | |
+| [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | PASS | | | | | |
+| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS | | | | | |
+| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | PASS | | | | | |
+| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS | | | | | |
+| [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | PASS | | | | | |
+| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | PASS | | | | | |
+| [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | PASS | | | | | |
+| [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | PASS | | | | | |
+| [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | PASS | | | | | |
+| [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | PASS | | | | | |
+| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | PASS | | | | | |
+| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | | | | | |
+| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | | | | | |
+| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS | | | | | |
+| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | | | | | |
+| [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | PASS | | | | | |
+| [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS | | | | | |
+| [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS | | | | | |
+| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | PASS | | | | | |
+| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | | | | | |
+| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | | | | | |
+| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | | | | | |
+| [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | | | | | |
+| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | | | | | |
+| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | | | | | |
+| [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | FAIL | | | | | Syntax: MyFont.install line 48: unexpected PROMPT. |
+| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | | | | | |
+| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | | | | | |
+| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | | | | | |
+| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | | | | | |
+| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | | | | | |
+| [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | PASS | | | | | |
+| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | ? | | | | | |
+| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | PASS | | | | | |
+| [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | ? | PASS | | | | | |
+| [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | ? | PASS | | | | | |
+| [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | PASS | | | | | |
+| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | | | | | |
+| [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | | | | | |
+| [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | | | | | |
+| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | | | | | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
+| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS | | | | | |
+| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | | | | | |
+| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | | | | | |
+| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | | | | | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
+| [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | | | | | |
+| [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS | | | | | |
+| [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | | | | | |
+| [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS | | | | | |
+| [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS | | | | | |
+| [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS | | | | | |
+| [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS | | | | | |
+| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL | | | | | Syntax: Install line 47: unexpected SYM, expecting ')' at '#datatype'. |
+| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | PASS | | | | | |
+| [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | PASS | | | | | |
+| [mathx132](http://aminet.net/misc/math/mathx132.lha) | ? | PASS | | | | | |
+| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS | | | | | |
+| [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | PASS | | | | | |
+| [mbench](http://aminet.net/util/wb/mbench.lha) | ? | PASS | | | | | |
+| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | FAILURE | FAIL | | | | | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
+| [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | PASS | | | | | |
+| [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS | | | | | |
+| [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | PASS | | | | | |
+| [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS | | | | | |
+| [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | PASS | | | | | |
+| [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS | | | | | |
+| [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | | | | | |
+| [memake](http://aminet.net/dev/misc/memake.lha) | ? | PASS | | | | | |
+| [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | PASS | | | | | |
+| [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | PASS | | | | | |
+| [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS | | | | | |
+| [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS | | | | | |
+| [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | PASS | | | | | |
+| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS | | | | | |
+| [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | PASS | | | | | |
+| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS | | | | | |
+| [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | | | | | |
+| [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | | | | | |
+| [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS | | | | | |
+| [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS | | | | | |
+| [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | PASS | | | | | |
+| [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | PASS | | | | | |
+| [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | PASS | | | | | |
+| [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | PASS | | | | | |
+| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS | | | | | |
+| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | PASS | | | | | |
+| [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS | | | | | |
+| [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS | | | | | |
+| [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | PASS | | | | | |
+| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS | | | | | |
+| [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | FAIL | | | | | Syntax: Install ALS line 56: unexpected INFOS. |
+| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | PASS | | | | | |
+| [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS | | | | | |
+| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? | | | | | |
+| [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | PASS | | | | | |
+| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS | | | | | |
+| [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | PASS | | | | | |
+| [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | FAIL | | | | | Syntax: MPLS_Patch_v1.4_DEMO/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
+| [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | FAIL | | | | | Syntax: MPLS_Patch_v1.85/Install/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
+| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | PASS | | | | | |
+| [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | PASS | | | | | |
+| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | | | | | |
+| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | | | | | |
+| [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS | | | | | |
+| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | | | | | |
+| [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | | | | | |
+| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS | | | | | |
+| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | | | | | |
+| [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | PASS | | | | | |
+| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | | | | | |
+| [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | | | | | |
+| [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | | | | | |
+| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | | | | | |
+| [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | | | | | |
+| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | | | | | |
+| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | FAIL | | | | | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
+| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | | | | | |
+| [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | | | | | |
+| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | | | | | |
+| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | | | | | |
+| [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | PASS | | | | | |
+| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | | | | | |
+| [muita](http://aminet.net/comm/bbs/muita.lha) | ? | PASS | | | | | |
+| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | | | | | |
+| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | | | | | |
+| [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS | | | | | |
+| [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | | | | | |
+| [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | PASS | | | | | |
+| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | | | | | |
+| [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS | | | | | |
+| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS | | | | | |
+| [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | PASS | | | | | |

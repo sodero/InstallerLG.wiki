@@ -1,22 +1,22 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | | | |
-| [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | | | |
-| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | | | |
-| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | | | |
-| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS | | | |
-| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | PASS | | | |
-| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS | | | |
-| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | PASS | | | |
-| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | FAILURE | FAIL | | | Variable name starting with '*'. Syntax: Installation line 8: unexpected '*', expecting SYM or DEFAULT. |
-| [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | PASS | | | |
-| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | PASS | | | |
-| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | PASS | | | |
-| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | FAIL | | | Syntax: Install_Quill line 54: unexpected PROMPT. |
-| [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS | | | |
-| [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | PASS | | | |
-| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | | | |
-| [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS | | | |
-| [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS | | | |
-| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | PASS | | | |
-| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | FAIL | | | Syntax: Install_Deutsch line 135: unexpected '(', expecting ')'. (+1 more) |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | | | | | |
+| [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | | | | | |
+| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | | | | | |
+| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | | | | | |
+| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS | | | | | |
+| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | PASS | | | | | |
+| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS | | | | | |
+| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | PASS | | | | | |
+| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | FAILURE | FAIL | | | | | Variable name starting with '*'. Syntax: Installation line 8: unexpected '*', expecting SYM or DEFAULT. |
+| [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | PASS | | | | | |
+| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | PASS | | | | | |
+| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | PASS | | | | | |
+| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | FAIL | | | | | Syntax: Install_Quill line 54: unexpected PROMPT. |
+| [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS | | | | | |
+| [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | PASS | | | | | |
+| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | | | | | |
+| [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS | | | | | |
+| [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS | | | | | |
+| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | PASS | | | | | |
+| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | FAIL | | | | | Syntax: Install_Deutsch line 135: unexpected '(', expecting ')'. (+1 more) |

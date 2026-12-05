@@ -1,117 +1,117 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | | | |
-| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | | | |
-| [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | | | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | PASS | | | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | | | Uncommented naked 'else'. |
-| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | PASS | | | |
-| [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | FAILURE | FAIL | | | (noreq) in (tackon). Syntax: Install_REDFiX line 390: unexpected '(', expecting ')'. |
-| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | PASS | | | |
-| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | PASS | | | |
-| [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | PASS | | | |
-| [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | PASS | | | |
-| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | PASS | | | |
-| [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | PASS | | | |
-| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | PASS | | | |
-| [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | PASS | | | |
-| [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | PASS | | | |
-| [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | PASS | | | |
-| [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | PASS | | | |
-| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | | | |
-| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | | | |
-| [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | | | |
-| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | | | |
-| [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | | | |
-| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | | | |
-| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | | | |
-| [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | | | |
-| [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | | | |
-| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | | | |
-| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | | | |
-| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | | | |
-| [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | | | |
-| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | | | |
-| [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS | | | |
-| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | | | |
-| [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | PASS | | | |
-| [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL | | | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
-| [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | | | |
-| [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | FAIL | | | Syntax: Install line 891: unexpected DEFAULT. |
-| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | FAILURE | FAIL | | | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
-| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | | | |
-| [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | | | |
-| [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | | | |
-| [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | PASS | | | |
-| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | PASS | | | |
-| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | PASS | | | |
-| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | SUCCESS | FAIL | | | Syntax: Install line 36: unexpected '/'. |
-| [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | FAIL | | | Syntax: Install line 36: unexpected '/'. |
-| [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | ? | FAIL | 41cd4fc2 | 2026-12-05 | Syntax: Install line 36: unexpected '/'. |
-| [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | | | |
-| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | PASS | | | |
-| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | | | |
-| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | | | |
-| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS | | | |
-| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | | | |
-| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL | | | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
-| [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | PASS | | | |
-| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS | | | |
-| [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | PASS | | | |
-| [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | PASS | | | |
-| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | | | |
-| [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | | | |
-| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | | | |
-| [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | | | |
-| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | FAIL | | | Syntax: Install_RQ line 20: unexpected SET. |
-| [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | | | |
-| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | | | |
-| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | | | |
-| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | FAILURE | FAIL | | | (default) in (choices). Syntax: Install line 116: unexpected DEFAULT. |
-| [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | FAIL | | | Syntax: Install-Script line 235: unexpected SET. |
-| [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | | | |
-| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | | | |
-| [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS | | | |
-| [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | PASS | | | |
-| [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS | | | |
-| [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS | | | |
-| [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | PASS | | | |
-| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS | | | |
-| [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | FAIL | | | Syntax: Install_RayStorm line 51: unexpected '(', expecting ')'. |
-| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | FAIL | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
-| [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | FAIL | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
-| [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | FAIL | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
-| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | FAIL | | | Syntax: Install_Examples line 53: unexpected '(', expecting ')'. |
-| [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | PASS | | | |
-| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | FAIL | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
-| [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | PASS | | | |
-| [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | PASS | | | |
-| [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | | | |
-| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS | | | |
-| [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | | | |
-| [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | | | |
-| [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | | | |
-| [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | | | |
-| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | | | |
-| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS | | | |
-| [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | | | |
-| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS | | | |
-| [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS | | | |
-| [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | | | |
-| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS | | | |
-| [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | | | |
-| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | FAIL | | | Syntax: Install_RTGMaster line 59: unexpected SET. |
-| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | FAIL | | | Syntax: install_rtgmaster line 56: unexpected SET. |
-| [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS | | | |
-| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | PASS | | | |
-| [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS | | | |
-| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | | | |
-| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | | | |
-| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | FAIL | | | Syntax: install line 29: unexpected HELP. |
-| [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS | | | |
-| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | PASS | | | |
-| [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | | | |
-| [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS | | | |
-| [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | PASS | | | |
-| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | FAIL | | | Syntax: install line 7: unexpected HELP. |
-| [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | | | | | |
+| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | | | | | |
+| [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | | | | | |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | PASS | | | | | |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | | | | | Uncommented naked 'else'. |
+| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | PASS | | | | | |
+| [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | FAILURE | FAIL | | | | | (noreq) in (tackon). Syntax: Install_REDFiX line 390: unexpected '(', expecting ')'. |
+| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | PASS | | | | | |
+| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | PASS | | | | | |
+| [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | PASS | | | | | |
+| [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | PASS | | | | | |
+| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | PASS | | | | | |
+| [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | PASS | | | | | |
+| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | PASS | | | | | |
+| [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | PASS | | | | | |
+| [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | PASS | | | | | |
+| [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | PASS | | | | | |
+| [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | PASS | | | | | |
+| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | | | | | |
+| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | | | | | |
+| [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | | | | | |
+| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | | | | | |
+| [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | | | | | |
+| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | | | | | |
+| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | | | | | |
+| [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | | | | | |
+| [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | | | | | |
+| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | | | | | |
+| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | | | | | |
+| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | | | | | |
+| [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | | | | | |
+| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | | | | | |
+| [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS | | | | | |
+| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | | | | | |
+| [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | PASS | | | | | |
+| [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL | | | | | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
+| [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | | | | | |
+| [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | FAIL | | | | | Syntax: Install line 891: unexpected DEFAULT. |
+| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | FAILURE | FAIL | | | | | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
+| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | | | | | |
+| [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | | | | | |
+| [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | | | | | |
+| [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | PASS | | | | | |
+| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | PASS | | | | | |
+| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | PASS | | | | | |
+| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | SUCCESS | FAIL | | | | | Syntax: Install line 36: unexpected '/'. |
+| [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | FAIL | | | | | Syntax: Install line 36: unexpected '/'. |
+| [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | ? | FAIL | | | 41cd4fc2 | 2026-12-05 | Syntax: Install line 36: unexpected '/'. |
+| [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | | | | | |
+| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | PASS | | | | | |
+| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | | | | | |
+| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | | | | | |
+| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS | | | | | |
+| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | | | | | |
+| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL | | | | | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
+| [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | PASS | | | | | |
+| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS | | | | | |
+| [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | PASS | | | | | |
+| [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | PASS | | | | | |
+| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | | | | | |
+| [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | | | | | |
+| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | | | | | |
+| [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | | | | | |
+| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | FAIL | | | | | Syntax: Install_RQ line 20: unexpected SET. |
+| [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | | | | | |
+| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | | | | | |
+| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | | | | | |
+| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | FAILURE | FAIL | | | | | (default) in (choices). Syntax: Install line 116: unexpected DEFAULT. |
+| [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | FAIL | | | | | Syntax: Install-Script line 235: unexpected SET. |
+| [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | | | | | |
+| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | | | | | |
+| [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS | | | | | |
+| [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | PASS | | | | | |
+| [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS | | | | | |
+| [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS | | | | | |
+| [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | PASS | | | | | |
+| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS | | | | | |
+| [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | FAIL | | | | | Syntax: Install_RayStorm line 51: unexpected '(', expecting ')'. |
+| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | FAIL | | | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
+| [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | FAIL | | | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
+| [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | FAIL | | | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
+| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | FAIL | | | | | Syntax: Install_Examples line 53: unexpected '(', expecting ')'. |
+| [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | PASS | | | | | |
+| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | FAIL | | | | | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
+| [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | PASS | | | | | |
+| [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | PASS | | | | | |
+| [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | | | | | |
+| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS | | | | | |
+| [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | | | | | |
+| [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | | | | | |
+| [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | | | | | |
+| [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | | | | | |
+| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | | | | | |
+| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS | | | | | |
+| [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | | | | | |
+| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS | | | | | |
+| [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS | | | | | |
+| [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | | | | | |
+| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS | | | | | |
+| [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | | | | | |
+| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | FAIL | | | | | Syntax: Install_RTGMaster line 59: unexpected SET. |
+| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | FAIL | | | | | Syntax: install_rtgmaster line 56: unexpected SET. |
+| [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS | | | | | |
+| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | PASS | | | | | |
+| [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS | | | | | |
+| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | | | | | |
+| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | | | | | |
+| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | FAIL | | | | | Syntax: install line 29: unexpected HELP. |
+| [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS | | | | | |
+| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | PASS | | | | | |
+| [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | | | | | |
+| [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS | | | | | |
+| [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | PASS | | | | | |
+| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | FAIL | | | | | Syntax: install line 7: unexpected HELP. |
+| [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | PASS | | | | | |

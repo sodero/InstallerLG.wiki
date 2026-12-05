@@ -1,24 +1,24 @@
-| Installer | Execution        | Syntax | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | :------- | :--------- | :------ |
-| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | PASS | | | |
-| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | PASS | | | |
-| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | FAIL | | | Syntax: Install_YAM line 133: unexpected '(', expecting ')'. |
-| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | SUCCESS | FAIL | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
-| [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | FAIL | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
-| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | ? | FAIL | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
-| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | FAIL | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
-| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | ? | FAIL | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
-| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | FAIL | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
-| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS | | | |
-| [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS | | | |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | | | |
-| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS | | | |
-| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | FAIL | | | Syntax: Install Yak line 1103: unexpected DEST, expecting ALL. |
-| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | PASS | | | |
-| [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | PASS | | | |
-| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS | | | |
-| [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | PASS | | | |
-| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | PASS | | | |
-| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | PASS | | | |
-| [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | PASS | | | |
-| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | ? | PASS | | | |
+| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
+| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | PASS | | | | | |
+| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | PASS | | | | | |
+| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | FAIL | | | | | Syntax: Install_YAM line 133: unexpected '(', expecting ')'. |
+| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | SUCCESS | FAIL | | | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
+| [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | FAIL | | | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
+| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | ? | FAIL | | | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
+| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | FAIL | | | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
+| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | ? | FAIL | | | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
+| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | FAIL | | | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
+| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS | | | | | |
+| [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS | | | | | |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | | | | | |
+| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS | | | | | |
+| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | FAIL | | | | | Syntax: Install Yak line 1103: unexpected DEST, expecting ALL. |
+| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | PASS | | | | | |
+| [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | PASS | | | | | |
+| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS | | | | | |
+| [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | PASS | | | | | |
+| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | PASS | | | | | |
+| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | PASS | | | | | |
+| [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | PASS | | | | | |
+| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | ? | PASS | | | | | |
