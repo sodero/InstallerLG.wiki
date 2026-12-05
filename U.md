@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | ? | |
+| [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | PASS | |
 | [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | ? | ? | |
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | ? | |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | ? | |
