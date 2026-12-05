@@ -89,7 +89,7 @@
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS | |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | PASS | |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS | |
-| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | ? | |
+| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | PASS | |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | ? | |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | PASS | |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | ? | |
