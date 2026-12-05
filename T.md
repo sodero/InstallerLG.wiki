@@ -126,7 +126,7 @@
 | [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | PASS | |
 | [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | PASS | |
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | PASS | |
-| [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | ? | |
+| [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | PASS | |
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | ? | |
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | ? | |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | ? | |
