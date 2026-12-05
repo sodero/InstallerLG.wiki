@@ -4,7 +4,7 @@
 | [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | SUCCESS | PASS | |
 | [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS | PASS | |
 | [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS | |
-| [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | ? | |
+| [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | PASS | |
 | [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | PASS | |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | ? | |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | ? | |
