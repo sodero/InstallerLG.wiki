@@ -195,7 +195,7 @@
 | [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | | | | | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | 1894 | 1995-09-07 | dc180506 | 2026-12-05 | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | ? | | | | | |
-| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | | | | | |
+| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | 2628 | 1997-09-27 | 7aaa946f | 2026-12-05 | |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS | | | | | |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | PASS | | | | | |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | | | | | |
