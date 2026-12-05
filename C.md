@@ -15,7 +15,7 @@
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | ? | FAIL | Syntax: Installer_script line 821: unexpected '(', expecting ')'. |
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | PASS | |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | ? | |
-| [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | ? | |
+| [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | PASS | |
 | [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | ? | |
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | ? | |
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | ? | |
