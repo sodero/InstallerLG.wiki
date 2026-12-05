@@ -346,7 +346,7 @@
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | PASS | |
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | PASS | |
-| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | ? | |
+| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | PASS | |
 | [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | ? | |
 | [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | ? | |
 | [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | ? | |
