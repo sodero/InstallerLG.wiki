@@ -34,7 +34,7 @@
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | PASS | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS | |
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | |
-| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | ? | |
+| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | ? | |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | ? | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | ? | |
