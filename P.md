@@ -190,7 +190,7 @@
 | [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS | |
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | PASS | |
 | [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS | |
-| [plone](http://aminet.net/mus/play/plone.lha) | ? | ? | |
+| [plone](http://aminet.net/mus/play/plone.lha) | ? | PASS | |
 | [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | ? | |
 | [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | ? | |
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | ? | |
