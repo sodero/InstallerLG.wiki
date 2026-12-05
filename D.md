@@ -170,7 +170,7 @@
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | PASS | 2079 | 1997-01-05 | 49fc0d54 | 2026-12-05 | |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS | 2096 | 1997-06-13 | f4d896b7 | 2026-12-05 | |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | PASS | 2235 | 1997-12-10 | 670ea7ef | 2026-12-05 | |
-| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | | | | | |
+| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | 8354 | 2005-02-18 | efce4b6c | 2026-12-05 | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS | | | | | |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | | | | | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | PASS | | | | | |
