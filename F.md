@@ -156,7 +156,7 @@
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | PASS | |
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | PASS | |
 | [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | ? | PASS | |
-| [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | ? | |
+| [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | PASS | |
 | [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | ? | ? | |
 | [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | ? | ? | |
 | [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | ? | ? | |
