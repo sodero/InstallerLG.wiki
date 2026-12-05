@@ -72,7 +72,7 @@
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | ? | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | |
-| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | ? | |
+| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | ? | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | ? | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | ? | |
