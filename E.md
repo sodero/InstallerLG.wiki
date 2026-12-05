@@ -118,7 +118,7 @@
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | ? | |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | |
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | ? | |
-| [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | ? | |
+| [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | |
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | ? | |
 | [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | ? | |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | ? | |
