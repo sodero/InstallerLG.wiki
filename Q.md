@@ -1,22 +1,22 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | |
-| [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | |
-| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | |
-| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | |
-| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | |
-| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | |
-| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | |
-| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | |
-| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | FAILURE | Variable name starting with '*'. |
-| [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | |
-| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | |
-| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | |
-| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | |
-| [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | |
-| [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | |
-| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | |
-| [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | |
-| [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | |
-| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | |
-| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | ? | |
+| [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | ? | |
+| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | ? | |
+| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | ? | |
+| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | ? | |
+| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | ? | |
+| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | ? | |
+| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | ? | |
+| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | FAILURE | ? | Variable name starting with '*'. |
+| [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | ? | |
+| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | ? | |
+| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | ? | |
+| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | ? | |
+| [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | ? | |
+| [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | ? | |
+| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | ? | |
+| [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | ? | |
+| [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | ? | |
+| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | ? | |
+| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | ? | |

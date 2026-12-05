@@ -1,235 +1,235 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | ? | |
-| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | |
-| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | |
-| [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | |
-| [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | |
-| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | |
-| [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | |
-| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | |
-| [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | |
-| [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | |
-| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | |
-| [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | |
-| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | |
-| [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | ? | |
-| [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | |
-| [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | |
-| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | FAILURE | Unterminated (source) in (copyfiles). |
-| [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | |
-| [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | |
-| [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | |
-| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | |
-| [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | |
-| [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | |
-| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | |
-| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | |
-| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | |
-| [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | |
-| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | |
-| [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | |
-| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | |
-| [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | |
-| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | |
-| [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | |
-| [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | |
-| [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | |
-| [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | |
-| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | |
-| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | |
-| [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | |
-| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | |
-| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | |
-| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | |
-| [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | |
-| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | |
-| [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | |
-| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | |
-| [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | |
-| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | |
-| [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | |
-| [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | |
-| [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS | |
-| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | |
-| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | |
-| [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | |
-| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | |
-| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | |
-| [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | |
-| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | |
-| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | |
-| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | |
-| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | |
-| [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | |
-| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | |
-| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | |
-| [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | |
-| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | |
-| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | |
-| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | Broken beyond the scope of this table. |
-| [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | |
-| [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | |
-| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | |
-| [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | |
-| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | (safe) in (cat). |
-| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | |
-| [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | |
-| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | |
-| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | |
-| [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | |
-| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | |
-| [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | |
-| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | |
-| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | |
-| [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | |
-| [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | |
-| [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | |
-| [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | |
-| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | SUCCESS | |
-| [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | |
-| [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | |
-| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | |
-| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | |
-| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | |
-| [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | |
-| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | |
-| [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | |
-| [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | |
-| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | |
-| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | |
-| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | |
-| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | |
-| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | |
-| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | |
-| [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | |
-| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | |
-| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | |
-| [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | |
-| [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | |
-| [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | |
-| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | |
-| [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | |
-| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | |
-| [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | |
-| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | |
-| [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | |
-| [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | (set) embedded in (choices). |
-| [Publican](http://aminet.net/util/misc/Publican.lha) | ? | |
-| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | |
-| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | |
-| [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | |
-| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | |
-| [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | |
-| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | |
-| [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | |
-| [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | ? | |
-| [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | |
-| [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | |
-| [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | |
-| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | |
-| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | |
-| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | |
-| [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | |
-| [parent](http://aminet.net/util/dopus/parent.lha) | ? | |
-| [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | |
-| [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | |
-| [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | |
-| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | |
-| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | |
-| [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | |
-| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | |
-| [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | |
-| [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | |
-| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | |
-| [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | |
-| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | |
-| [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | |
-| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | |
-| [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | |
-| [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | ? | |
-| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | |
-| [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | ? | |
-| [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | ? | |
-| [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | ? | |
-| [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | ? | |
-| [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | ? | |
-| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | ? | |
-| [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | ? | |
-| [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | ? | |
-| [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | ? | |
-| [pgs31b5](http://aminet.net/text/dtp/pgs31b5.lha) | ? | |
-| [pgs32b59](http://aminet.net/text/dtp/pgs32b59.lha) | ? | |
-| [pgs32b69](http://aminet.net/text/dtp/pgs32b69.lha) | ? | |
-| [pgs32b71](http://aminet.net/text/dtp/pgs32b71.lha) | ? | |
-| [pgs32b72](http://aminet.net/text/dtp/pgs32b72.lha) | ? | |
-| [pgs32b79](http://aminet.net/text/dtp/pgs32b79.lha) | ? | |
-| [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | ? | |
-| [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | ? | |
-| [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | ? | |
-| [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | ? | |
-| [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | ? | |
-| [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | ? | |
-| [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | ? | |
-| [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | ? | |
-| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | ? | |
-| [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | ? | |
-| [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | ? | |
-| [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | ? | |
-| [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | |
-| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | |
-| [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | |
-| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | (startup) second argument. |
-| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | |
-| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | |
-| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | |
-| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | |
-| [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | |
-| [play16start](http://aminet.net/mus/play/play16start.lha) | ? | |
-| [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | |
-| [playpac](http://aminet.net/game/misc/playpac.lha) | ? | |
-| [plone](http://aminet.net/mus/play/plone.lha) | ? | |
-| [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | |
-| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | |
-| [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | |
-| [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | |
-| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | |
-| [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | |
-| [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | |
-| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | |
-| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | |
-| [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | |
-| [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | |
-| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | |
-| [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | |
-| [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | |
-| [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | |
-| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | |
-| [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | |
-| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | |
-| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | |
-| [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | |
-| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | |
-| [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | |
-| [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | |
-| [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS | |
-| [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | |
-| [prism2](http://aminet.net/driver/net/prism2.lha) | ? | |
-| [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | |
-| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | |
-| [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | |
-| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | |
-| [proged24](http://aminet.net/text/edit/proged24.lha) | ? | |
-| [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | |
-| [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | |
-| [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | |
-| [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | |
-| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | |
-| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | |
-| [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | |
-| [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | |
-| [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | |
-| [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | |
-| [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | (prompt) in (working). |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | ? | ? | |
+| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | ? | |
+| [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | ? | |
+| [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | ? | |
+| [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | ? | |
+| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | ? | |
+| [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | ? | |
+| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | ? | |
+| [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | ? | |
+| [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | ? | |
+| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | ? | |
+| [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | ? | |
+| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | ? | |
+| [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | ? | ? | |
+| [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | ? | |
+| [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | ? | |
+| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | FAILURE | ? | Unterminated (source) in (copyfiles). |
+| [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | ? | |
+| [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | ? | |
+| [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | ? | |
+| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | ? | |
+| [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | ? | |
+| [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | ? | |
+| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | ? | |
+| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | ? | |
+| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | ? | |
+| [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | ? | |
+| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | ? | |
+| [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | ? | |
+| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | ? | |
+| [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | ? | |
+| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | ? | |
+| [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | ? | |
+| [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | ? | |
+| [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | ? | |
+| [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | ? | |
+| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | ? | |
+| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | ? | |
+| [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | ? | |
+| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | ? | |
+| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | ? | |
+| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | ? | |
+| [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | ? | |
+| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | ? | |
+| [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | ? | |
+| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | ? | |
+| [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | ? | |
+| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | ? | |
+| [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | ? | |
+| [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | ? | |
+| [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS | ? | |
+| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | ? | |
+| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | ? | |
+| [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | ? | |
+| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | ? | |
+| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | ? | |
+| [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | ? | |
+| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | ? | |
+| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | ? | |
+| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | ? | |
+| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | ? | |
+| [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | ? | |
+| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | ? | |
+| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | ? | |
+| [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | ? | |
+| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | ? | |
+| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | ? | |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | ? | |
+| [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | ? | Broken beyond the scope of this table. |
+| [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | ? | |
+| [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | ? | |
+| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | ? | |
+| [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | ? | |
+| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | ? | (safe) in (cat). |
+| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | ? | |
+| [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | ? | |
+| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | ? | |
+| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | ? | |
+| [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | ? | |
+| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | ? | |
+| [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | ? | |
+| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | |
+| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | ? | |
+| [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | ? | |
+| [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | ? | |
+| [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | ? | |
+| [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | ? | |
+| [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | SUCCESS | ? | |
+| [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | ? | |
+| [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | ? | |
+| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | ? | |
+| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | ? | |
+| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | ? | |
+| [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | ? | |
+| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | ? | |
+| [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | ? | |
+| [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | ? | |
+| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | ? | |
+| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | ? | |
+| [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | ? | |
+| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | ? | |
+| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | ? | |
+| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | ? | |
+| [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | ? | |
+| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | ? | |
+| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | ? | |
+| [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | ? | |
+| [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | ? | |
+| [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | ? | |
+| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | ? | |
+| [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | ? | |
+| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | ? | |
+| [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | ? | |
+| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | ? | |
+| [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | ? | |
+| [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | ? | |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | ? | (set) embedded in (choices). |
+| [Publican](http://aminet.net/util/misc/Publican.lha) | ? | ? | |
+| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | ? | |
+| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | ? | |
+| [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | ? | |
+| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | ? | |
+| [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | ? | |
+| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | ? | |
+| [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | ? | |
+| [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | ? | ? | |
+| [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | ? | |
+| [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | ? | |
+| [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | ? | |
+| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | ? | |
+| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | ? | |
+| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | ? | |
+| [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | ? | |
+| [parent](http://aminet.net/util/dopus/parent.lha) | ? | ? | |
+| [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | ? | |
+| [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | ? | |
+| [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | ? | |
+| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | ? | |
+| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | ? | |
+| [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | ? | |
+| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | ? | |
+| [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | ? | |
+| [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | ? | |
+| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | ? | |
+| [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | ? | |
+| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | ? | |
+| [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? | |
+| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | ? | |
+| [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | ? | |
+| [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | ? | ? | |
+| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | ? | |
+| [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | ? | ? | |
+| [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | ? | ? | |
+| [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | ? | ? | |
+| [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | ? | ? | |
+| [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | ? | ? | |
+| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | ? | ? | |
+| [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | ? | ? | |
+| [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | ? | ? | |
+| [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | ? | ? | |
+| [pgs31b5](http://aminet.net/text/dtp/pgs31b5.lha) | ? | ? | |
+| [pgs32b59](http://aminet.net/text/dtp/pgs32b59.lha) | ? | ? | |
+| [pgs32b69](http://aminet.net/text/dtp/pgs32b69.lha) | ? | ? | |
+| [pgs32b71](http://aminet.net/text/dtp/pgs32b71.lha) | ? | ? | |
+| [pgs32b72](http://aminet.net/text/dtp/pgs32b72.lha) | ? | ? | |
+| [pgs32b79](http://aminet.net/text/dtp/pgs32b79.lha) | ? | ? | |
+| [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | ? | ? | |
+| [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | ? | ? | |
+| [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | ? | ? | |
+| [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | ? | ? | |
+| [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | ? | ? | |
+| [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | ? | ? | |
+| [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | ? | ? | |
+| [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | ? | ? | |
+| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | ? | ? | |
+| [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | ? | ? | |
+| [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | ? | ? | |
+| [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | ? | ? | |
+| [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | ? | |
+| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | ? | |
+| [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | ? | |
+| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | ? | (startup) second argument. |
+| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | ? | |
+| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | ? | |
+| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | ? | |
+| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | ? | |
+| [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | ? | |
+| [play16start](http://aminet.net/mus/play/play16start.lha) | ? | ? | |
+| [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | ? | |
+| [playpac](http://aminet.net/game/misc/playpac.lha) | ? | ? | |
+| [plone](http://aminet.net/mus/play/plone.lha) | ? | ? | |
+| [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | ? | |
+| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | ? | |
+| [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | ? | |
+| [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | ? | |
+| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | ? | |
+| [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | ? | |
+| [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | ? | |
+| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | ? | |
+| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | ? | |
+| [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | ? | |
+| [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | ? | |
+| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | |
+| [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | ? | |
+| [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | ? | |
+| [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | ? | |
+| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? | |
+| [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | ? | |
+| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? | |
+| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | ? | |
+| [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | ? | |
+| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | ? | |
+| [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | ? | |
+| [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | ? | |
+| [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS | ? | |
+| [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | ? | |
+| [prism2](http://aminet.net/driver/net/prism2.lha) | ? | ? | |
+| [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | ? | |
+| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | ? | |
+| [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | ? | |
+| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | ? | |
+| [proged24](http://aminet.net/text/edit/proged24.lha) | ? | ? | |
+| [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | ? | |
+| [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | ? | |
+| [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | ? | |
+| [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | ? | |
+| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | ? | |
+| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | ? | |
+| [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | ? | |
+| [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | ? | |
+| [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | ? | |
+| [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | ? | |
+| [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | ? | (prompt) in (working). |

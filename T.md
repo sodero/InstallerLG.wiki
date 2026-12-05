@@ -1,169 +1,169 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | ? | |
-| [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | ? | |
-| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | ? | |
-| [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | ? | |
-| [TB-303](http://aminet.net/mus/misc/TB-303.lha) | SUCCESS | |
-| [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | ? | |
-| [TB4.0](http://aminet.net/util/misc/TB4.0.lha) | SUCCESS | |
-| [TBSource](http://aminet.net/dev/asm/TBSource.lha) | ? | |
-| [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | SUCCESS | |
-| [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | SUCCESS | |
-| [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | ? | |
-| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | |
-| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | |
-| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | |
-| [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | |
-| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | |
-| [TGM](http://aminet.net/util/wb/TGM.lha) | ? | |
-| [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | |
-| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | |
-| [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS | |
-| [THE](http://aminet.net/util/wb/THE.lha) | ? | |
-| [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | ? | |
-| [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | |
-| [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | |
-| [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | |
-| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | |
-| [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | |
-| [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | |
-| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | |
-| [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | |
-| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | |
-| [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | |
-| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | ? | |
-| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | |
-| [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS | |
-| [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | ? | |
-| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | |
-| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | |
-| [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | |
-| [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | |
-| [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | |
-| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | |
-| [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS | |
-| [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | |
-| [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | |
-| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | |
-| [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | ? | |
-| [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | SUCCESS | |
-| [Tellme](http://aminet.net/comm/irc/Tellme.lha) | ? | |
-| [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | |
-| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | |
-| [Text](http://aminet.net/comm/irc/Text.lha) | ? | |
-| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | |
-| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | SUCCESS | |
-| [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | |
-| [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | |
-| [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | |
-| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | |
-| [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS | |
-| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | |
-| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | |
-| [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | |
-| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | |
-| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | |
-| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | |
-| [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | |
-| [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS | |
-| [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | |
-| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | |
-| [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | |
-| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | |
-| [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | |
-| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | |
-| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | |
-| [TossWord](http://aminet.net/game/think/TossWord.lha) | SUCCESS | |
-| [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | |
-| [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | |
-| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | SUCCESS | |
-| [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | |
-| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | Double application name in (startup). |
-| [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | |
-| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | |
-| [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | |
-| [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | |
-| [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | |
-| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | |
-| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | |
-| [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
-| [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | |
-| [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | |
-| [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | |
-| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | |
-| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | |
-| [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | ? | |
-| [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | ? | |
-| [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | ? | |
-| [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | ? | |
-| [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | SUCCESS | |
-| [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | ? | |
-| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | ? | |
-| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS | |
-| [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | ? | |
-| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | ? | |
-| [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | ? | |
-| [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | ? | |
-| [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | ? | |
-| [Twst207221](http://aminet.net/biz/dbase/Twst207221.lha) | ? | |
-| [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | ? | |
-| [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | ? | |
-| [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | ? | |
-| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | |
-| [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | |
-| [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | |
-| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | FAILURE | Unterminated (= ). |
-| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | |
-| [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | |
-| [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | |
-| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | |
-| [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | |
-| [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | |
-| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | |
-| [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | |
-| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | |
-| [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | |
-| [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | |
-| [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | |
-| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | |
-| [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | |
-| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | |
-| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | |
-| [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | |
-| [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | |
-| [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | |
-| [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | |
-| [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | |
-| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | |
-| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | |
-| [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | |
-| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | |
-| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | |
-| [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | |
-| [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | |
-| [translator42](http://aminet.net/util/libs/translator42.lha) | ? | |
-| [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | |
-| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | |
-| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | |
-| [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | |
-| [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | |
-| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | |
-| [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | |
-| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | |
-| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | |
-| [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | |
-| [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | |
-| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | |
-| [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | |
-| [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | |
-| [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | |
-| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | |
-| [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | |
-| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | |
-| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | |
-| [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | |
-| [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | ? | |
-| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | ? | ? | |
+| [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | ? | ? | |
+| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | ? | ? | |
+| [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | ? | ? | |
+| [TB-303](http://aminet.net/mus/misc/TB-303.lha) | SUCCESS | ? | |
+| [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | ? | ? | |
+| [TB4.0](http://aminet.net/util/misc/TB4.0.lha) | SUCCESS | ? | |
+| [TBSource](http://aminet.net/dev/asm/TBSource.lha) | ? | ? | |
+| [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | SUCCESS | ? | |
+| [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | SUCCESS | ? | |
+| [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | ? | ? | |
+| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | ? | |
+| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | ? | |
+| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | ? | |
+| [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | ? | |
+| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | ? | |
+| [TGM](http://aminet.net/util/wb/TGM.lha) | ? | ? | |
+| [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | ? | |
+| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | ? | |
+| [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS | ? | |
+| [THE](http://aminet.net/util/wb/THE.lha) | ? | ? | |
+| [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | ? | ? | |
+| [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | ? | |
+| [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | ? | |
+| [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | ? | |
+| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | ? | |
+| [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | ? | |
+| [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | ? | |
+| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | ? | |
+| [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | ? | |
+| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | ? | |
+| [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | ? | |
+| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | ? | ? | |
+| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | ? | |
+| [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS | ? | |
+| [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | ? | ? | |
+| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | ? | |
+| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | ? | |
+| [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | ? | |
+| [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | ? | |
+| [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | ? | |
+| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | ? | |
+| [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS | ? | |
+| [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | ? | |
+| [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | ? | |
+| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | ? | |
+| [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | ? | ? | |
+| [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | SUCCESS | ? | |
+| [Tellme](http://aminet.net/comm/irc/Tellme.lha) | ? | ? | |
+| [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | ? | |
+| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | ? | |
+| [Text](http://aminet.net/comm/irc/Text.lha) | ? | ? | |
+| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | ? | |
+| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | SUCCESS | ? | |
+| [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | ? | |
+| [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | ? | |
+| [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | ? | |
+| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | ? | |
+| [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS | ? | |
+| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | ? | |
+| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | ? | |
+| [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | ? | |
+| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | ? | |
+| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | ? | |
+| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | ? | |
+| [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | ? | |
+| [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS | ? | |
+| [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | ? | |
+| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | ? | |
+| [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | ? | |
+| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | ? | |
+| [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | ? | |
+| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | ? | |
+| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | ? | |
+| [TossWord](http://aminet.net/game/think/TossWord.lha) | SUCCESS | ? | |
+| [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | ? | |
+| [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | ? | |
+| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | SUCCESS | ? | |
+| [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | ? | |
+| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | ? | Double application name in (startup). |
+| [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | ? | |
+| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | ? | |
+| [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | ? | |
+| [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | ? | |
+| [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | ? | |
+| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | ? | |
+| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | ? | |
+| [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | ? | |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | ? | |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | ? | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
+| [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | ? | |
+| [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | ? | |
+| [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | ? | |
+| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | ? | |
+| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | ? | |
+| [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | ? | ? | |
+| [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | ? | ? | |
+| [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | ? | ? | |
+| [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | ? | ? | |
+| [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | SUCCESS | ? | |
+| [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | ? | ? | |
+| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | ? | ? | |
+| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS | ? | |
+| [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | ? | ? | |
+| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | ? | ? | |
+| [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | ? | ? | |
+| [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | ? | ? | |
+| [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | ? | ? | |
+| [Twst207221](http://aminet.net/biz/dbase/Twst207221.lha) | ? | ? | |
+| [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | ? | ? | |
+| [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | ? | ? | |
+| [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | ? | ? | |
+| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | ? | |
+| [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | ? | |
+| [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | ? | |
+| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | FAILURE | ? | Unterminated (= ). |
+| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | ? | |
+| [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | ? | |
+| [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | ? | |
+| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | ? | |
+| [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | ? | |
+| [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | ? | |
+| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | ? | |
+| [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | ? | |
+| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | ? | |
+| [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | ? | |
+| [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | ? | |
+| [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | ? | |
+| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | ? | |
+| [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | ? | |
+| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | ? | |
+| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | ? | |
+| [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | ? | |
+| [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | ? | |
+| [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | ? | |
+| [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? | |
+| [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | ? | |
+| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | ? | |
+| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | ? | |
+| [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | ? | |
+| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | ? | |
+| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | ? | |
+| [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | |
+| [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | ? | |
+| [translator42](http://aminet.net/util/libs/translator42.lha) | ? | ? | |
+| [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | ? | |
+| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | ? | |
+| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | ? | |
+| [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | ? | |
+| [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | ? | |
+| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | ? | |
+| [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | ? | |
+| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | ? | |
+| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | ? | |
+| [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | ? | |
+| [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | ? | |
+| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | ? | |
+| [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | ? | |
+| [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | ? | |
+| [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | ? | |
+| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | ? | |
+| [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | ? | |
+| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | ? | |
+| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | ? | |
+| [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | ? | |
+| [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | ? | ? | |
+| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | ? | |

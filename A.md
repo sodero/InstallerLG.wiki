@@ -1,389 +1,389 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | |
-| [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | |
-| [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | |
-| [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | |
-| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | |
-| [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | |
-| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | |
-| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | |
-| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | |
-| [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | |
-| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | |
-| [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | |
-| [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | |
-| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | FAILURE | Binary junk in script. |
-| [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | |
-| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | |
-| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | Invalid option (dest) in (delete). |
-| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | |
-| [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | |
-| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | |
-| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | |
-| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | |
-| [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | |
-| [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | |
-| [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | |
-| [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | |
-| [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | |
-| [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | |
-| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | |
-| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | |
-| [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | |
-| [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | |
-| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | |
-| [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | |
-| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | |
-| [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | |
-| [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | |
-| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | |
-| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | |
-| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | |
-| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | (set) among (copyfiles) options. |
-| [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | |
-| [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | |
-| [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | |
-| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | |
-| [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | |
-| [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | |
-| [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | |
-| [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | |
-| [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | ? | |
-| [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | ? | |
-| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | |
-| [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | ? | |
-| [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | ? | |
-| [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | |
-| [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | ? | |
-| [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | ? | |
-| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | ? | |
-| [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | ? | |
-| [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | ? | |
-| [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | ? | |
-| [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | ? | |
-| [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | |
-| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | |
-| [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | |
-| [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | |
-| [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | |
-| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | |
-| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | |
-| [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | |
-| [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | |
-| [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | |
-| [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | |
-| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | |
-| [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | |
-| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | |
-| [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | (default) in (choices). |
-| [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | |
-| [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | |
-| [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | |
-| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | |
-| [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | |
-| [ARead](http://aminet.net/text/show/ARead.lha) | ? | |
-| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | |
-| [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | |
-| [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | |
-| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | |
-| [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | |
-| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | |
-| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | |
-| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | |
-| [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | |
-| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | |
-| [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAILURE | (set a "a" "b" "c") |
-| [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | |
-| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | |
-| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | (set) among (copylib) options. |
-| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | |
-| [AT](http://aminet.net/util/time/AT.lha) | ? | |
-| [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | |
-| [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | |
-| [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | |
-| [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | |
-| [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | |
-| [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | |
-| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | |
-| [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | |
-| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | |
-| [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | |
-| [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | |
-| [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | |
-| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | |
-| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | |
-| [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | |
-| [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | |
-| [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | |
-| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | |
-| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | |
-| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | |
-| [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | |
-| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | |
-| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | |
-| [Action](http://aminet.net/util/misc/Action.lha) | ? | |
-| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | |
-| [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | |
-| [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | |
-| [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | |
-| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | |
-| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | |
-| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | |
-| [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | |
-| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | |
-| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | |
-| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | |
-| [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | |
-| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | |
-| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | |
-| [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | |
-| [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | |
-| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | |
-| [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | |
-| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | |
-| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | |
-| [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | |
-| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | |
-| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | |
-| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | |
-| [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | |
-| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | |
-| [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | |
-| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | |
-| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | Unmatched and malplaced parenthesis. |
-| [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | |
-| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | |
-| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | |
-| [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | |
-| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | Source dir is the same as choice file. |
-| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | |
-| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | |
-| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | |
-| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | |
-| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | |
-| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | |
-| [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | |
-| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | |
-| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | |
-| [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | |
-| [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | |
-| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | |
-| [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | |
-| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | |
-| [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | |
-| [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | |
-| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | |
-| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | |
-| [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | |
-| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | |
-| [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | |
-| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | |
-| [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | |
-| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | |
-| [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | |
-| [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | |
-| [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | |
-| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | |
-| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | |
-| [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | |
-| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | |
-| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | |
-| [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | |
-| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | |
-| [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS | |
-| [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS | |
-| [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | |
-| [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | |
-| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | |
-| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | |
-| [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | |
-| [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | |
-| [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | |
-| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | |
-| [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | |
-| [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | |
-| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | |
-| [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | |
-| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | |
-| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | |
-| [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | |
-| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | |
-| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | |
-| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | |
-| [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | |
-| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | |
-| [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | |
-| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | |
-| [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | |
-| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | |
-| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | |
-| [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | |
-| [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | |
-| [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | |
-| [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | |
-| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | |
-| [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | |
-| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | |
-| [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | |
-| [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | |
-| [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | |
-| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | |
-| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | |
-| [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | |
-| [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | |
-| [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | SUCCESS | |
-| [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | ? | |
-| [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS | |
-| [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | |
-| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | |
-| [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | |
-| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | |
-| [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | ? | |
-| [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS | |
-| [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | ? | |
-| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | ? | |
-| [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | |
-| [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | |
-| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | |
-| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | |
-| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | |
-| [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | |
-| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | |
-| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | |
-| [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | |
-| [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | |
-| [Argue](http://aminet.net/util/sys/Argue.lha) | ? | |
-| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | |
-| [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | |
-| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | |
-| [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | |
-| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | |
-| [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | |
-| [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | ? | |
-| [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | ? | |
-| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | |
-| [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS | |
-| [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | |
-| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | |
-| [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | |
-| [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | |
-| [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | |
-| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | |
-| [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | |
-| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | |
-| [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | |
-| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | |
-| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS | |
-| [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | |
-| [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | |
-| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | |
-| [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS | |
-| [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | |
-| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | |
-| [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | |
-| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | |
-| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | |
-| [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | |
-| [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | |
-| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | |
-| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | |
-| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | |
-| [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | |
-| [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | |
-| [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | |
-| [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | |
-| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | |
-| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | |
-| [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | |
-| [actors](http://aminet.net/misc/imdb/actors.lha) | ? | |
-| [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | |
-| [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | |
-| [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | |
-| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | |
-| [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | |
-| [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | |
-| [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | |
-| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | |
-| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | |
-| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | |
-| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | |
-| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | |
-| [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | |
-| [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | (infos) in (copyfiles). |
-| [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | |
-| [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | |
-| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | |
-| [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | |
-| [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | |
-| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | |
-| [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | |
-| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | |
-| [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | |
-| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | |
-| [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | |
-| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | Unterminated (source). |
-| [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | |
-| [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | ? | |
-| [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | |
-| [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | |
-| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | |
-| [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | |
-| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | |
-| [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | |
-| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | |
-| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | |
-| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | |
-| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | |
-| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | |
-| [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | |
-| [amindex](http://aminet.net/util/misc/amindex.lha) | ? | |
-| [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | |
-| [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | |
-| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | |
-| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | |
-| [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | |
-| [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | |
-| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | |
-| [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | |
-| [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | |
-| [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | |
-| [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | |
-| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | |
-| [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | |
-| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | |
-| [ams](http://aminet.net/util/dtype/ams.lha) | ? | |
-| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | |
-| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | |
-| [anes](http://aminet.net/misc/emu/anes.lha) | ? | |
-| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | |
-| [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | |
-| [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | |
-| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | |
-| [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | |
-| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | |
-| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | |
-| [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | |
-| [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | |
-| [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | |
-| [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | |
-| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | |
-| [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | |
-| [astart](http://aminet.net/util/boot/astart.lha) | ? | |
-| [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | |
-| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | |
-| [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | |
-| [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | |
-| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | |
-| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | |
-| [aview](http://aminet.net/util/misc/aview.lha) | FAILURE |  Embedded (infos) in (source). |
-| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | |
-| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | |
-| [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | |
-| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | |
-| [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | |
-| [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | |
-| [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | |
-| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | ? | |
+| [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | ? | |
+| [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | ? | |
+| [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | ? | |
+| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | ? | |
+| [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | ? | |
+| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | ? | |
+| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | ? | |
+| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | ? | |
+| [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | ? | |
+| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | ? | |
+| [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | ? | |
+| [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | ? | |
+| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | FAILURE | ? | Binary junk in script. |
+| [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | ? | |
+| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | ? | |
+| [ADMail](http://aminet.net/comm/mail/ADMail.lha) | FAILURE | ? | Invalid option (dest) in (delete). |
+| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | ? | |
+| [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | ? | |
+| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | ? | |
+| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | ? | |
+| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | ? | |
+| [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | ? | |
+| [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | ? | |
+| [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | ? | |
+| [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | ? | |
+| [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | ? | |
+| [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | ? | |
+| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | ? | |
+| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | ? | |
+| [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | ? | |
+| [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | ? | |
+| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | ? | |
+| [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | ? | |
+| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | ? | |
+| [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | ? | |
+| [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | ? | |
+| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | ? | |
+| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | ? | |
+| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | ? | |
+| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | ? | (set) among (copyfiles) options. |
+| [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | ? | |
+| [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | ? | |
+| [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | ? | |
+| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | ? | |
+| [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | ? | |
+| [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | ? | |
+| [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | ? | |
+| [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | ? | |
+| [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | ? | ? | |
+| [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | ? | ? | |
+| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | ? | |
+| [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | ? | ? | |
+| [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | ? | ? | |
+| [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | ? | |
+| [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | ? | ? | |
+| [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | ? | ? | |
+| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | ? | ? | |
+| [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | ? | ? | |
+| [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | ? | ? | |
+| [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | ? | ? | |
+| [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | ? | ? | |
+| [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | ? | |
+| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? | |
+| [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | ? | |
+| [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | ? | |
+| [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | ? | |
+| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | ? | |
+| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | ? | |
+| [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | ? | |
+| [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | ? | |
+| [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | ? | |
+| [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | ? | |
+| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | ? | |
+| [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | ? | |
+| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | ? | |
+| [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | ? | (default) in (choices). |
+| [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | ? | |
+| [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | ? | |
+| [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | ? | |
+| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | ? | |
+| [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | ? | |
+| [ARead](http://aminet.net/text/show/ARead.lha) | ? | ? | |
+| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | ? | |
+| [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | ? | |
+| [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | ? | |
+| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | ? | |
+| [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | ? | |
+| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | ? | |
+| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | ? | |
+| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | ? | |
+| [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | ? | |
+| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | ? | |
+| [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAILURE | ? | (set a "a" "b" "c") |
+| [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | ? | |
+| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | ? | |
+| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | ? | (set) among (copylib) options. |
+| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | ? | |
+| [AT](http://aminet.net/util/time/AT.lha) | ? | ? | |
+| [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | ? | |
+| [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | ? | |
+| [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | ? | |
+| [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | ? | |
+| [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | ? | |
+| [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | ? | |
+| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | ? | |
+| [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | ? | |
+| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | ? | |
+| [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | |
+| [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | ? | |
+| [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | ? | |
+| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | ? | |
+| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | ? | |
+| [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | ? | |
+| [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | ? | |
+| [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | ? | |
+| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | ? | |
+| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | ? | |
+| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | ? | |
+| [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | ? | |
+| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | ? | |
+| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | ? | |
+| [Action](http://aminet.net/util/misc/Action.lha) | ? | ? | |
+| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | ? | |
+| [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | ? | |
+| [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | ? | |
+| [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | ? | |
+| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | ? | |
+| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | ? | |
+| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | ? | |
+| [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | ? | |
+| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | ? | |
+| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | ? | |
+| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | ? | |
+| [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | ? | |
+| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | ? | |
+| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | ? | |
+| [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | ? | |
+| [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | ? | |
+| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | ? | |
+| [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | ? | |
+| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | ? | |
+| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | ? | |
+| [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | ? | |
+| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | ? | |
+| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | ? | |
+| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | ? | |
+| [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | ? | |
+| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | ? | |
+| [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | ? | |
+| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | ? | |
+| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | ? | Unmatched and malplaced parenthesis. |
+| [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | ? | |
+| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | ? | |
+| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | ? | |
+| [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | ? | |
+| [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | ? | Source dir is the same as choice file. |
+| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | ? | |
+| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | ? | |
+| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | ? | |
+| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | |
+| [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | ? | |
+| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | ? | |
+| [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | |
+| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | ? | |
+| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | |
+| [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | ? | |
+| [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | ? | |
+| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | ? | |
+| [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | ? | |
+| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | ? | |
+| [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | ? | |
+| [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | ? | |
+| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | ? | |
+| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | ? | |
+| [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | ? | |
+| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | ? | |
+| [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | ? | |
+| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | ? | |
+| [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | ? | |
+| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | ? | |
+| [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | ? | |
+| [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | ? | |
+| [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | ? | |
+| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | ? | |
+| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | ? | |
+| [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | ? | |
+| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | ? | |
+| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | ? | |
+| [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | ? | |
+| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | ? | |
+| [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS | ? | |
+| [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS | ? | |
+| [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | ? | |
+| [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | ? | |
+| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | ? | |
+| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | ? | |
+| [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | ? | |
+| [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | ? | |
+| [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | ? | |
+| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | ? | |
+| [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | ? | |
+| [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | ? | |
+| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | ? | |
+| [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | ? | |
+| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | ? | |
+| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | ? | |
+| [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | ? | |
+| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | ? | |
+| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | ? | |
+| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | ? | |
+| [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | ? | |
+| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | ? | |
+| [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? | |
+| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | ? | |
+| [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | ? | |
+| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | ? | |
+| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | ? | |
+| [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | ? | |
+| [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | ? | |
+| [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | ? | |
+| [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | ? | |
+| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | ? | |
+| [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | ? | |
+| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | ? | |
+| [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | ? | |
+| [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | ? | |
+| [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | ? | |
+| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | ? | |
+| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | ? | |
+| [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | ? | |
+| [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | ? | |
+| [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | SUCCESS | ? | |
+| [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | ? | ? | |
+| [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS | ? | |
+| [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | ? | |
+| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | ? | |
+| [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | ? | |
+| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | ? | |
+| [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | ? | ? | |
+| [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS | ? | |
+| [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | ? | ? | |
+| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | ? | ? | |
+| [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | ? | |
+| [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | ? | |
+| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | ? | |
+| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | ? | |
+| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | ? | |
+| [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | ? | |
+| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | ? | |
+| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | ? | |
+| [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | ? | |
+| [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | ? | |
+| [Argue](http://aminet.net/util/sys/Argue.lha) | ? | ? | |
+| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | ? | |
+| [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | ? | |
+| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | ? | |
+| [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | ? | |
+| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | ? | |
+| [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | ? | |
+| [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | ? | ? | |
+| [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | ? | ? | |
+| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | ? | |
+| [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS | ? | |
+| [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | ? | |
+| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | ? | |
+| [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | ? | |
+| [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | ? | |
+| [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | ? | |
+| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | ? | |
+| [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | ? | |
+| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | ? | |
+| [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | ? | |
+| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | ? | |
+| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS | ? | |
+| [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | ? | |
+| [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | ? | |
+| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | ? | |
+| [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS | ? | |
+| [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | ? | |
+| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | ? | |
+| [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | ? | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | ? | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | ? | |
+| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | ? | |
+| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | ? | |
+| [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | ? | |
+| [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | ? | |
+| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | ? | |
+| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | ? | |
+| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | ? | |
+| [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | ? | |
+| [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | ? | |
+| [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | ? | |
+| [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | ? | |
+| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | ? | |
+| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | ? | |
+| [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | ? | |
+| [actors](http://aminet.net/misc/imdb/actors.lha) | ? | ? | |
+| [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | ? | |
+| [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | ? | |
+| [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | |
+| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | ? | |
+| [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | ? | |
+| [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | ? | |
+| [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | ? | |
+| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | ? | |
+| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | ? | |
+| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | ? | |
+| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | ? | |
+| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | ? | |
+| [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | ? | |
+| [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | ? | (infos) in (copyfiles). |
+| [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | ? | |
+| [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | ? | |
+| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | ? | |
+| [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | ? | |
+| [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | ? | |
+| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | ? | |
+| [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | ? | |
+| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | ? | |
+| [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | ? | |
+| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | ? | |
+| [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | ? | |
+| [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | FAILURE | ? | Unterminated (source). |
+| [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | ? | |
+| [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | ? | ? | |
+| [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | ? | |
+| [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | ? | |
+| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | ? | |
+| [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | ? | |
+| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | ? | |
+| [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | ? | |
+| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | ? | |
+| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | ? | |
+| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | ? | |
+| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | ? | |
+| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | ? | |
+| [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | ? | |
+| [amindex](http://aminet.net/util/misc/amindex.lha) | ? | ? | |
+| [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | ? | |
+| [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | ? | |
+| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | ? | |
+| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | ? | |
+| [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | ? | |
+| [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | ? | |
+| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | ? | |
+| [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | ? | |
+| [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | ? | |
+| [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | ? | |
+| [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | ? | |
+| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | ? | |
+| [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | ? | |
+| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | ? | |
+| [ams](http://aminet.net/util/dtype/ams.lha) | ? | ? | |
+| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | ? | |
+| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | ? | |
+| [anes](http://aminet.net/misc/emu/anes.lha) | ? | ? | |
+| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | ? | |
+| [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | ? | |
+| [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | ? | |
+| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | ? | |
+| [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | ? | |
+| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | ? | |
+| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | ? | |
+| [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | ? | |
+| [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | ? | |
+| [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | ? | |
+| [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | ? | |
+| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | ? | |
+| [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | ? | |
+| [astart](http://aminet.net/util/boot/astart.lha) | ? | ? | |
+| [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | ? | |
+| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | ? | |
+| [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | ? | |
+| [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | ? | |
+| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | ? | |
+| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | ? | |
+| [aview](http://aminet.net/util/misc/aview.lha) | FAILURE | ? | Embedded (infos) in (source). |
+| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | ? | |
+| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | ? | |
+| [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | ? | |
+| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | ? | |
+| [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | ? | |
+| [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | ? | |
+| [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | ? | |
+| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | ? | |

@@ -1,5 +1,17 @@
 Welcome to the InstallerLG wiki!
 # Test status
+Installers from Aminet, tested with InstallerLG. Each page has one row per
+archive and two test columns:
+
+* **Execution**: full run of the installer. SUCCESS means that it ran to the
+  end and the installed result was checked and found OK. FAILURE otherwise,
+  ? if not tested yet.
+* **Syntax**: `Installer <script> SYNTAX`, the script is parsed but nothing is
+  executed. PASS if every installer script in the archive parses, FAIL if any
+  of them has a syntax error, ? if not tested or not testable (no installer
+  script found, archive not available). The first syntax error is noted last
+  in the Comment column, after `Syntax:`.
+
 [0-9](https://github.com/sodero/InstallerLG/wiki/0)
 [A](https://github.com/sodero/InstallerLG/wiki/A)
 [B](https://github.com/sodero/InstallerLG/wiki/B)

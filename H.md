@@ -1,119 +1,119 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | |
-| [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | |
-| [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | |
-| [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | |
-| [HF1](http://aminet.net/game/2play/HF1.lha) | ? | |
-| [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | |
-| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | |
-| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | |
-| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | |
-| [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | |
-| [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | |
-| [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | |
-| [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS | |
-| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | |
-| [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | |
-| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | |
-| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | FAILURE | Unterminated (prompt). |
-| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | |
-| [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | |
-| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | |
-| [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | |
-| [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | |
-| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | |
-| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | |
-| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS | |
-| [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS | |
-| [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS | |
-| [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS | |
-| [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS | |
-| [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS | |
-| [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | |
-| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | |
-| [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | |
-| [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | |
-| [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | |
-| [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS | |
-| [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | |
-| [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | |
-| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | |
-| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | |
-| [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | |
-| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | |
-| [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | |
-| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | |
-| [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS | |
-| [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | |
-| [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | |
-| [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | |
-| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | |
-| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | |
-| [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | |
-| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | |
-| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | |
-| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | |
-| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | |
-| [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | |
-| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | |
-| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | |
-| [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | |
-| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | |
-| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | |
-| [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | |
-| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | |
-| [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | |
-| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | |
-| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | |
-| [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | |
-| [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | |
-| [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS | |
-| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | |
-| [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | |
-| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | |
-| [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | |
-| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | |
-| [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | |
-| [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | ? | |
-| [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | ? | |
-| [HydraBBSu2](http://aminet.net/comm/bbs/HydraBBSu2.lha) | ? | |
-| [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | ? | |
-| [HydraBBSu4](http://aminet.net/comm/bbs/HydraBBSu4.lha) | ? | |
-| [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | |
-| [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | |
-| [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | ? | |
-| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | |
-| [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | |
-| [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | |
-| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | |
-| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | |
-| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | |
-| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | |
-| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | |
-| [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | |
-| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | |
-| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | |
-| [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | |
-| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | |
-| [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | |
-| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | |
-| [hnet](http://aminet.net/comm/net/hnet.lha) | ? | |
-| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | |
-| [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | |
-| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | |
-| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | |
-| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | |
-| [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | |
-| [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | |
-| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | |
-| [hserv](http://aminet.net/comm/www/hserv.lha) | ? | |
-| [html-php](http://aminet.net/text/edit/html-php.lha) | ? | |
-| [html-text](http://aminet.net/text/misc/html-text.lha) | ? | |
-| [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | |
-| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | |
-| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | |
-| [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | |
-| [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | |
-| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | |
-| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | ? | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | ? | |
+| [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | ? | |
+| [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | ? | |
+| [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | ? | |
+| [HF1](http://aminet.net/game/2play/HF1.lha) | ? | ? | |
+| [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | ? | |
+| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | ? | |
+| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | ? | |
+| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | ? | |
+| [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | ? | |
+| [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | ? | |
+| [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | ? | |
+| [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS | ? | |
+| [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | ? | |
+| [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | ? | |
+| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | ? | |
+| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | FAILURE | ? | Unterminated (prompt). |
+| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | ? | |
+| [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | ? | |
+| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | ? | |
+| [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | ? | |
+| [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | ? | |
+| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | ? | |
+| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | ? | |
+| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS | ? | |
+| [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS | ? | |
+| [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS | ? | |
+| [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS | ? | |
+| [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS | ? | |
+| [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS | ? | |
+| [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | ? | |
+| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | ? | |
+| [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | ? | |
+| [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | ? | |
+| [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | ? | |
+| [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS | ? | |
+| [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | ? | |
+| [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | ? | |
+| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | ? | |
+| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | ? | |
+| [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | ? | |
+| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | ? | |
+| [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | ? | |
+| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | ? | |
+| [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS | ? | |
+| [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | ? | |
+| [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | ? | |
+| [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | ? | |
+| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | ? | |
+| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | ? | |
+| [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | ? | |
+| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | ? | |
+| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | ? | |
+| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | ? | |
+| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | ? | |
+| [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | ? | |
+| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | ? | |
+| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | ? | |
+| [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | ? | |
+| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | ? | |
+| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | ? | |
+| [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | ? | |
+| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | ? | |
+| [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | ? | |
+| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | ? | |
+| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | ? | |
+| [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | ? | |
+| [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | ? | |
+| [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS | ? | |
+| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | ? | |
+| [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | ? | |
+| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | ? | |
+| [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | ? | |
+| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | ? | |
+| [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | ? | |
+| [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | ? | ? | |
+| [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | ? | ? | |
+| [HydraBBSu2](http://aminet.net/comm/bbs/HydraBBSu2.lha) | ? | ? | |
+| [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | ? | ? | |
+| [HydraBBSu4](http://aminet.net/comm/bbs/HydraBBSu4.lha) | ? | ? | |
+| [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | ? | |
+| [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | ? | |
+| [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | ? | ? | |
+| [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | ? | |
+| [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | ? | |
+| [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | ? | |
+| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | ? | |
+| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | ? | |
+| [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | ? | |
+| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | ? | |
+| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | ? | |
+| [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | ? | |
+| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | ? | |
+| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | ? | |
+| [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | ? | |
+| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | ? | |
+| [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | ? | |
+| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | ? | |
+| [hnet](http://aminet.net/comm/net/hnet.lha) | ? | ? | |
+| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | ? | |
+| [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | ? | |
+| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | ? | |
+| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | ? | |
+| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | |
+| [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | ? | |
+| [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | ? | |
+| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | ? | |
+| [hserv](http://aminet.net/comm/www/hserv.lha) | ? | ? | |
+| [html-php](http://aminet.net/text/edit/html-php.lha) | ? | ? | |
+| [html-text](http://aminet.net/text/misc/html-text.lha) | ? | ? | |
+| [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | ? | |
+| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | ? | |
+| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | ? | |
+| [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | ? | |
+| [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | ? | |
+| [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | ? | |
+| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | ? | ? | |

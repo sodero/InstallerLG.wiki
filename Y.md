@@ -1,24 +1,24 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | |
-| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | |
-| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | |
-| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | SUCCESS | |
-| [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | |
-| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | ? | |
-| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | |
-| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | ? | |
-| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | |
-| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | |
-| [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | |
-| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | |
-| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | |
-| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | |
-| [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | |
-| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | |
-| [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | |
-| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | |
-| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | |
-| [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | |
-| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | ? | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | ? | |
+| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | ? | |
+| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | ? | |
+| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | SUCCESS | ? | |
+| [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | ? | |
+| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | ? | ? | |
+| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | ? | |
+| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | ? | ? | |
+| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | ? | |
+| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | ? | |
+| [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | ? | |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | ? | |
+| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | ? | |
+| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | ? | |
+| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | ? | |
+| [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | ? | |
+| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | ? | |
+| [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | ? | |
+| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | ? | |
+| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | ? | |
+| [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | ? | |
+| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | ? | ? | |

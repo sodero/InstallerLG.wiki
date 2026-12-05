@@ -1,83 +1,83 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | |
-| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | |
-| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | |
-| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | |
-| [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | |
-| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | |
-| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | |
-| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | |
-| [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | |
-| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | |
-| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | |
-| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | |
-| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | |
-| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | |
-| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | |
-| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | |
-| [Latin](http://aminet.net/text/misc/Latin.lha) | ? | |
-| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | |
-| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | |
-| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | |
-| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | |
-| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | |
-| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | |
-| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | |
-| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | |
-| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | |
-| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | |
-| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | |
-| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | |
-| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | |
-| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | |
-| [Ling](http://aminet.net/util/misc/Ling.lha) | ? | |
-| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | |
-| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | |
-| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | |
-| [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | |
-| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | |
-| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | |
-| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | |
-| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | |
-| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | |
-| [Login](http://aminet.net/comm/irc/Login.lha) | ? | |
-| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | |
-| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | |
-| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | |
-| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | |
-| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | |
-| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | |
-| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | |
-| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | |
-| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | |
-| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | |
-| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | |
-| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | |
-| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | |
-| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | |
-| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | |
-| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | |
-| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | |
-| [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | |
-| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | |
-| [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | |
-| [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | |
-| [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | |
-| [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | |
-| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | |
-| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | |
-| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | |
-| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | |
-| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | |
-| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | |
-| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | |
-| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | |
-| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | |
-| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | |
-| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | |
-| [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | |
-| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | |
-| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | |
-| [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | |
-| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | ? | |
+| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | ? | |
+| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | ? | |
+| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | ? | |
+| [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | ? | |
+| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | ? | |
+| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | ? | |
+| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | ? | |
+| [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | |
+| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | ? | |
+| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | ? | |
+| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | ? | |
+| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | ? | |
+| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | ? | |
+| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | ? | |
+| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | ? | |
+| [Latin](http://aminet.net/text/misc/Latin.lha) | ? | ? | |
+| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | ? | |
+| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | ? | |
+| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | ? | |
+| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | ? | |
+| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | |
+| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | ? | |
+| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | ? | |
+| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | ? | |
+| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | ? | |
+| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | ? | |
+| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | ? | |
+| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | ? | |
+| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | ? | |
+| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | ? | |
+| [Ling](http://aminet.net/util/misc/Ling.lha) | ? | ? | |
+| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | ? | |
+| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | ? | |
+| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | ? | |
+| [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | ? | |
+| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | ? | |
+| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | ? | |
+| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | ? | |
+| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | ? | |
+| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | ? | |
+| [Login](http://aminet.net/comm/irc/Login.lha) | ? | ? | |
+| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | ? | |
+| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | ? | |
+| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | ? | |
+| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | ? | |
+| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | ? | |
+| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | ? | |
+| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | ? | |
+| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | ? | |
+| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | ? | |
+| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | ? | |
+| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | ? | |
+| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | ? | |
+| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | ? | |
+| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | ? | |
+| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | ? | |
+| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | ? | |
+| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | ? | |
+| [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | ? | |
+| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | ? | |
+| [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | ? | |
+| [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | ? | |
+| [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | ? | |
+| [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | ? | |
+| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? | |
+| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | ? | |
+| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | ? | |
+| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | ? | |
+| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | ? | |
+| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | ? | |
+| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | ? | |
+| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | ? | |
+| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | ? | |
+| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | |
+| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | ? | |
+| [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | ? | |
+| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | ? | |
+| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | ? | |
+| [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | ? | |
+| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | ? | |

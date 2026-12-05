@@ -1,17 +1,17 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | |
-| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | |
-| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | |
-| [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | |
-| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | |
-| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | |
-| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | |
-| [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | |
-| [zbar](http://aminet.net/util/libs/zbar.lha) | ? | |
-| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | |
-| [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | |
-| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | |
-| [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | |
-| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | |
-| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | ? | |
+| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | ? | |
+| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | ? | |
+| [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | ? | |
+| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | ? | |
+| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | ? | |
+| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | ? | |
+| [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | ? | |
+| [zbar](http://aminet.net/util/libs/zbar.lha) | ? | ? | |
+| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | ? | |
+| [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | ? | |
+| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | ? | |
+| [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | ? | |
+| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | ? | |
+| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | ? | |

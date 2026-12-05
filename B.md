@@ -1,97 +1,97 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [BAH](http://aminet.net/text/edit/BAH.lha) | ? | |
-| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | |
-| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | |
-| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | |
-| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | |
-| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | |
-| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | |
-| [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | |
-| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | |
-| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | |
-| [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | |
-| [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | |
-| [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | |
-| [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | |
-| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | |
-| [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | |
-| [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | |
-| [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | |
-| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | |
-| [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | ? | |
-| [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | ? | |
-| [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | ? | |
-| [Background](http://aminet.net/util/wb/Background.lha) | ? | |
-| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | |
-| [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | |
-| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | |
-| [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | |
-| [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | |
-| [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | |
-| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | |
-| [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | |
-| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | |
-| [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | |
-| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | |
-| [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | |
-| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | |
-| [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | |
-| [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | |
-| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | |
-| [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | |
-| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | |
-| [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | |
-| [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | |
-| [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | |
-| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | |
-| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | |
-| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | |
-| [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | |
-| [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | FAILURE | Options in (choices). |
-| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | |
-| [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | |
-| [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | |
-| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | |
-| [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | |
-| [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | |
-| [BootController](http://aminet.net/util/boot/BootController.lha) | ? | |
-| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | |
-| [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | |
-| [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | |
-| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | |
-| [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | |
-| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | |
-| [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | |
-| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | |
-| [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | |
-| [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | |
-| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | |
-| [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | |
-| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | FAILURE | Garbage in (dest). |
-| [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | |
-| [Bush](http://aminet.net/util/cli/Bush.lha) | ? | |
-| [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | |
-| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | |
-| [backclock](http://aminet.net/util/time/backclock.lha) | ? | |
-| [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | |
-| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | |
-| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | |
-| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | |
-| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | |
-| [binstall](http://aminet.net/util/wb/binstall.lha) | ? | |
-| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | |
-| [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | |
-| [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | |
-| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | |
-| [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | |
-| [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | |
-| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | |
-| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | |
-| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | |
-| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | |
-| [bs140](http://aminet.net/util/boot/bs140.lha) | ? | |
-| [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | |
-| [bulder](http://aminet.net/game/misc/bulder.lha) | ? | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [BAH](http://aminet.net/text/edit/BAH.lha) | ? | ? | |
+| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | ? | |
+| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | ? | |
+| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | ? | |
+| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | ? | |
+| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | ? | |
+| [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | ? | |
+| [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | ? | |
+| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | ? | |
+| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | ? | |
+| [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | ? | |
+| [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | ? | |
+| [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | ? | |
+| [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | ? | |
+| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | ? | |
+| [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | ? | |
+| [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | ? | |
+| [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | ? | |
+| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | ? | |
+| [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | ? | ? | |
+| [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | ? | ? | |
+| [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | ? | ? | |
+| [Background](http://aminet.net/util/wb/Background.lha) | ? | ? | |
+| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | ? | |
+| [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | ? | |
+| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | ? | |
+| [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | ? | |
+| [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | ? | |
+| [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | ? | |
+| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | ? | |
+| [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | ? | |
+| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | ? | |
+| [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | ? | |
+| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | ? | |
+| [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | ? | |
+| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | ? | |
+| [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | ? | |
+| [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | ? | |
+| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | ? | |
+| [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | ? | |
+| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | ? | |
+| [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | ? | |
+| [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | ? | |
+| [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | ? | |
+| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | ? | |
+| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | |
+| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | ? | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | ? | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | ? | |
+| [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | ? | |
+| [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | FAILURE | ? | Options in (choices). |
+| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | ? | |
+| [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | ? | |
+| [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | ? | |
+| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | ? | |
+| [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | ? | |
+| [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | ? | |
+| [BootController](http://aminet.net/util/boot/BootController.lha) | ? | ? | |
+| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | ? | |
+| [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | ? | ? | |
+| [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS | ? | |
+| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | ? | |
+| [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | ? | |
+| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | ? | |
+| [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | ? | |
+| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | ? | |
+| [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | ? | |
+| [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | ? | |
+| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | ? | |
+| [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | ? | |
+| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | FAILURE | ? | Garbage in (dest). |
+| [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | ? | |
+| [Bush](http://aminet.net/util/cli/Bush.lha) | ? | ? | |
+| [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | ? | |
+| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | ? | |
+| [backclock](http://aminet.net/util/time/backclock.lha) | ? | ? | |
+| [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | ? | |
+| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | ? | |
+| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | ? | |
+| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | ? | |
+| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | ? | |
+| [binstall](http://aminet.net/util/wb/binstall.lha) | ? | ? | |
+| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | ? | |
+| [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? | |
+| [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | ? | |
+| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | ? | |
+| [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | ? | |
+| [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | ? | |
+| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | ? | |
+| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | ? | |
+| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | ? | |
+| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | ? | |
+| [bs140](http://aminet.net/util/boot/bs140.lha) | ? | ? | |
+| [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | ? | |
+| [bulder](http://aminet.net/game/misc/bulder.lha) | ? | ? | |

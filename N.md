@@ -1,66 +1,66 @@
-| Installer | Status           | Comment |
-| :-------  | :--------------- | :------ |
-| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | |
-| [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | |
-| [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | |
-| [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | |
-| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | |
-| [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | |
-| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | |
-| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | |
-| [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | |
-| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | |
-| [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | |
-| [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | |
-| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | |
-| [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | |
-| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | |
-| [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | |
-| [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | |
-| [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | |
-| [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | |
-| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | |
-| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | |
-| [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | |
-| [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | |
-| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | |
-| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | |
-| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | |
-| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | |
-| [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | |
-| [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | |
-| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | |
-| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | |
-| [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | |
-| [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | |
-| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | |
-| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | |
-| [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | |
-| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | |
-| [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | |
-| [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | |
-| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | |
-| [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | |
-| [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | |
-| [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | |
-| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | |
-| [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | |
-| [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | |
-| [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | |
-| [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | |
-| [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | |
-| [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | |
-| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | |
-| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
-| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | |
-| [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | |
-| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | |
-| [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | |
-| [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | |
-| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | |
-| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | |
-| [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | |
-| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | |
-| [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | |
-| [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | |
-| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | |
+| Installer | Execution        | Syntax | Comment |
+| :-------  | :--------------- | :----- | :------ |
+| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | ? | |
+| [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | ? | |
+| [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | ? | |
+| [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | ? | |
+| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | ? | |
+| [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | ? | |
+| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | ? | |
+| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | ? | |
+| [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | ? | |
+| [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | ? | |
+| [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | ? | |
+| [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | ? | |
+| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | ? | |
+| [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | ? | |
+| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | ? | |
+| [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | ? | |
+| [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | ? | |
+| [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | ? | |
+| [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | ? | |
+| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | ? | |
+| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | ? | |
+| [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | ? | |
+| [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | ? | |
+| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | ? | |
+| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | ? | |
+| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | ? | |
+| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | ? | |
+| [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | ? | |
+| [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | ? | |
+| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | ? | |
+| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | ? | |
+| [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | ? | |
+| [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | ? | |
+| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | ? | |
+| [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | ? | |
+| [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | ? | |
+| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | ? | |
+| [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | ? | |
+| [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | ? | |
+| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | ? | |
+| [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | ? | |
+| [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | ? | |
+| [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | ? | |
+| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | ? | |
+| [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | ? | |
+| [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | ? | |
+| [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | ? | |
+| [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | ? | |
+| [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | ? | |
+| [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | ? | |
+| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | ? | |
+| [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | ? | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
+| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | ? | |
+| [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | ? | |
+| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | ? | |
+| [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | ? | |
+| [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | ? | |
+| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | ? | |
+| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | ? | |
+| [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | ? | |
+| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | ? | |
+| [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | ? | |
+| [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | ? | |
+| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | ? | |
