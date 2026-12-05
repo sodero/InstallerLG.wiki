@@ -94,7 +94,7 @@
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | PASS | |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | PASS | |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | PASS | |
-| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | ? | |
+| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | PASS | |
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | ? | ? | |
 | [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | ? | ? | |
 | [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | ? | ? | |
