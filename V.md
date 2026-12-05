@@ -90,4 +90,4 @@
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | PASS | |
 | [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | PASS | |
 | [vscan31](http://aminet.net/util/virus/vscan31.lha) | ? | PASS | |
-| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | ? | ? | |
+| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | ? | PASS | |
