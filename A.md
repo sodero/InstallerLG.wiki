@@ -32,7 +32,7 @@
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | PASS | |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | PASS | |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | ? | |
-| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | ? | |
+| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | PASS | |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | ? | |
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | ? | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | ? | |
