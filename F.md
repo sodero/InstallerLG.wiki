@@ -90,7 +90,7 @@
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | PASS | 1927 | 1997-07-11 | 7c9ca8b6 | 2026-12-05 | |
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | PASS | 6401 | 1997-03-12 | 565aa638 | 2026-12-05 | |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS | ? | | | | | |
-| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | PASS | | | | | |
+| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | PASS | 2665 | 2020-04-17 | 27e29b6b | 2026-12-05 | |
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | PASS | | | | | |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | PASS | | | | | |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | PASS | | | | | |
