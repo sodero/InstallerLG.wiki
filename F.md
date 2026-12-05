@@ -132,7 +132,7 @@
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | FAIL | Syntax: Install_FDA-upd line 151: unexpected SAFE. |
 | [fda](http://aminet.net/disk/cache/fda.lha) | ? | FAIL | Syntax: Install_FDA line 447: unexpected SAFE. |
 | [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS | |
-| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | ? | |
+| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS | |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | FAIL | Syntax: Install-Flashback line 46: unexpected HELP. |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS | |
 | [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | ? | |
