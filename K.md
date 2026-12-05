@@ -19,7 +19,7 @@
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS | |
-| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | ? | |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | ? | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | ? | |
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | ? | |
