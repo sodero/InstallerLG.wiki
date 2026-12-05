@@ -124,7 +124,7 @@
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS | |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | PASS | |
 | [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS | |
-| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | ? | |
+| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS | |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | ? | |
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | ? | |
 | [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | ? | |
