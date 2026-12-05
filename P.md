@@ -221,7 +221,7 @@
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS | |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | PASS | |
 | [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS | |
-| [proged24](http://aminet.net/text/edit/proged24.lha) | ? | ? | |
+| [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS | |
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | ? | |
 | [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | ? | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | ? | |
