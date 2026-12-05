@@ -367,7 +367,7 @@
 | [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | PASS | 9015 | 1997-05-15 | ce7bc69b | 2026-12-05 | |
 | [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | PASS | 10046 | 1998-08-09 | 888ca2ba | 2026-12-05 | |
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | PASS | 2197 | 1997-05-21 | 7369a194 | 2026-12-05 | |
-| [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | PASS | | | 43073a5c | 2026-12-05 | |
+| [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | PASS | 8192 | 1998-02-17 | 43073a5c | 2026-12-05 | |
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS | | | 72c421ef | 2026-12-05 | |
 | [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | FAIL | | | 5164c829 | 2026-12-05 | Syntax: Install line 45: unexpected '(', expecting ')'. |
 | [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | | | a21ad63d | 2026-12-05 | |
