@@ -85,7 +85,7 @@
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | 2615 | 1999-01-23 | 6b4fc747 | 2026-12-05 | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | PASS | 4471 | 2019-06-28 | 489c2d7a | 2026-12-05 | |
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | 2550 | 2002-03-11 | d0558eef | 2026-12-05 | |
-| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | PASS | | | | | |
+| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | PASS | 2082 | 2000-07-05 | 0f87db60 | 2026-12-05 | |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | PASS | 2357 | 2001-09-14 | ab9be208 | 2026-12-05 | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | PASS | | | | | |
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | PASS | | | | | |
