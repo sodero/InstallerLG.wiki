@@ -73,7 +73,7 @@
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS | 2272 | 1995-04-21 | 14e5570e | 2026-12-05 | |
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | PASS | 2642 | 2004-02-08 | 96006fc4 | 2026-12-05 | |
 | [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | 2279 | 1995-12-17 | 16e849b0 | 2026-12-05 | |
-| [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS | | | | | |
+| [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS | 2421 | 1996-10-03 | 52677fa6 | 2026-12-05 | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | | | | | |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | PASS | | | | | |
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | | | | | |
