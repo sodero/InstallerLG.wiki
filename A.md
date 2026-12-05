@@ -11,7 +11,7 @@
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS | |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | PASS | |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | PASS | |
-| [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | ? | |
+| [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS | |
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | ? | |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | FAILURE | FAIL | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | ? | |
