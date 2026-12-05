@@ -126,7 +126,7 @@
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS | |
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS | |
-| [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS | ? | |
+| [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS | PASS | |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | ? | |
 | [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | ? | |
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | ? | |
