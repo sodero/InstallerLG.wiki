@@ -43,7 +43,7 @@
 | [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS | |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | |
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | ? | |
-| [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | ? | |
+| [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | ? | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | ? | |
