@@ -11,7 +11,7 @@
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS | 2054 | 2001-10-11 | 91edb5cb | 2026-12-05 | |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? | 1863 | 1995-04-28 | dc101753 | 2026-12-05 | |
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | FAIL | 1861 | 1995-04-28 | 9d3b88ce | 2026-12-05 | Syntax: Install-GenMailer line 87: unexpected SET. |
-| [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | PASS | | | | | |
+| [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | PASS | 2749 | 2003-11-16 | 32b4d4be | 2026-12-05 | |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | PASS | | | | | |
 | [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | PASS | | | | | |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS | | | | | |
