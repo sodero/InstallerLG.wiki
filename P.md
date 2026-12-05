@@ -131,7 +131,7 @@
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | PASS | 2781 | 2000-10-15 | 051f0277 | 2026-12-05 | |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | PASS | 4077 | 2000-10-31 | 3e3ecab6 | 2026-12-05 | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | PASS | 3503 | 2006-05-29 | 26c4024e | 2026-12-05 | |
-| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS | | | | | |
+| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS | 1934 | 2000-01-16 | 0ca068e7 | 2026-12-05 | |
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | PASS | | | | | |
 | [parent](http://aminet.net/util/dopus/parent.lha) | ? | PASS | | | | | |
 | [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS | | | | | |
