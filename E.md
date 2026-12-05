@@ -95,7 +95,7 @@
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | PASS | |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | PASS | |
 | [Executive](http://aminet.net/util/misc/Executive.lha) | ? | ? | |
-| [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | ? | ? | |
+| [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | ? | PASS | |
 | [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | ? | ? | |
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | ? | |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | ? | ? | |
