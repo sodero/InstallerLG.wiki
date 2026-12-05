@@ -203,7 +203,7 @@
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | PASS | |
 | [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | PASS | |
-| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | ? | |
+| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | PASS | |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | ? | |
