@@ -86,7 +86,7 @@
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | PASS | |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | PASS | |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | |
-| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | ? | |
+| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | PASS | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | ? | |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | ? | |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | FAILURE | ? | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
