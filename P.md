@@ -129,7 +129,7 @@
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS | |
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | PASS | |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | PASS | |
-| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | ? | |
+| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | PASS | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | ? | |
 | [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | ? | |
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | ? | |
