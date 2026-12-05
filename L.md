@@ -69,7 +69,7 @@
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS | 2419 | 2009-11-29 | 86d84ccf | 2026-12-05 | |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | 1996 | 1996-01-02 | efd8c485 | 2026-12-05 | |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | 6150 | 2025-08-19 | ba4c246b | 2026-12-05 | |
-| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | | | | | |
+| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | 6430 | 1995-06-20 | 1b94b9fb | 2026-12-05 | |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | | | | | |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS | | | | | |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | | | | | |
