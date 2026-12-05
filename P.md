@@ -200,7 +200,7 @@
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | PASS | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS | |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS | |
-| [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | ? | |
+| [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS | |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | ? | |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | ? | |
