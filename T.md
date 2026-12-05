@@ -112,7 +112,7 @@
 | [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | ? | PASS | 2408 | 1995-07-13 | 2ff100a4 | 2026-12-05 | |
 | [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | ? | PASS | 2448 | 1995-07-13 | 604daf63 | 2026-12-05 | |
 | [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | ? | PASS | 2437 | 1995-07-13 | 9ce040e4 | 2026-12-05 | |
-| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | PASS | | | | | |
+| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | PASS | 1891 | 2003-04-20 | 8a432006 | 2026-12-05 | |
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | PASS | | | | | |
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | PASS | | | | | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | FAILURE | FAIL | | | | | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
