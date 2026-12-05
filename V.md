@@ -89,5 +89,5 @@
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | ? | FAIL | Syntax: Install_Vokabi2 line 295: unexpected SYM, expecting '(' or ')' at '#AtLeast20'. |
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | PASS | |
 | [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | PASS | |
-| [vscan31](http://aminet.net/util/virus/vscan31.lha) | ? | ? | |
+| [vscan31](http://aminet.net/util/virus/vscan31.lha) | ? | PASS | |
 | [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | ? | ? | |
