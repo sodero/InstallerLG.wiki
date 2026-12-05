@@ -154,7 +154,7 @@
 | [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL | Syntax: install-ftree line 83: unexpected SYM at 'icons'. |
 | [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | ? | PASS | |
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | PASS | |
-| [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | ? | |
+| [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | PASS | |
 | [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | ? | ? | |
 | [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | ? | |
 | [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | ? | ? | |
