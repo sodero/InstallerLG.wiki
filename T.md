@@ -58,7 +58,7 @@
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | PASS | 2281 | 1995-02-10 | 6a05db51 | 2026-12-05 | |
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | PASS | 2180 | 1995-05-08 | f6d04442 | 2026-12-05 | |
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | PASS | 2320 | 1999-04-02 | ab37317f | 2026-12-05 | |
-| [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS | PASS | | | | | |
+| [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS | PASS | 2355 | 1998-03-01 | 692d1e88 | 2026-12-05 | |
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | PASS | | | | | |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | PASS | | | | | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | PASS | | | | | |
