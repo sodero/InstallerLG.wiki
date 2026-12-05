@@ -224,7 +224,7 @@
 | [StormMesa_Demos568K](http://aminet.net/util/libs/StormMesa_Demos568K.lha) | ? | PASS | |
 | [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | ? | PASS | |
 | [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | ? | PASS | |
-| [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | ? | ? | |
+| [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | ? | PASS | |
 | [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | ? | |
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | ? | ? | |
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | ? | |
