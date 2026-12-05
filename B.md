@@ -29,7 +29,7 @@
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | PASS | |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | PASS | |
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | PASS | |
-| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | ? | |
+| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | PASS | |
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | ? | |
 | [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS | |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | ? | |
