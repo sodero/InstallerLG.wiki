@@ -123,7 +123,7 @@
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | PASS | 1968 | 2001-05-15 | da763e8f | 2026-12-05 | |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS | 2166 | 1994-11-30 | 297d8ee0 | 2026-12-05 | |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | PASS | 4155 | 1998-12-08 | 919ee3fd | 2026-12-05 | |
-| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS | | | | | |
+| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS | 2091 | 1997-12-24 | 51b89e8b | 2026-12-05 | |
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS | | | | | |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | PASS | | | | | |
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | PASS | | | | | |
