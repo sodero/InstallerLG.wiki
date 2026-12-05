@@ -64,7 +64,7 @@
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | PASS | |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | ? | |
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | PASS | |
-| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | ? | |
+| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS | |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | ? | |
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | ? | |
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | ? | |
