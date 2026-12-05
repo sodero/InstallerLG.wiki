@@ -13,7 +13,7 @@
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | PASS | |
 | [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | ? | PASS | |
 | [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | ? | ? | |
-| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | ? | |
+| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS | |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS | ? | |
 | [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | ? | |
 | [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | ? | |
