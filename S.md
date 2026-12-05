@@ -189,7 +189,7 @@
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS | |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | |
-| [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | ? | |
+| [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS | |
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | ? | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | ? | |
