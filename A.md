@@ -168,7 +168,7 @@
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | fe6b69d3 | 2026-12-05 | |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | PASS | 994f364a | 2026-12-05 | |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | PASS | | | |
-| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS | | | |
+| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS | 3fe3e04b | 2026-12-05 | |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS | | | |
 | [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS | | | |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS | | | |
