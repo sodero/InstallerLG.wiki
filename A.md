@@ -128,7 +128,7 @@
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | PASS | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | |
 | [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | |
-| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | ? | |
+| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | |
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | ? | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | ? | |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | ? | |
