@@ -151,7 +151,7 @@
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS | 2185 | 1997-11-22 | 75b47629 | 2026-12-05 | |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | 1774 | 1997-07-24 | 18994670 | 2026-12-05 | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | FAIL | 2134 | 1997-04-09 | 6560f4ca | 2026-12-05 | Unterminated (dest). Syntax: Install line 99: unexpected '(', expecting ')'. |
-| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | | | | | |
+| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | 1877 | 1997-06-25 | f0032db9 | 2026-12-05 | |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | PASS | | | | | |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | | | | | |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | PASS | | | | | |
