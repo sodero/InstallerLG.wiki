@@ -62,5 +62,5 @@
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | 2535 | 1996-07-14 | be0e2c18 | 2026-12-05 | |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | 2456 | 2005-02-22 | e6744014 | 2026-12-05 | |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS | 2165 | 2001-09-14 | 8b1bca01 | 2026-12-05 | |
-| [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | PASS | | | | | |
+| [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | PASS | 5101 | 2008-03-12 | 8b117285 | 2026-12-05 | |
 | [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | PASS | 4275 | 2008-03-12 | 65153ce1 | 2026-12-05 | |
