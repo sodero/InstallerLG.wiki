@@ -59,7 +59,7 @@
 | [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | ? | PASS | |
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | SUCCESS | PASS | |
 | [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | PASS | |
-| [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | ? | |
+| [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | PASS | |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | ? | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | ? | |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | ? | |
