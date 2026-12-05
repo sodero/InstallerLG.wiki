@@ -35,7 +35,7 @@
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | ? | PASS | |
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | PASS | |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | ? | PASS | |
-| [CP](http://aminet.net/misc/kids/CP.lha) | ? | ? | |
+| [CP](http://aminet.net/misc/kids/CP.lha) | ? | PASS | |
 | [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | ? | |
 | [CV101](http://aminet.net/util/boot/CV101.lha) | SUCCESS | PASS | |
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | |
