@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | :------- | :--------- | :------ |
 | [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | PASS | | | |
-| [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | PASS | | | |
+| [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | PASS | 1ee13632 | 2026-12-05 | |
 | [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS | | | |
 | [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | PASS | | | |
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | | | |
