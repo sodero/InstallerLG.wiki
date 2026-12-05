@@ -41,7 +41,7 @@
 | [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS | |
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | PASS | |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | PASS | |
-| [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | ? | |
+| [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | PASS | |
 | [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | ? | ? | |
 | [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | ? | |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | ? | ? | |
