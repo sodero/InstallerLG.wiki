@@ -22,7 +22,7 @@
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | PASS | 2123 | 1998-04-03 | 2804bcfc | 2026-12-05 | |
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | PASS | 2237 | 1997-05-05 | db7e12d3 | 2026-12-05 | |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS | 2520 | 1999-06-13 | 105598ff | 2026-12-05 | |
-| [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | | | | | |
+| [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | 2124 | 1994-12-21 | 6d65108e | 2026-12-05 | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS | | | | | |
 | [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | FAIL | | | | | Syntax: Install line 325: unexpected ')', expecting '('. |
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | PASS | | | | | |
