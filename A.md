@@ -302,7 +302,7 @@
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS | |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS | |
 | [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | |
-| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | ? | |
+| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | ? | |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | ? | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | ? | |
