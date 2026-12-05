@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
 | [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | PASS | |
-| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | ? | |
+| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | PASS | |
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | ? | |
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAILURE | ? | (set) in (copyfiles). |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | ? | |
