@@ -57,7 +57,7 @@
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | PASS | |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | PASS | |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | PASS | |
-| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | ? | |
+| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | ? | |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | ? | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | ? | |
