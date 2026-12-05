@@ -309,7 +309,7 @@
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | f7048fb7 | 2026-12-05 | |
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | 33a56856 | 2026-12-05 | |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | 80828b3d | 2026-12-05 | |
-| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | | | |
+| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | 2acbd3fc | 2026-12-05 | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | | | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | | | |
 | [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | FAIL | | | (infos) in (copyfiles). Syntax: AFind.install line 795: unexpected INFOS, expecting ALL. |
