@@ -5,7 +5,7 @@
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | SUCCESS | PASS | 2862 | 1996-10-17 | 2735d95d | 2026-12-05 | |
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | PASS | 2313 | 1997-12-24 | fc3693ed | 2026-12-05 | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? | 3979 | 1995-01-18 | 172583cf | 2026-12-05 | |
-| [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | PASS | | | | | |
+| [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | PASS | 3133 | 1999-12-13 | f5bacda6 | 2026-12-05 | |
 | [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | PASS | | | | | |
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | PASS | | | | | |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS | | | | | |
