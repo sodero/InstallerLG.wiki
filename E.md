@@ -80,7 +80,7 @@
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | 2134 | 1995-08-21 | e4774c23 | 2026-12-05 | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | 8636 | 1989-10-20 | e71f46ef | 2026-12-05 | |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | PASS | 2152 | 1998-04-29 | 4f565fd2 | 2026-12-05 | |
-| [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS | | | | | |
+| [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS | 2121 | 1996-12-27 | a040741d | 2026-12-05 | |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | PASS | | | | | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS | | | | | |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | PASS | | | | | |
