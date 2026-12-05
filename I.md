@@ -71,7 +71,7 @@
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS | 2100 | 1997-02-23 | 4d31004c | 2026-12-05 | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | 2384 | 2006-04-20 | 8e6e1ff5 | 2026-12-05 | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | FAIL | 2601 | 1997-08-16 | 2c13b6d3 | 2026-12-05 | Syntax: Install line 241: unexpected CHOICES. |
-| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | FAIL | | | | | Syntax: InstallOpus line 1443: unexpected '(', expecting ')'. |
+| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | FAIL | 2075 | 1996-10-03 | c1ca3726 | 2026-12-05 | Syntax: InstallOpus line 1443: unexpected '(', expecting ')'. |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL | 2195 | 1995-09-04 | 0fd3c1fe | 2026-12-05 | Syntax: Install_AmiTCP line 57: unexpected DEFAULT. |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | | | | | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | | | | | |
