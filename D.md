@@ -22,7 +22,7 @@
 | [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | ? | PASS | 6606 | 1997-01-24 | 6ba8a44e | 2026-12-05 | |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | ? | PASS | 1946 | 1999-04-09 | a9bed977 | 2026-12-05 | |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | ? | PASS | 2568 | 2010-10-15 | 329aa541 | 2026-12-05 | |
-| [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS | | | | | |
+| [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS | 2508 | 1995-04-25 | 79f625a5 | 2026-12-05 | |
 | [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | PASS | | | | | |
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS | | | | | |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS | | | | | |
