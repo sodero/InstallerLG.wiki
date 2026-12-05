@@ -80,7 +80,7 @@
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS | 2214 | 1995-01-04 | f009ea29 | 2026-12-05 | |
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | PASS | 2277 | 1995-04-15 | cdd5dc8d | 2026-12-05 | |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | PASS | 2372 | 1997-01-28 | bf32330a | 2026-12-05 | |
-| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS | | | | | |
+| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS | 2570 | 2000-04-07 | 32fec9c9 | 2026-12-05 | |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS | | | | | |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS | PASS | | | | | |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS | | | | | |
