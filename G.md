@@ -64,7 +64,7 @@
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | PASS | |
-| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | ? | |
+| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS | ? | |
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | ? | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | ? | |
