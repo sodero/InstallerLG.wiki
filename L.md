@@ -64,7 +64,7 @@
 | [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | PASS | |
 | [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | PASS | |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | ? | |
-| [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | ? | |
+| [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | PASS | |
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? | |
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | ? | |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | ? | |
