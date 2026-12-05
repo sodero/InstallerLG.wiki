@@ -306,7 +306,7 @@
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | 856d77b0 | 2026-12-05 | |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | 7438cf2d | 2026-12-05 | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | c2e3ec79 | 2026-12-05 | |
-| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | | | |
+| [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | f7048fb7 | 2026-12-05 | |
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | | | |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | | | |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | | | |
