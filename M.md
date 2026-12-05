@@ -247,7 +247,7 @@
 | [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | 2369 | 1999-06-10 | 32594a59 | 2026-12-05 | |
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | 2026 | 1996-02-10 | 54b54ba0 | 2026-12-05 | |
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | 7755 | 2006-03-25 | c2eca84f | 2026-12-05 | |
-| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | | | | | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
+| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | 2651 | 1997-09-13 | 3e8cef80 | 2026-12-05 | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS | | | | | |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | | | | | |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | | | | | |
