@@ -35,7 +35,7 @@
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | PASS | 8552 | 2001-03-03 | 039f0505 | 2026-12-05 | |
 | [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | PASS | 9699 | 1999-02-08 | 52500221 | 2026-12-05 | |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | PASS | 9072 | 1999-02-08 | 985b1be1 | 2026-12-05 | |
-| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | PASS | | | 49af822e | 2026-12-05 | |
+| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | PASS | 7804 | 1999-05-24 | 49af822e | 2026-12-05 | |
 | [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | PASS | | | 9e7b5797 | 2026-12-05 | |
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | PASS | | | d94d771c | 2026-12-05 | |
 | [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | | | 2bb56335 | 2026-12-05 | |
