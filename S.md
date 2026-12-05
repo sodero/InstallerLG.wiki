@@ -168,7 +168,7 @@
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | ? | |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | |
-| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | ? | |
+| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | ? | |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | ? | |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | ? | |
