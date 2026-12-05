@@ -69,7 +69,7 @@
 | [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | ? | PASS | 5998 | 1995-01-06 | 6c67e59c | 2026-12-05 | |
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | ? | PASS | 6007 | 1995-01-17 | 2307705a | 2026-12-05 | |
 | [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | PASS | 2776 | 2002-07-25 | 09098bce | 2026-12-05 | |
-| [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS | | | | | |
+| [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS | 1786 | 1994-05-20 | be039f34 | 2026-12-05 | |
 | [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS | PASS | | | | | |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS | | | | | |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | PASS | | | | | |
