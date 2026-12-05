@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | FAILURE | ? | Unterminated (tackon). |
+| [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | FAILURE | FAIL | Unterminated (tackon). Syntax: JKFFDisp-Install line 161: unexpected '(', expecting ')'. |
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | ? | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | ? | |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | ? | |
