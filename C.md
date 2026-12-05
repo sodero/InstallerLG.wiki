@@ -170,7 +170,7 @@
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | 2695 | 1996-12-21 | 0bba8ebf | 2026-12-05 | |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | PASS | 8021 | 1996-01-03 | afd01ad1 | 2026-12-05 | |
 | [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | ? | PASS | 7602 | 1997-12-24 | 635cec93 | 2026-12-05 | |
-| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS | | | | | |
+| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS | 2498 | 1997-04-25 | 94f3df8c | 2026-12-05 | |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | ? | PASS | | | | | |
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | PASS | | | | | |
 | [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS | PASS | | | | | |
