@@ -117,7 +117,7 @@
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | PASS | |
 | [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | PASS | |
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS | |
-| [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | ? | |
+| [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | PASS | |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS | |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | ? | |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS | ? | |
