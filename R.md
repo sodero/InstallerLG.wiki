@@ -24,7 +24,7 @@
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | |
-| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | ? | |
+| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | |
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | ? | |
