@@ -59,7 +59,7 @@
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | |
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | |
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | |
-| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | ? | |
+| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | FAIL | Syntax: Install line 103: unexpected CHOICES. |
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | ? | |
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | ? | |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | ? | |
