@@ -3,7 +3,7 @@
 | [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | SUCCESS | PASS | 4313 | 1999-02-04 | 8aded607 | 2026-12-05 | |
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | ? | PASS | 2276 | 2001-09-14 | 0e6aa8c2 | 2026-12-05 | |
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | ? | PASS | 2205 | 2001-09-14 | d9d8a446 | 2026-12-05 | |
-| [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | | | | | |
+| [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | 3178 | 2005-04-29 | 191b1c9f | 2026-12-05 | |
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | | | | | |
 | [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | | | | | |
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | | | | | |
