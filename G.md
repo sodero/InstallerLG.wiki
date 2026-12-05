@@ -15,7 +15,7 @@
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS | 2109 | 1995-06-26 | 96903e8d | 2026-12-05 | |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | 2108 | 1996-04-29 | b9e50154 | 2026-12-05 | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | PASS | 2351 | 2018-03-08 | 7900faaf | 2026-12-05 | |
-| [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS | | | | | |
+| [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS | 2151 | 2000-09-04 | 119dd469 | 2026-12-05 | |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | | | | | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | | | | | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | | | | | |
