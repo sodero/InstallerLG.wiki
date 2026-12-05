@@ -265,7 +265,7 @@
 | [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | PASS | |
 | [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS | PASS | |
 | [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | PASS | |
-| [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | ? | |
+| [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | PASS | |
 | [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | PASS | |
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | ? | |
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | ? | |
