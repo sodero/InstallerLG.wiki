@@ -41,7 +41,7 @@
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | PASS | |
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | PASS | |
 | [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | FAIL | Syntax: Install_TabulaturEd line 75: unexpected SET. |
-| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | ? | |
+| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | PASS | |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS | ? | |
 | [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | ? | |
 | [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | ? | |
