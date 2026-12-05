@@ -151,7 +151,7 @@
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | PASS | 2429 | 1995-01-30 | 8bbffa68 | 2026-12-05 | |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | PASS | 1986 | 1996-07-13 | 7cad52c8 | 2026-12-05 | |
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS | 1967 | 1996-09-03 | 9ed84ecb | 2026-12-05 | |
-| [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | PASS | | | | | |
+| [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | PASS | 1943 | 1996-09-04 | 204f7b7d | 2026-12-05 | |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | ? | | | | | |
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | PASS | | | | | |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | PASS | | | | | |
