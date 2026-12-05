@@ -287,7 +287,7 @@
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | 2144 | 1998-12-16 | b73d1044 | 2026-12-05 | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | 2231 | 1995-04-05 | 5f4fcd08 | 2026-12-05 | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | 2120 | 1999-03-21 | 764ef246 | 2026-12-05 | |
-| [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | | | | | |
+| [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | 2619 | 2002-05-24 | ace35ab1 | 2026-12-05 | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS | | | | | |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS | | | | | |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | PASS | | | | | |
