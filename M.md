@@ -231,7 +231,7 @@
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | |
-| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | ? | |
+| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | FAIL | Syntax: MyFont.install line 48: unexpected PROMPT. |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | ? | |
