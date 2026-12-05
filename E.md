@@ -114,7 +114,7 @@
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | 2289 | 1994-01-27 | 2246d646 | 2026-12-05 | |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | PASS | | | | | |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | 7333 | 1994-08-22 | 09b8b00a | 2026-12-05 | |
-| [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | | | | | |
+| [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | 9203 | 2011-08-05 | 255d40ad | 2026-12-05 | |
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS | | | | | |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | | | | | |
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS | | | | | |
