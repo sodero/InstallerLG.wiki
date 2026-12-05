@@ -67,7 +67,7 @@
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS | |
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | |
-| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | ? | |
+| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | ? | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | ? | |
