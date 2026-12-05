@@ -19,7 +19,7 @@
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | |
-| [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | ? | |
+| [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | PASS | |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | ? | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | ? | |
