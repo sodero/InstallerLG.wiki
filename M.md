@@ -328,7 +328,7 @@
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | ? | |
-| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | ? | |
+| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | ? | ? | |
 | [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | |
 | [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | |
