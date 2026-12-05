@@ -371,7 +371,7 @@
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS | |
 | [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | FAIL | Syntax: Install line 45: unexpected '(', expecting ')'. |
 | [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | |
-| [astart](http://aminet.net/util/boot/astart.lha) | ? | ? | |
+| [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS | |
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | ? | |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | ? | |
