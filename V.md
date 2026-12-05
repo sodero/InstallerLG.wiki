@@ -50,7 +50,7 @@
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS | |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | PASS | |
-| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | ? | |
+| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | PASS | |
 | [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | ? | ? | |
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | ? | |
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | ? | |
