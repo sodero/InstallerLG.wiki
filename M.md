@@ -115,7 +115,7 @@
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS | |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS | |
-| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | ? | |
+| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | PASS | |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | ? | |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | ? | |
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | FAILURE | ? | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. |
