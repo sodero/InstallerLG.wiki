@@ -3,7 +3,7 @@
 | [CA36](http://aminet.net/util/wb/CA36.lha) | ? | PASS | |
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS | |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | ? | ? | |
-| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | ? | |
+| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | |
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | ? | |
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | ? | |
