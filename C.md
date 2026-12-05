@@ -161,7 +161,7 @@
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | ? | PASS | 7421 | 1997-06-08 | e7d288bf | 2026-12-05 | |
 | [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | ? | PASS | 3020 | 1999-03-05 | e1c820f6 | 2026-12-05 | |
 | [Czech](http://aminet.net/text/misc/Czech.lha) | ? | PASS | 2099 | 1997-10-27 | 4016a3bf | 2026-12-05 | |
-| [calculus](http://aminet.net/misc/math/calculus.lha) | ? | PASS | | | | | |
+| [calculus](http://aminet.net/misc/math/calculus.lha) | ? | PASS | 7877 | 2003-11-02 | e5a0c9f9 | 2026-12-05 | |
 | [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | PASS | | | | | |
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | | | | | |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS | | | | | |
