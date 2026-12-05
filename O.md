@@ -37,5 +37,5 @@
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | |
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | |
-| [org11](http://aminet.net/biz/misc/org11.lha) | ? | ? | |
+| [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS | |
 | [organize](http://aminet.net/biz/misc/organize.lha) | ? | ? | |
