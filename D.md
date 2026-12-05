@@ -130,7 +130,7 @@
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS | 4718 | 1999-02-04 | 9d161bb5 | 2026-12-05 | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | PASS | 2297 | 1999-01-22 | 3e7ad678 | 2026-12-05 | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS | 2282 | 1997-02-26 | f886dfd0 | 2026-12-05 | |
-| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS | | | | | |
+| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS | 2277 | 1997-02-27 | a8f577e5 | 2026-12-05 | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | PASS | 2181 | 1997-03-21 | b093ad84 | 2026-12-05 | |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | PASS | | | | | |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | ? | PASS | | | | | |
