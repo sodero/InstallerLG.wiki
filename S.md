@@ -328,7 +328,7 @@
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | ? | |
-| [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | ? | |
+| [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | ? | |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | ? | |
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | ? | |
