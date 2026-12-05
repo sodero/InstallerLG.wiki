@@ -264,7 +264,7 @@
 | [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | ? | PASS | c12e2be4 | 2026-12-05 | |
 | [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | PASS | 1e061c18 | 2026-12-05 | |
 | [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS | PASS | b7abea4c | 2026-12-05 | |
-| [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | PASS | | | |
+| [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | PASS | 104a79d4 | 2026-12-05 | |
 | [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | PASS | | | |
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | | | |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | PASS | | | |
