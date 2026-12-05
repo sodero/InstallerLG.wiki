@@ -70,7 +70,7 @@
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | PASS | |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | PASS | |
-| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | ? | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. |
+| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | FAIL | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | PASS | |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | PASS | |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | ? | |
