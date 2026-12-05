@@ -202,7 +202,7 @@
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | 2848 | 2000-02-26 | 840bd5a6 | 2026-12-05 | |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | PASS | 2546 | 1996-05-14 | f0736c10 | 2026-12-05 | |
 | [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | PASS | 2401 | 2005-02-18 | 4adf640f | 2026-12-05 | |
-| [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | | | | | |
+| [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | 3176 | 1996-08-16 | 2e92fb25 | 2026-12-05 | |
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | PASS | | | | | |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | | | | | |
 | [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | PASS | | | | | |
