@@ -137,7 +137,7 @@
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | PASS | 2262 | 2010-05-17 | 859c0f25 | 2026-12-05 | |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? | 5836 | 2012-07-22 | 79f759f0 | 2026-12-05 | |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | PASS | 2284 | 1996-05-16 | 290750a2 | 2026-12-05 | |
-| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | PASS | | | | | |
+| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | PASS | 5658 | 2021-05-19 | 4916d84b | 2026-12-05 | |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | PASS | | | | | |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | PASS | | | | | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS | | | | | |
