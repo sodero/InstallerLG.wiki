@@ -195,7 +195,7 @@
 | [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | ? | |
-| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | ? | |
+| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | ? | |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | ? | |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | ? | |
