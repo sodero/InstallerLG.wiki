@@ -19,7 +19,7 @@
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | ? | PASS | 7195 | 1997-02-08 | 2d784b00 | 2026-12-05 | |
 | [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | ? | ? | 2214 | 1997-12-06 | 1ece4c00 | 2026-12-05 | |
 | [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | ? | ? | 1953 | 1997-12-06 | df0e9f81 | 2026-12-05 | |
-| [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | ? | PASS | | | | | |
+| [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | ? | PASS | 6606 | 1997-01-24 | 6ba8a44e | 2026-12-05 | |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | ? | PASS | | | | | |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | ? | PASS | | | | | |
 | [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS | | | | | |
