@@ -208,7 +208,7 @@
 | [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | PASS | 2502 | 2020-04-19 | af0112ea | 2026-12-05 | |
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | FAIL | 7868 | 1997-05-06 | 77d5e937 | 2026-12-05 | Syntax: install-smail line 73: unexpected DEFAULT. |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS | 10959 | 1997-09-28 | cb9f6b5a | 2026-12-05 | |
-| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | PASS | | | 89669644 | 2026-12-05 | |
+| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | PASS | 10203 | 1997-10-13 | 89669644 | 2026-12-05 | |
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | PASS | | | 6bde904c | 2026-12-05 | |
 | [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | PASS | | | 0e58bb09 | 2026-12-05 | |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS | | | de724176 | 2026-12-05 | |
