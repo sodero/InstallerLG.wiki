@@ -100,7 +100,7 @@
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | 2132 | 1999-07-28 | 5518bf23 | 2026-12-05 | |
 | [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS | 2258 | 1997-04-06 | 677f10b4 | 2026-12-05 | |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | 4747 | 1997-03-03 | 7ef6080d | 2026-12-05 | |
-| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | FAIL | | | | | Syntax: Install_RTGMaster line 59: unexpected SET. |
+| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | FAIL | 2659 | 1998-10-13 | b647a2a3 | 2026-12-05 | Syntax: Install_RTGMaster line 59: unexpected SET. |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | FAIL | | | | | Syntax: install_rtgmaster line 56: unexpected SET. |
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS | | | | | |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | PASS | | | | | |
