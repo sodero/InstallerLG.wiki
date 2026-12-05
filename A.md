@@ -81,7 +81,7 @@
 | [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | PASS | 0333c373 | 2026-12-05 | |
 | [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | PASS | dc25d001 | 2026-12-05 | |
 | [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | PASS | 3262046c | 2026-12-05 | |
-| [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | PASS | | | |
+| [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | PASS | 8fa3cf67 | 2026-12-05 | |
 | [ARead](http://aminet.net/text/show/ARead.lha) | ? | FAIL | | | Syntax: Install line 43: unexpected HELP. |
 | [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | | | |
 | [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | PASS | | | |
