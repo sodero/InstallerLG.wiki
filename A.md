@@ -247,7 +247,7 @@
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | PASS | 8148 | 1996-01-30 | 2960867a | 2026-12-05 | |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | PASS | 7342 | 1997-03-11 | f1a4a290 | 2026-12-05 | |
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | PASS | 6587 | 1995-12-27 | 9c79335a | 2026-12-05 | |
-| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS | | | b490f154 | 2026-12-05 | |
+| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS | 7703 | 1995-05-19 | b490f154 | 2026-12-05 | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | PASS | | | c52b5876 | 2026-12-05 | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | | | 1c71ca07 | 2026-12-05 | |
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | | | fecd192c | 2026-12-05 | Syntax: Install line 43: unexpected '(', expecting ')'. |
