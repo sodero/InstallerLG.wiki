@@ -18,7 +18,7 @@
 | [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | ? | PASS | |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | PASS | |
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | PASS | |
-| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS | ? | |
+| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS | PASS | |
 | [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS | ? | |
 | [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | ? | |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | ? | |
