@@ -308,7 +308,7 @@
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | |
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | |
-| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | ? | |
+| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | ? | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | ? | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | ? | |
