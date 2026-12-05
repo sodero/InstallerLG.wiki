@@ -90,7 +90,7 @@
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | PASS | 2314 | 1994-08-27 | 3cf02b5b | 2026-12-05 | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | 2223 | 2000-02-24 | bd8051a5 | 2026-12-05 | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | PASS | 2178 | 1994-04-27 | 4d4225ea | 2026-12-05 | |
-| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | | | | | |
+| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | 2362 | 1999-02-01 | 93c7230e | 2026-12-05 | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | FAIL | | | | | Unterminated (prompt). Syntax: InstallScion line 1220: unexpected HELP. |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | | | | | Syntax: InstallDT line 38: unexpected SYM, expecting ')' at '#datatype'. |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | | | | | |
