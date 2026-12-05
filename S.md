@@ -317,7 +317,7 @@
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | PASS | |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | ? | PASS | |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | PASS | |
-| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | ? | ? | |
+| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | ? | PASS | |
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | ? | ? | |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | ? | |
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | ? | ? | |
