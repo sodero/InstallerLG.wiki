@@ -17,7 +17,7 @@
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS | 1936 | 1995-05-12 | 8db94704 | 2026-12-05 | |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS | 2013 | 1996-03-27 | 8ad9a787 | 2026-12-05 | |
 | [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | PASS | 2372 | 1996-03-09 | d801facb | 2026-12-05 | |
-| [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS | PASS | | | | | |
+| [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS | PASS | 2425 | 1997-10-13 | 1a3248fd | 2026-12-05 | |
 | [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | PASS | | | | | |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | PASS | | | | | |
 | [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | ? | FAIL | | | | | Syntax: VersCheckInstallScript line 36: unexpected '(', expecting SYM or ')'. |
