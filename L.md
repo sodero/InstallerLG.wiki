@@ -26,7 +26,7 @@
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | PASS | 2268 | 1997-01-05 | f8bcb86d | 2026-12-05 | |
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | PASS | 2119 | 1997-10-13 | 9c3033c3 | 2026-12-05 | |
 | [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | PASS | 2392 | 1997-12-14 | 40f93432 | 2026-12-05 | |
-| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS | | | | | |
+| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS | 2652 | 2006-04-13 | a6166751 | 2026-12-05 | |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | PASS | | | | | |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | PASS | | | | | |
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | FAIL | | | | | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
