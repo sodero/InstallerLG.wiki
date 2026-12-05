@@ -163,7 +163,7 @@
 | [Czech](http://aminet.net/text/misc/Czech.lha) | ? | PASS | |
 | [calculus](http://aminet.net/misc/math/calculus.lha) | ? | PASS | |
 | [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | PASS | |
-| [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | ? | |
+| [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | ? | |
 | [capus2](http://aminet.net/dev/e/capus2.lha) | ? | ? | |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | ? | |
