@@ -279,7 +279,7 @@
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? | |
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | PASS | |
-| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | ? | |
+| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | FAIL | Syntax: Install_6.55_Patch line 1300: unexpected HELP. |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | ? | |
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | ? | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | ? | |
