@@ -90,8 +90,8 @@
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | FAIL | 6268 | 1999-04-04 | 6db2cc62 | 2026-12-05 | Syntax: Install_EvilsDOOM_DEMO line 65: unexpected INCLUDE. |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS | 2212 | 1995-02-07 | 4916312d | 2026-12-05 | |
 | [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS | 3133 | 1997-04-22 | c5a66eeb | 2026-12-05 | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | | | | | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | | | | | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | 2934 | 2026-11-13 | d5e2cf4f | 2026-12-05 | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | 2934 | 2026-11-13 | d5e2cf4f | 2026-12-05 | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | PASS | | | | | |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | PASS | | | | | |
 | [Executive](http://aminet.net/util/misc/Executive.lha) | ? | PASS | | | | | |
