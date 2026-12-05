@@ -26,7 +26,7 @@
 | [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | PASS | 2208 | 2002-04-28 | d060bc38 | 2026-12-05 | |
 | [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS | PASS | 2253 | 1998-04-23 | 4b378019 | 2026-12-05 | |
 | [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | PASS | 2222 | 1998-04-23 | 6f845042 | 2026-12-05 | |
-| [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | PASS | | | | | |
+| [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | PASS | 2561 | 1996-09-01 | 313cf2a9 | 2026-12-05 | |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | PASS | | | | | |
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | FAIL | | | | | Syntax: Update-ETW line 133: unexpected '(', expecting ')'. |
 | [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | FAIL | | | | | Syntax: Install-EasyVideo line 206: unexpected HELP. |
