@@ -96,7 +96,7 @@
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | 2584 | 1997-04-09 | 0fe8128d | 2026-12-05 | Syntax: Install line 63: unexpected DEST, expecting ALL. |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | PASS | 2148 | 1997-12-24 | 717deb78 | 2026-12-05 | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | 2354 | 2001-02-04 | a5a7dca7 | 2026-12-05 | |
-| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | | | | | |
+| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | 2459 | 1995-07-07 | 71956b3a | 2026-12-05 | |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | PASS | | | | | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | | | | | |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | PASS | | | | | |
