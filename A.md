@@ -124,7 +124,7 @@
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | PASS | 228d9f30 | 2026-12-05 | |
 | [Action](http://aminet.net/util/misc/Action.lha) | ? | PASS | db630b51 | 2026-12-05 | |
 | [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | PASS | 5f5e82d2 | 2026-12-05 | |
-| [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS | | | |
+| [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS | d2433ba3 | 2026-12-05 | |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | PASS | | | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | | | |
 | [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | | | |
