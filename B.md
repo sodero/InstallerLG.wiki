@@ -28,7 +28,7 @@
 | [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS | 9178 | 1997-02-02 | 06cf5964 | 2026-12-05 | |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | PASS | 9145 | 1997-10-11 | 3ebe302c | 2026-12-05 | |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | PASS | 2200 | 1997-04-16 | d9a02808 | 2026-12-05 | |
-| [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | PASS | | | 485461c6 | 2026-12-05 | |
+| [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | PASS | 2628 | 1997-06-14 | 485461c6 | 2026-12-05 | |
 | [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | PASS | | | 6a828a2b | 2026-12-05 | |
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | PASS | | | 816f4dfb | 2026-12-05 | |
 | [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS | | | d6b889da | 2026-12-05 | |
