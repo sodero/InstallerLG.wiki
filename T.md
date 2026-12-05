@@ -85,7 +85,7 @@
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | PASS | 2303 | 2020-03-13 | bd23064a | 2026-12-05 | |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | PASS | 1861 | 1994-09-25 | ee708050 | 2026-12-05 | |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | PASS | 1885 | 1995-05-18 | 0410db53 | 2026-12-05 | |
-| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | | | | | |
+| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | 1822 | 1995-09-11 | e3135554 | 2026-12-05 | |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | PASS | | | | | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | FAIL | | | | | Syntax: Install-Trashman line 55: unexpected ')'. |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | FAIL | | | | | Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
