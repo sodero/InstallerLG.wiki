@@ -21,7 +21,7 @@
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS | 6075 | 2008-06-17 | 470a42f7 | 2026-12-05 | |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | PASS | 7669 | 1996-04-15 | 2369d08e | 2026-12-05 | |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | PASS | 2282 | 1996-10-29 | 13e4632c | 2026-12-05 | |
-| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | | | 273c4e11 | 2026-12-05 | |
+| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | 3804 | 1999-03-24 | 273c4e11 | 2026-12-05 | |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | ? | PASS | | | e17425e4 | 2026-12-05 | |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | ? | PASS | | | a0eff108 | 2026-12-05 | |
 | [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS | PASS | | | f7bfd6a6 | 2026-12-05 | |
