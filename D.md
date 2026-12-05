@@ -104,7 +104,7 @@
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | 2906 | 2002-06-02 | 8c7ed083 | 2026-12-05 | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | 2910 | 2021-01-25 | 03720dea | 2026-12-05 | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | 2146 | 1995-11-05 | b1e3090c | 2026-12-05 | |
-| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | FAIL | | | | | Unterminated (dest). Syntax: Dialup-Install line 290: unexpected '(', expecting ')'. |
+| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | FAIL | 2374 | 1995-02-13 | 1be4e732 | 2026-12-05 | Unterminated (dest). Syntax: Dialup-Install line 290: unexpected '(', expecting ')'. |
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | FAIL | | | | | Syntax: InstallGame line 22: unexpected PROMPT. (+1 more) |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | FAIL | | | | | Syntax: Update line 21: unexpected PROMPT. |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | FAIL | | | | | Syntax: InstallEditor line 21: unexpected PROMPT. |
