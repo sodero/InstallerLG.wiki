@@ -43,7 +43,7 @@
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS | 2703 | 1999-10-17 | 930a7e01 | 2026-12-05 | |
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | PASS | 1999 | 1997-09-15 | ab8e79d5 | 2026-12-05 | |
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? | 2798 | 2000-06-21 | 32cea5c4 | 2026-12-05 | |
-| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | PASS | | | | | |
+| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | PASS | 2474 | 1998-10-28 | 546cadaa | 2026-12-05 | |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | ? | PASS | | | | | |
 | [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | ? | FAIL | | | | | Syntax: WhizzHD-Install line 82: unexpected CAT. |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | ? | FAIL | | | | | Syntax: WhizzHD-Install line 184: unexpected CAT. |
