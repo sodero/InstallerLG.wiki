@@ -98,7 +98,7 @@
 | [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | PASS | 2674 | 2001-12-17 | 78ddc8f2 | 2026-12-05 | |
 | [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | PASS | 2389 | 1996-02-07 | 240ee4d5 | 2026-12-05 | |
 | [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | PASS | | | 45992c8f | 2026-12-05 | |
-| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | PASS | | | | | |
+| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | PASS | 2289 | 1997-01-25 | 562f4849 | 2026-12-05 | |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | PASS | | | | | |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS | | | | | |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS | | | | | |
