@@ -81,7 +81,7 @@
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | FAIL | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | FAIL | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | FAIL | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
-| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | ? | |
+| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | FAIL | Syntax: Install_Examples line 53: unexpected '(', expecting ')'. |
 | [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | ? | |
 | [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | ? | |
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | ? | |
