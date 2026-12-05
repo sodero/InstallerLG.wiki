@@ -94,7 +94,7 @@
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS | |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | PASS | |
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | PASS | |
-| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | ? | |
+| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | ? | |
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | ? | |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | ? | |
