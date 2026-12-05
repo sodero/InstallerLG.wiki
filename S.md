@@ -132,7 +132,7 @@
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS | 2507 | 1994-12-09 | ccc9d1a5 | 2026-12-05 | |
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS | 2112 | 2001-09-09 | e299d8b1 | 2026-12-05 | |
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | PASS | 2990 | 2000-02-26 | c6586958 | 2026-12-05 | |
-| [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS | | | | | |
+| [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS | 2229 | 2000-02-27 | cbca2615 | 2026-12-05 | |
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | PASS | | | | | |
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | PASS | | | | | |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | PASS | | | | | |
