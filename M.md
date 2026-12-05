@@ -50,7 +50,7 @@
 | [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | PASS | 3140 | 1999-10-14 | df442e0c | 2026-12-05 | |
 | [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | PASS | 3076 | 2006-02-03 | b6be166c | 2026-12-05 | |
 | [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | PASS | | | | | |
-| [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | PASS | | | | | |
+| [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | PASS | 3308 | 2000-02-08 | 801915d0 | 2026-12-05 | |
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | PASS | | | | | |
 | [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | | | | | |
 | [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | | | | | |
