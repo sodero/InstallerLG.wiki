@@ -234,6 +234,7 @@
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | 2212 | 2005-10-01 | 92b6622d | 2026-12-05 | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | 1767 | 2000-01-04 | a885b44a | 2026-12-05 | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | 2061 | 1994-10-12 | 61aa7650 | 2026-12-05 | |
+| [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | ? | PASS | 2316 | 2021-07-06 | 43954e81 | 2026-12-06 | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | 2245 | 1996-02-07 | 5b5704f1 | 2026-12-05 | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | 2562 | 2012-08-06 | 9c5925ff | 2026-12-05 | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS | 3313 | 2009-07-19 | 74552e1e | 2026-12-05 | |
