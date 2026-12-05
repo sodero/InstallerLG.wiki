@@ -106,7 +106,7 @@
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS | |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | |
-| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | ? | |
+| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | ? | |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | ? | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | ? | |
