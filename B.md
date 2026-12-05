@@ -25,7 +25,7 @@
 | [Background](http://aminet.net/util/wb/Background.lha) | ? | PASS | |
 | [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | ? | |
 | [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | PASS | |
-| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | ? | |
+| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS | |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | ? | |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | ? | |
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | ? | |
