@@ -184,7 +184,7 @@
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | |
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | ? | PASS | |
-| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | ? | |
+| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | Syntax: Install-djpegGUI line 77: unexpected HELP. |
 | [dma043](http://aminet.net/game/role/dma043.lha) | ? | ? | |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | ? | |
