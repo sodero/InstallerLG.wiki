@@ -116,6 +116,7 @@
 | [AmiNetXDuo-1.0.0-rc7](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc7.lha) | ? | PASS | 606 | 2026-11-20 | c3a55ae0 | 2026-12-06 | |
 | [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | ? | PASS | 397 | 2026-11-20 | 2eafe0d5 | 2026-12-06 | |
 | [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | ? | PASS | 643 | 2026-12-01 | a41baf21 | 2026-12-06 | |
+| [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | ? | PASS | 2412 | 2020-12-11 | a231f70d | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | ? | PASS | 1028 | 2026-10-23 | 4b6fbf8a | 2026-12-06 | |
