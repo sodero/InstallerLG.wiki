@@ -222,7 +222,7 @@
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | ? | |
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS | |
-| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | ? | |
+| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | ? | |
 | [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | ? | |
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | ? | |
