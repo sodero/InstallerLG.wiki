@@ -103,7 +103,7 @@
 | [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | PASS | Sound isn't supported. |
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | PASS | |
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | PASS | |
-| [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | ? | |
+| [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | ? | |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | ? | |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | ? | |
