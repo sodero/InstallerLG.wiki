@@ -136,7 +136,7 @@
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | FAIL | Syntax: InstallThor line 1053: unexpected DEFAULT. (+1 more) |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | PASS | |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? | |
-| [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | ? | |
+| [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | PASS | |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | ? | |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | ? | |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | ? | |
