@@ -67,7 +67,7 @@
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS | 1996 | 1999-10-28 | ef9eed75 | 2026-12-05 | |
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS | 3431 | 2001-03-24 | d01ace68 | 2026-12-05 | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | PASS | 2769 | 2018-09-17 | 13a2d042 | 2026-12-05 | |
-| [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | | | | | |
+| [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | 2003 | 1995-02-23 | 49b9461d | 2026-12-05 | |
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS | 2525 | 2007-11-03 | 944f3d4b | 2026-12-05 | |
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | PASS | 1758 | 1998-05-06 | 06e6edae | 2026-12-05 | |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS | | | | | |
