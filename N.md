@@ -14,7 +14,7 @@
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | PASS | 2297 | 1996-10-10 | 5ee10974 | 2026-12-05 | |
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | PASS | 2222 | 1996-12-24 | f377f680 | 2026-12-05 | |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | PASS | 2850 | 2026-11-09 | 3ca48855 | 2026-12-05 | |
-| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | PASS | | | | | |
+| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | PASS | 2232 | 2002-11-05 | f1769bf7 | 2026-12-05 | |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | PASS | | | | | |
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | PASS | | | | | |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS | | | | | |
