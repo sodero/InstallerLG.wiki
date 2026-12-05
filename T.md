@@ -15,7 +15,7 @@
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | PASS | 2707 | 1996-01-21 | 44cb64e6 | 2026-12-05 | |
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | PASS | 2044 | 1999-09-01 | 6b79fdf7 | 2026-12-05 | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | PASS | 4202 | 1998-05-11 | bc7fb9fa | 2026-12-05 | |
-| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | PASS | | | | | |
+| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | PASS | 2600 | 1996-08-21 | d89db7bd | 2026-12-05 | |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | ? | PASS | | | | | |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | PASS | | | | | |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | PASS | | | | | |
