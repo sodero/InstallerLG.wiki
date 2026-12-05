@@ -140,7 +140,7 @@
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | |
 | [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS | |
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS | ? | |
-| [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | ? | |
+| [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | ? | |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | ? | |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | ? | |
