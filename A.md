@@ -225,7 +225,7 @@
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS | 3915 | 2001-03-30 | d2fad1b6 | 2026-12-05 | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | PASS | 3870 | 2001-11-11 | 5a5022ac | 2026-12-05 | |
 | [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | PASS | 3001 | 2001-04-02 | 4a76e253 | 2026-12-05 | |
-| [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | PASS | | | bd073aed | 2026-12-05 | |
+| [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | PASS | 2519 | 2000-08-01 | bd073aed | 2026-12-05 | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS | | | 89dadab4 | 2026-12-05 | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS | | | 101d3123 | 2026-12-05 | |
 | [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS | | | b9994733 | 2026-12-05 | |
