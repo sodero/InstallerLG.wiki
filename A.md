@@ -39,7 +39,7 @@
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS | |
-| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | ? | |
+| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | FAIL | (set) among (copyfiles) options. Syntax: Install_AKCC.script line 17: unexpected SET. |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | ? | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | ? | |
