@@ -26,7 +26,7 @@
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | PASS | |
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | PASS | |
 | [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | PASS | |
-| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | ? | |
+| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS | |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | ? | |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | ? | |
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | ? | |
