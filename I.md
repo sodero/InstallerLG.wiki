@@ -79,7 +79,7 @@
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | ? | |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | |
-| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | ? | |
+| [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | ? | |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | ? | |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | ? | |
