@@ -50,7 +50,7 @@
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS | 2572 | 1995-02-14 | b51dd4c3 | 2026-12-05 | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS | 2372 | 1995-03-05 | 4674b249 | 2026-12-05 | |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | PASS | 3250 | 2003-11-24 | 85c7d040 | 2026-12-05 | |
-| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | PASS | | | | | |
+| [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | PASS | 11669 | 2021-09-20 | 5f284746 | 2026-12-05 | |
 | [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | ? | PASS | 1814 | 2001-03-24 | a577046b | 2026-12-05 | |
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | PASS | 1792 | 2001-03-10 | 54b59952 | 2026-12-05 | |
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | PASS | | | | | |
