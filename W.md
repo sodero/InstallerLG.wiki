@@ -95,4 +95,4 @@
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | PASS | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | PASS | |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | PASS | |
-| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | ? | |
+| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | PASS | |
