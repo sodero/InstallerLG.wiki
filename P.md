@@ -65,7 +65,7 @@
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | ? | |
-| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | ? | |
+| [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | |
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | ? | |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | ? | |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | ? | Broken beyond the scope of this table. |
