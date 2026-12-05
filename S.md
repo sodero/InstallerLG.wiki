@@ -269,7 +269,7 @@
 | [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | PASS | |
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | PASS | |
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | PASS | |
-| [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | ? | |
+| [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS | |
 | [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS | ? | |
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS | ? | |
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | ? | |
