@@ -161,7 +161,7 @@
 | [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS | PASS | 1894 | 1996-06-14 | bf617e75 | 2026-12-05 | |
 | [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS | PASS | 2303 | 1994-04-03 | 8e5157b8 | 2026-12-05 | |
 | [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | SUCCESS | PASS | 1830 | 1996-06-14 | 9fb8f9b1 | 2026-12-05 | |
-| [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS | PASS | | | | | |
+| [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS | PASS | 2438 | 1996-06-14 | 3ed0b39b | 2026-12-05 | |
 | [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | PASS | 2178 | 1995-02-14 | 27679813 | 2026-12-05 | |
 | [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | | | | | |
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | | | | | |
