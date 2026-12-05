@@ -85,7 +85,7 @@
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | PASS | |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | PASS | |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | PASS | |
-| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | ? | |
+| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | ? | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | ? | |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | ? | |
