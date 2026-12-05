@@ -40,7 +40,7 @@
 | [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | FAIL | Syntax: InstallPicasso96 line 2858: unexpected '(', expecting ')'. |
 | [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | FAIL | Syntax: Install_Rtgmaster line 56: unexpected SET. |
 | [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | ? | PASS | |
-| [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | ? | ? | |
+| [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | ? | PASS | |
 | [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | ? | PASS | |
 | [GeoWorld-Upd04](http://aminet.net/misc/edu/GeoWorld-Upd04.lha) | ? | PASS | |
 | [GeoWorld-Upd05](http://aminet.net/misc/edu/GeoWorld-Upd05.lha) | ? | ? | |
