@@ -63,6 +63,7 @@
 | [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | 2432 | 2021-02-04 | 15d0637e | 2026-12-05 | |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | 2040 | 1997-02-12 | 611f5841 | 2026-12-05 | |
 | [ntfs3g.i386-aros](http://aminet.net/disk/misc/ntfs3g.i386-aros.lha) | ? | PASS | 2666 | 2026-03-04 | 283bc6f0 | 2026-12-06 | |
+| [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | ? | PASS | 1027 | 2026-03-04 | 5b9fbb8e | 2026-12-06 | |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | 2277 | 1994-10-17 | 02ed2b6f | 2026-12-05 | |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | 2535 | 1996-07-14 | be0e2c18 | 2026-12-05 | |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | 2456 | 2005-02-22 | e6744014 | 2026-12-05 | |
