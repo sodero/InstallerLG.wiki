@@ -43,7 +43,7 @@
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | ? | PASS | |
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | PASS | |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | ? | |
-| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | ? | |
+| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | PASS | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | ? | |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | ? | |
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | ? | |
