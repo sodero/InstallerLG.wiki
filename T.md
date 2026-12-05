@@ -156,7 +156,7 @@
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | PASS | 2353 | 1998-12-24 | 641bbc0b | 2026-12-05 | |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | PASS | 2017 | 2003-05-18 | 60766dba | 2026-12-05 | |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | PASS | 4016 | 1998-06-02 | 3546e639 | 2026-12-05 | |
-| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | PASS | | | | | |
+| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | PASS | 2691 | 1998-03-26 | 96486803 | 2026-12-05 | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | PASS | | | | | |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | PASS | | | | | |
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS | | | | | |
