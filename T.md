@@ -70,7 +70,7 @@
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | PASS | | | | | |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | PASS | 8541 | 1998-06-02 | 884c3c1d | 2026-12-05 | |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | PASS | 2054 | 1996-08-17 | 44b6a278 | 2026-12-05 | |
-| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | PASS | | | | | |
+| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | PASS | 2266 | 1997-06-06 | 0e28d652 | 2026-12-05 | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | PASS | | | | | |
 | [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | PASS | | | | | |
 | [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | FAIL | | | | | Syntax: Install line 77: unexpected PROMPT. |
