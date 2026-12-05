@@ -74,7 +74,7 @@
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | FAIL | 2075 | 1996-10-03 | c1ca3726 | 2026-12-05 | Syntax: InstallOpus line 1443: unexpected '(', expecting ')'. |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL | 2195 | 1995-09-04 | 0fd3c1fe | 2026-12-05 | Syntax: Install_AmiTCP line 57: unexpected DEFAULT. |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | 69960 | 1996-05-13 | 25da2a3e | 2026-12-05 | |
-| [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | | | | | |
+| [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | 3226 | 1996-12-07 | 97cf7ddb | 2026-12-05 | |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS | | | | | |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | | | | | |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | PASS | | | af3d42cf | 2026-12-05 | |
