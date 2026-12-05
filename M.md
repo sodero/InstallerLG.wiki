@@ -133,7 +133,7 @@
 | [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | PASS | |
 | [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | SUCCESS | ? | |
 | [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | ? | PASS | |
-| [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | ? | |
+| [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | PASS | |
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | ? | |
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | ? | |
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | ? | |
