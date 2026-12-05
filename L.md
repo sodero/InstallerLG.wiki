@@ -60,7 +60,7 @@
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | |
 | [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | |
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS | |
-| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | ? | |
+| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS | |
 | [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | ? | |
 | [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | ? | |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | ? | |
