@@ -197,7 +197,7 @@
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | PASS | |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | PASS | |
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | |
-| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | ? | |
+| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | PASS | |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS | PASS | |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | PASS | |
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | ? | |
