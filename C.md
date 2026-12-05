@@ -175,7 +175,7 @@
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | PASS | |
 | [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS | PASS | |
 | [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | ? | ? | |
-| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | ? | |
+| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL | Syntax: Install line 415: unexpected NOREQ. |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | ? | |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | ? | |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | ? | |
