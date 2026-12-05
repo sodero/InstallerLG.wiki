@@ -27,7 +27,7 @@
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | PASS | |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | ? | |
-| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | ? | |
+| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS | |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | ? | |
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | ? | |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | ? | |
