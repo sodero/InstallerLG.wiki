@@ -342,7 +342,7 @@
 | [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | PASS | |
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | ? | PASS | |
-| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | ? | |
+| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | PASS | |
 | [strange68K](http://aminet.net/comm/www/strange68K.lha) | ? | ? | |
 | [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | SUCCESS | ? | |
 | [streamer](http://aminet.net/comm/www/streamer.lha) | ? | ? | |
