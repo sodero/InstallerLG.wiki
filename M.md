@@ -23,7 +23,7 @@
 | [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | PASS | |
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | PASS | |
 | [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | ? | |
-| [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | ? | |
+| [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS | |
 | [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | ? | |
 | [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | ? | |
 | [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | ? | |
