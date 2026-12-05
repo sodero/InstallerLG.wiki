@@ -53,7 +53,7 @@
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS | |
-| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | ? | |
+| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | ? | |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | ? | |
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | ? | |
