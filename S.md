@@ -118,7 +118,7 @@
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | 2433 | 1998-02-16 | a11924fd | 2026-12-05 | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | 2054 | 1995-07-20 | 967aa06c | 2026-12-05 | |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS | 7606 | 2001-03-24 | cc7648ca | 2026-12-05 | |
-| [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | | | | | |
+| [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | 2022 | 2005-05-28 | 0a8501c8 | 2026-12-05 | |
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS | | | | | |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS | | | | | |
 | [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | PASS | | | | | |
