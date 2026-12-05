@@ -76,7 +76,7 @@
 | [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS | b32d2575 | 2026-12-05 | |
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | PASS | e4ada2bb | 2026-12-05 | |
 | [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | b4df6184 | 2026-12-05 | |
-| [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | FAIL | | | (default) in (choices). Syntax: Install line 110: unexpected DEFAULT. |
+| [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | ? | FAIL | bafaddf9 | 2026-12-05 | (default) in (choices). Syntax: Install line 110: unexpected DEFAULT. |
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | PASS | | | |
 | [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | PASS | | | |
 | [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | PASS | | | |
