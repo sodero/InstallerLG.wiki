@@ -146,7 +146,7 @@
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | FAIL | Syntax: MakeCD_3.2b/Goodies/NSDPatch/Install line 223: unexpected TACKON. |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | |
-| [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | ? | |
+| [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | |
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | ? | |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | ? | |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | ? | |
