@@ -106,7 +106,7 @@
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | PASS | 2310 | 2000-02-02 | 10938044 | 2026-12-05 | |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | PASS | 2427 | 2001-07-30 | 310872a0 | 2026-12-05 | |
 | [glUAE](http://aminet.net/misc/emu/glUAE.lha) | SUCCESS | ? | | | | | |
-| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | PASS | | | | | |
+| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | PASS | 9550 | 2011-12-15 | 772f7227 | 2026-12-05 | |
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | PASS | | | | | |
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | PASS | | | | | |
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | | | | | |
