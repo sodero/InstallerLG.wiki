@@ -105,7 +105,7 @@
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | FAIL | Syntax: Install.deutsch line 6: unexpected SET. (+1 more) |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | PASS | |
-| [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | ? | |
+| [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | PASS | |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | ? | |
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | SUCCESS | ? | Fixed failure (getversion). |
