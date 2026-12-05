@@ -7,7 +7,7 @@
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | Syntax: Install line 1007: unexpected DEFAULT. |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | PASS | |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | |
-| [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | ? | |
+| [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | PASS | |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | ? | |
 | [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | ? | |
 | [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | ? | |
