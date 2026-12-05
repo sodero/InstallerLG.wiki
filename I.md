@@ -58,7 +58,7 @@
 | [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS | PASS | |
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | PASS | |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS | |
-| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | ? | |
+| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | ? | |
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | ? | |
 | [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | SUCCESS | ? | |
