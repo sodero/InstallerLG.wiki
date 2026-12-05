@@ -37,7 +37,7 @@
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS | PASS | |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | ? | PASS | |
 | [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | PASS | |
-| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | ? | |
+| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | PASS | |
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | ? | |
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | ? | |
 | [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | ? | |
