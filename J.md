@@ -4,7 +4,7 @@
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | PASS | 2154 | 1996-05-29 | 321d24d7 | 2026-12-05 | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | FAIL | 2200 | 2001-12-30 | ddc96948 | 2026-12-05 | Syntax: Install_JPEG-Box line 32: unexpected SET. |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS | 3770 | 2001-07-27 | d3379816 | 2026-12-05 | |
-| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | | | | | |
+| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | 4764 | 2002-03-31 | 5d88426c | 2026-12-05 | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS | | | | | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS | | | | | |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL | | | | | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
