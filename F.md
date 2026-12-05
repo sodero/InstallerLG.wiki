@@ -45,7 +45,7 @@
 | [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | ? | PASS | |
 | [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | PASS | |
 | [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | ? | PASS | |
-| [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | ? | |
+| [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | PASS | |
 | [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | ? | |
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | ? | |
 | [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | ? | |
