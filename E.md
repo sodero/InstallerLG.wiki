@@ -133,4 +133,4 @@
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | PASS | |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? | |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS | ? | |
-| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS | ? | |
+| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS | PASS | |
