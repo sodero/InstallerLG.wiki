@@ -342,7 +342,7 @@
 | [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | 2350 | 1996-08-24 | 110d27b0 | 2026-12-05 | |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | PASS | 2393 | 2005-02-18 | d1301762 | 2026-12-05 | |
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | ? | PASS | 2981 | 2001-02-19 | 3be29234 | 2026-12-05 | |
-| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | PASS | | | | | |
+| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | PASS | 2037 | 1997-02-25 | f6980362 | 2026-12-05 | |
 | [strange68K](http://aminet.net/comm/www/strange68K.lha) | ? | PASS | | | | | |
 | [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | SUCCESS | PASS | | | | | |
 | [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS | | | | | |
