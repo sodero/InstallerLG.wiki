@@ -235,7 +235,7 @@
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | FAIL | Syntax: MyFont.install line 48: unexpected PROMPT. |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | |
-| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | ? | |
+| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | ? | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | ? | |
