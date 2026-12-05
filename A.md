@@ -185,7 +185,7 @@
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | PASS | 40059913 | 2026-12-05 | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS | 669e8d93 | 2026-12-05 | |
 | [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | 26d193eb | 2026-12-05 | |
-| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | | | |
+| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | 862845f4 | 2026-12-05 | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 140: unexpected '(', expecting ')'. |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 144: unexpected '(', expecting ')'. |
 | [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | FAIL | | | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
