@@ -354,4 +354,4 @@
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS | 2189 | 1997-10-07 | 2bee7f50 | 2026-12-05 | |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS | 2249 | 1998-02-23 | b6565348 | 2026-12-05 | |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS | 2291 | 1998-07-09 | 1835dc44 | 2026-12-05 | |
-| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS | | | | | |
+| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS | 2009 | 1999-10-28 | d6f4dc2d | 2026-12-05 | |
