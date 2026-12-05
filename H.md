@@ -39,7 +39,7 @@
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | PASS | 8578 | 2023-05-22 | 37f6d790 | 2026-12-05 | |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | ? | | | | | |
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | PASS | 8704 | 2020-12-08 | 148cd3b4 | 2026-12-05 | |
-| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | | | | | |
+| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | 10812 | 2024-09-11 | b18ffdd1 | 2026-12-05 | |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | PASS | 8445 | 2020-09-28 | a81050b6 | 2026-12-05 | |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | PASS | | | | | |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | PASS | | | | | |
