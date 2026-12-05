@@ -274,7 +274,7 @@
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | PASS | 3cd92ce8 | 2026-12-05 | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | PASS | 9fb0278c | 2026-12-05 | |
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | PASS | b85201cf | 2026-12-05 | |
-| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS | PASS | | | |
+| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS | PASS | 5f33198c | 2026-12-05 | |
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | PASS | | | |
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | PASS | | | |
 | [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | PASS | | | |
