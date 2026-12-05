@@ -68,7 +68,7 @@
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS | |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS | |
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS | |
-| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | ? | |
+| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | PASS | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | ? | |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | ? | |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | ? | |
