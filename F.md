@@ -157,7 +157,7 @@
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | PASS | 6312 | 1995-07-06 | 4276c341 | 2026-12-05 | |
 | [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | ? | PASS | 6180 | 1995-11-06 | 6f5d96df | 2026-12-05 | |
 | [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | PASS | 6097 | 1995-11-16 | f2847cfb | 2026-12-05 | |
-| [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | ? | PASS | | | | | |
+| [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | ? | PASS | 5285 | 1996-04-02 | 385cbbfe | 2026-12-05 | |
 | [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | ? | PASS | | | | | |
 | [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | ? | PASS | | | | | |
 | [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | ? | PASS | | | | | |
