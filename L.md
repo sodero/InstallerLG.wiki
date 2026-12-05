@@ -47,7 +47,7 @@
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS | 1915 | 2000-10-10 | ce75205e | 2026-12-05 | |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | 1948 | 2000-07-05 | b75feec2 | 2026-12-05 | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | 2297 | 1996-01-11 | e8b76636 | 2026-12-05 | |
-| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | | | | | |
+| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | 2493 | 2020-04-04 | fdba5060 | 2026-12-05 | |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | | | | | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | | | | | |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | | | | | |
