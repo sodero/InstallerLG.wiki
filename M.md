@@ -317,7 +317,7 @@
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | 2257 | 1999-11-17 | 36c9a39b | 2026-12-05 | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | PASS | 2054 | 1995-05-03 | 0c4a0fb2 | 2026-12-05 | |
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | 5677 | 1995-03-13 | 12062ff0 | 2026-12-05 | |
-| [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | | | | | |
+| [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | 2329 | 1996-10-16 | f2a8c2be | 2026-12-05 | |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | | | | | |
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | 73508 | 1997-02-15 | f3acb2fe | 2026-12-05 | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | | | | | |
