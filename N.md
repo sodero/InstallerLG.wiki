@@ -7,7 +7,7 @@
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | PASS | |
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | PASS | |
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS | |
-| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | ? | |
+| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | PASS | |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | ? | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | ? | |
 | [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | ? | |
