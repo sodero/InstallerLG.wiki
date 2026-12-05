@@ -285,7 +285,7 @@
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | |
-| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | ? | |
+| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | Syntax: Install line 100: unexpected '(', expecting ')'. |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | ? | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | ? | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | ? | |
