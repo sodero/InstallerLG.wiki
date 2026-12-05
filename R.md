@@ -19,7 +19,7 @@
 | [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | PASS | |
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | PASS | |
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | |
-| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | ? | |
+| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | ? | |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | ? | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | ? | |
