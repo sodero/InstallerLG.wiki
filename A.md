@@ -318,7 +318,7 @@
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | PASS | |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS | |
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS | |
-| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | ? | |
+| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | ? | |
 | [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | ? | |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | ? | |
