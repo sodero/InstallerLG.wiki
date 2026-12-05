@@ -139,7 +139,7 @@
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | PASS | 2284 | 1996-05-16 | 290750a2 | 2026-12-05 | |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | PASS | 5658 | 2021-05-19 | 4916d84b | 2026-12-05 | |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | PASS | 4680 | 2001-10-24 | 2daf2885 | 2026-12-05 | |
-| [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | PASS | | | | | |
+| [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | PASS | 2107 | 2002-06-09 | 9340f087 | 2026-12-05 | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS | | | | | |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS | | | | | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | | | | | |
