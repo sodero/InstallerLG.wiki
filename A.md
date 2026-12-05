@@ -33,7 +33,7 @@
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | PASS | 820e003b | 2026-12-05 | |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS | 6a459c15 | 2026-12-05 | |
 | [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | PASS | f3c46bca | 2026-12-05 | |
-| [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS | | | |
+| [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS | 8b0f3b93 | 2026-12-05 | |
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | | | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS | | | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | | | |
