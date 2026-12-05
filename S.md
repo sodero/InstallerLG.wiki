@@ -135,7 +135,7 @@
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS | 2229 | 2000-02-27 | cbca2615 | 2026-12-05 | |
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | PASS | 2314 | 1996-04-17 | b663e7bc | 2026-12-05 | |
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | PASS | 1841 | 1996-08-31 | 18d8b94f | 2026-12-05 | |
-| [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | PASS | | | | | |
+| [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | PASS | 2133 | 1996-11-04 | b100a901 | 2026-12-05 | |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | PASS | | | | | |
 | [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS | | | | | |
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS | | | | | |
