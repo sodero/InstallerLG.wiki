@@ -8,7 +8,7 @@
 | [IBrowse1.1-1.11-68020](http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha) | ? | PASS | 2479 | 2017-09-10 | ad18ab33 | 2026-12-05 | |
 | [IBrowse1.x-1.22-68000](http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha) | ? | PASS | 2618 | 2017-09-10 | aac16843 | 2026-12-05 | |
 | [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | ? | PASS | 2818 | 2017-09-10 | bd45cae4 | 2026-12-05 | |
-| [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | PASS | | | | | |
+| [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | PASS | 2293 | 1997-06-24 | 378d1387 | 2026-12-05 | |
 | [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | ? | PASS | | | | | |
 | [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | PASS | | | | | |
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | PASS | | | | | |
