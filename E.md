@@ -46,7 +46,7 @@
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | PASS | 8625 | 2020-07-13 | 20e11a13 | 2026-12-05 | |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | PASS | 3392 | 2011-10-25 | 2c86cb0a | 2026-12-05 | |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | PASS | 7677 | 1996-10-14 | 344e9a69 | 2026-12-05 | |
-| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | | | | | |
+| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | 2187 | 1998-05-26 | acee3c85 | 2026-12-05 | |
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | PASS | | | | | |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | | | | | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | | | | | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
