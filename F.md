@@ -17,7 +17,7 @@
 | [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS | |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | ? | |
-| [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | ? | |
+| [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | ? | |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | ? | |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | ? | |
