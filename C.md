@@ -16,7 +16,7 @@
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | PASS | 7495 | 2003-01-09 | 3bdf7bcc | 2026-12-05 | |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | FAIL | 8297 | 1999-02-22 | b2073843 | 2026-12-05 | Syntax: Installer_script line 864: unexpected '(', expecting ')'. |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | PASS | | | 1d213d2b | 2026-12-05 | |
-| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | | | 2f13bf2b | 2026-12-05 | |
+| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | 2653 | 1996-05-28 | 2f13bf2b | 2026-12-05 | |
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | PASS | | | 220b4659 | 2026-12-05 | |
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS | | | 470a42f7 | 2026-12-05 | |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | PASS | | | 2369d08e | 2026-12-05 | |
