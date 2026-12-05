@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | :------ |
 | [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | PASS | |
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | ? | |
-| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | ? | |
+| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | ? | |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | ? | |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | ? | |
