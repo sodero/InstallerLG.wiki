@@ -346,7 +346,7 @@
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | a84680d0 | 2026-12-05 | |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | PASS | 9bd9a3c6 | 2026-12-05 | |
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | PASS | fc7b0468 | 2026-12-05 | |
-| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | PASS | | | |
+| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | PASS | c3677805 | 2026-12-05 | |
 | [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | PASS | | | |
 | [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | PASS | | | |
 | [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | PASS | | | |
