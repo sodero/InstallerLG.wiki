@@ -39,7 +39,7 @@
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | FAIL | Syntax: Install line 891: unexpected DEFAULT. |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | FAILURE | FAIL | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
-| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | ? | |
+| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | ? | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | ? | |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | ? | |
