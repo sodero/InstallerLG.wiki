@@ -121,7 +121,7 @@
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS | |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS | |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS | PASS | |
-| [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | ? | |
+| [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS | |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | ? | |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | ? | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | ? | |
