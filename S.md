@@ -310,7 +310,7 @@
 | [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS | |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS | |
-| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | ? | |
+| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | |
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | ? | PASS | |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | ? | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | ? | ? | |
