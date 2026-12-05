@@ -22,7 +22,7 @@
 | [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS | PASS | 2725 | 2002-03-24 | 06a2b76d | 2026-12-05 | |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS | 2605 | 1998-02-17 | bbc2d599 | 2026-12-05 | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS | | | | | |
-| [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | | | | | |
+| [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | 2428 | 1999-09-10 | 13a3ba6a | 2026-12-05 | |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS | | | | | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | PASS | | | | | |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS | | | | | |
