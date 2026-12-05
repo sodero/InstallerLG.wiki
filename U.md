@@ -13,7 +13,7 @@
 | [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | ? | PASS | |
 | [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | ? | PASS | |
 | [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | ? | PASS | |
-| [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | ? | ? | |
+| [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | ? | PASS | |
 | [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | ? | ? | |
 | [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | ? | ? | |
 | [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | ? | ? | |
