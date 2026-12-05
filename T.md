@@ -124,7 +124,7 @@
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | PASS | |
 | [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | ? | |
 | [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | PASS | |
-| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | ? | |
+| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | PASS | |
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | ? | |
 | [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | ? | |
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | ? | |
