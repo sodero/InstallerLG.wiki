@@ -18,7 +18,7 @@
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | |
 | [Latin](http://aminet.net/text/misc/Latin.lha) | ? | PASS | |
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | |
-| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | ? | |
+| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | ? | |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | ? | |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | |
