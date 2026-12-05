@@ -139,7 +139,7 @@
 | [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS | 1855 | 1995-06-20 | a04e33b4 | 2026-12-05 | |
 | [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | 2155 | 1997-05-12 | 234ef5a8 | 2026-12-05 | |
 | [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | PASS | 2151 | 1997-12-30 | b058ae73 | 2026-12-05 | |
-| [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | PASS | | | | | |
+| [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | PASS | 2162 | 1996-05-26 | aa85a0ea | 2026-12-05 | |
 | [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | | | | | |
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | PASS | | | | | |
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | PASS | | | | | |
