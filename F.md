@@ -107,7 +107,7 @@
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS | |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | |
-| [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | ? | |
+| [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS | |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | ? | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | ? | |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | ? | |
