@@ -65,7 +65,7 @@
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS | |
 | [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS | |
-| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | ? | |
+| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS | |
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | ? | |
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | ? | |
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS | ? | |
