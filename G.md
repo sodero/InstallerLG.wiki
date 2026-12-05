@@ -18,7 +18,7 @@
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS | 2151 | 2000-09-04 | 119dd469 | 2026-12-05 | |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | 2854 | 2020-08-22 | 7a9f4ea2 | 2026-12-05 | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | 2154 | 1998-03-16 | 7be8a73f | 2026-12-05 | |
-| [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | | | | | |
+| [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | 2421 | 2002-04-14 | e7aee671 | 2026-12-05 | |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS | | | | | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | PASS | | | | | |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | | | | | |
