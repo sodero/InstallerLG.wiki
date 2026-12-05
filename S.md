@@ -281,7 +281,7 @@
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | PASS | 2879 | 2005-09-25 | 47076972 | 2026-12-05 | |
 | [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | FAIL | 3321 | 1995-03-06 | 5a313db4 | 2026-12-05 | Syntax: Install_6.55_Patch line 1300: unexpected HELP. |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | PASS | 2803 | 1993-06-17 | e62f3067 | 2026-12-05 | |
-| [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | PASS | | | | | |
+| [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | PASS | 1950 | 1999-07-10 | e94f1179 | 2026-12-05 | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS | | | | | |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | | | | | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | | | | | |
