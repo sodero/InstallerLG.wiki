@@ -228,7 +228,7 @@
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | |
-| [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | ? | |
+| [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS | |
 | [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS | |
