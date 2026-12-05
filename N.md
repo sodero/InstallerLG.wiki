@@ -43,7 +43,7 @@
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS | |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS | |
-| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | ? | |
+| [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | PASS | |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | ? | |
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | ? | |
 | [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | ? | |
