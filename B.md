@@ -33,7 +33,7 @@
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | ? | |
 | [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS | |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | ? | |
-| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | ? | |
+| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | PASS | |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | ? | |
 | [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | ? | |
 | [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | ? | |
