@@ -16,7 +16,7 @@
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | PASS | |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | ? | |
-| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | ? | |
+| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | ? | |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | ? | |
