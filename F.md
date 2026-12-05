@@ -74,7 +74,7 @@
 | [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS | |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | PASS | |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | ? | |
-| [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | ? | |
+| [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | PASS | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | ? | |
 | [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | ? | |
