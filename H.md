@@ -64,7 +64,7 @@
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | 2360 | 1998-05-18 | 0d236c2e | 2026-12-05 | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | 2191 | 1998-05-18 | d23a570e | 2026-12-05 | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS | 2321 | 2000-04-20 | 09b1e644 | 2026-12-05 | |
-| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS | | | | | |
+| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS | 2183 | 1996-12-23 | 41108224 | 2026-12-05 | |
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS | | | | | |
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | PASS | | | | | |
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | FAIL | | | | | Syntax: HB.install line 22: unexpected '('. |
