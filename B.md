@@ -69,7 +69,7 @@
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | PASS | |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | PASS | |
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | ? | |
-| [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | ? | |
+| [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | PASS | |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | FAILURE | ? | Garbage in (dest). |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | ? | |
 | [Bush](http://aminet.net/util/cli/Bush.lha) | ? | ? | |
