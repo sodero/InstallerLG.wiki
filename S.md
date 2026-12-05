@@ -100,7 +100,7 @@
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS | 2215 | 1997-06-06 | 1b0ac196 | 2026-12-05 | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | PASS | 2097 | 1994-02-03 | 5cd9675c | 2026-12-05 | |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS | 2043 | 1998-11-19 | 54abe9d7 | 2026-12-05 | |
-| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | | | | | |
+| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | 2116 | 1998-03-29 | c772da06 | 2026-12-05 | |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS | | | | | |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | | | | | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | FAIL | | | | | Syntax: Install.deutsch line 6: unexpected SET. (+1 more) |
