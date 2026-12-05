@@ -150,7 +150,7 @@
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | PASS | |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | PASS | |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | PASS | |
-| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | ? | |
+| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS | |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | ? | |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | ? | |
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | ? | |
