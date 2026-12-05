@@ -89,7 +89,7 @@
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS | 1714 | 1997-05-25 | b38c2521 | 2026-12-05 | |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | 2723 | 1997-02-19 | 734b11df | 2026-12-05 | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | 1842 | 1999-10-28 | b8101c17 | 2026-12-05 | |
-| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | | | | | |
+| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | 1840 | 1999-11-18 | ebe7d233 | 2026-12-05 | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | | | | | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | PASS | | | | | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL | | | | | Syntax: Install_HDPP line 92: unexpected SYM at 'source='. (+1 more) |
