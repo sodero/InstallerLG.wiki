@@ -108,7 +108,7 @@
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS | |
-| [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | ? | |
+| [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | ? | |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | ? | |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | ? | (all) in (dest). |
