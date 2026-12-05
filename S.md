@@ -94,7 +94,7 @@
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | FAIL | Unterminated (prompt). Syntax: InstallScion line 1220: unexpected HELP. |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | Syntax: InstallDT line 38: unexpected SYM, expecting ')' at '#datatype'. |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | |
-| [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | ? | |
+| [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | ? | |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | ? | |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | ? | |
