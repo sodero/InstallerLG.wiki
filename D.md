@@ -188,7 +188,7 @@
 | [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | |
-| [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | ? | |
+| [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS | |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? | |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | ? | |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | ? | |
