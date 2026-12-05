@@ -337,7 +337,7 @@
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS | 3efa73c8 | 2026-12-05 | |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | a8f23e3a | 2026-12-05 | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | FAIL | bea45d12 | 2026-12-05 | Syntax: AmigaNCP-22/AmigaNCP-22/Install-AmigaNCP line 141: unexpected EXECUTE. |
-| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS | | | |
+| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS | 9e0bf62a | 2026-12-05 | |
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS | | | |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS | | | |
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | | | |
