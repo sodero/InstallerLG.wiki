@@ -125,7 +125,7 @@
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | FAIL | Syntax: GuideFormat.install line 189: unexpected SET. |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | |
-| [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | ? | |
+| [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | PASS | |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | ? | |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | ? | |
 | [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | ? | ? | |
