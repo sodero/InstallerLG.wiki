@@ -39,7 +39,7 @@
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | FAIL | Syntax: Install_SPLib line 16: unexpected SET. |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS | |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | |
-| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | ? | |
+| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | PASS | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | ? | |
