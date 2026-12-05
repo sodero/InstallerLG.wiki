@@ -75,7 +75,7 @@
 | [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS | |
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS | |
 | [version](http://aminet.net/util/dopus/version.lha) | SUCCESS | PASS | |
-| [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | ? | |
+| [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS | |
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | ? | |
