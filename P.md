@@ -30,7 +30,7 @@
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS | |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | PASS | |
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | PASS | |
-| [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | ? | |
+| [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | PASS | |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | ? | |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | ? | |
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | ? | |
