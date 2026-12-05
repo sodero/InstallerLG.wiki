@@ -278,7 +278,7 @@
 | [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | PASS | 2243 | 1999-06-20 | d7aaf142 | 2026-12-05 | |
 | [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | PASS | 3776 | 2009-03-24 | fc8a861b | 2026-12-05 | |
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS | 2548 | 1998-08-08 | cf779961 | 2026-12-05 | |
-| [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS | | | | | |
+| [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS | 3178 | 1999-04-30 | 0c1b9c34 | 2026-12-05 | |
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | PASS | 2136 | 1999-06-21 | f4e9f7b2 | 2026-12-05 | |
 | [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS | | | | | |
 | [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | PASS | | | | | |
