@@ -173,7 +173,7 @@
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | ? | |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | |
-| [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | ? | |
+| [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | PASS | |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | ? | |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | ? | |
 | [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | ? | |
