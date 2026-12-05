@@ -13,7 +13,7 @@
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | PASS | 7925 | 1996-01-28 | f180a773 | 2026-12-05 | |
 | [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | ? | PASS | 4847 | 1996-12-19 | 50e4150e | 2026-12-05 | |
 | [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | ? | ? | 3745 | 1995-07-04 | f6daaaf5 | 2026-12-05 | |
-| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS | | | | | |
+| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS | 2139 | 1995-10-29 | a5076483 | 2026-12-05 | |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS | PASS | | | | | |
 | [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | PASS | | | | | |
 | [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | PASS | | | | | |
