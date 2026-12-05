@@ -269,7 +269,7 @@
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | a250adfc | 2026-12-05 | |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | PASS | 720617f8 | 2026-12-05 | |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | PASS | | | |
-| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | | | |
+| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | c65d7042 | 2026-12-05 | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | PASS | f20e5547 | 2026-12-05 | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | PASS | | | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | PASS | | | |
