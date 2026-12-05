@@ -43,7 +43,7 @@
 | [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | FAIL | 2157 | 1996-11-20 | ef70fc57 | 2026-12-05 | Syntax: Install_TabulaturEd line 75: unexpected SET. |
 | [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | PASS | 2036 | 1996-05-29 | b6e95832 | 2026-12-05 | |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS | PASS | 2389 | 1999-04-23 | 39dfa9c8 | 2026-12-05 | |
-| [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | PASS | | | | | |
+| [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | PASS | 4854 | 2002-03-03 | 840eec6d | 2026-12-05 | |
 | [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | PASS | | | | | |
 | [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | PASS | | | | | |
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | ? | ? | | | | | |
