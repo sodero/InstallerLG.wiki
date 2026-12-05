@@ -298,7 +298,7 @@
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS | PASS | |
 | [sguard](http://aminet.net/util/time/sguard.lha) | ? | PASS | |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS | |
-| [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | ? | |
+| [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | PASS | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | ? | |
 | [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | ? | |
 | [showurl](http://aminet.net/comm/www/showurl.lha) | ? | ? | |
