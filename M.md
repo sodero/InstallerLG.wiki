@@ -335,7 +335,7 @@
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS | |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | ? | |
-| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | ? | |
+| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | ? | |
 | [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | ? | |
 | [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | ? | |
