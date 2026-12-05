@@ -46,7 +46,7 @@
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | 21b1228b | 2026-12-05 | |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | 3567c96c | 2026-12-05 | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | | | |
-| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | | | |
+| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | 16f6d7cc | 2026-12-05 | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | PASS | | | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | | | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | PASS | | | |
