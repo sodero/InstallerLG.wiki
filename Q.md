@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | 2063 | 1996-01-17 | 7d3099f8 | 2026-12-05 | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | 2085 | 1995-05-18 | 80725c0a | 2026-12-05 | |
-| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | | | | | |
+| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | 2383 | 1994-07-07 | 31a54664 | 2026-12-05 | |
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | | | | | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS | | | | | |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | PASS | | | | | |
