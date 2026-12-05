@@ -228,7 +228,7 @@
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | PASS | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS | |
-| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | ? | |
+| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS | |
 | [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | ? | |
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | ? | |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | ? | |
