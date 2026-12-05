@@ -73,7 +73,7 @@
 | [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS | PASS | |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS | |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | PASS | |
-| [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | ? | |
+| [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | PASS | |
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | PASS | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | ? | |
