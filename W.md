@@ -92,7 +92,7 @@
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | PASS | |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | PASS | |
-| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | ? | |
+| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | PASS | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | ? | |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | ? | |
 | [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | ? | |
