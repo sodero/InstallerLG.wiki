@@ -27,7 +27,7 @@
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | 2449 | 2001-03-24 | fabc3056 | 2026-12-05 | |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | 2559 | 1999-01-10 | a34ad8ce | 2026-12-05 | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | PASS | 2399 | 1996-01-21 | 8016571f | 2026-12-05 | |
-| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | FAIL | | | | | Syntax: InstallPicasso96 line 3334: unexpected '(', expecting ')'. (+1 more) |
+| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | FAIL | 8727 | 2001-06-23 | 26f005e3 | 2026-12-05 | Syntax: InstallPicasso96 line 3334: unexpected '(', expecting ')'. (+1 more) |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS | | | | | |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | PASS | | | | | |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS | | | | | |
