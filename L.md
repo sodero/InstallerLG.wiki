@@ -72,7 +72,7 @@
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | ? | |
-| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | ? | |
+| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | ? | |
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | ? | |
