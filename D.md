@@ -91,7 +91,7 @@
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS | 4247 | 2000-09-15 | 921283c1 | 2026-12-05 | |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS | 2617 | 1997-05-27 | c97537f9 | 2026-12-05 | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | PASS | 2114 | 1998-03-08 | 8bec3ab0 | 2026-12-05 | |
-| [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS | | | | | |
+| [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS | 2490 | 1994-11-17 | 0f8cfd95 | 2026-12-05 | |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | PASS | | | | | |
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | PASS | | | | | |
 | [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | | | | | |
