@@ -56,7 +56,7 @@
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | PASS | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS | |
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | ? | |
-| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | ? | |
+| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | ? | |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | ? | |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | ? | |
