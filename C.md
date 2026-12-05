@@ -115,7 +115,7 @@
 | [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | ? | ? | |
 | [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | ? | PASS | |
 | [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | PASS | |
-| [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | ? | |
+| [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | PASS | |
 | [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | ? | PASS | |
 | [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | ? | |
 | [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | ? | ? | |
