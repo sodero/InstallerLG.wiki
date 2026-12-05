@@ -41,7 +41,7 @@
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS | |
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS | |
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | |
-| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | ? | |
+| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | FAIL | Syntax: Install line 42: unexpected '(', expecting ')'. |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | ? | |
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | ? | |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | ? | |
