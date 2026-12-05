@@ -110,7 +110,7 @@
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | |
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | ? | |
-| [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | ? | |
+| [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | ? | |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | ? | |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | FAILURE | ? | Malformed if statement. Malformed procedure call. |
