@@ -88,7 +88,7 @@
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | PASS | |
-| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | ? | |
+| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | ? | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | ? | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | ? | Unterminated (prompt). |
