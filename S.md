@@ -215,7 +215,7 @@
 | [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | ? | PASS | |
 | [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | ? | PASS | |
 | [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | ? | PASS | |
-| [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | ? | ? | |
+| [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | ? | PASS | |
 | [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | ? | ? | |
 | [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | ? | ? | |
 | [StormMesa_Demos3PPC](http://aminet.net/util/libs/StormMesa_Demos3PPC.lha) | ? | ? | |
