@@ -144,7 +144,7 @@
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS | |
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | ? | |
-| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | ? | |
+| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | ? | |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | ? | |
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | ? | |
