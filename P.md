@@ -25,7 +25,7 @@
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | PASS | |
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | FAIL | Syntax: PGP-Installer-Script line 473: unexpected SYM, expecting ')' at 'advancedcpu'. |
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | |
-| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | ? | |
+| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | PASS | |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | ? | |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | ? | |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | ? | |
