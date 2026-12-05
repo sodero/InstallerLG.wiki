@@ -6,7 +6,7 @@
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | ? | |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS | |
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | |
-| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | ? | |
+| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | ? | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | ? | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | ? | |
