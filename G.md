@@ -89,7 +89,7 @@
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | PASS | 2357 | 2001-09-14 | ab9be208 | 2026-12-05 | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | PASS | 1905 | 1998-12-13 | 4522c86b | 2026-12-05 | |
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | PASS | 1893 | 1998-10-31 | 1e4937aa | 2026-12-05 | |
-| [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | PASS | | | | | |
+| [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | PASS | 2739 | 1997-11-10 | 03d3d167 | 2026-12-05 | |
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | PASS | | | | | |
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? | | | | | |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | PASS | | | | | |
