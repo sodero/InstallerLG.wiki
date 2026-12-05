@@ -60,7 +60,7 @@
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS | 2284 | 1998-11-18 | 02fde135 | 2026-12-05 | |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | PASS | 2713 | 1996-05-03 | 12e40ac6 | 2026-12-05 | |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS | 1934 | 1999-07-04 | 572932d4 | 2026-12-05 | |
-| [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | PASS | | | | | |
+| [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | PASS | 4911 | 1997-05-02 | 471d1def | 2026-12-05 | |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | ? | PASS | | | | | |
 | [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | PASS | | | | | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | ? | PASS | | | | | |
