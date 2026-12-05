@@ -42,7 +42,7 @@
 | [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | PASS | 4018 | 2013-03-13 | c101a748 | 2026-12-05 | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | PASS | 3556 | 2005-03-06 | 8fea74e1 | 2026-12-05 | |
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | PASS | 2051 | 1995-04-12 | fdb13447 | 2026-12-05 | |
-| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | PASS | | | | | |
+| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | PASS | 2210 | 2014-09-29 | de9c6e0d | 2026-12-05 | |
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | SUCCESS | PASS | | | | | |
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | PASS | | | | | |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | ? | PASS | | | | | |
