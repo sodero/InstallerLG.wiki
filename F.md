@@ -153,7 +153,7 @@
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | ? | PASS | 2353 | 1995-06-16 | 914ec5ec | 2026-12-05 | |
 | [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL | 6197 | 1994-11-16 | 6f8d1ccc | 2026-12-05 | Syntax: install-ftree line 83: unexpected SYM at 'icons'. |
 | [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | ? | PASS | 5997 | 1995-06-08 | 20f101a5 | 2026-12-05 | |
-| [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | PASS | | | | | |
+| [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | PASS | 5986 | 1995-06-16 | 9dcad6aa | 2026-12-05 | |
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | PASS | | | | | |
 | [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | ? | PASS | | | | | |
 | [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | PASS | | | | | |
