@@ -151,7 +151,7 @@
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | PASS | |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | PASS | |
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | PASS | |
-| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | ? | Unmatched and malplaced parenthesis. |
+| [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | FAIL | Unmatched and malplaced parenthesis. Syntax: Install English line 354: unexpected '(', expecting ')'. |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | ? | |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | ? | |
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS | ? | |
