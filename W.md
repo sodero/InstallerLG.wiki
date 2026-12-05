@@ -90,7 +90,7 @@
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS | |
 | [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | PASS | |
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | PASS | |
-| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | ? | |
+| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | ? | |
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | ? | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | ? | |
