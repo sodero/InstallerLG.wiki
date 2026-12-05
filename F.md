@@ -48,7 +48,7 @@
 | [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | PASS | 2211 | 2003-02-07 | b00cf89c | 2026-12-05 | |
 | [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | PASS | 2212 | 2003-02-07 | 27668e8b | 2026-12-05 | |
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | PASS | 2234 | 2003-02-07 | 1dc44c02 | 2026-12-05 | |
-| [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | PASS | | | | | |
+| [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | PASS | 2273 | 2003-02-07 | 4681b4b4 | 2026-12-05 | |
 | [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | PASS | | | | | |
 | [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS | | | | | |
 | [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS | | | | | |
