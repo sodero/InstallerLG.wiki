@@ -144,7 +144,7 @@
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | PASS | |
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | |
-| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | ? | |
+| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS | |
 | [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | FAILURE | ? | Unterminated (= ). |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | ? | |
 | [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | ? | |
