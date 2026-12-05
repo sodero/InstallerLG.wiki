@@ -99,7 +99,7 @@
 | [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | ? | PASS | |
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | PASS | |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | ? | PASS | |
-| [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | ? | |
+| [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | PASS | |
 | [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | ? | |
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | ? | |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | ? | |
