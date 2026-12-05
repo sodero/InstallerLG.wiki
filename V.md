@@ -43,7 +43,7 @@
 | [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | SUCCESS | ? | |
 | [Vinci26](http://aminet.net/text/show/Vinci26.lha) | ? | PASS | |
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | PASS | |
-| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | ? | |
+| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | PASS | |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | ? | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | ? | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | ? | Embedded (infos) in dest option. |
