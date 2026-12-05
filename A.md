@@ -250,7 +250,7 @@
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | PASS | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | |
-| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | ? | |
+| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | Syntax: Install line 43: unexpected '(', expecting ')'. |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | ? | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | ? | |
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | ? | |
