@@ -214,7 +214,7 @@
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | PASS | |
 | [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | PASS | |
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | PASS | |
-| [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | ? | |
+| [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | PASS | |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | ? | |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | ? | |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | ? | |
