@@ -71,7 +71,7 @@
 | [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | ? | Unterminated (<> ). |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | PASS | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | PASS | |
-| [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | ? | |
+| [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | PASS | |
 | [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | ? | ? | |
 | [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | ? | ? | |
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | ? | |
