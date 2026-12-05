@@ -200,7 +200,7 @@
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | PASS | |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS | PASS | |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | PASS | |
-| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | ? | |
+| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | PASS | |
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | SUCCESS | ? | |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | ? | ? | |
 | [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | ? | |
