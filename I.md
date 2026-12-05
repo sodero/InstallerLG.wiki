@@ -63,7 +63,7 @@
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unexpected IN. |
 | [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | SUCCESS | PASS | |
 | [ImageFX](http://apps.amistore.net/imagefx/) | SUCCESS | ? | https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1 |
-| [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | ? | |
+| [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | PASS | |
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | ? | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | ? | |
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | ? | |
