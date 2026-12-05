@@ -21,7 +21,7 @@
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS | 2105 | 1995-08-15 | 159c71b9 | 2026-12-05 | |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | PASS | | | | | |
 | [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS | | | | | |
-| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS | | | | | |
+| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS | 1917 | 1998-05-28 | 8a8a5fd5 | 2026-12-05 | |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS | | | | | |
 | [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | PASS | | | | | |
 | [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | PASS | | | | | |
