@@ -37,7 +37,7 @@
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | |
-| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | ? | |
+| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | ? | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | ? | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | ? | (set) among (copyfiles) options. |
