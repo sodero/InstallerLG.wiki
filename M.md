@@ -306,7 +306,7 @@
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | PASS | |
 | [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | FAIL | Syntax: MPLS_Patch_v1.4_DEMO/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | FAIL | Syntax: MPLS_Patch_v1.85/Install/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
-| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | ? | |
+| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | PASS | |
 | [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | ? | |
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | ? | |
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | ? | |
