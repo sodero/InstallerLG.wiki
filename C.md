@@ -98,7 +98,7 @@
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | 2354 | 2001-02-04 | a5a7dca7 | 2026-12-05 | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | 2459 | 1995-07-07 | 71956b3a | 2026-12-05 | |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | PASS | 2280 | 2000-01-04 | 54d74a2e | 2026-12-05 | |
-| [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | | | | | |
+| [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | 2869 | 1999-10-15 | dd3e4ab3 | 2026-12-05 | |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | PASS | | | | | |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS | PASS | | | | | |
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | PASS | | | | | |
