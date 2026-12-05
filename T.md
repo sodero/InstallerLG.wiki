@@ -44,7 +44,7 @@
 | [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | PASS | 2036 | 1996-05-29 | b6e95832 | 2026-12-05 | |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS | PASS | 2389 | 1999-04-23 | 39dfa9c8 | 2026-12-05 | |
 | [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | PASS | 4854 | 2002-03-03 | 840eec6d | 2026-12-05 | |
-| [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | PASS | | | | | |
+| [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | PASS | 2457 | 2000-04-07 | 6babd0d0 | 2026-12-05 | |
 | [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | PASS | | | | | |
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | ? | ? | | | | | |
 | [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | SUCCESS | PASS | | | | | |
