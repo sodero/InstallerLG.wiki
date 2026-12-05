@@ -29,7 +29,7 @@
 | [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | PASS | 2247 | 2003-02-07 | f4436118 | 2026-12-05 | |
 | [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | ? | PASS | 2263 | 2003-02-07 | 004ec161 | 2026-12-05 | |
 | [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | ? | PASS | 2261 | 2003-02-07 | 6ba617e0 | 2026-12-05 | |
-| [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | ? | PASS | | | | | |
+| [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | ? | PASS | 2275 | 2003-02-07 | a6cfba1d | 2026-12-05 | |
 | [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | ? | PASS | | | | | |
 | [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | ? | PASS | | | | | |
 | [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | ? | PASS | | | | | |
