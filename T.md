@@ -50,7 +50,7 @@
 | [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | SUCCESS | PASS | |
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | ? | PASS | |
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | PASS | |
-| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | ? | |
+| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | PASS | |
 | [Text](http://aminet.net/comm/irc/Text.lha) | ? | ? | |
 | [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | ? | |
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | SUCCESS | ? | |
