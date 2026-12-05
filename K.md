@@ -7,7 +7,7 @@
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | 2469 | 1996-03-08 | 4888b8ad | 2026-12-05 | |
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | 2377 | 2002-06-10 | a978e361 | 2026-12-05 | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | 2026 | 1998-02-05 | 048c79c8 | 2026-12-05 | |
-| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | | | | | |
+| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | 2394 | 1999-10-14 | 4331f738 | 2026-12-05 | |
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | | | | | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | FAIL | | | | | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | | | | | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
