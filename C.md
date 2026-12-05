@@ -75,7 +75,7 @@
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | ? | |
 | [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | |
 | [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | |
-| [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | ? | |
+| [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | ? | |
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | ? | |
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | ? | |
