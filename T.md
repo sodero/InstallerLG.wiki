@@ -81,7 +81,7 @@
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | PASS | |
 | [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAILURE | FAIL | Double application name in (startup). Syntax: Install_TragicWB line 72: unexpected STR, expecting '(' at '""'. |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | ? | |
-| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | ? | |
+| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | PASS | |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | ? | |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | ? | |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | ? | |
