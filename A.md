@@ -320,7 +320,7 @@
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS | |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | ? | |
+| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | ? | |
 | [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | ? | |
 | [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | ? | |
