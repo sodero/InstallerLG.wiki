@@ -21,7 +21,7 @@
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | PASS | |
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | PASS | |
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | PASS | |
-| [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | ? | |
+| [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | ? | |
 | [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | ? | |
