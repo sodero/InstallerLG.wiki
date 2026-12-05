@@ -138,7 +138,7 @@
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | PASS | |
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS | |
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS | PASS | |
-| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | ? | |
+| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | ? | |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | ? | |
