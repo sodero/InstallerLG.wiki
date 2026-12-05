@@ -79,7 +79,7 @@
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | PASS | |
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS | |
-| [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | ? | |
+| [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | ? | |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | ? | |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | ? | |
