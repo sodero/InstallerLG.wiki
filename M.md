@@ -73,7 +73,7 @@
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | FAIL | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | PASS | |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | PASS | |
-| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | ? | |
+| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | PASS | |
 | [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | PASS | |
 | [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | PASS | |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | ? | |
