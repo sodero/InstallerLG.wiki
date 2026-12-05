@@ -5,7 +5,7 @@
 | [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | PASS | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | Uncommented naked 'else'. |
-| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | ? | |
+| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | PASS | |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | FAILURE | ? | (noreq) in (tackon). |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | ? | |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | ? | |
