@@ -55,7 +55,7 @@
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | PASS | 2974 | 1998-04-27 | fda450d8 | 2026-12-05 | |
 | [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | PASS | 2136 | 1997-08-15 | cf6324c8 | 2026-12-05 | |
 | [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | SUCCESS | PASS | 3938 | 2009-01-31 | a16d933e | 2026-12-05 | |
-| [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS | PASS | | | | | |
+| [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS | PASS | 4844 | 2009-01-31 | c8e863fd | 2026-12-05 | |
 | [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | ? | PASS | 3277 | 2009-01-31 | 2a806c5b | 2026-12-05 | |
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | SUCCESS | PASS | | | | | |
 | [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | PASS | | | | | |
