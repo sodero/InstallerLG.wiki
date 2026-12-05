@@ -19,7 +19,7 @@
 | [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | |
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | PASS | |
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS | |
-| [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | ? | |
+| [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | PASS | |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | PASS | |
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | ? | PASS | |
