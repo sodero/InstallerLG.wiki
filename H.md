@@ -26,7 +26,7 @@
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS | PASS | |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS | PASS | |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS | ? | |
-| [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS | ? | |
+| [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS | PASS | |
 | [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS | ? | |
 | [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS | ? | |
 | [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS | ? | |
