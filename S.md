@@ -312,6 +312,7 @@
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS | 1979 | 1993-12-02 | 113610a2 | 2026-12-05 | |
 | [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | 1977 | 1993-12-02 | b4f59c4e | 2026-12-05 | |
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | ? | PASS | 3223 | 2006-05-20 | f86de08e | 2026-12-05 | |
+| [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | ? | PASS | 90 | 2026-12-01 | 36489f32 | 2026-12-06 | |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | PASS | 1854 | 1995-10-24 | aafeef5f | 2026-12-05 | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | ? | PASS | 1821 | 1995-10-24 | cab1b210 | 2026-12-05 | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | PASS | 1821 | 1995-10-24 | cab1b210 | 2026-12-05 | |
