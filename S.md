@@ -152,7 +152,7 @@
 | [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS | 1976 | 1996-07-14 | 375d10fb | 2026-12-05 | |
 | [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | ? | FAIL | 2081 | 1997-05-12 | 67223a6c | 2026-12-05 | Unterminated (= ). Syntax: Installation line 18: unexpected '(', expecting ')'. |
 | [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | ? | PASS | 2052 | 1997-02-24 | cb76a1b5 | 2026-12-05 | |
-| [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | PASS | | | | | |
+| [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | PASS | 2011 | 1996-07-14 | 528bf03c | 2026-12-05 | |
 | [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | FAIL | | | | | Syntax: Installation line 18: unexpected '(', expecting ')'. |
 | [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | FAIL | | | | | Syntax: Installation line 19: unexpected '(', expecting ')'. |
 | [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | FAILURE | FAIL | | | | | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
