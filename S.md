@@ -119,7 +119,7 @@
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS | |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | |
-| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | ? | |
+| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS | |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | ? | |
 | [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | ? | |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | ? | |
