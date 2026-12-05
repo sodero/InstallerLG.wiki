@@ -11,7 +11,7 @@
 | [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | PASS | 2293 | 1997-06-24 | 378d1387 | 2026-12-05 | |
 | [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | ? | PASS | 2329 | 1997-06-24 | 28667d0a | 2026-12-05 | |
 | [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | PASS | 2429 | 2002-01-27 | 1d9d019e | 2026-12-05 | |
-| [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | PASS | | | | | |
+| [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | PASS | | | 03068b22 | 2026-12-05 | |
 | [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | ? | PASS | | | | | |
 | [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | ? | FAIL | | | | | Syntax: Install_Translation line 122: unexpected NOREQ. |
 | [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | ? | PASS | | | | | |
