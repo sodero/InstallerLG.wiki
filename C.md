@@ -205,6 +205,6 @@
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | |
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | PASS | |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | |
-| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | ? | |
+| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | PASS | |
 | [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | ? | ? | |
 | [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | SUCCESS | ? | |
