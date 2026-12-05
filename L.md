@@ -3,7 +3,7 @@
 | [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | PASS | |
 | [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | PASS | |
 | [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | PASS | |
-| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | ? | |
+| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | ? | |
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | ? | |
