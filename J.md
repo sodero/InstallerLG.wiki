@@ -9,7 +9,7 @@
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS | 1975 | 1995-10-18 | f08ffc1d | 2026-12-05 | |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL | 1980 | 1998-10-20 | b9dc5c10 | 2026-12-05 | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
 | [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | PASS | 2234 | 1997-04-19 | 8cb55789 | 2026-12-05 | |
-| [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | PASS | | | | | |
+| [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | PASS | 1884 | 1997-01-19 | a6c9e34e | 2026-12-05 | |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS | | | | | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | PASS | | | | | |
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS | | | | | |
