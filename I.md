@@ -30,7 +30,7 @@
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | PASS | |
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS | |
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | ? | |
-| [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | ? | |
+| [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | |
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | ? | |
