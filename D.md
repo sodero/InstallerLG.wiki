@@ -199,7 +199,7 @@
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | PASS | |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | PASS | |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | PASS | |
-| [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | ? | ? | |
+| [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | ? | PASS | |
 | [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | ? | ? | |
 | [ds11](http://aminet.net/biz/dbase/ds11.lha) | ? | ? | |
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | ? | |
