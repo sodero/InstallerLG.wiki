@@ -278,7 +278,7 @@
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | PASS | |
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | PASS | |
 | [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | PASS | |
-| [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS | ? | |
+| [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS | PASS | |
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | ? | |
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | ? | |
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | ? | |
