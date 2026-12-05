@@ -178,7 +178,7 @@
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL | 2537 | 1996-08-15 | 367e3cac | 2026-12-05 | Syntax: Install line 415: unexpected NOREQ. |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | PASS | 2416 | 1995-12-21 | 8392c38b | 2026-12-05 | |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS | 8254 | 1996-05-26 | 383cbf10 | 2026-12-05 | |
-| [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | PASS | | | | | |
+| [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | PASS | 2003 | 1997-12-24 | cd0d06af | 2026-12-05 | |
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | | | | | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | | | | | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | | | | | |
