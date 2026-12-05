@@ -3,7 +3,7 @@
 | [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS | PASS | |
 | [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS | |
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS | |
-| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | ? | |
+| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | FAIL | Syntax: VirtualFloppy_V1.4/Deutsch/Install line 123: unexpected '(', expecting ')'. (+1 more) |
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | ? | |
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS | ? | |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | ? | |
