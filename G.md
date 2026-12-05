@@ -21,7 +21,7 @@
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | 2421 | 2002-04-14 | e7aee671 | 2026-12-05 | |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS | 2670 | 1998-02-05 | 1c8ae427 | 2026-12-05 | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | PASS | 2174 | 1997-04-29 | b09701ef | 2026-12-05 | |
-| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | | | | | |
+| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | 1921 | 1997-08-09 | e85f7f69 | 2026-12-05 | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | PASS | | | | | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | PASS | | | | | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | | | | | |
