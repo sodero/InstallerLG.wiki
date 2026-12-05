@@ -225,7 +225,7 @@
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | PASS | |
 | [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | PASS | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS | |
-| [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | ? | |
+| [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | ? | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | ? | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | ? | |
