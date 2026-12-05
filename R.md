@@ -28,7 +28,7 @@
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | |
-| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | ? | |
+| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | ? | |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | ? | |
