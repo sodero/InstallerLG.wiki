@@ -11,7 +11,7 @@
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | PASS | |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | PASS | |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | PASS | |
-| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | ? | |
+| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | PASS | |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | ? | |
 | [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | ? | |
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | ? | |
