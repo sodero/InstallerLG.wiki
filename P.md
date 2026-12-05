@@ -96,7 +96,7 @@
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | PASS | |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | FAIL | Syntax: Install_PowerCache line 910: unexpected PROMPT. |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | PASS | |
-| [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | ? | |
+| [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | PASS | |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | ? | |
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | ? | |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | ? | |
