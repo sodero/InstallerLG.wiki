@@ -53,7 +53,7 @@
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS | PASS | |
 | [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS | PASS | |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | PASS | |
-| [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | ? | |
+| [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | PASS | |
 | [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | SUCCESS | ? | |
 | [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS | ? | |
 | [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | ? | ? | |
