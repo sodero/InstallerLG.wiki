@@ -40,7 +40,7 @@
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | 8335675a | 2026-12-05 | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS | a847349d | 2026-12-05 | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS | c77b2dc2 | 2026-12-05 | |
-| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAILURE | FAIL | | | (set) among (copyfiles) options. Syntax: Install_AKCC.script line 17: unexpected SET. |
+| [AKCC](http://aminet.net/util/cli/AKCC.lha) | ? | FAIL | 63431e74 | 2026-12-05 | (set) among (copyfiles) options. Syntax: Install_AKCC.script line 17: unexpected SET. |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | PASS | | | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS | | | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | PASS | | | |
