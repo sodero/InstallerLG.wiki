@@ -91,7 +91,7 @@
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | 2aae2609 | 2026-12-05 | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | a1006ae9 | 2026-12-05 | |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | d36a9415 | 2026-12-05 | |
-| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | | | |
+| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | 7e4612d9 | 2026-12-05 | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS | | | |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | PASS | | | |
 | [bulder](http://aminet.net/game/misc/bulder.lha) | ? | PASS | | | |
