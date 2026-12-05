@@ -92,7 +92,7 @@
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | PASS | 2739 | 1997-11-10 | 03d3d167 | 2026-12-05 | |
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | PASS | 2607 | 1994-09-22 | 3d213d73 | 2026-12-05 | |
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? | 2249 | 1998-03-16 | d53b9456 | 2026-12-05 | |
-| [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | PASS | | | | | |
+| [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | PASS | 8306 | 2006-03-19 | e8b23d30 | 2026-12-05 | |
 | [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | PASS | | | | | |
 | [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? | | | | | |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | PASS | | | | | |
