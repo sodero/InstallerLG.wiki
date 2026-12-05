@@ -379,7 +379,7 @@
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | a15c7b7a | 2026-12-05 | |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | PASS | | | |
 | [aview](http://aminet.net/util/misc/aview.lha) | FAILURE | FAIL | | | Embedded (infos) in (source). Syntax: AView.install line 561: unexpected INFOS, expecting ALL. |
-| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | | | |
+| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | 8c30d852 | 2026-12-05 | |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS | | | |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS | | | |
 | [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | PASS | | | |
