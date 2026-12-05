@@ -335,7 +335,7 @@
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS | |
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS | |
-| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | ? | |
+| [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | ? | |
 | [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | ? | |
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | ? | |
