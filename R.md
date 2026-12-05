@@ -106,7 +106,7 @@
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | ? | |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS | |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | |
-| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | ? | |
+| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | ? | |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | ? | |
 | [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | ? | |
