@@ -78,7 +78,7 @@
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS | |
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | |
-| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | ? | |
+| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS | |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | |
