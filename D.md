@@ -195,7 +195,7 @@
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | PASS | |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | PASS | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | ? | |
-| [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS | ? | |
+| [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS | PASS | |
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | ? | |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | ? | |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | ? | |
