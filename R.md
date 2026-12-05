@@ -98,7 +98,7 @@
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS | |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS | |
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | |
-| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | ? | |
+| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS | |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | ? | |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | ? | |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | ? | |
