@@ -137,7 +137,7 @@
 | [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS | |
 | [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | ? | |
 | [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS | |
-| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | ? | |
+| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | |
 | [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | ? | |
 | [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | ? | |
 | [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | ? | |
