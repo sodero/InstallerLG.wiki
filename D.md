@@ -165,7 +165,7 @@
 | [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | PASS | |
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | PASS | |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS | ? | |
-| [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | ? | |
+| [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | PASS | |
 | [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | ? | |
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | ? | |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | ? | |
