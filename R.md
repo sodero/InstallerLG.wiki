@@ -71,7 +71,7 @@
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | FAIL | Syntax: Install-Script line 235: unexpected SET. |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | |
 | [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | |
-| [ra](http://aminet.net/util/libs/ra.lha) | ? | ? | |
+| [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS | |
 | [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | ? | |
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | ? | |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | ? | |
