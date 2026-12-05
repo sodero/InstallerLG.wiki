@@ -37,7 +37,7 @@
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | PASS | 2094 | 1994-09-26 | 0bd214b8 | 2026-12-05 | |
 | [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | PASS | 2030 | 1999-11-12 | e308c2a3 | 2026-12-05 | |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | ? | PASS | 2182 | 1999-01-30 | f1a4e052 | 2026-12-05 | |
-| [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | FAIL | | | | | Syntax: InstallPicasso96 line 2858: unexpected '(', expecting ')'. |
+| [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | FAIL | 2349 | 1998-02-17 | 63de51b8 | 2026-12-05 | Syntax: InstallPicasso96 line 2858: unexpected '(', expecting ')'. |
 | [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | FAIL | | | | | Syntax: Install_Rtgmaster line 56: unexpected SET. |
 | [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | ? | PASS | | | | | |
 | [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | ? | PASS | | | | | |
