@@ -115,7 +115,7 @@
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | PASS | |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | PASS | |
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | PASS | |
-| [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | ? | |
+| [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | PASS | |
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS | |
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | ? | |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | ? | |
