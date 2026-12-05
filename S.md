@@ -78,7 +78,7 @@
 | [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | PASS | |
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS | PASS | |
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | PASS | |
-| [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | ? | |
+| [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | PASS | |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | ? | |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | ? | |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | ? | |
