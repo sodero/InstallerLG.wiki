@@ -93,7 +93,7 @@
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | PASS | |
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? | |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | PASS | |
-| [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | ? | |
+| [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | PASS | |
 | [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? | |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | ? | |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? | |
