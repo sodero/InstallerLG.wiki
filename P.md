@@ -212,7 +212,7 @@
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | PASS | |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | PASS | |
 | [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | PASS | |
-| [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | ? | |
+| [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | PASS | |
 | [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | ? | |
 | [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS | ? | |
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | ? | |
