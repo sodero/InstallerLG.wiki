@@ -219,6 +219,7 @@
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | PASS | 1936 | 1998-04-28 | 8ca9b8a6 | 2026-12-05 | |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | PASS | 2059 | 1995-11-10 | 73a57f22 | 2026-12-05 | |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | PASS | 2329 | 2015-06-26 | 6cf966bd | 2026-12-05 | |
+| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | ? | PASS | 123 | 2026-12-04 | 1109140a | 2026-12-06 | |
 | [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | ? | PASS | 137 | 2026-12-04 | c28304cf | 2026-12-06 | |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | 2202 | 1996-03-17 | 8468fc95 | 2026-12-05 | |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | 2950 | 1995-01-18 | ab0c4476 | 2026-12-05 | |
