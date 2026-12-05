@@ -184,6 +184,7 @@
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | PASS | 7579 | 1995-06-27 | d7a33477 | 2026-12-05 | |
 | [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | PASS | 3877 | 1997-09-18 | 69bf068c | 2026-12-05 | |
 | [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | 3444 | 2008-11-09 | 5aae720f | 2026-12-05 | |
+| [dis8080.i386-aros](http://aminet.net/dev/cross/dis8080.i386-aros.lha) | ? | PASS | 2241 | 2022-01-29 | 6bfbb3cb | 2026-12-06 | |
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | PASS | 2266 | 1997-10-08 | ec9d2c5b | 2026-12-05 | |
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | 2435 | 2005-07-10 | fe6ce129 | 2026-12-05 | |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | 4546 | 2015-01-15 | e737ba73 | 2026-12-05 | |
