@@ -62,7 +62,7 @@
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | PASS | 2132 | 1996-07-20 | 05334d47 | 2026-12-05 | |
 | [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | PASS | 3023 | 1996-04-13 | 4a152e7e | 2026-12-05 | |
 | [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | SUCCESS | PASS | | | | | |
-| [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | PASS | | | | | |
+| [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | PASS | 3340 | 2006-12-03 | 15a5e54b | 2026-12-05 | |
 | [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | ? | PASS | | | | | |
 | [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | ? | PASS | | | | | |
 | [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | ? | PASS | | | | | |
