@@ -275,7 +275,7 @@
 | [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS | |
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | |
 | [memake](http://aminet.net/dev/misc/memake.lha) | ? | PASS | |
-| [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | ? | |
+| [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | PASS | |
 | [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | ? | |
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | ? | |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | ? | |
