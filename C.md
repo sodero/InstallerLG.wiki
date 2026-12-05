@@ -68,7 +68,7 @@
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | ? | |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | PASS | |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | ? | PASS | |
-| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | ? | |
+| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | PASS | |
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | SUCCESS | PASS | |
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | ? | PASS | |
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | |
