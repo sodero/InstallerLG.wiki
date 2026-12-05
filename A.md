@@ -216,7 +216,7 @@
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? | 7d8ad1ff | 2026-12-05 | |
 | [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS | a672e550 | 2026-12-05 | |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | PASS | c55061ef | 2026-12-05 | |
-| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | | | |
+| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | a60afa5c | 2026-12-05 | |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | | | |
 | [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | | | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | | | |
