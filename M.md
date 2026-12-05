@@ -52,7 +52,7 @@
 | [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | PASS | 4686 | 2006-02-03 | 164af2cd | 2026-12-05 | |
 | [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | PASS | 3308 | 2000-02-08 | 801915d0 | 2026-12-05 | |
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | PASS | 2115 | 1995-04-01 | 5bd4285f | 2026-12-05 | |
-| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | | | | | |
+| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | 2333 | 1996-12-28 | 0e9ead32 | 2026-12-05 | |
 | [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | | | | | |
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | | | | | |
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | | | | | |
