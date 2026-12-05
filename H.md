@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS | | | | | |
+| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS | 2101 | 1998-11-23 | 28de39b9 | 2026-12-05 | |
 | [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | FAIL | | | | | Syntax: Install-HDEnv line 135: unexpected SYM at 'newnam'. |
 | [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | PASS | | | | | |
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS | | | | | |
