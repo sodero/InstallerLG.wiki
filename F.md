@@ -114,7 +114,7 @@
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | FAIL | (all) in (dest). Syntax: Install line 104: unexpected '(', expecting ')'. |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS | |
 | [French](http://aminet.net/text/misc/French.lha) | ? | PASS | |
-| [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | ? | |
+| [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | PASS | |
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS | |
 | [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS | |
