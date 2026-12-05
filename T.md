@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | :------ |
 | [T-Net](http://aminet.net/comm/misc/T-Net.lha) | ? | PASS | |
 | [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | ? | PASS | |
-| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | ? | ? | |
+| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | ? | FAIL | Syntax: TA-Install line 248: unexpected ')'. |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | ? | ? | |
 | [TB-303](http://aminet.net/mus/misc/TB-303.lha) | SUCCESS | ? | |
 | [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | ? | ? | |
