@@ -8,7 +8,7 @@
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | PASS | 3133 | 1999-12-13 | f5bacda6 | 2026-12-05 | |
 | [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | PASS | 1984 | 2001-05-24 | 67ff3d13 | 2026-12-05 | |
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | PASS | 2003 | 2001-10-11 | c6965a53 | 2026-12-05 | |
-| [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS | | | | | |
+| [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS | 2054 | 2001-10-11 | 91edb5cb | 2026-12-05 | |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? | | | | | |
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | FAIL | | | | | Syntax: Install-GenMailer line 87: unexpected SET. |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | PASS | | | | | |
