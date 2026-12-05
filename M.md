@@ -125,7 +125,7 @@
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | PASS | |
 | [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS | |
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS | |
-| [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | ? | |
+| [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | PASS | |
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | PASS | |
 | [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | PASS | |
 | [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS | ? | |
