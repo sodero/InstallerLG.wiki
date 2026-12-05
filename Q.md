@@ -6,7 +6,7 @@
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS | |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | PASS | |
-| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | ? | |
+| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS | |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | ? | |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | FAILURE | ? | Variable name starting with '*'. |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | ? | |
