@@ -386,4 +386,4 @@
 | [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | PASS | |
 | [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | PASS | |
 | [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | PASS | |
-| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | ? | |
+| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | PASS | |
