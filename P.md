@@ -76,7 +76,7 @@
 | [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | FAIL | (safe) in (cat). Syntax: InstallPicasso96 line 5073: unexpected SAFE. |
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS | |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | PASS | |
-| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | ? | |
+| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | FAIL | Syntax: PictureDT-V43/Install line 202: unexpected DEST, expecting ALL. |
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | ? | |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | ? | |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | ? | |
