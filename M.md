@@ -335,7 +335,7 @@
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS | 788 | 2006-11-26 | a3d6662e | 2026-12-05 | |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | 2707 | 1994-01-05 | 77492546 | 2026-12-05 | |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | PASS | 2528 | 1997-06-11 | 2daae74c | 2026-12-05 | |
-| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | | | | | |
+| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | 1835 | 1997-12-10 | eebdd3d6 | 2026-12-05 | |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS | | | | | |
 | [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS | | | | | |
 | [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | PASS | | | | | |
