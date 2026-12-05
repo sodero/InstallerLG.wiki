@@ -33,7 +33,7 @@
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | PASS | |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | PASS | |
 | [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | ? | ? | |
-| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | ? | |
+| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | PASS | |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS | ? | |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | ? | ? | |
 | [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | ? | |
