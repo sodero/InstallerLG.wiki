@@ -115,7 +115,7 @@
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | PASS | |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | PASS | |
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | |
-| [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | ? | |
+| [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | ? | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | ? | |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | ? | |
