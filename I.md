@@ -7,7 +7,7 @@
 | [IBrowse1.1-1.11-68000](http://aminet.net/comm/www/IBrowse1.1-1.11-68000.lha) | ? | PASS | |
 | [IBrowse1.1-1.11-68020](http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha) | ? | PASS | |
 | [IBrowse1.x-1.22-68000](http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha) | ? | PASS | |
-| [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | ? | ? | |
+| [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | ? | PASS | |
 | [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | ? | |
 | [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | ? | ? | |
 | [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | ? | |
