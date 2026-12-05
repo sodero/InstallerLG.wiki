@@ -69,7 +69,7 @@
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | PASS | |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS | |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | ? | |
-| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | ? | |
+| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | FAIL | Syntax: Install line 241: unexpected CHOICES. |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | ? | |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | ? | |
