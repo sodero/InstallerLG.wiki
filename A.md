@@ -71,7 +71,7 @@
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | PASS | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | PASS | |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | PASS | |
-| [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | ? | |
+| [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | PASS | |
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | ? | |
 | [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | ? | |
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | ? | |
