@@ -113,7 +113,7 @@
 | [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | ? | PASS | |
 | [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | ? | PASS | |
 | [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | PASS | |
-| [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | ? | |
+| [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | PASS | |
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | PASS | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | FAILURE | ? | Unterminated (= ). |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | ? | |
