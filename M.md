@@ -336,6 +336,6 @@
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | PASS | |
 | [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | |
-| [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | ? | |
+| [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS | |
 | [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | ? | |
 | [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | ? | |
