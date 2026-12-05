@@ -54,8 +54,8 @@
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | FAIL | Syntax: Install line 266: unexpected DEFAULT. |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | FAIL | Unterminated (choices). Syntax: Install line 266: unexpected DEFAULT. |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS | |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | ? | |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | ? | Unterminated (prompt). |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | FAIL | Syntax: Install-EasyVideo line 251: unexpected HELP. |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | FAIL | Unterminated (prompt). Syntax: Install-EasyVideo line 251: unexpected HELP. |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | ? | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | ? | |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | ? | |
