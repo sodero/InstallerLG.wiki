@@ -295,7 +295,7 @@
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | 10308 | 1994-06-22 | 5109d7fb | 2026-12-05 | |
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS | 7940 | 2001-03-30 | 50cab284 | 2026-12-05 | |
 | [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS | 9507 | 2000-01-16 | b4614888 | 2026-12-05 | |
-| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | PASS | | | 65df1e7b | 2026-12-05 | |
+| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | PASS | 9395 | 1999-12-13 | 65df1e7b | 2026-12-05 | |
 | [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | PASS | | | 664ea495 | 2026-12-05 | |
 | [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS | | | 15b07c4e | 2026-12-05 | |
 | [actors](http://aminet.net/misc/imdb/actors.lha) | ? | ? | | | b404dafb | 2026-12-05 | |
