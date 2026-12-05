@@ -143,7 +143,7 @@
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | 2003 | 2001-11-30 | 4f046309 | 2026-12-05 | |
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | PASS | 2081 | 1997-12-24 | 7191c490 | 2026-12-05 | |
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | 2534 | 1998-10-21 | 04e0c8ce | 2026-12-05 | |
-| [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | | | | | |
+| [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | 2861 | 2006-12-22 | d21464c8 | 2026-12-05 | |
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS | | | | | |
 | [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | FAILURE | FAIL | | | | | Unterminated (= ). Syntax: Installation line 19: unexpected '(', expecting ')'. |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | FAIL | | | | | Syntax: Installation line 18: unexpected '(', expecting ')'. |
