@@ -349,7 +349,7 @@
 | [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | PASS | 11045 | 2009-01-31 | c3677805 | 2026-12-05 | |
 | [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | PASS | 2717 | 1999-07-19 | 04195f8d | 2026-12-05 | |
 | [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | PASS | 8306 | 2009-01-22 | a584ec38 | 2026-12-05 | |
-| [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | PASS | | | ab3343a2 | 2026-12-05 | |
+| [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | PASS | 7918 | 2008-11-06 | ab3343a2 | 2026-12-05 | |
 | [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | PASS | | | e241afb5 | 2026-12-05 | |
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | | | 2cec8c44 | 2026-12-05 | |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | ? | | | 2f210139 | 2026-12-05 | |
