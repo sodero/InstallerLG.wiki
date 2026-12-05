@@ -106,7 +106,7 @@
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | |
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | ? | |
-| [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | ? | |
+| [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | ? | |
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | FAILURE | ? | Unterminated (<> ). |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | ? | |
