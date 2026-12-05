@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | PASS | 3207 | 1998-07-18 | 6de5644b | 2026-12-05 | |
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | PASS | 2823 | 1997-02-14 | d2113516 | 2026-12-05 | |
-| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS | | | | | |
+| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS | 2095 | 1995-10-20 | e9cdf71b | 2026-12-05 | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | PASS | 2480 | 1994-12-01 | f2e5519e | 2026-12-05 | |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | | | | | Syntax: Install line 1007: unexpected DEFAULT. |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | PASS | | | | | |
