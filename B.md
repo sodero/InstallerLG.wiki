@@ -64,7 +64,7 @@
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | PASS | 2777 | 1993-11-22 | 10491f58 | 2026-12-05 | |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | PASS | 2773 | 2001-11-06 | 6e081b85 | 2026-12-05 | |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | PASS | 2413 | 1994-03-08 | b9efcec5 | 2026-12-05 | |
-| [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | PASS | | | 4641c334 | 2026-12-05 | |
+| [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | PASS | 7924 | 1993-01-13 | 4641c334 | 2026-12-05 | |
 | [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | PASS | | | 78bd7d3e | 2026-12-05 | |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | PASS | | | 24638ffd | 2026-12-05 | |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | PASS | | | 831ef822 | 2026-12-05 | |
