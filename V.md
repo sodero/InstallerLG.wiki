@@ -18,7 +18,7 @@
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS | |
 | [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | PASS | |
 | [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS | PASS | |
-| [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | ? | |
+| [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | PASS | |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | PASS | |
 | [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | ? | ? | |
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | ? | |
