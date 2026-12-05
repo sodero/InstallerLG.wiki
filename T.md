@@ -159,7 +159,7 @@
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | PASS | 2691 | 1998-03-26 | 96486803 | 2026-12-05 | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | PASS | 1933 | 1994-12-02 | f0314bb6 | 2026-12-05 | |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | PASS | 1960 | 1995-10-17 | d0774e18 | 2026-12-05 | |
-| [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS | | | | | |
+| [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS | 3174 | 1999-01-01 | f28243e6 | 2026-12-05 | |
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | PASS | | | | | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | PASS | | | | | |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | PASS | | | | | |
