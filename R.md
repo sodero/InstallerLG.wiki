@@ -62,7 +62,7 @@
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | |
-| [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | ? | |
+| [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | |
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | ? | |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | ? | |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | ? | |
