@@ -56,7 +56,7 @@
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | ? | |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | ? | |
-| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | ? | |
+| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS | |
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | ? | |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | ? | |
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | ? | |
