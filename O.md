@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | FAIL | | | | | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
+| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | FAIL | 2188 | 1998-03-08 | 23cfee49 | 2026-12-05 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | PASS | | | | | |
 | [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS | | | | | |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | ? | | | | | |
