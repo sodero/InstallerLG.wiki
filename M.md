@@ -212,7 +212,7 @@
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | PASS | |
 | [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | PASS | |
-| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | ? | |
+| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | PASS | |
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | ? | |
 | [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | ? | |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | ? | |
