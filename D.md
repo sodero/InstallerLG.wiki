@@ -114,7 +114,7 @@
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS | |
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | PASS | |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | PASS | |
-| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | ? | |
+| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | ? | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | ? | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | ? | |
