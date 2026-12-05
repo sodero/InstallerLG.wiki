@@ -3,7 +3,7 @@
 | [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | ? | PASS | |
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS | PASS | |
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | SUCCESS | PASS | |
-| [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | ? | |
+| [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | PASS | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? | |
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | ? | |
 | [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | ? | |
