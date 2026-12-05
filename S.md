@@ -307,7 +307,7 @@
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS | 1920 | 1998-04-04 | 893cb4f3 | 2026-12-05 | |
 | [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS | 2420 | 1997-10-29 | 2c73edfc | 2026-12-05 | |
 | [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | SUCCESS | PASS | 4458 | 2000-02-23 | 45b53b52 | 2026-12-05 | |
-| [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | | | | | |
+| [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | 2245 | 1994-11-18 | d4f98978 | 2026-12-05 | |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS | | | | | |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS | | | | | |
 | [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | | | | | |
