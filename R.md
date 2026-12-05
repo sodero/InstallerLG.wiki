@@ -59,7 +59,7 @@
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS | 3250 | 1994-08-31 | 45532344 | 2026-12-05 | |
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | PASS | 2707 | 2026-11-11 | a34fcf71 | 2026-12-05 | |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | PASS | 6176 | 1996-05-08 | 281c135d | 2026-12-05 | |
-| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | | | | | |
+| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | 1906 | 1998-05-03 | ba979966 | 2026-12-05 | |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | | | | | |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | | | | | |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | | | | | |
