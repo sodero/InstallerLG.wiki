@@ -13,7 +13,7 @@
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | ? | PASS | |
 | [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | PASS | |
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | PASS | |
-| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | ? | |
+| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | PASS | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | ? | |
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | ? | |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | ? | ? | |
