@@ -78,7 +78,7 @@
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS | |
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS | |
-| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | ? | |
+| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | PASS | |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | ? | |
 | [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | ? | |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | ? | |
