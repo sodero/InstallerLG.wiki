@@ -210,7 +210,7 @@
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | PASS | |
 | [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS | |
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | PASS | |
-| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | ? | |
+| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | ? | |
 | [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | ? | |
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | ? | |
