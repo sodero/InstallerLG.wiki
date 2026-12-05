@@ -46,7 +46,7 @@
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | PASS | |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS | |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | ? | Embedded (infos) in dest option. |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | FAILURE | FAIL | Embedded (infos) in dest option. Syntax: install-script line 98: unexpected '(', expecting ')'. |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | ? | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | ? | |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | ? | |
