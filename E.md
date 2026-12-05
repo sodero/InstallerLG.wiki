@@ -89,7 +89,7 @@
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | FAIL | Syntax: Install line 682: unexpected SAFE. |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | ? | |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS | |
-| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | ? | |
+| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS | |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | ? | |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | ? | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | ? | |
