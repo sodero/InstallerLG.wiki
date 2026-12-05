@@ -11,7 +11,7 @@
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | ? | FAIL | 3678 | 2019-08-27 | 6b51b7af | 2026-12-05 | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 481: unexpected '(', expecting ')'. |
 | [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | PASS | 4918 | 2007-08-19 | 1a840cad | 2026-12-05 | |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | PASS | | | | | |
-| [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | | | | | |
+| [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | 2095 | 1995-04-23 | 4fe6c6ad | 2026-12-05 | |
 | [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | | | | | |
 | [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | ? | PASS | | | | | |
 | [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | | | | | |
