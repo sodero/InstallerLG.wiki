@@ -11,7 +11,7 @@
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | SUCCESS | PASS | 5955 | 1997-05-08 | 2335b13a | 2026-12-05 | |
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS | 2224 | 1996-07-11 | de5bb5e9 | 2026-12-05 | |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS | 2027 | 1996-04-03 | 6c1de0c8 | 2026-12-05 | |
-| [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS | | | | | |
+| [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS | 2230 | 1997-05-08 | 3cfc5f3f | 2026-12-05 | |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS | | | | | |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | | | | | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | PASS | | | | | |
