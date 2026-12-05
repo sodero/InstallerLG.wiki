@@ -62,7 +62,7 @@
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS | 1934 | 1999-07-04 | 572932d4 | 2026-12-05 | |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | PASS | 4911 | 1997-05-02 | 471d1def | 2026-12-05 | |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | ? | PASS | 2529 | 2001-04-26 | 84e1bae9 | 2026-12-05 | |
-| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | PASS | | | | | |
+| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | PASS | 6167 | 2025-09-28 | 0a75cf9d | 2026-12-05 | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | ? | PASS | | | | | |
 | [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | SUCCESS | PASS | | | | | |
 | [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | ? | PASS | | | | | |
