@@ -43,7 +43,7 @@
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | PASS | 2059 | 1997-02-23 | ab5fe78c | 2026-12-05 | |
 | [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | PASS | | | | | |
 | [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | ? | PASS | | | | | |
-| [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | PASS | | | | | |
+| [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | PASS | 2121 | 1997-10-20 | 79573361 | 2026-12-05 | |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | ? | PASS | | | | | |
 | [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | ? | PASS | | | | | |
 | [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS | | | | | |
