@@ -116,7 +116,7 @@
 | [French](http://aminet.net/text/misc/French.lha) | ? | PASS | 2142 | 1996-05-03 | a90e2851 | 2026-12-05 | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | PASS | 3104 | 1996-11-20 | 44510ebe | 2026-12-05 | |
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS | 2362 | 1996-09-17 | 7870ec7f | 2026-12-05 | |
-| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | | | | | |
+| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | 10003 | 1999-05-12 | 4543eda6 | 2026-12-05 | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS | | | | | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | FAILURE | FAIL | | | | | Unterminated (choices). Syntax: INSTALL line 225: unexpected HELP. |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS | | | | | |
