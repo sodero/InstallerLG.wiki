@@ -10,7 +10,7 @@
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | ? | FAIL | 2175 | 1999-06-13 | 4f3b9b03 | 2026-12-05 | Syntax: UMS-Install line 601: unexpected SET. |
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | SUCCESS | PASS | 3678 | 1997-05-21 | fe8bb05e | 2026-12-05 | |
 | [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | ? | PASS | 1989 | 2002-03-24 | 87e11e61 | 2026-12-05 | |
-| [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | ? | PASS | | | | | |
+| [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | ? | PASS | 1967 | 2002-04-17 | b835971c | 2026-12-05 | |
 | [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | ? | PASS | | | | | |
 | [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | ? | PASS | | | | | |
 | [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | ? | PASS | | | | | |
