@@ -5,7 +5,7 @@
 | [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS | a5df9ffe | 2026-12-05 | |
 | [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | PASS | | | |
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | | | |
-| [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS | | | |
+| [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS | 823154b5 | 2026-12-05 | |
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | PASS | | | |
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | PASS | | | |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS | | | |
