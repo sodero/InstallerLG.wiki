@@ -223,7 +223,7 @@
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS | 2170 | 1996-01-05 | 41d0ec78 | 2026-12-05 | |
 | [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | 1964 | 1998-08-09 | 38edca77 | 2026-12-05 | |
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | PASS | 2620 | 1999-02-20 | b7c3806b | 2026-12-05 | |
-| [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS | | | | | |
+| [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS | 17217 | 2022-08-20 | 884a2b0e | 2026-12-05 | |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS | | | | | |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | PASS | | | | | |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | | | | | |
