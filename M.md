@@ -90,7 +90,7 @@
 | [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | PASS | 2182 | 1996-08-07 | 558766f1 | 2026-12-05 | |
 | [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | PASS | 7312 | 1995-09-12 | 93ab7cd5 | 2026-12-05 | |
 | [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | PASS | 7871 | 1995-06-29 | 04c17305 | 2026-12-05 | |
-| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | PASS | | | | | |
+| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | PASS | 2634 | 2000-10-18 | 66d47bba | 2026-12-05 | |
 | [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | PASS | | | | | |
 | [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | FAIL | | | | | Syntax: Install line 57: unexpected STR, expecting ')' at '"addition-to-user-startup"'. |
 | [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | PASS | | | | | |
