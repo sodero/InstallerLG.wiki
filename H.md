@@ -101,7 +101,7 @@
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | 2715 | 1996-04-09 | 612fe9f0 | 2026-12-05 | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS | 1970 | 1996-10-18 | 504220e4 | 2026-12-05 | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | FAIL | 1827 | 1996-04-16 | 6621d73e | 2026-12-05 | Syntax: HP_Control.install line 260: unexpected INFOS, expecting ALL. |
-| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS | | | | | |
+| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS | 1726 | 1996-10-14 | dba841c5 | 2026-12-05 | |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | FAIL | | | | | Syntax: InstallHPAsm line 137: unexpected '(', expecting ')'. |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | | | | | |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS | | | | | |
