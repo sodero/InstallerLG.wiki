@@ -23,7 +23,7 @@
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | ? | PASS | |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | ? | PASS | |
 | [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS | |
-| [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | ? | |
+| [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | PASS | |
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | ? | |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | ? | |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | ? | |
