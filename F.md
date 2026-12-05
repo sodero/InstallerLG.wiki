@@ -60,7 +60,7 @@
 | [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | PASS | |
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | ? | PASS | |
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | PASS | |
-| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | ? | |
+| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | PASS | |
 | [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | SUCCESS | ? | |
 | [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | ? | |
 | [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | ? | ? | |
