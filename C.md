@@ -11,7 +11,7 @@
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | ? | |
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | PASS | |
-| [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | FAILURE | ? | (infos) in (tackon). |
+| [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | FAILURE | FAIL | (infos) in (tackon). Syntax: Installer_script line 775: unexpected '(', expecting ')'. |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | ? | FAIL | Syntax: Installer_script line 821: unexpected '(', expecting ')'. |
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | ? | |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | ? | |
