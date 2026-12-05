@@ -29,7 +29,7 @@
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS | 4354 | 2001-09-23 | a737d8a8 | 2026-12-05 | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS | 2463 | 1998-07-17 | b2dd3d05 | 2026-12-05 | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | PASS | 5983 | 1995-10-03 | 1556a5f6 | 2026-12-05 | |
-| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | PASS | | | | | |
+| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | PASS | 2601 | 2007-09-03 | b408a71f | 2026-12-05 | |
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS | | | | | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | PASS | | | | | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS | | | | | |
