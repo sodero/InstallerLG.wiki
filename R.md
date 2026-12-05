@@ -38,7 +38,7 @@
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL | 2050 | 1997-12-24 | 13c94f16 | 2026-12-05 | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | 2666 | 1999-11-21 | 887dcd45 | 2026-12-05 | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | FAIL | 2234 | 1996-10-14 | 047b8c83 | 2026-12-05 | Syntax: Install line 891: unexpected DEFAULT. |
-| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | FAILURE | FAIL | | | | | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
+| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | FAIL | 2123 | 1995-05-16 | 26234390 | 2026-12-05 | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | | | | | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | | | | | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | | | | | |
