@@ -21,7 +21,7 @@
 | [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | ? | PASS | 3751 | 2001-04-07 | a1da7fd8 | 2026-12-05 | |
 | [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | ? | PASS | 7560 | 2002-10-13 | 68a18bc7 | 2026-12-05 | |
 | [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | SUCCESS | PASS | 6460 | 2020-05-10 | 4172ec85 | 2026-12-05 | |
-| [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | SUCCESS | PASS | | | | | |
+| [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | SUCCESS | PASS | 6077 | 2023-05-21 | 47e23d44 | 2026-12-05 | |
 | [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | SUCCESS | PASS | | | | | |
 | [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | SUCCESS | PASS | | | | | |
 | [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | SUCCESS | PASS | | | | | |
