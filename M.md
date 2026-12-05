@@ -280,7 +280,7 @@
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS | 2548 | 1998-08-08 | cf779961 | 2026-12-05 | |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS | 3178 | 1999-04-30 | 0c1b9c34 | 2026-12-05 | |
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | PASS | 2136 | 1999-06-21 | f4e9f7b2 | 2026-12-05 | |
-| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS | | | | | |
+| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS | 2285 | 1997-10-08 | 15b1f249 | 2026-12-05 | |
 | [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | PASS | | | | | |
 | [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS | | | | | |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | | | | | |
