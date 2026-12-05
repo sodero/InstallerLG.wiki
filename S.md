@@ -247,7 +247,7 @@
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | PASS | |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | PASS | |
 | [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS | |
-| [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | PASS | |
+| [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | ? | |
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | FAIL | Syntax: Install_SViewII line 157: unexpected SET. (+1 more) |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS | |
 | [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS | |
