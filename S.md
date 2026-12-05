@@ -163,7 +163,7 @@
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | |
-| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | ? | |
+| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | ? | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | ? | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | ? | |
