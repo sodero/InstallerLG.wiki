@@ -282,7 +282,7 @@
 | [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | FAIL | Syntax: Install_6.55_Patch line 1300: unexpected HELP. |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | ? | |
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | ? | |
-| [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | ? | |
+| [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS | |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | ? | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | ? | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | ? | |
