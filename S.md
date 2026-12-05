@@ -85,7 +85,7 @@
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS | PASS | |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | PASS | |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | PASS | |
-| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | ? | |
+| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | ? | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | ? | |
