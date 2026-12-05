@@ -135,7 +135,7 @@
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | PASS | |
 | [parent](http://aminet.net/util/dopus/parent.lha) | ? | PASS | |
 | [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS | |
-| [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | ? | |
+| [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | PASS | |
 | [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS | |
 | [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | |
 | [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | ? | |
