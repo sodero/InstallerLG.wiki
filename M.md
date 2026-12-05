@@ -228,7 +228,7 @@
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | PASS | 2301 | 1996-04-03 | 63f7765d | 2026-12-05 | |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | 2023 | 1996-10-04 | 2f7a5de0 | 2026-12-05 | |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | 1908 | 1994-11-30 | 2cd4fe98 | 2026-12-05 | |
-| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | | | | | |
+| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | 5873 | 2011-04-30 | b0c47678 | 2026-12-05 | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | | | | | |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | | | | | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | | | | | |
