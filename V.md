@@ -47,7 +47,7 @@
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS | 2744 | 1997-08-20 | 0fd01f3a | 2026-12-05 | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS | 2503 | 1997-08-20 | 0fd01f3a | 2026-12-05 | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | ? | FAIL | 5893 | 1997-12-24 | abb753c3 | 2026-12-05 | Embedded (infos) in dest option. Syntax: install-script line 98: unexpected '(', expecting ')'. |
-| [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS | | | | | |
+| [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS | 2572 | 1995-02-14 | b51dd4c3 | 2026-12-05 | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS | | | | | |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | PASS | | | | | |
 | [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS | PASS | | | | | |
