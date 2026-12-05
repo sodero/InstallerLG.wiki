@@ -69,7 +69,7 @@
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | |
-| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | ? | |
+| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | ? | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | ? | |
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | ? | |
