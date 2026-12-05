@@ -10,7 +10,7 @@
 | [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | ? | PASS | |
 | [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | PASS | |
 | [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | ? | PASS | |
-| [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | ? | |
+| [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | PASS | |
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | ? | |
 | [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | ? | ? | |
 | [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | ? | ? | |
