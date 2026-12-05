@@ -196,7 +196,7 @@
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | ? | |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | ? | |
-| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | ? | |
+| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | |
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | ? | |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS | ? | |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | ? | |
