@@ -276,7 +276,7 @@
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | |
 | [memake](http://aminet.net/dev/misc/memake.lha) | ? | PASS | |
 | [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | PASS | |
-| [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | ? | |
+| [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | PASS | |
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | ? | |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | ? | |
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | ? | |
