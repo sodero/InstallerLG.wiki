@@ -6,7 +6,7 @@
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | e9137517 | 2026-12-05 | |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | eabab6dc | 2026-12-05 | |
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS | eae063e8 | 2026-12-05 | |
-| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | | | |
+| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | e06588cb | 2026-12-05 | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | PASS | | | |
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | | | |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS | | | |
