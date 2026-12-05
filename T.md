@@ -168,6 +168,7 @@
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | PASS | 2136 | 1997-02-01 | 0657ba90 | 2026-12-05 | |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | PASS | 2192 | 1994-12-20 | 4c197057 | 2026-12-05 | |
 | [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | ? | PASS | 139 | 2026-12-03 | d7c6ff4f | 2026-12-06 | |
+| [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | ? | PASS | 67 | 2026-12-03 | 6d7c924d | 2026-12-06 | |
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | PASS | 3229 | 2010-09-18 | 2f4db45e | 2026-12-05 | |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | PASS | 2626 | 2002-10-13 | 458916be | 2026-12-05 | |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | ? | PASS | 2594 | 2000-12-17 | 5558f4ab | 2026-12-05 | |
