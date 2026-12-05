@@ -120,7 +120,7 @@
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | FAILURE | FAIL | Unterminated (choices). Syntax: INSTALL line 225: unexpected HELP. |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS | |
-| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | ? | |
+| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS | |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | ? | ? | |
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | ? | |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | ? | |
