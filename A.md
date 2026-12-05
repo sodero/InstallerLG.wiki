@@ -89,7 +89,7 @@
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | |
 | [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | |
-| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | ? | |
+| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | ? | |
