@@ -172,7 +172,7 @@
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | |
-| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | ? | |
+| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS | |
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | ? | |
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | ? | |
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | ? | |
