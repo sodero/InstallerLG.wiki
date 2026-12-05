@@ -24,7 +24,7 @@
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS | |
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | ? | |
 | [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | ? | |
-| [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | ? | |
+| [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | PASS | |
 | [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | ? | |
 | [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | ? | |
 | [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | ? | |
