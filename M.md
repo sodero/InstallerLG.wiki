@@ -259,7 +259,7 @@
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS | |
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS | |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS | |
-| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | ? | |
+| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL | Syntax: Install line 47: unexpected SYM, expecting ')' at '#datatype'. |
 | [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | ? | |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | ? | |
 | [mathx132](http://aminet.net/misc/math/mathx132.lha) | ? | ? | |
