@@ -68,7 +68,7 @@
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | 6009 | 1999-01-10 | 1e68ce2b | 2026-12-05 | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | 1949 | 2000-01-27 | 70dbbafe | 2026-12-05 | |
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | 5689 | 2009-04-08 | 193fb7eb | 2026-12-05 | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
-| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | | | | | |
+| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | 2895 | 1999-04-23 | bdf73af9 | 2026-12-05 | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | PASS | | | | | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | | | | | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | PASS | | | | | |
