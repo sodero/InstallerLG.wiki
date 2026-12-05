@@ -36,6 +36,6 @@
 | [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | |
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | |
-| [orexx](http://aminet.net/mus/play/orexx.lha) | ? | ? | |
+| [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | |
 | [org11](http://aminet.net/biz/misc/org11.lha) | ? | ? | |
 | [organize](http://aminet.net/biz/misc/organize.lha) | ? | ? | |
