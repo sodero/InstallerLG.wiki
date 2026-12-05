@@ -132,6 +132,7 @@
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | ? | PASS | 508 | 2026-08-30 | 3a977ed3 | 2026-12-06 | |
+| [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | ? | PASS | 1840 | 2026-02-10 | 7d7df8e8 | 2026-12-06 | |
 | [aamp](http://aminet.net/comm/www/aamp.lha) | ? | PASS | 5342 | 2023-12-21 | 3e53278d | 2026-12-06 | |
 | [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | ? | PASS | 1089 | 2026-03-30 | c15f9bb2 | 2026-12-06 | |
 | [ahidev_4.18](http://aminet.net/dev/misc/ahidev_4.18.lha) | ? | PASS | 1260 | 2026-03-30 | c15f9bb2 | 2026-12-06 | |
