@@ -129,7 +129,7 @@
 | [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | PASS | |
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | PASS | |
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | FAIL | Syntax: Update-term4.7 line 67: unexpected ')', expecting end of file. |
-| [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | ? | |
+| [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | PASS | |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | ? | |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | ? | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | ? | |
