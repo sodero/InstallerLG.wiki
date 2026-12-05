@@ -109,7 +109,7 @@
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | ? | |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? | |
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | |
-| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | ? | |
+| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS | |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | ? | |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | ? | |
