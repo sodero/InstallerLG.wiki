@@ -115,7 +115,7 @@
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | PASS | |
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | ? | |
-| [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | ? | |
+| [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | PASS | |
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | ? | (set) embedded in (choices). |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | ? | ? | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | ? | |
