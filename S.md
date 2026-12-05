@@ -102,7 +102,7 @@
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS | |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS | |
-| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | ? | |
+| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | ? | |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | ? | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | ? | |
