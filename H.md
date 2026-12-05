@@ -41,7 +41,7 @@
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | ? | |
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | PASS | |
-| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | ? | |
+| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | PASS | |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | ? | |
 | [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | ? | |
 | [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS | ? | |
