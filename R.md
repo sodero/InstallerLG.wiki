@@ -44,7 +44,7 @@
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | PASS | |
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | PASS | |
-| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | ? | |
+| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | PASS | |
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | SUCCESS | ? | |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | ? | |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | SUCCESS | ? | |
