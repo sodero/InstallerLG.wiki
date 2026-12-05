@@ -166,4 +166,4 @@
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | PASS | 3229 | 2010-09-18 | 2f4db45e | 2026-12-05 | |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | PASS | 2626 | 2002-10-13 | 458916be | 2026-12-05 | |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | ? | PASS | 2594 | 2000-12-17 | 5558f4ab | 2026-12-05 | |
-| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | PASS | | | | | |
+| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | PASS | 2542 | 1996-11-11 | 88e2a45c | 2026-12-05 | |
