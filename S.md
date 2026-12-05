@@ -340,7 +340,7 @@
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | |
 | [starter](http://aminet.net/util/boot/starter.lha) | ? | PASS | |
 | [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | |
-| [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | ? | |
+| [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | PASS | |
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | ? | ? | |
 | [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | ? | |
 | [strange68K](http://aminet.net/comm/www/strange68K.lha) | ? | ? | |
