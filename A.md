@@ -148,7 +148,7 @@
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | PASS | 89376b7d | 2026-12-05 | |
 | [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | PASS | 56586cac | 2026-12-05 | |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | PASS | f19f88b1 | 2026-12-05 | |
-| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | PASS | | | |
+| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | PASS | 41d17611 | 2026-12-05 | |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | PASS | | | |
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | PASS | | | |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | FAILURE | FAIL | | | Unmatched and malplaced parenthesis. Syntax: Install English line 354: unexpected '(', expecting ')'. |
