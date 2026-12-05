@@ -76,7 +76,7 @@
 | [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | ? | PASS | 1985 | 1996-04-03 | d1c05b1c | 2026-12-05 | |
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | PASS | 11631 | 2000-04-20 | 82eb5222 | 2026-12-05 | |
 | [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | ? | PASS | 2318 | 2000-06-26 | ab50cb76 | 2026-12-05 | |
-| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | PASS | | | | | |
+| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | PASS | 2476 | 1997-02-28 | 1984be20 | 2026-12-05 | |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | PASS | | | | | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | PASS | | | | | |
 | [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | PASS | | | | | |
