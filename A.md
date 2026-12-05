@@ -104,7 +104,7 @@
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | |
 | [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | PASS | |
-| [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | ? | |
+| [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | PASS | |
 | [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | ? | |
 | [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | ? | |
 | [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | ? | |
