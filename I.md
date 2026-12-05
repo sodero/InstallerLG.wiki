@@ -115,7 +115,7 @@
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | ? | | | | | |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | ? | FAIL | 7546 | 2017-03-05 | 865832ad | 2026-12-05 | Malformed if statement. Malformed procedure call. Syntax: ignition-Installation line 221: unexpected SYM, expecting ')' at '\|f-file'. |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | SUCCESS | PASS | 8463 | 2026-10-31 | dc7cdc59 | 2026-12-05 | |
-| [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | ? | PASS | | | | | |
+| [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | ? | PASS | 1940 | 1995-09-24 | be0ef3a2 | 2026-12-05 | |
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | SUCCESS | PASS | | | | | |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | ? | PASS | | | | | |
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | ? | ? | | | | | |
