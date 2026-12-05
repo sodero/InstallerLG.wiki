@@ -158,7 +158,7 @@
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | PASS | |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE | ? | Source dir is the same as choice file. |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS | ? | |
-| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | ? | |
+| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS | PASS | |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | ? | |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | ? | |
