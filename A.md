@@ -131,7 +131,7 @@
 | [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | |
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | PASS | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS | |
-| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | ? | |
+| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | PASS | |
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | ? | |
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | ? | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | ? | |
