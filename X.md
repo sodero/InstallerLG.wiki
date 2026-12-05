@@ -39,7 +39,7 @@
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | PASS | |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | PASS | |
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | |
-| [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | ? | |
+| [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | PASS | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | ? | |
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | ? | |
 | [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | ? | |
