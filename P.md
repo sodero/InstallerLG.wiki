@@ -21,7 +21,7 @@
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS | 2166 | 1996-07-08 | c619e9b0 | 2026-12-05 | |
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | FAIL | 6869 | 1996-11-21 | ff73f58c | 2026-12-05 | Syntax: ProcessEvents13.install line 197: unexpected DEFAULT. |
 | [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | PASS | 2225 | 1998-11-17 | 501bfefe | 2026-12-05 | |
-| [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS | | | | | |
+| [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS | 3963 | 1999-11-20 | ccf155ed | 2026-12-05 | |
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | PASS | 28327 | 2011-04-22 | 171f03ad | 2026-12-05 | |
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | FAIL | 3014 | 1994-11-05 | 3d8cdc73 | 2026-12-05 | Syntax: PGP-Installer-Script line 473: unexpected SYM, expecting ')' at 'advancedcpu'. |
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | | | | | |
