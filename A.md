@@ -205,7 +205,7 @@
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | PASS | e90ad457 | 2026-12-05 | |
 | [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | PASS | | | |
 | [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | PASS | 427cd0b7 | 2026-12-05 | |
-| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | PASS | | | |
+| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | PASS | af0112ea | 2026-12-05 | |
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | FAIL | | | Syntax: install-smail line 73: unexpected DEFAULT. |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS | | | |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | PASS | | | |
