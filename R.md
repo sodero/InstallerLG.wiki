@@ -73,7 +73,7 @@
 | [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | |
 | [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS | |
 | [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | ? | |
-| [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | ? | |
+| [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS | |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | ? | |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | ? | |
 | [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | ? | |
