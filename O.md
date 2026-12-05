@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | FAIL | 2188 | 1998-03-08 | 23cfee49 | 2026-12-05 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | PASS | 2164 | 1999-09-25 | 8010e906 | 2026-12-05 | |
-| [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS | | | | | |
+| [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS | 2338 | 2001-01-01 | b1b74bf5 | 2026-12-05 | |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | ? | | | | | |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS | | | | | |
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | | | | | |
