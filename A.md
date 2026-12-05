@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | ? | |
+| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS | PASS | |
 | [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS | ? | |
 | [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | ? | |
 | [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | ? | |
