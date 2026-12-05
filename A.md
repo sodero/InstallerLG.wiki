@@ -114,7 +114,7 @@
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS | dc4980af | 2026-12-05 | |
 | [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS | 10d6cc2f | 2026-12-05 | |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | PASS | ce0050a5 | 2026-12-05 | |
-| [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS | | | |
+| [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS | 8a1131d2 | 2026-12-05 | |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | FAIL | | | Syntax: Install-AXsh line 76: unexpected SET. |
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | PASS | | | |
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | PASS | | | |
