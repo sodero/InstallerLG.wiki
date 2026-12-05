@@ -126,7 +126,7 @@
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | PASS | 3122 | 2005-04-20 | 9ab7aad8 | 2026-12-05 | |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | 10104 | 2019-01-27 | f36bf44c | 2026-12-05 | |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | 2405 | 2006-02-02 | f65360a4 | 2026-12-05 | |
-| [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | | | | | |
+| [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | 2250 | 1994-03-03 | cd0827b6 | 2026-12-05 | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | | | | | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | | | | | |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | FAIL | | | | | Syntax: Execute64.install line 559: unexpected INFOS, expecting ALL. |
