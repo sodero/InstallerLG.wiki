@@ -86,7 +86,7 @@
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | ? | PASS | |
 | [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | ? | PASS | |
 | [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | ? | PASS | |
-| [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | SUCCESS | ? | |
+| [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | SUCCESS | PASS | |
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | PASS | |
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | PASS | |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS | ? | |
