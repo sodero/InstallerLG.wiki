@@ -196,7 +196,7 @@
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | PASS | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | PASS | |
 | [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS | PASS | |
-| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | ? | |
+| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | PASS | |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | ? | |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | ? | |
 | [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | ? | ? | |
