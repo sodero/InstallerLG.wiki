@@ -331,7 +331,7 @@
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | 2356 | 2005-07-10 | 12237771 | 2026-12-05 | |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | ? | PASS | 1835 | 1993-09-16 | 337886f9 | 2026-12-05 | |
 | [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | 2934 | 2002-04-14 | fcf518df | 2026-12-05 | |
-| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | | | | | |
+| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | 2687 | 1999-11-28 | 83e4c9fc | 2026-12-05 | |
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS | | | | | |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | | | | | |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | PASS | | | | | |
