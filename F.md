@@ -115,7 +115,7 @@
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS | |
 | [French](http://aminet.net/text/misc/French.lha) | ? | PASS | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | ? | |
-| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | ? | |
+| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS | |
 | [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | ? | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | ? | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | FAILURE | ? | Unterminated (choices). |
