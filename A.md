@@ -254,7 +254,7 @@
 | [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | e3bbce82 | 2026-12-05 | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS | 61d07c24 | 2026-12-05 | |
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | b32e62bc | 2026-12-05 | |
-| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS | | | |
+| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS | e2b33968 | 2026-12-05 | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS | | | |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | PASS | | | |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | PASS | | | |
