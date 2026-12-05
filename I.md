@@ -46,7 +46,7 @@
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | PASS | 2741 | 1995-02-08 | 095b606b | 2026-12-05 | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | PASS | 2541 | 1997-06-06 | cab0ead8 | 2026-12-05 | |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | PASS | 2406 | 1996-10-23 | 9d8d7d8d | 2026-12-05 | |
-| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | PASS | | | | | |
+| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | PASS | 2416 | 2000-01-07 | 71442bff | 2026-12-05 | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | PASS | | | | | |
 | [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | PASS | | | | | |
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS | | | | | |
