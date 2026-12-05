@@ -130,6 +130,7 @@
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [aamp](http://aminet.net/comm/www/aamp.lha) | ? | PASS | 5342 | 2023-12-21 | 3e53278d | 2026-12-06 | |
+| [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | ? | PASS | 1089 | 2026-03-30 | c15f9bb2 | 2026-12-06 | |
 | [ahidev_4.18](http://aminet.net/dev/misc/ahidev_4.18.lha) | ? | PASS | 1260 | 2026-03-30 | c15f9bb2 | 2026-12-06 | |
 | [ami2ha-0.3.1](http://aminet.net/comm/tcp/ami2ha-0.3.1.lha) | ? | PASS | 618 | 2026-08-30 | a798e17f | 2026-12-06 | |
 | [ami2ha-0.4](http://aminet.net/comm/tcp/ami2ha-0.4.lha) | ? | PASS | 661 | 2026-09-07 | b9f97418 | 2026-12-06 | |
