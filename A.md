@@ -103,6 +103,7 @@
 | [AT](http://aminet.net/util/time/AT.lha) | ? | PASS | 8671 | 2000-01-03 | ec8ab03f | 2026-12-05 | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | 8444 | 1994-11-01 | d06b9fbd | 2026-12-05 | |
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS | 5059 | 2020-12-11 | be92feae | 2026-12-06 | |
+| [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | ? | PASS | 785 | 2026-08-31 | 89f1b67b | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | ? | PASS | 322 | 2026-09-07 | b0c5c190 | 2026-12-06 | |
