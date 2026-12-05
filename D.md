@@ -11,7 +11,7 @@
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS | |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | ? | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | PASS | |
-| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | ? | |
+| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS | |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS | |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | SUCCESS | ? | |
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | ? | ? | |
