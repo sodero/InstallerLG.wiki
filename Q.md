@@ -9,7 +9,7 @@
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS | |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | PASS | |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | FAILURE | FAIL | Variable name starting with '*'. Syntax: Installation line 8: unexpected '*', expecting SYM or DEFAULT. |
-| [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | ? | |
+| [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | PASS | |
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS | ? | |
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS | ? | |
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | ? | |
