@@ -322,7 +322,7 @@
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | |
-| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | ? | |
+| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | FAIL | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | ? | |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | ? | |
