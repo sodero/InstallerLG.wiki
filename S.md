@@ -206,7 +206,7 @@
 | [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | PASS | |
 | [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS | PASS | |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | PASS | |
-| [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | ? | |
+| [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | PASS | |
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | ? | |
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | ? | |
 | [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | ? | |
