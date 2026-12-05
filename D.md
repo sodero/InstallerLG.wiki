@@ -122,7 +122,7 @@
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS | 5961 | 1995-01-05 | eedd7db2 | 2026-12-05 | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | PASS | 5979 | 1995-10-13 | 987688da | 2026-12-05 | |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | 2419 | 2002-09-01 | 032f679f | 2026-12-05 | |
-| [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | | | | | |
+| [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | 6241 | 2020-03-21 | 9f9bee25 | 2026-12-05 | |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS | | | | | |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | PASS | | | | | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | FAIL | | | | | Syntax: MakeBoot line 206: unexpected SYM, expecting ')' at 'localecode'. |
