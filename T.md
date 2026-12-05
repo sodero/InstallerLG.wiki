@@ -117,7 +117,7 @@
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | PASS | 2279 | 2003-11-09 | 61d6028b | 2026-12-05 | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | ? | FAIL | 1996 | 1998-01-07 | fcef69c5 | 2026-12-05 | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | PASS | 1951 | 1998-05-28 | f656d540 | 2026-12-05 | |
-| [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS | | | | | |
+| [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS | 2977 | 1997-03-02 | 76b7f2b9 | 2026-12-05 | |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | PASS | | | | | |
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | PASS | | | | | |
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | PASS | | | | | |
