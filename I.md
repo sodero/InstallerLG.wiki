@@ -36,7 +36,7 @@
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | Syntax: UnInstall-ISEP line 39: unexpected '('. |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | ? | |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | ? | |
-| [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | ? | |
+| [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS | |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | ? | ? | |
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | ? | |
 | [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | ? | |
