@@ -98,7 +98,7 @@
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS | |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | PASS | |
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS | |
-| [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | ? | |
+| [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | PASS | |
 | [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | ? | ? | |
 | [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | ? | |
 | [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | ? | ? | |
