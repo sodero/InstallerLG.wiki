@@ -138,7 +138,7 @@
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | ? | |
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | ? | PASS | |
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | |
-| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | ? | |
+| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS | |
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS | ? | |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | ? | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | ? | |
