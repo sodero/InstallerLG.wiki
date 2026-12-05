@@ -113,7 +113,7 @@
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | 2267 | 1996-07-20 | 7a9f7982 | 2026-12-05 | |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | | | | | |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | | | | | |
-| [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS | | | | | |
+| [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS | 2172 | 1998-04-12 | 2e8cf382 | 2026-12-05 | |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS | | | | | |
 | [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | PASS | | | | | |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | PASS | | | | | |
