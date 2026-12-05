@@ -97,7 +97,7 @@
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | PASS | 2532 | 1998-06-02 | b3555895 | 2026-12-05 | |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | PASS | 4836 | 2007-12-01 | 465bbeec | 2026-12-05 | |
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | 2264 | 1996-01-25 | 5d3f3b60 | 2026-12-05 | |
-| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | | | | | |
+| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | 2181 | 1997-02-20 | a204e353 | 2026-12-05 | |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | | | | | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS | | | | | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | FAIL | | | | | Syntax: HP_Control.install line 260: unexpected INFOS, expecting ALL. |
