@@ -34,7 +34,7 @@
 | [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | ? | PASS | 8402 | 1999-05-25 | 671a96d7 | 2026-12-05 | |
 | [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | PASS | 8402 | 2001-12-19 | a510d3e5 | 2026-12-05 | |
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | ? | PASS | 2538 | 1999-08-18 | b346bdcf | 2026-12-05 | |
-| [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | SUCCESS | PASS | | | | | |
+| [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | SUCCESS | PASS | 2513 | 1996-04-25 | 613fa998 | 2026-12-05 | |
 | [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | ? | PASS | | | | | |
 | [WebChat](http://aminet.net/util/rexx/WebChat.lha) | SUCCESS | PASS | | | | | |
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | ? | PASS | | | | | |
