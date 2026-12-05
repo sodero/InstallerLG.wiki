@@ -32,7 +32,7 @@
 | [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | SUCCESS | PASS | |
 | [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | ? | PASS | |
 | [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | ? | ? | |
-| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | ? | |
+| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | PASS | |
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | ? | ? | |
 | [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | SUCCESS | ? | |
 | [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | ? | ? | |
