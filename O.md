@@ -36,6 +36,6 @@
 | [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | 3217 | 1998-05-25 | 6cfda028 | 2026-12-05 | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | 2028 | 1996-06-24 | eeb71c48 | 2026-12-05 | |
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | | | | | |
-| [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | | | | | |
+| [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | 2548 | 1994-01-21 | dfd749a6 | 2026-12-05 | |
 | [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS | | | | | |
 | [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS | | | | | |
