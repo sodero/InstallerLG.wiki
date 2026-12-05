@@ -33,7 +33,7 @@
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | PASS | |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | PASS | |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | ? | |
-| [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | ? | |
+| [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | PASS | |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | ? | |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | ? | |
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | ? | |
