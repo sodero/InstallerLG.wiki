@@ -44,7 +44,7 @@
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | PASS | | | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS | dfe75069 | 2026-12-05 | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | PASS | 8fbf197e | 2026-12-05 | |
-| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | PASS | | | |
+| [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | PASS | 308944a8 | 2026-12-05 | |
 | [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | PASS | | | |
 | [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | PASS | | | |
 | [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | FAIL | | | Syntax: Install Real 3D Demo line 93: unexpected DEST, expecting ALL. |
