@@ -36,7 +36,7 @@
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | PASS | |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | FAIL | Syntax: Install_PNG-Box line 32: unexpected SET. |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | PASS | |
-| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | ? | |
+| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | PASS | |
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | ? | |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | ? | |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | ? | |
