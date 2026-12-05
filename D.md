@@ -179,7 +179,7 @@
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | PASS | 6405 | 1997-03-21 | 215c9a57 | 2026-12-05 | |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | PASS | 7579 | 1995-06-27 | d7a33477 | 2026-12-05 | |
 | [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | PASS | | | | | |
-| [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | | | | | |
+| [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | 3444 | 2008-11-09 | 5aae720f | 2026-12-05 | |
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | PASS | | | | | |
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | | | | | |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | | | | | |
