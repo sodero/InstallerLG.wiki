@@ -98,7 +98,7 @@
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | ? | |
-| [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | ? | |
+| [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | ? | |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS | ? | |
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | ? | |
