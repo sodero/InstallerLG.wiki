@@ -50,7 +50,7 @@
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | PASS | 2282 | 1998-09-08 | 55bbc381 | 2026-12-05 | |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | 2106 | 1997-05-20 | 20e1b6e3 | 2026-12-05 | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | 1975 | 1997-05-20 | 58a91b1c | 2026-12-05 | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
-| [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | | | | | |
+| [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | 2360 | 1996-10-04 | 998e79d6 | 2026-12-05 | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | FAIL | | | | | Syntax: Install line 266: unexpected DEFAULT. |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | FAIL | | | | | Unterminated (choices). Syntax: Install line 266: unexpected DEFAULT. |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS | | | | | |
