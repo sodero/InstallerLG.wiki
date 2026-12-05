@@ -25,7 +25,7 @@
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | PASS | 3623 | 1997-12-29 | 251c5bd5 | 2026-12-05 | |
 | [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | PASS | 2191 | 1998-05-12 | 55fc868b | 2026-12-05 | |
 | [IFX](http://aminet.net/util/cdity/IFX.lha) | SUCCESS | PASS | 2554 | 1998-02-27 | ffd6f8c3 | 2026-12-05 | |
-| [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | PASS | | | | | |
+| [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | PASS | 2257 | 1997-06-25 | fca7b5d5 | 2026-12-05 | |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | PASS | | | | | |
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | PASS | | | | | |
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS | | | | | |
