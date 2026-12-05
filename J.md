@@ -23,6 +23,6 @@
 | [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | ? | PASS | 7493 | 2001-07-06 | f98f3575 | 2026-12-05 | |
 | [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | ? | PASS | 2167 | 1995-03-03 | 3f18194b | 2026-12-05 | |
 | [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | ? | FAIL | 2265 | 2000-04-14 | 07160bda | 2026-12-05 | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
-| [jst](http://aminet.net/game/patch/jst.lha) | ? | PASS | | | | | |
+| [jst](http://aminet.net/game/patch/jst.lha) | ? | PASS | 7194 | 2001-03-24 | f9eb2c85 | 2026-12-05 | |
 | [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | ? | FAIL | | | | | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
 | [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | ? | PASS | | | | | |
