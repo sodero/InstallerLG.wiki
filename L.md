@@ -74,7 +74,7 @@
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS | 1904 | 1999-02-09 | aa7e395a | 2026-12-05 | |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | 2238 | 1997-11-17 | cc02542a | 2026-12-05 | |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | FAIL | 1996 | 1996-12-07 | f4d74d8c | 2026-12-05 | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
-| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | | | | | |
+| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | 2238 | 2001-04-26 | 96a75aa9 | 2026-12-05 | |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | PASS | | | | | |
 | [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | PASS | | | | | |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | PASS | | | | | |
