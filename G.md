@@ -90,7 +90,7 @@
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | PASS | |
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS | PASS | |
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | PASS | |
-| [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | ? | |
+| [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | PASS | |
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? | |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | ? | |
 | [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | ? | |
