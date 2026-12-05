@@ -62,7 +62,7 @@
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | PASS | |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | PASS | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS | |
-| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | ? | |
+| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS | |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | ? | |
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | ? | |
 | [Emperor](http://aminet.net/dev/c/Emperor.lha) | ? | ? | |
