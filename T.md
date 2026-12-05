@@ -121,6 +121,7 @@
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | PASS | 3221 | 2001-03-24 | 3a20862b | 2026-12-05 | |
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | PASS | 2279 | 2003-11-09 | 61d6028b | 2026-12-05 | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | ? | FAIL | 1996 | 1998-01-07 | fcef69c5 | 2026-12-05 | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
+| [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | ? | PASS | 2467 | 2021-03-16 | 99772636 | 2026-12-06 | |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | PASS | 1951 | 1998-05-28 | f656d540 | 2026-12-05 | |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS | 2977 | 1997-03-02 | 76b7f2b9 | 2026-12-05 | |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | PASS | 2895 | 1996-11-17 | 84d735be | 2026-12-05 | |
