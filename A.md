@@ -28,7 +28,7 @@
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS | |
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS | |
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | ? | |
-| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | ? | |
+| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | PASS | |
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | ? | |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | ? | |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | ? | |
