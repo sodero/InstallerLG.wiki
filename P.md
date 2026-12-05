@@ -113,7 +113,7 @@
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS | |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | ? | |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | ? | |
-| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | ? | |
+| [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | ? | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | ? | |
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | ? | (set) embedded in (choices). |
