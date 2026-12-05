@@ -104,7 +104,7 @@
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS | |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | FAIL | Syntax: Install.deutsch line 6: unexpected SET. (+1 more) |
-| [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | ? | |
+| [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | PASS | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | ? | |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | ? | |
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | |
