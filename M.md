@@ -249,7 +249,7 @@
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | ? | |
-| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | ? | |
+| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | ? | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | ? | |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | ? | ? | |
