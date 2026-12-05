@@ -28,6 +28,7 @@
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS | 2308 | 1998-07-17 | 48f92ebd | 2026-12-05 | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | PASS | 2528 | 1999-02-09 | c6437ecd | 2026-12-05 | |
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS | PASS | 2503 | 1997-09-13 | fbd0dafb | 2026-12-05 | |
+| [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | ? | PASS | 2250 | 2026-10-31 | d2f00938 | 2026-12-06 | |
 | [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | PASS | 3508 | 2012-08-26 | 64a276e0 | 2026-12-05 | |
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | FAIL | 3916 | 1999-04-26 | f1c8a633 | 2026-12-05 | Syntax: Install line 20: unexpected NOT. |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | FAIL | 3013 | 1999-04-29 | 287af5da | 2026-12-05 | Syntax: Install line 20: unexpected NOT. |
