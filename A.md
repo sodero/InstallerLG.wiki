@@ -263,7 +263,7 @@
 | [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | ? | PASS | |
 | [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | ? | PASS | |
 | [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | PASS | |
-| [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS | ? | |
+| [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS | PASS | |
 | [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | PASS | |
 | [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | PASS | |
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | |
