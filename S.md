@@ -29,7 +29,7 @@
 | [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS | PASS | |
 | [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | SUCCESS | PASS | |
 | [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | SUCCESS | PASS | |
-| [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS | ? | |
+| [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS | PASS | |
 | [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | SUCCESS | ? | |
 | [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | ? | |
 | [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | ? | |
