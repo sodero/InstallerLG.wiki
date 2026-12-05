@@ -179,7 +179,7 @@
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS | b7e5eaa7 | 2026-12-05 | |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS | 348906d8 | 2026-12-05 | |
 | [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | PASS | 98d775c4 | 2026-12-05 | |
-| [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | | | |
+| [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | 1c0edf07 | 2026-12-05 | |
 | [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS | | | |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS | | | |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | PASS | | | |
