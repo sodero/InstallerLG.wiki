@@ -256,7 +256,7 @@
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | b32e62bc | 2026-12-05 | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS | e2b33968 | 2026-12-05 | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS | | | |
-| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | PASS | | | |
+| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | PASS | ae1ff782 | 2026-12-05 | |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | PASS | | | |
 | [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | PASS | | | |
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | PASS | | | |
