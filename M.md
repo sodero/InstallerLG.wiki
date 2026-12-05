@@ -197,7 +197,7 @@
 | [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | PASS | |
 | [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | PASS | |
 | [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | PASS | |
-| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | ? | |
+| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | PASS | |
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | ? | |
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | ? | |
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | ? | |
