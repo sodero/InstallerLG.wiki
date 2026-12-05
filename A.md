@@ -341,7 +341,7 @@
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS | |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS | |
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | |
-| [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | ? | |
+| [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | |
 | [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | ? | |
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | ? | |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | ? | |
