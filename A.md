@@ -182,7 +182,7 @@
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | 2591 | 1996-01-28 | 1c0edf07 | 2026-12-05 | |
 | [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS | 2484 | 1996-12-29 | 38952bb3 | 2026-12-05 | |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS | 9559 | 2001-03-10 | cc62c156 | 2026-12-05 | |
-| [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | PASS | | | 40059913 | 2026-12-05 | |
+| [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS | PASS | 7231 | 2003-03-08 | 40059913 | 2026-12-05 | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS | | | 669e8d93 | 2026-12-05 | |
 | [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS | PASS | | | 26d193eb | 2026-12-05 | |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | | | 862845f4 | 2026-12-05 | |
