@@ -89,7 +89,7 @@
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS | |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | ? | |
-| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | ? | |
+| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | ? | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | ? | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | ? | |
