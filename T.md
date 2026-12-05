@@ -146,7 +146,7 @@
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS | |
 | [translator42](http://aminet.net/util/libs/translator42.lha) | ? | PASS | |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | ? | |
-| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | ? | |
+| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | PASS | |
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | ? | |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | ? | |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | ? | |
