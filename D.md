@@ -87,7 +87,7 @@
 | [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | ? | PASS | 7798 | 1996-06-29 | 4687d77a | 2026-12-05 | |
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | PASS | 8398 | 1996-10-26 | 2db26511 | 2026-12-05 | |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | PASS | 8600 | 1997-05-30 | 25deef16 | 2026-12-05 | |
-| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS | | | | | |
+| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS | 7320 | 1998-06-15 | ff15e31f | 2026-12-05 | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS | | | | | |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS | | | | | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | PASS | | | | | |
