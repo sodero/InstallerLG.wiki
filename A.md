@@ -253,7 +253,7 @@
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | fecd192c | 2026-12-05 | Syntax: Install line 43: unexpected '(', expecting ')'. |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | e3bbce82 | 2026-12-05 | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS | 61d07c24 | 2026-12-05 | |
-| [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | | | |
+| [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | b32e62bc | 2026-12-05 | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS | | | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS | | | |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | PASS | | | |
