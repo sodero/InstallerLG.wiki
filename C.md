@@ -107,7 +107,7 @@
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | PASS | |
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | PASS | |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS | PASS | |
-| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | ? | |
+| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | PASS | |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | ? | |
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | ? | ? | |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | ? | |
