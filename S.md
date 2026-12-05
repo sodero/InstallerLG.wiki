@@ -160,7 +160,7 @@
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | PASS | 2264 | 1995-05-11 | 5a86176a | 2026-12-05 | |
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | 2960 | 2020-03-20 | af2567de | 2026-12-05 | |
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | PASS | 2889 | 2000-01-03 | 0a95ca47 | 2026-12-05 | Sound isn't supported. |
-| [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS | | | | | |
+| [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS | 2422 | 1996-12-05 | ce7c3671 | 2026-12-05 | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | | | | | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | | | | | |
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | | | | | |
