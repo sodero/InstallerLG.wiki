@@ -136,7 +136,7 @@
 | [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | PASS | 2671 | 1996-06-14 | 80f2d873 | 2026-12-05 | |
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | PASS | 2778 | 2001-10-27 | 361d56a7 | 2026-12-05 | |
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | PASS | 2148 | 1995-03-19 | 7a443701 | 2026-12-05 | |
-| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS | | | | | |
+| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS | 2174 | 1996-10-29 | 3cd85e00 | 2026-12-05 | |
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS | PASS | | | | | |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | | | | | |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | | | | | |
