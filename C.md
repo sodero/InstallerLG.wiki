@@ -38,7 +38,7 @@
 | [CP](http://aminet.net/misc/kids/CP.lha) | ? | PASS | cb7b5141 | 2026-12-05 | |
 | [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | PASS | 03f3b4dd | 2026-12-05 | |
 | [CV101](http://aminet.net/util/boot/CV101.lha) | SUCCESS | PASS | | | |
-| [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | | | |
+| [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | 42c22341 | 2026-12-05 | |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | | | |
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | | | |
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | | | |
