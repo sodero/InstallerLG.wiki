@@ -22,6 +22,7 @@
 | [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | 2320 | 2000-06-28 | c51ebb13 | 2026-12-05 | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS | 2502 | 1999-01-06 | d1969eae | 2026-12-05 | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS | 2278 | 1993-07-03 | bd9b4dcd | 2026-12-05 | |
+| [keen4](http://aminet.net/game/jump/keen4.lha) | ? | FAIL | 800 | 2026-10-01 | f4248a78 | 2026-12-06 | Syntax: Install line 60: unexpected SYM, expecting ')' at '`'. |
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS | 1809 | 1999-02-09 | 6ac13944 | 2026-12-05 | |
 | [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | PASS | 1894 | 1999-02-09 | 0f2e5cea | 2026-12-05 | |
 | [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | PASS | 2255 | 1996-09-13 | 9ac40bf7 | 2026-12-05 | |
