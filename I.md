@@ -75,7 +75,7 @@
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL | Syntax: Install_AmiTCP line 57: unexpected DEFAULT. |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | |
-| [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | ? | |
+| [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS | |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | FAIL | Syntax: InstallerGen_Project line 1: unexpected SYM, expecting '(' at 'InstallerGen'. |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | |
