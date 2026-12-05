@@ -127,7 +127,7 @@
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | PASS | |
 | [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | ? | PASS | |
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS | |
-| [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | ? | |
+| [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | PASS | |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | ? | |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | ? | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | ? | |
