@@ -89,7 +89,7 @@
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | cc038a0e | 2026-12-05 | |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | | | |
 | [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | bfd06ebc | 2026-12-05 | |
-| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | | | |
+| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | 61ce8814 | 2026-12-05 | |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | | | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | | | |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | | | |
