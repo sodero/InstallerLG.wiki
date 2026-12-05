@@ -344,7 +344,7 @@
 | [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | |
 | [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS | |
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | |
-| [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | ? | |
+| [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | PASS | |
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | ? | |
 | [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | ? | |
 | [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | ? | |
