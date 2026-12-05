@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | PASS | 2207 | 1999-01-10 | d292a52e | 2026-12-05 | |
 | [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | ? | PASS | 2816 | 2006-08-16 | 86afb425 | 2026-12-05 | |
-| [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | PASS | | | | | |
+| [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | PASS | 2161 | 2003-08-03 | 76bd0bc9 | 2026-12-05 | |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | PASS | | | | | |
 | [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | ? | PASS | | | | | |
 | [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | ? | FAIL | | | | | Syntax: Install-UMS line 1617: unexpected SET. |
