@@ -87,7 +87,7 @@
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS | |
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | |
-| [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | ? | |
+| [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS | |
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | ? | |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | ? | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | ? | |
