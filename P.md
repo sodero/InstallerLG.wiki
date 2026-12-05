@@ -202,7 +202,7 @@
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS | 2114 | 1998-03-26 | 5cd755e3 | 2026-12-05 | |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS | 2041 | 1998-11-03 | b7701359 | 2026-12-05 | |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | PASS | 2161 | 1999-10-27 | e6ab6d1d | 2026-12-05 | |
-| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | | | | | |
+| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? | 2074 | 1994-05-19 | a96f9412 | 2026-12-05 | |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS | | | | | |
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | PASS | | | | | |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | PASS | | | | | |
