@@ -29,7 +29,7 @@
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | |
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | ? | |
-| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | ? | |
+| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | ? | |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | ? | |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | ? | |
