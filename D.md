@@ -55,7 +55,7 @@
 | [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | ? | FAIL | 3109 | 2008-05-18 | c62f25c2 | 2026-12-05 | Syntax: Opus_Patch580-581 line 102: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | FAIL | 3040 | 2008-05-18 | e637d2a1 | 2026-12-05 | Syntax: Opus_Patch581-582 line 106: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | PASS | 2285 | 1996-09-11 | 4275fa80 | 2026-12-05 | |
-| [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | FAIL | | | | | Syntax: Install_DRAFU line 59: unexpected SET. |
+| [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | FAIL | 2070 | 1998-10-14 | d4f23548 | 2026-12-05 | Syntax: Install_DRAFU line 59: unexpected SET. |
 | [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | PASS | | | | | |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | PASS | | | | | |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | PASS | | | | | |
