@@ -85,7 +85,7 @@
 | [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | PASS | |
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? | |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | ? | |
-| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | ? | |
+| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS | |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | ? | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | ? | |
