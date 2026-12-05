@@ -41,7 +41,7 @@
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS | 2396 | 1997-12-06 | b7dde8e6 | 2026-12-05 | |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS | 8247 | 2000-06-04 | 5daf94d1 | 2026-12-05 | |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | PASS | 5776 | 1999-07-18 | 531eb2af | 2026-12-05 | |
-| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | PASS | | | | | |
+| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | PASS | 2445 | 2016-01-17 | 930bf52a | 2026-12-05 | |
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | PASS | | | | | |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | FAIL | | | | | Syntax: Install_PPMS line 140: unexpected COMMAND. |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | PASS | | | | | |
