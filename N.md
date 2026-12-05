@@ -29,7 +29,7 @@
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | PASS | |
-| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | ? | |
+| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | PASS | |
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | ? | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | ? | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | ? | |
