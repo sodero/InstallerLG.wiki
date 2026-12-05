@@ -105,7 +105,7 @@
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | PASS | 2844 | 2004-06-06 | 030075b9 | 2026-12-05 | |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | 7683 | 2008-09-26 | 42b5e7e6 | 2026-12-05 | |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS | 2650 | 2005-07-30 | 20d6cd64 | 2026-12-05 | |
-| [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | | | | | |
+| [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | 3259 | 1996-06-10 | 0b9be66d | 2026-12-05 | |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | | | | | |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS | | | | | |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | | | | | |
