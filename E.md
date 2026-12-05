@@ -15,7 +15,7 @@
 | [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | ? | ? | 3745 | 1995-07-04 | f6daaaf5 | 2026-12-05 | |
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS | 2139 | 1995-10-29 | a5076483 | 2026-12-05 | |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS | PASS | 2407 | 1997-04-02 | 4d9f7283 | 2026-12-05 | |
-| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | PASS | | | | | |
+| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | PASS | 2423 | 1997-06-25 | 28c4bd84 | 2026-12-05 | |
 | [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS | PASS | | | | | |
 | [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | SUCCESS | PASS | | | | | |
 | [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | SUCCESS | PASS | | | | | |
