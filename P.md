@@ -90,7 +90,7 @@
 | [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | SUCCESS | PASS | |
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | PASS | |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | PASS | |
-| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | ? | |
+| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS | |
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | ? | |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | ? | |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | ? | |
