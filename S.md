@@ -242,7 +242,7 @@
 | [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | ? | PASS | |
 | [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | SUCCESS | PASS | |
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | PASS | |
-| [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | SUCCESS | ? | |
+| [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | SUCCESS | PASS | |
 | [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | |
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | ? | |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | ? | |
