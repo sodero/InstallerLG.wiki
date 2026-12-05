@@ -248,7 +248,7 @@
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | |
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
-| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | ? | |
+| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS | |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
