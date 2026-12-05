@@ -220,7 +220,7 @@
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | |
 | [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | |
-| [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | ? | |
+| [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | FAIL | Syntax: Files_for_install/rmh/install line 7: unexpected HELP. (+1 more) |
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS | |
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | PASS | |
