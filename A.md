@@ -25,7 +25,7 @@
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | FAIL | b83a4420 | 2026-12-05 | Syntax: Install_AEMail line 515: unexpected HELP. |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL | 5de7232f | 2026-12-05 | Syntax: InstallAEP line 197: unexpected '+', expecting ')'. |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | PASS | 07dfce9c | 2026-12-05 | |
-| [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS | | | |
+| [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS | 6bed5c7a | 2026-12-05 | |
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS | | | |
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | PASS | | | |
 | [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | PASS | | | |
