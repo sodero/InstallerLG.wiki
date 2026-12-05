@@ -83,7 +83,7 @@
 | [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS | |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS | |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS | PASS | |
-| [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | ? | |
+| [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS | |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS | |
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | |
