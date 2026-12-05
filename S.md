@@ -304,7 +304,7 @@
 | [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS | 2876 | 2001-03-24 | 1b821129 | 2026-12-05 | |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS | 2080 | 1997-04-02 | 719cad0c | 2026-12-05 | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | PASS | 2312 | 1996-10-10 | 44dba258 | 2026-12-05 | |
-| [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS | | | | | |
+| [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS | 1920 | 1998-04-04 | 893cb4f3 | 2026-12-05 | |
 | [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS | | | | | |
 | [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | SUCCESS | PASS | | | | | |
 | [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | | | | | |
