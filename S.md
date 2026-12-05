@@ -96,7 +96,7 @@
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | |
-| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | ? | |
+| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | PASS | |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | ? | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | ? | |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | ? | |
