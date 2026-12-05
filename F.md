@@ -136,7 +136,7 @@
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | FAIL | Syntax: Install-Flashback line 46: unexpected HELP. |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS | |
 | [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | ? | |
-| [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | ? | |
+| [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | PASS | |
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | ? | |
 | [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | ? | |
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | ? | |
