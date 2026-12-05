@@ -142,7 +142,7 @@
 | [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | PASS | 405c3b1e | 2026-12-05 | |
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | PASS | 4c82d590 | 2026-12-05 | |
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS | e7d0fb75 | 2026-12-05 | |
-| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | | | |
+| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | e1971cad | 2026-12-05 | |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | PASS | | | |
 | [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | | | |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | PASS | | | |
