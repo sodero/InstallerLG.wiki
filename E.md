@@ -129,7 +129,7 @@
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | ? | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | |
-| [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | ? | |
+| [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | FAIL | Syntax: Execute64.install line 559: unexpected INFOS, expecting ALL. |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | ? | |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? | |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS | ? | |
