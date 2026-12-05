@@ -93,7 +93,7 @@
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | |
-| [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAILURE | ? | (set a "a" "b" "c") |
+| [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAILURE | FAIL | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or ')' at '"Installer program to create a regist...'. (+1 more) |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | ? | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | ? | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | ? | (set) among (copylib) options. |
