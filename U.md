@@ -46,7 +46,7 @@
 | [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS | |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS | |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | ? | PASS | |
-| [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | ? | |
+| [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | PASS | |
 | [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | ? | PASS | |
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | ? | ? | |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | ? | |
