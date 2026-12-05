@@ -39,7 +39,7 @@
 | [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | PASS | 9e7b5797 | 2026-12-05 | |
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | PASS | d94d771c | 2026-12-05 | |
 | [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | 2bb56335 | 2026-12-05 | |
-| [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | | | |
+| [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | f39be065 | 2026-12-05 | |
 | [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS | | | |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | | | |
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | PASS | | | |
