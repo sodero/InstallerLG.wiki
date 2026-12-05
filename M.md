@@ -152,7 +152,7 @@
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | FAILURE | FAIL | Unterminated (dest). Syntax: Install line 99: unexpected '(', expecting ')'. |
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | |
-| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | ? | |
+| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | PASS | |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | ? | |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | ? | |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | ? | |
