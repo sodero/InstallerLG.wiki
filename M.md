@@ -43,7 +43,7 @@
 | [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | ? | | | | | |
 | [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | PASS | 3200 | 2019-03-07 | 610cd400 | 2026-12-05 | |
 | [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | ? | | | | | |
-| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | PASS | 2545 | 1997-12-28 | 061386d0 | 2026-12-05 | |
 | [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | PASS | | | | | |
 | [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | PASS | | | | | |
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | PASS | | | | | |
