@@ -69,7 +69,7 @@
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | 2186 | 1999-05-15 | 9fabddae | 2026-12-05 | |
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | FAIL | 2038 | 1996-11-26 | f4779039 | 2026-12-05 | (default) in (choices). Syntax: Install line 116: unexpected DEFAULT. |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | FAIL | 2063 | 1998-12-21 | 7ef060dd | 2026-12-05 | Syntax: Install-Script line 235: unexpected SET. |
-| [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | | | | | |
+| [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | 1880 | 1994-01-25 | d5a6f2d1 | 2026-12-05 | |
 | [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | | | | | |
 | [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS | | | | | |
 | [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | PASS | | | | | |
