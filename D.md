@@ -179,7 +179,7 @@
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | PASS | |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | PASS | |
 | [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | ? | |
-| [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | ? | |
+| [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | |
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | ? | |
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | ? | |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | ? | |
