@@ -330,7 +330,7 @@
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | PASS | 2987 | 2006-02-03 | f6396a9a | 2026-12-05 | |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | | | | | |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | ? | PASS | | | | | |
-| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | | | | | |
+| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | 2934 | 2002-04-14 | fcf518df | 2026-12-05 | |
 | [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | | | | | |
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS | | | | | |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | | | | | |
