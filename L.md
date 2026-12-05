@@ -12,7 +12,7 @@
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | |
-| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | ? | |
+| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | ? | |
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | ? | |
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | ? | |
