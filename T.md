@@ -132,7 +132,7 @@
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | PASS | |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | PASS | |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | PASS | |
-| [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | ? | |
+| [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | PASS | |
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | ? | |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | ? | |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? | |
