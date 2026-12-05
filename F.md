@@ -20,7 +20,7 @@
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | 1926 | 1998-08-07 | 21c398b1 | 2026-12-05 | |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS | 2178 | 1996-09-12 | 659679c9 | 2026-12-05 | |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | 2805 | 2007-04-01 | e5ba55dc | 2026-12-05 | |
-| [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS | | | | | |
+| [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS | 2619 | 2001-04-08 | 022d4dff | 2026-12-05 | |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | PASS | | | | | |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | PASS | | | | | |
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | PASS | | | | | |
