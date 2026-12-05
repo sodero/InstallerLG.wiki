@@ -119,7 +119,7 @@
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | SUCCESS | PASS | |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | ? | PASS | |
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | ? | ? | |
-| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | ? | |
+| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS | |
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | ? | |
 | [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | ? | |
