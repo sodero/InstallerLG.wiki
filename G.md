@@ -69,6 +69,7 @@
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS | 2128 | 1996-11-26 | 4214592d | 2026-12-05 | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | 2133 | 1996-05-03 | 6750eae6 | 2026-12-05 | |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | 2158 | 2002-01-27 | 0ba82f50 | 2026-12-05 | |
+| [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | ? | PASS | 573 | 2026-10-13 | f2a6174e | 2026-12-06 | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | 3035 | 1999-06-07 | bc961cf1 | 2026-12-05 | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS | 3105 | 1997-09-28 | 25ff32ec | 2026-12-05 | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | 1716 | 1997-01-17 | 318f222e | 2026-12-05 | |
