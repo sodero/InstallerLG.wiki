@@ -21,7 +21,7 @@
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS | |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS | |
-| [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | ? | |
+| [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | PASS | |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | PASS | |
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | ? | |
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | ? | ? | |
