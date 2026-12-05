@@ -66,7 +66,7 @@
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | PASS | 2296 | 1996-06-20 | 32da8d9e | 2026-12-05 | |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | PASS | 1948 | 1994-09-17 | fa41fbc0 | 2026-12-05 | |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | PASS | 1965 | 1995-01-25 | 58cf9d63 | 2026-12-05 | |
-| [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS | PASS | | | | | |
+| [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS | PASS | 4481 | 1996-06-03 | e5f4d12a | 2026-12-05 | |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | PASS | | | | | |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | PASS | | | | | |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | PASS | | | | | |
