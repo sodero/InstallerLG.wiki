@@ -138,7 +138,7 @@
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | PASS | |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | PASS | |
 | [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS | |
-| [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | ? | |
+| [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS | |
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | FAILURE | ? | Unterminated (welcome). |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | ? | |
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | ? | |
