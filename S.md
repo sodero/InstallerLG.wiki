@@ -129,7 +129,7 @@
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS | PASS | |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS | |
 | [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | PASS | |
-| [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | ? | |
+| [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS | |
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | ? | |
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | ? | |
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | ? | |
