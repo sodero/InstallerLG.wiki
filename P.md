@@ -129,7 +129,7 @@
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS | 2022 | 2002-01-03 | 98e206d8 | 2026-12-05 | |
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | PASS | 2637 | 1999-10-30 | 910fedb9 | 2026-12-05 | |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | PASS | 2781 | 2000-10-15 | 051f0277 | 2026-12-05 | |
-| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | PASS | | | | | |
+| [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | PASS | 4077 | 2000-10-31 | 3e3ecab6 | 2026-12-05 | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | PASS | | | | | |
 | [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS | | | | | |
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | PASS | | | | | |
