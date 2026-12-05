@@ -376,7 +376,7 @@
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS | 7686ff2d | 2026-12-05 | |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS | 3d634599 | 2026-12-05 | |
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | PASS | 090d35a2 | 2026-12-05 | |
-| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | | | |
+| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | a15c7b7a | 2026-12-05 | |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | PASS | | | |
 | [aview](http://aminet.net/util/misc/aview.lha) | FAILURE | FAIL | | | Embedded (infos) in (source). Syntax: AView.install line 561: unexpected INFOS, expecting ALL. |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | | | |
