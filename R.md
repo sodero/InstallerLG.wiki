@@ -94,7 +94,7 @@
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | 2420 | 1997-01-17 | e00cee6c | 2026-12-05 | |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | 3187 | 2019-02-14 | 8a47891c | 2026-12-05 | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS | 2094 | 1999-01-01 | f79cab9d | 2026-12-05 | |
-| [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | | | | | |
+| [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | 5064 | 2008-01-03 | 29e8f867 | 2026-12-05 | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS | | | | | |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS | | | | | |
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | | | | | |
