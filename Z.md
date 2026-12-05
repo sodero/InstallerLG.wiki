@@ -14,4 +14,4 @@
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | PASS | |
 | [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | ? | |
-| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | ? | |
+| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | PASS | |
