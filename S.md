@@ -256,7 +256,7 @@
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | 2143 | 2007-12-17 | 8ef7f68a | 2026-12-05 | |
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | 2445 | 2002-03-11 | 6531f1d9 | 2026-12-05 | |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS | 2005 | 1996-01-02 | 14050df6 | 2026-12-05 | |
-| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS | | | | | |
+| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS | 4149 | 1995-06-18 | 280e6a6f | 2026-12-05 | |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | PASS | | | | | |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | PASS | | | | | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | PASS | | | | | |
