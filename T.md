@@ -166,4 +166,4 @@
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | PASS | |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | PASS | |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | ? | PASS | |
-| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | ? | |
+| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | PASS | |
