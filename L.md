@@ -40,7 +40,7 @@
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | PASS | 2529 | 2002-11-09 | c2264fbc | 2026-12-05 | |
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | PASS | 2054 | 2003-01-26 | 9549c3ee | 2026-12-05 | |
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | PASS | 2220 | 1997-04-27 | 43f5999f | 2026-12-05 | |
-| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | PASS | | | | | |
+| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | PASS | 2291 | 1996-06-06 | 42a28499 | 2026-12-05 | |
 | [Login](http://aminet.net/comm/irc/Login.lha) | ? | PASS | | | | | |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | PASS | | | | | |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | | | | | |
