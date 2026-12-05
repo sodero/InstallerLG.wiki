@@ -109,7 +109,7 @@
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | 2030 | 1998-10-14 | 633b3097 | 2026-12-05 | |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS | 2339 | 1996-12-04 | d2ab9ac7 | 2026-12-05 | |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | 2248 | 1998-09-26 | 85f3fe18 | 2026-12-05 | |
-| [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | PASS | | | | | |
+| [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | PASS | 2565 | 2020-03-10 | 009c7850 | 2026-12-05 | |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | PASS | | | | | |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | FAIL | | | | | (all) in (dest). Syntax: Install line 104: unexpected '(', expecting ')'. |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS | | | | | |
