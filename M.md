@@ -308,7 +308,7 @@
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | FAIL | 2217 | 1996-10-04 | 14c49c65 | 2026-12-05 | Syntax: MPLS_Patch_v1.85/Install/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
 | [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | PASS | 2051 | 1996-07-02 | 4e980847 | 2026-12-05 | |
 | [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | PASS | 1799 | 1995-06-20 | 9a13e060 | 2026-12-05 | |
-| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | | | | | |
+| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | 2335 | 1997-02-18 | 737adc3e | 2026-12-05 | |
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | | | | | |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS | | | | | |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | | | | | |
