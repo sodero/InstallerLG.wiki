@@ -95,7 +95,7 @@
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | PASS | 8306 | 2006-03-19 | e8b23d30 | 2026-12-05 | |
 | [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | PASS | 8994 | 1995-09-02 | 5d882289 | 2026-12-05 | |
 | [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? | 8456 | 1993-03-19 | 195aa166 | 2026-12-05 | |
-| [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | PASS | | | | | |
+| [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | PASS | 6643 | 2017-05-12 | 5d06723d | 2026-12-05 | |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? | | | | | |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | PASS | | | | | |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS | | | | | |
