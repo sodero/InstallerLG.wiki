@@ -227,7 +227,7 @@
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS | |
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | |
-| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | ? | |
+| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | ? | |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | ? | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | ? | |
