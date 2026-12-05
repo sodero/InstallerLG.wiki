@@ -26,7 +26,7 @@
 | [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | FAIL | Syntax: Backup_Restore/Backup_Src_V3.20.lha.d/Install/Install-Backup line 238: unexpected STR, expecting '(' or ')' at ''newpath''. (+1 more) |
 | [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | PASS | |
 | [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS | |
-| [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | ? | |
+| [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | PASS | |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | PASS | |
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | PASS | |
 | [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | ? | |
