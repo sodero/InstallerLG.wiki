@@ -59,7 +59,7 @@
 | [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | |
-| [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | ? | |
+| [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | ? | |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | ? | |
 | [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | ? | |
