@@ -128,7 +128,7 @@
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | PASS | 2188 | 1995-05-30 | 6b8bda2a | 2026-12-05 | |
 | [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | PASS | 3196 | 2005-07-30 | 4b7baf39 | 2026-12-05 | |
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | PASS | 5268 | 1996-03-20 | 37eaa436 | 2026-12-05 | |
-| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | FAIL | | | | | Syntax: Update-term4.7 line 67: unexpected ')', expecting end of file. |
+| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | FAIL | 2008 | 1996-11-17 | 528f65a7 | 2026-12-05 | Syntax: Update-term4.7 line 67: unexpected ')', expecting end of file. |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | PASS | 1980 | 1997-01-05 | 6735087b | 2026-12-05 | |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | PASS | | | | | |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | PASS | | | | | |
