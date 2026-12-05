@@ -226,7 +226,7 @@
 | [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | PASS | 2516 | 1994-06-23 | e6022413 | 2026-12-05 | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS | 2070 | 1995-02-18 | acacb839 | 2026-12-05 | |
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | 2212 | 2005-10-01 | 92b6622d | 2026-12-05 | |
-| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | | | | | |
+| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | 1767 | 2000-01-04 | a885b44a | 2026-12-05 | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | | | | | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | | | | | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | | | | | |
