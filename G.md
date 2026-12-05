@@ -78,7 +78,7 @@
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | 2279 | 1999-11-05 | 6bc94250 | 2026-12-05 | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | 2540 | 2000-03-22 | c38e4d11 | 2026-12-05 | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | PASS | 2631 | 2003-09-21 | 1038892f | 2026-12-05 | |
-| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS | | | | | |
+| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS | 2167 | 1995-12-05 | f38306b2 | 2026-12-05 | |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | | | | | |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS | | | | | |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | | | | | |
