@@ -79,6 +79,7 @@
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | FAIL | 3570 | 1997-12-01 | f69a57ac | 2026-12-05 | Syntax: PictureDT-V43/Install line 202: unexpected DEST, expecting ALL. |
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | PASS | 1896 | 1997-08-20 | 0a1e482e | 2026-12-05 | |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | PASS | 2538 | 2004-04-12 | e3d9dd0c | 2026-12-05 | |
+| [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | ? | PASS | 292 | 2026-11-30 | d2f1bc5c | 2026-12-06 | |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | 1976 | 1995-12-06 | b1900193 | 2026-12-05 | |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | 2046 | 1997-12-24 | 273ee546 | 2026-12-05 | |
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | 2857 | 2001-08-05 | 6adae758 | 2026-12-05 | |
