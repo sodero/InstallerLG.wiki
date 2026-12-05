@@ -38,7 +38,7 @@
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | ? | PASS | 2680 | 2005-11-24 | 5912eaaa | 2026-12-05 | |
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? | 1973 | 1994-05-19 | 8f03972c | 2026-12-05 | |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | PASS | 1812 | 1999-02-22 | bdd2f804 | 2026-12-05 | |
-| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS | | | | | |
+| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS | 1860 | 1996-03-25 | 4850b529 | 2026-12-05 | |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | PASS | | | | | |
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS | | | | | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | | | | | |
