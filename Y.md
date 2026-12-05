@@ -7,7 +7,7 @@
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | FAIL | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | ? | ? | |
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | FAIL | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
-| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | ? | ? | |
+| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | ? | FAIL | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | ? | |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | ? | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | ? | |
