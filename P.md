@@ -38,7 +38,7 @@
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | PASS | 3657 | 1997-10-27 | 552364ec | 2026-12-05 | |
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | PASS | 2312 | 1997-12-06 | bf44bae2 | 2026-12-05 | |
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | PASS | 2489 | 1997-12-06 | f069069d | 2026-12-05 | |
-| [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS | | | | | |
+| [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS | 2396 | 1997-12-06 | b7dde8e6 | 2026-12-05 | |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS | | | | | |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | PASS | | | | | |
 | [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | PASS | | | | | |
