@@ -46,7 +46,7 @@
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | ? | |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | PASS | |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | PASS | |
-| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | ? | |
+| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | |
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | ? | |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | ? | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | ? | |
