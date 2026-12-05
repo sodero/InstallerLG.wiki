@@ -79,7 +79,7 @@
 | [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | PASS | |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | PASS | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | PASS | |
-| [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | ? | |
+| [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | PASS | |
 | [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | ? | ? | |
 | [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | ? | ? | |
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | ? | ? | |
