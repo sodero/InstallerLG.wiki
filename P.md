@@ -62,7 +62,7 @@
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS | 3688 | 1993-11-13 | af2c5d1a | 2026-12-05 | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | 2602 | 1995-11-17 | e140d502 | 2026-12-05 | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS | 3754 | 2002-01-07 | fa212bf4 | 2026-12-05 | |
-| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | | | | | |
+| [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | 2125 | 1995-05-31 | 20da10c8 | 2026-12-05 | |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | | | | | |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | | | | | |
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | | | | | |
