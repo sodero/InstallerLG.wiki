@@ -6,6 +6,7 @@
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | FAIL | 2116 | 1996-08-27 | cbfc344b | 2026-12-05 | (set) in (copyfiles). Syntax: Install_KFracPlus.script line 9: unexpected SET. |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | 2469 | 1996-03-08 | 4888b8ad | 2026-12-05 | |
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | 2377 | 2002-06-10 | a978e361 | 2026-12-05 | |
+| [Kens-Labyrinth](http://aminet.net/game/shoot/Kens-Labyrinth.lha) | ? | PASS | 764 | 2026-10-01 | 8854f8f7 | 2026-12-06 | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | 2026 | 1998-02-05 | 048c79c8 | 2026-12-05 | |
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | 2394 | 1999-10-14 | 4331f738 | 2026-12-05 | |
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | 2400 | 2001-04-23 | aca546d1 | 2026-12-05 | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
