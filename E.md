@@ -7,7 +7,7 @@
 | [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | PASS | |
 | [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | ? | PASS | |
 | [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | ? | PASS | |
-| [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | ? | ? | |
+| [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | ? | PASS | |
 | [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | ? | ? | |
 | [EDm_game](http://aminet.net/game/role/EDm_game.lha) | ? | ? | |
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | ? | |
