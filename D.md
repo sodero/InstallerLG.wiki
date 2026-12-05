@@ -62,7 +62,7 @@
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | FAIL | Syntax: MakeDrivers line 1554: unexpected DEFAULT. |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | PASS | |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | |
-| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | ? | |
+| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | PASS | |
 | [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | ? | |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | ? | |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | ? | |
