@@ -343,7 +343,7 @@
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | |
 | [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | |
 | [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS | |
-| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | ? | |
+| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | ? | |
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | ? | |
 | [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS | ? | |
