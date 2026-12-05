@@ -121,7 +121,7 @@
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | 2432 | 1996-07-13 | 7d94c5a2 | 2026-12-05 | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | 2360 | 2001-01-17 | 0944900f | 2026-12-05 | |
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | PASS | 2609 | 2000-03-29 | b97a9fad | 2026-12-05 | |
-| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | | | | | |
+| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | 2363 | 2000-05-21 | 00546ae5 | 2026-12-05 | |
 | [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | PASS | | | | | |
 | [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | PASS | | | | | |
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | PASS | | | | | |
