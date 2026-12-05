@@ -18,7 +18,7 @@
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | PASS | |
 | [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | PASS | |
 | [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | PASS | |
-| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | ? | |
+| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | PASS | |
 | [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | ? | ? | |
 | [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | ? | ? | |
 | [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | ? | ? | |
