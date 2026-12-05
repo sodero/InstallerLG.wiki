@@ -84,7 +84,7 @@
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | 1892 | 1995-12-21 | 125a3ad5 | 2026-12-05 | |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | 2615 | 1999-01-23 | 6b4fc747 | 2026-12-05 | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | PASS | | | | | |
-| [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | | | | | |
+| [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | 2550 | 2002-03-11 | d0558eef | 2026-12-05 | |
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | PASS | | | | | |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | PASS | | | | | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | PASS | | | | | |
