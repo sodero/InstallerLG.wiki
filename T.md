@@ -153,7 +153,7 @@
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS | |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | PASS | |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | ? | |
-| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | ? | |
+| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | PASS | |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | ? | |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | ? | |
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | ? | |
