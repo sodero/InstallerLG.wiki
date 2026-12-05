@@ -89,7 +89,7 @@
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | PASS | 8600 | 1997-05-30 | 25deef16 | 2026-12-05 | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS | 7320 | 1998-06-15 | ff15e31f | 2026-12-05 | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS | 4247 | 2000-09-15 | 921283c1 | 2026-12-05 | |
-| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS | | | | | |
+| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS | 2617 | 1997-05-27 | c97537f9 | 2026-12-05 | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | PASS | | | | | |
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS | | | | | |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | PASS | | | | | |
