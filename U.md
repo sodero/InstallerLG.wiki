@@ -38,7 +38,7 @@
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | ? | PASS | |
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? | |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | PASS | |
-| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | ? | |
+| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS | |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | ? | |
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | ? | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | |
