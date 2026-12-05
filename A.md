@@ -88,7 +88,7 @@
 | [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | 7d305d7f | 2026-12-05 | |
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | cc038a0e | 2026-12-05 | |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | | | |
-| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | | | |
+| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | bfd06ebc | 2026-12-05 | |
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | | | |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | | | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | | | |
