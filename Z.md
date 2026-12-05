@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | ? | |
+| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS | PASS | |
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | ? | |
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | ? | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | ? | |
