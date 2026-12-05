@@ -345,7 +345,7 @@
 | [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | PASS | |
 | [strange68K](http://aminet.net/comm/www/strange68K.lha) | ? | ? | |
 | [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | SUCCESS | ? | |
-| [streamer](http://aminet.net/comm/www/streamer.lha) | ? | ? | |
+| [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS | |
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | ? | ? | |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | ? | |
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | ? | |
