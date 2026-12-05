@@ -64,7 +64,7 @@
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | |
 | [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | PASS | |
 | [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | PASS | |
-| [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | ? | |
+| [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | PASS | |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | ? | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | ? | |
 | [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | ? | |
