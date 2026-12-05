@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
 | [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | ? | |
-| [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | ? | |
+| [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | PASS | |
 | [ON](http://aminet.net/comm/irc/ON.lha) | ? | ? | |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | ? | |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | ? | |
