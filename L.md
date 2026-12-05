@@ -20,7 +20,7 @@
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | |
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS | |
-| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | ? | |
+| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | PASS | |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | ? | |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | ? | |
