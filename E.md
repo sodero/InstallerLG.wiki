@@ -77,7 +77,7 @@
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | PASS | |
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | |
-| [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | ? | |
+| [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | ? | |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | ? | |
