@@ -170,7 +170,7 @@
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | ? | |
 | [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | ? | PASS | |
-| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | ? | |
+| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS | |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | ? | ? | |
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | ? | |
 | [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS | ? | |
