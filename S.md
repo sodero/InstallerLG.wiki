@@ -260,7 +260,7 @@
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | PASS | |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | PASS | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | PASS | |
-| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | ? | |
+| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | PASS | |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS | ? | |
 | [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | ? | |
 | [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS | ? | |
