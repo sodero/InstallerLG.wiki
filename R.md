@@ -30,7 +30,7 @@
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | 1957 | 1997-10-04 | a725a1a5 | 2026-12-05 | |
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | 2176 | 1994-06-09 | 4d348d62 | 2026-12-05 | |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | 2615 | 1995-07-06 | 30d8c420 | 2026-12-05 | |
-| [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | | | | | |
+| [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | 2147 | 1998-09-24 | 3670bd82 | 2026-12-05 | |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | | | | | |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS | | | | | |
 | [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | | | | | |
