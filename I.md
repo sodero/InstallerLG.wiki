@@ -81,7 +81,7 @@
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | SUCCESS | PASS | |
-| [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | ? | |
+| [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | FAIL | Syntax: Install line 2: unexpected '/', expecting '('. (+1 more) |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS | |
 | [Installer](http://aminet.net/util/misc/Installer.lha) | ? | ? | |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | ? | ? | |
