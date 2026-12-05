@@ -68,7 +68,7 @@
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | PASS | 2585 | 1996-09-03 | b60a4158 | 2026-12-05 | |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | PASS | 2514 | 2000-03-27 | 2a424bf8 | 2026-12-05 | |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | ? | PASS | 2113 | 2000-11-24 | 9cfc4e7a | 2026-12-05 | |
-| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | PASS | | | | | |
+| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | PASS | 2096 | 2000-11-21 | a2f905f3 | 2026-12-05 | |
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | SUCCESS | PASS | 7243 | 2001-01-29 | 1c97464d | 2026-12-05 | |
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | ? | PASS | | | | | |
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | | | | | |
