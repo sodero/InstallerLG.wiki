@@ -45,7 +45,7 @@
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? | |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | PASS | |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | ? | ? | |
-| [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | ? | ? | |
+| [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | ? | FAIL | Syntax: WhizzHD-Install line 82: unexpected CAT. |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | ? | ? | |
 | [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS | ? | |
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | ? | |
