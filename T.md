@@ -17,7 +17,7 @@
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | PASS | 4202 | 1998-05-11 | bc7fb9fa | 2026-12-05 | |
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | PASS | 2600 | 1996-08-21 | d89db7bd | 2026-12-05 | |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | ? | PASS | 2307 | 1997-09-16 | 293a1050 | 2026-12-05 | |
-| [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | PASS | | | | | |
+| [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | PASS | 2472 | 2007-01-01 | dd44ecc2 | 2026-12-05 | |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | PASS | | | | | |
 | [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS | PASS | | | | | |
 | [THE](http://aminet.net/util/wb/THE.lha) | ? | PASS | | | | | |
