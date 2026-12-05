@@ -78,7 +78,7 @@
 | [backclock](http://aminet.net/util/time/backclock.lha) | ? | ? | |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | ? | |
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS | |
-| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | ? | |
+| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | |
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | ? | |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | ? | |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | ? | ? | |
