@@ -72,7 +72,7 @@
 | [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | PASS | |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS | |
 | [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | ? | |
-| [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | ? | |
+| [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | PASS | |
 | [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | PASS | |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | ? | |
 | [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | ? | ? | |
