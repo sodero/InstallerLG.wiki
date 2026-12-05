@@ -361,7 +361,7 @@
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | |
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | ? | |
-| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | ? | |
+| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS | |
 | [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS | |
 | [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | ? | |
