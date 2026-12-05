@@ -162,7 +162,7 @@
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS | |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS | ? | |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | ? | |
-| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | ? | |
+| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | PASS | |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | |
 | [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | ? | |
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | |
