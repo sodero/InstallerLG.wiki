@@ -12,7 +12,7 @@
 | [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | SUCCESS | PASS | |
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | ? | PASS | |
 | [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | PASS | |
-| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | ? | |
+| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | PASS | |
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | ? | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | ? | |
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | ? | |
