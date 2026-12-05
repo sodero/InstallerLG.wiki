@@ -166,7 +166,7 @@
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS | |
 | [capus2](http://aminet.net/dev/e/capus2.lha) | ? | ? | |
-| [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | ? | |
+| [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS | |
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | ? | |
 | [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | ? | ? | |
