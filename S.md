@@ -331,7 +331,7 @@
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | ? | |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | ? | |
-| [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | ? | |
+| [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS | |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | ? | |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | ? | |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | ? | |
