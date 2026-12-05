@@ -147,7 +147,7 @@
 | [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | FAIL | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | ? | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | ? | |
-| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | ? | |
+| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | FAILURE | ? | Reserved keyword (reboot) as variable name. |
 | [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | ? | |
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | SUCCESS | ? | |
