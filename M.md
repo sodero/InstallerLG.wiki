@@ -28,7 +28,7 @@
 | [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | PASS | 4337 | 1997-03-21 | a8d35c85 | 2026-12-05 | |
 | [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | PASS | 4130 | 1998-07-29 | bfd42c08 | 2026-12-05 | |
 | [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS | PASS | 2658 | 1996-09-11 | 63372504 | 2026-12-05 | |
-| [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS | PASS | | | | | |
+| [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS | PASS | 2897 | 1998-10-06 | 0da92967 | 2026-12-05 | |
 | [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | SUCCESS | PASS | | | | | |
 | [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS | PASS | | | | | |
 | [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | SUCCESS | ? | | | | | |
