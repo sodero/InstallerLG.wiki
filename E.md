@@ -80,7 +80,7 @@
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | ? | |
-| [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | ? | |
+| [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS | |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | ? | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | ? | |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | ? | |
