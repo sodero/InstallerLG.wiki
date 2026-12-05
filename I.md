@@ -100,7 +100,7 @@
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS | 3564 | 1996-05-21 | fb3c8ba2 | 2026-12-05 | |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | PASS | 7814 | 2006-06-26 | b0328f30 | 2026-12-05 | |
 | [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | ? | ? | 7685 | 2006-06-26 | 7ef55fdb | 2026-12-05 | |
-| [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | PASS | | | | | |
+| [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | PASS | 7666 | 2006-06-26 | cefb4874 | 2026-12-05 | |
 | [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | ? | ? | | | | | |
 | [icdb](http://aminet.net/biz/dbase/icdb.lha) | ? | PASS | | | | | |
 | [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | PASS | | | | | |
