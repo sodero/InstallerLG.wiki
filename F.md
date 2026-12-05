@@ -5,7 +5,7 @@
 | [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | ? | PASS | |
 | [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | ? | PASS | |
 | [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | ? | PASS | |
-| [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | ? | ? | |
+| [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | ? | PASS | |
 | [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | ? | PASS | |
 | [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS | |
 | [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | ? | |
