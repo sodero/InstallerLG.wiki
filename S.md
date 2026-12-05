@@ -182,7 +182,7 @@
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | PASS | |
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | ? | |
 | [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | ? | |
-| [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | ? | |
+| [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | PASS | |
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | ? | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS | ? | |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | ? | |
