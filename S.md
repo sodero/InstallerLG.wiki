@@ -296,7 +296,7 @@
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS | |
 | [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | ? | PASS | |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS | PASS | |
-| [sguard](http://aminet.net/util/time/sguard.lha) | ? | ? | |
+| [sguard](http://aminet.net/util/time/sguard.lha) | ? | PASS | |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS | |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | ? | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | ? | |
