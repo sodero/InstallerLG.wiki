@@ -73,7 +73,7 @@
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | PASS | |
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | PASS | |
-| [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | ? | |
+| [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | PASS | |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | PASS | |
 | [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | ? | |
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS | ? | |
