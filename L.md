@@ -29,7 +29,7 @@
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS | |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | PASS | |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | PASS | |
-| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | ? | |
+| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | FAIL | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
 | [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | ? | |
 | [Ling](http://aminet.net/util/misc/Ling.lha) | ? | ? | |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | ? | |
