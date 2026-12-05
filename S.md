@@ -113,7 +113,7 @@
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | FAIL | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | |
-| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | ? | |
+| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | ? | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | ? | |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | ? | |
