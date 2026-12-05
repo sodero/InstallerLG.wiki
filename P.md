@@ -213,7 +213,7 @@
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | PASS | 2196 | 1996-02-13 | 7ce62f3a | 2026-12-05 | |
 | [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | PASS | 2109 | 1998-08-12 | c764ab43 | 2026-12-05 | |
 | [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | PASS | 6498 | 2008-06-29 | 9fdc0c70 | 2026-12-05 | |
-| [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | PASS | | | | | |
+| [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | PASS | 1861 | 1997-04-16 | 625ba780 | 2026-12-05 | |
 | [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS | PASS | | | | | |
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | PASS | | | | | |
 | [prism2](http://aminet.net/driver/net/prism2.lha) | ? | PASS | | | | | |
