@@ -162,7 +162,7 @@
 | [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | ? | PASS | |
 | [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | ? | PASS | |
 | [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | ? | PASS | |
-| [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | ? | ? | |
+| [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | ? | PASS | |
 | [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | ? | ? | |
 | [fw9730r1](http://aminet.net/text/fwrit/fw9730r1.lha) | ? | ? | |
 | [fxPAINT10Demo](http://aminet.net/gfx/edit/fxPAINT10Demo.lha) | ? | ? | |
