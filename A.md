@@ -83,7 +83,7 @@
 | [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | PASS | 3262046c | 2026-12-05 | |
 | [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | PASS | 8fa3cf67 | 2026-12-05 | |
 | [ARead](http://aminet.net/text/show/ARead.lha) | ? | FAIL | 793057f9 | 2026-12-05 | Syntax: Install line 43: unexpected HELP. |
-| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | | | |
+| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | 5cc5fc92 | 2026-12-05 | |
 | [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | PASS | | | |
 | [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | | | |
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | | | |
