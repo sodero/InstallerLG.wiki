@@ -311,7 +311,7 @@
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | |
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | ? | |
-| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | ? | |
+| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | ? | |
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | ? | |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | ? | |
