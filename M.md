@@ -320,7 +320,7 @@
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | |
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | ? | |
-| [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | ? | |
+| [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | ? | |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | ? | |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | ? | |
