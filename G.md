@@ -6,7 +6,7 @@
 | [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | PASS | |
 | [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | PASS | |
 | [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | PASS | |
-| [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | ? | |
+| [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | PASS | |
 | [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | PASS | |
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | SUCCESS | ? | |
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | ? | |
