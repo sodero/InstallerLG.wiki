@@ -12,7 +12,7 @@
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | PASS | |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | PASS | |
-| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | ? | |
+| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS | |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | ? | |
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | ? | |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | ? | |
