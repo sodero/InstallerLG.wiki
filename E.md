@@ -23,7 +23,7 @@
 | [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | SUCCESS | PASS | |
 | [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | SUCCESS | PASS | |
 | [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS | PASS | |
-| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | ? | |
+| [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | PASS | |
 | [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS | ? | |
 | [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | ? | |
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | ? | |
