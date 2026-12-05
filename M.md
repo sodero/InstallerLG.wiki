@@ -263,7 +263,7 @@
 | [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | PASS | |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | PASS | |
 | [mathx132](http://aminet.net/misc/math/mathx132.lha) | ? | PASS | |
-| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | ? | |
+| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS | |
 | [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | ? | |
 | [mbench](http://aminet.net/util/wb/mbench.lha) | ? | ? | |
 | [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | FAILURE | ? | Naked 'nofail' and 'force'. |
