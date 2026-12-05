@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | PASS | | | | | |
+| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | PASS | 2176 | 1997-11-28 | aa3efb40 | 2026-12-05 | |
 | [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | PASS | | | | | |
 | [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | PASS | | | | | |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | PASS | | | | | |
