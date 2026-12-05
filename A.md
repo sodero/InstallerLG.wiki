@@ -238,7 +238,7 @@
 | [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | PASS | |
 | [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | PASS | |
 | [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | PASS | |
-| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | ? | |
+| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | PASS | |
 | [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | ? | ? | |
 | [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS | ? | |
 | [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | ? | ? | |
