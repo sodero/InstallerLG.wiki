@@ -327,7 +327,7 @@
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | 2124 | 1997-03-16 | 694949b6 | 2026-12-05 | |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | 2523 | 1999-01-11 | 38ddeb0a | 2026-12-05 | |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | 3153 | 2005-05-22 | 156c2e76 | 2026-12-05 | |
-| [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | FAIL | | | | | Syntax: INSTALL_spheres line 35: unexpected SET. |
+| [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | FAIL | 2180 | 1996-09-14 | 112d2ab6 | 2026-12-05 | Syntax: INSTALL_spheres line 35: unexpected SET. |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | | | | | |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | PASS | | | | | |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS | | | | | |
