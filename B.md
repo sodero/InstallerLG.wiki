@@ -94,4 +94,4 @@
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS | |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | PASS | |
-| [bulder](http://aminet.net/game/misc/bulder.lha) | ? | ? | |
+| [bulder](http://aminet.net/game/misc/bulder.lha) | ? | PASS | |
