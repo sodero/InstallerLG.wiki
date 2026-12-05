@@ -42,7 +42,7 @@
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | |
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | |
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | |
-| [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | ? | |
+| [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | ? | |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE | ? | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
 | [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | ? | |
