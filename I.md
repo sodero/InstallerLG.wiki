@@ -41,7 +41,7 @@
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | PASS | 2188 | 1999-08-31 | a5405493 | 2026-12-05 | |
 | [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | PASS | | | | | |
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | ? | PASS | 2491 | 1999-06-27 | 4eda1f02 | 2026-12-05 | |
-| [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | PASS | | | | | |
+| [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | PASS | 1867 | 1996-05-03 | d04d5fe9 | 2026-12-05 | |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | PASS | | | | | |
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | PASS | | | | | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | PASS | | | | | |
