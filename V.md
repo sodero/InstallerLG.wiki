@@ -85,7 +85,7 @@
 | [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | |
 | [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | ? | ? | |
 | [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | ? | ? | |
-| [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS | ? | |
+| [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS | PASS | |
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | ? | ? | |
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | ? | |
 | [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | ? | |
