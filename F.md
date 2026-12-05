@@ -59,7 +59,7 @@
 | [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | ? | PASS | |
 | [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | ? | |
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | ? | ? | |
-| [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | ? | |
+| [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | PASS | |
 | [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | ? | |
 | [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | SUCCESS | ? | |
 | [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | ? | |
