@@ -139,7 +139,7 @@
 | [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | PASS | |
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | FAIL | Syntax: Install-FMQWK line 112: unexpected SAFE. |
 | [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | PASS | |
-| [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | ? | |
+| [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | PASS | |
 | [format171](http://aminet.net/util/sys/format171.lha) | ? | ? | |
 | [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | ? | ? | |
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS | ? | |
