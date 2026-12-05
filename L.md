@@ -49,6 +49,7 @@
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | 2297 | 1996-01-11 | e8b76636 | 2026-12-05 | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | 2493 | 2020-04-04 | fdba5060 | 2026-12-05 | |
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | FAIL | 1100 | 2026-11-25 | 43005e9a | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | FAIL | 768 | 2026-11-25 | 773b187a | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | ? | PASS | 689 | 2026-10-12 | 47c590a4 | 2026-12-06 | |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | 2119 | 1996-10-18 | 564ecc68 | 2026-12-05 | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | 2106 | 2002-08-06 | 5ae201ad | 2026-12-05 | |
