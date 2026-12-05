@@ -36,7 +36,7 @@
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | PASS | 2597 | 1999-06-15 | a3874e30 | 2026-12-05 | |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | FAIL | 2189 | 2002-11-06 | 8693fbcd | 2026-12-05 | Syntax: Install_PNG-Box line 32: unexpected SET. |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | PASS | 3657 | 1997-10-27 | 552364ec | 2026-12-05 | |
-| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | PASS | | | | | |
+| [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | PASS | 2312 | 1997-12-06 | bf44bae2 | 2026-12-05 | |
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | PASS | | | | | |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS | | | | | |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS | | | | | |
