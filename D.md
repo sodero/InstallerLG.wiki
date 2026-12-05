@@ -79,7 +79,7 @@
 | [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | PASS | 2476 | 1997-02-28 | 1984be20 | 2026-12-05 | |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | PASS | 2359 | 2002-11-06 | e8b8438b | 2026-12-05 | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | PASS | 7275 | 1997-05-12 | 06a16109 | 2026-12-05 | |
-| [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | PASS | | | | | |
+| [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | PASS | 2914 | 1998-06-04 | 6cabcd86 | 2026-12-05 | |
 | [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | ? | PASS | | | | | |
 | [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | ? | PASS | | | | | |
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | ? | PASS | | | | | |
