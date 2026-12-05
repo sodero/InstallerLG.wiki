@@ -38,7 +38,7 @@
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | PASS | |
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS | |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | ? | PASS | |
-| [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | ? | |
+| [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | PASS | |
 | [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | ? | |
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | ? | ? | |
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | ? | |
