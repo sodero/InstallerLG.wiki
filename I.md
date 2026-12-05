@@ -132,7 +132,7 @@
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | PASS | 6393 | 1995-06-20 | 58c89f57 | 2026-12-05 | |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS | 2086 | 1995-12-01 | 20a3fd42 | 2026-12-05 | |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS | 7098 | 2013-04-21 | c96a2cb1 | 2026-12-05 | |
-| [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS | | | | | |
+| [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS | 3141 | 2007-03-14 | 373808cb | 2026-12-05 | |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS | | | | | |
 | [iris](http://aminet.net/comm/mail/iris.lha) | ? | PASS | | | | | |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | FAIL | | | | | Syntax: Install line 457: unexpected NOREQ. |
