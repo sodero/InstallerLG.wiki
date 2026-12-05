@@ -11,7 +11,7 @@
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | PASS | |
 | [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | PASS | |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | PASS | |
-| [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | ? | |
+| [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | PASS | |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | ? | ? | |
 | [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | SUCCESS | ? | |
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | ? | ? | |
