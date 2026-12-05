@@ -34,7 +34,7 @@
 | [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS | 2641 | 2006-02-03 | 17e266d9 | 2026-12-05 | |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS | 2689 | 2000-02-04 | 15920476 | 2026-12-05 | |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | PASS | 2360 | 1997-12-08 | 23e9da3e | 2026-12-05 | |
-| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | | | | | |
+| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | 2505 | 1996-01-31 | 41dfb2c0 | 2026-12-05 | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | FAIL | | | | | Syntax: Instalacja line 98: unexpected CHOICES. |
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS | | | | | |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | PASS | | | | | |
