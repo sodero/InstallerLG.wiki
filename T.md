@@ -64,7 +64,7 @@
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | PASS | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | PASS | |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | PASS | |
-| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | ? | |
+| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | PASS | |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | ? | |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS | ? | |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | ? | |
