@@ -31,4 +31,4 @@
 | [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | PASS | 2315 | 2012-08-04 | 35140b61 | 2026-12-05 | |
 | [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | PASS | 6853 | 1995-10-26 | 993980bc | 2026-12-05 | |
 | [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | PASS | 2132 | 2000-12-25 | 29678dee | 2026-12-05 | |
-| [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | PASS | | | | | |
+| [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | PASS | 2101 | 1998-06-03 | f1d1c969 | 2026-12-05 | |
