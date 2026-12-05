@@ -246,7 +246,7 @@
 | [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | |
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | PASS | |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | PASS | |
-| [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | ? | |
+| [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS | |
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | ? | |
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | ? | |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | ? | |
