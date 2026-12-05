@@ -158,7 +158,7 @@
 | [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | FAILURE | FAIL | Unterminated (= ). Syntax: Installation line 26: unexpected '(', expecting ')'. |
 | [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS | PASS | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | PASS | |
-| [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | ? | |
+| [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | |
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | ? | Sound isn't supported. |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | ? | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | ? | |
