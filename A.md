@@ -166,7 +166,7 @@
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | |
 | [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | ? | |
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | |
-| [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | ? | |
+| [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | PASS | |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | PASS | |
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | ? | |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | ? | |
