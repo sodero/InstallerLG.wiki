@@ -23,7 +23,7 @@
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | PASS | |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | |
-| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | ? | |
+| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS | |
 | [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | ? | |
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | ? | |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | ? | |
