@@ -105,7 +105,7 @@
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | FAIL | Syntax: InstallHPAsm line 137: unexpected '(', expecting ')'. |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS | |
-| [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | ? | |
+| [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS | |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | ? | |
 | [hserv](http://aminet.net/comm/www/hserv.lha) | ? | ? | |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | ? | ? | |
