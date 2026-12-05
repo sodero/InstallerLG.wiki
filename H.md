@@ -60,7 +60,7 @@
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | |
-| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | ? | |
+| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | ? | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | ? | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | ? | |
