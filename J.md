@@ -8,7 +8,7 @@
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS | |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | ? | |
-| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | ? | |
+| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | PASS | |
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | ? | |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | ? | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | ? | |
