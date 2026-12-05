@@ -29,7 +29,7 @@
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | PASS | |
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS | PASS | |
 | [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | PASS | |
-| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | ? | |
+| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | FAIL | Syntax: Install line 20: unexpected NOT. |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | ? | |
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | ? | |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | ? | ? | |
