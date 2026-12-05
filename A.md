@@ -218,7 +218,7 @@
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | PASS | |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | |
-| [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | ? | |
+| [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | ? | |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | ? | |
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | ? | |
