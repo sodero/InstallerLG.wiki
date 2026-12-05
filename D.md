@@ -168,7 +168,7 @@
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | PASS | |
 | [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | PASS | |
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | PASS | |
-| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | ? | |
+| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS | |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | ? | |
 | [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | ? | |
