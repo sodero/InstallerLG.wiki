@@ -154,7 +154,7 @@
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | ? | |
-| [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | ? | |
+| [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | ? | |
 | [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | ? | |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | ? | |
