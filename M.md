@@ -217,7 +217,7 @@
 | [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | PASS | 2341 | 1996-11-10 | 676650d5 | 2026-12-05 | |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | PASS | 1936 | 1998-04-28 | 8ca9b8a6 | 2026-12-05 | |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | PASS | 2059 | 1995-11-10 | 73a57f22 | 2026-12-05 | |
-| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | PASS | | | | | |
+| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | PASS | 2329 | 2015-06-26 | 6cf966bd | 2026-12-05 | |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | | | | | |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | | | | | |
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS | | | | | |
