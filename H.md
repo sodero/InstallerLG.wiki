@@ -69,7 +69,7 @@
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | PASS | |
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | FAIL | Syntax: HB.install line 22: unexpected '('. |
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS | PASS | |
-| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | ? | |
+| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | PASS | |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | ? | |
 | [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | ? | |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | ? | |
