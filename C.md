@@ -149,7 +149,7 @@
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS | |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | FAILURE | ? | Reserved keyword (reboot) as variable name. |
-| [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | ? | |
+| [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | FAIL | Syntax: cgxv3_install line 602: unexpected PROMPT. |
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | SUCCESS | ? | |
 | [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | ? | ? | |
 | [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | SUCCESS | ? | |
