@@ -26,7 +26,7 @@
 | [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | SUCCESS | PASS | |
 | [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | SUCCESS | PASS | |
 | [WarpPNGdt](http://aminet.net/util/dtype/WarpPNGdt.lha) | SUCCESS | PASS | |
-| [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | SUCCESS | ? | |
+| [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | SUCCESS | PASS | |
 | [WarpSCUMM_0_2_0](http://aminet.net/game/role/WarpSCUMM_0_2_0.lha) | ? | ? | |
 | [WarpSDL_0_4usr](http://aminet.net/util/libs/WarpSDL_0_4usr.lha) | ? | ? | |
 | [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | SUCCESS | ? | |
