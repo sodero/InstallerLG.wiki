@@ -198,7 +198,7 @@
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | PASS | 3077 | 1996-06-13 | e98d04db | 2026-12-05 | |
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | 2811 | 2002-05-05 | 31c3bddf | 2026-12-05 | |
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS | PASS | | | | | |
-| [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS | PASS | | | | | |
+| [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS | PASS | 2118 | 1996-03-29 | a0739ccd | 2026-12-05 | |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | PASS | | | | | |
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | PASS | | | | | |
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | SUCCESS | PASS | | | | | |
