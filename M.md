@@ -174,7 +174,7 @@
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | 2106 | 1997-06-20 | f6aa44b8 | 2026-12-05 | |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS | 3812 | 2000-02-21 | f4898a8e | 2026-12-05 | |
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | PASS | 2402 | 1995-11-26 | d272fb04 | 2026-12-05 | |
-| [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | PASS | | | | | |
+| [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | PASS | 2336 | 1995-10-13 | 3478544d | 2026-12-05 | |
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | PASS | | | | | |
 | [Messie](http://aminet.net/driver/other/Messie.lha) | ? | PASS | | | | | |
 | [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | PASS | | | | | |
