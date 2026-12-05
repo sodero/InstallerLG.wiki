@@ -81,7 +81,7 @@
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | PASS | 2538 | 2004-04-12 | e3d9dd0c | 2026-12-05 | |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | 1976 | 1995-12-06 | b1900193 | 2026-12-05 | |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | | | | | |
-| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | | | | | |
+| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | 2857 | 2001-08-05 | 6adae758 | 2026-12-05 | |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | ? | | | | | |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | ? | | | | | |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | ? | | | | | |
