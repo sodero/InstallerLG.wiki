@@ -13,7 +13,7 @@
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS | 2027 | 1996-04-03 | 6c1de0c8 | 2026-12-05 | |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS | 2230 | 1997-05-08 | 3cfc5f3f | 2026-12-05 | |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS | 2109 | 1995-06-26 | 96903e8d | 2026-12-05 | |
-| [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | | | | | |
+| [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | 2108 | 1996-04-29 | b9e50154 | 2026-12-05 | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | PASS | | | | | |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS | | | | | |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | | | | | |
