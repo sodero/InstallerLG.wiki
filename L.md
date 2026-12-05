@@ -15,7 +15,7 @@
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | 5833 | 1994-10-13 | eb9dd0c3 | 2026-12-05 | |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS | 1770 | 1996-07-21 | 170a4c20 | 2026-12-05 | |
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | PASS | 1836 | 1998-10-03 | db533ea2 | 2026-12-05 | |
-| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | | | | | |
+| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | 1851 | 1998-10-31 | 14942032 | 2026-12-05 | |
 | [Latin](http://aminet.net/text/misc/Latin.lha) | ? | PASS | | | | | |
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | | | | | |
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | | | | | |
