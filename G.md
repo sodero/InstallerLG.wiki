@@ -104,7 +104,7 @@
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | FAIL | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. Syntax: Install line 489: unexpected QUIET. |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | PASS | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | PASS | |
-| [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | ? | |
+| [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | PASS | |
 | [glUAE](http://aminet.net/misc/emu/glUAE.lha) | SUCCESS | ? | |
 | [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | ? | |
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | ? | |
