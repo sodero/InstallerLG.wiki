@@ -82,7 +82,7 @@
 | [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | ? | PASS | 2279 | 1997-03-24 | a7df9550 | 2026-12-05 | |
 | [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | ? | PASS | 2145 | 1997-03-24 | d3a60135 | 2026-12-05 | |
 | [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | ? | PASS | 2408 | 1997-03-24 | 54ccc8a7 | 2026-12-05 | |
-| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | PASS | | | | | |
+| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | PASS | 2774 | 2002-11-18 | 00e060fc | 2026-12-05 | |
 | [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | ? | PASS | | | | | |
 | [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | PASS | | | | | |
 | [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | PASS | | | | | |
