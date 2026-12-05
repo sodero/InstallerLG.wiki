@@ -73,7 +73,7 @@
 | [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | PASS | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | PASS | |
 | [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | PASS | |
-| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | ? | |
+| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | FAIL | Syntax: Install line 77: unexpected PROMPT. |
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | SUCCESS | ? | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | ? | |
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | ? | |
