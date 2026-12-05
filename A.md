@@ -85,7 +85,7 @@
 | [ARead](http://aminet.net/text/show/ARead.lha) | ? | FAIL | Syntax: Install line 43: unexpected HELP. |
 | [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | |
 | [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | PASS | |
-| [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | ? | |
+| [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | |
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | ? | |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | ? | |
 | [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | ? | |
