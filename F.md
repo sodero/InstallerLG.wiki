@@ -131,7 +131,7 @@
 | [fback](http://aminet.net/disk/bakup/fback.lha) | ? | PASS | |
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | FAIL | Syntax: Install_FDA-upd line 151: unexpected SAFE. |
 | [fda](http://aminet.net/disk/cache/fda.lha) | ? | ? | |
-| [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | ? | |
+| [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS | |
 | [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | ? | |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | ? | |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | ? | |
