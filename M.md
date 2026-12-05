@@ -286,7 +286,7 @@
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | | | | | |
 | [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | | | | | |
 | [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS | 8110 | 1994-12-17 | 2249f85a | 2026-12-05 | |
-| [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS | | | | | |
+| [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS | 6512 | 1997-09-21 | ae0ba117 | 2026-12-05 | |
 | [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | PASS | | | | | |
 | [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | PASS | | | | | |
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | PASS | | | | | |
