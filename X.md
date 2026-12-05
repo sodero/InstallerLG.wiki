@@ -5,7 +5,7 @@
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | ? | PASS | |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | |
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | |
-| [XES](http://aminet.net/text/edit/XES.lha) | ? | ? | |
+| [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | |
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | ? | |
 | [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | ? | |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | ? | |
