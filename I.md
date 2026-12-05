@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | ? | PASS | | | | | |
+| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | ? | PASS | 2500 | 2017-09-10 | 40b79288 | 2026-12-05 | |
 | [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | ? | PASS | | | | | |
 | [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | ? | PASS | | | | | |
 | [IBrowse1.02-1.1-68020](http://aminet.net/comm/www/IBrowse1.02-1.1-68020.lha) | ? | PASS | | | | | |
