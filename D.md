@@ -172,7 +172,7 @@
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | ? | |
 | [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | ? | |
-| [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | ? | |
+| [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | ? | |
 | [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | ? | |
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | ? | |
