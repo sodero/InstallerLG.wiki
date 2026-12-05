@@ -258,7 +258,7 @@
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS | |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS | |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | PASS | |
-| [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | ? | |
+| [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | PASS | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | ? | |
 | [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | ? | |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS | ? | |
