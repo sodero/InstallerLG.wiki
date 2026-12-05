@@ -92,7 +92,7 @@
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | 61ce8814 | 2026-12-05 | |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | 18246603 | 2026-12-05 | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | 4067ad30 | 2026-12-05 | |
-| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | | | |
+| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | 7c250001 | 2026-12-05 | |
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | ? | FAIL | 0fb6d974 | 2026-12-05 | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or ')' at '"Installer program to create a regist...'. (+1 more) |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | PASS | 8c4cd66c | 2026-12-05 | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS | | | |
