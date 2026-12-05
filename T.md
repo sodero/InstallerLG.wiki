@@ -159,7 +159,7 @@
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | PASS | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | PASS | |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | PASS | |
-| [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | ? | |
+| [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS | |
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | ? | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | ? | |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | ? | |
