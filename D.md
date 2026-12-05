@@ -169,7 +169,7 @@
 | [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | PASS | |
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | PASS | |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS | |
-| [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | ? | |
+| [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | PASS | |
 | [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS | |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | |
