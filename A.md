@@ -135,7 +135,7 @@
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | PASS | 10372 | 1996-05-03 | b3d460f1 | 2026-12-05 | |
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | 9334 | 1995-07-10 | 902ddd78 | 2026-12-05 | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | 8270 | 1997-03-01 | a9ebafc3 | 2026-12-05 | |
-| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | | | eb1c8016 | 2026-12-05 | |
+| [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | 13847 | 2001-05-22 | eb1c8016 | 2026-12-05 | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS | | | b68b0ecf | 2026-12-05 | |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | FAIL | | | 9c54a861 | 2026-12-05 | Syntax: Install line 170: unexpected '(', expecting ')'. |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | FAIL | | | cb02cea5 | 2026-12-05 | Syntax: Install line 170: unexpected '(', expecting ')'. |
