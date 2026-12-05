@@ -14,7 +14,7 @@
 | [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | PASS | 2871 | 1998-03-20 | 0b0d0aae | 2026-12-05 | |
 | [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | FAIL | 8046 | 1996-05-29 | 833897d7 | 2026-12-05 | Syntax: ConfigPC2Amiga line 319: unexpected RESIDENT. (+1 more) |
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | ? | PASS | 2787 | 2001-08-18 | 41d11734 | 2026-12-05 | |
-| [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | PASS | | | | | |
+| [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | PASS | 3049 | 2002-03-31 | 93e6e9dd | 2026-12-05 | |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | PASS | | | | | |
 | [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | FAILURE | FAIL | | | | | Unterminated (source) in (copyfiles). Syntax: Install line 135: unexpected PATTERN, expecting ALL. |
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS | | | | | |
