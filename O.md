@@ -38,4 +38,4 @@
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | |
 | [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS | |
-| [organize](http://aminet.net/biz/misc/organize.lha) | ? | ? | |
+| [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS | |
