@@ -3,7 +3,7 @@
 | [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | PASS | 2076 | 2000-01-07 | 9a693ce5 | 2026-12-05 | |
 | [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | PASS | 2221 | 2001-10-21 | 24aa93a5 | 2026-12-05 | |
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS | 1841 | 1996-05-09 | 745c7d40 | 2026-12-05 | |
-| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAILURE | FAIL | | | | | (set) in (copyfiles). Syntax: Install_KFracPlus.script line 9: unexpected SET. |
+| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | FAIL | 2116 | 1996-08-27 | cbfc344b | 2026-12-05 | (set) in (copyfiles). Syntax: Install_KFracPlus.script line 9: unexpected SET. |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | | | | | |
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | | | | | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | | | | | |
