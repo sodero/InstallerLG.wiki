@@ -12,7 +12,7 @@
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS | |
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | |
-| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | ? | |
+| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS | |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | ? | |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | ? | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | ? | |
