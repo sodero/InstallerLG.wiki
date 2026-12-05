@@ -6,7 +6,7 @@
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | |
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS | |
-| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | ? | |
+| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | ? | |
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | ? | |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | ? | |
