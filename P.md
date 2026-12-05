@@ -66,7 +66,7 @@
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | 2286 | 2020-04-04 | d2b899a4 | 2026-12-05 | |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | 2235 | 1998-11-03 | a9fd6a19 | 2026-12-05 | |
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | 2153 | 1996-01-29 | d46bbb24 | 2026-12-05 | |
-| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | PASS | | | | | |
+| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | PASS | 2349 | 1993-06-03 | ef9b6c72 | 2026-12-05 | |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | FAIL | | | | | Syntax: Install_PM5 line 79: unexpected SET. |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | FAIL | | | | | Broken beyond the scope of this table. Syntax: Install_PM5 line 79: unexpected SET. |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | PASS | | | | | |
