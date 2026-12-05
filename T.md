@@ -52,7 +52,7 @@
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | PASS | |
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | PASS | |
 | [Text](http://aminet.net/comm/irc/Text.lha) | ? | PASS | |
-| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | ? | |
+| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | PASS | |
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | SUCCESS | ? | |
 | [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | ? | |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | ? | |
