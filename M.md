@@ -273,7 +273,7 @@
 | [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS | |
 | [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | ? | |
 | [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS | |
-| [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | ? | |
+| [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | |
 | [memake](http://aminet.net/dev/misc/memake.lha) | ? | ? | |
 | [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | ? | |
 | [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | ? | |
