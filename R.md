@@ -24,7 +24,7 @@
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | 2056 | 2000-02-05 | c67a0edb | 2026-12-05 | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | 2310 | 2000-05-03 | 6f657964 | 2026-12-05 | |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | 2856 | 2000-09-11 | dca1b86c | 2026-12-05 | |
-| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | | | | | |
+| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | 2254 | 1998-04-07 | 384d5135 | 2026-12-05 | |
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | | | | | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | | | | | |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | | | | | |
