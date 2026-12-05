@@ -207,7 +207,7 @@
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS | PASS | 18683 | 2013-12-23 | 6b26474a | 2026-12-05 | |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | PASS | 7532 | 2006-06-26 | 3887e213 | 2026-12-05 | |
 | [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? | 7727 | 2006-06-26 | 123fcd3a | 2026-12-05 | |
-| [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | PASS | | | | | |
+| [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | PASS | 7350 | 2006-06-26 | 5fa8e530 | 2026-12-05 | |
 | [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? | | | | | |
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | PASS | | | | | |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | PASS | | | | | |
