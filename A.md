@@ -368,7 +368,7 @@
 | [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | PASS | 888ca2ba | 2026-12-05 | |
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | PASS | | | |
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | PASS | | | |
-| [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS | | | |
+| [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS | 72c421ef | 2026-12-05 | |
 | [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | FAIL | | | Syntax: Install line 45: unexpected '(', expecting ')'. |
 | [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | | | |
 | [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | | | |
