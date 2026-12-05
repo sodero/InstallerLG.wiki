@@ -70,7 +70,7 @@
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | |
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | |
-| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | ? | |
+| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | ? | |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | ? | |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | ? | |
