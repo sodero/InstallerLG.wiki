@@ -54,7 +54,7 @@
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | 9351 | 2026-09-21 | f9add4e7 | 2026-12-05 | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | 2273 | 1997-12-18 | db0db21b | 2026-12-05 | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | 2485 | 1999-02-02 | 5b128285 | 2026-12-05 | |
-| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | | | | | |
+| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | 3500 | 2004-01-13 | 417d6cd6 | 2026-12-05 | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS | | | | | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | | | | | Syntax: Install line 27: unexpected SET. |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | | | | | |
