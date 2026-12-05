@@ -22,7 +22,7 @@
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | PASS | |
 | [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | ? | FAIL | Syntax: VersCheckInstallScript line 36: unexpected '(', expecting SYM or ')'. |
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | PASS | |
-| [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | SUCCESS | ? | |
+| [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | SUCCESS | PASS | |
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS | PASS | |
 | [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS | PASS | |
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | ? | |
