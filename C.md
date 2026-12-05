@@ -108,7 +108,7 @@
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | PASS | 7527 | 1997-07-09 | 726a070c | 2026-12-05 | |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS | PASS | 7686 | 1998-05-03 | 04bf88d9 | 2026-12-05 | |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | PASS | 7441 | 1997-11-21 | b246e3db | 2026-12-05 | |
-| [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | PASS | | | | | |
+| [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | PASS | 2183 | 1999-07-12 | 4649fd5d | 2026-12-05 | |
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | ? | PASS | | | | | |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | PASS | | | | | |
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | ? | PASS | | | | | |
