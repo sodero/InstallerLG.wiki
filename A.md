@@ -250,7 +250,7 @@
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS | 7703 | 1995-05-19 | b490f154 | 2026-12-05 | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | PASS | 14322 | 2007-01-04 | c52b5876 | 2026-12-05 | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | 9344 | 1997-06-05 | 1c71ca07 | 2026-12-05 | |
-| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | | | fecd192c | 2026-12-05 | Syntax: Install line 43: unexpected '(', expecting ')'. |
+| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | 10141 | 1997-06-11 | fecd192c | 2026-12-05 | Syntax: Install line 43: unexpected '(', expecting ')'. |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | | | e3bbce82 | 2026-12-05 | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS | | | 61d07c24 | 2026-12-05 | |
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | | | b32e62bc | 2026-12-05 | |
