@@ -91,7 +91,7 @@
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | |
-| [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | ? | |
+| [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | PASS | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | ? | |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS | |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | ? | |
