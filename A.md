@@ -176,7 +176,7 @@
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | PASS | d843612b | 2026-12-05 | |
 | [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | PASS | 2e2846ab | 2026-12-05 | |
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | ? | | | |
-| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS | | | |
+| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS | b7e5eaa7 | 2026-12-05 | |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS | | | |
 | [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS | PASS | | | |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS | | | |
