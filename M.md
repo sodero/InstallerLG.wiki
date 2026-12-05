@@ -237,7 +237,7 @@
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | |
-| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | ? | |
+| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | ? | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | ? | |
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | ? | |
