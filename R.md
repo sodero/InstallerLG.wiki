@@ -61,7 +61,7 @@
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | PASS | |
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | |
-| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | ? | |
+| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | ? | |
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | ? | |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | ? | |
