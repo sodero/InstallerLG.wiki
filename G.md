@@ -109,7 +109,7 @@
 | [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | ? | |
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | PASS | |
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | ? | PASS | |
-| [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | ? | |
+| [gms_user](http://aminet.net/dev/misc/gms_user.lha) | ? | PASS | |
 | [gng](http://aminet.net/comm/www/gng.lha) | ? | ? | |
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | FAILURE | ? | Embedded (choices) in (prompt). |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | ? | ? | |
