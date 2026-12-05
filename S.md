@@ -134,7 +134,7 @@
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | PASS | |
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS | |
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | PASS | |
-| [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | ? | |
+| [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | PASS | |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | ? | |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | ? | |
 | [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | ? | |
