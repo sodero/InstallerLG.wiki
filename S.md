@@ -63,7 +63,7 @@
 | [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | ? | PASS | |
 | [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | ? | PASS | |
 | [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | ? | PASS | |
-| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | ? | |
+| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS | |
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | ? | |
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | ? | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | ? | |
