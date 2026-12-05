@@ -127,7 +127,7 @@
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | PASS | 7074 | 2020-03-23 | 9ddd36cc | 2026-12-05 | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | ? | FAIL | 18106 | 2014-02-08 | a1cb9aa3 | 2026-12-05 | Syntax: MakeBoot line 206: unexpected SYM, expecting ')' at 'localecode'. |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | PASS | 4283 | 1997-04-09 | 4d2c739d | 2026-12-05 | |
-| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS | | | | | |
+| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS | 4718 | 1999-02-04 | 9d161bb5 | 2026-12-05 | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | PASS | 2297 | 1999-01-22 | 3e7ad678 | 2026-12-05 | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS | | | | | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS | | | | | |
