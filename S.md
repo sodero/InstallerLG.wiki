@@ -166,7 +166,7 @@
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | |
-| [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | ? | |
+| [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | FAIL | Syntax: Install_SoftCinema line 379: unexpected CAT. |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | ? | |
