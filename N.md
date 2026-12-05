@@ -46,7 +46,7 @@
 | [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS | PASS | 2880 | 2012-04-07 | 1435df86 | 2026-12-05 | |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | PASS | 3652 | 2016-07-22 | ff568740 | 2026-12-05 | |
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | PASS | 2575 | 1995-07-26 | 9439a96e | 2026-12-05 | |
-| [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | PASS | | | | | |
+| [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | PASS | 18737 | 2024-01-04 | 7888d141 | 2026-12-05 | |
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | PASS | | | | | |
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | | | | | |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | | | | | |
