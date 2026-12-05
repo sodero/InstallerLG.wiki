@@ -9,6 +9,7 @@
 | [Q2_Modpack4](http://aminet.net/game/shoot/Q2_Modpack4.lha) | ? | PASS | 2492 | 2024-04-12 | 86a28ba9 | 2026-12-06 | |
 | [Q2_Modpack4_68k](http://aminet.net/game/shoot/Q2_Modpack4_68k.lha) | ? | PASS | 4903 | 2024-04-30 | 4da61e10 | 2026-12-06 | |
 | [Q2_Modpack5](http://aminet.net/game/shoot/Q2_Modpack5.lha) | ? | PASS | 4941 | 2024-04-12 | fbb48d2c | 2026-12-06 | |
+| [Q2_Modpack5_68k](http://aminet.net/game/shoot/Q2_Modpack5_68k.lha) | ? | PASS | 5089 | 2024-04-30 | 3d317219 | 2026-12-06 | |
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | 2063 | 1996-01-17 | 7d3099f8 | 2026-12-05 | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | 2085 | 1995-05-18 | 80725c0a | 2026-12-05 | |
 | [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | 2383 | 1994-07-07 | 31a54664 | 2026-12-05 | |
