@@ -45,7 +45,7 @@
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | PASS | |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | FAIL | Syntax: Install_PPMS line 140: unexpected COMMAND. |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | PASS | |
-| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | ? | |
+| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | PASS | |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | ? | |
 | [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | ? | |
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | ? | |
