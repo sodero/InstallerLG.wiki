@@ -97,7 +97,7 @@
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | FAIL | Syntax: Install_PowerCache line 910: unexpected PROMPT. |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | PASS | |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | PASS | |
-| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | ? | |
+| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | FAIL | Syntax: AMINET14 line 33: unexpected SET. (+2 more) |
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | ? | |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | ? | |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | ? | |
