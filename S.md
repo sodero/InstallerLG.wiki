@@ -353,5 +353,5 @@
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS | |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS | |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS | |
-| [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | ? | |
+| [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS | |
 | [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS | |
