@@ -11,7 +11,7 @@
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS | 2115 | 1997-06-11 | 7b551fe1 | 2026-12-05 | |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | ? | | | | | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | PASS | 2257 | 1995-04-11 | 725335fd | 2026-12-05 | |
-| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS | | | | | |
+| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS | 2059 | 1995-01-29 | 291d4e78 | 2026-12-05 | |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS | | | | | |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | SUCCESS | ? | | | | | |
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | ? | PASS | | | | | |
