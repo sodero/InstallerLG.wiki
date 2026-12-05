@@ -155,7 +155,7 @@
 | [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | SUCCESS | PASS | 7208 | 2000-01-04 | db99230d | 2026-12-05 | |
 | [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | ? | PASS | 2687 | 2005-04-20 | 368bf266 | 2026-12-05 | |
 | [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | PASS | 4004 | 2005-04-20 | 7c56b5ff | 2026-12-05 | |
-| [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | PASS | | | | | |
+| [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | PASS | 2636 | 1998-12-31 | d2bdc315 | 2026-12-05 | |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | PASS | | | | | |
 | [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | PASS | | | | | |
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | ? | PASS | | | | | |
