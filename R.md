@@ -109,7 +109,7 @@
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | 2393 | 2006-02-03 | 4e0aba7c | 2026-12-05 | |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | FAIL | 2332 | 2006-02-03 | c87ba1e5 | 2026-12-05 | Syntax: install line 29: unexpected HELP. |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS | 2168 | 2006-02-03 | 77d0bf18 | 2026-12-05 | |
-| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | PASS | | | | | |
+| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | PASS | 5564 | 2024-05-22 | 5b9dc17c | 2026-12-05 | |
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | | | | | |
 | [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS | | | | | |
 | [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | PASS | | | | | |
