@@ -65,7 +65,7 @@
 | [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | ? | PASS | 2468 | 1999-10-26 | 1d99f01f | 2026-12-05 | |
 | [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS | 4002 | 2003-10-25 | 2bb4e740 | 2026-12-05 | |
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS | 5953 | 1999-01-10 | 9b5095b2 | 2026-12-05 | |
-| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | | | | | |
+| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | 6009 | 1999-01-10 | 1e68ce2b | 2026-12-05 | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | | | | | |
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | | | | | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | | | | | |
