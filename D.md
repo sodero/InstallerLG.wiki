@@ -69,7 +69,7 @@
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | PASS | 1976 | 1996-05-03 | b1cef657 | 2026-12-05 | |
 | [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | FAIL | 2596 | 1996-07-20 | a6db4aea | 2026-12-05 | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | ? | | | | | Unterminated (<> ). |
-| [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | PASS | | | | | |
+| [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | PASS | 2425 | 1997-05-20 | f26dea43 | 2026-12-05 | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | PASS | | | | | |
 | [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | PASS | | | | | |
 | [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | ? | PASS | | | | | |
