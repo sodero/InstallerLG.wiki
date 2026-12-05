@@ -227,7 +227,7 @@
 | [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | PASS | 4a76e253 | 2026-12-05 | |
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS | PASS | bd073aed | 2026-12-05 | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS | 89dadab4 | 2026-12-05 | |
-| [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS | | | |
+| [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS | 101d3123 | 2026-12-05 | |
 | [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS | | | |
 | [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | PASS | | | |
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | PASS | | | |
