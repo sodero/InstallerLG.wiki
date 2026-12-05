@@ -319,7 +319,7 @@
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | |
-| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | ? | |
+| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | ? | |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | ? | |
