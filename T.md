@@ -140,7 +140,7 @@
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | PASS | 5658 | 2021-05-19 | 4916d84b | 2026-12-05 | |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | PASS | 4680 | 2001-10-24 | 2daf2885 | 2026-12-05 | |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | PASS | 2107 | 2002-06-09 | 9340f087 | 2026-12-05 | |
-| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS | | | | | |
+| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS | 2420 | 2005-02-18 | c9b16488 | 2026-12-05 | |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS | | | | | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | | | | | |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS | | | | | |
