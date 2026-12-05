@@ -8,7 +8,7 @@
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS | PASS | |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | PASS | |
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | FAIL | Syntax: Install line 517: unexpected HELP. |
-| [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS | ? | |
+| [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS | PASS | |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | ? | |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | ? | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | ? | |
