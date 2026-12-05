@@ -43,7 +43,7 @@
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | PASS | |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | PASS | |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | PASS | |
-| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | ? | |
+| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | PASS | |
 | [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS | PASS | |
 | [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS | ? | |
 | [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | ? | |
