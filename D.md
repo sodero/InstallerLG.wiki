@@ -160,7 +160,7 @@
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | |
 | [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | PASS | |
-| [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | ? | |
+| [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | ? | |
 | [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | ? | |
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | ? | |
