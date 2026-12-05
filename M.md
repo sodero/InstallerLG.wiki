@@ -62,7 +62,7 @@
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | FAIL | 7008 | 1996-12-10 | af19407e | 2026-12-05 | Syntax: Install line 103: unexpected CHOICES. |
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | PASS | 2099 | 1996-02-07 | 7f0a0ce7 | 2026-12-05 | |
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | PASS | 2153 | 1997-02-20 | 8c80a987 | 2026-12-05 | |
-| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | PASS | | | | | |
+| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | PASS | 2320 | 1996-05-19 | 4012b873 | 2026-12-05 | |
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | PASS | | | | | |
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS | | | | | |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | PASS | | | | | |
