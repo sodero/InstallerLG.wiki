@@ -74,7 +74,7 @@
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | PASS | |
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | PASS | |
 | [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS | |
-| [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | ? | |
+| [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | PASS | |
 | [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | ? | (default) in (choices). |
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | ? | |
