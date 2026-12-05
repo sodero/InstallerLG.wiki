@@ -249,7 +249,7 @@
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | PASS | | | |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS | b490f154 | 2026-12-05 | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | PASS | | | |
-| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | | | |
+| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | 1c71ca07 | 2026-12-05 | |
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | FAIL | | | Syntax: Install line 43: unexpected '(', expecting ')'. |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | | | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS | | | |
