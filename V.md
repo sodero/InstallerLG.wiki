@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS | PASS | 2310 | 1997-12-01 | 9f3c5621 | 2026-12-05 | |
-| [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS | | | | | |
+| [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS | 2514 | 2001-03-13 | 70f71814 | 2026-12-05 | |
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS | | | | | |
 | [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | FAIL | | | | | Syntax: VirtualFloppy_V1.4/Deutsch/Install line 123: unexpected '(', expecting ')'. (+1 more) |
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | PASS | | | | | |
