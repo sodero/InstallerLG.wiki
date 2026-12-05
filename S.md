@@ -231,7 +231,7 @@
 | [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | PASS | |
 | [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | PASS | |
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | |
-| [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | ? | |
+| [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS | |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | ? | |
 | [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | ? | |
 | [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | ? | ? | |
