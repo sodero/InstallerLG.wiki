@@ -48,7 +48,7 @@
 | [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | ? | PASS | |
 | [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS | |
 | [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | ? | PASS | |
-| [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | ? | |
+| [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | PASS | |
 | [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | ? | ? | |
 | [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | ? | ? | |
 | [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | ? | ? | |
