@@ -302,7 +302,7 @@
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS | |
 | [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | ? | |
 | [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS | |
-| [siWB](http://aminet.net/util/wb/siWB.lha) | ? | ? | |
+| [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | ? | |
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | ? | |
 | [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | ? | |
