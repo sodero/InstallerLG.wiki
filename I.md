@@ -73,7 +73,7 @@
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | FAIL | 2601 | 1997-08-16 | 2c13b6d3 | 2026-12-05 | Syntax: Install line 241: unexpected CHOICES. |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | FAIL | 2075 | 1996-10-03 | c1ca3726 | 2026-12-05 | Syntax: InstallOpus line 1443: unexpected '(', expecting ')'. |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL | 2195 | 1995-09-04 | 0fd3c1fe | 2026-12-05 | Syntax: Install_AmiTCP line 57: unexpected DEFAULT. |
-| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | | | | | |
+| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | 69960 | 1996-05-13 | 25da2a3e | 2026-12-05 | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | | | | | |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS | | | | | |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | | | | | |
