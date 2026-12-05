@@ -159,7 +159,7 @@
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | PASS | |
 | [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | PASS | |
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | ? | PASS | |
-| [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | ? | ? | |
+| [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | ? | PASS | |
 | [Czech](http://aminet.net/text/misc/Czech.lha) | ? | ? | |
 | [calculus](http://aminet.net/misc/math/calculus.lha) | ? | ? | |
 | [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | ? | ? | |
