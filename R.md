@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
 | [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | |
-| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | ? | |
+| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | |
 | [RCON](http://aminet.net/util/shell/RCON.lha) | ? | ? | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | ? | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | ? | Uncommented naked 'else'. |
