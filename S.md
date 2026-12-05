@@ -260,7 +260,7 @@
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | PASS | 1954 | 1996-05-03 | 27582c9d | 2026-12-05 | |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | PASS | 2206 | 1999-02-08 | cd3c49db | 2026-12-05 | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | PASS | 2280 | 1999-05-22 | 845042c8 | 2026-12-05 | |
-| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | PASS | | | | | |
+| [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS | PASS | 2899 | 1999-05-26 | e01b4762 | 2026-12-05 | |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS | PASS | | | | | |
 | [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS | PASS | | | | | |
 | [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS | PASS | | | | | |
