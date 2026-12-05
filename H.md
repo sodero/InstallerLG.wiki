@@ -87,7 +87,7 @@
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | PASS | 2469 | 1996-01-18 | 25c59f4e | 2026-12-05 | |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | FAIL | 2500 | 1994-05-19 | cfb65cab | 2026-12-05 | Syntax: HyperInstall line 38: unexpected DEFAULT. |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS | 1714 | 1997-05-25 | b38c2521 | 2026-12-05 | |
-| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | | | | | |
+| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | 2723 | 1997-02-19 | 734b11df | 2026-12-05 | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | | | | | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | | | | | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | | | | | |
