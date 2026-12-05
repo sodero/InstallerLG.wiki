@@ -269,7 +269,7 @@
 | [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS | PASS | 2548 | 2019-02-22 | d6136ce9 | 2026-12-05 | |
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS | PASS | 3063 | 2015-03-27 | 3c476f28 | 2026-12-05 | |
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | PASS | 4515 | 2008-07-13 | 5a3cc695 | 2026-12-05 | |
-| [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS | | | | | |
+| [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS | 3890 | 1996-11-15 | a7abdb0c | 2026-12-05 | |
 | [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS | PASS | | | | | |
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS | PASS | | | | | |
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS | | | | | |
