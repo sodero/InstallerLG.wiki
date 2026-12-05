@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | :------ |
 | [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | PASS | |
 | [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | ? | PASS | |
-| [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | ? | |
+| [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | PASS | |
 | [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | PASS | |
 | [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | PASS | |
 | [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | PASS | |
