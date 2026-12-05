@@ -16,7 +16,7 @@
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | |
 | [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | PASS | |
-| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | ? | |
+| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | PASS | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | ? | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | ? | |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | ? | |
