@@ -17,7 +17,7 @@
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | PASS | |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | PASS | |
 | [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | FAILURE | FAIL | Unterminated (source) in (copyfiles). Syntax: Install line 135: unexpected PATTERN, expecting ALL. |
-| [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | ? | |
+| [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS | |
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | ? | |
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | ? | |
 | [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | ? | |
