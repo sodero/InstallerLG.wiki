@@ -119,7 +119,7 @@
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | PASS | |
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | PASS | |
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | PASS | |
-| [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | ? | |
+| [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | PASS | |
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | ? | |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | ? | |
 | [Action](http://aminet.net/util/misc/Action.lha) | ? | ? | |
