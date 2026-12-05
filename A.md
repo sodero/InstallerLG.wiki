@@ -320,7 +320,7 @@
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS | ab14f157 | 2026-12-05 | |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | FAIL | 97d1168c | 2026-12-05 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | FAIL | 1688c891 | 2026-12-05 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | 6981badf | 2026-12-05 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS | | | |
 | [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | FAIL | | | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
