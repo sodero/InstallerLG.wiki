@@ -126,7 +126,7 @@
 | [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | PASS | 2043 | 2010-05-17 | 6dfbf525 | 2026-12-05 | |
 | [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | ? | PASS | 7877 | 2010-05-17 | 328287cd | 2026-12-05 | |
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | ? | PASS | 2019 | 2010-05-17 | a45edcc1 | 2026-12-05 | |
-| [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | ? | PASS | | | | | |
+| [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | ? | PASS | 2986 | 1994-12-23 | 54d228b9 | 2026-12-05 | |
 | [info](http://aminet.net/util/sys/info.lha) | ? | PASS | | | | | |
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | PASS | | | | | |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | PASS | | | | | |
