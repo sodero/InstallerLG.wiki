@@ -59,7 +59,7 @@
 | [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | ? | PASS | 2362 | 1998-12-08 | ba761925 | 2026-12-05 | |
 | [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | ? | PASS | 2261 | 1998-12-12 | d03023a1 | 2026-12-05 | |
 | [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | ? | PASS | 2337 | 1998-12-23 | bb1b0098 | 2026-12-05 | |
-| [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | ? | PASS | | | | | |
+| [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | ? | PASS | 2274 | 1999-03-27 | bf59091e | 2026-12-05 | |
 | [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | ? | PASS | | | | | |
 | [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | ? | PASS | | | | | |
 | [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | ? | PASS | | | | | |
