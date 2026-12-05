@@ -123,7 +123,7 @@
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS | |
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | PASS | |
 | [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS | |
-| [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | ? | |
+| [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | PASS | |
 | [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | ? | PASS | |
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | ? | PASS | |
 | [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | ? | ? | |
