@@ -92,7 +92,7 @@
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | PASS | |
 | [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS | |
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | |
-| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | ? | |
+| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | ? | |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | ? | |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | ? | |
