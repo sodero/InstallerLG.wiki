@@ -42,7 +42,7 @@
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | 5577 | 2025-02-16 | 6965ea2b | 2026-12-05 | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | PASS | 2044 | 1998-04-14 | fee83736 | 2026-12-05 | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | 2213 | 1999-03-03 | 99cd50c5 | 2026-12-05 | |
-| [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL | | | | | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
+| [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL | 6377 | 1996-01-15 | 032beebd | 2026-12-05 | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | PASS | | | | | |
 | [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | PASS | | | | | |
 | [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | ? | PASS | | | | | |
