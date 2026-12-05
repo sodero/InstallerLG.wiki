@@ -4,7 +4,7 @@
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | ? | PASS | 8367 | 1999-05-22 | fa375cca | 2026-12-05 | |
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS | PASS | 2580 | 2020-02-10 | 060f8233 | 2026-12-05 | |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | PASS | | | | | |
-| [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS | | | | | |
+| [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS | 2283 | 2003-08-24 | 2e1b7e12 | 2026-12-05 | |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | PASS | | | | | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS | PASS | | | | | README isn't shown. Only images are supported by (showmedia) |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS | | | | | |
