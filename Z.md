@@ -9,7 +9,7 @@
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | |
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | PASS | |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | ? | |
-| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | ? | |
+| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | PASS | |
 | [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | ? | |
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | ? | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | ? | |
