@@ -4,7 +4,7 @@
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | |
 | [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | |
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | |
-| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | ? | |
+| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS | |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | ? | |
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | ? | |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | ? | |
