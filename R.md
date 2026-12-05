@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | 2487 | 2020-04-13 | 382617e3 | 2026-12-05 | |
-| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | | | | | |
+| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | 2787 | 2000-09-05 | 4c773638 | 2026-12-05 | |
 | [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | | | | | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | PASS | | | | | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | | | | | Uncommented naked 'else'. |
