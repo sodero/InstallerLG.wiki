@@ -48,7 +48,7 @@
 | [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | PASS | |
 | [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | PASS | |
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | ? | PASS | |
-| [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | ? | |
+| [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | PASS | |
 | [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | ? | PASS | |
 | [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | ? | PASS | |
 | [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | ? | PASS | |
