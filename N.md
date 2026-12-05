@@ -61,6 +61,6 @@
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | |
-| [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | ? | |
+| [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS | |
 | [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | ? | |
 | [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS | ? | |
