@@ -7,7 +7,7 @@
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | PASS | 2047 | 2002-03-24 | 98e206d8 | 2026-12-05 | |
 | [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | PASS | 2014 | 2002-03-24 | 90316e1e | 2026-12-05 | |
 | [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | PASS | | | | | |
-| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS | | | | | |
+| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS | 2692 | 1995-03-27 | 3fc1243f | 2026-12-05 | |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | PASS | | | | | |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS | | | | | |
 | [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS | | | | | |
