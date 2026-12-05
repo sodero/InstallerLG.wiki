@@ -71,7 +71,7 @@
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | PASS | |
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | PASS | |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | FAILURE | FAIL | Garbage in (dest). Syntax: BurnGUI_Install line 137: unexpected SYM at 'destç'. |
-| [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | ? | |
+| [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | PASS | |
 | [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS | |
 | [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | PASS | |
