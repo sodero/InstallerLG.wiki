@@ -40,7 +40,7 @@
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | ? | PASS | |
 | [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | SUCCESS | PASS | |
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | PASS | |
-| [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | ? | |
+| [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS | |
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | ? | |
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? | |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | ? | |
