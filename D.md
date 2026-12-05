@@ -66,7 +66,7 @@
 | [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | PASS | |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | PASS | |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | PASS | |
-| [Danish](http://aminet.net/text/misc/Danish.lha) | ? | ? | |
+| [Danish](http://aminet.net/text/misc/Danish.lha) | ? | PASS | |
 | [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | ? | |
 | [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | ? | Unterminated (<> ). |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | ? | |
