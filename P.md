@@ -108,6 +108,7 @@
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | PASS | 4266 | 2000-01-22 | 14339cbb | 2026-12-05 | |
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | PASS | 1920 | 1996-09-03 | ed70192a | 2026-12-05 | |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS | PASS | 8589 | 2020-10-21 | 9b0b9676 | 2026-12-05 | |
+| [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | ? | PASS | 521 | 2026-08-13 | 45f1538e | 2026-12-06 | |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | PASS | 1844 | 1997-06-06 | 33a2839d | 2026-12-05 | |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | 2352 | 1997-02-13 | 06cf7166 | 2026-12-05 | |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS | 1877 | 1996-08-14 | 45afc78d | 2026-12-05 | |
