@@ -15,7 +15,7 @@
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | FAIL | Syntax: OneFont.install line 48: unexpected PROMPT. |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | |
-| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | ? | |
+| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | PASS | |
 | [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | ? | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | ? | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | ? | |
