@@ -28,7 +28,7 @@
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | PASS | |
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | PASS | |
-| [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | ? | |
+| [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS | |
 | [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | ? | Unterminated (help). |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | ? | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | ? | |
