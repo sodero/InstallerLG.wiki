@@ -100,7 +100,7 @@
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | |
 | [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS | |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | |
-| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | ? | |
+| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | FAIL | Syntax: Install_RTGMaster line 59: unexpected SET. |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | ? | |
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | ? | |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | ? | |
