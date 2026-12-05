@@ -97,7 +97,7 @@
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | 5064 | 2008-01-03 | 29e8f867 | 2026-12-05 | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS | 2468 | 2005-02-18 | 5689ac00 | 2026-12-05 | |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS | 2114 | 1999-07-28 | 1f07a71f | 2026-12-05 | |
-| [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | | | | | |
+| [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | 2132 | 1999-07-28 | 5518bf23 | 2026-12-05 | |
 | [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS | | | | | |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | | | | | |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | FAIL | | | | | Syntax: Install_RTGMaster line 59: unexpected SET. |
