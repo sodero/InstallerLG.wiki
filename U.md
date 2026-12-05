@@ -33,7 +33,7 @@
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | FAIL | Syntax: Install line 20: unexpected NOT. |
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | PASS | |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | ? | PASS | |
-| [ui125](http://aminet.net/util/misc/ui125.lha) | ? | ? | |
+| [ui125](http://aminet.net/util/misc/ui125.lha) | ? | PASS | |
 | [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | ? | |
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | ? | ? | |
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? | |
