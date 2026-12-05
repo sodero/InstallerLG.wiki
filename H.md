@@ -52,7 +52,7 @@
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | 7068 | 2023-05-22 | 32eb56e8 | 2026-12-05 | |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | PASS | 7677 | 2026-03-02 | 4e31192c | 2026-12-05 | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | 9351 | 2026-09-21 | f9add4e7 | 2026-12-05 | |
-| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | | | | | |
+| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | 2273 | 1997-12-18 | db0db21b | 2026-12-05 | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | | | | | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | | | | | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS | | | | | |
