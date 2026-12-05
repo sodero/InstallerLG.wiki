@@ -10,7 +10,7 @@
 | [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | ? | PASS | |
 | [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | ? | PASS | |
 | [EDm_game](http://aminet.net/game/role/EDm_game.lha) | ? | ? | |
-| [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | ? | |
+| [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | PASS | |
 | [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | ? | ? | |
 | [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | ? | ? | |
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | ? | |
