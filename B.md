@@ -72,7 +72,7 @@
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | PASS | 2972 | 1999-08-12 | 4c59eac4 | 2026-12-05 | |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | ? | FAIL | 8867 | 1996-12-30 | d1427314 | 2026-12-05 | Garbage in (dest). Syntax: BurnGUI_Install line 137: unexpected SYM at 'destç'. |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | PASS | 7946 | 1998-12-13 | 84c2a52a | 2026-12-05 | |
-| [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | | | 45d01460 | 2026-12-05 | |
+| [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | 2492 | 1994-12-09 | 45d01460 | 2026-12-05 | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS | | | 5a1b63ac | 2026-12-05 | |
 | [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | PASS | | | c80ddd18 | 2026-12-05 | |
 | [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS | | | e0b166e0 | 2026-12-05 | |
