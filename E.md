@@ -75,7 +75,7 @@
 | [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | |
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | |
-| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | ? | |
+| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | PASS | |
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | ? | |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | ? | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | |
