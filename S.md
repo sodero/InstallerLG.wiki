@@ -253,7 +253,7 @@
 | [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS | 1670 | 1998-08-24 | 8814759b | 2026-12-05 | |
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | 2072 | 2002-07-25 | 33e32bd9 | 2026-12-05 | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS | 1912 | 2002-07-25 | e4834ec8 | 2026-12-05 | |
-| [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | | | | | |
+| [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | 2143 | 2007-12-17 | 8ef7f68a | 2026-12-05 | |
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | | | | | |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS | | | | | |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS | | | | | |
