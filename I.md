@@ -111,7 +111,7 @@
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS | |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS | |
-| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | ? | |
+| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS | |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | ? | |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | FAILURE | FAIL | Malformed if statement. Malformed procedure call. Syntax: ignition-Installation line 221: unexpected SYM, expecting ')' at '\|f-file'. |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | SUCCESS | ? | |
