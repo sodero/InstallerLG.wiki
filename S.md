@@ -80,7 +80,7 @@
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | PASS | |
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | PASS | |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | PASS | |
-| [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | ? | |
+| [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | PASS | |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | ? | |
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS | ? | |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | ? | |
