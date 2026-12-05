@@ -127,7 +127,7 @@
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | |
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | |
-| [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | ? | |
+| [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | FAIL | Syntax: Execute64.install line 559: unexpected INFOS, expecting ALL. |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | PASS | |
