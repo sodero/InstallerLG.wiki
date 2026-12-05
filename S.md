@@ -75,7 +75,7 @@
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | PASS | 2487 | 2001-12-06 | 12f0f140 | 2026-12-05 | |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | PASS | 3355 | 2000-04-19 | da0f5c1a | 2026-12-05 | |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | PASS | 1943 | 1995-12-19 | 35dccf5c | 2026-12-05 | |
-| [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | PASS | | | | | |
+| [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | PASS | 2725 | 1999-02-15 | 791e3c77 | 2026-12-05 | |
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS | PASS | | | | | |
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | PASS | | | | | |
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | PASS | | | | | |
