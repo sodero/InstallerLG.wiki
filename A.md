@@ -51,7 +51,7 @@
 | [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | PASS | af4c3d5e | 2026-12-05 | |
 | [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | ? | FAIL | 5a7a10ff | 2026-12-05 | Syntax: CyberGfx_Install line 59: unexpected PROMPT. |
 | [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | ? | PASS | b1f97c5a | 2026-12-05 | |
-| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | PASS | | | |
+| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | PASS | 267d8e1c | 2026-12-05 | |
 | [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | ? | FAIL | | | Syntax: CyberGfx_Install line 68: unexpected PROMPT. |
 | [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | ? | PASS | | | |
 | [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | PASS | | | |
