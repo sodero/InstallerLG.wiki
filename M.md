@@ -337,5 +337,5 @@
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | PASS | 2528 | 1997-06-11 | 2daae74c | 2026-12-05 | |
 | [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | 1835 | 1997-12-10 | eebdd3d6 | 2026-12-05 | |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS | 2115 | 1996-07-15 | 4a14d08d | 2026-12-05 | |
-| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS | | | | | |
+| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS | 2377 | 2005-03-14 | 3950851b | 2026-12-05 | |
 | [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | PASS | 2086 | 1995-06-25 | 8728d0fa | 2026-12-05 | |
