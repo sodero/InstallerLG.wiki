@@ -26,7 +26,7 @@
 | [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | PASS | 3148 | 2020-04-12 | 4150f199 | 2026-12-05 | |
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS | 2611 | 2003-04-09 | a399cfd9 | 2026-12-05 | |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS | 3864 | 1993-07-20 | 5f025a0d | 2026-12-05 | |
-| [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL | | | | | Syntax: installation line 71: unexpected INFOS. |
+| [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL | 3358 | 1998-03-20 | acc6d37a | 2026-12-05 | Syntax: installation line 71: unexpected INFOS. |
 | [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | PASS | | | | | |
 | [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | PASS | | | | | |
 | [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | ? | PASS | | | | | |
