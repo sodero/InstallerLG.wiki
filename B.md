@@ -80,7 +80,7 @@
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS | |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | |
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS | |
-| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | ? | |
+| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL | Syntax: Install line 49: unexpected SYM, expecting ')' at '#datatype'. |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS | |
 | [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | ? | |
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? | |
