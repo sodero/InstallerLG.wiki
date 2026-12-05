@@ -25,7 +25,7 @@
 | [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | PASS | 2192 | 1995-08-20 | 4cfb1cfd | 2026-12-05 | |
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | PASS | 1933 | 1995-06-05 | fc4246a9 | 2026-12-05 | |
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | PASS | 1901 | 1995-06-07 | 581272bf | 2026-12-05 | |
-| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | PASS | | | | | |
+| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | PASS | 2242 | 1998-08-05 | f6db7c04 | 2026-12-05 | |
 | [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | PASS | | | | | |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | PASS | | | | | |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | PASS | | | | | |
