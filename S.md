@@ -66,7 +66,7 @@
 | [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS | |
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS | |
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | |
-| [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | ? | |
+| [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | |
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | ? | |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | ? | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | ? | |
