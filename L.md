@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | ? | |
+| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | PASS | |
 | [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | ? | |
 | [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | ? | |
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | ? | |
