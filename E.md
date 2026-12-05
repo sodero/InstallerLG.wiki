@@ -58,7 +58,7 @@
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | FAIL | 2229 | 1997-08-30 | 2720970c | 2026-12-05 | Unterminated (prompt). Syntax: Install-EasyVideo line 251: unexpected HELP. |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS | 2800 | 1995-04-01 | ab74ebd3 | 2026-12-05 | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | FAIL | 2162 | 1996-10-05 | 0110d973 | 2026-12-05 | Syntax: Install line 266: unexpected DEFAULT. |
-| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS | | | | | |
+| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS | 2165 | 1996-07-30 | 86c65257 | 2026-12-05 | |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | PASS | | | | | |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | PASS | | | | | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS | | | | | |
