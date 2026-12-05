@@ -76,7 +76,7 @@
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | PASS | |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS | PASS | |
 | [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | PASS | |
-| [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS | ? | |
+| [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS | PASS | |
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | ? | |
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | ? | |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | ? | |
