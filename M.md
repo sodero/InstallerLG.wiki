@@ -314,7 +314,7 @@
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | 2311 | 1996-03-27 | 797f8264 | 2026-12-05 | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | 2743 | 1997-01-11 | 2a8a4491 | 2026-12-05 | |
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS | 1918 | 1995-04-28 | 36dd9591 | 2026-12-05 | |
-| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | | | | | |
+| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | 2257 | 1999-11-17 | 36c9a39b | 2026-12-05 | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | PASS | | | | | |
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | | | | | |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | | | | | |
