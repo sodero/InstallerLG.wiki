@@ -20,7 +20,7 @@
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS | PASS | |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | PASS | |
 | [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS | PASS | |
-| [THE](http://aminet.net/util/wb/THE.lha) | ? | ? | |
+| [THE](http://aminet.net/util/wb/THE.lha) | ? | PASS | |
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | ? | ? | |
 | [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | ? | |
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | ? | |
