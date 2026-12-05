@@ -301,7 +301,7 @@
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | PASS | 1959 | 1996-10-15 | c03820ec | 2026-12-05 | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS | 1967 | 1996-08-16 | c9d64bdf | 2026-12-05 | |
 | [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | PASS | 3457 | 2013-01-04 | 0e27c45f | 2026-12-05 | |
-| [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS | | | | | |
+| [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS | 2876 | 2001-03-24 | 1b821129 | 2026-12-05 | |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS | | | | | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | PASS | | | | | |
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS | | | | | |
