@@ -97,7 +97,7 @@
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | PASS | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | FAIL | (set) among (copylib) options. Syntax: ASwarmII-Install line 101: unexpected SET. |
-| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | ? | |
+| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | ? | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | ? | |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | ? | |
