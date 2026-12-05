@@ -83,7 +83,7 @@
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS | |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | PASS | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS | |
-| [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | ? | |
+| [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | PASS | |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | ? | |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | ? | |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | ? | |
