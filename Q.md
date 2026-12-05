@@ -1,5 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [Q2_Modpack1](http://aminet.net/game/shoot/Q2_Modpack1.lha) | ? | PASS | 2464 | 2024-04-12 | 0aba47af | 2026-12-06 | |
 | [Q2_Modpack1_68k](http://aminet.net/game/shoot/Q2_Modpack1_68k.lha) | ? | PASS | 2581 | 2024-04-30 | c4907be1 | 2026-12-06 | |
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | 2063 | 1996-01-17 | 7d3099f8 | 2026-12-05 | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | 2085 | 1995-05-18 | 80725c0a | 2026-12-05 | |
