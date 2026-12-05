@@ -21,7 +21,7 @@
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | |
-| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | ? | |
+| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | |
 | [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | ? | |
