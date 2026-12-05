@@ -119,7 +119,7 @@
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | PASS | 2883 | 1999-04-16 | 59df8ce9 | 2026-12-05 | |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | PASS | 2881 | 1998-12-21 | d4d486f8 | 2026-12-05 | |
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | FAILURE | FAIL | | | | | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. Syntax: Install-D line 401: unexpected DEFAULT. (+1 more) |
-| [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | PASS | | | | | |
+| [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | PASS | 2265 | 1995-03-27 | 1f427792 | 2026-12-05 | |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | PASS | | | | | |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS | | | | | |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | PASS | | | | | |
