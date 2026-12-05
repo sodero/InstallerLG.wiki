@@ -289,7 +289,7 @@
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS | |
-| [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | ? | |
+| [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS | |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | ? | |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | ? | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | ? | |
