@@ -103,7 +103,7 @@
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | 3498 | 1994-02-11 | 4cce57a2 | 2026-12-05 | |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | PASS | 2720 | 1997-12-21 | 52775f86 | 2026-12-05 | |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS | 2391 | 1998-03-17 | 50d6f4ed | 2026-12-05 | |
-| [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | PASS | | | | | |
+| [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | PASS | 2226 | 1997-07-24 | c83536ea | 2026-12-05 | |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | PASS | | | | | |
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | PASS | | | | | |
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | PASS | | | | | |
