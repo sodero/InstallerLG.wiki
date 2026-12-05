@@ -103,7 +103,7 @@
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | FAIL | 1827 | 1996-04-16 | 6621d73e | 2026-12-05 | Syntax: HP_Control.install line 260: unexpected INFOS, expecting ALL. |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS | 1726 | 1996-10-14 | dba841c5 | 2026-12-05 | |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | FAIL | 2435 | 1994-10-13 | 9d61547b | 2026-12-05 | Syntax: InstallHPAsm line 137: unexpected '(', expecting ')'. |
-| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | | | | | |
+| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | 1846 | 1998-11-19 | 6d96227d | 2026-12-05 | |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS | | | | | |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS | | | | | |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | PASS | | | | | |
