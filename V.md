@@ -71,7 +71,7 @@
 | [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | ? | PASS | 8916 | 2022-06-19 | 88159486 | 2026-12-05 | |
 | [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | ? | PASS | 3759 | 2020-12-02 | 2d371fda | 2026-12-05 | |
 | [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | SUCCESS | PASS | 4256 | 2022-06-19 | e7ac701b | 2026-12-05 | |
-| [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | ? | PASS | | | | | |
+| [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | ? | PASS | 3737 | 2020-12-02 | c0211c7b | 2026-12-05 | |
 | [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS | | | | | |
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS | | | | | |
 | [version](http://aminet.net/util/dopus/version.lha) | SUCCESS | PASS | | | | | |
