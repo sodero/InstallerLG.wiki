@@ -276,7 +276,7 @@
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS | 2130 | 1997-04-27 | a05b8ba0 | 2026-12-05 | |
 | [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS | 2429 | 1994-03-11 | 608c1c00 | 2026-12-05 | |
 | [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS | 2033 | 1997-08-26 | 465c1226 | 2026-12-05 | |
-| [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | | | | | |
+| [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | 2272 | 2001-12-18 | d3a8958f | 2026-12-05 | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? | | | | | |
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | PASS | | | | | |
 | [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | FAIL | | | | | Syntax: Install_6.55_Patch line 1300: unexpected HELP. |
