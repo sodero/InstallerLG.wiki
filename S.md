@@ -97,7 +97,7 @@
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | 3516 | 2026-03-20 | 311dc7a7 | 2026-12-05 | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | 2156 | 1994-10-25 | f856bbc8 | 2026-12-05 | |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | PASS | 2050 | 1995-12-13 | 253e1df9 | 2026-12-05 | |
-| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS | | | | | |
+| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS | 2215 | 1997-06-06 | 1b0ac196 | 2026-12-05 | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | PASS | | | | | |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS | | | | | |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | | | | | |
