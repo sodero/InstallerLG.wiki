@@ -84,7 +84,7 @@
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | FAIL | Syntax: Install line 2: unexpected '/', expecting '('. (+1 more) |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS | |
 | [Installer](http://aminet.net/util/misc/Installer.lha) | ? | PASS | |
-| [Installer](http://aminet.net/util/sys/Installer.lha) | ? | PASS | |
+| [Installer](http://aminet.net/util/sys/Installer.lha) | ? | ? | |
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS | |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS | |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | PASS | |
