@@ -31,7 +31,7 @@
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | PASS | |
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | SUCCESS | FAIL | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
 | [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | PASS | |
-| [Ling](http://aminet.net/util/misc/Ling.lha) | ? | ? | |
+| [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS | |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | ? | |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | ? | |
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | ? | |
