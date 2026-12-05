@@ -60,7 +60,7 @@
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | 2124 | 1994-09-27 | b437b20f | 2026-12-05 | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | 2195 | 1998-12-04 | aef13002 | 2026-12-05 | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | 2527 | 1997-06-15 | 2578a6f7 | 2026-12-05 | |
-| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | | | | | |
+| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | 2241 | 2000-04-20 | bd11b918 | 2026-12-05 | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | | | | | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | | | | | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS | | | | | |
