@@ -159,7 +159,7 @@
 | [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS | PASS | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | PASS | |
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | |
-| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | ? | Sound isn't supported. |
+| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | PASS | Sound isn't supported. |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | ? | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | ? | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | ? | |
