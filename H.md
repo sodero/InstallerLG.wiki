@@ -112,7 +112,7 @@
 | [html-text](http://aminet.net/text/misc/html-text.lha) | ? | PASS | |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | PASS | |
 | [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | PASS | |
-| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | ? | |
+| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | PASS | |
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | ? | |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | ? | |
 | [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | ? | |
