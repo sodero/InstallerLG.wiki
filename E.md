@@ -25,7 +25,7 @@
 | [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS | PASS | |
 | [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS | PASS | |
 | [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS | PASS | |
-| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | ? | |
+| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | PASS | |
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | ? | |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | ? | |
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | ? | |
