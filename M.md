@@ -141,7 +141,7 @@
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | 2138 | 1994-10-26 | 4c488604 | 2026-12-05 | |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | 1901 | 1998-10-25 | 7906510a | 2026-12-05 | |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | 2255 | 1990-03-05 | 74513660 | 2026-12-05 | |
-| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | | | | | |
+| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | 2443 | 1998-06-20 | a7deb103 | 2026-12-05 | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS | | | | | |
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | FAIL | | | | | Syntax: MakeCD_3.2b/Goodies/NSDPatch/Install line 223: unexpected TACKON. |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | | | | | |
