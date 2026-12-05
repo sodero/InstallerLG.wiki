@@ -184,7 +184,7 @@
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | FAILURE | FAIL | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' at 'pine-install'. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | PASS | |
-| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | ? | |
+| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | PASS | |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | ? | |
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | ? | |
 | [play16start](http://aminet.net/mus/play/play16start.lha) | ? | ? | |
