@@ -49,7 +49,7 @@
 | [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | PASS | |
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | PASS | |
 | [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | PASS | |
-| [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | ? | |
+| [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | PASS | |
 | [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | ? | |
 | [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | ? | |
 | [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | ? | |
