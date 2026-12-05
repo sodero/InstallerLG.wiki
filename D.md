@@ -125,7 +125,7 @@
 | [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS | |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | PASS | |
-| [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | ? | |
+| [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | FAIL | Syntax: MakeBoot line 206: unexpected SYM, expecting ')' at 'localecode'. |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | ? | |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | ? | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | ? | |
