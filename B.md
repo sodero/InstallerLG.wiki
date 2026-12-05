@@ -75,7 +75,7 @@
 | [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | 45d01460 | 2026-12-05 | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS | 5a1b63ac | 2026-12-05 | |
 | [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | PASS | c80ddd18 | 2026-12-05 | |
-| [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS | | | |
+| [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS | e0b166e0 | 2026-12-05 | |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | PASS | | | |
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS | | | |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | | | |
