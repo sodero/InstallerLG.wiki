@@ -42,7 +42,7 @@
 | [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | PASS | 3315 | 1998-07-10 | 290a956b | 2026-12-05 | |
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | ? | PASS | 2491 | 1999-06-27 | 4eda1f02 | 2026-12-05 | |
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | PASS | 1867 | 1996-05-03 | d04d5fe9 | 2026-12-05 | |
-| [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | PASS | | | | | |
+| [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | PASS | 2371 | 2000-10-17 | 97ac555a | 2026-12-05 | |
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | PASS | | | | | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | PASS | | | | | |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | PASS | | | | | |
