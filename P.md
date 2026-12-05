@@ -61,7 +61,7 @@
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | PASS | 3469 | 2007-10-10 | a73ebeef | 2026-12-05 | |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS | 3688 | 1993-11-13 | af2c5d1a | 2026-12-05 | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | 2602 | 1995-11-17 | e140d502 | 2026-12-05 | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
-| [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS | | | | | |
+| [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS | 3754 | 2002-01-07 | fa212bf4 | 2026-12-05 | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | | | | | |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | | | | | |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | | | | | |
