@@ -23,7 +23,7 @@
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | ? | PASS | |
 | [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | PASS | |
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | PASS | |
-| [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | ? | |
+| [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | PASS | |
 | [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | SUCCESS | ? | |
 | [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS | ? | |
 | [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS | ? | |
