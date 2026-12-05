@@ -72,7 +72,7 @@
 | [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS | |
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS | |
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | ? | |
-| [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | ? | |
+| [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | |
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | ? | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | ? | |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | ? | |
