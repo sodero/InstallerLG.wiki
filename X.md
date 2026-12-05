@@ -48,7 +48,7 @@
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | ? | PASS | 18159 | 2000-12-11 | ec48c282 | 2026-12-05 | |
 | [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | ? | PASS | 2949 | 2000-03-28 | d408a3b6 | 2026-12-05 | |
 | [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | ? | FAIL | 2765 | 1995-02-04 | eb1d7077 | 2026-12-05 | Syntax: install line 513: unexpected '(', expecting ')'. |
-| [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | ? | PASS | | | | | |
+| [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | ? | PASS | 2665 | 1997-03-27 | bd380757 | 2026-12-05 | |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | ? | PASS | | | | | |
 | [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | ? | PASS | | | | | |
 | [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | SUCCESS | PASS | | | | | nice background |
