@@ -20,5 +20,5 @@
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | PASS | |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | PASS | |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | ? | |
-| [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | ? | |
+| [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | PASS | |
 | [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | ? | PASS | |
