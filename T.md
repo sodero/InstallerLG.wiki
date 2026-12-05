@@ -133,7 +133,7 @@
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | PASS | |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | PASS | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | PASS | |
-| [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | ? | |
+| [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | FAIL | Syntax: InstallThor line 1053: unexpected DEFAULT. (+1 more) |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | PASS | |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? | |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | ? | |
