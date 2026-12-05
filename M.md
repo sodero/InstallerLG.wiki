@@ -198,7 +198,7 @@
 | [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | PASS | 2295 | 2004-01-13 | 4414fd5b | 2026-12-05 | |
 | [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | PASS | 2349 | 2004-01-13 | 048285aa | 2026-12-05 | |
 | [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | PASS | 2277 | 1997-09-10 | ea366566 | 2026-12-05 | |
-| [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | PASS | | | | | |
+| [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | PASS | 2430 | 2003-08-17 | 4317f090 | 2026-12-05 | |
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | PASS | | | | | |
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | PASS | | | | | |
 | [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | | | | | |
