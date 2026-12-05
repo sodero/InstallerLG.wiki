@@ -160,7 +160,7 @@
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | 1999 | 1997-03-12 | 3afa1df7 | 2026-12-05 | |
 | [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | 2055 | 1996-09-11 | ed872cb0 | 2026-12-05 | |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | PASS | 2096 | 1996-09-17 | 09dfa712 | 2026-12-05 | |
-| [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | | | | | |
+| [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | 2022 | 1996-09-14 | 66b9edb1 | 2026-12-05 | |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | PASS | | | | | |
 | [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | PASS | | | | | |
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | PASS | | | | | |
