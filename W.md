@@ -14,7 +14,7 @@
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | |
 | [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | |
 | [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | ? | PASS | |
-| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | ? | |
+| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | ? | |
 | [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | ? | ? | |
 | [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | ? | |
