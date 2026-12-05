@@ -319,7 +319,7 @@
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | PASS | |
 | [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | ? | PASS | |
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | ? | FAIL | Syntax: socklink_install line 78: unexpected ')'. |
-| [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | ? | |
+| [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | PASS | |
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | ? | ? | |
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | ? | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | |
