@@ -12,7 +12,7 @@
 | [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | PASS | 4918 | 2007-08-19 | 1a840cad | 2026-12-05 | |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | PASS | 9644 | 2007-08-19 | da55726b | 2026-12-05 | |
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | 2095 | 1995-04-23 | 4fe6c6ad | 2026-12-05 | |
-| [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | | | | | |
+| [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | 2391 | 1995-07-24 | 7b61d537 | 2026-12-05 | |
 | [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | ? | PASS | | | | | |
 | [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | | | | | |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | PASS | | | | | |
