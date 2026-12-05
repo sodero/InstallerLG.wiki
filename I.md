@@ -13,7 +13,7 @@
 | [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | PASS | 2429 | 2002-01-27 | 1d9d019e | 2026-12-05 | |
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | PASS | | | 03068b22 | 2026-12-05 | |
 | [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | ? | PASS | 2318 | 1998-04-07 | 8b036f61 | 2026-12-05 | |
-| [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | ? | FAIL | | | | | Syntax: Install_Translation line 122: unexpected NOREQ. |
+| [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | ? | FAIL | 2506 | 2018-07-04 | a634d27c | 2026-12-05 | Syntax: Install_Translation line 122: unexpected NOREQ. |
 | [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | ? | PASS | | | | | |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | ? | PASS | | | | | |
 | [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | SUCCESS | PASS | | | | | |
