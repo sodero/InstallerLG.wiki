@@ -23,7 +23,7 @@
 | [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | ? | PASS | |
 | [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | SUCCESS | PASS | |
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | PASS | |
-| [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | ? | |
+| [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | PASS | |
 | [IFX](http://aminet.net/util/cdity/IFX.lha) | SUCCESS | ? | |
 | [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | ? | |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | ? | |
