@@ -31,7 +31,7 @@
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS | 2691 | 1998-11-09 | 4a616c5e | 2026-12-05 | |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | PASS | 2477 | 2020-03-04 | fc85d31d | 2026-12-05 | |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS | 2099 | 1994-05-17 | 5126ef6f | 2026-12-05 | |
-| [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | PASS | | | | | |
+| [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | PASS | 3035 | 1998-06-25 | a0b870af | 2026-12-05 | |
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS | | | | | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS | | | | | |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | PASS | | | | | |
