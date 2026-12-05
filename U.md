@@ -47,7 +47,7 @@
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS | 2068 | 1997-03-31 | dd7e333e | 2026-12-05 | |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | ? | PASS | 2111 | 1997-03-25 | 050f813b | 2026-12-05 | |
 | [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | PASS | 2327 | 2002-02-08 | 2dba2b7e | 2026-12-05 | |
-| [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | ? | PASS | | | | | |
+| [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | ? | PASS | 2597 | 1996-04-09 | 24fd0f98 | 2026-12-05 | |
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | ? | PASS | | | | | |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | PASS | | | | | |
 | [utgv1](http://aminet.net/game/role/utgv1.lha) | SUCCESS | PASS | | | | | |
