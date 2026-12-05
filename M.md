@@ -282,7 +282,7 @@
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | PASS | |
 | [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS | |
 | [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | PASS | |
-| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | ? | |
+| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS | |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | |
 | [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | |
 | [mi23](http://aminet.net/text/show/mi23.lha) | ? | ? | |
