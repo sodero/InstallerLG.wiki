@@ -95,7 +95,7 @@
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | 7c250001 | 2026-12-05 | |
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | ? | FAIL | 0fb6d974 | 2026-12-05 | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or ')' at '"Installer program to create a regist...'. (+1 more) |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | PASS | 8c4cd66c | 2026-12-05 | |
-| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS | | | |
+| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS | 6dcc8b1a | 2026-12-05 | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | FAILURE | FAIL | | | (set) among (copylib) options. Syntax: ASwarmII-Install line 101: unexpected SET. |
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | | | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | PASS | | | |
