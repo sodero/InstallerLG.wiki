@@ -122,6 +122,7 @@
 | [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | ? | PASS | 3409 | 1995-10-23 | 41957b22 | 2026-12-05 | |
 | [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | ? | PASS | 3607 | 1995-11-23 | bccfa4a1 | 2026-12-05 | |
 | [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | ? | PASS | 7972 | 1996-12-06 | 9dadc3b5 | 2026-12-05 | |
+| [CubicIDE_HW100](http://aminet.net/dev/hwood/CubicIDE_HW100.lha) | ? | PASS | 3963 | 2023-03-13 | 33389424 | 2026-12-06 | |
 | [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | SUCCESS | PASS | 8201 | 2019-03-19 | 5231e45e | 2026-12-05 | |
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | FAIL | 8199 | 1999-09-10 | 7560d9d8 | 2026-12-05 | Syntax: Install Cut'n'Paste line 284: unexpected QUIET. |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS | 2318 | 1997-06-06 | e9cc6651 | 2026-12-05 | |
