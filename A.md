@@ -370,7 +370,7 @@
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | PASS | 43073a5c | 2026-12-05 | |
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS | 72c421ef | 2026-12-05 | |
 | [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | FAIL | | | Syntax: Install line 45: unexpected '(', expecting ')'. |
-| [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | | | |
+| [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | a21ad63d | 2026-12-05 | |
 | [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | | | |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS | | | |
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS | | | |
