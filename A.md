@@ -64,7 +64,7 @@
 | [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | ? | PASS | 0b0f2bc6 | 2026-12-05 | |
 | [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | PASS | 5f33115e | 2026-12-05 | |
 | [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? | a922a775 | 2026-12-05 | |
-| [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS | | | |
+| [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS | 45da7109 | 2026-12-05 | |
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS | | | |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS | | | |
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS | | | |
