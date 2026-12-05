@@ -322,7 +322,7 @@
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | 73508 | 1997-02-15 | f3acb2fe | 2026-12-05 | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | | | | | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | 2290 | 2002-04-23 | c5492bf6 | 2026-12-05 | |
-| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | FAIL | | | | | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
+| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL | 2508 | 1998-09-30 | e43b8d0f | 2026-12-05 | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | | | | | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | | | | | |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | | | | | |
