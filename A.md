@@ -333,7 +333,7 @@
 | [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS | 95022277 | 2026-12-05 | |
 | [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS | 0b67309a | 2026-12-05 | |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS | 830f6cd5 | 2026-12-05 | |
-| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | | | |
+| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | e05aa7d1 | 2026-12-05 | |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS | | | |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | | | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | FAIL | | | Syntax: AmigaNCP-22/AmigaNCP-22/Install-AmigaNCP line 141: unexpected EXECUTE. |
