@@ -20,7 +20,7 @@
 | [ICS](http://aminet.net/driver/other/ICS.lha) | ? | ? | |
 | [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | ? | PASS | |
 | [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | ? | PASS | |
-| [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | ? | ? | |
+| [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | ? | PASS | |
 | [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | SUCCESS | ? | |
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | ? | |
 | [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | ? | |
