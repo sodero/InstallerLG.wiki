@@ -221,7 +221,7 @@
 | [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | 10864 | 2000-05-03 | 40017ad8 | 2026-12-05 | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | 6821 | 2004-03-08 | 4cc9f1fe | 2026-12-05 | |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | FAIL | 10629 | 1999-08-31 | fc0ed5b8 | 2026-12-05 | Syntax: Files_for_install/rmh/install line 7: unexpected HELP. (+1 more) |
-| [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS | | | 5930fc62 | 2026-12-05 | |
+| [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS | 2194 | 1994-03-22 | 5930fc62 | 2026-12-05 | |
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS | | | d2fad1b6 | 2026-12-05 | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | PASS | | | 5a5022ac | 2026-12-05 | |
 | [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS | PASS | | | 4a76e253 | 2026-12-05 | |
