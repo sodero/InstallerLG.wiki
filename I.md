@@ -128,7 +128,7 @@
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | ? | PASS | |
 | [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | ? | ? | |
 | [info](http://aminet.net/util/sys/info.lha) | ? | ? | |
-| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | ? | |
+| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | PASS | |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | ? | |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | ? | |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | ? | |
