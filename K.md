@@ -15,7 +15,7 @@
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | 2707 | 1996-05-15 | b8eb0fab | 2026-12-05 | |
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS | 3246 | 1995-02-14 | d30d04fd | 2026-12-05 | |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | PASS | 2355 | 2000-07-22 | e6bc5b10 | 2026-12-05 | |
-| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | FAIL | | | | | Syntax: Install KLS line 55: unexpected HELP. |
+| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | FAIL | 2137 | 1994-12-17 | aac06d5c | 2026-12-05 | Syntax: Install KLS line 55: unexpected HELP. |
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | | | | | |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | | | | | |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS | | | | | |
