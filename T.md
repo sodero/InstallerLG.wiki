@@ -24,7 +24,7 @@
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | ? | PASS | |
 | [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | PASS | |
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | PASS | |
-| [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | ? | |
+| [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | PASS | |
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | ? | |
 | [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | ? | |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | ? | |
