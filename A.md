@@ -356,7 +356,7 @@
 | [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | 84749115 | 2026-12-05 | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | f1f0e80f | 2026-12-05 | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | ae138dba | 2026-12-05 | |
-| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | | | |
+| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | c1a98480 | 2026-12-05 | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | | | |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | | | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | | | |
