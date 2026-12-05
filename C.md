@@ -9,7 +9,7 @@
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | e06588cb | 2026-12-05 | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | PASS | 677600bc | 2026-12-05 | |
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | 9563aa27 | 2026-12-05 | |
-| [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS | | | |
+| [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS | 16036b94 | 2026-12-05 | |
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | PASS | | | |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | FAILURE | FAIL | | | (infos) in (tackon). Syntax: Installer_script line 775: unexpected '(', expecting ')'. |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | ? | FAIL | | | Syntax: Installer_script line 821: unexpected '(', expecting ')'. |
