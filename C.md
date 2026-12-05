@@ -182,7 +182,7 @@
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | |
-| [chktex](http://aminet.net/text/tex/chktex.lha) | ? | ? | |
+| [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | ? | |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | ? | ? | |
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | ? | |
