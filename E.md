@@ -33,7 +33,7 @@
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | PASS | |
 | [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | FAIL | Syntax: Instalador line 621: unexpected SET. |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | |
-| [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | ? | |
+| [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | FAIL | Syntax: Instalador line 527: unexpected SET. |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | ? | |
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | ? | |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | ? | |
