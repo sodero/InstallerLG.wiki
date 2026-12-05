@@ -6,7 +6,7 @@
 | [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS | |
 | [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | PASS | |
 | [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | PASS | |
-| [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | ? | |
+| [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | PASS | |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | ? | |
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | FAILURE | ? | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. |
 | [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | ? | |
