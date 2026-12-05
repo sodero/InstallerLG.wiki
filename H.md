@@ -110,6 +110,7 @@
 | [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS | 2850 | 2006-02-03 | f33a204e | 2026-12-05 | |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS | 2383 | 2002-04-15 | 3480c910 | 2026-12-05 | |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | ? | PASS | 1983 | 1996-10-31 | f927f0d1 | 2026-12-05 | |
+| [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | ? | PASS | 583 | 2026-10-18 | 62fc9c5c | 2026-12-06 | |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | PASS | 2474 | 1997-12-10 | 59eda528 | 2026-12-05 | |
 | [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | PASS | 1912 | 1997-09-05 | e0e18203 | 2026-12-05 | |
 | [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | PASS | 3905 | 2022-06-03 | 6548bc4a | 2026-12-05 | |
