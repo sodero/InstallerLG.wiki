@@ -65,7 +65,7 @@
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | |
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | ? | |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | |
-| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | ? | |
+| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | ? | |
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | FAILURE | ? | (default) in (choices). |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | ? | |
