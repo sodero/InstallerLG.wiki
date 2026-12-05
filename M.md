@@ -47,7 +47,7 @@
 | [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | PASS | |
 | [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | PASS | |
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | PASS | |
-| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | ? | |
+| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | PASS | |
 | [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | ? | |
 | [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | ? | |
 | [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | ? | |
