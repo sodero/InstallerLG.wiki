@@ -196,7 +196,7 @@
 | [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS | 2831 | 1997-05-31 | 07e9b0d9 | 2026-12-05 | |
 | [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | PASS | 4621 | 2000-04-22 | 66f4ae0f | 2026-12-05 | |
 | [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | PASS | 2295 | 2004-01-13 | 4414fd5b | 2026-12-05 | |
-| [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | PASS | | | | | |
+| [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | PASS | 2349 | 2004-01-13 | 048285aa | 2026-12-05 | |
 | [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | PASS | 2277 | 1997-09-10 | ea366566 | 2026-12-05 | |
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | PASS | | | | | |
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | PASS | | | | | |
