@@ -137,7 +137,7 @@
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS | |
 | [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | ? | |
 | [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | PASS | |
-| [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | ? | |
+| [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | FAIL | Syntax: Install-FMQWK line 112: unexpected SAFE. |
 | [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | ? | |
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | ? | |
 | [format171](http://aminet.net/util/sys/format171.lha) | ? | ? | |
