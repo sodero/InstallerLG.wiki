@@ -17,7 +17,7 @@
 | [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | PASS | |
 | [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | ? | PASS | |
-| [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | ? | |
+| [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | PASS | |
 | [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | ? | ? | |
 | [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | ? | ? | |
 | [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | SUCCESS | ? | |
