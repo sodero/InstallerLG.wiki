@@ -74,7 +74,7 @@
 | [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | PASS | |
 | [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | ? | PASS | |
 | [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | ? | PASS | |
-| [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | ? | |
+| [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | PASS | |
 | [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | ? | ? | |
 | [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | ? | |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | ? | |
