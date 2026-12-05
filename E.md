@@ -105,7 +105,7 @@
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | PASS | |
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | PASS | |
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | PASS | |
-| [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | ? | |
+| [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | PASS | |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | PASS | |
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | ? | |
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | ? | ? | |
