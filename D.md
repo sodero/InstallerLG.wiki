@@ -152,7 +152,7 @@
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | 2133 | 1998-10-19 | bce2f1d1 | 2026-12-05 | |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | 2233 | 2018-08-02 | 7072d5a7 | 2026-12-05 | Syntax: Install_Translation line 118: unexpected NOREQ. |
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | 2126 | 1996-05-03 | 8804cd2b | 2026-12-05 | |
-| [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | | | | | |
+| [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | 2111 | 1998-05-10 | 1da8cdfe | 2026-12-05 | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS | | | | | |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | | | | | |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS | | | | | |
