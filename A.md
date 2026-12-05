@@ -314,7 +314,7 @@
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | |
 | [afind](http://aminet.net/util/misc/afind.lha) | FAILURE | FAIL | (infos) in (copyfiles). Syntax: AFind.install line 795: unexpected INFOS, expecting ALL. |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS | |
-| [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | ? | |
+| [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS | |
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | ? | |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | ? | |
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | ? | |
