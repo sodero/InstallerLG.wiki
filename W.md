@@ -79,7 +79,7 @@
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS | 6669 | 2012-09-26 | 547275b8 | 2026-12-05 | |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | 2551 | 1997-06-25 | 5d82e931 | 2026-12-05 | |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | 2785 | 2000-05-28 | 0e51f09e | 2026-12-05 | |
-| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | | | | | |
+| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | 2018 | 1997-08-26 | 5bf9b398 | 2026-12-05 | |
 | [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | | | | | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | | | | | |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | FAIL | | | | | Syntax: Install line 163: unexpected NOREQ. |
