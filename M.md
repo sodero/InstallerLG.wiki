@@ -192,7 +192,7 @@
 | [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | ? | PASS | 2238 | 2000-04-22 | 11480055 | 2026-12-05 | |
 | [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | PASS | 2267 | 2000-04-22 | e47d81f5 | 2026-12-05 | |
 | [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS | 11973 | 2000-04-22 | cdb2ab1b | 2026-12-05 | |
-| [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS | | | | | |
+| [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS | 19571 | 2000-04-22 | 25b89bf4 | 2026-12-05 | |
 | [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS | | | | | |
 | [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | PASS | | | | | |
 | [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | PASS | | | | | |
