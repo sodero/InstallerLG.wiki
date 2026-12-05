@@ -271,7 +271,7 @@
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS | |
 | [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | PASS | |
 | [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS | |
-| [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | ? | |
+| [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | PASS | |
 | [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS | |
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | |
 | [memake](http://aminet.net/dev/misc/memake.lha) | ? | ? | |
