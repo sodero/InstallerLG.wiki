@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | :------ |
 | [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | PASS | |
 | [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | PASS | |
-| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | ? | |
+| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | FAIL | Syntax: Install_YAM line 133: unexpected '(', expecting ')'. |
 | [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | SUCCESS | ? | |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | ? | |
 | [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | ? | ? | |
