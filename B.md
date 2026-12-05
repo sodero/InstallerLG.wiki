@@ -8,7 +8,7 @@
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | PASS | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS | |
-| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | ? | |
+| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | PASS | |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS | |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | PASS | |
