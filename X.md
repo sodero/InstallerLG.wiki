@@ -36,7 +36,7 @@
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | ? | PASS | |
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | PASS | |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS | |
-| [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | ? | |
+| [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | PASS | |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | ? | |
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | ? | |
