@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | PASS | 3235 | 2001-05-28 | 65cb5972 | 2026-12-05 | |
-| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | PASS | | | | | |
+| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | PASS | 7633 | 1999-01-10 | c12f13fc | 2026-12-05 | |
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | FAIL | | | | | Syntax: Install_YAM line 133: unexpected '(', expecting ')'. |
 | [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | SUCCESS | FAIL | | | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | FAIL | | | | | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
