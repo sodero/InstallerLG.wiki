@@ -228,7 +228,7 @@
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | PASS | |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | |
-| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | ? | |
+| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | ? | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | ? | |
