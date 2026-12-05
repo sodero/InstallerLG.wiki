@@ -46,7 +46,7 @@
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | PASS | |
 | [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | PASS | |
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | SUCCESS | FAIL | Syntax: Install line 36: unexpected '/'. |
-| [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | ? | |
+| [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | SUCCESS | FAIL | Syntax: Install line 36: unexpected '/'. |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | SUCCESS | ? | |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | ? | |
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | ? | |
