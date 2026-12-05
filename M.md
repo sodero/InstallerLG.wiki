@@ -319,7 +319,7 @@
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | 5677 | 1995-03-13 | 12062ff0 | 2026-12-05 | |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | | | | | |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | | | | | |
-| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | | | | | |
+| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | 73508 | 1997-02-15 | f3acb2fe | 2026-12-05 | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | | | | | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | | | | | |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | SUCCESS | FAIL | | | | | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
