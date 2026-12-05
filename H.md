@@ -100,7 +100,7 @@
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS | |
-| [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | ? | |
+| [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | FAIL | Syntax: HP_Control.install line 260: unexpected INFOS, expecting ALL. |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | ? | |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | ? | |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? | |
