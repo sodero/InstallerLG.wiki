@@ -45,7 +45,7 @@
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS | 6815 | 1992-12-03 | dfe75069 | 2026-12-05 | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | PASS | 1866 | 1994-10-31 | 8fbf197e | 2026-12-05 | |
 | [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | PASS | 1757 | 1994-10-31 | 308944a8 | 2026-12-05 | |
-| [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | PASS | | | 03f693da | 2026-12-05 | |
+| [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | PASS | 1916 | 1994-10-09 | 03f693da | 2026-12-05 | |
 | [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | PASS | | | b354417d | 2026-12-05 | |
 | [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | FAIL | | | e3d80022 | 2026-12-05 | Syntax: Install Real 3D Demo line 93: unexpected DEST, expecting ALL. |
 | [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | PASS | | | af4c3d5e | 2026-12-05 | |
