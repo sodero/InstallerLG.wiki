@@ -172,7 +172,7 @@
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | 2139 | 1997-04-26 | a05b8ba0 | 2026-12-05 | |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | 2795 | 2020-03-18 | 353f21eb | 2026-12-05 | |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | PASS | 3756 | 1997-07-09 | 470b65eb | 2026-12-05 | |
-| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | | | | | |
+| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | 2627 | 2020-03-25 | fc4074ac | 2026-12-05 | |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | PASS | | | | | |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | PASS | | | | | |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS | PASS | | | | | |
