@@ -324,7 +324,7 @@
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | ? | |
-| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | ? | |
+| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | ? | |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | ? | |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | ? | |
