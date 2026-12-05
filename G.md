@@ -60,7 +60,7 @@
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | PASS | 2199 | 1998-05-11 | 570a699f | 2026-12-05 | |
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS | 2140 | 1998-05-11 | 64f142ff | 2026-12-05 | |
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS | 2282 | 1997-03-28 | 27bdc2ad | 2026-12-05 | |
-| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | PASS | | | | | |
+| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | PASS | 2175 | 1997-06-24 | 53264add | 2026-12-05 | |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | | | | | |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS | | | b66aad98 | 2026-12-05 | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | PASS | | | b66aad98 | 2026-12-05 | |
