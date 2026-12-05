@@ -9,7 +9,7 @@
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | FAIL | 8434 | 2014-04-19 | 2df01172 | 2026-12-05 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | ? | FAIL | 7107 | 2014-04-19 | 65faea57 | 2026-12-05 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | FAIL | 7037 | 2014-04-19 | db652d60 | 2026-12-05 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
-| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS | | | | | |
+| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS | 2408 | 2001-04-18 | 196f1217 | 2026-12-05 | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS | | | | | |
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | | | | | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS | | | | | |
