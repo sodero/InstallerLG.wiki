@@ -31,7 +31,7 @@
 | [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS | PASS | 10495 | 2017-05-23 | d3c6e00c | 2026-12-05 | |
 | [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS | PASS | 9842 | 2026-07-13 | d49c1a13 | 2026-12-05 | |
 | [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | PASS | 9431 | 2023-05-22 | be27e142 | 2026-12-05 | |
-| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | PASS | | | | | |
+| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | PASS | 11776 | 2017-10-02 | 11dcb09a | 2026-12-05 | |
 | [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | ? | | | | | |
 | [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | PASS | | | | | |
 | [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | PASS | | | | | |
