@@ -93,7 +93,7 @@
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | FAIL | Unterminated (prompt). Syntax: InstallScion line 1220: unexpected HELP. |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | ? | |
-| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | ? | |
+| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | ? | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | ? | |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | ? | |
