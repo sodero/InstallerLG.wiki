@@ -23,6 +23,7 @@
 | [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | PASS | 2225 | 1998-11-17 | 501bfefe | 2026-12-05 | |
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS | 3963 | 1999-11-20 | ccf155ed | 2026-12-05 | |
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | PASS | 28327 | 2011-04-22 | 171f03ad | 2026-12-05 | |
+| [PFSSalv2_FR](http://aminet.net/disk/salv/PFSSalv2_FR.lha) | ? | PASS | 5791 | 2020-12-18 | be9161c2 | 2026-12-06 | |
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | FAIL | 3014 | 1994-11-05 | 3d8cdc73 | 2026-12-05 | Syntax: PGP-Installer-Script line 473: unexpected SYM, expecting ')' at 'advancedcpu'. |
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | 2514 | 1997-02-05 | 1acd1d36 | 2026-12-05 | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | PASS | 2490 | 1997-12-06 | 0e3fc377 | 2026-12-05 | |
