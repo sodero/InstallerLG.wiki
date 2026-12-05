@@ -41,7 +41,7 @@
 | [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS | PASS | 3255 | 1999-12-06 | 3d14857a | 2026-12-05 | |
 | [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | PASS | 2873 | 1999-01-17 | 9ab48a3b | 2026-12-05 | |
 | [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | ? | | | | | |
-| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | PASS | | | | | |
+| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | PASS | 3200 | 2019-03-07 | 610cd400 | 2026-12-05 | |
 | [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | ? | | | | | |
 | [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | PASS | | | | | |
 | [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | PASS | | | | | |
