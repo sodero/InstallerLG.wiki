@@ -43,7 +43,7 @@
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | PASS | |
 | [Login](http://aminet.net/comm/irc/Login.lha) | ? | PASS | |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | PASS | |
-| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | ? | |
+| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | ? | |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | ? | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | ? | |
