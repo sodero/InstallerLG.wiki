@@ -50,7 +50,7 @@
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | PASS | |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | ? | |
-| [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | ? | |
+| [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | ? | |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | ? | Unterminated (choices). |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | ? | |
