@@ -69,7 +69,7 @@
 | [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | ? | PASS | 7447 | 2002-06-23 | ff12d206 | 2026-12-05 | |
 | [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | ? | PASS | 2166 | 2000-04-10 | b5ed9d71 | 2026-12-05 | |
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | ? | PASS | 2302 | 1997-09-10 | df2d737d | 2026-12-05 | |
-| [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS | | | | | |
+| [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS | 2269 | 1996-12-22 | 95e85d89 | 2026-12-05 | |
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS | | | | | |
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | PASS | | | | | |
 | [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | | | | | |
