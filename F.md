@@ -33,7 +33,7 @@
 | [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | ? | PASS | 2235 | 2003-02-07 | 1325d009 | 2026-12-05 | |
 | [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | ? | PASS | 2230 | 2003-02-07 | 04f26ad5 | 2026-12-05 | |
 | [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | ? | PASS | 2240 | 2003-02-07 | 97cb7afb | 2026-12-05 | |
-| [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | ? | PASS | | | | | |
+| [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | ? | PASS | 2222 | 2003-02-07 | 547a44bc | 2026-12-05 | |
 | [FS_MultiPack02](http://aminet.net/game/data/FS_MultiPack02.lha) | ? | PASS | | | | | |
 | [FS_MultiPack03](http://aminet.net/game/data/FS_MultiPack03.lha) | ? | PASS | | | | | |
 | [FS_MultiPack04](http://aminet.net/game/data/FS_MultiPack04.lha) | ? | PASS | | | | | |
