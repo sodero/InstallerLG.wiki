@@ -30,7 +30,7 @@
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | ? | |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS | |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | PASS | |
-| [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | ? | |
+| [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS | |
 | [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | ? | |
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | ? | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | ? | |
