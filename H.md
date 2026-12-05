@@ -71,7 +71,7 @@
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS | PASS | |
 | [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | PASS | |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS | |
-| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | ? | |
+| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | PASS | |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | PASS | |
 | [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | PASS | |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | ? | |
