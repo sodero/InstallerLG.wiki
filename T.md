@@ -49,7 +49,7 @@
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | ? | ? | 2732 | 2005-12-13 | 7f9bef99 | 2026-12-05 | |
 | [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | SUCCESS | PASS | 2039 | 1994-08-30 | 58d9934b | 2026-12-05 | |
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | ? | PASS | 2325 | 2003-11-09 | afa8879a | 2026-12-05 | |
-| [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | PASS | | | | | |
+| [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | ? | PASS | 2259 | 2001-09-14 | 18e85a93 | 2026-12-05 | |
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | ? | PASS | | | | | |
 | [Text](http://aminet.net/comm/irc/Text.lha) | ? | PASS | | | | | |
 | [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | SUCCESS | PASS | | | | | |
