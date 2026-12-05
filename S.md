@@ -169,7 +169,7 @@
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | FAIL | Syntax: Install_SoftCinema line 379: unexpected CAT. |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | |
-| [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | ? | |
+| [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | ? | |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | ? | |
