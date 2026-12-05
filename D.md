@@ -111,7 +111,7 @@
 | [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | FAIL | 2312 | 1996-05-21 | 5bef31a2 | 2026-12-05 | Syntax: InstallGfx line 21: unexpected PROMPT. |
 | [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | ? | PASS | 2302 | 1995-07-09 | 9c64b7db | 2026-12-05 | |
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | ? | FAIL | 2266 | 1996-05-21 | 815af6b0 | 2026-12-05 | Syntax: InstallSfx line 21: unexpected PROMPT. |
-| [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS | | | | | |
+| [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS | 2284 | 1995-06-06 | 1dd11a81 | 2026-12-05 | |
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | PASS | | | | | |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | PASS | | | | | |
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | | | | | |
