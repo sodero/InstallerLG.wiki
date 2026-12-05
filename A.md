@@ -242,7 +242,7 @@
 | [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | ? | PASS | |
 | [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS | PASS | |
 | [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | ? | PASS | |
-| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | ? | ? | |
+| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | ? | PASS | |
 | [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | PASS | |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | PASS | |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | PASS | |
