@@ -338,4 +338,4 @@
 | [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS | |
 | [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS | |
-| [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | ? | |
+| [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | PASS | |
