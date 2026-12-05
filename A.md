@@ -62,7 +62,7 @@
 | [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | ? | PASS | |
 | [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | ? | FAIL | Syntax: HotHelp 3 line 351: unexpected CAT. |
 | [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | ? | PASS | |
-| [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | ? | |
+| [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | PASS | |
 | [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? | |
 | [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | ? | |
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | ? | |
