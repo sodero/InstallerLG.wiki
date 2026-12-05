@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | | | | | |
+| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | 2063 | 1996-01-17 | 7d3099f8 | 2026-12-05 | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | | | | | |
 | [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | | | | | |
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | | | | | |
