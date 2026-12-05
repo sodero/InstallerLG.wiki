@@ -40,7 +40,7 @@
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS | PASS | |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS | |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS | |
-| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | ? | |
+| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | PASS | |
 | [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | ? | |
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | ? | |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | ? | |
