@@ -11,7 +11,7 @@
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | PASS | 3119 | 2012-04-10 | 3cd20b09 | 2026-12-05 | |
 | [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | PASS | 3282 | 2017-08-28 | a10b9d10 | 2026-12-05 | |
 | [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | PASS | 2764 | 2010-04-27 | a34d446c | 2026-12-05 | |
-| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | | | | | |
+| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | 2315 | 1997-02-11 | 1ee666f5 | 2026-12-05 | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | PASS | | | | | |
 | [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | PASS | | | | | |
 | [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | PASS | | | | | |
