@@ -6,7 +6,7 @@
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | FAIL | Syntax: Install line 223: unexpected TACKON. |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | PASS | |
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | PASS | |
-| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | ? | |
+| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS | |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | ? | |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | ? | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | ? | |
