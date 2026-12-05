@@ -348,7 +348,7 @@
 | [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS | |
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | ? | PASS | |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | PASS | |
-| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | ? | |
+| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | ? | |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | ? | |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | ? | |
