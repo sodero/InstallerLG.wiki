@@ -134,7 +134,7 @@
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | PASS | 81bb9432 | 2026-12-05 | |
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | PASS | b3d460f1 | 2026-12-05 | |
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | 902ddd78 | 2026-12-05 | |
-| [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | | | |
+| [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | a9ebafc3 | 2026-12-05 | |
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | | | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS | | | |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | FAIL | | | Syntax: Install line 170: unexpected '(', expecting ')'. |
