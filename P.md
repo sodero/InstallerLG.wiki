@@ -116,7 +116,7 @@
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | PASS | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | PASS | |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | ? | (set) embedded in (choices). |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | FAILURE | FAIL | (set) embedded in (choices). Syntax: Protracker-Install line 64: unexpected SET. (+1 more) |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | ? | ? | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | ? | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | ? | |
