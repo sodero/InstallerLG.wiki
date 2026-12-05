@@ -293,7 +293,7 @@
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | ? | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | |
-| [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | ? | |
+| [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS | |
 | [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | ? | |
 | [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | ? | |
 | [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | ? | |
