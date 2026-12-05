@@ -230,7 +230,7 @@
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | |
-| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | ? | |
+| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | ? | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | ? | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | ? | |
