@@ -33,7 +33,7 @@
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL | 2179 | 1997-11-21 | 9538d598 | 2026-12-05 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS | 2192 | 1995-02-17 | 75906e54 | 2026-12-05 | |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | 3027 | 1998-02-08 | a27d0913 | 2026-12-05 | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
-| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | | | | | |
+| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | 3217 | 1998-05-25 | 6cfda028 | 2026-12-05 | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | | | | | |
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | | | | | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | | | | | |
