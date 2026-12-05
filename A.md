@@ -383,7 +383,7 @@
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS | 2917a485 | 2026-12-05 | |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS | 9e5b9f67 | 2026-12-05 | |
 | [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | PASS | 1f3a18c6 | 2026-12-05 | |
-| [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | PASS | | | |
+| [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | PASS | fe9904d7 | 2026-12-05 | |
 | [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | PASS | | | |
 | [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | PASS | | | |
 | [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | PASS | | | |
