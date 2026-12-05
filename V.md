@@ -16,7 +16,7 @@
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | ? | |
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS | |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS | |
-| [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | ? | |
+| [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | PASS | |
 | [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS | ? | |
 | [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | ? | |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | ? | |
