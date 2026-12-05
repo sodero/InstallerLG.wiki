@@ -126,7 +126,7 @@
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | PASS | |
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | ? | PASS | |
 | [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS | PASS | |
-| [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | ? | |
+| [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | PASS | |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | ? | ? | |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | ? | ? | |
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | ? | |
