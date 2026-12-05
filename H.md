@@ -49,7 +49,7 @@
 | [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | PASS | |
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | ? | |
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | PASS | |
-| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | ? | |
+| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | ? | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | ? | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | ? | |
