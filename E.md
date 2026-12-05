@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | PASS | | | | | |
+| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | PASS | 2486 | 1996-03-06 | 44bdd5fe | 2026-12-05 | |
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | PASS | | | | | |
 | [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | PASS | | | | | |
 | [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS | PASS | | | | | |
