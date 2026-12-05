@@ -7,7 +7,7 @@
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS | |
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | |
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | |
-| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | ? | |
+| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | ? | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | ? | |
