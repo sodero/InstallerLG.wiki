@@ -38,7 +38,7 @@
 | [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | PASS | |
 | [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | PASS | |
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | PASS | |
-| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | ? | |
+| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | ? | |
 | [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | ? | |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | ? | |
