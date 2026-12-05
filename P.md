@@ -229,7 +229,7 @@
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | ? | |
-| [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | ? | |
+| [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | ? | |
 | [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | ? | |
 | [pv142](http://aminet.net/dev/debug/pv142.lha) | FAILURE | ? | (prompt) in (working). |
