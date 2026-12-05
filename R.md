@@ -113,5 +113,5 @@
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | |
 | [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS | |
 | [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | PASS | |
-| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | ? | |
+| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | FAIL | Syntax: install line 7: unexpected HELP. |
 | [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | ? | |
