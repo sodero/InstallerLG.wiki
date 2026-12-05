@@ -28,7 +28,7 @@
 | [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS | PASS | |
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS | PASS | |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | PASS | |
-| [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | ? | |
+| [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | FAIL | Syntax: Update-ETW line 133: unexpected '(', expecting ')'. |
 | [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | FAIL | Syntax: Install-EasyVideo line 206: unexpected HELP. |
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | ? | |
 | [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | ? | |
