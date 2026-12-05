@@ -65,7 +65,7 @@
 | [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | ? | PASS | |
 | [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS | |
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS | |
-| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | ? | |
+| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | ? | |
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | ? | |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | ? | |
