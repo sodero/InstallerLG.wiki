@@ -39,7 +39,7 @@
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS | |
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS | |
-| [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | ? | |
+| [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS | |
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | ? | |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | ? | |
