@@ -72,7 +72,7 @@
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | PASS | |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | ? | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | PASS | |
-| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | ? | |
+| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | PASS | |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | ? | |
 | [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | ? | |
 | [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | ? | |
