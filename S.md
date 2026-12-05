@@ -58,7 +58,7 @@
 | [STFax35Upd](http://aminet.net/comm/misc/STFax35Upd.lha) | ? | PASS | |
 | [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | ? | PASS | |
 | [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | ? | PASS | |
-| [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | ? | ? | |
+| [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | ? | PASS | |
 | [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | ? | PASS | |
 | [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | ? | ? | |
 | [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | ? | ? | |
