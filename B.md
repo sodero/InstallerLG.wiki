@@ -44,7 +44,7 @@
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | |
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | ? | |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | |
-| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | ? | |
+| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | ? | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | ? | |
