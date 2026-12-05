@@ -142,7 +142,7 @@
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS | ? | |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | PASS | |
-| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | ? | |
+| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | PASS | |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | ? | |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | ? | |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | ? | |
