@@ -17,7 +17,7 @@
 | [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | 2596 | 1998-10-07 | 735c4118 | 2026-12-05 | |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | PASS | 2254 | 2003-11-09 | 90b9c6ed | 2026-12-05 | |
 | [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | ? | PASS | 2525 | 1995-03-14 | 7e07cc67 | 2026-12-05 | |
-| [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | PASS | | | | | |
+| [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | PASS | 2163 | 1997-01-16 | 2ae09e9b | 2026-12-05 | |
 | [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | ? | PASS | | | | | |
 | [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | ? | PASS | | | | | |
 | [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | SUCCESS | PASS | | | | | |
