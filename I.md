@@ -96,7 +96,7 @@
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS | PASS | 2235 | 2000-10-29 | 2f31b543 | 2026-12-05 | |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | PASS | 2249 | 1996-11-11 | 3da36579 | 2026-12-05 | |
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS | 2043 | 1999-12-14 | 5a2af47a | 2026-12-05 | |
-| [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | PASS | | | | | |
+| [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | PASS | 2252 | 2001-08-05 | 211228ea | 2026-12-05 | |
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS | | | | | |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | PASS | | | | | |
 | [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | ? | ? | | | | | |
