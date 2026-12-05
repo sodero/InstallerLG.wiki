@@ -137,7 +137,7 @@
 | [CyberClock_pol](http://aminet.net/util/time/CyberClock_pol.lha) | ? | PASS | |
 | [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | ? | PASS | |
 | [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | ? | PASS | |
-| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | ? | ? | |
+| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | ? | PASS | |
 | [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | ? | ? | |
 | [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | ? | ? | |
 | [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | ? | ? | |
