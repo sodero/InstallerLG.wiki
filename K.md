@@ -19,7 +19,7 @@
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | 2811 | 1998-03-25 | f0b10e4d | 2026-12-05 | |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | 2189 | 1999-12-04 | b96360ad | 2026-12-05 | |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS | 2301 | 2000-10-29 | 2f31b543 | 2026-12-05 | |
-| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | | | | | |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | 2320 | 2000-06-28 | c51ebb13 | 2026-12-05 | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS | | | | | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS | | | | | |
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS | | | | | |
