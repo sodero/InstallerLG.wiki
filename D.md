@@ -86,7 +86,7 @@
 | [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | ? | FAIL | Syntax: Install DebugLib line 57: unexpected STR at '"assigns"'. |
 | [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | ? | PASS | |
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | PASS | |
-| [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | ? | |
+| [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | PASS | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | ? | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | ? | |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | ? | |
