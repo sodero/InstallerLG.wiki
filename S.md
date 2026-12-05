@@ -179,7 +179,7 @@
 | [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | PASS | |
 | [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | PASS | |
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS | |
-| [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | ? | |
+| [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | PASS | |
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | ? | |
 | [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | ? | |
 | [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | ? | |
