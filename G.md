@@ -81,7 +81,7 @@
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS | 2167 | 1995-12-05 | f38306b2 | 2026-12-05 | |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | | | | | |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS | 2632 | 1998-01-09 | 71e68268 | 2026-12-05 | |
-| [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | | | | | |
+| [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | 1892 | 1995-12-21 | 125a3ad5 | 2026-12-05 | |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | | | | | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | PASS | | | | | |
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | | | | | |
