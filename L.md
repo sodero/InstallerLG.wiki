@@ -7,7 +7,7 @@
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | PASS | |
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | |
-| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | ? | |
+| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | |
