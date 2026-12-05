@@ -207,7 +207,7 @@
 | [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS | PASS | |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | PASS | |
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | PASS | |
-| [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | ? | |
+| [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS | |
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | ? | |
 | [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | ? | |
 | [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | ? | |
