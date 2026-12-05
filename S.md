@@ -68,7 +68,7 @@
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | |
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | ? | |
-| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | ? | |
+| [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | ? | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | ? | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | ? | |
