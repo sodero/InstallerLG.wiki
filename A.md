@@ -210,7 +210,7 @@
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS | |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | PASS | |
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | PASS | |
-| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | ? | |
+| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | PASS | |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS | |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | ? | |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? | |
