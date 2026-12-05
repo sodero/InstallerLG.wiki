@@ -145,7 +145,7 @@
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | PASS | |
 | [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | |
-| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | ? | |
+| [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | PASS | |
 | [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | ? | |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | ? | |
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | ? | |
