@@ -245,7 +245,7 @@
 | [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | ? | ? | |
 | [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | PASS | |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | PASS | |
-| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | ? | |
+| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | PASS | |
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | ? | |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | ? | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | ? | |
