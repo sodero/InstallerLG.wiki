@@ -73,7 +73,7 @@
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS | 2033 | 2000-08-25 | 975e63c5 | 2026-12-05 | |
 | [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS | PASS | 2160 | 1999-06-01 | 6a6e2f91 | 2026-12-05 | |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | PASS | 2832 | 1999-08-18 | 53165a28 | 2026-12-05 | |
-| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | PASS | | | | | |
+| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | PASS | 1908 | 1999-08-18 | 346bb8d3 | 2026-12-05 | |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | PASS | | | | | |
 | [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | ? | PASS | | | | | |
 | [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | ? | PASS | | | | | |
