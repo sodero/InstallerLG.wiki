@@ -59,7 +59,7 @@
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | PASS | |
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | ? | |
-| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | ? | |
+| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | ? | |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | ? | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | ? | |
