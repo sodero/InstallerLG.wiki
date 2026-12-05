@@ -68,7 +68,7 @@
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | PASS | 1965 | 1995-01-25 | 58cf9d63 | 2026-12-05 | |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS | PASS | 4481 | 1996-06-03 | e5f4d12a | 2026-12-05 | |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | PASS | | | | | |
-| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | PASS | | | | | |
+| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | PASS | 8541 | 1998-06-02 | 884c3c1d | 2026-12-05 | |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | PASS | | | | | |
 | [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | PASS | | | | | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | PASS | | | | | |
