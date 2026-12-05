@@ -54,7 +54,7 @@
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | PASS | 2635 | 2013-02-12 | 96d0279f | 2026-12-05 | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
 | [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | PASS | 1900 | 1994-10-25 | a25fde72 | 2026-12-05 | |
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | PASS | | | | | |
-| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS | | | | | |
+| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS | 2502 | 2002-04-15 | 187dbfa1 | 2026-12-05 | |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS | | | | | |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | | | | | |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | | | | | |
