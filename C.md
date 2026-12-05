@@ -51,7 +51,7 @@
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | PASS | 8435 | 1998-12-09 | d56ce292 | 2026-12-05 | |
 | [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | ? | PASS | 8457 | 1998-03-14 | 815f7d5b | 2026-12-05 | |
 | [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | ? | PASS | 7950 | 1998-12-08 | 09a217da | 2026-12-05 | |
-| [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | ? | PASS | | | | | |
+| [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | ? | PASS | 3405 | 1995-03-28 | 2e8e669c | 2026-12-05 | |
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | SUCCESS | PASS | 4615 | 1997-12-24 | 586723b6 | 2026-12-05 | |
 | [Catapults](http://aminet.net/game/2play/Catapults.lha) | ? | PASS | | | | | |
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | ? | PASS | | | | | |
