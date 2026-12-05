@@ -14,7 +14,7 @@
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | ? | PASS | 2095 | 1995-04-23 | 4fe6c6ad | 2026-12-05 | |
 | [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | SUCCESS | PASS | 2391 | 1995-07-24 | 7b61d537 | 2026-12-05 | |
 | [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | ? | PASS | 2130 | 1995-09-24 | 471afc9c | 2026-12-05 | |
-| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | | | | | |
+| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | ? | PASS | 2596 | 1998-10-07 | 735c4118 | 2026-12-05 | |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | SUCCESS | PASS | | | | | |
 | [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | ? | PASS | | | | | |
 | [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | PASS | | | | | |
