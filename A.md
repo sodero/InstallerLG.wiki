@@ -20,7 +20,7 @@
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | PASS | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | PASS | |
-| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | ? | |
+| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | ? | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | ? | |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | ? | |
