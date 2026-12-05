@@ -52,7 +52,7 @@
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | |
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS | |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | PASS | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
-| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | ? | |
+| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS | PASS | |
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | ? | |
 | [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | ? | |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | ? | |
