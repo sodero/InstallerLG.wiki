@@ -13,7 +13,7 @@
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS | 3811 | 1993-08-22 | 192863dc | 2026-12-05 | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | PASS | | | | | |
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS | | | | | |
-| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | PASS | | | | | |
+| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | PASS | 2404 | 2008-05-18 | fc2cfcbb | 2026-12-05 | |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS | | | | | |
 | [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS | | | | | |
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL | | | | | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
