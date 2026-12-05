@@ -174,7 +174,7 @@
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS | 2803 | 1998-05-13 | dff87025 | 2026-12-05 | |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | 2454 | 1997-12-24 | 3e60ca41 | 2026-12-05 | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | PASS | 2538 | 1997-03-25 | e4c2f72d | 2026-12-05 | |
-| [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | PASS | | | | | |
+| [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | PASS | 2474 | 2006-12-13 | 88a9122f | 2026-12-05 | |
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | FAIL | | | | | Syntax: Install-DFADT line 47: unexpected SYM, expecting ')' at '#datatype'. |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | PASS | | | | | |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | PASS | | | | | |
