@@ -36,7 +36,7 @@
 | [ui125](http://aminet.net/util/misc/ui125.lha) | ? | PASS | 2752 | 1997-01-09 | ae65e929 | 2026-12-05 | |
 | [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | PASS | 2330 | 1996-05-03 | ff809f1d | 2026-12-05 | |
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | ? | PASS | 2680 | 2005-11-24 | 5912eaaa | 2026-12-05 | |
-| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? | | | | | |
+| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? | 1973 | 1994-05-19 | 8f03972c | 2026-12-05 | |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | PASS | | | | | |
 | [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS | | | | | |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | PASS | | | | | |
