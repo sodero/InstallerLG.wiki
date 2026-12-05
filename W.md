@@ -65,7 +65,7 @@
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS | |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | PASS | |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS | |
-| [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | ? | |
+| [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | ? | |
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | |
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | ? | |
