@@ -19,7 +19,7 @@
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | PASS | |
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | PASS | |
-| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS | ? | |
+| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS | PASS | |
 | [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | ? | ? | |
 | [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | ? | ? | |
 | [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | ? | ? | |
