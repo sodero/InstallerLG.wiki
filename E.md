@@ -86,7 +86,7 @@
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | PASS | |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | PASS | |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | FAIL | Syntax: install line 682: unexpected SAFE. |
-| [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | ? | |
+| [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | FAIL | Syntax: Install line 682: unexpected SAFE. |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | ? | |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | ? | |
 | [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | ? | |
