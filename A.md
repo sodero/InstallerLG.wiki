@@ -214,7 +214,7 @@
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS | de724176 | 2026-12-05 | |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | PASS | 4f51df3c | 2026-12-05 | |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? | 7d8ad1ff | 2026-12-05 | |
-| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS | | | |
+| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS | a672e550 | 2026-12-05 | |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | PASS | | | |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | | | |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | | | |
