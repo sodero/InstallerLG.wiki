@@ -116,7 +116,7 @@
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | PASS | |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS | |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | FAIL | Syntax: Install-AXsh line 76: unexpected SET. |
-| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | ? | |
+| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | PASS | |
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | ? | |
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | ? | |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | ? | |
