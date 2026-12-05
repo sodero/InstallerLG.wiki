@@ -75,7 +75,7 @@
 | [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | ? | PASS | 2442 | 1997-06-08 | ccf2a7a5 | 2026-12-05 | |
 | [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | ? | PASS | 1985 | 1996-04-03 | d1c05b1c | 2026-12-05 | |
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | ? | PASS | 11631 | 2000-04-20 | 82eb5222 | 2026-12-05 | |
-| [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | ? | PASS | | | | | |
+| [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | ? | PASS | 2318 | 2000-06-26 | ab50cb76 | 2026-12-05 | |
 | [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | ? | PASS | | | | | |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | PASS | | | | | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | PASS | | | | | |
