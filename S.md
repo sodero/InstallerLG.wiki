@@ -321,7 +321,7 @@
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | ? | FAIL | Syntax: socklink_install line 78: unexpected ')'. |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | PASS | |
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | ? | ? | |
-| [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | ? | |
+| [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | ? | |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | ? | |
