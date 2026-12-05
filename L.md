@@ -73,7 +73,7 @@
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | ? | |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | |
-| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | ? | |
+| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | FAIL | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | ? | |
 | [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | ? | |
