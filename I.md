@@ -32,7 +32,7 @@
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | FAIL | 2730 | 2002-12-15 | f7d2c23e | 2026-12-05 | Syntax: Install line 223: unexpected TACKON. (+1 more) |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS | 2028 | 1996-04-24 | 2c1190fb | 2026-12-05 | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | 2507 | 2008-01-16 | 27ec234e | 2026-12-05 | |
-| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | | | | | |
+| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | 2117 | 1998-07-09 | 1c6370b1 | 2026-12-05 | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL | 2848 | 1999-08-27 | 018f36bb | 2026-12-05 | Syntax: UnInstall-ISEP line 39: unexpected '('. |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | PASS | 4064 | 2001-10-13 | 30583c74 | 2026-12-05 | |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | PASS | | | | | |
