@@ -101,7 +101,7 @@
 | Deluxe Music 2 | SUCCESS | ? | | | | | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | 3378 | 2006-05-22 | 3b619865 | 2026-12-05 | |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | 7857 | 2002-05-25 | 6cd60bc7 | 2026-12-05 | |
-| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | | | | | |
+| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | 2906 | 2002-06-02 | 8c7ed083 | 2026-12-05 | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | 2910 | 2021-01-25 | 03720dea | 2026-12-05 | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | | | | | |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | FAILURE | FAIL | | | | | Unterminated (dest). Syntax: Dialup-Install line 290: unexpected '(', expecting ')'. |
