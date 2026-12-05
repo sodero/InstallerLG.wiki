@@ -36,7 +36,7 @@
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS | PASS | |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS | PASS | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS | |
-| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | ? | |
+| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | ? | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | ? | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | ? | |
