@@ -172,7 +172,7 @@
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS | |
 | [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS | |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS | |
-| [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | ? | |
+| [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | FAIL | Syntax: Install line 54: unexpected DEST, expecting ALL. |
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | ? | |
 | [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS | ? | |
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS | ? | |
