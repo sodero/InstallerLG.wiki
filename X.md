@@ -6,7 +6,7 @@
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | 3178 | 2005-04-29 | 191b1c9f | 2026-12-05 | |
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | 4746 | 2001-05-15 | c61f5c56 | 2026-12-05 | |
 | [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | 2475 | 1995-08-26 | 36cfb0f2 | 2026-12-05 | |
-| [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | | | | | |
+| [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | 2158 | 1997-02-05 | 86031874 | 2026-12-05 | |
 | [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | | | | | |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | PASS | | | | | |
 | [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | PASS | | | | | |
