@@ -76,7 +76,7 @@
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS | |
 | [version](http://aminet.net/util/dopus/version.lha) | SUCCESS | PASS | |
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | ? | |
-| [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | ? | |
+| [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | ? | |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | ? | |
