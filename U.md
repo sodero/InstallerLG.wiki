@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | PASS | | | | | |
+| [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | ? | PASS | 2207 | 1999-01-10 | d292a52e | 2026-12-05 | |
 | [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | ? | PASS | | | | | |
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | PASS | | | | | |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | PASS | | | | | |
