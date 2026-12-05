@@ -47,7 +47,7 @@
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS | PASS | |
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | PASS | |
 | [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | ? | |
-| [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | ? | |
+| [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | PASS | |
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | ? | |
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | ? | |
