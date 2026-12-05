@@ -85,7 +85,7 @@
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS | 2145 | 1996-12-21 | 3ec384b9 | 2026-12-05 | |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | PASS | 2243 | 1997-01-05 | c0de9316 | 2026-12-05 | |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | PASS | 2237 | 1999-12-10 | 8febd0e9 | 2026-12-05 | |
-| [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | FAIL | | | | | Syntax: install line 682: unexpected SAFE. |
+| [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | FAIL | 2068 | 1998-12-13 | 7dddd423 | 2026-12-05 | Syntax: install line 682: unexpected SAFE. |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | FAIL | | | | | Syntax: Install line 682: unexpected SAFE. |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | FAIL | | | | | Syntax: Install_EvilsDOOM_DEMO line 65: unexpected INCLUDE. |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS | | | | | |
