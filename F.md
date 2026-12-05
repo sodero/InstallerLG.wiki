@@ -25,7 +25,7 @@
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | PASS | 1891 | 1996-12-07 | 921173cb | 2026-12-05 | |
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | PASS | 2313 | 2003-02-07 | 5660d6a2 | 2026-12-05 | |
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | ? | PASS | 2259 | 2003-02-07 | 76974f4e | 2026-12-05 | |
-| [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | ? | PASS | | | | | |
+| [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | ? | PASS | 2242 | 2003-02-07 | 63f0f27f | 2026-12-05 | |
 | [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | PASS | | | | | |
 | [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | ? | PASS | | | | | |
 | [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | ? | PASS | | | | | |
