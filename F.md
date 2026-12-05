@@ -125,7 +125,7 @@
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | PASS | 2547 | 1999-11-12 | 67a880fe | 2026-12-05 | |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | PASS | 9582 | 2006-01-13 | 339d12df | 2026-12-05 | |
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | ? | PASS | 2344 | 1997-11-10 | 1a8ea5dd | 2026-12-05 | |
-| [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS | PASS | | | | | |
+| [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS | PASS | 7692 | 2022-01-24 | 7b2fc091 | 2026-12-05 | |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | PASS | | | | | |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | ? | PASS | | | | | |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | ? | PASS | | | | | |
