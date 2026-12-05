@@ -112,6 +112,6 @@
 | [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | PASS | 5564 | 2024-05-22 | 5b9dc17c | 2026-12-05 | |
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | 2266 | 2001-12-17 | d3146508 | 2026-12-05 | |
 | [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS | 3380 | 2006-02-03 | 122ae663 | 2026-12-05 | |
-| [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | PASS | | | | | |
+| [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | PASS | 3149 | 2006-02-03 | 411287f8 | 2026-12-05 | |
 | [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | FAIL | | | | | Syntax: install line 7: unexpected HELP. |
 | [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | PASS | | | | | |
