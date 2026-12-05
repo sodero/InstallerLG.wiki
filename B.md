@@ -82,7 +82,7 @@
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS | |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL | Syntax: Install line 49: unexpected SYM, expecting ')' at '#datatype'. |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS | |
-| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | ? | |
+| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | PASS | |
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? | |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | ? | |
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | ? | |
