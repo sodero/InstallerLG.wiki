@@ -20,7 +20,7 @@
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS | 2efcc843 | 2026-12-05 | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | PASS | 829d1d22 | 2026-12-05 | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | PASS | ade91dec | 2026-12-05 | |
-| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS | | | |
+| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS | da07c0c7 | 2026-12-05 | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | PASS | 50e1f7d3 | 2026-12-05 | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | FAIL | | | Syntax: Install_AEMail line 515: unexpected HELP. |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL | | | Syntax: InstallAEP line 197: unexpected '+', expecting ')'. |
