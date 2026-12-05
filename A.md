@@ -100,7 +100,7 @@
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | f80b2006 | 2026-12-05 | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | PASS | ec8ab03f | 2026-12-05 | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | d06b9fbd | 2026-12-05 | |
-| [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | | | |
+| [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | 87371036 | 2026-12-05 | |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | | | |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | | | |
 | [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | PASS | | | |
