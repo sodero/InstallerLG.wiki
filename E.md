@@ -115,7 +115,7 @@
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | PASS | |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | |
-| [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | ? | |
+| [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS | |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | |
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | ? | |
 | [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | |
