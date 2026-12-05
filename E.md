@@ -103,7 +103,7 @@
 | [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | PASS | |
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | PASS | |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | PASS | |
-| [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | ? | |
+| [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | PASS | |
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | ? | |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | ? | |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | ? | |
