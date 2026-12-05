@@ -98,7 +98,7 @@
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS | PASS | |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? | |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | ? | |
-| [getit](http://aminet.net/comm/tcp/getit.lha) | ? | ? | |
+| [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | ? | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | ? | |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | FAILURE | ? | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. |
