@@ -188,7 +188,7 @@
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | ? | PASS | |
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | PASS | |
-| [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | ? | |
+| [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | SUCCESS | ? | |
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | ? | |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | ? | |
