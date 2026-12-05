@@ -111,7 +111,7 @@
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | |
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | |
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | ? | |
-| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | ? | |
+| [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS | |
 | [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | ? | |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | ? | |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | ? | |
