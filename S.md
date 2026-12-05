@@ -325,7 +325,7 @@
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | | | | | |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | FAIL | 2019 | 1998-12-04 | fc4a9da0 | 2026-12-05 | Syntax: Installiere_Sort line 91: unexpected '(', expecting ')'. (+1 more) |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | 2124 | 1997-03-16 | 694949b6 | 2026-12-05 | |
-| [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | | | | | |
+| [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | 2523 | 1999-01-11 | 38ddeb0a | 2026-12-05 | |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | | | | | |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | FAIL | | | | | Syntax: INSTALL_spheres line 35: unexpected SET. |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | | | | | |
