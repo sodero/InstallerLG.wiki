@@ -103,7 +103,7 @@
 | [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | ? | PASS | |
 | [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | ? | PASS | |
 | [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS | PASS | |
-| [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | ? | ? | |
+| [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | ? | PASS | |
 | [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | ? | ? | |
 | [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | ? | ? | |
 | [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | ? | ? | |
