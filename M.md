@@ -316,7 +316,7 @@
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS | |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | PASS | |
-| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | ? | |
+| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | |
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | ? | |
