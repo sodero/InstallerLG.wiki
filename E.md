@@ -52,7 +52,7 @@
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | 1975 | 1997-05-20 | 58a91b1c | 2026-12-05 | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | 2360 | 1996-10-04 | 998e79d6 | 2026-12-05 | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | FAIL | 2550 | 1995-12-04 | d348f3b0 | 2026-12-05 | Syntax: Install line 266: unexpected DEFAULT. |
-| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | FAILURE | FAIL | | | | | Unterminated (choices). Syntax: Install line 266: unexpected DEFAULT. |
+| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | ? | FAIL | 2840 | 1995-12-09 | 73a38834 | 2026-12-05 | Unterminated (choices). Syntax: Install line 266: unexpected DEFAULT. |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS | | | | | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | FAIL | | | | | Syntax: Install-EasyVideo line 251: unexpected HELP. |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAILURE | FAIL | | | | | Unterminated (prompt). Syntax: Install-EasyVideo line 251: unexpected HELP. |
