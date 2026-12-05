@@ -7,7 +7,7 @@
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS | 2283 | 2003-08-24 | 2e1b7e12 | 2026-12-05 | |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | PASS | 2057 | 1997-12-24 | cbc6f555 | 2026-12-05 | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS | PASS | | | | | README isn't shown. Only images are supported by (showmedia) |
-| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS | | | | | |
+| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS | 2105 | 1996-10-10 | 329c4856 | 2026-12-05 | |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS | | | | | |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | ? | | | | | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | PASS | | | | | |
