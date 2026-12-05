@@ -73,7 +73,7 @@
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | PASS | 2152 | 1995-11-12 | ce1cccc6 | 2026-12-05 | |
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | PASS | 2917 | 1997-05-26 | 6bb8062b | 2026-12-05 | |
 | [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | PASS | 4878 | 2003-07-20 | 8fc82482 | 2026-12-05 | |
-| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | FAIL | | | | | (safe) in (cat). Syntax: InstallPicasso96 line 5073: unexpected SAFE. |
+| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | ? | FAIL | 61513 | 1999-11-17 | 0146d4a2 | 2026-12-05 | (safe) in (cat). Syntax: InstallPicasso96 line 5073: unexpected SAFE. |
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS | | | | | |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | PASS | | | | | |
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | FAIL | | | | | Syntax: PictureDT-V43/Install line 202: unexpected DEST, expecting ALL. |
