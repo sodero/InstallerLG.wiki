@@ -106,6 +106,7 @@
 | [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | ? | PASS | 403 | 2026-11-20 | 6ded31ee | 2026-12-06 | |
 | [AmiDrop](http://aminet.net/comm/net/AmiDrop.lha) | ? | PASS | 779 | 2026-09-07 | 45a603eb | 2026-12-06 | |
 | [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | ? | PASS | 639 | 2026-09-02 | 87cde3ed | 2026-12-06 | |
+| [AmiGemini](http://aminet.net/comm/net/AmiGemini.lha) | ? | PASS | 8558 | 2024-02-20 | dd4f1714 | 2026-12-06 | |
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | ? | PASS | 785 | 2026-08-31 | 89f1b67b | 2026-12-06 | |
 | [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | ? | PASS | 1441 | 2026-12-04 | 88d169db | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
