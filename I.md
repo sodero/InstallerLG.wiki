@@ -45,7 +45,7 @@
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | ? | PASS | |
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | PASS | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS | PASS | |
-| [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | ? | |
+| [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | PASS | |
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | PASS | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | PASS | |
 | [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | ? | |
