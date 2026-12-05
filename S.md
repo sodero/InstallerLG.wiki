@@ -110,7 +110,7 @@
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS | ? | 7694 | 2026-09-04 | d333b5fa | 2026-12-05 | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | SUCCESS | ? | | | | | Fixed failure (getversion). |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS | 1382 | 2001-10-21 | 7d1aa77e | 2026-12-05 | |
-| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | FAILURE | FAIL | | | | | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
+| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | ? | FAIL | 1350 | 1997-01-06 | e4c8e6d7 | 2026-12-05 | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS | | | | | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | | | | | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | | | | | |
