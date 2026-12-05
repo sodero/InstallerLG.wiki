@@ -167,7 +167,7 @@
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | 2391 | 1997-12-01 | 80db8a71 | 2026-12-05 | |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | 2495 | 1996-12-18 | ed4a7936 | 2026-12-05 | |
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | 2954 | 2001-07-02 | 82da0d13 | 2026-12-05 | |
-| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | | | | | |
+| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | 1910 | 1995-02-07 | 01f35932 | 2026-12-05 | |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | | | |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | | | | | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | | | | | |
