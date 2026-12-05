@@ -95,7 +95,7 @@
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL | Syntax: Install_HDPP line 92: unexpected SYM at 'source='. (+1 more) |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS | |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | ? | |
-| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | ? | |
+| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | PASS | |
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | |
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | ? | |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | ? | |
