@@ -121,7 +121,7 @@
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | ? | ? | |
 | [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS | |
-| [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | ? | |
+| [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | PASS | |
 | [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS | |
 | [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | ? | |
 | [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | ? | ? | |
