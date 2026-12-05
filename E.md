@@ -40,7 +40,7 @@
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS | 2412 | 2006-06-10 | 792e63f1 | 2026-12-05 | |
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS | 2225 | 1998-01-30 | c820684a | 2026-12-05 | |
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS | 2875 | 2001-04-13 | d7590b08 | 2026-12-05 | |
-| [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | | | | | |
+| [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | 2888 | 1997-11-11 | 5f5b4688 | 2026-12-05 | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | FAIL | | | | | Syntax: Install line 42: unexpected '(', expecting ')'. |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | PASS | | | | | |
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | PASS | | | | | |
