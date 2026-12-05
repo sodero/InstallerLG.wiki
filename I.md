@@ -122,7 +122,7 @@
 | [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | 1890 | 1998-03-15 | ab1ebcde | 2026-12-05 | |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS | 8206 | 2010-05-17 | cd2555b2 | 2026-12-05 | |
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | PASS | 2077 | 2010-05-17 | a342d5c2 | 2026-12-05 | |
-| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS | | | | | |
+| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS | 7856 | 2010-05-17 | 65abc453 | 2026-12-05 | |
 | [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | PASS | | | | | |
 | [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | ? | PASS | | | | | |
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | ? | PASS | | | | | |
