@@ -13,7 +13,7 @@
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS | 8054 | 1996-08-21 | e1292997 | 2026-12-05 | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | PASS | 8213 | 1997-12-24 | 167852d7 | 2026-12-05 | |
 | [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS | 6886 | 1999-01-10 | 16293434 | 2026-12-05 | |
-| [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | PASS | | | 32ddb854 | 2026-12-05 | |
+| [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | PASS | 2594 | 1996-04-28 | 32ddb854 | 2026-12-05 | |
 | [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | PASS | | | 9b0503a8 | 2026-12-05 | |
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | PASS | | | 0c11a981 | 2026-12-05 | |
 | [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | PASS | | | d2665508 | 2026-12-05 | |
