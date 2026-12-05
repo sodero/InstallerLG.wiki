@@ -129,7 +129,7 @@
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | PASS | 1907 | 1996-07-08 | 36ca2f1d | 2026-12-05 | |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | ? | PASS | 1998 | 1996-07-08 | 75763fa1 | 2026-12-05 | |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | ? | PASS | 7571 | 1998-11-25 | 5c75625a | 2026-12-05 | |
-| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | FAIL | | | | | Syntax: Install_FDA-upd line 151: unexpected SAFE. |
+| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | FAIL | 7797 | 2001-09-14 | 26a679db | 2026-12-05 | Syntax: Install_FDA-upd line 151: unexpected SAFE. |
 | [fda](http://aminet.net/disk/cache/fda.lha) | ? | FAIL | | | | | Syntax: Install_FDA line 447: unexpected SAFE. |
 | [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS | | | | | |
 | [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS | | | | | |
