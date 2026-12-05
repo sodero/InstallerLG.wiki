@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | ? | |
+| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | ? | |
 | [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | ? | |
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | ? | |
