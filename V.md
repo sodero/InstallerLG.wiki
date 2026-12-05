@@ -24,7 +24,7 @@
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | PASS | |
 | [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | SUCCESS | ? | |
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS | PASS | |
-| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS | ? | |
+| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS | PASS | |
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | ? | |
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | ? | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | ? | |
