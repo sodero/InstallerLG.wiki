@@ -158,7 +158,7 @@
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS | |
 | [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | ? | |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | |
-| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | ? | |
+| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | ? | |
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | ? | |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | ? | |
