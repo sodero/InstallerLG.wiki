@@ -104,7 +104,7 @@
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | PASS | |
 | [Convert](http://aminet.net/util/app/Convert.lha) | ? | PASS | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | PASS | |
-| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | ? | |
+| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | PASS | |
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS | ? | |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS | ? | |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | ? | |
