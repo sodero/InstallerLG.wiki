@@ -10,7 +10,7 @@
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
 | [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | PASS | |
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | PASS | |
-| [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | ? | |
+| [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | ? | |
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS | |
 | [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | ? | |
