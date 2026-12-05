@@ -210,7 +210,7 @@
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS | 10959 | 1997-09-28 | cb9f6b5a | 2026-12-05 | |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS | PASS | 10203 | 1997-10-13 | 89669644 | 2026-12-05 | |
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | PASS | 9871 | 1999-10-17 | 6bde904c | 2026-12-05 | |
-| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | PASS | | | 0e58bb09 | 2026-12-05 | |
+| [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS | PASS | 10430 | 2005-02-14 | 0e58bb09 | 2026-12-05 | |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS | 7981 | 1997-07-02 | de724176 | 2026-12-05 | |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | PASS | | | 4f51df3c | 2026-12-05 | |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? | | | 7d8ad1ff | 2026-12-05 | |
