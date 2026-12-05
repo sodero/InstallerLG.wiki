@@ -300,7 +300,7 @@
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS | |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | PASS | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS | |
-| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | ? | |
+| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS | PASS | |
 | [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS | |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | PASS | |
