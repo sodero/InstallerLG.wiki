@@ -72,7 +72,7 @@
 | [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS | |
 | [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS | ? | |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS | |
-| [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | ? | |
+| [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | PASS | |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | ? | |
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | ? | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | ? | |
