@@ -12,7 +12,7 @@
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | 2229 | 1997-12-09 | c03d9ac2 | 2026-12-05 | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | PASS | 2256 | 1996-03-01 | 65d213be | 2026-12-05 | |
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | ? | FAIL | 2107 | 1996-11-13 | 4e2aff77 | 2026-12-05 | Syntax: Install-OnGo line 259: unexpected SYM, expecting ')' at 'SCREENKEY3'. |
-| [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | FAIL | | | | | Syntax: OneFont.install line 48: unexpected PROMPT. |
+| [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | FAIL | 1983 | 1994-03-03 | 47305411 | 2026-12-05 | Syntax: OneFont.install line 48: unexpected PROMPT. |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | | | | | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | | | | | |
 | [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | PASS | | | | | |
