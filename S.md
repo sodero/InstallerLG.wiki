@@ -313,8 +313,8 @@
 | [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | |
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | ? | PASS | |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | PASS | |
-| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | ? | ? | |
-| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | ? | |
+| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | ? | PASS | |
+| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | PASS | |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | ? | PASS | |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | PASS | |
 | [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | ? | ? | |
