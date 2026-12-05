@@ -41,7 +41,7 @@
 | [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | SUCCESS | PASS | 1973 | 1996-03-31 | f967dd28 | 2026-12-05 | |
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | PASS | 2592 | 1997-02-17 | 44b4b577 | 2026-12-05 | |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS | 2703 | 1999-10-17 | 930a7e01 | 2026-12-05 | |
-| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | PASS | | | | | |
+| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | PASS | 1999 | 1997-09-15 | ab8e79d5 | 2026-12-05 | |
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? | | | | | |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | PASS | | | | | |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | ? | PASS | | | | | |
