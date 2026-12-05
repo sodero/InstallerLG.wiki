@@ -146,7 +146,7 @@
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | PASS | 17272 | 2000-09-19 | e79a7f35 | 2026-12-05 | |
 | [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | 12928 | 1998-04-12 | 337fadcc | 2026-12-05 | |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | SUCCESS | PASS | 9176 | 1999-06-27 | 89376b7d | 2026-12-05 | |
-| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | PASS | | | 56586cac | 2026-12-05 | |
+| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS | PASS | 2468 | 1997-09-17 | 56586cac | 2026-12-05 | |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | PASS | 9185 | 1997-02-06 | f19f88b1 | 2026-12-05 | |
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | PASS | | | 41d17611 | 2026-12-05 | |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | PASS | | | 5b681576 | 2026-12-05 | |
