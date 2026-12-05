@@ -114,7 +114,7 @@
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS | 2284 | 1995-06-06 | 1dd11a81 | 2026-12-05 | |
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | PASS | 3003 | 1998-04-14 | cccee4dd | 2026-12-05 | |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | PASS | 2736 | 1995-10-19 | e3e79cd6 | 2026-12-05 | |
-| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | | | | | |
+| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | 7732 | 2001-06-05 | f6f54fa6 | 2026-12-05 | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | 2406 | 2001-11-01 | 3a960b8d | 2026-12-05 | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | PASS | 2509 | 1997-02-07 | 0d783c75 | 2026-12-05 | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS | | | | | |
