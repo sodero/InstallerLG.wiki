@@ -11,7 +11,7 @@
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | PASS | 2006 | 1996-06-18 | 946f859f | 2026-12-05 | |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | PASS | 2064 | 1996-08-31 | 86dec8ef | 2026-12-05 | |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | PASS | 1913 | 1995-04-28 | e120572a | 2026-12-05 | |
-| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | PASS | | | | | |
+| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | PASS | 2816 | 2001-07-27 | 064634ab | 2026-12-05 | |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | PASS | | | | | |
 | [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | PASS | | | | | |
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | PASS | | | | | |
