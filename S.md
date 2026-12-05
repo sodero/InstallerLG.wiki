@@ -330,7 +330,7 @@
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | FAIL | 2180 | 1996-09-14 | 112d2ab6 | 2026-12-05 | Syntax: INSTALL_spheres line 35: unexpected SET. |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | 2675 | 2005-07-20 | 5d8611fa | 2026-12-05 | |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | PASS | 3257 | 2011-10-17 | 7fbb5d04 | 2026-12-05 | |
-| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS | | | | | |
+| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS | 1868 | 1997-01-16 | 4447ed27 | 2026-12-05 | |
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS | | | | | |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS | | | | | |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | PASS | | | | | |
