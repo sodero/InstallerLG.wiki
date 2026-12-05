@@ -38,7 +38,7 @@
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | PASS | |
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | FAIL | Syntax: Install_SPLib line 16: unexpected SET. |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS | |
-| [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | ? | |
+| [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | ? | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | ? | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | ? | |
