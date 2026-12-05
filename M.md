@@ -143,7 +143,7 @@
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | 2255 | 1990-03-05 | 74513660 | 2026-12-05 | |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | 2443 | 1998-06-20 | a7deb103 | 2026-12-05 | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS | | | | | |
-| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | FAIL | | | | | Syntax: MakeCD_3.2b/Goodies/NSDPatch/Install line 223: unexpected TACKON. |
+| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | ? | FAIL | 6591 | 1999-03-24 | 52004818 | 2026-12-05 | Syntax: MakeCD_3.2b/Goodies/NSDPatch/Install line 223: unexpected TACKON. |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | | | | | |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | | | | | |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | | | | | |
