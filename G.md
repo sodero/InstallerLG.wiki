@@ -29,7 +29,7 @@
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | PASS | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | ? | |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS | |
-| [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | ? | |
+| [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | PASS | |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | ? | |
 | [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | ? | |
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | ? | |
