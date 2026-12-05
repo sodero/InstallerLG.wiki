@@ -154,7 +154,7 @@
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | 2126 | 1996-05-03 | 8804cd2b | 2026-12-05 | |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | 2111 | 1998-05-10 | 1da8cdfe | 2026-12-05 | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS | 2698 | 1999-04-14 | 83d621a5 | 2026-12-05 | |
-| [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | | | | | |
+| [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | 2800 | 1997-03-30 | ac77d2fa | 2026-12-05 | |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS | | | | | |
 | [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | FAIL | | | | | Syntax: Install dCN!mULTiTOP line 94: unexpected '(', expecting ')'. |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | | | | | |
