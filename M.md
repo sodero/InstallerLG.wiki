@@ -298,7 +298,7 @@
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | PASS | |
 | [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS | |
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | ? | |
-| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | ? | |
+| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | PASS | |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS | |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? | |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | ? | |
