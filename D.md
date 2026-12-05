@@ -184,7 +184,7 @@
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | 2435 | 2005-07-10 | fe6ce129 | 2026-12-05 | |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | 4546 | 2015-01-15 | e737ba73 | 2026-12-05 | |
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | ? | PASS | 2596 | 2010-03-11 | 8d593861 | 2026-12-05 | |
-| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | | | | | Syntax: Install-djpegGUI line 77: unexpected HELP. |
+| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | 2160 | 1993-07-27 | 0cfef20c | 2026-12-05 | Syntax: Install-djpegGUI line 77: unexpected HELP. |
 | [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | | | | | |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | | | | | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | | | | | |
