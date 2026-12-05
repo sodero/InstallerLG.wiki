@@ -42,7 +42,7 @@
 | [Vim_8.2-ppc-amigaos](http://aminet.net/text/edit/Vim_8.2-ppc-amigaos.lha) | SUCCESS | ? | |
 | [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | SUCCESS | ? | |
 | [Vinci26](http://aminet.net/text/show/Vinci26.lha) | ? | PASS | |
-| [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | ? | |
+| [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | PASS | |
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | ? | |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | ? | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | ? | |
