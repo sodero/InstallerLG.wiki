@@ -139,6 +139,7 @@
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | FAIL | 7797 | 2001-09-14 | 26a679db | 2026-12-05 | Syntax: Install_FDA-upd line 151: unexpected SAFE. |
 | [fda](http://aminet.net/disk/cache/fda.lha) | ? | FAIL | 8532 | 2001-09-14 | a8cf4083 | 2026-12-05 | Syntax: Install_FDA line 447: unexpected SAFE. |
 | [filex-2.6-morphos](http://aminet.net/disk/moni/filex-2.6-morphos.lha) | ? | PASS | 6671 | 2023-01-09 | 5d874036 | 2026-12-06 | |
+| [filex-2.7-morphos](http://aminet.net/disk/moni/filex-2.7-morphos.lha) | ? | PASS | 5238 | 2021-05-16 | 4bf57555 | 2026-12-06 | |
 | [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS | 2056 | 1997-12-24 | 5c517f4d | 2026-12-05 | |
 | [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS | 2765 | 2014-04-06 | 03f4b1dd | 2026-12-05 | |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | FAIL | 2168 | 1999-02-02 | 0097970f | 2026-12-05 | Syntax: Install-Flashback line 46: unexpected HELP. |
