@@ -4,7 +4,7 @@
 | [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | PASS | |
 | [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | PASS | |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | PASS | |
-| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | ? | |
+| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | PASS | |
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | ? | |
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | ? | |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | ? | |
