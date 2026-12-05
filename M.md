@@ -235,7 +235,7 @@
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | FAIL | 2028 | 1994-02-21 | 699bcd79 | 2026-12-05 | Syntax: MyFont.install line 48: unexpected PROMPT. |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | 2157 | 1999-10-13 | cd398efa | 2026-12-05 | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | | | | | |
-| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | | | | | |
+| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | 2832 | 2003-01-01 | 017707db | 2026-12-05 | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | | | | | |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | | | | | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | PASS | | | | | |
