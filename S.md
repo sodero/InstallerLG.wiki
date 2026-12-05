@@ -85,7 +85,7 @@
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS | PASS | 1899 | 1997-04-09 | d3a15cc8 | 2026-12-05 | |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | PASS | 3238 | 2026-11-23 | 057aede7 | 2026-12-05 | |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | PASS | 2631 | 2002-02-08 | ff6839e0 | 2026-12-05 | |
-| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS | | | | | |
+| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS | 2626 | 1999-04-01 | 61589d84 | 2026-12-05 | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS | | | | | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | PASS | | | | | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | | | | | |
