@@ -217,7 +217,7 @@
 | [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS | a672e550 | 2026-12-05 | |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | PASS | c55061ef | 2026-12-05 | |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | a60afa5c | 2026-12-05 | |
-| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | | | |
+| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | ff5844c0 | 2026-12-05 | |
 | [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | | | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | | | |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | FAIL | | | Syntax: Files_for_install/rmh/install line 7: unexpected HELP. (+1 more) |
