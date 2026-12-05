@@ -13,7 +13,7 @@
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | PASS | |
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS | |
-| [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | ? | |
+| [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | FAIL | Syntax: install-script line 98: unexpected '(', expecting ')'. |
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS | |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS | |
 | [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | PASS | |
