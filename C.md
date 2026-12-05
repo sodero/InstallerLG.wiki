@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [CA36](http://aminet.net/util/wb/CA36.lha) | ? | ? | |
+| [CA36](http://aminet.net/util/wb/CA36.lha) | ? | PASS | |
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | ? | |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | ? | ? | |
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | ? | |
