@@ -67,7 +67,7 @@
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS | 2118 | 1995-05-16 | 7a3be9c2 | 2026-12-05 | |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | PASS | | | | | |
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | PASS | | | | | |
-| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | | | | | |
+| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | 2187 | 2000-11-22 | a810377f | 2026-12-05 | |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | PASS | | | | | |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | PASS | | | | | |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | FAIL | | | | | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
