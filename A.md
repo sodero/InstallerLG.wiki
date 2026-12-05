@@ -373,7 +373,7 @@
 | [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | a21ad63d | 2026-12-05 | |
 | [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | 23813496 | 2026-12-05 | |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS | 154506fa | 2026-12-05 | |
-| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS | | | |
+| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS | 7686ff2d | 2026-12-05 | |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS | | | |
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | PASS | | | |
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | | | |
