@@ -140,7 +140,7 @@
 | [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | 2155 | 1997-05-12 | 234ef5a8 | 2026-12-05 | |
 | [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | PASS | 2151 | 1997-12-30 | b058ae73 | 2026-12-05 | |
 | [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | ? | PASS | 2162 | 1996-05-26 | aa85a0ea | 2026-12-05 | |
-| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | | | | | |
+| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | ? | PASS | 3959 | 1996-12-29 | bac904a6 | 2026-12-05 | |
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | PASS | 2091 | 2006-07-06 | 41940a33 | 2026-12-05 | |
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | PASS | | | | | |
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | PASS | | | | | |
