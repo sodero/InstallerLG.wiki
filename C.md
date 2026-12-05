@@ -127,7 +127,7 @@
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | PASS | |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | ? | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | ? | |
-| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS | ? | |
+| [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS | PASS | |
 | [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | ? | |
 | [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | ? | ? | |
 | [CyberClock_deu](http://aminet.net/util/time/CyberClock_deu.lha) | ? | ? | |
