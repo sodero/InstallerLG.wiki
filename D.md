@@ -174,7 +174,7 @@
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS | |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | PASS | |
-| [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | ? | |
+| [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | PASS | |
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | ? | |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | ? | |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | ? | |
