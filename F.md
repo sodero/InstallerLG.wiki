@@ -36,7 +36,7 @@
 | [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | ? | PASS | |
 | [FS_MultiPack02](http://aminet.net/game/data/FS_MultiPack02.lha) | ? | PASS | |
 | [FS_MultiPack03](http://aminet.net/game/data/FS_MultiPack03.lha) | ? | PASS | |
-| [FS_MultiPack04](http://aminet.net/game/data/FS_MultiPack04.lha) | ? | ? | |
+| [FS_MultiPack04](http://aminet.net/game/data/FS_MultiPack04.lha) | ? | PASS | |
 | [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | ? | ? | |
 | [FS_MultiPack06](http://aminet.net/game/data/FS_MultiPack06.lha) | ? | ? | |
 | [FS_MultiPack07](http://aminet.net/game/data/FS_MultiPack07.lha) | ? | ? | |
