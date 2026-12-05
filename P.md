@@ -182,7 +182,7 @@
 | [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | PASS | 2133 | 1996-05-24 | 23ceb515 | 2026-12-05 | |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | PASS | 1885 | 1996-01-16 | dedc3223 | 2026-12-05 | |
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | ? | FAIL | 1982 | 1996-06-03 | 077eace4 | 2026-12-05 | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' at 'pine-install'. |
-| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS | | | | | |
+| [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS | 2047 | 1998-06-02 | 454e3ea5 | 2026-12-05 | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | PASS | | | | | |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | PASS | | | | | |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | PASS | | | | | |
