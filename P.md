@@ -31,7 +31,7 @@
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | PASS | 2067 | 1998-07-08 | 480b8e14 | 2026-12-05 | |
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | PASS | 2051 | 1998-06-09 | b0efbcac | 2026-12-05 | |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS | PASS | 1965 | 1996-04-06 | 4496de65 | 2026-12-05 | |
-| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | PASS | | | | | |
+| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | PASS | 2132 | 1997-05-25 | 6ad025d2 | 2026-12-05 | |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | PASS | | | | | |
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | SUCCESS | PASS | | | | | |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | FAIL | | | | | Syntax: Install_PNG-Box line 32: unexpected SET. |
