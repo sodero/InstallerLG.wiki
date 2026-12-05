@@ -19,7 +19,7 @@
 | [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | ? | FAIL | 2440 | 1996-01-10 | 3ece4d1c | 2026-12-05 | Unterminated (source) in (copyfiles). Syntax: Install line 135: unexpected PATTERN, expecting ALL. |
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS | 2069 | 1995-01-09 | 86c113e4 | 2026-12-05 | |
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS | 2166 | 1996-07-08 | c619e9b0 | 2026-12-05 | |
-| [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | FAIL | | | | | Syntax: ProcessEvents13.install line 197: unexpected DEFAULT. |
+| [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | FAIL | 6869 | 1996-11-21 | ff73f58c | 2026-12-05 | Syntax: ProcessEvents13.install line 197: unexpected DEFAULT. |
 | [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | PASS | 2225 | 1998-11-17 | 501bfefe | 2026-12-05 | |
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS | | | | | |
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | PASS | | | | | |
