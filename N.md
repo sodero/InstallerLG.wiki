@@ -17,7 +17,7 @@
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | PASS | |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | PASS | |
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | PASS | |
-| [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | ? | |
+| [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | ? | |
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | ? | |
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | ? | |
