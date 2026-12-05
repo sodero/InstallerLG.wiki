@@ -280,7 +280,7 @@
 | [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | PASS | 83464372 | 2026-12-05 | |
 | [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS | PASS | 9d0144c6 | 2026-12-05 | |
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | PASS | bedfb8f7 | 2026-12-05 | |
-| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS | | | |
+| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS | fdf421ee | 2026-12-05 | |
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | | | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | | | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | | | |
