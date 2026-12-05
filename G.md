@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | PASS | | | | | |
+| [GALer21](http://aminet.net/driver/other/GALer21.lha) | ? | PASS | 4731 | 1996-05-02 | 73d24dab | 2026-12-05 | |
 | [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | ? | PASS | | | | | |
 | [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | PASS | | | | | |
 | [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | PASS | | | | | |
