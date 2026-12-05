@@ -9,7 +9,7 @@
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | FAIL | Syntax: Install line 61: unexpected '(', expecting ')'. |
 | [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | PASS | |
 | [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS | |
-| [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | ? | |
+| [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | PASS | |
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | ? | |
 | [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | ? | |
 | [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS | ? | |
