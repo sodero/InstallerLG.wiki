@@ -40,7 +40,7 @@
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | PASS | |
 | [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | |
-| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | ? | |
+| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS | |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | |
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | ? | |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | ? | |
