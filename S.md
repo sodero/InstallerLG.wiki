@@ -233,7 +233,7 @@
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS | |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | PASS | |
-| [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | ? | |
+| [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | FAIL | Syntax: Install-StudioUpdate line 622: unexpected INT, expecting '(' or ')' at '1'. |
 | [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | ? | ? | |
 | [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | ? | ? | |
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | ? | ? | |
