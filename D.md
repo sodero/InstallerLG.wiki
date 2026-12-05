@@ -122,7 +122,7 @@
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | PASS | |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | |
-| [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | ? | |
+| [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | ? | |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | ? | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | ? | |
