@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | PASS | 2844 | 2007-03-18 | 0fd8bb43 | 2026-12-05 | |
-| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | PASS | | | | | |
+| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | PASS | 2851 | 2007-03-18 | 3e51a19c | 2026-12-05 | |
 | [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | PASS | | | | | |
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS | | | | | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | PASS | | | | | |
