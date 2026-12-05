@@ -63,7 +63,7 @@
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | PASS | 12624 | 2026-09-07 | 1438944a | 2026-12-05 | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS | 2050 | 1996-11-26 | a050b37e | 2026-12-05 | |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS | | | | | |
-| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | PASS | | | | | |
+| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | PASS | 5219 | 2026-12-02 | d2bcbb86 | 2026-12-05 | |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS | | | | | |
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS | | | | | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | PASS | | | | | |
