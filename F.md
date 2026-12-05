@@ -30,7 +30,7 @@
 | [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | ? | PASS | |
 | [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | ? | PASS | |
 | [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | ? | PASS | |
-| [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | ? | ? | |
+| [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | ? | PASS | |
 | [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | ? | ? | |
 | [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | ? | ? | |
 | [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | ? | ? | |
