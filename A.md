@@ -123,7 +123,7 @@
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | PASS | b9dc55c6 | 2026-12-05 | |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | PASS | 228d9f30 | 2026-12-05 | |
 | [Action](http://aminet.net/util/misc/Action.lha) | ? | PASS | db630b51 | 2026-12-05 | |
-| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | PASS | | | |
+| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | PASS | 5f5e82d2 | 2026-12-05 | |
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS | | | |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS | PASS | | | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | | | |
