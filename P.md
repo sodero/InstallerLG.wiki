@@ -12,7 +12,7 @@
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS | 2685 | 1997-05-13 | bfef2483 | 2026-12-05 | |
 | [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS | 2713 | 1997-10-19 | 311c3304 | 2026-12-05 | |
 | [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | PASS | 2871 | 1998-03-20 | 0b0d0aae | 2026-12-05 | |
-| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | FAIL | | | | | Syntax: ConfigPC2Amiga line 319: unexpected RESIDENT. (+1 more) |
+| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | FAIL | 8046 | 1996-05-29 | 833897d7 | 2026-12-05 | Syntax: ConfigPC2Amiga line 319: unexpected RESIDENT. (+1 more) |
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | ? | PASS | | | | | |
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS | PASS | | | | | |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | PASS | | | | | |
