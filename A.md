@@ -34,7 +34,7 @@
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS | |
 | [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | PASS | |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS | |
-| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | ? | |
+| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | ? | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | ? | |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | ? | |
