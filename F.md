@@ -77,7 +77,7 @@
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | PASS | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | PASS | |
-| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | ? | |
+| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | PASS | |
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS | |
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | ? | PASS | |
 | [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS | |
