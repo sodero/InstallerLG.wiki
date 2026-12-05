@@ -209,7 +209,7 @@
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | PASS | 2349 | 2000-07-01 | 83c61398 | 2026-12-05 | |
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS | 3396 | 2007-03-27 | 74803681 | 2026-12-05 | |
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | PASS | 2487 | 1997-04-27 | f056f454 | 2026-12-05 | |
-| [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | PASS | | | | | |
+| [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | PASS | 2712 | 1997-03-20 | 4ad4da07 | 2026-12-05 | |
 | [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | PASS | | | | | |
 | [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | ? | PASS | | | | | |
 | [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | ? | PASS | | | | | |
