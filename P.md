@@ -57,7 +57,7 @@
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | PASS | 2480 | 2000-07-03 | 75b953af | 2026-12-05 | |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | PASS | 2175 | 1999-04-13 | 24856965 | 2026-12-05 | |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | PASS | 2126 | 1998-09-22 | e036e32b | 2026-12-05 | |
-| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | | | | | |
+| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | 2079 | 1998-10-21 | cc80b0d5 | 2026-12-05 | |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | PASS | | | | | |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS | | | | | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | | | | | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
