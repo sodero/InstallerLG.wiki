@@ -255,7 +255,7 @@
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS | |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | |
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | |
-| [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | ? | |
+| [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS | |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | ? | |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | ? | |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS | ? | |
