@@ -67,7 +67,7 @@
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | PASS | |
 | [Emperor](http://aminet.net/dev/c/Emperor.lha) | ? | PASS | |
 | [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | ? | ? | |
-| [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | ? | ? | |
+| [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | ? | PASS | |
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | ? | ? | |
 | [Envman](http://aminet.net/util/wb/Envman.lha) | ? | ? | |
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | ? | |
