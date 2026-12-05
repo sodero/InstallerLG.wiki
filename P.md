@@ -60,7 +60,7 @@
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | ? | |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS | |
-| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | ? | |
+| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | ? | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | ? | |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | ? | |
