@@ -103,7 +103,7 @@
 | [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | PASS | 2276 | 1997-09-20 | 60a279d4 | 2026-12-05 | |
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | PASS | 2173 | 1997-04-05 | e6943a9c | 2026-12-05 | |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | PASS | 2297 | 1997-10-24 | a33fa668 | 2026-12-05 | |
-| [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | PASS | | | | | |
+| [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | PASS | 2211 | 1997-01-18 | 926ea016 | 2026-12-05 | |
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | PASS | | | | | |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | PASS | | | | | |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | PASS | | | | | |
