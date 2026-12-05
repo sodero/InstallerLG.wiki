@@ -90,8 +90,8 @@
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | FAIL | Syntax: Install_EvilsDOOM_DEMO line 65: unexpected INCLUDE. |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS | |
 | [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | ? | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | ? | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | ? | |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | ? | |
 | [Executive](http://aminet.net/util/misc/Executive.lha) | ? | ? | |
