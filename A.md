@@ -29,7 +29,7 @@
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS | 9236 | 1999-04-05 | eb339a2f | 2026-12-05 | |
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS | PASS | 9882 | 1997-06-24 | 8134d67c | 2026-12-05 | |
 | [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | PASS | 10123 | 1995-06-20 | 175dddb0 | 2026-12-05 | |
-| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | PASS | | | cf22fbdc | 2026-12-05 | |
+| [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS | PASS | 8806 | 1997-05-23 | cf22fbdc | 2026-12-05 | |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | PASS | | | 820e003b | 2026-12-05 | |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS | | | 6a459c15 | 2026-12-05 | |
 | [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | PASS | | | f3c46bca | 2026-12-05 | |
