@@ -162,7 +162,7 @@
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | PASS | |
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | ? | |
-| [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | ? | |
+| [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | PASS | |
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | PASS | |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS | ? | |
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | ? | |
