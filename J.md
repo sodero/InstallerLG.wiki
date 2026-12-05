@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | ? | FAIL | 2457 | 2016-01-24 | 74a64767 | 2026-12-05 | Unterminated (tackon). Syntax: JKFFDisp-Install line 161: unexpected '(', expecting ')'. |
-| [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | PASS | | | | | |
+| [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | PASS | 2154 | 1996-05-29 | 321d24d7 | 2026-12-05 | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | FAIL | | | | | Syntax: Install_JPEG-Box line 32: unexpected SET. |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS | | | | | |
 | [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | | | | | |
