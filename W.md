@@ -64,7 +64,7 @@
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS | 2050 | 1996-11-26 | a050b37e | 2026-12-05 | |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS | 2532 | 1996-09-17 | 14708339 | 2026-12-05 | |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | PASS | 5219 | 2026-12-02 | d2bcbb86 | 2026-12-05 | |
-| [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS | | | | | |
+| [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS | 1996 | 1999-10-28 | ef9eed75 | 2026-12-05 | |
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS | | | | | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | PASS | | | | | |
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | | | | | |
