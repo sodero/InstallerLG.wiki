@@ -282,8 +282,8 @@
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | PASS | 7599 | 1995-12-29 | bedfb8f7 | 2026-12-05 | |
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS | 9051 | 1995-05-08 | fdf421ee | 2026-12-05 | |
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | | | dc943f96 | 2026-12-05 | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | | | 31abae74 | 2026-12-05 | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | | | 31abae74 | 2026-12-05 | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | 7960 | 1997-02-24 | 31abae74 | 2026-12-05 | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | 7960 | 1997-02-24 | 31abae74 | 2026-12-05 | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | | | c8343864 | 2026-12-05 | |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | | | 5c3c388c | 2026-12-05 | Syntax: Install line 100: unexpected '(', expecting ')'. |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | | | 6b49ba9d | 2026-12-05 | |
