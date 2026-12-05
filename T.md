@@ -137,7 +137,7 @@
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | PASS | |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? | |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | PASS | |
-| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | ? | |
+| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | PASS | |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | ? | |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | ? | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | ? | |
