@@ -90,7 +90,7 @@
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | PASS | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | PASS | |
-| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | ? | |
+| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | FAILURE | ? | Unterminated (prompt). |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | ? | |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | ? | |
