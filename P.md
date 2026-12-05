@@ -48,7 +48,7 @@
 | [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | PASS | |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | PASS | |
 | [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | ? | |
-| [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | ? | |
+| [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | PASS | |
 | [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | ? | |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS | ? | |
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | ? | |
