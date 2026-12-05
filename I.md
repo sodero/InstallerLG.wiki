@@ -55,7 +55,7 @@
 | [IconV9](http://aminet.net/dev/lang/IconV9.lha) | SUCCESS | PASS | |
 | [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | ? | PASS | |
 | [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | SUCCESS | PASS | |
-| [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS | ? | |
+| [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS | PASS | |
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | PASS | |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS | |
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | ? | |
