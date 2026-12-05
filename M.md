@@ -291,7 +291,7 @@
 | [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | PASS | 2204 | 2001-05-20 | aa5e3e55 | 2026-12-05 | |
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | PASS | 4163 | 1996-10-24 | 97d61a3a | 2026-12-05 | |
 | [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | PASS | 2819 | 1995-04-30 | ae091e5c | 2026-12-05 | |
-| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS | | | | | |
+| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS | 1945 | 2000-02-02 | 7788803d | 2026-12-05 | |
 | [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | PASS | | | | | |
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS | | | | | |
 | [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS | | | | | |
