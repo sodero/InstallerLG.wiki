@@ -7,7 +7,7 @@
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | |
 | [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | |
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | |
-| [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | ? | |
+| [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | ? | |
 | [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | ? | |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | ? | |
@@ -38,7 +38,7 @@
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | ? | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | ? | |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | ? | |
-| [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | ? | |
+| [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | ? | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | ? | |
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | ? | |
