@@ -58,7 +58,7 @@
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | FAIL | 2070 | 1998-10-14 | d4f23548 | 2026-12-05 | Syntax: Install_DRAFU line 59: unexpected SET. |
 | [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | PASS | 3202 | 2009-02-03 | c2ce7034 | 2026-12-05 | |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | PASS | 2636 | 2026-11-11 | f08ea423 | 2026-12-05 | |
-| [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | PASS | | | | | |
+| [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | PASS | 2498 | 1996-11-24 | 70c5a528 | 2026-12-05 | |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | FAIL | | | | | Syntax: MakeDrivers line 1554: unexpected DEFAULT. |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | PASS | | | | | |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | | | | | |
