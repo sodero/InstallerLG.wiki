@@ -87,7 +87,7 @@
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | PASS | |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | FAIL | Syntax: HyperInstall line 38: unexpected DEFAULT. |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | ? | |
-| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | ? | |
+| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | ? | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | ? | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | ? | |
