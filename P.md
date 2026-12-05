@@ -150,7 +150,7 @@
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | PASS | 2641 | 1997-03-14 | ccbd9f99 | 2026-12-05 | |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | PASS | 2072 | 1995-12-29 | 157b8525 | 2026-12-05 | |
 | [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | ? | PASS | 2409 | 1995-02-15 | 74676259 | 2026-12-05 | |
-| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | PASS | | | | | |
+| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | PASS | 2145 | 1996-10-23 | 1b6bcfda | 2026-12-05 | |
 | [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | ? | PASS | | | | | |
 | [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | ? | PASS | | | | | |
 | [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | ? | PASS | | | | | |
