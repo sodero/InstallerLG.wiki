@@ -34,7 +34,7 @@
 | [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS | |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS | |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | ? | |
-| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | ? | |
+| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | ? | |
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | ? | |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | ? | |
