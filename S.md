@@ -223,7 +223,7 @@
 | [StormMesa_Demos4PPC](http://aminet.net/util/libs/StormMesa_Demos4PPC.lha) | ? | PASS | |
 | [StormMesa_Demos568K](http://aminet.net/util/libs/StormMesa_Demos568K.lha) | ? | ? | |
 | [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | ? | PASS | |
-| [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | ? | ? | |
+| [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | ? | PASS | |
 | [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | ? | ? | |
 | [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | ? | |
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | ? | ? | |
