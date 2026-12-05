@@ -31,7 +31,7 @@
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS | |
 | [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | FAILURE | FAIL | Unterminated (help). Syntax: Install ViewCSV line 30: unexpected DEFAULT. |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | PASS | |
-| [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | ? | |
+| [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | PASS | |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | ? | |
 | [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | ? | ? | |
 | [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | SUCCESS | ? | |
