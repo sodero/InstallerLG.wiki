@@ -88,7 +88,7 @@
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS | |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS | |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | ? | |
-| [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | ? | |
+| [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS | |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS | ? | |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | ? | |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS | ? | |
