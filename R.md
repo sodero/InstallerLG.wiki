@@ -86,7 +86,7 @@
 | [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | FAIL | 2384 | 1999-05-11 | c0251eb2 | 2026-12-05 | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | PASS | 6515 | 2002-11-24 | bab8e391 | 2026-12-05 | |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | PASS | 2250 | 1999-05-20 | f79c573b | 2026-12-05 | |
-| [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | | | | | |
+| [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | 2709 | 1997-04-24 | 762eb47a | 2026-12-05 | |
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS | | | | | |
 | [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | | | | | |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | | | | | |
