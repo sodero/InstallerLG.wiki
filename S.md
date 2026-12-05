@@ -22,7 +22,7 @@
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | PASS | 2811 | 1998-06-12 | 694756c6 | 2026-12-05 | |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | ? | PASS | 2384 | 1998-06-12 | 6dbe0bc4 | 2026-12-05 | |
 | [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | PASS | 2738 | 1998-06-12 | 6c9063eb | 2026-12-05 | |
-| [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | PASS | | | | | |
+| [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | PASS | 2393 | 1998-06-12 | b5af2f92 | 2026-12-05 | |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | PASS | | | | | |
 | [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | SUCCESS | PASS | | | | | |
 | [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS | PASS | | | | | |
