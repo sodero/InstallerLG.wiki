@@ -145,7 +145,7 @@
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | PASS | |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS | |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | |
-| [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | ? | |
+| [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | ? | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | ? | |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | ? | |
