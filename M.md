@@ -166,7 +166,7 @@
 | [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | 2197 | 1996-06-14 | 9311f4e7 | 2026-12-05 | |
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | 2391 | 1997-12-01 | 80db8a71 | 2026-12-05 | |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | 2495 | 1996-12-18 | ed4a7936 | 2026-12-05 | |
-| [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | | | | | |
+| [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | 2954 | 2001-07-02 | 82da0d13 | 2026-12-05 | |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | | | | | |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | | | |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | | | | | |
