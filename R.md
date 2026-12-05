@@ -34,7 +34,7 @@
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS | |
 | [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | |
-| [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | ? | |
+| [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | PASS | |
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | ? | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | ? | |
