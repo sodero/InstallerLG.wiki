@@ -129,7 +129,7 @@
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | PASS | |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS | PASS | |
-| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | ? | |
+| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | ? | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | ? | |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | ? | |
