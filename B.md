@@ -65,7 +65,7 @@
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS | PASS | |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS | PASS | |
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | ? | |
-| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | ? | |
+| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS | PASS | |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | ? | |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | ? | |
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | ? | |
