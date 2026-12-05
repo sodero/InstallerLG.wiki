@@ -68,7 +68,7 @@
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS | a9e5f916 | 2026-12-05 | |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS | 00d8be69 | 2026-12-05 | |
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS | 64614088 | 2026-12-05 | |
-| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | PASS | | | |
+| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | PASS | 2d92e424 | 2026-12-05 | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | PASS | | | |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | PASS | | | |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | PASS | | | |
