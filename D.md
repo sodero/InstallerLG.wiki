@@ -90,7 +90,7 @@
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS | |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS | |
-| [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | ? | |
+| [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | PASS | |
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | ? | |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | ? | |
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | ? | |
