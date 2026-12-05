@@ -5,7 +5,7 @@
 | [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | PASS | |
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | ? | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | ? | |
-| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | ? | |
+| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | ? | |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | ? | |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | |
