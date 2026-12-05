@@ -60,7 +60,7 @@
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | PASS | |
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS | |
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | ? | |
-| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | ? | |
+| [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | PASS | |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | ? | |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | ? | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | ? | |
