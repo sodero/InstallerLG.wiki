@@ -156,7 +156,7 @@
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | PASS | |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | PASS | |
-| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | ? | |
+| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | PASS | |
 | [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS | ? | |
 | [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS | ? | |
 | [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS | ? | |
