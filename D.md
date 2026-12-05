@@ -107,7 +107,7 @@
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | FAIL | 2374 | 1995-02-13 | 1be4e732 | 2026-12-05 | Unterminated (dest). Syntax: Dialup-Install line 290: unexpected '(', expecting ')'. |
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | FAIL | 2841 | 1999-01-30 | 67128433 | 2026-12-05 | Syntax: InstallGame line 22: unexpected PROMPT. (+1 more) |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | FAIL | 3265 | 1997-12-27 | 6c16f028 | 2026-12-05 | Syntax: Update line 21: unexpected PROMPT. |
-| [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | FAIL | | | | | Syntax: InstallEditor line 21: unexpected PROMPT. |
+| [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | FAIL | 2332 | 1999-01-30 | 276d7156 | 2026-12-05 | Syntax: InstallEditor line 21: unexpected PROMPT. |
 | [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | FAIL | | | | | Syntax: InstallGfx line 21: unexpected PROMPT. |
 | [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | ? | PASS | | | | | |
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | ? | FAIL | | | | | Syntax: InstallSfx line 21: unexpected PROMPT. |
