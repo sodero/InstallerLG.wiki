@@ -24,7 +24,7 @@
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | PASS | |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | ? | |
-| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | ? | |
+| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | PASS | |
 | [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | ? | |
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | ? | |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | ? | |
