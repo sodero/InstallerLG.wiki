@@ -115,7 +115,7 @@
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | | | | | |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS | 2172 | 1998-04-12 | 2e8cf382 | 2026-12-05 | |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS | | | | | |
-| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | PASS | | | | | |
+| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | PASS | 2292 | 1998-05-04 | c2db6b62 | 2026-12-05 | |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | PASS | 2883 | 1999-04-16 | 59df8ce9 | 2026-12-05 | |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | PASS | | | | | |
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | FAILURE | FAIL | | | | | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. Syntax: Install-D line 401: unexpected DEFAULT. (+1 more) |
