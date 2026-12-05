@@ -13,7 +13,7 @@
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | PASS | |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | FAILURE | FAIL | (infos) in (tackon). Syntax: Installer_script line 775: unexpected '(', expecting ')'. |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | ? | FAIL | Syntax: Installer_script line 821: unexpected '(', expecting ')'. |
-| [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | ? | |
+| [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | PASS | |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | ? | |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | ? | |
 | [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | ? | |
