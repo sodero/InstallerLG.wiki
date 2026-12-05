@@ -84,7 +84,7 @@
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | ? | |
-| [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | ? | |
+| [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | |
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | ? | |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | ? | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS | ? | |
