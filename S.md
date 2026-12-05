@@ -171,7 +171,7 @@
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | |
-| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | ? | |
+| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | PASS | |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS | PASS | |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS | PASS | |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS | ? | |
