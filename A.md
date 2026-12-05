@@ -233,7 +233,7 @@
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | PASS | 2a17c46d | 2026-12-05 | |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | PASS | cef4a7b9 | 2026-12-05 | |
 | [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | SUCCESS | PASS | 9d15c3d2 | 2026-12-05 | |
-| [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | ? | PASS | | | |
+| [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | ? | PASS | 143134a6 | 2026-12-05 | |
 | [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS | PASS | | | |
 | [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | PASS | | | |
 | [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | PASS | | | |
