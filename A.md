@@ -296,7 +296,7 @@
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS | |
 | [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS | |
 | [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | ? | |
-| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | ? | |
+| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | PASS | |
 | [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | ? | |
 | [actors](http://aminet.net/misc/imdb/actors.lha) | ? | ? | |
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | ? | |
