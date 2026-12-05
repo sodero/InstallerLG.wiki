@@ -11,7 +11,7 @@
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | PASS | |
 | [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | PASS | |
 | [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | PASS | |
-| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | ? | |
+| [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | ? | |
 | [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | ? | |
 | [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | ? | |
