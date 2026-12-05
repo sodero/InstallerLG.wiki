@@ -150,7 +150,7 @@
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | 2530 | 2001-01-29 | 3bba1772 | 2026-12-05 | |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS | 2360 | 1994-12-01 | 40996e73 | 2026-12-05 | |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | 2133 | 1998-10-19 | bce2f1d1 | 2026-12-05 | |
-| [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | | | | | Syntax: Install_Translation line 118: unexpected NOREQ. |
+| [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | 2233 | 2018-08-02 | 7072d5a7 | 2026-12-05 | Syntax: Install_Translation line 118: unexpected NOREQ. |
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | | | | | |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | | | | | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS | | | | | |
