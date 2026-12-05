@@ -10,7 +10,7 @@
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | 2394 | 1999-10-14 | 4331f738 | 2026-12-05 | |
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | 2400 | 2001-04-23 | aca546d1 | 2026-12-05 | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | FAIL | 2379 | 1997-05-21 | 3e8ecf6b | 2026-12-05 | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
-| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | | | | | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
+| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | 2488 | 1997-05-21 | 83cc0076 | 2026-12-05 | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | FAIL | | | | | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | | | | | |
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS | | | | | |
