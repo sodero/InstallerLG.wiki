@@ -193,7 +193,7 @@
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS | |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | ? | |
 | [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | |
-| [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | ? | |
+| [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | ? | |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | ? | |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | ? | |
