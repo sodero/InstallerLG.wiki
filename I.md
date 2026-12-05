@@ -28,7 +28,7 @@
 | [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | ? | PASS | |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | ? | PASS | |
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | ? | PASS | |
-| [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | ? | |
+| [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS | |
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | ? | |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | ? | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | ? | |
