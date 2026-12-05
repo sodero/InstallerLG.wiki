@@ -83,7 +83,7 @@
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | 2046 | 1997-12-24 | 273ee546 | 2026-12-05 | |
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | 2857 | 2001-08-05 | 6adae758 | 2026-12-05 | |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | PASS | 2183 | 1998-09-15 | f02aff20 | 2026-12-05 | |
-| [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | ? | | | | | |
+| [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | PASS | 2270 | 1998-11-11 | 056e68b9 | 2026-12-05 | |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | ? | | | | | |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | PASS | | | | | |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | PASS | | | | | |
