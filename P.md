@@ -132,7 +132,7 @@
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | PASS | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | PASS | |
 | [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS | |
-| [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | ? | |
+| [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | PASS | |
 | [parent](http://aminet.net/util/dopus/parent.lha) | ? | ? | |
 | [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | ? | |
 | [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | ? | |
