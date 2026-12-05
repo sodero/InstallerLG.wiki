@@ -11,7 +11,7 @@
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS | PASS | |
 | [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | ? | |
-| [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | ? | |
+| [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | PASS | |
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | ? | |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | ? | |
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | ? | |
