@@ -74,7 +74,7 @@
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | PASS | 2134 | 2001-08-18 | f2611085 | 2026-12-05 | |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | PASS | 2419 | 1997-03-27 | f1419bec | 2026-12-05 | |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | PASS | 2847 | 2006-06-12 | 6fa40afb | 2026-12-05 | |
-| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | PASS | | | | | |
+| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | PASS | 2640 | 2006-06-12 | 0fec878c | 2026-12-05 | |
 | [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | PASS | | | | | |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | PASS | | | | | |
 | [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | PASS | | | | | |
