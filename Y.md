@@ -17,7 +17,7 @@
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | PASS | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | PASS | |
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS | |
-| [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | ? | |
+| [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | PASS | |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | PASS | |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | ? | |
 | [yp](http://aminet.net/gfx/show/yp.lha) | SUCCESS | ? | |
