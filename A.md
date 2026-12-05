@@ -382,7 +382,7 @@
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | 8c30d852 | 2026-12-05 | |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS | | | |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS | | | |
-| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | PASS | | | |
+| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | PASS | 1f3a18c6 | 2026-12-05 | |
 | [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | PASS | | | |
 | [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | PASS | | | |
 | [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | PASS | | | |
