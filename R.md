@@ -36,7 +36,7 @@
 | [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | |
 | [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | PASS | |
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
-| [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | ? | |
+| [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | ? | |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | FAILURE | ? | Embedded options in (choices). |
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | ? | |
