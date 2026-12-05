@@ -343,6 +343,7 @@
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS | 2744 | 1995-02-10 | a8f665d1 | 2026-12-05 | |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | PASS | 3126 | 1995-03-28 | be18fc31 | 2026-12-05 | |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | PASS | 3859 | 2016-11-17 | 93cd00d9 | 2026-12-05 | |
+| [ssh2fs.i386-aros](http://aminet.net/disk/misc/ssh2fs.i386-aros.lha) | ? | PASS | 1974 | 2023-06-30 | 1153e264 | 2026-12-06 | |
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | PASS | 16835 | 1998-04-06 | d264c990 | 2026-12-05 | |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | PASS | 2807 | 2002-04-15 | 6811dcec | 2026-12-05 | |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | 2073 | 1996-10-10 | 16b8d81d | 2026-12-05 | |
