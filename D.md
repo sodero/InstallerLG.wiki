@@ -59,7 +59,7 @@
 | [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS | PASS | |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS | PASS | |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | PASS | |
-| [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | ? | |
+| [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | FAIL | Syntax: MakeDrivers line 1554: unexpected DEFAULT. |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | PASS | |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | ? | |
 | [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | ? | |
