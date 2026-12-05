@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | :------ |
 | [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | ? | PASS | |
 | [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | ? | PASS | |
-| [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | ? | |
+| [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | PASS | |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | ? | |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | ? | |
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS | ? | |
