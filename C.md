@@ -179,7 +179,7 @@
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | PASS | 2416 | 1995-12-21 | 8392c38b | 2026-12-05 | |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS | 8254 | 1996-05-26 | 383cbf10 | 2026-12-05 | |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | PASS | 2003 | 1997-12-24 | cd0d06af | 2026-12-05 | |
-| [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | | | | | |
+| [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | 9380 | 1998-03-13 | c5a5679b | 2026-12-05 | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | | | | | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | | | | | |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | | | | | |
