@@ -316,7 +316,7 @@
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS | |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS | |
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | PASS | |
-| [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | ? | |
+| [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS | |
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | ? | |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | ? | |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | ? | |
