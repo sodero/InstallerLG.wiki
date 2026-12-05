@@ -201,7 +201,7 @@
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | PASS | |
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | PASS | |
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | PASS | |
-| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | ? | |
+| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | ? | |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | ? | |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | ? | ? | |
