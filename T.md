@@ -138,7 +138,7 @@
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? | 5836 | 2012-07-22 | 79f759f0 | 2026-12-05 | |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | PASS | 2284 | 1996-05-16 | 290750a2 | 2026-12-05 | |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | PASS | 5658 | 2021-05-19 | 4916d84b | 2026-12-05 | |
-| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | PASS | | | | | |
+| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | PASS | 4680 | 2001-10-24 | 2daf2885 | 2026-12-05 | |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS | PASS | | | | | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS | | | | | |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS | | | | | |
