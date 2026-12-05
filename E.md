@@ -32,7 +32,7 @@
 | [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | FAIL | Syntax: Install-EasyVideo line 206: unexpected HELP. |
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | PASS | |
 | [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | ? | |
-| [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | ? | |
+| [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | ? | |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | ? | |
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | ? | |
