@@ -92,7 +92,7 @@
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | 2798 | 2012-09-25 | eba06203 | 2026-12-05 | |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | 6604 | 1996-03-08 | 3aabe589 | 2026-12-05 | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | 2420 | 1997-01-17 | e00cee6c | 2026-12-05 | |
-| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | | | | | |
+| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | 3187 | 2019-02-14 | 8a47891c | 2026-12-05 | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS | | | | | |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | | | | | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS | | | | | |
