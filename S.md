@@ -38,7 +38,7 @@
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | PASS | 2375 | 1998-02-21 | 1736c377 | 2026-12-05 | |
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | FAIL | 2409 | 1997-08-16 | f5d2b17b | 2026-12-05 | Syntax: Install_SPLib line 16: unexpected SET. |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS | 2355 | 1994-12-02 | fd07d4cb | 2026-12-05 | |
-| [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | | | | | |
+| [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | 2343 | 2000-03-02 | d36d1dba | 2026-12-05 | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | | | | | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | PASS | | | | | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | | | | | |
