@@ -22,7 +22,7 @@
 | [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS | PASS | 3633 | 1998-04-30 | 0e346683 | 2026-12-05 | |
 | [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | PASS | 14428 | 2017-10-29 | 670678c7 | 2026-12-05 | |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | PASS | 3494 | 2014-04-07 | b6b4f783 | 2026-12-05 | |
-| [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | PASS | | | | | |
+| [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | PASS | 10417 | 2011-02-08 | 32cb5a16 | 2026-12-05 | |
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | PASS | | | | | |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | ? | PASS | | | | | |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | ? | PASS | | | | | |
