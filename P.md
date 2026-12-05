@@ -192,7 +192,7 @@
 | [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS | |
 | [plone](http://aminet.net/mus/play/plone.lha) | ? | PASS | |
 | [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | ? | |
-| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | ? | |
+| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | PASS | |
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | ? | |
 | [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | ? | |
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | ? | |
