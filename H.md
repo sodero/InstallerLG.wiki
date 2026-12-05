@@ -8,7 +8,7 @@
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | FAIL | 2779 | 1996-10-04 | 8076873c | 2026-12-05 | Syntax: Config_HFM line 51: unexpected DEFAULT. (+1 more) |
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | FAIL | 2349 | 1997-09-23 | 85995bcb | 2026-12-05 | Syntax: Install line 61: unexpected '(', expecting ')'. |
 | [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | PASS | 2197 | 2000-06-15 | 814ab2fc | 2026-12-05 | |
-| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS | | | | | |
+| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS | 2546 | 1997-03-31 | 255cbbca | 2026-12-05 | |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | PASS | | | | | |
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | PASS | | | | | |
 | [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | PASS | | | | | |
