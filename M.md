@@ -169,7 +169,7 @@
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | 2954 | 2001-07-02 | 82da0d13 | 2026-12-05 | |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | 1910 | 1995-02-07 | 01f35932 | 2026-12-05 | |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | | | |
-| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | | | | | |
+| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | 2285 | 1997-03-30 | 5450b1d4 | 2026-12-05 | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | | | | | |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | | | | | |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS | | | | | |
