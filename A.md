@@ -200,7 +200,7 @@
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | PASS | |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | PASS | |
 | [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | PASS | |
-| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | ? | |
+| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | PASS | |
 | [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | ? | |
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | ? | |
 | [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | ? | |
