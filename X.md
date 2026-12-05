@@ -23,7 +23,7 @@
 | [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | PASS | |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | PASS | |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | PASS | |
-| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | ? | |
+| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | PASS | |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | ? | PASS | |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | ? | PASS | |
 | [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | ? | ? | |
