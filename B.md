@@ -91,7 +91,7 @@
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | |
-| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | ? | |
+| [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | ? | |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | ? | |
 | [bulder](http://aminet.net/game/misc/bulder.lha) | ? | ? | |
