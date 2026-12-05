@@ -31,7 +31,7 @@
 | [WarpSDL_0_4usr](http://aminet.net/util/libs/WarpSDL_0_4usr.lha) | ? | PASS | |
 | [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | SUCCESS | PASS | |
 | [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | ? | PASS | |
-| [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | ? | ? | |
+| [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | ? | PASS | |
 | [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | ? | PASS | |
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | ? | ? | |
 | [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | SUCCESS | ? | |
