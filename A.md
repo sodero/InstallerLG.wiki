@@ -284,7 +284,7 @@
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | |
-| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | ? | |
+| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | ? | |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | ? | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | ? | |
