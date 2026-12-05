@@ -3,7 +3,7 @@
 | [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | ? | FAIL | Syntax: Install_W-INFO_d line 20: unexpected SET. (+1 more) |
 | [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | SUCCESS | PASS | |
 | [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS | PASS | |
-| [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | ? | |
+| [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS | |
 | [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | ? | |
 | [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | ? | |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | ? | |
