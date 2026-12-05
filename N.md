@@ -24,7 +24,7 @@
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS | 2520 | 1999-06-13 | 105598ff | 2026-12-05 | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | 2124 | 1994-12-21 | 6d65108e | 2026-12-05 | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS | 2406 | 1995-10-10 | cd5a3c6c | 2026-12-05 | |
-| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | FAIL | | | | | Syntax: Install line 325: unexpected ')', expecting '('. |
+| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | FAIL | 2559 | 2003-10-18 | f1f38e32 | 2026-12-05 | Syntax: Install line 325: unexpected ')', expecting '('. |
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | PASS | | | | | |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS | | | | | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS | | | | | |
