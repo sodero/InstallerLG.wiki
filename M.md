@@ -227,7 +227,7 @@
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS | |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | ? | |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | |
-| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | ? | |
+| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | ? | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | ? | |
