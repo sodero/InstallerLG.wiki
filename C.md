@@ -49,7 +49,7 @@
 | [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | PASS | 6933 | 1997-05-15 | f9d1d390 | 2026-12-05 | |
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | ? | PASS | 8171 | 1997-03-05 | d34c8639 | 2026-12-05 | |
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | PASS | | | d56ce292 | 2026-12-05 | |
-| [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | ? | PASS | | | 815f7d5b | 2026-12-05 | |
+| [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | ? | PASS | 8457 | 1998-03-14 | 815f7d5b | 2026-12-05 | |
 | [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | ? | PASS | | | 09a217da | 2026-12-05 | |
 | [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | ? | PASS | | | | | |
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | SUCCESS | PASS | | | | | |
