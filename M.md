@@ -147,7 +147,7 @@
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | |
-| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | ? | |
+| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | ? | |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | ? | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | FAILURE | ? | Unterminated (dest). |
