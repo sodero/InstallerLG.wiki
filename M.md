@@ -69,7 +69,7 @@
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | ? | |
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | ? | |
-| [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | ? | |
+| [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | PASS | |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | FAILURE | ? | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | ? | |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | ? | |
