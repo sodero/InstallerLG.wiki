@@ -7,7 +7,7 @@
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS | 2614 | 1995-02-11 | 899bfc47 | 2026-12-05 | |
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | 2631 | 1995-01-18 | 769183b2 | 2026-12-05 | |
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | 2605 | 1996-11-20 | a2e3a2ac | 2026-12-05 | |
-| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | | | | | |
+| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | 2274 | 1998-04-12 | be859055 | 2026-12-05 | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | 2469 | 1996-11-26 | e917a0fd | 2026-12-05 | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | | | | | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | PASS | | | | | |
