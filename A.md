@@ -102,6 +102,7 @@
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | 2526 | 2000-05-07 | f80b2006 | 2026-12-05 | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | PASS | 8671 | 2000-01-03 | ec8ab03f | 2026-12-05 | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | 8444 | 1994-11-01 | d06b9fbd | 2026-12-05 | |
+| [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS | 5059 | 2020-12-11 | be92feae | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | 11630 | 2026-07-30 | 87371036 | 2026-12-05 | |
