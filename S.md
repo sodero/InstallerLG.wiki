@@ -41,7 +41,7 @@
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | ? | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | ? | |
-| [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | ? | |
+| [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | ? | |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | ? | |
 | [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | ? | |
