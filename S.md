@@ -212,7 +212,7 @@
 | [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | PASS | |
 | [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | PASS | |
 | [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | ? | PASS | |
-| [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | ? | ? | |
+| [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | ? | PASS | |
 | [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | ? | ? | |
 | [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | ? | ? | |
 | [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | ? | ? | |
