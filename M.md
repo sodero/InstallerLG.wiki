@@ -297,7 +297,7 @@
 | [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS | |
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | PASS | |
 | [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS | |
-| [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | ? | |
+| [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | FAIL | Syntax: Install ALS line 56: unexpected INFOS. |
 | [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | PASS | |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS | |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? | |
