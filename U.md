@@ -43,7 +43,7 @@
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS | |
-| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | ? | |
+| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS | |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | ? | |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | ? | ? | |
 | [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | ? | |
