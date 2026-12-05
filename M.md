@@ -234,7 +234,7 @@
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | FAIL | Syntax: MyFont.install line 48: unexpected PROMPT. |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | |
-| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | ? | |
+| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | ? | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | ? | |
