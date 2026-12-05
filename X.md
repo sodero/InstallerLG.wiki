@@ -46,7 +46,7 @@
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | SUCCESS | PASS | |
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | PASS | |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | ? | PASS | |
-| [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | ? | ? | |
+| [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | ? | PASS | |
 | [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | ? | ? | |
 | [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | ? | ? | |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | ? | ? | |
