@@ -43,7 +43,7 @@
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | FAIL | Syntax: Install line 42: unexpected '(', expecting ')'. |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | PASS | |
-| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | ? | |
+| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | PASS | |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | PASS | |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | PASS | |
 | [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | |
