@@ -34,7 +34,7 @@
 | [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | PASS | |
 | [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | ? | PASS | |
 | [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | ? | PASS | |
-| [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | ? | |
+| [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | PASS | |
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | ? | ? | |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | ? | |
 | [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | ? | |
