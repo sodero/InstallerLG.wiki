@@ -244,7 +244,7 @@
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | PASS | |
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | SUCCESS | PASS | |
 | [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | |
-| [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | ? | |
+| [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | PASS | |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | ? | |
 | [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | ? | |
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | ? | |
