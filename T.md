@@ -101,8 +101,8 @@
 | [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | ? | PASS | |
 | [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | SUCCESS | PASS | |
 | [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | ? | PASS | |
-| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | ? | ? | |
-| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS | ? | |
+| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | ? | PASS | |
+| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS | PASS | |
 | [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | ? | ? | |
 | [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | ? | ? | |
 | [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | ? | ? | |
