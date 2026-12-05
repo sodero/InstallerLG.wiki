@@ -32,7 +32,7 @@
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS | PASS | |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS | |
 | [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | ? | |
-| [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | ? | |
+| [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | ? | |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | ? | |
 | [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | ? | |
