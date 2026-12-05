@@ -92,7 +92,7 @@
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | |
-| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | ? | |
+| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | ? | |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | ? | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | ? | |
