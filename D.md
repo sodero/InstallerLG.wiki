@@ -29,7 +29,7 @@
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL | 3358 | 1998-03-20 | acc6d37a | 2026-12-05 | Syntax: installation line 71: unexpected INFOS. |
 | [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | PASS | 2353 | 2002-10-13 | 5728af64 | 2026-12-05 | |
 | [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | PASS | 2770 | 2002-10-13 | bc9a510e | 2026-12-05 | |
-| [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | ? | PASS | | | | | |
+| [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | ? | PASS | 2594 | 2002-10-13 | a64686bc | 2026-12-05 | |
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | ? | PASS | | | | | |
 | [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | PASS | | | | | |
 | [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | ? | PASS | | | | | |
