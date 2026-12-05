@@ -19,7 +19,7 @@
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS | PASS | |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS | PASS | |
-| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | ? | |
+| [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS | PASS | |
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS | ? | |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | ? | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | ? | |
