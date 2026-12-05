@@ -129,7 +129,7 @@
 | [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | ? | PASS | 2986 | 1994-12-23 | 54d228b9 | 2026-12-05 | |
 | [info](http://aminet.net/util/sys/info.lha) | ? | PASS | 3311 | 2000-04-22 | 19d5c7ec | 2026-12-05 | |
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | PASS | 2603 | 2008-08-27 | 21cbb969 | 2026-12-05 | |
-| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | PASS | | | | | |
+| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS | PASS | 6393 | 1995-06-20 | 58c89f57 | 2026-12-05 | |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS | | | | | |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS | | | | | |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS | | | | | |
