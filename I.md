@@ -32,7 +32,7 @@
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | ? | |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | ? | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS | PASS | |
-| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | ? | |
+| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS | PASS | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | ? | |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | ? | |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | ? | |
