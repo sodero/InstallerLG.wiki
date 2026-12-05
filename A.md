@@ -267,7 +267,7 @@
 | [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | PASS | |
 | [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | PASS | |
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | |
-| [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | ? | |
+| [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | PASS | |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | PASS | |
 | [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | PASS | |
