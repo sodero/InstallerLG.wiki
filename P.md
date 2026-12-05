@@ -218,7 +218,7 @@
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | PASS | 2082 | 1996-02-06 | f9bab751 | 2026-12-05 | |
 | [prism2](http://aminet.net/driver/net/prism2.lha) | ? | PASS | 23814 | 2008-02-10 | c752bb86 | 2026-12-05 | |
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | PASS | 25171 | 2025-03-05 | 25b400ef | 2026-12-05 | |
-| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS | | | | | |
+| [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS | 2724 | 1996-05-02 | d7a9cd11 | 2026-12-05 | |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | PASS | | | | | |
 | [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS | | | | | |
 | [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS | | | | | |
