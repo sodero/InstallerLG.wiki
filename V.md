@@ -10,7 +10,7 @@
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | FAIL | Syntax: Install line 517: unexpected HELP. |
 | [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS | PASS | |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | PASS | |
-| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | ? | |
+| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | ? | |
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | ? | |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | ? | |
