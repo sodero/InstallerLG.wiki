@@ -292,7 +292,7 @@
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | PASS | |
 | [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | PASS | |
 | [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS | |
-| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | ? | |
+| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | PASS | |
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | ? | |
 | [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | ? | |
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | ? | |
