@@ -13,7 +13,7 @@
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | PASS | 11069 | 1998-07-29 | bd80973b | 2026-12-05 | |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS | 11747 | 2003-06-02 | 45792f84 | 2026-12-05 | |
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS | 9552 | 1995-11-16 | 00042b43 | 2026-12-05 | |
-| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | FAIL | | | 76ee05a7 | 2026-12-05 | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
+| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | FAIL | 8259 | 1998-12-01 | 76ee05a7 | 2026-12-05 | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS | | | f0d5856b | 2026-12-05 | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | PASS | | | 50650ef3 | 2026-12-05 | |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | ? | FAIL | 9405 | 1995-12-24 | d824d36f | 2026-12-05 | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
