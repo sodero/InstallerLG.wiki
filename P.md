@@ -71,7 +71,7 @@
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | FAILURE | FAIL | Broken beyond the scope of this table. Syntax: Install_PM5 line 79: unexpected SET. |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | PASS | |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | PASS | |
-| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | ? | |
+| [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS | PASS | |
 | [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS | ? | |
 | [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | FAILURE | ? | (safe) in (cat). |
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | ? | |
