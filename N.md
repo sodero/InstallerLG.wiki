@@ -48,7 +48,7 @@
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | PASS | 2575 | 1995-07-26 | 9439a96e | 2026-12-05 | |
 | [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | PASS | 18737 | 2024-01-04 | 7888d141 | 2026-12-05 | |
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | PASS | | | | | |
-| [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | | | | | |
+| [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | 2116 | 1997-07-04 | d5d3103a | 2026-12-05 | |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | | | | | |
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS | | | | | |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | PASS | | | | | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
