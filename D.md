@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
 | [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | ? | PASS | |
-| [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | ? | ? | |
+| [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | ? | PASS | |
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS | ? | |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | ? | |
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | ? | |
