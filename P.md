@@ -4,7 +4,7 @@
 | [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | SUCCESS | PASS | 2302 | 2019-02-15 | 796dca0a | 2026-12-05 | |
 | [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | SUCCESS | PASS | 3428 | 1999-02-11 | 9e212451 | 2026-12-05 | |
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | ? | PASS | 3021 | 1997-07-29 | bf9a30fe | 2026-12-05 | |
-| [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | PASS | | | | | |
+| [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | PASS | 2047 | 2002-03-24 | 98e206d8 | 2026-12-05 | |
 | [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | PASS | 2014 | 2002-03-24 | 90316e1e | 2026-12-05 | |
 | [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | PASS | | | | | |
 | [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS | | | | | |
