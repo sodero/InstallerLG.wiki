@@ -68,7 +68,7 @@
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | PASS | |
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | |
-| [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | ? | |
+| [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS | |
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | ? | |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | ? | |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | ? | |
