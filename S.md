@@ -140,7 +140,7 @@
 | [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS | 2386 | 1995-03-03 | ea7f3687 | 2026-12-05 | |
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS | 2378 | 2002-01-19 | 9c35182a | 2026-12-05 | |
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | FAILURE | PASS | 3830 | 2000-07-26 | 07600e90 | 2026-12-05 | Unterminated (welcome). |
-| [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | | | | | |
+| [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | 2003 | 2001-11-30 | 4f046309 | 2026-12-05 | |
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | PASS | | | | | |
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | | | | | |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | | | | | |
