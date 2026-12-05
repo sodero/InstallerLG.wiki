@@ -137,7 +137,7 @@
 | [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | ? | PASS | 1891 | 1997-06-30 | a8e33ae5 | 2026-12-05 | |
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | PASS | 6671 | 2020-10-11 | 297d5a6e | 2026-12-05 | |
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | ? | PASS | 2353 | 2003-11-30 | e31ceae4 | 2026-12-05 | |
-| [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | | | | | |
+| [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | 2258 | 1998-04-06 | 96deae72 | 2026-12-05 | |
 | [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS | | | | | |
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS | PASS | | | | | |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS | | | | | |
