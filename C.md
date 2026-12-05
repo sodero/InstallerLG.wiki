@@ -113,7 +113,7 @@
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | PASS | |
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | ? | ? | |
 | [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | ? | ? | |
-| [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | ? | ? | |
+| [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | ? | PASS | |
 | [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | ? | |
 | [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | ? | |
 | [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | ? | ? | |
