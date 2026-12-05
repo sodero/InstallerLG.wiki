@@ -14,7 +14,7 @@
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS | PASS | |
 | [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | ? | PASS | |
 | [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | ? | FAIL | Syntax: Install_Translation line 122: unexpected NOREQ. |
-| [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | ? | ? | |
+| [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | ? | PASS | |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | ? | ? | |
 | [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | SUCCESS | ? | |
 | [ICS](http://aminet.net/driver/other/ICS.lha) | ? | ? | |
