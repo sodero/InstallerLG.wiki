@@ -232,7 +232,7 @@
 | [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | PASS | 3362 | 2006-03-08 | c05b8648 | 2026-12-05 | |
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | 2158 | 1998-08-01 | 44cce9ea | 2026-12-05 | |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS | 1862 | 1997-06-01 | 31e9e8bc | 2026-12-05 | |
-| [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | PASS | | | | | |
+| [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | PASS | 5985 | 1997-05-30 | 6904dea6 | 2026-12-05 | |
 | [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | FAIL | | | | | Syntax: Install-StudioUpdate line 622: unexpected INT, expecting '(' or ')' at '1'. |
 | [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | ? | PASS | | | | | |
 | [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | ? | PASS | | | | | |
