@@ -204,7 +204,7 @@
 | [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | ? | |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | ? | |
-| [Misc](http://aminet.net/util/misc/Misc.lha) | ? | ? | |
+| [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | ? | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | ? | |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | ? | |
