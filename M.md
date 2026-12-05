@@ -100,7 +100,7 @@
 | [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | PASS | |
 | [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | PASS | |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | PASS | |
-| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | ? | |
+| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS | |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | ? | |
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | ? | |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | ? | |
