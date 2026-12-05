@@ -77,7 +77,7 @@
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS | 5876 | 1997-08-31 | d9672c5e | 2026-12-05 | |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | PASS | 2014 | 1996-09-07 | 3ffd167a | 2026-12-05 | |
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | FAIL | | | | | Syntax: PictureDT-V43/Install line 202: unexpected DEST, expecting ALL. |
-| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | PASS | | | | | |
+| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | PASS | 1896 | 1997-08-20 | 0a1e482e | 2026-12-05 | |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | PASS | | | | | |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | | | | | |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | | | | | |
