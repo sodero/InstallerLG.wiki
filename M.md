@@ -234,7 +234,7 @@
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | 2260 | 1999-06-17 | cae2fb65 | 2026-12-05 | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | FAIL | 2028 | 1994-02-21 | 699bcd79 | 2026-12-05 | Syntax: MyFont.install line 48: unexpected PROMPT. |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | 2157 | 1999-10-13 | cd398efa | 2026-12-05 | |
-| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | | | | | |
+| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | 2572 | 1998-03-08 | 57a36b50 | 2026-12-05 | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | 2832 | 2003-01-01 | 017707db | 2026-12-05 | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | 4976 | 2021-10-27 | d83c9cf8 | 2026-12-05 | |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | 2052 | 1997-10-14 | ac30f6b7 | 2026-12-05 | |
