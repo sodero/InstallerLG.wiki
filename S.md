@@ -333,7 +333,7 @@
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS | |
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS | |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS | |
-| [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | ? | |
+| [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | PASS | |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | ? | |
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | ? | |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | ? | |
