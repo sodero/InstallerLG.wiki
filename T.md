@@ -162,7 +162,7 @@
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS | 3174 | 1999-01-01 | f28243e6 | 2026-12-05 | |
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | PASS | 2154 | 1999-03-05 | ffce1e3c | 2026-12-05 | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | PASS | 2136 | 1997-02-01 | 0657ba90 | 2026-12-05 | |
-| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | PASS | | | | | |
+| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | PASS | 2192 | 1994-12-20 | 4c197057 | 2026-12-05 | |
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | PASS | | | | | |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | PASS | | | | | |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | ? | PASS | | | | | |
