@@ -51,6 +51,7 @@
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | FAIL | 1100 | 2026-11-25 | 43005e9a | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | FAIL | 768 | 2026-11-25 | 773b187a | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | ? | FAIL | 701 | 2026-11-25 | ba2a00d1 | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | ? | FAIL | 303 | 2026-11-14 | beed2c5e | 2026-12-06 | Syntax: Install line 165: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | ? | PASS | 689 | 2026-10-12 | 47c590a4 | 2026-12-06 | |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | 2119 | 1996-10-18 | 564ecc68 | 2026-12-05 | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | 2106 | 2002-08-06 | 5ae201ad | 2026-12-05 | |
