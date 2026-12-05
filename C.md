@@ -199,7 +199,7 @@
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS | |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | PASS | |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | |
-| [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | ? | |
+| [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | ? | |
 | [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | ? | |
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | ? | |
