@@ -10,7 +10,7 @@
 | [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS | |
 | [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS | |
 | [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | ? | PASS | |
-| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | ? | |
+| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS | |
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | ? | |
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | ? | |
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | ? | |
