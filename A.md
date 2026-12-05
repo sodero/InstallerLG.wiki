@@ -292,7 +292,7 @@
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | d8152ef5 | 2026-12-05 | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS | 666ea730 | 2026-12-05 | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | 5ffab025 | 2026-12-05 | |
-| [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | | | |
+| [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | 5109d7fb | 2026-12-05 | |
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS | | | |
 | [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS | | | |
 | [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | PASS | | | |
