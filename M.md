@@ -236,7 +236,7 @@
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | 2157 | 1999-10-13 | cd398efa | 2026-12-05 | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | | | | | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | 2832 | 2003-01-01 | 017707db | 2026-12-05 | |
-| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | | | | | |
+| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | 4976 | 2021-10-27 | d83c9cf8 | 2026-12-05 | |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | | | | | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | PASS | | | | | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | ? | | | | | |
