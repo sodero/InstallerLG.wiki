@@ -84,7 +84,7 @@
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | |
 | [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | |
 | [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | ? | ? | |
-| [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | ? | ? | |
+| [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | ? | PASS | |
 | [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS | PASS | |
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | ? | FAIL | Syntax: Install_Vokabi2 line 295: unexpected SYM, expecting '(' or ')' at '#AtLeast20'. |
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | ? | |
