@@ -58,7 +58,7 @@
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | |
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | |
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | |
-| [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | ? | |
+| [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | |
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | ? | |
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | ? | |
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | ? | |
