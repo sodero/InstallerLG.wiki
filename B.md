@@ -31,7 +31,7 @@
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | PASS | |
 | [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | ? | |
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | ? | |
-| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | ? | |
+| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS | |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | ? | |
 | [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | ? | |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | ? | |
