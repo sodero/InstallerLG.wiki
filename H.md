@@ -62,7 +62,7 @@
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | |
-| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | ? | |
+| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | ? | |
 | [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | ? | |
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | ? | |
