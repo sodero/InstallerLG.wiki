@@ -48,7 +48,7 @@
 | [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | PASS | 1916 | 1994-10-09 | 03f693da | 2026-12-05 | |
 | [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | ? | PASS | 2163 | 1994-10-09 | b354417d | 2026-12-05 | |
 | [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | ? | FAIL | | | e3d80022 | 2026-12-05 | Syntax: Install Real 3D Demo line 93: unexpected DEST, expecting ALL. |
-| [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | PASS | | | af4c3d5e | 2026-12-05 | |
+| [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | PASS | 1737 | 1995-03-05 | af4c3d5e | 2026-12-05 | |
 | [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | ? | FAIL | | | 5a7a10ff | 2026-12-05 | Syntax: CyberGfx_Install line 59: unexpected PROMPT. |
 | [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | ? | PASS | | | b1f97c5a | 2026-12-05 | |
 | [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | PASS | | | 267d8e1c | 2026-12-05 | |
