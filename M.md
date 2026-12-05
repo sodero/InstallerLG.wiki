@@ -11,7 +11,7 @@
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | PASS | 9437 | 2000-04-02 | 723d1c7c | 2026-12-05 | |
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | 9095 | 1996-09-07 | 083ddb00 | 2026-12-05 | |
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS | 10681 | 1998-06-20 | ba40c45a | 2026-12-05 | |
-| [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | | | | | |
+| [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | 9760 | 2006-02-03 | 701ea899 | 2026-12-05 | |
 | [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | | | | | |
 | [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | ? | | | | | |
 | [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | PASS | | | | | |
