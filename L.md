@@ -49,7 +49,7 @@
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | 2297 | 1996-01-11 | e8b76636 | 2026-12-05 | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | 2493 | 2020-04-04 | fdba5060 | 2026-12-05 | |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | 2119 | 1996-10-18 | 564ecc68 | 2026-12-05 | |
-| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | | | | | |
+| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | 2106 | 2002-08-06 | 5ae201ad | 2026-12-05 | |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | | | | | |
 | [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | PASS | 2320 | 1994-09-16 | cfff50d4 | 2026-12-05 | |
 | [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS | | | | | |
