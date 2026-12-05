@@ -55,7 +55,7 @@
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | PASS | 1792 | 2001-03-10 | 54b59952 | 2026-12-05 | |
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | PASS | | | | | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS | | | | | |
-| [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS | | | | | |
+| [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS | 13237 | 2001-10-21 | bb120276 | 2026-12-05 | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | | | | | |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS | | | | | |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | PASS | | | | | |
