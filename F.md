@@ -54,7 +54,7 @@
 | [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS | |
 | [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | PASS | |
 | [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | ? | |
-| [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | ? | |
+| [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | PASS | |
 | [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | ? | ? | |
 | [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | ? | ? | |
 | [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | ? | |
