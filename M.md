@@ -14,7 +14,7 @@
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | |
 | [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | |
 | [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | ? | |
-| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | ? | |
+| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | PASS | |
 | [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS | ? | |
 | [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | SUCCESS | ? | |
 | [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | ? | |
