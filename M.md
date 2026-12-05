@@ -275,7 +275,7 @@
 | [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS | 3271 | 2009-08-05 | 6ebe4d50 | 2026-12-05 | |
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | 2268 | 1999-06-20 | cfd5f2ed | 2026-12-05 | |
 | [memake](http://aminet.net/dev/misc/memake.lha) | ? | PASS | 2333 | 1997-02-01 | 0153b6f3 | 2026-12-05 | |
-| [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | PASS | | | | | |
+| [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | PASS | 2243 | 1999-06-20 | d7aaf142 | 2026-12-05 | |
 | [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | PASS | | | | | |
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS | | | | | |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS | | | | | |
