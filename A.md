@@ -90,7 +90,7 @@
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | bfd06ebc | 2026-12-05 | |
 | [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | bfd06ebc | 2026-12-05 | |
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | 61ce8814 | 2026-12-05 | |
-| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | | | |
+| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | 18246603 | 2026-12-05 | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | | | |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | | | |
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAILURE | FAIL | | | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or ')' at '"Installer program to create a regist...'. (+1 more) |
