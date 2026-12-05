@@ -8,7 +8,7 @@
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS | |
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS | PASS | |
-| [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | ? | |
+| [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | ? | |
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | ? | |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | FAILURE | ? | (infos) in (tackon). |
