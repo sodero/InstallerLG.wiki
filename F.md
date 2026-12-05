@@ -122,7 +122,7 @@
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS | |
 | [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS | |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | ? | PASS | |
-| [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | ? | |
+| [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | PASS | |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | ? | |
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | ? | ? | |
 | [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS | ? | |
