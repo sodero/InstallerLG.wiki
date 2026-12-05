@@ -27,7 +27,7 @@
 | [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | |
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | |
-| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | ? | |
+| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | |
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | ? | |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | ? | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | ? | |
