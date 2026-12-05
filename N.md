@@ -56,7 +56,7 @@
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | PASS | 2473 | 2002-06-26 | 7f06411e | 2026-12-05 | |
 | [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS | 2502 | 2002-04-15 | 187dbfa1 | 2026-12-05 | |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS | 2592 | 2010-11-22 | 54326c43 | 2026-12-05 | |
-| [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | | | | | |
+| [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | 2432 | 2021-02-04 | 15d0637e | 2026-12-05 | |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | | | | | |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | | | | | |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | | | | | |
