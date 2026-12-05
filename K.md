@@ -29,6 +29,6 @@
 | [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | PASS | |
 | [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | PASS | |
 | [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | PASS | |
-| [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | ? | |
+| [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | PASS | |
 | [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | ? | |
 | [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | ? | |
