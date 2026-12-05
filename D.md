@@ -67,7 +67,7 @@
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | PASS | |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | PASS | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | PASS | |
-| [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | ? | |
+| [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | FAIL | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | ? | Unterminated (<> ). |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | ? | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | ? | |
