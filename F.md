@@ -55,7 +55,7 @@
 | [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | PASS | 2237 | 2003-02-07 | 241afc4e | 2026-12-05 | |
 | [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | PASS | 2210 | 2003-02-07 | 35029a00 | 2026-12-05 | |
 | [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | PASS | 2218 | 2003-02-07 | d43203e3 | 2026-12-05 | |
-| [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | ? | PASS | | | | | |
+| [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | ? | PASS | 2228 | 2003-02-07 | 87e8bbbd | 2026-12-05 | |
 | [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | ? | PASS | | | | | |
 | [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | PASS | | | | | |
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | ? | PASS | | | | | |
