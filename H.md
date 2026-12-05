@@ -49,7 +49,7 @@
 | [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS | PASS | 7295 | 2026-05-31 | 023f19b1 | 2026-12-05 | |
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS | ? | | | | | |
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS | PASS | 6063 | 2026-05-11 | 2c50a3bf | 2026-12-05 | |
-| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | | | | | |
+| [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | 7068 | 2023-05-22 | 32eb56e8 | 2026-12-05 | |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | PASS | | | | | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | | | | | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | | | | | |
