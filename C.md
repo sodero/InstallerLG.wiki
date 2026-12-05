@@ -117,7 +117,7 @@
 | [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | PASS | 3014 | 1998-04-02 | 779eacc1 | 2026-12-05 | |
 | [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | PASS | 3477 | 1999-05-30 | ad58cf03 | 2026-12-05 | |
 | [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | ? | PASS | 3134 | 1998-01-22 | f35c41cc | 2026-12-05 | |
-| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | PASS | | | | | |
+| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | PASS | 3416 | 1995-02-15 | 3d20f9ed | 2026-12-05 | |
 | [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | ? | PASS | | | | | |
 | [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | ? | PASS | | | | | |
 | [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | ? | PASS | | | | | |
