@@ -296,7 +296,7 @@
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS | |
 | [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS | |
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | ? | |
-| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | ? | |
+| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS | |
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | ? | |
 | [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | ? | |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | ? | |
