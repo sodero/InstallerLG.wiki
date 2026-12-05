@@ -100,7 +100,7 @@
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | FAIL | Syntax: Install-DT_II line 966: unexpected '(', expecting ')'. |
 | Deluxe Music 2 | SUCCESS | ? | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | |
-| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | ? | |
+| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | |
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | ? | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | ? | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | ? | |
