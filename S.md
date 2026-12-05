@@ -217,7 +217,7 @@
 | [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | ? | PASS | 2776 | 2006-01-23 | 57a9fe96 | 2026-12-05 | |
 | [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | ? | PASS | 2887 | 2006-01-23 | 08603b04 | 2026-12-05 | |
 | [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | ? | PASS | 2734 | 2006-01-23 | f4f3fc4d | 2026-12-05 | |
-| [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | ? | PASS | | | | | |
+| [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | ? | PASS | 2976 | 2006-01-23 | 273a3fc9 | 2026-12-05 | |
 | [StormMesa_Demos3PPC](http://aminet.net/util/libs/StormMesa_Demos3PPC.lha) | ? | PASS | | | | | |
 | [StormMesa_Demos468K](http://aminet.net/util/libs/StormMesa_Demos468K.lha) | ? | PASS | | | | | |
 | [StormMesa_Demos4PPC](http://aminet.net/util/libs/StormMesa_Demos4PPC.lha) | ? | PASS | | | | | |
