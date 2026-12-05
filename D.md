@@ -187,7 +187,7 @@
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | Syntax: Install-djpegGUI line 77: unexpected HELP. |
 | [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | |
-| [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | ? | |
+| [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | |
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | ? | |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? | |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | ? | |
