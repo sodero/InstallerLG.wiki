@@ -78,7 +78,7 @@
 | [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS | 8623 | 2003-04-27 | e0b166e0 | 2026-12-05 | |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | PASS | 8566 | 1994-11-01 | b23a234e | 2026-12-05 | |
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS | 7467 | 1998-10-07 | ec952d62 | 2026-12-05 | |
-| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | | | f1270b69 | 2026-12-05 | |
+| [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | 7392 | 1998-10-07 | f1270b69 | 2026-12-05 | |
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS | | | 31509fe4 | 2026-12-05 | |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL | | | be3addac | 2026-12-05 | Syntax: Install line 49: unexpected SYM, expecting ')' at '#datatype'. |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS | | | 8e3e28f1 | 2026-12-05 | |
