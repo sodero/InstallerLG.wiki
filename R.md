@@ -33,7 +33,7 @@
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | 2147 | 1998-09-24 | 3670bd82 | 2026-12-05 | |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | 2017 | 1996-12-23 | 4f2f0f35 | 2026-12-05 | |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS | 2346 | 2001-05-24 | 67da545b | 2026-12-05 | |
-| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | | | | | |
+| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | 2224 | 1995-05-23 | e8067e03 | 2026-12-05 | |
 | [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | PASS | | | | | |
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL | | | | | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | | | | | |
