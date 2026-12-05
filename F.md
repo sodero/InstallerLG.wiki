@@ -40,7 +40,7 @@
 | [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | ? | PASS | |
 | [FS_MultiPack06](http://aminet.net/game/data/FS_MultiPack06.lha) | ? | PASS | |
 | [FS_MultiPack07](http://aminet.net/game/data/FS_MultiPack07.lha) | ? | PASS | |
-| [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | ? | ? | |
+| [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | ? | PASS | |
 | [FS_Nightfall](http://aminet.net/game/data/FS_Nightfall.lha) | ? | PASS | |
 | [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | ? | ? | |
 | [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | ? | |
