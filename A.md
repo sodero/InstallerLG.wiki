@@ -9,6 +9,7 @@
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | PASS | 12253 | 1998-12-27 | b812a402 | 2026-12-05 | |
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | PASS | 12107 | 1997-02-07 | 7f124904 | 2026-12-05 | |
 | [ABBS340_999](http://aminet.net/comm/bbs/ABBS340_999.lha) | ? | PASS | 297 | 2026-11-03 | f6550a9c | 2026-12-06 | |
+| [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | ? | PASS | 294 | 2026-11-08 | 21c56bf9 | 2026-12-06 | |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS | 11455 | 1995-02-14 | 36703f15 | 2026-12-05 | |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | PASS | 12109 | 1996-07-30 | 991a3290 | 2026-12-05 | |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | PASS | 11069 | 1998-07-29 | bd80973b | 2026-12-05 | |
