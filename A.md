@@ -289,7 +289,7 @@
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | 6b49ba9d | 2026-12-05 | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | b04d2137 | 2026-12-05 | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | 096d39ea | 2026-12-05 | |
-| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | | | |
+| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | d8152ef5 | 2026-12-05 | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS | 666ea730 | 2026-12-05 | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | | | |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS | | | |
