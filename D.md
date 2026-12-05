@@ -182,7 +182,7 @@
 | [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | |
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS | PASS | |
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS | PASS | |
-| [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | ? | |
+| [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS | PASS | |
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | ? | PASS | |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | ? | |
 | [dma043](http://aminet.net/game/role/dma043.lha) | ? | ? | |
