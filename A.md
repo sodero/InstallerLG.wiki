@@ -6,7 +6,7 @@
 | [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | PASS | 9ee91c96 | 2026-12-05 | |
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | a9d04073 | 2026-12-05 | |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS | 823154b5 | 2026-12-05 | |
-| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | PASS | | | |
+| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | PASS | b812a402 | 2026-12-05 | |
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS | PASS | | | |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS | | | |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | PASS | | | |
