@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Comment |
 | :-------  | :--------------- | :----- | :------ |
-| [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | ? | ? | |
+| [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | ? | PASS | |
 | [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | ? | ? | |
 | [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | ? | ? | |
 | [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | ? | ? | |
