@@ -5,7 +5,7 @@
 | [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS | PASS | 2356 | 1999-05-23 | 6e650315 | 2026-12-05 | |
 | [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS | 2274 | 2002-01-27 | a116b514 | 2026-12-05 | |
 | [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | PASS | 2427 | 2000-07-17 | 3a6e7264 | 2026-12-05 | |
-| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | PASS | | | | | |
+| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | PASS | 2324 | 2000-05-17 | f2b429ed | 2026-12-05 | |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | PASS | | | | | |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | PASS | | | | | |
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | FAILURE | FAIL | | | | | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 481: unexpected '(', expecting ')'. |
