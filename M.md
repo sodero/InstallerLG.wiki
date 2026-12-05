@@ -302,7 +302,7 @@
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS | |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? | |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | PASS | |
-| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | ? | |
+| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS | |
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | ? | |
 | [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | ? | |
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | ? | |
