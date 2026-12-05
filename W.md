@@ -79,7 +79,7 @@
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS | |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | |
-| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | ? | |
+| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | |
 | [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | ? | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | ? | |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | ? | |
