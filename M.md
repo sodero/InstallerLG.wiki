@@ -44,7 +44,7 @@
 | [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | PASS | |
 | [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | ? | |
 | [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | PASS | |
-| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | ? | |
+| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | PASS | |
 | [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | ? | |
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | ? | |
 | [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | ? | |
