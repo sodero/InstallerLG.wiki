@@ -113,7 +113,7 @@
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | ? | |
-| [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | ? | |
+| [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | ? | |
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | ? | |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | ? | |
