@@ -332,7 +332,7 @@
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | PASS | |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS | |
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS | |
-| [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | ? | |
+| [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS | |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | ? | |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | ? | |
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | ? | |
