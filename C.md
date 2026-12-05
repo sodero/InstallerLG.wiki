@@ -17,7 +17,7 @@
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | ? | |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | PASS | |
 | [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | |
-| [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | ? | |
+| [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | PASS | |
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | ? | |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | ? | |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | ? | |
