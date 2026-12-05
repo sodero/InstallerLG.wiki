@@ -26,7 +26,7 @@
 | [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | PASS | 1894 | 1999-02-09 | 0f2e5cea | 2026-12-05 | |
 | [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | PASS | 2255 | 1996-09-13 | 9ac40bf7 | 2026-12-05 | |
 | [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | PASS | 1987 | 1997-12-24 | c70f7e23 | 2026-12-05 | |
-| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | PASS | | | | | |
+| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | PASS | 2142 | 1997-09-04 | 7633ec1b | 2026-12-05 | |
 | [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | PASS | | | | | |
 | [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | PASS | | | | | |
 | [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | PASS | | | | | |
