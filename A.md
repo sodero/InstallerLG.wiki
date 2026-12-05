@@ -354,7 +354,7 @@
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | ? | |
 | [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | ? | |
-| [ams](http://aminet.net/util/dtype/ams.lha) | ? | ? | |
+| [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | ? | |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | ? | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | ? | |
