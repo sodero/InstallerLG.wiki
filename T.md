@@ -94,7 +94,7 @@
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | PASS | 2712 | 1995-09-24 | d679a609 | 2026-12-05 | |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | PASS | 2751 | 1994-04-09 | 08774367 | 2026-12-05 | |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | PASS | 4433 | 1997-01-29 | 19fcf3f6 | 2026-12-05 | |
-| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | PASS | | | | | |
+| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | PASS | 3911 | 1997-03-12 | 1cd9c051 | 2026-12-05 | |
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | ? | PASS | | | | | |
 | [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | ? | PASS | | | | | |
 | [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | ? | PASS | | | | | |
