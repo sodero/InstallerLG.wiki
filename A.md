@@ -75,7 +75,7 @@
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | PASS | |
 | [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS | |
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | ? | |
-| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | ? | |
+| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | ? | (default) in (choices). |
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | ? | |
 | [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | ? | |
