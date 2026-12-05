@@ -258,7 +258,7 @@
 | [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS | 4197 | 1999-05-15 | 509eed62 | 2026-12-05 | |
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS | 3071 | 1999-08-31 | d6cc44a1 | 2026-12-05 | |
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS | | | | | |
-| [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS | | | | | |
+| [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS | 2289 | 1995-05-18 | ad608db7 | 2026-12-05 | |
 | [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL | | | | | Syntax: Install line 47: unexpected SYM, expecting ')' at '#datatype'. |
 | [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | PASS | | | | | |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | PASS | | | | | |
