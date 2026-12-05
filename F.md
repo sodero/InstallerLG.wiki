@@ -110,7 +110,7 @@
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS | |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | PASS | |
-| [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | ? | |
+| [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | PASS | |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | FAILURE | FAIL | (all) in (dest). Syntax: Install line 104: unexpected '(', expecting ')'. |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | ? | |
 | [French](http://aminet.net/text/misc/French.lha) | ? | ? | |
