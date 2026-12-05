@@ -12,7 +12,7 @@
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS | |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS | |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS | |
-| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | ? | |
+| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS | |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | ? | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | ? | |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | ? | |
