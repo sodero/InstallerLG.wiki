@@ -118,7 +118,7 @@
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | 2406 | 2001-11-01 | 3a960b8d | 2026-12-05 | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | PASS | 2509 | 1997-02-07 | 0d783c75 | 2026-12-05 | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS | 8106 | 1995-11-13 | da6e2373 | 2026-12-05 | |
-| [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | PASS | | | | | |
+| [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | PASS | 2323 | 1997-12-24 | 1d822776 | 2026-12-05 | |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS | 5961 | 1995-01-05 | eedd7db2 | 2026-12-05 | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | PASS | | | | | |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | | | | | |
