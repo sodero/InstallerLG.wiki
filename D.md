@@ -83,7 +83,7 @@
 | [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | ? | PASS | 4029 | 1999-10-19 | 2ee34073 | 2026-12-05 | |
 | [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | ? | PASS | 7580 | 1997-06-27 | 6d9684e8 | 2026-12-05 | |
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | ? | PASS | 8001 | 1995-03-23 | f897e691 | 2026-12-05 | |
-| [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | ? | FAIL | | | | | Syntax: Install DebugLib line 57: unexpected STR at '"assigns"'. |
+| [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | ? | FAIL | 7780 | 1996-06-07 | 43e0963c | 2026-12-05 | Syntax: Install DebugLib line 57: unexpected STR at '"assigns"'. |
 | [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | ? | PASS | | | | | |
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | PASS | | | | | |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS | PASS | | | | | |
