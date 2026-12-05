@@ -12,7 +12,7 @@
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | 2339 | 2000-12-03 | f367d793 | 2026-12-05 | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | 2147 | 2001-02-14 | 0a496107 | 2026-12-05 | |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | 2176 | 2001-02-14 | 73722253 | 2026-12-05 | |
-| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | | | | | |
+| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | 5833 | 1994-10-13 | eb9dd0c3 | 2026-12-05 | |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS | | | | | |
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | PASS | | | | | |
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | | | | | |
