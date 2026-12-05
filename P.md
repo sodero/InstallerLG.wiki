@@ -209,7 +209,7 @@
 | [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? | |
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | PASS | |
 | [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? | |
-| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | ? | |
+| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | PASS | |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | ? | |
 | [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | ? | |
 | [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | ? | |
