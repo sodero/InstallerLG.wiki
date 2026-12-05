@@ -78,7 +78,7 @@
 | [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | FAILURE | FAIL | (default) in (choices). Syntax: Install line 110: unexpected DEFAULT. |
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | PASS | |
-| [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | ? | |
+| [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | PASS | |
 | [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | ? | |
 | [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | ? | |
 | [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | ? | |
