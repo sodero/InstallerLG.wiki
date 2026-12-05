@@ -132,7 +132,7 @@
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS | |
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS | |
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | PASS | |
-| [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | ? | |
+| [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS | |
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | ? | |
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | ? | |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | ? | |
