@@ -59,7 +59,7 @@
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | ? | |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS | |
-| [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | ? | |
+| [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | PASS | |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | ? | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | ? | |
 | [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | ? | |
