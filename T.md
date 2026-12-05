@@ -73,7 +73,7 @@
 | [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | PASS | 2266 | 1997-06-06 | 0e28d652 | 2026-12-05 | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | PASS | 12045 | 1994-01-31 | 32e89440 | 2026-12-05 | |
 | [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | PASS | 1820 | 1996-11-10 | bab1a9b5 | 2026-12-05 | |
-| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | FAIL | | | | | Syntax: Install line 77: unexpected PROMPT. |
+| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | FAIL | 2702 | 1998-03-05 | a1341c6f | 2026-12-05 | Syntax: Install line 77: unexpected PROMPT. |
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | SUCCESS | PASS | | | | | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | PASS | | | | | |
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | PASS | | | | | |
