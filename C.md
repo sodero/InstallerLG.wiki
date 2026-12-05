@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | :------- | :--------- | :------ |
 | [CA36](http://aminet.net/util/wb/CA36.lha) | ? | PASS | 266d5469 | 2026-12-05 | |
-| [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS | | | |
+| [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS | 08b5b8ba | 2026-12-05 | |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | ? | PASS | | | |
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | | | |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | | | |
