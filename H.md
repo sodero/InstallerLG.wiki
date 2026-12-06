@@ -135,4 +135,4 @@
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | PASS | 2336 | 1996-08-22 | cb95e2c7 | 2026-12-06 | |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | PASS | 2930 | 2012-04-08 | 5d3d9f14 | 2026-12-06 | |
 | [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | PASS | 2714 | 1998-07-08 | 88b49e6a | 2026-12-06 | |
-| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | ? | PASS | 2583 | 1998-06-02 | 70f394f9 | 2026-12-05 | |
+| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | ? | PASS | 2584 | 1998-06-02 | 70f394f9 | 2026-12-06 | |
