@@ -237,4 +237,4 @@
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | FAIL | 1994 | 1998-05-07 | 1334eb97 | 2026-12-06 | Syntax: Install_Dtr!Drop line 25: unexpected '(', expecting ')'. |
 | [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | PASS | 3566 | 2009-03-08 | 5dfd8ac9 | 2026-12-06 | |
 | [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | SUCCESS | PASS | 2571 | 2006-04-23 | 64860419 | 2026-12-06 | |
-| [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | ? | PASS | 2403 | 1994-05-11 | ac0ff53a | 2026-12-05 | |
+| [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | ? | PASS | 2404 | 1994-05-11 | ac0ff53a | 2026-12-06 | |
