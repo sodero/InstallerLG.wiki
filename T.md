@@ -31,7 +31,7 @@
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | PASS (2026-12-06) | 2036 | 1998-01-26 | 1.0 | a477feee | |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | PASS (2026-12-06) | 2222 | 1995-11-14 | Unknown | 183abef2 | |
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 3016 | 2023-05-14 | 2.0 | e8d4189e | |
-| [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | PASS (2026-12-06) | 2099 | 1995-03-13 | | 19f3e0a0 | |
+| [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | PASS (2026-12-06) | 2099 | 1995-03-13 | Unknown | 19f3e0a0 | |
 | [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | ? | PASS (2026-12-06) | 2039 | 1995-03-13 | | 36d489d3 | |
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | PASS (2026-12-06) | 8062 | 1997-12-24 | | cb92411b | |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2556 | 2020-04-01 | | 0a954c78 | |
