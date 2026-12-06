@@ -93,7 +93,7 @@
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | SUCCESS | PASS | 2361 | 2002-11-06 | e8b8438b | 2026-12-06 | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | SUCCESS | PASS | 7276 | 1997-05-12 | 06a16109 | 2026-12-06 | |
 | [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | ? | PASS | 2915 | 1998-06-04 | 6cabcd86 | 2026-12-06 | |
-| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | ? | PASS | 4030 | 1999-10-19 | 2ee34073 | 2026-12-06 | |
+| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | ? | PASS | 4031 | 1999-10-19 | 2ee34073 | 2026-12-06 | |
 | [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | ? | PASS | 7581 | 1997-06-27 | 6d9684e8 | 2026-12-06 | |
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | ? | PASS | 8002 | 1995-03-23 | f897e691 | 2026-12-06 | |
 | [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | ? | FAIL | 7782 | 1996-06-07 | 43e0963c | 2026-12-06 | Syntax: Install DebugLib line 57: unexpected STR at '"assigns"'. |
