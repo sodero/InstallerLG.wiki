@@ -37,7 +37,7 @@
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS (2026-12-06) | 2349 | 2001-05-24 | 1.0 | 67da545b | |
 | [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS (2026-12-06) | 2225 | 1995-05-23 | Unknown | e8067e03 | |
 | [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS (2020-06-27) | PASS (2026-12-06) | 10733 | 1997-12-24 | Unknown | 87e430f4 | |
-| [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL (2026-12-06) | 2052 | 1997-12-24 | | 13c94f16 | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
+| [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL (2026-12-06) | 2052 | 1997-12-24 | Unknown | 13c94f16 | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS (2020-05-16) | PASS (2026-12-06) | 2668 | 1999-11-21 | | 887dcd45 | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | PASS (2026-12-06) | 2235 | 1996-10-14 | | 047b8c83 | |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | PASS (2026-12-06) | 2126 | 1995-05-16 | | 26234390 | |
