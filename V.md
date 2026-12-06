@@ -49,7 +49,7 @@
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS | PASS | 2277 | 1999-12-13 | 9222538e | 2026-12-06 | |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS | 2745 | 1997-08-20 | 0fd01f3a | 2026-12-06 | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS | 2504 | 1997-08-20 | 0fd01f3a | 2026-12-06 | |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | ? | FAIL | 5893 | 1997-12-24 | abb753c3 | 2026-12-05 | Embedded (infos) in dest option. Syntax: install-script line 98: unexpected '(', expecting ')'. |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | ? | FAIL | 5895 | 1997-12-24 | abb753c3 | 2026-12-06 | Embedded (infos) in dest option. Syntax: install-script line 98: unexpected '(', expecting ')'. |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS | 2572 | 1995-02-14 | b51dd4c3 | 2026-12-05 | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS | 2372 | 1995-03-05 | 4674b249 | 2026-12-05 | |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS | PASS | 3250 | 2003-11-24 | 85c7d040 | 2026-12-05 | |
