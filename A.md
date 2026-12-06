@@ -111,7 +111,7 @@
 | [AWeb_APL34_full_040](http://aminet.net/comm/www/AWeb_APL34_full_040.lha) | ? | PASS (2026-12-06) | 3130 | 2020-07-25 | 3.4APL | 0e7ae52e | |
 | [AWeb_APL34_full_060](http://aminet.net/comm/www/AWeb_APL34_full_060.lha) | ? | PASS (2026-12-06) | 2902 | 2020-07-25 | 3.4APL | 325b277f | |
 | [AWeb_APL34_full_MOS](http://aminet.net/comm/www/AWeb_APL34_full_MOS.lha) | ? | PASS (2026-12-06) | 2614 | 2020-07-25 | | 64f53e1d | |
-| [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | ? | PASS (2026-12-06) | 4063 | 2023-05-03 | | 1d416b5d | |
+| [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | ? | PASS (2026-12-06) | 4063 | 2023-05-03 | 2.20 | 1d416b5d | |
 | [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | ? | PASS (2026-12-06) | 530 | 2026-08-30 | | 388e32d9 | |
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS (2026-12-06) | 5062 | 2020-12-11 | | be92feae | |
 | [AmbianceMC](http://aminet.net/mus/play/AmbianceMC.lha) | ? | PASS (2026-12-06) | 875 | 2026-11-26 | | aeffff47 | |
