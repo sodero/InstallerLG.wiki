@@ -33,7 +33,7 @@
 | [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | ? | PASS | 1964 | 2023-05-03 | b79ca3eb | 2026-12-06 | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | PASS | 5989 | 1995-10-03 | 1556a5f6 | 2026-12-06 | |
 | [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS | PASS | 2602 | 2007-09-03 | b408a71f | 2026-12-06 | |
-| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS | 2060 | 1994-03-23 | dfa08bcf | 2026-12-06 | |
+| [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS | 2062 | 1994-03-23 | dfa08bcf | 2026-12-06 | |
 | [NewsCoaster_FR](http://aminet.net/comm/news/NewsCoaster_FR.lha) | ? | PASS | 5037 | 2022-09-09 | 57b0f821 | 2026-12-06 | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS | PASS | 8897 | 2011-01-12 | e86abf02 | 2026-12-06 | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS | 7455 | 1999-06-30 | 719c42eb | 2026-12-06 | |
