@@ -107,7 +107,7 @@
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS | 2491 | 1994-11-17 | 0f8cfd95 | 2026-12-06 | |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | PASS | 8278 | 2003-12-18 | 382320ed | 2026-12-06 | |
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | PASS | 2984 | 2000-08-03 | 0295aa2d | 2026-12-06 | |
-| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | 8836 | 2002-03-03 | d8f19c85 | 2026-12-05 | |
+| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | 8837 | 2002-03-03 | d8f19c85 | 2026-12-06 | |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | PASS | 7635 | 1997-02-02 | 0aeee076 | 2026-12-05 | |
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS | 2697 | 1999-06-29 | 275e1b21 | 2026-12-05 | |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | FAIL | 12144 | 2000-08-07 | b5410eba | 2026-12-05 | Syntax: Install-DT_II line 966: unexpected '(', expecting ')'. |
