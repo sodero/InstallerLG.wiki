@@ -100,7 +100,7 @@
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | ? | PASS | 2244 | 1995-07-06 | 4869f413 | 2026-12-06 | |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | SUCCESS | PASS | 2175 | 2020-03-03 | 72a6f045 | 2026-12-05 | |
 | [PointerEyes](http://aminet.net/util/wb/PointerEyes.lha) | ? | PASS | 2362 | 2020-11-08 | 5fc84714 | 2026-12-06 | |
-| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS | 2082 | 1996-01-27 | c116bf92 | 2026-12-05 | |
+| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS | 2083 | 1996-01-27 | c116bf92 | 2026-12-06 | |
 | [PolarClock](http://aminet.net/util/time/PolarClock.lha) | ? | PASS | 245 | 2026-11-11 | 056188cd | 2026-12-06 | |
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | 2109 | 1995-04-06 | b1f54756 | 2026-12-05 | |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | 5311 | 2004-01-04 | 2b9030b9 | 2026-12-05 | |
