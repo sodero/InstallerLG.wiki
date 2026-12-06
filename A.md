@@ -379,7 +379,7 @@
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS (2026-12-06) | 10646 | 1994-12-10 | Unknown | 152e807c | |
 | [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS (2020-08-28) | ? | | | | | |
 | [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS (2026-12-06) | 8833 | 1995-11-08 | Unknown | 3a772cd5 | |
-| [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS (2026-12-06) | 9377 | 1998-01-26 | | 856d77b0 | |
+| [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS (2026-12-06) | 9377 | 1998-01-26 | Unknown | 856d77b0 | |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 10442 | 2003-04-01 | | 7438cf2d | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS (2026-12-06) | 10764 | 2012-09-17 | | c2e3ec79 | |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS (2026-12-06) | 7579 | 1996-07-10 | | f7048fb7 | |
