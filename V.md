@@ -62,7 +62,7 @@
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS | 13240 | 2001-10-21 | bb120276 | 2026-12-06 | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | 2283 | 2000-12-26 | c2006f5d | 2026-12-06 | |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS | 2285 | 1998-11-18 | 02fde135 | 2026-12-06 | |
-| [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | PASS | 2713 | 1996-05-03 | 12e40ac6 | 2026-12-05 | |
+| [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS | PASS | 2715 | 1996-05-03 | 12e40ac6 | 2026-12-06 | |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS | 1935 | 1999-07-04 | 572932d4 | 2026-12-06 | |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | PASS | 4911 | 1997-05-02 | 471d1def | 2026-12-05 | |
 | [v2eth](http://aminet.net/driver/net/v2eth.lha) | ? | PASS | 370 | 2026-10-01 | 0f6adfe9 | 2026-12-06 | |
