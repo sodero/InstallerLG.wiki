@@ -115,7 +115,7 @@
 | [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS | 2259 | 1997-04-06 | 677f10b4 | 2026-12-06 | |
 | [rsGUIItaCat](http://aminet.net/comm/net/rsGUIItaCat.lha) | ? | PASS | 343 | 2026-09-26 | feffc4ed | 2026-12-06 | |
 | [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | ? | PASS | 1905 | 2021-02-06 | d53b2edc | 2026-12-06 | |
-| [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | 4747 | 1997-03-03 | 7ef6080d | 2026-12-05 | |
+| [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | 4748 | 1997-03-03 | 7ef6080d | 2026-12-06 | |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | FAIL | 2659 | 1998-10-13 | b647a2a3 | 2026-12-05 | Syntax: Install_RTGMaster line 59: unexpected SET. |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | FAIL | 7121 | 1998-10-13 | e0fd4eb9 | 2026-12-05 | Syntax: install_rtgmaster line 56: unexpected SET. |
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS | 2462 | 1996-11-08 | 79d94ebb | 2026-12-05 | |
