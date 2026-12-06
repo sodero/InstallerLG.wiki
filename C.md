@@ -66,7 +66,7 @@
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS (2026-12-06) | 2009 | 1996-08-24 | Unknown | 6557e418 | |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS (2026-12-06) | 2829 | 1996-06-23 | Unknown | fb4c201d | |
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | PASS (2026-12-06) | 7244 | 1996-06-05 | Unknown | c1f87689 | |
-| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | PASS (2026-12-06) | 2587 | 1996-09-03 | | b60a4158 | |
+| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | PASS (2026-12-06) | 2587 | 1996-09-03 | Unknown | b60a4158 | |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | PASS (2026-12-06) | 2515 | 2000-03-27 | | 2a424bf8 | |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | ? | PASS (2026-12-06) | 2115 | 2000-11-24 | | 9cfc4e7a | |
 | [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | PASS (2026-12-06) | 2098 | 2000-11-21 | | a2f905f3 | |
