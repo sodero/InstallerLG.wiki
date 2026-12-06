@@ -54,7 +54,7 @@
 | [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS (2026-12-06) | 2008 | 1995-07-18 | Unknown | f12eaaff | |
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | PASS (2026-12-06) | 2044 | 1995-07-18 | Unknown | af98e184 | |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | PASS (2026-12-06) | 2060 | 1997-02-23 | Unknown | ab5fe78c | |
-| [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | PASS (2026-12-06) | 2072 | 1996-10-14 | | 4ae9b2b3 | |
+| [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | PASS (2026-12-06) | 2072 | 1996-10-14 | Unknown | 4ae9b2b3 | |
 | [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | ? | PASS (2026-12-06) | 2029 | 1997-09-16 | | ee6860d3 | |
 | [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | PASS (2026-12-06) | 2122 | 1997-10-20 | | 79573361 | |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | ? | PASS (2026-12-06) | 1973 | 1997-10-20 | | 38bc02b2 | |
