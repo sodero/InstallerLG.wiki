@@ -121,7 +121,7 @@
 | [AmiCanPrint](http://aminet.net/driver/print/AmiCanPrint.lha) | ? | PASS (2026-12-06) | 91 | 2026-12-01 | 0.1 | 964b8c63 | |
 | [AmiCanScan](http://aminet.net/gfx/misc/AmiCanScan.lha) | ? | PASS (2026-12-06) | 83 | 2026-12-01 | 0.9 | 9929f906 | |
 | [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | ? | PASS (2026-12-06) | 409 | 2026-11-20 | 0.11 | 6ded31ee | |
-| [AmiDevIDE](http://aminet.net/dev/misc/AmiDevIDE.lha) | ? | PASS (2026-12-06) | 373 | 2026-11-20 | | 36615e28 | |
+| [AmiDevIDE](http://aminet.net/dev/misc/AmiDevIDE.lha) | ? | PASS (2026-12-06) | 373 | 2026-11-20 | 0.6 | 36615e28 | |
 | [AmiDrop](http://aminet.net/comm/net/AmiDrop.lha) | ? | PASS (2026-12-06) | 785 | 2026-09-07 | | 45a603eb | |
 | [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | ? | PASS (2026-12-06) | 644 | 2026-09-02 | | 87cde3ed | |
 | [AmiGemini](http://aminet.net/comm/net/AmiGemini.lha) | ? | PASS (2026-12-06) | 8565 | 2024-02-20 | | dd4f1714 | |
