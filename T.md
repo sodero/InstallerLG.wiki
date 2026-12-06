@@ -47,7 +47,7 @@
 | [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | PASS | 4855 | 2002-03-03 | 840eec6d | 2026-12-06 | |
 | [TankMouse](http://aminet.net/driver/input/TankMouse.lha) | ? | PASS | 5164 | 2025-04-06 | d768f89b | 2026-12-06 | |
 | [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | PASS | 2458 | 2000-04-07 | 6babd0d0 | 2026-12-06 | |
-| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | PASS | 2535 | 2001-12-30 | ad407866 | 2026-12-05 | |
+| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | PASS | 2536 | 2001-12-30 | ad407866 | 2026-12-06 | |
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | ? | ? | 2732 | 2005-12-13 | 7f9bef99 | 2026-12-05 | |
 | [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | SUCCESS | PASS | 2039 | 1994-08-30 | 58d9934b | 2026-12-05 | |
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | ? | PASS | 2325 | 2003-11-09 | afa8879a | 2026-12-05 | |
