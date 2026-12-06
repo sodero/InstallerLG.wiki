@@ -68,7 +68,7 @@
 | [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | ? | PASS (2026-12-06) | 1734 | 1995-09-17 | Unknown | 1415406e | |
 | [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | ? | PASS (2026-12-06) | 1720 | 1995-12-11 | Unknown | 0b0f2bc6 | |
 | [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | PASS (2026-12-06) | 1776 | 1995-12-11 | Unknown | 5f33115e | |
-| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? (2026-12-06) | 2420 | 2008-02-09 | | a922a775 | |
+| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? (2026-12-06) | 2420 | 2008-02-09 | Unknown | a922a775 | |
 | [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS (2026-12-06) | 1821 | 1996-01-15 | | 45da7109 | |
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS (2026-12-06) | 11492 | 2000-04-09 | 50.11a | a9e5f916 | |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS (2026-12-06) | 11482 | 2000-08-07 | 51.4 | 00d8be69 | |
