@@ -35,7 +35,7 @@
 | [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | ? | PASS | 3445 | 2014-03-09 | e0695f77 | 2026-12-06 | Unterminated (help). |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | PASS | 2337 | 1998-10-25 | ddfdcf62 | 2026-12-06 | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | PASS | 2349 | 2000-02-03 | 9682ebe1 | 2026-12-06 | |
-| [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | PASS | 2331 | 1998-04-06 | d5535222 | 2026-12-06 | |
+| [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | PASS | 2333 | 1998-04-06 | d5535222 | 2026-12-06 | |
 | [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | ? | PASS | 2348 | 1998-03-17 | 9052bf9e | 2026-12-06 | |
 | [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | SUCCESS | ? | | | | | |
 | [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | SUCCESS | ? | | | | | |
