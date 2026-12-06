@@ -12,7 +12,7 @@
 | [Q2_Modpack5_68k](http://aminet.net/game/shoot/Q2_Modpack5_68k.lha) | ? | PASS (2026-12-06) | 5090 | 2024-04-30 | | 3d317219 | |
 | [Q2_Modpack6](http://aminet.net/game/shoot/Q2_Modpack6.lha) | ? | PASS (2026-12-06) | 2462 | 2024-04-12 | Unknown | db9a3803 | |
 | [Q2_Modpack6_68k](http://aminet.net/game/shoot/Q2_Modpack6_68k.lha) | ? | PASS (2026-12-06) | 2667 | 2024-04-30 | 1.0.0 | 6246b624 | |
-| [Q2_Modpack7](http://aminet.net/game/shoot/Q2_Modpack7.lha) | ? | PASS (2026-12-06) | 4902 | 2024-04-12 | | 03c29b30 | |
+| [Q2_Modpack7](http://aminet.net/game/shoot/Q2_Modpack7.lha) | ? | PASS (2026-12-06) | 4902 | 2024-04-12 | Unknown | 03c29b30 | |
 | [Q2_Modpack7_68k](http://aminet.net/game/shoot/Q2_Modpack7_68k.lha) | ? | PASS (2026-12-06) | 2325 | 2024-04-30 | | b3b197c2 | |
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2065 | 1996-01-17 | | 7d3099f8 | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2087 | 1995-05-18 | | 80725c0a | |
