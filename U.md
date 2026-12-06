@@ -46,7 +46,7 @@
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS | 2426 | 1999-07-20 | 73f1ec1d | 2026-12-06 | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | 2191 | 1994-12-08 | 72bcc731 | 2026-12-06 | |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS | 1707 | 1998-12-10 | a223655b | 2026-12-06 | |
-| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS | 1686 | 1998-12-11 | 95f473cd | 2026-12-05 | |
+| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS | 1687 | 1998-12-11 | 95f473cd | 2026-12-06 | |
 | [unlzx-2.16.i386-aros](http://aminet.net/util/arc/unlzx-2.16.i386-aros.lha) | ? | PASS | 2425 | 2021-02-01 | 19b3089d | 2026-12-06 | |
 | [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | ? | FAIL | 491 | 2026-11-20 | 3fe44bca | 2026-12-06 | Syntax: Install line 94: unexpected SYM, expecting ')' at '#rest'. |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS | 2068 | 1997-03-31 | dd7e333e | 2026-12-05 | |
