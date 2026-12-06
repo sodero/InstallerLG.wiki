@@ -100,7 +100,7 @@
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS | 2955 | 1999-12-02 | e2debe79 | 2026-12-06 | |
 | [Installer](http://aminet.net/util/misc/Installer.lha) | ? | PASS | 12989 | 2007-03-24 | 17a74b1a | 2026-12-06 | |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | ? | PASS | 13112 | 2011-06-03 | 818a4b9d | 2026-12-06 | |
-| [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS | 6101 | 1995-04-13 | deeca866 | 2026-12-05 | |
+| [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS | 6102 | 1995-04-13 | deeca866 | 2026-12-06 | |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS | 2216 | 1997-12-24 | 97470f64 | 2026-12-05 | |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS | PASS | 2470 | 1996-06-03 | 4d708b67 | 2026-12-05 | |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS | 2456 | 1995-07-27 | 60fb5d8e | 2026-12-05 | |
