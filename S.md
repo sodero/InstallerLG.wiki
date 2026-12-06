@@ -109,7 +109,7 @@
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | 2118 | 1998-03-29 | c772da06 | 2026-12-06 | |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS | 2980 | 1997-04-11 | c9c4ae4e | 2026-12-06 | |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | 2343 | 1997-01-06 | e7267f07 | 2026-12-06 | |
-| [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | FAIL | 1999 | 1997-12-24 | 7fbb2735 | 2026-12-05 | Syntax: Install.deutsch line 6: unexpected SET. (+1 more) |
+| [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | FAIL | 2001 | 1997-12-24 | 7fbb2735 | 2026-12-06 | Syntax: Install.deutsch line 6: unexpected SET. (+1 more) |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS | PASS | 2206 | 1995-06-28 | 6ec06ced | 2026-12-05 | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | PASS | 2441 | 1997-03-28 | fd70829e | 2026-12-05 | |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | PASS | 2505 | 1996-11-18 | bc86d7a3 | 2026-12-05 | |
