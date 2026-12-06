@@ -61,7 +61,7 @@
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | PASS (2026-12-06) | 2475 | 2002-06-26 | 2.81 | 7f06411e | |
 | [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS (2026-12-06) | 2503 | 2002-04-15 | 3.0beta | 187dbfa1 | |
 | [nomarch-1.4.i386-aros](http://aminet.net/util/arc/nomarch-1.4.i386-aros.lha) | ? | PASS (2026-12-06) | 2340 | 2021-02-03 | 1.4 | 1c991d87 | |
-| [novadock](http://aminet.net/util/wb/novadock.lha) | ? | PASS (2026-12-06) | 923 | 2026-12-01 | | 70f0d4df | |
+| [novadock](http://aminet.net/util/wb/novadock.lha) | ? | PASS (2026-12-06) | 923 | 2026-12-01 | 0.7 | 70f0d4df | |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS (2026-12-06) | 2593 | 2010-11-22 | | 54326c43 | |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS (2020-07-08) | PASS (2026-12-06) | 2434 | 2021-02-04 | | 15d0637e | |
 | [nspark.i386-aros](http://aminet.net/util/arc/nspark.i386-aros.lha) | ? | PASS (2026-12-06) | 2434 | 2021-02-04 | | 453a0b4e | |
