@@ -251,7 +251,7 @@
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS (2026-12-06) | 2063 | 1994-10-12 | Unknown | 61aa7650 | |
 | [ps3b3](http://aminet.net/text/dtp/ps3b3.lha) | ? | PASS (2026-12-06) | 1898 | 2023-05-08 | Unknown | 2fedba3d | |
 | [ps3ba1](http://aminet.net/text/dtp/ps3ba1.lha) | ? | PASS (2026-12-06) | 2012 | 2023-05-08 | Unknown | 28efcc82 | |
-| [ps3btu](http://aminet.net/text/dtp/ps3btu.lha) | ? | PASS (2026-12-06) | 1766 | 2023-05-08 | | 2963ba0d | |
+| [ps3btu](http://aminet.net/text/dtp/ps3btu.lha) | ? | PASS (2026-12-06) | 1766 | 2023-05-08 | Unknown | 2963ba0d | |
 | [ps3c](http://aminet.net/text/dtp/ps3c.lha) | ? | PASS (2026-12-06) | 1876 | 2023-05-08 | | e051ad38 | |
 | [ps3d](http://aminet.net/text/dtp/ps3d.lha) | ? | PASS (2026-12-06) | 1863 | 2023-05-08 | | 817342a0 | |
 | [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | ? | PASS (2026-12-06) | 2317 | 2021-07-06 | | 43954e81 | |
