@@ -112,7 +112,7 @@
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | PASS | 2256 | 1995-08-17 | 33e94411 | 2026-12-06 | |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | PASS | 2910 | 2005-09-10 | e5b4fcb7 | 2026-12-06 | |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | PASS | 1962 | 2001-05-28 | 108f48f7 | 2026-12-06 | |
-| [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | PASS | 1789 | 1999-02-16 | 05dde997 | 2026-12-05 | |
+| [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | PASS | 1790 | 1999-02-16 | 05dde997 | 2026-12-06 | |
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | ? | PASS | 1702 | 1999-07-30 | b6bf6120 | 2026-12-05 | |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | PASS | 2341 | 2003-05-18 | 71b94e28 | 2026-12-05 | |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | 9733 | 1996-10-29 | fd6171df | 2026-12-05 | |
