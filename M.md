@@ -161,7 +161,7 @@
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2841 | 2002-07-25 | 0.95 | b03392b6 | |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS (2026-12-06) | 1974 | 1997-03-20 | Unknown | 2280e9a9 | |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2244 | 1999-11-14 | 1.7c | c2252aa3 | |
-| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS (2026-12-06) | 2210 | 1996-06-02 | | 99fb38b7 | |
+| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS (2026-12-06) | 2211 | 1996-06-02 | Unknown | 99fb38b7 | |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS (2026-12-06) | 2186 | 1997-11-22 | | 75b47629 | |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 1775 | 1997-07-24 | | 18994670 | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | PASS (2026-12-06) | 2135 | 1997-04-09 | | 6560f4ca | |
