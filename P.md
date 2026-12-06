@@ -92,7 +92,7 @@
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | PASS | 2858 | 2001-08-05 | 29773eb7 | 2026-12-06 | |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | PASS | 2184 | 1998-09-15 | f02aff20 | 2026-12-06 | |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | PASS | 2271 | 1998-11-11 | 056e68b9 | 2026-12-06 | |
-| [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | ? | 2228 | 1998-04-06 | e9de76c1 | 2026-12-05 | |
+| [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS | PASS | 2229 | 1998-04-06 | 34de7003 | 2026-12-06 | |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | ? | PASS | 2083 | 1998-04-06 | 9a2d42c0 | 2026-12-06 | |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | SUCCESS | PASS | 2049 | 1997-12-24 | 7df8d96a | 2026-12-05 | |
 | [Plumage](http://aminet.net/util/wb/Plumage.lha) | ? | PASS | 84 | 2026-12-04 | 9305fca5 | 2026-12-06 | |
