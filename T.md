@@ -121,7 +121,7 @@
 | [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | PASS | 1892 | 2003-04-20 | 8a432006 | 2026-12-06 | |
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | PASS | 3222 | 2001-03-24 | 3a20862b | 2026-12-06 | |
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | PASS | 2280 | 2003-11-09 | 61d6028b | 2026-12-06 | |
-| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | ? | PASS | 2000 | 1998-01-07 | fcef69c5 | 2026-12-06 | Unterminated (= ). |
+| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | ? | PASS | 2000 | 1998-01-07 | fcef69c5 | 2026-12-06 | |
 | [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | ? | PASS | 2469 | 2021-03-16 | 99772636 | 2026-12-06 | |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | PASS | 1952 | 1998-05-28 | f656d540 | 2026-12-06 | |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS | 2978 | 1997-03-02 | 76b7f2b9 | 2026-12-06 | |
