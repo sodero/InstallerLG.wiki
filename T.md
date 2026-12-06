@@ -94,8 +94,8 @@
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | 1823 | 1995-09-11 | e3135554 | 2026-12-06 | |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | PASS | 1743 | 1995-02-04 | 7bd13e1b | 2026-12-06 | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | FAIL | 2102 | 1996-12-05 | 7741ba84 | 2026-12-06 | Syntax: Install-Trashman line 55: unexpected ')'. |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | FAIL | 2337 | 2000-08-31 | b456c80f | 2026-12-05 | Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | FAIL | 2337 | 2000-08-31 | b456c80f | 2026-12-05 | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | FAIL | 2338 | 2000-08-31 | b456c80f | 2026-12-06 | Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | FAIL | 2338 | 2000-08-31 | b456c80f | 2026-12-06 | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | PASS | 2284 | 2002-11-06 | d74ebf98 | 2026-12-05 | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | PASS | 2712 | 1995-09-24 | d679a609 | 2026-12-05 | |
 | [TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha) | ? | PASS | 4171 | 2026-10-31 | 8db3554e | 2026-12-06 | |
