@@ -131,7 +131,7 @@
 | [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | ? | PASS | 584 | 2026-10-18 | 62fc9c5c | 2026-12-06 | |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | ? | PASS | 2475 | 1997-12-10 | 59eda528 | 2026-12-06 | |
 | [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | ? | PASS | 1913 | 1997-09-05 | e0e18203 | 2026-12-06 | |
-| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | PASS | 3905 | 2022-06-03 | 6548bc4a | 2026-12-05 | |
+| [httphandler](http://aminet.net/comm/www/httphandler.lha) | SUCCESS | PASS | 3905 | 2022-06-03 | 6548bc4a | 2026-12-06 | |
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | ? | PASS | 2335 | 1996-08-22 | cb95e2c7 | 2026-12-05 | |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | SUCCESS | PASS | 2929 | 2012-04-08 | 5d3d9f14 | 2026-12-05 | |
 | [hypass10](http://aminet.net/dev/cross/hypass10.lha) | SUCCESS | PASS | 2713 | 1998-07-08 | 88b49e6a | 2026-12-05 | |
