@@ -4,7 +4,7 @@
 | [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | ? | PASS | 1965 | 1997-05-13 | 1af52bb2 | 2026-12-06 | |
 | [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | ? | PASS | 3567 | 1999-04-25 | f7306cc0 | 2026-12-06 | |
 | [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | ? | PASS | 1921 | 1997-04-09 | 03e67b7e | 2026-12-06 | |
-| [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | PASS | 1905 | 1997-04-09 | d458ca52 | 2026-12-05 | |
+| [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | ? | PASS | 1906 | 1997-04-09 | d458ca52 | 2026-12-06 | |
 | [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | SUCCESS | PASS | 2381 | 1995-01-04 | eb3be42b | 2026-12-05 | |
 | [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | PASS | 2793 | 1995-01-04 | cd13bf69 | 2026-12-05 | |
 | [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | PASS | 2228 | 1997-05-08 | 1f1f842f | 2026-12-05 | |
