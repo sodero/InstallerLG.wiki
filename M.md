@@ -276,7 +276,7 @@
 | [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS (2026-12-06) | 2181 | 1993-08-14 | Unknown | d4b88bad | |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS (2026-12-06) | 3344 | 1998-09-23 | 0.34.3a | 402ff88b | |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS (2026-12-06) | 3385 | 1998-09-23 | 0.34.3a | 3c1153ee | |
-| [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS (2026-12-06) | 4201 | 1999-05-15 | | 509eed62 | |
+| [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS (2026-12-06) | 4201 | 1999-05-15 | 0.35.12 | 509eed62 | |
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS (2026-12-06) | 3074 | 1999-08-31 | | d6cc44a1 | |
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS (2026-12-06) | 3538 | 1999-11-17 | | e8157618 | |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS (2026-12-06) | 2292 | 1995-05-18 | | ad608db7 | |
