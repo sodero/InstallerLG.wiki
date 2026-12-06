@@ -148,7 +148,7 @@
 | [info](http://aminet.net/util/sys/info.lha) | ? | PASS (2026-12-06) | 3314 | 2000-04-22 | Unknown | 19d5c7ec | |
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | ? | PASS (2026-12-06) | 2604 | 2008-08-27 | 52.2 | 21cbb969 | |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 6396 | 1995-06-20 | Unknown | 58c89f57 | |
-| [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS (2026-12-06) | 2087 | 1995-12-01 | | 20a3fd42 | |
+| [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS (2026-12-06) | 2087 | 1995-12-01 | Unknown | 20a3fd42 | |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS (2026-12-06) | 7101 | 2013-04-21 | | c96a2cb1 | |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS (2026-12-06) | 3145 | 2007-03-14 | | 373808cb | |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS (2026-12-06) | 3148 | 2009-03-24 | | 359de026 | |
