@@ -71,7 +71,7 @@
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | PASS (2026-12-06) | 2399 | 1997-05-04 | 2.057 | c1d3cd26 | |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS (2026-12-06) | 2125 | 1994-09-27 | Unknown | b437b20f | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS (2026-12-06) | 2196 | 1998-12-04 | Unknown | aef13002 | |
-| [Herald](http://aminet.net/util/cdity/Herald.lha) | ? | PASS (2026-12-06) | 682 | 2026-11-22 | | 133fc146 | |
+| [Herald](http://aminet.net/util/cdity/Herald.lha) | ? | PASS (2026-12-06) | 682 | 2026-11-22 | 1.6 | 133fc146 | |
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | ? | PASS (2026-12-06) | 2569 | 2022-12-05 | 1.0.2 | b40b78d0 | |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | ? | PASS (2026-12-06) | 2320 | 2024-02-21 | | 40381cc2 | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2529 | 1997-06-15 | | 2578a6f7 | |
