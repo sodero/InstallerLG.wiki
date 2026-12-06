@@ -159,7 +159,7 @@
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | PASS (2026-12-06) | 2528 | 1997-04-15 | Unknown | c6568fae | |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | PASS (2026-12-06) | 2431 | 1995-01-30 | Unknown | 8bbffa68 | |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | PASS (2026-12-06) | 1989 | 1996-07-13 | Unknown | 7cad52c8 | |
-| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS (2026-12-06) | 1970 | 1996-09-03 | | 9ed84ecb | |
+| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS (2026-12-06) | 1970 | 1996-09-03 | Unknown | 9ed84ecb | |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | PASS (2026-12-06) | 1944 | 1996-09-04 | | 204f7b7d | |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | ? (2026-12-06) | 2240 | 2003-05-30 | | 0d8bd41d | |
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | PASS (2026-12-06) | 2357 | 1998-12-24 | | 641bbc0b | |
