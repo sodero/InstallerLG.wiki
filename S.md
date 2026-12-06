@@ -87,7 +87,7 @@
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS | PASS | 5302 | 2000-04-19 | ec828593 | 2026-12-06 | |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | PASS | 2166 | 2001-10-07 | 1a8e8f9f | 2026-12-06 | |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | PASS | 2115 | 2003-04-26 | 65dd07bc | 2026-12-06 | |
-| [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | PASS | 2076 | 2001-10-07 | 432883a1 | 2026-12-06 | |
+| [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | PASS | 2077 | 2001-10-07 | 432883a1 | 2026-12-06 | |
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS | PASS | 1900 | 1997-04-09 | d3a15cc8 | 2026-12-06 | |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS | PASS | 3240 | 2026-11-23 | 057aede7 | 2026-12-06 | |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS | PASS | 2632 | 2002-02-08 | ff6839e0 | 2026-12-06 | |
