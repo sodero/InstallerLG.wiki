@@ -342,7 +342,7 @@
 | [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | PASS | 7383 | 1998-03-12 | 1e061c18 | 2026-12-06 | |
 | [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS | PASS | 8134 | 1998-03-13 | b7abea4c | 2026-12-06 | |
 | [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | PASS | 7524 | 1997-01-09 | 104a79d4 | 2026-12-06 | |
-| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | PASS | 8166 | 1996-11-01 | 5d6d9efb | 2026-12-05 | |
+| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | PASS | 8168 | 1996-11-01 | 5d6d9efb | 2026-12-06 | |
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | 3452 | 2000-05-30 | a250adfc | 2026-12-05 | |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | PASS | 9864 | 1999-09-11 | 720617f8 | 2026-12-05 | |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | PASS | 2537 | 1996-04-16 | ee91f357 | 2026-12-05 | |
