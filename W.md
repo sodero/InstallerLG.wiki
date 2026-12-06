@@ -92,7 +92,7 @@
 | [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | 11142 | 2019-03-04 | ce4ddd04 | 2026-12-06 | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | 6424 | 2022-07-14 | 56e554d0 | 2026-12-06 | |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | PASS | 2170 | 1997-05-03 | 47bf93ae | 2026-12-06 | |
-| [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS | 2467 | 1998-02-05 | 0e700a5b | 2026-12-06 | |
+| [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS | 2469 | 1998-02-05 | 0e700a5b | 2026-12-06 | |
 | [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | ? | 4003 | 2013-03-16 | 468c51d0 | 2026-12-06 | |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | PASS | 2844 | 2002-10-13 | 4a45fe44 | 2026-12-06 | |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS | 1985 | 1998-05-08 | 2685aa65 | 2026-12-06 | |
