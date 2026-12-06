@@ -87,7 +87,7 @@
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | 7394 | 1998-10-07 | f1270b69 | 2026-12-06 | |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | ? | PASS | 99 | 2026-11-30 | ecc47217 | 2026-12-06 | |
 | [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | ? | PASS | 3730 | 2022-02-13 | 2ecefe69 | 2026-12-06 | |
-| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS | 6780 | 1997-03-29 | 31509fe4 | 2026-12-05 | |
+| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS | 6781 | 1997-03-29 | 31509fe4 | 2026-12-06 | |
 | [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | ? | PASS | 2417 | 2021-11-04 | 0e63811e | 2026-12-06 | |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | ? | PASS | 2504 | 2021-11-05 | 6bd63f94 | 2026-12-06 | |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL | 8467 | 1995-04-13 | be3addac | 2026-12-05 | Syntax: Install line 49: unexpected SYM, expecting ')' at '#datatype'. |
