@@ -150,7 +150,7 @@
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | FAILURE | PASS | 3831 | 2000-07-26 | 07600e90 | 2026-12-06 | Unterminated (welcome). |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | 2004 | 2001-11-30 | 4f046309 | 2026-12-06 | |
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | PASS | 2083 | 1997-12-24 | 7191c490 | 2026-12-06 | |
-| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | 2534 | 1998-10-21 | 04e0c8ce | 2026-12-05 | |
+| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | 2535 | 1998-10-21 | 04e0c8ce | 2026-12-06 | |
 | [SkinPatch](http://aminet.net/util/wb/SkinPatch.lha) | ? | PASS | 260 | 2026-11-23 | 40bda0a6 | 2026-12-06 | |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | 2861 | 2006-12-22 | d21464c8 | 2026-12-05 | |
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS | 2067 | 1995-05-02 | eff9d67c | 2026-12-05 | |
