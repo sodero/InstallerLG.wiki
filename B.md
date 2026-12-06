@@ -33,7 +33,7 @@
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | PASS (2026-12-06) | 8826 | 2006-08-21 | Unknown | 816f4dfb | |
 | [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS (2026-12-06) | 7504 | 2001-03-20 | 1.2 | d6b889da | |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | PASS (2026-12-06) | 8559 | 2001-03-03 | 1.7.105 | 039f0505 | |
-| [Beam68](http://aminet.net/util/wb/Beam68.lha) | ? | PASS (2026-12-06) | 328 | 2026-12-01 | | ee621724 | |
+| [Beam68](http://aminet.net/util/wb/Beam68.lha) | ? | PASS (2026-12-06) | 329 | 2026-12-01 | 0.7 | ee621724 | |
 | [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | ? | PASS (2026-12-06) | 268 | 2026-11-15 | | 1dd60028 | |
 | [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | PASS (2026-12-06) | 9700 | 1999-02-08 | | 52500221 | |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | PASS (2026-12-06) | 9076 | 1999-02-08 | | 985b1be1 | |
