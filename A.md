@@ -320,7 +320,7 @@
 | [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS | PASS | 7574 | 1995-06-27 | b249401d | 2026-12-06 | |
 | [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | ? | PASS | 14169 | 2005-09-07 | d0457efb | 2026-12-06 | |
 | [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | ? | PASS | 3097 | 2006-01-19 | 1398458c | 2026-12-05 | |
-| [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | PASS | 12606 | 2000-04-10 | 249c3a4a | 2026-12-05 | |
+| [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | PASS | 12607 | 2000-04-10 | 249c3a4a | 2026-12-06 | |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | PASS | 8148 | 1996-01-30 | 2960867a | 2026-12-05 | |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | PASS | 7342 | 1997-03-11 | f1a4a290 | 2026-12-05 | |
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | PASS | 6587 | 1995-12-27 | 9c79335a | 2026-12-05 | |
