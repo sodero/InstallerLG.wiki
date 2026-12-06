@@ -76,7 +76,7 @@
 | [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2033 | 2000-07-20 | 3 | 14b4a82d | |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS (2026-12-06) | 2447 | 1996-07-18 | 1.11 (12.7.96) | d9c0d766 | |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS (2020-02-29) | PASS (2026-12-06) | 3046 | 2022-01-26 | 1.2 | 6f9c009e | |
-| [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | PASS (2026-12-06) | 8111 | 2007-08-22 | | f23ed3f3 | |
+| [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | PASS (2026-12-06) | 8112 | 2007-08-22 | 1.0 | f23ed3f3 | |
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS (2026-12-06) | 2261 | 1996-12-28 | 3.5a | 5da2b210 | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2245 | 1996-03-19 | Unknown | 91f09ba7 | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | PASS (2026-12-06) | 2984 | 1998-12-12 | | 2fc801cb | |
