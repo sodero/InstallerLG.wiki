@@ -5,7 +5,7 @@
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS | 1773 | 1998-04-03 | 6b424b74 | 2026-12-06 | |
 | [VDTerminal](http://aminet.net/comm/tcp/VDTerminal.lha) | ? | PASS | 88 | 2026-12-01 | 55fd7cd3 | 2026-12-06 | |
 | [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | FAIL | 2974 | 1997-07-01 | a6f56c74 | 2026-12-06 | Syntax: VirtualFloppy_V1.4/Deutsch/Install line 123: unexpected '(', expecting ')'. (+1 more) |
-| [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | PASS | 2007 | 1997-05-21 | 8380a1be | 2026-12-05 | |
+| [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS | PASS | 2009 | 1997-05-21 | 8380a1be | 2026-12-06 | |
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS | PASS | 2279 | 1995-09-09 | 3da8b992 | 2026-12-05 | |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | PASS | 7456 | 2016-04-29 | 5e7cd0cd | 2026-12-05 | |
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | ? | FAIL | 3903 | 1996-07-26 | 09b7e06b | 2026-12-05 | Syntax: Install line 517: unexpected HELP. |
