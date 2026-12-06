@@ -16,7 +16,7 @@
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | PASS (2026-12-06) | 7499 | 2003-01-09 | 1.0 | 3bdf7bcc | |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | PASS (2026-12-06) | 8301 | 1999-02-22 | Unknown | b2073843 | |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS (2020-03-03) | PASS (2026-12-06) | 2530 | 2020-03-03 | 1.0 | 1d213d2b | |
-| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS (2026-12-06) | 2654 | 1996-05-28 | | 2f13bf2b | |
+| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS (2026-12-06) | 2654 | 1996-05-28 | Unknown | 2f13bf2b | |
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | PASS (2026-12-06) | 2187 | 1997-12-24 | | 220b4659 | |
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS (2026-12-06) | 6078 | 2008-06-17 | | 470a42f7 | |
 | [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | ? | PASS (2026-12-06) | 2258 | 2025-01-01 | | dfa130b2 | |
