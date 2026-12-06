@@ -9,7 +9,7 @@
 | [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | ? | PASS (2026-12-06) | 2794 | 1995-01-04 | Unknown | cd13bf69 | |
 | [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ? | PASS (2026-12-06) | 2229 | 1997-05-08 | Unknown | 1f1f842f | |
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 5957 | 1997-05-08 | Unknown | 2335b13a | |
-| [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS (2026-12-06) | 2225 | 1996-07-11 | | de5bb5e9 | |
+| [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS (2026-12-06) | 2225 | 1996-07-11 | Unknown | de5bb5e9 | |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS (2026-12-06) | 2028 | 1996-04-03 | | 6c1de0c8 | |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS (2026-12-06) | 2231 | 1997-05-08 | | 3cfc5f3f | |
 | [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | ? | PASS (2026-12-06) | 172 | 2026-12-02 | | 3138a98f | |
