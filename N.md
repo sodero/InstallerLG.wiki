@@ -26,7 +26,7 @@
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS (2026-12-06) | 2523 | 1999-06-13 | 1.90 | 105598ff | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2125 | 1994-12-21 | Unknown | 6d65108e | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS (2026-12-06) | 2408 | 1995-10-10 | Unknown | cd5a3c6c | |
-| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | FAIL (2026-12-06) | 2560 | 2003-10-18 | 1.89c RC7 (16.10.03) | f1f38e32 | Syntax: Install line 325: unexpected ')', expecting '('. |
+| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | PASS (2026-12-06) | 2560 | 2003-10-18 | 1.89c RC7 (16.10.03) | f1f38e32 | |
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 21393 | 1999-06-23 | Unknown | 143250aa | |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS (2026-12-06) | 4357 | 2001-09-23 | Unknown | a737d8a8 | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS (2026-12-06) | 2464 | 1998-07-17 | 1.10 | b2dd3d05 | |
