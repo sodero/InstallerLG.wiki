@@ -65,7 +65,7 @@
 | [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | ? | PASS | 3750 | 2024-06-03 | b0a710ac | 2026-12-06 | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | 9354 | 2026-09-21 | f9add4e7 | 2026-12-06 | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | 2275 | 1997-12-18 | db0db21b | 2026-12-06 | |
-| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | 2485 | 1999-02-02 | 5b128285 | 2026-12-05 | |
+| [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | 2487 | 1999-02-02 | 5b128285 | 2026-12-06 | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | 3500 | 2004-01-13 | 417d6cd6 | 2026-12-05 | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS | 1938 | 2001-03-24 | 22d4edff | 2026-12-06 | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | 2393 | 1997-05-04 | c1d3cd26 | 2026-12-05 | Syntax: Install line 27: unexpected SET. |
