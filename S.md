@@ -93,7 +93,7 @@
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2633 | 2002-02-08 | 4.6 | ff6839e0 | |
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS (2026-12-06) | 2627 | 1999-04-01 | 2.2 | 61589d84 | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS (2026-12-06) | 2443 | 1997-03-03 | V1.4 | 13312ade | |
-| [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 2317 | 1994-08-27 | | 3cf02b5b | |
+| [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 2317 | 1994-08-27 | Unknown | 3cf02b5b | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS (2026-12-06) | 2225 | 2000-02-24 | | bd8051a5 | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 2179 | 1994-04-27 | | 4d4225ea | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS (2026-12-06) | 2364 | 1999-02-01 | | 93c7230e | |
