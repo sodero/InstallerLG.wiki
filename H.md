@@ -83,7 +83,7 @@
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS (2026-12-06) | 2142 | 2000-04-20 | 1.0 | 503ec17c | |
 | [HollywoodPlayer](http://aminet.net/dev/hwood/HollywoodPlayer.lha) | ? | PASS (2026-12-06) | 8201 | 2026-01-26 | 11.0 | 3b4a8e98 | |
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 3968 | 2005-04-26 | 3.1 | c713acb9 | |
-| [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | FAIL (2026-12-06) | 2385 | 2002-01-05 | 4.4 (release 0) | 3f564e46 | Syntax: HB.install line 22: unexpected '('. |
+| [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | PASS (2026-12-06) | 2386 | 2002-01-05 | 4.4 (release 0) | 3f564e46 | |
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2334 | 1996-05-15 | 1.5 | cf3d3cff | |
 | [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | PASS (2026-12-06) | 2195 | 1998-11-24 | Unknown | fef5aad7 | |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS (2026-12-06) | 2036 | 2000-08-25 | 0.1b | 975e63c5 | |
