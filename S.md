@@ -126,7 +126,7 @@
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | 2055 | 1995-07-20 | 967aa06c | 2026-12-06 | |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS | 7608 | 2001-03-24 | cc7648ca | 2026-12-06 | |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | 2023 | 2005-05-28 | 0a8501c8 | 2026-12-06 | |
-| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS | 2054 | 1998-07-09 | 346aff1a | 2026-12-06 | |
+| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS | 2055 | 1998-07-09 | 346aff1a | 2026-12-06 | |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS | 1996 | 1998-07-09 | c02c8afd | 2026-12-06 | |
 | [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | PASS | 2175 | 1999-05-02 | c1d57e07 | 2026-12-06 | |
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | ? | FAIL | 2052 | 2021-04-11 | a1048cf5 | 2026-12-06 | Syntax: Install line 32: unexpected '(', expecting ')'. |
