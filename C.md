@@ -127,7 +127,7 @@
 | [CubicIDE_HW100](http://aminet.net/dev/hwood/CubicIDE_HW100.lha) | ? | PASS | 3965 | 2023-03-13 | 33389424 | 2026-12-06 | |
 | [CubicIDE_HW110](http://aminet.net/dev/hwood/CubicIDE_HW110.lha) | ? | PASS | 1527 | 2026-01-26 | 80dff678 | 2026-12-06 | |
 | [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | SUCCESS | PASS | 8203 | 2019-03-19 | 5231e45e | 2026-12-06 | |
-| [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | ? | PASS | 5954 | 2021-04-14 | 39d5f00e | 2026-12-06 | |
+| [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | ? | PASS | 5956 | 2021-04-14 | 39d5f00e | 2026-12-06 | |
 | [CubicIDE_HW91](http://aminet.net/dev/hwood/CubicIDE_HW91.lha) | ? | PASS | 4517 | 2022-05-09 | 5319520c | 2026-12-06 | |
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | FAIL | 8201 | 1999-09-10 | 7560d9d8 | 2026-12-06 | Syntax: Install Cut'n'Paste line 284: unexpected QUIET. |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS | 2319 | 1997-06-06 | e9cc6651 | 2026-12-06 | |
