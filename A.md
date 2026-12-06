@@ -116,6 +116,7 @@
 | [AmiAirPrintItaCat](http://aminet.net/driver/print/AmiAirPrintItaCat.lha) | ? | PASS | 520 | 2026-09-26 | 0bfaff7f | 2026-12-06 | |
 | [AmiBlocks-AmiCC23-free](http://aminet.net/dev/c/AmiBlocks-AmiCC23-free.lha) | ? | PASS | 1045 | 2026-08-14 | 9ef125a2 | 2026-12-06 | |
 | [AmiCanPrint](http://aminet.net/driver/print/AmiCanPrint.lha) | ? | PASS | 83 | 2026-12-01 | 964b8c63 | 2026-12-06 | |
+| [AmiCanScan](http://aminet.net/gfx/misc/AmiCanScan.lha) | ? | PASS | 75 | 2026-12-01 | 9929f906 | 2026-12-06 | |
 | [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | ? | PASS | 403 | 2026-11-20 | 6ded31ee | 2026-12-06 | |
 | [AmiDevIDE](http://aminet.net/dev/misc/AmiDevIDE.lha) | ? | PASS | 370 | 2026-11-20 | 36615e28 | 2026-12-06 | |
 | [AmiDrop](http://aminet.net/comm/net/AmiDrop.lha) | ? | PASS | 779 | 2026-09-07 | 45a603eb | 2026-12-06 | |
