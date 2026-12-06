@@ -74,7 +74,7 @@
 | [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2375 | 1996-06-17 | Unknown | 5785e27b | |
 | [ImageFX](http://apps.amistore.net/imagefx/) | SUCCESS (2024-01-12) | ? | | | | | https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1 |
 | [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | PASS (2026-12-06) | 2154 | 1995-05-26 | Unknown | 385d48f4 | |
-| [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | PASS (2026-12-06) | 4792 | 1995-11-21 | | b4782614 | |
+| [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | PASS (2026-12-06) | 4792 | 1995-11-21 | Unknown | b4782614 | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | PASS (2026-12-06) | 2195 | 1996-01-16 | | 8761eeff | |
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2326 | 2020-04-12 | | ec8140fb | |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS (2026-12-06) | 6508 | 1996-03-09 | | 31481070 | |
