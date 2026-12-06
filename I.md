@@ -110,7 +110,7 @@
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | PASS (2026-12-06) | 2434 | 1998-12-14 | 2.12 | eb14fcc7 | |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2237 | 2000-10-29 | 1.14 | 2f31b543 | |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | PASS (2026-12-06) | 2250 | 1996-11-11 | 2.5a | 3da36579 | |
-| [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS (2026-12-06) | 2044 | 1999-12-14 | | 5a2af47a | |
+| [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS (2026-12-06) | 2044 | 1999-12-14 | Unknown | 5a2af47a | |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | PASS (2026-12-06) | 2253 | 2001-08-05 | | 211228ea | |
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS (2026-12-06) | 3566 | 1996-05-21 | | fb3c8ba2 | |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | PASS (2026-12-06) | 7816 | 2006-06-26 | | b0328f30 | |
