@@ -197,6 +197,7 @@
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | 1902 | 1998-04-29 | 1d7f6ce9 | 2026-12-05 | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS | 1967 | 1998-04-29 | f952f392 | 2026-12-05 | |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | 2760 | 2001-09-09 | eb676c90 | 2026-12-05 | |
+| [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | ? | FAIL | 3461 | 2021-11-08 | a486ae33 | 2026-12-06 | Syntax: Install line 2: unexpected end of file, expecting '('. |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS | 7919 | 2006-12-13 | d342d2b2 | 2026-12-05 | |
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | | | | | |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | 2404 | 2000-12-09 | 3faf5945 | 2026-12-05 | |
