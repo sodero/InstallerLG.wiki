@@ -25,7 +25,7 @@
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | ? | FAIL (2026-12-06) | 2537 | 1994-07-30 | Unknown | 44827c7a | Variable name starting with '*'. Syntax: Installation line 8: unexpected '*', expecting SYM or DEFAULT. |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | PASS (2026-12-06) | 2274 | 2001-05-20 | V3.27 | 651a8595 | |
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2986 | 2001-03-15 | 1.4a | 7716ecd5 | |
-| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS (2020-09-30) | PASS (2026-12-06) | 2295 | 1997-09-04 | | 160e962a | |
+| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS (2020-09-30) | PASS (2026-12-06) | 2295 | 1997-09-04 | 1.0 | 160e962a | |
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | PASS (2026-12-06) | 2165 | 1995-09-03 | | 3b2adf58 | |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS (2026-12-06) | 2410 | 1993-12-03 | | d267b7f6 | |
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 3028 | 2013-07-06 | | eaab3a81 | |
