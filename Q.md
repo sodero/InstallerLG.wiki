@@ -14,21 +14,21 @@
 | [Q2_Modpack6_68k](http://aminet.net/game/shoot/Q2_Modpack6_68k.lha) | ? | PASS (2026-12-06) | 2667 | 2024-04-30 | 1.0.0 | 6246b624 | |
 | [Q2_Modpack7](http://aminet.net/game/shoot/Q2_Modpack7.lha) | ? | PASS (2026-12-06) | 4902 | 2024-04-12 | Unknown | 03c29b30 | |
 | [Q2_Modpack7_68k](http://aminet.net/game/shoot/Q2_Modpack7_68k.lha) | ? | PASS (2026-12-06) | 2325 | 2024-04-30 | 1.0.0 | b3b197c2 | |
-| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2065 | 1996-01-17 | v1.16e (EVALUATION) | 7d3099f8 | |
-| [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2087 | 1995-05-18 | Unknown | 80725c0a | |
-| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS (2020-05-16) | PASS (2026-12-06) | 2385 | 1994-07-07 | Unknown | 31a54664 | |
-| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2464 | 1999-02-06 | 1.3 FULL VERSION - FREEWARE | 8c2edfd2 | |
+| [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2065 | 1996-01-17 | v1.16e (EVALUATION) | 7d3099f8 | |
+| [QED098](http://aminet.net/mus/midi/QED098.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2087 | 1995-05-18 | Unknown | 80725c0a | |
+| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | PASS (2020-05-16) | PASS (2026-12-06) | 2385 | 1994-07-07 | Unknown | 31a54664 | |
+| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2464 | 1999-02-06 | 1.3 FULL VERSION - FREEWARE | 8c2edfd2 | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS (2026-12-06) | 2264 | 1997-06-17 | 1.00B | 91f56352 | |
-| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 3246 | 1994-11-16 | Unknown | 4c2cbea8 | |
+| [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 3246 | 1994-11-16 | Unknown | 4c2cbea8 | |
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS (2026-12-06) | 2270 | 2000-06-04 | 1.0 | 5e71a046 | |
-| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1955 | 1998-05-16 | Unknown | c003537f | |
+| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1955 | 1998-05-16 | Unknown | c003537f | |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | ? | FAIL (2026-12-06) | 2537 | 1994-07-30 | Unknown | 44827c7a | Variable name starting with '*'. Syntax: Installation line 8: unexpected '*', expecting SYM or DEFAULT. |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | PASS (2026-12-06) | 2274 | 2001-05-20 | V3.27 | 651a8595 | |
-| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2986 | 2001-03-15 | 1.4a | 7716ecd5 | |
-| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS (2020-09-30) | PASS (2026-12-06) | 2295 | 1997-09-04 | 1.0 | 160e962a | |
+| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2986 | 2001-03-15 | 1.4a | 7716ecd5 | |
+| [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | PASS (2020-09-30) | PASS (2026-12-06) | 2295 | 1997-09-04 | 1.0 | 160e962a | |
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | PASS (2026-12-06) | 2165 | 1995-09-03 | Unknown | 3b2adf58 | |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS (2026-12-06) | 2410 | 1993-12-03 | Unknown | d267b7f6 | |
-| [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 3028 | 2013-07-06 | 1.4 | eaab3a81 | |
+| [qdt](http://aminet.net/gfx/misc/qdt.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 3028 | 2013-07-06 | 1.4 | eaab3a81 | |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS (2026-12-06) | 2654 | 2002-08-18 | Unknown | 688c1168 | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS (2026-12-06) | 2903 | 2011-11-24 | 2.6 | f10fe0fa | |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS (2026-12-06) | 1947 | 1993-09-03 | Unknown | e128b802 | |
