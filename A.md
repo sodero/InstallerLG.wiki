@@ -433,7 +433,7 @@
 | [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | 15340 | 2024-08-01 | 84749115 | 2026-12-06 | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | 9092 | 1994-04-27 | f1f0e80f | 2026-12-06 | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | 2608 | 2011-07-07 | ae138dba | 2026-12-06 | |
-| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | 6148 | 2011-07-07 | c1a98480 | 2026-12-05 | |
+| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | 6149 | 2011-07-07 | c1a98480 | 2026-12-06 | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | 6048 | 2026-07-11 | 19117ae3 | 2026-12-05 | |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | 3425 | 2003-06-22 | 4c767335 | 2026-12-05 | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | 7683 | 1998-04-18 | 7be87757 | 2026-12-05 | |
