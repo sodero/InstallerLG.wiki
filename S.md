@@ -303,7 +303,7 @@
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2233 | 1995-04-05 | Unknown | 5f4fcd08 | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS (2026-12-06) | 2123 | 1999-03-21 | 1.0 | 764ef246 | |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS (2026-12-06) | 2622 | 2002-05-24 | 2.18 beta | ace35ab1 | |
-| [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS (2026-12-06) | 2186 | 1997-07-29 | | 2cdc1237 | |
+| [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS (2026-12-06) | 2186 | 1997-07-29 | 1.8 | 2cdc1237 | |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS (2026-12-06) | 2325 | 2001-01-24 | | 0d397a1f | |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2559 | 2020-04-08 | | a52edd44 | |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS (2026-12-06) | 3778 | 2007-08-23 | | d12ce953 | |
