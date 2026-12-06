@@ -95,4 +95,4 @@
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | PASS | 1812 | 1998-11-05 | 86b79119 | 2026-12-06 | |
 | [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS | PASS | 2134 | 1999-08-27 | e9737b9a | 2026-12-06 | |
 | [vscan31](http://aminet.net/util/virus/vscan31.lha) | ? | PASS | 2339 | 1995-11-05 | abd0de94 | 2026-12-06 | |
-| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | ? | PASS | 3695 | 2020-06-29 | eb909465 | 2026-12-05 | |
+| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | ? | PASS | 3696 | 2020-06-29 | eb909465 | 2026-12-06 | |
