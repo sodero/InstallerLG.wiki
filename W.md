@@ -74,7 +74,7 @@
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS | 3432 | 2001-03-24 | d01ace68 | 2026-12-06 | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS | PASS | 2770 | 2018-09-17 | 13a2d042 | 2026-12-06 | |
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS | 2004 | 1995-02-23 | 49b9461d | 2026-12-06 | |
-| [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS | 2525 | 2007-11-03 | 944f3d4b | 2026-12-05 | |
+| [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS | 2526 | 2007-11-03 | 944f3d4b | 2026-12-06 | |
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | PASS | 1758 | 1998-05-06 | 06e6edae | 2026-12-05 | |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS | 2478 | 1998-09-24 | 72c38172 | 2026-12-05 | |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | PASS | 2835 | 2000-05-25 | e5523e5c | 2026-12-05 | |
