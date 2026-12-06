@@ -59,7 +59,7 @@
 | [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | PASS | 2219 | 2003-02-07 | d43203e3 | 2026-12-06 | |
 | [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | ? | PASS | 2229 | 2003-02-07 | 87e8bbbd | 2026-12-06 | |
 | [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | ? | PASS | 2258 | 2003-02-07 | 1806b36f | 2026-12-06 | |
-| [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | PASS | 2201 | 2003-02-07 | a35f75a1 | 2026-12-05 | |
+| [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | PASS | 2202 | 2003-02-07 | a35f75a1 | 2026-12-06 | |
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | ? | PASS | 2219 | 2003-02-07 | 596f0c4c | 2026-12-05 | |
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | PASS | 2132 | 1996-07-20 | 05334d47 | 2026-12-05 | |
 | [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | PASS | 3023 | 1996-04-13 | 4a152e7e | 2026-12-05 | |
