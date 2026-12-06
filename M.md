@@ -223,7 +223,7 @@
 | [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | ? | PASS | 840 | 2026-09-06 | 000220b5 | 2026-12-06 | |
 | [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | ? | PASS | 548 | 2026-10-10 | f3e29e1c | 2026-12-06 | |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | PASS | 2291 | 1994-07-01 | 866827d8 | 2026-12-06 | |
-| [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | 2371 | 1996-07-17 | 0cb3cf05 | 2026-12-05 | |
+| [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | 2372 | 1996-07-17 | 0cb3cf05 | 2026-12-06 | |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | 1744 | 1995-11-12 | 9921dd84 | 2026-12-05 | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS | 2161 | 1996-02-07 | 45c5d9ca | 2026-12-05 | |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | PASS | 8332 | 2001-01-16 | f36c7af9 | 2026-12-05 | |
