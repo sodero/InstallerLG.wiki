@@ -75,7 +75,7 @@
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | PASS (2026-12-06) | 2420 | 1997-04-14 | 5.57 | 158f6e8b | Broken beyond the scope of this table. |
 | [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | ? | PASS (2026-12-06) | 412 | 2026-05-01 | 47.1 | 07559095 | |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | PASS (2026-12-06) | 2252 | 1999-10-14 | Unknown | 35d82410 | |
-| [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | ? | PASS (2026-12-06) | 673 | 2026-11-02 | | d0a4a921 | |
+| [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | ? | PASS (2026-12-06) | 673 | 2026-11-02 | Unknown | d0a4a921 | |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | PASS (2026-12-06) | 2154 | 1995-11-12 | Unknown | ce1cccc6 | |
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2920 | 1997-05-26 | | 6bb8062b | |
 | [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS (2020-07-19) | PASS (2026-12-06) | 4882 | 2003-07-20 | | 8fc82482 | |
