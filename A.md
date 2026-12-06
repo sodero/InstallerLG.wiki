@@ -410,7 +410,7 @@
 | [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS (2026-12-06) | 7859 | 1998-03-10 | Unknown | 0b67309a | |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS (2026-12-06) | 7906 | 1998-03-10 | Unknown | 830f6cd5 | |
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS (2020-05-06) | PASS (2026-12-06) | 9500 | 1998-06-24 | | e05aa7d1 | |
-| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS (2026-12-06) | 10148 | 2000-01-02 | | 3efa73c8 | |
+| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS (2026-12-06) | 10148 | 2000-01-02 | 1.86 | 3efa73c8 | |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS (2026-12-06) | 11894 | 1995-12-17 | | a8f23e3a | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | PASS (2026-12-06) | 10085 | 2001-12-30 | | bea45d12 | |
 | [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS (2026-12-06) | 8367 | 2000-07-06 | | 9e0bf62a | |
