@@ -1,5 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
+| [OBWorkbench](http://aminet.net/util/wb/OBWorkbench.lha) | ? | PASS | 4221 | 2026-09-30 | 198ad6c4 | 2026-12-06 | |
 | [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | FAIL | 2188 | 1998-03-08 | 23cfee49 | 2026-12-05 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | PASS | 2164 | 1999-09-25 | 8010e906 | 2026-12-05 | |
 | [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS | 2338 | 2001-01-01 | b1b74bf5 | 2026-12-05 | |
