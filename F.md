@@ -132,7 +132,7 @@
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS (2026-12-06) | 2123 | 2002-09-10 | Unknown | 6c57a498 | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | ? | PASS (2026-12-06) | 2285 | 1997-06-19 | 2.3 | 7eef7e33 | |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS (2026-12-06) | 8883 | 1998-10-06 | Unknown | 2b7bcd84 | |
-| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS (2026-12-06) | 2140 | 1999-03-24 | | 0c371549 | |
+| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS (2026-12-06) | 2140 | 1999-03-24 | 1.3 | 0c371549 | |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | ? | PASS (2026-12-06) | 2415 | 1999-11-12 | | 9659066f | |
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | PASS (2026-12-06) | 2548 | 1999-11-12 | | 67a880fe | |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | PASS (2026-12-06) | 9584 | 2006-01-13 | | 339d12df | |
