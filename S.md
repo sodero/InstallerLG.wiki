@@ -237,7 +237,7 @@
 | [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | ? | PASS (2026-12-06) | 2742 | 2006-01-23 | Unknown | 2dd53093 | |
 | [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | ? | PASS (2026-12-06) | 2873 | 2006-01-23 | Unknown | 73a45a60 | |
 | [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | ? | PASS (2026-12-06) | 2813 | 2006-01-23 | Unknown | 1364d119 | |
-| [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | PASS (2026-12-06) | 5018 | 2015-06-03 | | f8035743 | |
+| [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | ? | PASS (2026-12-06) | 5018 | 2015-06-03 | 3.1 | f8035743 | |
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | ? | PASS (2026-12-06) | 3901 | 2015-06-03 | | 8f2913cf | |
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | PASS (2026-12-06) | 2303 | 1998-03-21 | | 17e31496 | |
 | [Streamer2ItaCat](http://aminet.net/comm/www/Streamer2ItaCat.lha) | ? | PASS (2026-12-06) | 2537 | 2020-12-27 | | 7ab15dae | |
