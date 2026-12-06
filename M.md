@@ -218,7 +218,7 @@
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | PASS | 2928 | 1997-11-10 | 77f869e2 | 2026-12-06 | |
 | [MimePrefsItaCat](http://aminet.net/comm/misc/MimePrefsItaCat.lha) | ? | PASS | 244 | 2026-11-23 | 378863dc | 2026-12-06 | |
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | PASS | 2149 | 1996-08-05 | eee50a58 | 2026-12-06 | |
-| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | 2287 | 1994-01-25 | d7498045 | 2026-12-06 | |
+| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | 2289 | 1994-01-25 | d7498045 | 2026-12-06 | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | PASS | 2016 | 1998-03-02 | 9d3a971b | 2026-12-06 | |
 | [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | ? | PASS | 840 | 2026-09-06 | 000220b5 | 2026-12-06 | |
 | [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | ? | PASS | 548 | 2026-10-10 | f3e29e1c | 2026-12-06 | |
