@@ -10,7 +10,7 @@
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS (2026-12-06) | 2108 | 1996-10-10 | v1.0 | 329c4856 | |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS (2026-12-06) | 2118 | 1997-06-11 | 1.00 | 7b551fe1 | |
 | [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | ? | PASS (2026-12-06) | 2640 | 2026-10-05 | 1.10 | 3bc1bdf8 | |
-| [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS (2020-02-05) | ? | | | | | |
+| [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS (2020-02-05) | ? | | | Unknown | | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | PASS (2026-12-06) | 2258 | 1995-04-11 | Unknown | 725335fd | |
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS (2026-12-06) | 2065 | 1995-01-29 | Unknown | 291d4e78 | |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS (2026-12-06) | 2490 | 2004-02-22 | Unknown | 21bedd63 | |
