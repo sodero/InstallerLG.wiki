@@ -142,7 +142,7 @@
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | ? | PASS (2026-12-06) | 2002 | 1996-07-08 | Unknown | 75763fa1 | |
 | [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | ? | PASS (2026-12-06) | 93 | 2026-12-02 | 20261201 | b0cb3b68 | |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | ? | PASS (2026-12-06) | 7572 | 1998-11-25 | 1.8 | 5c75625a | |
-| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | PASS (2026-12-06) | 7799 | 2001-09-14 | | 26a679db | |
+| [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | PASS (2026-12-06) | 7799 | 2001-09-14 | 3.4 | 26a679db | |
 | [fda](http://aminet.net/disk/cache/fda.lha) | ? | FAIL (2026-12-06) | 8534 | 2001-09-14 | | a8cf4083 | Syntax: Install_FDA line 491: unexpected RESIDENT. |
 | [filesysbox.i386-aros](http://aminet.net/util/libs/filesysbox.i386-aros.lha) | ? | PASS (2026-12-06) | 3327 | 2026-02-18 | | fe343c15 | |
 | [filesysbox.m68k-amigaos](http://aminet.net/util/libs/filesysbox.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 9644 | 2026-02-18 | | 339fe010 | |
