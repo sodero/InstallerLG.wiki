@@ -62,7 +62,7 @@
 | [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | ? | PASS | 2202 | 2003-02-07 | a35f75a1 | 2026-12-06 | |
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | ? | PASS | 2220 | 2003-02-07 | 596f0c4c | 2026-12-06 | |
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | ? | PASS | 2133 | 1996-07-20 | 05334d47 | 2026-12-06 | |
-| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | PASS | 3023 | 1996-04-13 | 4a152e7e | 2026-12-05 | |
+| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | ? | PASS | 3024 | 1996-04-13 | 4a152e7e | 2026-12-06 | |
 | [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | SUCCESS | PASS | 6638 | 2003-03-23 | 7fd80283 | 2026-12-05 | |
 | [FTPMount1.4_Fixed](http://aminet.net/comm/tcp/FTPMount1.4_Fixed.lha) | ? | PASS | 2487 | 2021-10-18 | c6328d62 | 2026-12-06 | |
 | [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS | PASS | 3340 | 2006-12-03 | 15a5e54b | 2026-12-05 | |
