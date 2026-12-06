@@ -39,7 +39,7 @@
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS (2026-12-06) | 1994 | 1997-12-17 | Unknown | 819fc496 | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS (2026-12-06) | 2205 | 1999-03-19 | 1.3 | 8aa20d0f | |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | PASS (2026-12-06) | 2095 | 1994-09-26 | | 0bd214b8 | |
-| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2032 | 1999-11-12 | | e308c2a3 | |
+| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2032 | 1999-11-12 | Unknown | e308c2a3 | |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | ? | PASS (2026-12-06) | 2184 | 1999-01-30 | | f1a4e052 | |
 | [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | ? | PASS (2026-12-06) | 2351 | 1998-02-17 | | 63de51b8 | |
 | [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | PASS (2026-12-06) | 3230 | 1998-06-09 | | e984f625 | |
