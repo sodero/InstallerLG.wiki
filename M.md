@@ -7,7 +7,7 @@
 | [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | PASS (2026-12-06) | 2135 | 2002-07-07 | Unknown | c2c84e96 | |
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | PASS (2026-12-06) | 2077 | 2002-06-23 | Unknown | f719056a | |
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1833 | 1995-10-03 | Unknown | 571e8479 | |
-| [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 1914 | 1997-03-01 | | 679f4d9e | |
+| [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 1914 | 1997-03-01 | 1.22 | 679f4d9e | |
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | PASS (2026-12-06) | 9438 | 2000-04-02 | | 723d1c7c | |
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 9098 | 1996-09-07 | | 083ddb00 | |
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS (2026-12-06) | 10683 | 1998-06-20 | | ba40c45a | |
