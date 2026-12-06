@@ -3,7 +3,7 @@
 | [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3209 | 1998-07-18 | 1.5 | 6de5644b | |
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | PASS (2026-12-06) | 2824 | 1997-02-14 | Unknown | d2113516 | |
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS (2026-12-06) | 2096 | 1995-10-20 | Unknown | e9cdf71b | |
-| [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | ? | PASS (2026-12-06) | 2149 | 2024-04-30 | | d2e43943 | |
+| [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | ? | PASS (2026-12-06) | 2149 | 2024-04-30 | 1.0.0 | d2e43943 | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 2481 | 1994-12-01 | | f2e5519e | |
 | [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | ? | PASS (2026-12-06) | 2373 | 2025-04-21 | | b9cf7ae2 | |
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | ? | PASS (2026-12-06) | 3374 | 2022-12-23 | | 4c87343e | |
