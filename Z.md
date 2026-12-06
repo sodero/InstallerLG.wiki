@@ -12,7 +12,7 @@
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS (2020-06-29) | PASS (2026-12-06) | 2460 | 2018-06-10 | 1.1a | b357303e | |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | ? | PASS (2026-12-06) | 1572 | 2026-11-27 | 2026.11.26 - Beta 6 | 0b54aad2 | |
 | [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | ? | PASS (2026-12-06) | 1930 | 2021-10-27 | 1.1 | becbfd7f | |
-| [z_lib.i386-aros](http://aminet.net/util/libs/z_lib.i386-aros.lha) | ? | PASS (2026-12-06) | 2148 | 2023-06-30 | | 319f1f1c | |
+| [z_lib.i386-aros](http://aminet.net/util/libs/z_lib.i386-aros.lha) | ? | PASS (2026-12-06) | 2148 | 2023-06-30 | 2.1 | 319f1f1c | |
 | [z_lib.m68k-amigaos](http://aminet.net/util/libs/z_lib.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 2894 | 2023-06-30 | | 3a2c4211 | |
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | PASS (2026-12-06) | 2262 | 1999-08-12 | | c0ac9bd8 | |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | PASS (2026-12-06) | 3122 | 2012-04-10 | | 3cd20b09 | |
