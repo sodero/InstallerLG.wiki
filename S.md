@@ -74,6 +74,7 @@
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | 5689 | 2009-04-08 | 193fb7eb | 2026-12-05 | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | 2895 | 1999-04-23 | bdf73af9 | 2026-12-05 | |
 | [SWSyncTool_FR](http://aminet.net/disk/bakup/SWSyncTool_FR.lha) | ? | PASS | 2390 | 2020-12-11 | 99decfa7 | 2026-12-06 | |
+| [SWitch_new](http://aminet.net/util/cdity/SWitch_new.lha) | ? | PASS | 2422 | 2020-11-16 | 8a5fa6e2 | 2026-12-06 | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | PASS | 6694 | 2001-01-07 | bb334e41 | 2026-12-05 | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | 7302 | 2002-06-23 | b8edeb6e | 2026-12-05 | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | PASS | 2025 | 1997-01-16 | 72586047 | 2026-12-05 | |
