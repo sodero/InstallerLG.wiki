@@ -64,7 +64,7 @@
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | FAIL | 1101 | 2026-12-06 | 1846276e | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | FAIL | 769 | 2026-12-06 | beb96ed8 | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | ? | FAIL | 702 | 2026-12-06 | 81673407 | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | ? | PASS | 1464 | 2026-09-17 | e37bb4fa | 2026-12-06 | |
+| [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | ? | PASS | 1465 | 2026-09-17 | e37bb4fa | 2026-12-06 | |
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | ? | PASS | 473 | 2026-11-09 | 39d2624e | 2026-12-06 | |
 | [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | ? | FAIL | 303 | 2026-11-14 | beed2c5e | 2026-12-06 | Syntax: Install line 165: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | ? | FAIL | 130 | 2026-11-27 | e40005cc | 2026-12-06 | Syntax: Install line 140: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
