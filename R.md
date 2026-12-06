@@ -81,7 +81,7 @@
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | PASS | 2040 | 1996-11-26 | f4779039 | 2026-12-06 | (default) in (choices). |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | PASS | 2064 | 1998-12-21 | 7ef060dd | 2026-12-06 | |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | 1882 | 1994-01-25 | d5a6f2d1 | 2026-12-06 | |
-| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | 4549 | 2009-03-29 | b5cc64a4 | 2026-12-06 | |
+| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | 4550 | 2009-03-29 | b5cc64a4 | 2026-12-06 | |
 | [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS | 2655 | 2001-03-24 | b975a0ff | 2026-12-06 | |
 | [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | PASS | 8312 | 1997-02-21 | 2f80a8ae | 2026-12-06 | |
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS | 6615 | 1997-03-19 | 489700a5 | 2026-12-06 | |
