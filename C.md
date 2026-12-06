@@ -79,7 +79,7 @@
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | 2687 | 1995-11-25 | f079aa3e | 2026-12-06 | |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS | 2734 | 1997-04-13 | 253934de | 2026-12-06 | |
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS | 2215 | 1995-01-04 | f009ea29 | 2026-12-06 | |
-| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | PASS | 2277 | 1995-04-15 | cdd5dc8d | 2026-12-05 | |
+| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS | PASS | 2279 | 1995-04-15 | cdd5dc8d | 2026-12-06 | |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | PASS | 2372 | 1997-01-28 | bf32330a | 2026-12-05 | |
 | [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS | 2570 | 2000-04-07 | 32fec9c9 | 2026-12-05 | |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS | 2042 | 1998-02-02 | 7df8ef3e | 2026-12-05 | |
