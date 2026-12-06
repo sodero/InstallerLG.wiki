@@ -51,7 +51,7 @@
 | [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | ? | PASS (2026-12-06) | 229 | 2026-11-09 | 1.1 | 375ba0b6 | |
 | [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | ? | PASS (2026-12-06) | 913 | 2026-03-21 | 1.0 | 49549d82 | |
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | ? | PASS (2026-12-06) | 3531 | 2023-04-29 | 1.81 | c7eb7992 | |
-| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | ? | FAIL (2026-12-06) | 11266 | 2026-10-31 | 8.72 | 3753ea16 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
+| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | ? | PASS (2026-12-06) | 11266 | 2026-10-31 | 8.72 | 3753ea16 | |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | ? | FAIL (2026-12-06) | 13984 | 2026-11-03 | 8.72 | f55d93d5 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | ? | FAIL (2026-12-06) | 22850 | 2026-10-31 | 8.72 | d9c05019 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 4348 | 2003-10-12 | Unknown | 58d660ba | |
