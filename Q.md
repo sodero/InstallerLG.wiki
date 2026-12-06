@@ -20,7 +20,7 @@
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | 2464 | 1999-02-06 | 8c2edfd2 | 2026-12-06 | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS | 2263 | 1997-06-17 | 91f56352 | 2026-12-06 | |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | PASS | 3246 | 1994-11-16 | 4c2cbea8 | 2026-12-06 | |
-| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS | 2267 | 2000-06-04 | 5e71a046 | 2026-12-06 | |
+| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS | 2270 | 2000-06-04 | 5e71a046 | 2026-12-06 | |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS | PASS | 1955 | 1998-05-16 | c003537f | 2026-12-06 | |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | ? | FAIL | 2536 | 1994-07-30 | 44827c7a | 2026-12-06 | Variable name starting with '*'. Syntax: Installation line 8: unexpected '*', expecting SYM or DEFAULT. |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | ? | PASS | 2273 | 2001-05-20 | 651a8595 | 2026-12-06 | |
