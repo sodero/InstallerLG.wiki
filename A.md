@@ -56,7 +56,7 @@
 | [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | ? | PASS (2026-12-06) | 1738 | 1995-03-05 | Unknown | af4c3d5e | |
 | [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | ? | PASS (2026-12-06) | 1754 | 1995-02-21 | Unknown | 5a7a10ff | |
 | [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | ? | PASS (2026-12-06) | 1660 | 1995-02-21 | Unknown | b1f97c5a | |
-| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | PASS (2026-12-06) | 1625 | 1995-05-24 | | 267d8e1c | |
+| [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | PASS (2026-12-06) | 1625 | 1995-05-24 | Unknown | 267d8e1c | |
 | [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | ? | PASS (2026-12-06) | 1684 | 1995-05-24 | | 00cde54e | |
 | [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | ? | PASS (2026-12-06) | 1738 | 1995-06-02 | | 88b01500 | |
 | [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | PASS (2026-12-06) | 1643 | 1995-06-02 | | 19adb982 | |
