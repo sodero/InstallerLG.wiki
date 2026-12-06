@@ -14,7 +14,7 @@
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | 2027 | 1998-02-05 | 048c79c8 | 2026-12-06 | |
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | 2395 | 1999-10-14 | 4331f738 | 2026-12-06 | |
 | [Kickdown](http://aminet.net/text/edit/Kickdown.lha) | ? | PASS | 553 | 2026-11-14 | b5fba132 | 2026-12-06 | |
-| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | 2400 | 2001-04-23 | aca546d1 | 2026-12-05 | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
+| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | FAIL | 2401 | 2001-04-23 | aca546d1 | 2026-12-06 | Syntax: Install_KidHTML line 48: unexpected '(', expecting ')'. |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | FAIL | 2379 | 1997-05-21 | 3e8ecf6b | 2026-12-05 | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | 2488 | 1997-05-21 | 83cc0076 | 2026-12-05 | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | FAIL | 2334 | 1997-05-21 | 6c9d512b | 2026-12-05 | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
