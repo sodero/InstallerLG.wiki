@@ -159,7 +159,7 @@
 | [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | ? | PASS (2026-12-06) | 1841 | 2026-02-10 | 1.1 | 7d7df8e8 | |
 | [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | ? | PASS (2026-12-06) | 7360 | 2020-11-24 | 0.0 | e7eb7cea | |
 | [aamp](http://aminet.net/comm/www/aamp.lha) | ? | PASS (2026-12-06) | 5357 | 2023-12-21 | | 3e53278d | |
-| [abcm2ps.i386-aros](http://aminet.net/mus/misc/abcm2ps.i386-aros.lha) | ? | PASS (2026-12-06) | 5326 | 2021-07-01 | | 1fa3494c | |
+| [abcm2ps.i386-aros](http://aminet.net/mus/misc/abcm2ps.i386-aros.lha) | ? | PASS (2026-12-06) | 5326 | 2021-07-01 | 8.14.11 | 1fa3494c | |
 | [afid.i386-aros](http://aminet.net/misc/emu/afid.i386-aros.lha) | ? | PASS (2026-12-06) | 6556 | 2020-11-18 | | 02447f2f | |
 | [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | ? | PASS (2026-12-06) | 1092 | 2026-03-30 | | c15f9bb2 | |
 | [ahidev_4.18](http://aminet.net/dev/misc/ahidev_4.18.lha) | ? | PASS (2026-12-06) | 1265 | 2026-03-30 | | c15f9bb2 | |
