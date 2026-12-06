@@ -199,7 +199,7 @@
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | PASS (2026-12-06) | 2730 | 1998-09-06 | Unknown | 94c5891d | |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS (2026-12-06) | 1905 | 1998-04-29 | 1.1 | 1d7f6ce9 | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS (2026-12-06) | 1968 | 1998-04-29 | 1.1 | f952f392 | |
-| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2762 | 2001-09-09 | | eb676c90 | |
+| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2762 | 2001-09-09 | 1.3 | eb676c90 | |
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | ? | FAIL (2026-12-06) | 3462 | 2021-11-08 | | a486ae33 | Syntax: Install line 2: unexpected end of file, expecting '('. |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS (2026-12-06) | 7923 | 2006-12-13 | | d342d2b2 | |
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | | | | | |
