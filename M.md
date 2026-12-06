@@ -54,7 +54,7 @@
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | PASS | 3141 | 2000-07-03 | 7c578f3d | 2026-12-06 | |
 | [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | PASS | 3141 | 1999-10-14 | df442e0c | 2026-12-06 | |
 | [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | PASS | 3077 | 2006-02-03 | b6be166c | 2026-12-06 | |
-| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | PASS | 4687 | 2006-02-03 | 164af2cd | 2026-12-06 | |
+| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | PASS | 4689 | 2006-02-03 | 164af2cd | 2026-12-06 | |
 | [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | PASS | 3309 | 2000-02-08 | 801915d0 | 2026-12-06 | |
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | PASS | 2116 | 1995-04-01 | 5bd4285f | 2026-12-06 | |
 | [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | 2334 | 1996-12-28 | 0e9ead32 | 2026-12-06 | |
