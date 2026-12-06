@@ -457,7 +457,7 @@
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | ? | PASS | 6783 | 2026-08-01 | b4252cf2 | 2026-12-06 | |
 | [aview](http://aminet.net/util/misc/aview.lha) | ? | PASS | 3238 | 2001-11-11 | ec1471f0 | 2026-12-06 | Embedded (infos) in (source). |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | 2326 | 1997-04-09 | 8c30d852 | 2026-12-06 | |
-| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS | 4226 | 2006-12-06 | 2917a485 | 2026-12-06 | |
+| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS | 4228 | 2006-12-06 | 2917a485 | 2026-12-06 | |
 | [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | ? | PASS | 5549 | 2020-07-25 | 33f19cd8 | 2026-12-06 | |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS | 3481 | 2005-02-23 | 9e5b9f67 | 2026-12-06 | |
 | [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS | PASS | 2601 | 2002-02-17 | 1f3a18c6 | 2026-12-06 | |
