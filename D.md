@@ -211,7 +211,7 @@
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | ? | PASS | 2597 | 2010-03-11 | 8d593861 | 2026-12-06 | |
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | ? | PASS | 2111 | 2021-01-15 | 47b54eee | 2026-12-06 | |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | FAIL | 2161 | 1993-07-27 | 0cfef20c | 2026-12-06 | Syntax: Install-djpegGUI line 77: unexpected HELP. |
-| [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | 2277 | 1995-06-30 | e203f82e | 2026-12-05 | |
+| [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS | 2279 | 1995-06-30 | e203f82e | 2026-12-06 | |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | 2598 | 2026-09-25 | 3dde24a3 | 2026-12-05 | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | 2117 | 1999-07-15 | 6fcff02e | 2026-12-05 | |
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | ? | PASS | 2214 | 2020-11-19 | 0fb7f622 | 2026-12-06 | |
