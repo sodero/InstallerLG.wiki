@@ -8,7 +8,7 @@
 | [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | Unknown | PASS (2026-12-06) | 6801 | 2014-04-19 | 2.9p1 | |
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | Unknown | PASS (2026-12-06) | 8437 | 2014-04-19 | 2.9p1 | |
 | [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | Unknown | PASS (2026-12-06) | 7110 | 2014-04-19 | 2.9p1 | |
-| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | Unknown | FAIL (2026-12-06) | 7042 | 2014-04-19 | 2.9p1 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set), so (cat ...) is taken as the next variable name; the Commodore Installer stops there too, at run time in the Polish branch ("Symbol name expected"). |
+| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | Unknown | PASS (2026-12-06) | 7043 | 2014-04-19 | 2.9p1 | |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | Unknown | PASS (2026-12-06) | 2410 | 2001-04-18 | 1.0 | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | Unknown | PASS (2026-12-06) | 2509 | 2002-07-13 | 1.0 | |
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | Unknown | PASS (2026-12-06) | 2807 | 2002-05-11 | 2.7 | |
