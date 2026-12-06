@@ -12,7 +12,7 @@
 | [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS (2026-12-06) | 2547 | 1997-03-31 | HotListHandler 1.10 (30-Mar-97) | 255cbbca | |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | PASS (2026-12-06) | 1755 | 1996-08-03 | 2.00 | 9163a00d | |
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2053 | 1996-08-02 | Unknown | 20973e2b | |
-| [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | PASS (2026-12-06) | 1747 | 1996-06-24 | | 00f450bc | |
+| [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | PASS (2026-12-06) | 1747 | 1996-06-24 | Unknown | 00f450bc | |
 | [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2413 | 1994-06-02 | | 9b42aac8 | |
 | [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | PASS (2026-12-06) | 4068 | 2012-02-17 | | e4b30d37 | |
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | PASS (2026-12-06) | 3864 | 2012-02-17 | | 7e7b2164 | |
