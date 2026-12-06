@@ -23,7 +23,7 @@
 | [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | ? | PASS (2026-12-06) | 6094 | 1998-08-01 | Unknown | 9c36b195 | |
 | [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | ? | PASS (2026-12-06) | 2845 | 1998-08-01 | Unknown | b97c04ad | |
 | [Background](http://aminet.net/util/wb/Background.lha) | ? | PASS (2026-12-06) | 2642 | 1996-08-17 | Unknown | 7cfb6a43 | |
-| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | FAIL (2026-12-06) | 8226 | 1997-02-15 | v3.20 | 50762fe4 | Syntax: Backup_Restore/Backup_Src_V3.20.lha.d/Install/Install-Backup line 238: unexpected STR, expecting '(' or ')' at ''newpath''. (+1 more) |
+| [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | PASS (2026-12-06) | 8229 | 1997-02-15 | v3.20 | 50762fe4 | |
 | [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | PASS (2026-12-06) | 2370 | 1998-09-29 | Unknown | c2f05a76 | |
 | [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS (2026-12-06) | 9180 | 1997-02-02 | Unknown | 06cf5964 | |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 9148 | 1997-10-11 | Unknown | 3ebe302c | |
