@@ -52,7 +52,7 @@
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | PASS | 2577 | 1995-07-26 | 9439a96e | 2026-12-06 | |
 | [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | PASS | 18738 | 2024-01-04 | 7888d141 | 2026-12-06 | |
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | PASS | 12231 | 2024-01-06 | 70b285cd | 2026-12-06 | |
-| [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | 2116 | 1997-07-04 | d5d3103a | 2026-12-05 | |
+| [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | 2117 | 1997-07-04 | d5d3103a | 2026-12-06 | |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | 2062 | 2000-11-11 | 47d8581d | 2026-12-05 | |
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS | 8856 | 2003-11-09 | 3dbaba58 | 2026-12-05 | |
 | [nfs-handler_rs](http://aminet.net/comm/net/nfs-handler_rs.lha) | ? | PASS | 371 | 2026-10-12 | 4e387bd9 | 2026-12-06 | |
