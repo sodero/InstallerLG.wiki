@@ -26,7 +26,7 @@
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | 1852 | 1998-10-31 | 14942032 | 2026-12-06 | |
 | [Latin](http://aminet.net/text/misc/Latin.lha) | ? | PASS | 2064 | 1996-05-03 | 1c57ede7 | 2026-12-06 | |
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | 2363 | 1996-03-29 | e214c90f | 2026-12-06 | |
-| [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | ? | PASS | 1921 | 2023-02-11 | 997cb79f | 2026-12-06 | |
+| [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | ? | PASS | 1922 | 2023-02-11 | 997cb79f | 2026-12-06 | |
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | 2345 | 1996-03-24 | e54627d0 | 2026-12-06 | |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS | 2128 | 1999-09-06 | 6f3d5b06 | 2026-12-05 | |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | PASS | 2396 | 1999-09-06 | 729e9b61 | 2026-12-05 | |
