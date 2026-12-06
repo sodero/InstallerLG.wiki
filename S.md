@@ -189,7 +189,7 @@
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2415 | 1997-06-06 | 1.2 | 3f227fd1 | |
 | [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | PASS (2026-12-06) | 2428 | 1997-12-21 | Unknown | 74251b6c | |
 | [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | PASS (2026-12-06) | 2481 | 2013-09-09 | 6.21 | 15aadd5c | |
-| [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS (2026-12-06) | 2530 | 2013-09-09 | | 5f827e4f | |
+| [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS (2026-12-06) | 2530 | 2013-09-09 | 6.21 | 5f827e4f | |
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | PASS (2026-12-06) | 2446 | 2013-09-09 | | 0e226b9d | |
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | PASS (2026-12-06) | 2614 | 2013-09-09 | | f9c048cc | |
 | [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | PASS (2026-12-06) | 2551 | 1995-11-03 | | b474025c | |
