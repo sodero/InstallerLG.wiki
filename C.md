@@ -145,7 +145,7 @@
 | [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | ? | PASS | 2095 | 2000-04-07 | 2e325298 | 2026-12-06 | |
 | [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | ? | PASS | 2135 | 2000-04-07 | 63e9da89 | 2026-12-06 | |
 | [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | ? | PASS | 2126 | 2000-10-09 | 6d5c329e | 2026-12-06 | |
-| [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | ? | PASS | 2085 | 2000-04-07 | 8aaeca3e | 2026-12-05 | |
+| [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | ? | PASS | 2086 | 2000-04-07 | 8aaeca3e | 2026-12-06 | |
 | [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | ? | PASS | 2067 | 2000-04-07 | fa225f6a | 2026-12-05 | |
 | [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | ? | PASS | 2010 | 1998-02-23 | 693cdf8e | 2026-12-05 | |
 | [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | ? | FAIL | 9702 | 2008-12-05 | f5d84467 | 2026-12-05 | Syntax: CGXV3_Install line 604: unexpected PROMPT. (+1 more) |
