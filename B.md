@@ -48,7 +48,7 @@
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | PASS | 7978 | 1996-07-23 | 0242cbfb | 2026-12-06 | |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | 2373 | 2001-04-17 | 21b1228b | 2026-12-06 | |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | 2456 | 1997-12-05 | 3567c96c | 2026-12-06 | |
-| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | ? | 10718 | 1997-12-04 | 705996da | 2026-12-05 | |
+| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | PASS | 10719 | 1997-12-04 | 1b961d1e | 2026-12-06 | |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | 7550 | 1993-08-17 | 16f6d7cc | 2026-12-06 | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | PASS | 9216 | 1997-05-28 | 28c3a78f | 2026-12-05 | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | 9216 | 1997-05-28 | 28c3a78f | 2026-12-05 | |
