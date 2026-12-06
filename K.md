@@ -18,7 +18,7 @@
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | FAIL | 2380 | 1997-05-21 | 3e8ecf6b | 2026-12-06 | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | FAIL | 2489 | 1997-05-21 | 83cc0076 | 2026-12-06 | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | FAIL | 2335 | 1997-05-21 | 6c9d512b | 2026-12-06 | Syntax: Install-KingFisher line 232: unexpected CHOICES. |
-| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | 2707 | 1996-05-15 | b8eb0fab | 2026-12-05 | |
+| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | 2708 | 1996-05-15 | b8eb0fab | 2026-12-06 | |
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS | 3246 | 1995-02-14 | d30d04fd | 2026-12-05 | |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | PASS | 2355 | 2000-07-22 | e6bc5b10 | 2026-12-05 | |
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | FAIL | 2137 | 1994-12-17 | aac06d5c | 2026-12-05 | Syntax: Install KLS line 55: unexpected HELP. |
