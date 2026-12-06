@@ -320,7 +320,7 @@
 | [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS (2026-12-06) | 2082 | 1997-04-02 | 1.3 | 719cad0c | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | PASS (2026-12-06) | 2315 | 1996-10-10 | Unknown | 44dba258 | |
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS (2026-12-06) | 1922 | 1998-04-04 | Unknown | 893cb4f3 | |
-| [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS (2026-12-06) | 2422 | 1997-10-29 | | 2c73edfc | |
+| [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS (2026-12-06) | 2422 | 1997-10-29 | 0.29 (23.10.97) | 2c73edfc | |
 | [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 4460 | 2000-02-23 | | 45b53b52 | |
 | [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS (2026-12-06) | 2249 | 1994-11-18 | | d4f98978 | |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS (2026-12-06) | 2410 | 1996-01-23 | | ec15b5c4 | |
