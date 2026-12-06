@@ -247,7 +247,7 @@
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 6826 | 2020-04-05 | 1.02 | 235e7157 | |
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS (2026-12-06) | 9348 | 1997-05-01 | 1.26 (DEMO) | 3fe3e04b | |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS (2026-12-06) | 10407 | 1996-07-09 | 1.92 | 153926b4 | |
-| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS (2026-12-06) | 10212 | 1996-12-29 | | dd0c55b0 | |
+| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS (2026-12-06) | 10213 | 1996-12-29 | 1.0 | dd0c55b0 | |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS (2026-12-06) | 5964 | 1998-03-14 | | 89dee61c | |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | PASS (2026-12-06) | 3682 | 2007-07-10 | | 5503b859 | |
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | PASS (2026-12-06) | 9592 | 2001-01-31 | | d843612b | |
