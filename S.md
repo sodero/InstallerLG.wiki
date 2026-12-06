@@ -242,7 +242,7 @@
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | ? | PASS | 2303 | 1998-03-21 | 17e31496 | 2026-12-06 | |
 | [Streamer2ItaCat](http://aminet.net/comm/www/Streamer2ItaCat.lha) | ? | PASS | 2537 | 2020-12-27 | 7ab15dae | 2026-12-06 | |
 | [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | PASS | 1997 | 1997-11-17 | f25a302b | 2026-12-06 | |
-| [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | PASS | 3362 | 2006-03-08 | c05b8648 | 2026-12-05 | |
+| [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | PASS | 3363 | 2006-03-08 | c05b8648 | 2026-12-06 | |
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | 2160 | 1998-08-01 | 44cce9ea | 2026-12-06 | |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS | 1862 | 1997-06-01 | 31e9e8bc | 2026-12-05 | |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | PASS | 5985 | 1997-05-30 | 6904dea6 | 2026-12-05 | |
