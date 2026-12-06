@@ -10,7 +10,7 @@
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | ? | PASS (2026-12-06) | 2178 | 1999-06-13 | 11.9 | 4f3b9b03 | |
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 3679 | 1997-05-21 | 2.1 | fe8bb05e | |
 | [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | ? | PASS (2026-12-06) | 1990 | 2002-03-24 | Unknown | 87e11e61 | |
-| [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | ? | PASS (2026-12-06) | 1968 | 2002-04-17 | | b835971c | |
+| [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | ? | PASS (2026-12-06) | 1968 | 2002-04-17 | Unknown | b835971c | |
 | [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | ? | PASS (2026-12-06) | 1958 | 2002-04-24 | Unknown | 7d45a3b1 | |
 | [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | ? | PASS (2026-12-06) | 1997 | 2002-04-24 | | d31a00a1 | |
 | [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | ? | PASS (2026-12-06) | 1982 | 2002-04-24 | | 9a495666 | |
