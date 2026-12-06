@@ -51,7 +51,7 @@
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS (2019-06-12) | PASS (2026-12-06) | 3996 | 1996-07-25 | Unknown | 3934f387 | |
 | [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2871 | 2003-03-09 | Unknown | 1d264eca | |
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS (2026-12-06) | 2375 | 1994-05-28 | Unknown | daaca50a | |
-| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 3272 | 2001-04-04 | | e54faf20 | |
+| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 3272 | 2001-04-04 | 1.1 | e54faf20 | |
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2109 | 1999-06-30 | | f443360f | |
 | [IconV9](http://aminet.net/dev/lang/IconV9.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2543 | 1999-03-20 | | 089d2665 | |
 | [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | ? | PASS (2026-12-06) | 4960 | 1998-09-27 | | bf5860c1 | |
