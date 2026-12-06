@@ -5,7 +5,7 @@
 | [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2358 | 1999-05-23 | 1.4 | 6e650315 | |
 | [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS (2026-12-06) | 2278 | 2002-01-27 | 1.0 | a116b514 | |
 | [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | PASS (2026-12-06) | 2428 | 2000-07-17 | | 3a6e7264 | |
-| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2325 | 2000-05-17 | | f2b429ed | |
+| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2325 | 2000-05-17 | Unknown | f2b429ed | |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 3174 | 2000-04-12 | | 2eccee27 | |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | PASS (2026-12-06) | 2619 | 1997-01-30 | | ca864e61 | |
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | ? | FAIL (2026-12-06) | 3681 | 2019-08-27 | | 6b51b7af | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 767: unexpected end of file, expecting '(' or ')'. |
