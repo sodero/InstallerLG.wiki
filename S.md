@@ -246,7 +246,7 @@
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | Unknown | PASS (2026-12-06) | 2160 | 1998-08-01 | 1.2 | |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | Unknown | PASS (2026-12-06) | 1863 | 1997-06-01 | Unknown | |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | Unknown | PASS (2026-12-06) | 5987 | 1997-05-30 | Unknown | |
-| [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | Unknown | FAIL (2026-12-06) | 6135 | 1997-05-30 | Unknown | Syntax: Install-StudioUpdate line 622: misplaced parenthesis passes the 1 meant for (=) to (exists), which the Commodore Installer also rejects at run time. |
+| [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | Unknown | PASS (2026-12-06) | 6135 | 1997-05-30 | Unknown | |
 | [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | Unknown | PASS (2026-12-06) | 5921 | 1997-05-30 | Unknown | |
 | [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | Unknown | PASS (2026-12-06) | 5879 | 1997-05-30 | Unknown | |
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | Unknown | PASS (2026-12-06) | 6485 | 1998-12-10 | Unknown | |
