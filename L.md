@@ -94,7 +94,7 @@
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | 1997 | 1996-01-02 | efd8c485 | 2026-12-06 | |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | 6151 | 2025-08-19 | ba4c246b | 2026-12-06 | |
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | 6431 | 1995-06-20 | 1b94b9fb | 2026-12-06 | |
-| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | 7186 | 2008-01-03 | 8beb4913 | 2026-12-05 | |
+| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | 7187 | 2008-01-03 | 8beb4913 | 2026-12-06 | |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS | 1904 | 1999-02-09 | aa7e395a | 2026-12-05 | |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | 2238 | 1997-11-17 | cc02542a | 2026-12-05 | |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | FAIL | 1996 | 1996-12-07 | f4d74d8c | 2026-12-05 | Syntax: Install-Client line 125: unexpected SYM, expecting ')' at '&&'. |
