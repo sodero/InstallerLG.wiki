@@ -83,7 +83,7 @@
 | [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | PASS (2026-12-06) | 2882 | 1998-12-12 | Unknown | b78fefcb | |
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS (2026-12-06) | 2652 | 1998-11-17 | Unknown | 28c9e2ef | |
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | ? | PASS (2026-12-06) | 2584 | 1998-11-17 | Unknown | 0f99a374 | |
-| [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS (2026-12-06) | 2709 | 1998-12-13 | | 590872ec | |
+| [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS (2026-12-06) | 2709 | 1998-12-13 | Unknown | 590872ec | |
 | [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | ? | PASS (2026-12-06) | 2009 | 1995-08-28 | | 117c1d11 | |
 | [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | ? | PASS (2026-12-06) | 2268 | 2000-12-18 | | c3196929 | |
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | ? | PASS (2026-12-06) | 2290 | 2000-10-22 | | 78b660e0 | |
