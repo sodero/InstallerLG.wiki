@@ -25,7 +25,7 @@
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS (2026-12-06) | 3806 | 1999-03-24 | 2.2 | 273c4e11 | |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | ? | PASS (2026-12-06) | 10260 | 1999-08-09 | Unknown | e17425e4 | |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | ? | PASS (2026-12-06) | 4977 | 2008-08-30 | | a0eff108 | |
-| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 6686 | 2000-03-04 | | f7bfd6a6 | |
+| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 6686 | 2000-03-04 | 1.25 | f7bfd6a6 | |
 | [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | ? | FAIL (2026-12-06) | 9694 | 1997-03-09 | | e7c50394 | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. |
 | [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | ? | FAIL (2026-12-06) | 10413 | 1999-04-10 | | 2896a8d8 | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. |
 | [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | ? | FAIL (2026-12-06) | 10033 | 1999-04-10 | | b65a42ba | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. |
