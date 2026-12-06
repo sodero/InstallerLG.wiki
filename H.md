@@ -51,7 +51,7 @@
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 7919 | 2024-09-21 | 2.0 | c1731cab | |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS (2018-10-21) | PASS (2026-12-06) | 8997 | 2017-04-02 | 1.2 | 9ec537c1 | |
 | [HWP_SVG](http://aminet.net/dev/hwood/HWP_SVG.lha) | ? | PASS (2026-12-06) | 988 | 2026-05-25 | 1.4 | 6f7e24b9 | |
-| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 8594 | 2018-02-20 | | a1028634 | |
+| [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 8594 | 2018-02-20 | 1.3 | a1028634 | |
 | [HWP_SoundFX](http://aminet.net/dev/hwood/HWP_SoundFX.lha) | ? | PASS (2026-12-06) | 982 | 2026-06-30 | | 94b88613 | |
 | [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 7834 | 2026-05-25 | | d98d023c | |
 | [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 8470 | 2026-05-25 | | 851116bc | |
