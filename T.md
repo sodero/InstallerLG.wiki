@@ -139,6 +139,7 @@
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | PASS | 1980 | 1997-01-05 | 6735087b | 2026-12-05 | |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | PASS | 2023 | 1997-02-25 | e34e6ad7 | 2026-12-05 | |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | PASS | 2370 | 1995-03-21 | 00d63e64 | 2026-12-05 | |
+| [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | ? | PASS | 2349 | 2021-01-20 | 8bbd2003 | 2026-12-06 | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | PASS | 2149 | 1996-09-01 | 84982681 | 2026-12-05 | |
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | FAIL | 2649 | 1999-03-03 | fc43dac6 | 2026-12-05 | Syntax: InstallThor line 1053: unexpected DEFAULT. (+1 more) |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | PASS | 2262 | 2010-05-17 | 859c0f25 | 2026-12-05 | |
