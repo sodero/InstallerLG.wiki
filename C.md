@@ -151,7 +151,7 @@
 | [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | ? | PASS | 9704 | 2008-12-05 | f5d84467 | 2026-12-06 | |
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | ? | PASS | 8465 | 2008-12-05 | ffc54bb3 | 2026-12-06 | |
 | [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | ? | PASS | 9038 | 2008-12-05 | 266ae530 | 2026-12-06 | |
-| [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | FAIL | 9456 | 2008-12-05 | 935cab39 | 2026-12-06 | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
+| [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | PASS | 9456 | 2008-12-05 | 935cab39 | 2026-12-06 | |
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | PASS | 2684 | 1998-01-23 | 0915f976 | 2026-12-06 | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS | 2267 | 1996-04-20 | ae6bdec6 | 2026-12-06 | |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | 2397 | 1996-07-26 | 725b7997 | 2026-12-06 | |
