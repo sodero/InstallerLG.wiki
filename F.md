@@ -53,7 +53,7 @@
 | [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2276 | 2003-02-07 | Unknown | 4681b4b4 | |
 | [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | PASS (2026-12-06) | 2248 | 2003-02-07 | Unknown | cc098be1 | |
 | [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS (2026-12-06) | 2302 | 2003-02-07 | Unknown | ae755f1a | |
-| [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS (2026-12-06) | 2252 | 2003-02-07 | | 3c76df6a | |
+| [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS (2026-12-06) | 2252 | 2003-02-07 | Unknown | 3c76df6a | |
 | [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | PASS (2026-12-06) | 2239 | 2003-02-07 | | 241afc4e | |
 | [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | PASS (2026-12-06) | 2212 | 2003-02-07 | | 35029a00 | |
 | [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | PASS (2026-12-06) | 2220 | 2003-02-07 | | d43203e3 | |
