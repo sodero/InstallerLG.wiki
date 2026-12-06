@@ -152,7 +152,7 @@
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS | 2175 | 1996-10-29 | 3cd85e00 | 2026-12-06 | |
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS | PASS | 2160 | 1998-04-19 | b50c01e5 | 2026-12-06 | |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | 2139 | 1994-10-26 | 4c488604 | 2026-12-06 | |
-| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | 1901 | 1998-10-25 | 7906510a | 2026-12-05 | |
+| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | 1902 | 1998-10-25 | 7906510a | 2026-12-06 | |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | 2255 | 1990-03-05 | 74513660 | 2026-12-05 | |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | 2443 | 1998-06-20 | a7deb103 | 2026-12-05 | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS | 2127 | 1997-04-19 | 16a20c00 | 2026-12-05 | |
