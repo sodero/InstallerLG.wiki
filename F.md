@@ -156,7 +156,7 @@
 | [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | PASS | 3611 | 2013-01-26 | a844e364 | 2026-12-06 | |
 | [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | PASS | 1934 | 2000-07-22 | 935340c2 | 2026-12-06 | |
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | FAIL | 1986 | 1993-10-14 | 48029630 | 2026-12-06 | Syntax: Install-FMQWK line 112: unexpected SAFE. |
-| [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | PASS | 1875 | 1999-02-15 | 9a5fa3d4 | 2026-12-05 | |
+| [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | PASS | 1876 | 1999-02-15 | 9a5fa3d4 | 2026-12-06 | |
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | PASS | 1878 | 2000-02-08 | 450e05be | 2026-12-05 | |
 | [format171](http://aminet.net/util/sys/format171.lha) | ? | PASS | 2376 | 1998-02-28 | 5a04e301 | 2026-12-05 | |
 | [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | ? | PASS | 2266 | 1995-02-01 | a86a2d1d | 2026-12-05 | |
