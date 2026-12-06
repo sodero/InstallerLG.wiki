@@ -13,7 +13,7 @@
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2471 | 1996-11-26 | 1.0 | e917a0fd | |
 | [OctoControlSpeak](http://aminet.net/comm/misc/OctoControlSpeak.lha) | ? | PASS (2026-12-06) | 891 | 2026-07-21 | 0.4 | ec805fcc | |
 | [OctoControlSpeak_EN](http://aminet.net/comm/misc/OctoControlSpeak_EN.lha) | ? | PASS (2026-12-06) | 629 | 2026-07-21 | 0.4 | f9d52054 | |
-| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS (2026-12-06) | 2230 | 1997-12-09 | | c03d9ac2 | |
+| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS (2026-12-06) | 2230 | 1997-12-09 | 0.5 | c03d9ac2 | |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2257 | 1996-03-01 | | 65d213be | |
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS (2020-08-03) | PASS (2026-12-06) | 2109 | 1996-11-13 | | 4e2aff77 | |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | PASS (2026-12-06) | 1985 | 1994-03-03 | | 47305411 | |
