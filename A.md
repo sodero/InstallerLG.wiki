@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
-| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 12051 | 1996-07-07 | | 53f50d25 | |
+| [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 12052 | 1996-07-07 | | 53f50d25 | |
 | [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | SUCCESS (2020-03-15) | PASS (2026-12-06) | 10682 | 1996-01-20 | | 1ee13632 | |
 | [A09-1.45](http://aminet.net/dev/cross/A09-1.45.lha) | ? | PASS (2026-12-06) | 7639 | 2020-11-30 | | f2434ad6 | |
 | [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS (2026-12-06) | 11771 | 1997-12-24 | | a5df9ffe | |
