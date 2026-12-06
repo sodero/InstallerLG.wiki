@@ -116,7 +116,7 @@
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | PASS (2020-07-07) | ? (2026-12-06) | 7696 | 2026-09-04 | 1.6.0.06 | d333b5fa | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | PASS (2023-01-28) | ? | | | Unknown | | Fixed failure (getversion). |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS (2026-12-06) | 1383 | 2001-10-21 | 1.0 | 7d1aa77e | |
-| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | ? | FAIL (2026-12-06) | 1352 | 1997-01-06 | 0.8.2.3 | e4c8e6d7 | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
+| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | ? | PASS (2026-12-06) | 1353 | 1997-01-06 | 0.8.2.3 | e4c8e6d7 | Binary garbage in script. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS (2026-12-06) | 2336 | 2000-02-26 | 2.00 | cefd0f0a | |
 | [Sensei](http://aminet.net/driver/other/Sensei.lha) | ? | PASS (2026-12-06) | 3751 | 2022-12-15 | 1.6 | 247ee42c | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | PASS (2020-10-22) | PASS (2026-12-06) | 1880 | 1997-01-24 | V1.1 | 0ac1cf4c | |
