@@ -129,7 +129,7 @@
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS | 1880 | 1994-03-21 | a71f1f2f | 2026-12-06 | |
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | PASS | 2155 | 2005-03-28 | 7f71e8a6 | 2026-12-06 | |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS | 2474 | 2018-04-17 | 32dea513 | 2026-12-06 | |
-| [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS | 2269 | 2005-02-18 | 2cebe22e | 2026-12-05 | |
+| [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS | 2270 | 2005-02-18 | 2cebe22e | 2026-12-06 | |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS | PASS | 2869 | 2000-02-21 | 9804515f | 2026-12-05 | |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS | 2148 | 1996-06-13 | 14b44d52 | 2026-12-05 | |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | FAIL | 2155 | 1997-01-18 | 68ec6a4d | 2026-12-05 | Syntax: GuideFormat.install line 189: unexpected SET. |
