@@ -104,7 +104,7 @@
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS (2026-12-06) | 2870 | 1999-10-15 | 1.1 | dd3e4ab3 | |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2585 | 1997-03-31 | 1.2 | 3cb92df7 | |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 8148 | 1997-06-06 | 1.3 | f1d160ff | |
-| [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | PASS (2026-12-06) | 2848 | 2000-04-07 | | c4cd3524 | |
+| [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | ? | PASS (2026-12-06) | 2848 | 2000-04-07 | 44.6a | c4cd3524 | |
 | [Convert](http://aminet.net/util/app/Convert.lha) | ? | PASS (2026-12-06) | 7004 | 1995-09-11 | | dbf1e339 | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | PASS (2026-12-06) | 2671 | 2001-09-14 | | f738f41b | |
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | PASS (2026-12-06) | 4902 | 1999-04-23 | | d4fa2a57 | |
