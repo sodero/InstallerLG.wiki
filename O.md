@@ -29,7 +29,7 @@
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS (2026-12-06) | 1940 | 1998-05-28 | 3.9 | 39656e39 | |
 | [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | PASS (2026-12-06) | 1972 | 1998-05-28 | Unknown | 43367503 | |
 | [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | PASS (2026-12-06) | 1930 | 1998-05-28 | 3.9 | 20b7a5ef | |
-| [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | PASS (2026-12-06) | 1949 | 1998-05-28 | | f9b884a9 | |
+| [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | PASS (2026-12-06) | 1949 | 1998-05-28 | 3.9 | f9b884a9 | |
 | [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 8633 | 1997-12-24 | | bb941e9d | |
 | [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | PASS (2026-12-06) | 3034 | 2001-10-03 | | 325389ac | |
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS (2026-12-06) | 2153 | 1994-04-27 | | 5cf412e1 | |
