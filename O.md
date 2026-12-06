@@ -7,7 +7,7 @@
 | [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | ? | PASS (2026-12-06) | 2531 | 2020-04-10 | 2.0 | ef57b477 | |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS (2018-10-31) | ? | | | | | |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS (2026-12-06) | 2618 | 1995-02-11 | Unknown | 899bfc47 | |
-| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2632 | 1995-01-18 | | 769183b2 | |
+| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2632 | 1995-01-18 | Unknown | 769183b2 | |
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS (2026-12-06) | 2606 | 1996-11-20 | | a2e3a2ac | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2278 | 1998-04-12 | | be859055 | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2471 | 1996-11-26 | | e917a0fd | |
