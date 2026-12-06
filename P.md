@@ -167,7 +167,7 @@
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | PASS (2026-12-06) | 2074 | 1995-12-29 | Unknown | 157b8525 | |
 | [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | ? | PASS (2026-12-06) | 1873 | 2023-05-08 | Unknown | 94c6cd65 | |
 | [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | ? | PASS (2026-12-06) | 2411 | 1995-02-15 | Unknown | 74676259 | |
-| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | PASS (2026-12-06) | 2147 | 1996-10-23 | | 1b6bcfda | |
+| [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | PASS (2026-12-06) | 2147 | 1996-10-23 | Unknown | 1b6bcfda | |
 | [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | ? | PASS (2026-12-06) | 2032 | 1996-11-11 | | 1ab6efbb | |
 | [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | ? | PASS (2026-12-06) | 2195 | 1996-11-11 | | fafd1eb2 | |
 | [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | ? | PASS (2026-12-06) | 2008 | 1996-11-11 | | b2161ea5 | |
