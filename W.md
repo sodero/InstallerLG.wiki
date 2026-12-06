@@ -89,7 +89,7 @@
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS (2026-12-06) | 2553 | 1997-06-25 | Unknown | 5d82e931 | |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS (2026-12-06) | 2786 | 2000-05-28 | 5.2 | 0e51f09e | |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2019 | 1997-08-26 | Unknown | 5bf9b398 | |
-| [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 11142 | 2019-03-04 | | ce4ddd04 | |
+| [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 11142 | 2019-03-04 | 6.7 | ce4ddd04 | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 6424 | 2022-07-14 | | 56e554d0 | |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | PASS (2026-12-06) | 2170 | 1997-05-03 | | 47bf93ae | |
 | [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS (2026-12-06) | 2469 | 1998-02-05 | | 0e700a5b | |
