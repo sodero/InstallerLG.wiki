@@ -206,7 +206,7 @@
 | [dis8080.i386-aros](http://aminet.net/dev/cross/dis8080.i386-aros.lha) | ? | PASS (2026-12-06) | 2243 | 2022-01-29 | 2022 | 6bfbb3cb | |
 | [dis8080_OS4](http://aminet.net/dev/cross/dis8080_OS4.lha) | ? | PASS (2026-12-06) | 2301 | 2022-01-29 | 2022 | f17cc997 | |
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2267 | 1997-10-08 | 1.3 | ec9d2c5b | |
-| [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2436 | 2005-07-10 | | fe6ce129 | |
+| [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2436 | 2005-07-10 | 1.1 | fe6ce129 | |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | SUCCESS (2020-07-09) | PASS (2026-12-06) | 4548 | 2015-01-15 | | e737ba73 | |
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | ? | PASS (2026-12-06) | 2598 | 2010-03-11 | | 8d593861 | |
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | ? | PASS (2026-12-06) | 2112 | 2021-01-15 | | 47b54eee | |
