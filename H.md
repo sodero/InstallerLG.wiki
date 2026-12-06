@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
-| [H2_Big_Data](http://aminet.net/game/shoot/H2_Big_Data.lha) | ? | PASS (2026-12-06) | 6394 | 2024-04-29 | | 7de42c63 | |
+| [H2_Big_Data](http://aminet.net/game/shoot/H2_Big_Data.lha) | ? | PASS (2026-12-06) | 6394 | 2024-04-29 | 1.2.0 | 7de42c63 | |
 | [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS (2026-12-06) | 2106 | 1998-11-23 | 1.12 | 28de39b9 | |
 | [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | PASS (2026-12-06) | 2322 | 1996-04-11 | Unknown | 0288b69a | |
 | [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | PASS (2026-12-06) | 2132 | 1995-06-25 | Unknown | 4b444aa5 | |
