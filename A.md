@@ -387,7 +387,7 @@
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS (2026-12-06) | 9572 | 1999-11-28 | 2.0 | 80828b3d | |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS (2026-12-06) | 9924 | 2000-07-05 | 2.0 | 2acbd3fc | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS (2026-12-06) | 9722 | 2000-10-04 | 2.0 | b1dbdff1 | |
-| [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS (2020-03-21) | PASS (2026-12-06) | 10462 | 1998-01-26 | | bd254c46 | |
+| [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS (2020-03-21) | PASS (2026-12-06) | 10462 | 1998-01-26 | Unknown | bd254c46 | |
 | [afind](http://aminet.net/util/misc/afind.lha) | ? | PASS (2026-12-06) | 11998 | 2003-04-27 | | 45f73496 | |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS (2026-12-06) | 9487 | 1994-07-25 | | 2a8b0663 | |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS (2026-12-06) | 25081 | 2008-12-04 | | eed8202c | |
