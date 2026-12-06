@@ -155,7 +155,7 @@
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | ? | PASS | 2354 | 2003-11-30 | e31ceae4 | 2026-12-06 | |
 | [Doom64](http://aminet.net/game/shoot/Doom64.lha) | ? | PASS | 273 | 2026-11-29 | a4b3dc05 | 2026-12-06 | |
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS | 2259 | 1998-04-06 | 96deae72 | 2026-12-06 | |
-| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS | 2222 | 1998-04-08 | 4f673fb0 | 2026-12-05 | |
+| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS | 2223 | 1998-04-08 | 4f673fb0 | 2026-12-06 | |
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS | PASS | 8782 | 1996-07-10 | 3de590d7 | 2026-12-05 | |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS | 2236 | 1995-07-09 | 5b77f31e | 2026-12-05 | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | PASS | 2676 | 1995-06-24 | 4d8886e6 | 2026-12-05 | |
