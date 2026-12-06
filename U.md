@@ -30,7 +30,7 @@
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS (2026-12-06) | 2310 | 1998-07-17 | 1.0 | 48f92ebd | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | PASS (2026-12-06) | 2531 | 1999-02-09 | 1.1 | c6437ecd | |
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2505 | 1997-09-13 | UrlTools Version 1.00 | fbd0dafb | |
-| [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | ? | PASS (2026-12-06) | 2253 | 2026-10-31 | | d2f00938 | |
+| [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | ? | PASS (2026-12-06) | 2253 | 2026-10-31 | 0.5.0 | d2f00938 | |
 | [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 3509 | 2012-08-26 | | 64a276e0 | |
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | PASS (2026-12-06) | 3917 | 1999-04-26 | | f1c8a633 | |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | PASS (2026-12-06) | 3014 | 1999-04-29 | | 287af5da | |
