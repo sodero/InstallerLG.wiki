@@ -143,6 +143,7 @@
 | [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | ? | PASS | 1840 | 2026-02-10 | 7d7df8e8 | 2026-12-06 | |
 | [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | ? | PASS | 7356 | 2020-11-24 | e7eb7cea | 2026-12-06 | |
 | [aamp](http://aminet.net/comm/www/aamp.lha) | ? | PASS | 5342 | 2023-12-21 | 3e53278d | 2026-12-06 | |
+| [abcm2ps.i386-aros](http://aminet.net/mus/misc/abcm2ps.i386-aros.lha) | ? | PASS | 5324 | 2021-07-01 | 1fa3494c | 2026-12-06 | |
 | [afid.i386-aros](http://aminet.net/misc/emu/afid.i386-aros.lha) | ? | PASS | 6550 | 2020-11-18 | 02447f2f | 2026-12-06 | |
 | [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | ? | PASS | 1089 | 2026-03-30 | c15f9bb2 | 2026-12-06 | |
 | [ahidev_4.18](http://aminet.net/dev/misc/ahidev_4.18.lha) | ? | PASS | 1260 | 2026-03-30 | c15f9bb2 | 2026-12-06 | |
