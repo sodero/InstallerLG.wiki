@@ -25,7 +25,7 @@
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | PASS (2026-12-06) | 2124 | 1999-12-19 | 2.19 | 83597f57 | |
 | [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2612 | 1997-06-06 | 1.1 | 5c859506 | |
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2153 | 1993-07-10 | Unknown | a6fa21b1 | |
-| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 14618 | 2026-11-08 | | 014acd24 | |
+| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 14619 | 2026-11-08 | 3.110 | 014acd24 | |
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | PASS (2026-12-06) | 2474 | 1999-07-06 | | 169c574d | |
 | [Viaduct_FR](http://aminet.net/misc/emu/Viaduct_FR.lha) | ? | PASS (2026-12-06) | 871 | 2026-03-30 | | 22083720 | |
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS (2026-12-06) | 2351 | 1996-05-09 | | f24fdca5 | |
