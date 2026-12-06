@@ -83,7 +83,7 @@
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 7354 | 1997-12-01 | 1.0 | e4ada2bb | |
 | [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 7403 | 1997-11-25 | 0.6 | b4df6184 | |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | ? | PASS (2026-12-06) | 2378 | 1996-05-18 | 1.3 | bafaddf9 | |
-| [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS (2020-05-03) | PASS (2026-12-06) | 8735 | 1996-10-04 | | 2a2ecb81 | |
+| [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS (2020-05-03) | PASS (2026-12-06) | 8735 | 1996-10-04 | Unknown | 2a2ecb81 | |
 | [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2926 | 1999-04-02 | 3.2 | 0333c373 | |
 | [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | PASS (2026-12-06) | 9625 | 1995-10-06 | | dc25d001 | |
 | [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS (2020-04-24) | PASS (2026-12-06) | 3005 | 1997-09-19 | 1.11Demo | 3262046c | |
