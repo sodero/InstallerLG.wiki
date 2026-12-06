@@ -133,7 +133,7 @@
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | PASS | 2510 | 1997-02-07 | 0d783c75 | 2026-12-06 | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS | 8108 | 1995-11-13 | da6e2373 | 2026-12-06 | |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | PASS | 2324 | 1997-12-24 | 1d822776 | 2026-12-06 | |
-| [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS | 5961 | 1995-01-05 | eedd7db2 | 2026-12-05 | |
+| [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS | 5962 | 1995-01-05 | eedd7db2 | 2026-12-06 | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | PASS | 5979 | 1995-10-13 | 987688da | 2026-12-05 | |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | 2419 | 2002-09-01 | 032f679f | 2026-12-05 | |
 | [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | 6241 | 2020-03-21 | 9f9bee25 | 2026-12-05 | |
