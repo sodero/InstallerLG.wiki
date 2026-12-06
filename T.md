@@ -118,7 +118,7 @@
 | [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | ? | PASS (2026-12-06) | 2409 | 1995-07-13 | Unknown | 2ff100a4 | |
 | [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | ? | PASS (2026-12-06) | 2450 | 1995-07-13 | Unknown | 604daf63 | |
 | [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | ? | PASS (2026-12-06) | 2439 | 1995-07-13 | Unknown | 9ce040e4 | |
-| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | PASS (2026-12-06) | 1892 | 2003-04-20 | | 8a432006 | |
+| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | ? | PASS (2026-12-06) | 1892 | 2003-04-20 | 1.8 | 8a432006 | |
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | ? | PASS (2026-12-06) | 3222 | 2001-03-24 | | 3a20862b | |
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | PASS (2026-12-06) | 2280 | 2003-11-09 | | 61d6028b | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | ? | PASS (2026-12-06) | 2000 | 1998-01-07 | | fcef69c5 | |
