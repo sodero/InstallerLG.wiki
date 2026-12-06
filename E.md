@@ -87,7 +87,7 @@
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | PASS | 2148 | 1997-01-05 | 1f4de204 | 2026-12-06 | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS | 2148 | 1996-12-21 | 3ec384b9 | 2026-12-06 | |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS | PASS | 2244 | 1997-01-05 | c0de9316 | 2026-12-06 | |
-| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | PASS | 2238 | 1999-12-10 | 8febd0e9 | 2026-12-06 | |
+| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS | PASS | 2239 | 1999-12-10 | 8febd0e9 | 2026-12-06 | |
 | [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | ? | PASS | 5426 | 2021-11-13 | 603be21f | 2026-12-06 | |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | FAIL | 2069 | 1998-12-13 | 7dddd423 | 2026-12-06 | Syntax: install line 682: unexpected SAFE. |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | FAIL | 2251 | 1998-12-09 | 0a8955ba | 2026-12-06 | Syntax: Install line 682: unexpected SAFE. |
