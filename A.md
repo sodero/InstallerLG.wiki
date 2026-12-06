@@ -305,7 +305,7 @@
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2522 | 2000-08-01 | 0.7a | bd073aed | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS (2026-12-06) | 8932 | 1995-08-15 | 330.5 | 89dadab4 | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS (2026-12-06) | 8781 | 1995-08-15 | 330.5 | 101d3123 | |
-| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS (2026-12-06) | 9695 | 2001-03-10 | | b9994733 | |
+| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS (2026-12-06) | 9695 | 2001-03-10 | 1.0 | b9994733 | |
 | [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | PASS (2026-12-06) | 10003 | 1997-05-26 | | d1b90bb9 | |
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | ? | PASS (2026-12-06) | 8292 | 1997-07-23 | | 2a17c46d | |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | ? | PASS (2026-12-06) | 8442 | 1998-01-30 | | cef4a7b9 | |
