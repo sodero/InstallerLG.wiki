@@ -162,7 +162,7 @@
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | PASS | 2351 | 2001-05-15 | 61283b4b | 2026-12-06 | |
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | PASS | 2425 | 2009-10-12 | 89adfc8e | 2026-12-06 | |
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS | PASS | 2693 | 2008-11-13 | 6afff09d | 2026-12-06 | |
-| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | PASS | 2351 | 1997-12-12 | 9b4cce71 | 2026-12-05 | |
+| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | PASS | 2352 | 1997-12-12 | 9b4cce71 | 2026-12-06 | |
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? | 3245 | 2002-08-04 | 7abaaf17 | 2026-12-05 | |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | PASS | 2641 | 1997-03-14 | ccbd9f99 | 2026-12-05 | |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | PASS | 2072 | 1995-12-29 | 157b8525 | 2026-12-05 | |
