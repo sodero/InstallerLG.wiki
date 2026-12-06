@@ -243,7 +243,7 @@
 | [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS (2026-12-06) | 2530 | 1995-04-12 | Unknown | fb1e75cd | |
 | [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS (2026-12-06) | 2251 | 1997-05-12 | Unknown | 4b46d28d | |
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | PASS (2026-12-06) | 1958 | 1997-07-05 | Unknown | 6d4d980d | |
-| [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2518 | 1994-06-23 | | e6022413 | |
+| [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2518 | 1994-06-23 | Unknown | e6022413 | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS (2026-12-06) | 2071 | 1995-02-18 | | acacb839 | |
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS (2026-12-06) | 2214 | 2005-10-01 | | 92b6622d | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS (2026-12-06) | 1768 | 2000-01-04 | | a885b44a | |
