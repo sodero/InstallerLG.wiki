@@ -14,7 +14,7 @@
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS (2026-12-06) | 2807 | 2002-05-11 | 2.7 | 54593604 | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS (2026-12-06) | 2873 | 1999-03-19 | Unknown | a128c6e0 | |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | PASS (2026-12-06) | 2978 | 1996-04-30 | Unknown | b0ad482c | |
-| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 2407 | 2001-03-01 | | 3ff824cd | |
+| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 2407 | 2001-03-01 | 1.0 | 3ff824cd | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 2359 | 1995-06-17 | | 034cc0da | |
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS (2026-12-06) | 2804 | 1999-05-30 | | c4afa3c3 | |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | PASS (2026-12-06) | 2364 | 1998-07-25 | | 4fd32800 | |
