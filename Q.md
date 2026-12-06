@@ -4,7 +4,7 @@
 | [Q2_Modpack1_68k](http://aminet.net/game/shoot/Q2_Modpack1_68k.lha) | ? | PASS | 2583 | 2024-04-30 | c4907be1 | 2026-12-06 | |
 | [Q2_Modpack2](http://aminet.net/game/shoot/Q2_Modpack2.lha) | ? | PASS | 2619 | 2024-04-12 | 5b5c2663 | 2026-12-06 | |
 | [Q2_Modpack2_68k](http://aminet.net/game/shoot/Q2_Modpack2_68k.lha) | ? | PASS | 5128 | 2024-04-30 | 2c6aa9ba | 2026-12-06 | |
-| [Q2_Modpack3](http://aminet.net/game/shoot/Q2_Modpack3.lha) | ? | PASS | 2525 | 2024-04-12 | 1bd64f9e | 2026-12-06 | |
+| [Q2_Modpack3](http://aminet.net/game/shoot/Q2_Modpack3.lha) | ? | PASS | 2527 | 2024-04-12 | 1bd64f9e | 2026-12-06 | |
 | [Q2_Modpack3_68k](http://aminet.net/game/shoot/Q2_Modpack3_68k.lha) | ? | PASS | 2660 | 2024-04-30 | 7bbd7e1e | 2026-12-06 | |
 | [Q2_Modpack4](http://aminet.net/game/shoot/Q2_Modpack4.lha) | ? | PASS | 2493 | 2024-04-12 | 86a28ba9 | 2026-12-06 | |
 | [Q2_Modpack4_68k](http://aminet.net/game/shoot/Q2_Modpack4_68k.lha) | ? | PASS | 4904 | 2024-04-30 | 4da61e10 | 2026-12-06 | |
