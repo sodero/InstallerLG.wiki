@@ -125,7 +125,7 @@
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | PASS (2026-12-06) | 2335 | 2006-02-03 | 2.0 | c87ba1e5 | |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS (2026-12-06) | 2170 | 2006-02-03 | 15.1 | 77d0bf18 | |
 | [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS (2020-10-31) | PASS (2026-12-06) | 5567 | 2024-05-22 | 42.7 | 5b9dc17c | |
-| [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS (2026-12-06) | 2270 | 2001-12-17 | | d3146508 | |
+| [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS (2026-12-06) | 2270 | 2001-12-17 | 1.3 | d3146508 | |
 | [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS (2026-12-06) | 3381 | 2006-02-03 | | 122ae663 | |
 | [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 3150 | 2006-02-03 | | 411287f8 | |
 | [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | PASS (2026-12-06) | 2189 | 1999-05-26 | | 76c5c97e | |
