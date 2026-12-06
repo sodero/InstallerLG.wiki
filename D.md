@@ -164,7 +164,7 @@
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | 2145 | 1995-03-20 | 550205a2 | 2026-12-06 | |
 | [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | ? | PASS | 2050 | 2022-11-17 | 65787c57 | 2026-12-06 | |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | 2535 | 1994-01-08 | a048ad49 | 2026-12-06 | |
-| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS | 2538 | 2002-01-20 | 7e514b72 | 2026-12-05 | |
+| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS | 2539 | 2002-01-20 | 7e514b72 | 2026-12-06 | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | 2530 | 2001-01-29 | 3bba1772 | 2026-12-05 | |
 | [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | ? | PASS | 3552 | 2024-10-01 | 70821ed7 | 2026-12-06 | |
 | [DropBox-Handler](http://aminet.net/comm/net/DropBox-Handler.lha) | ? | PASS | 874 | 2026-10-12 | 13ef562d | 2026-12-06 | |
