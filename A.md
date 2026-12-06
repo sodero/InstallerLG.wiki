@@ -272,7 +272,7 @@
 | [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 6859 | 1998-10-28 | Unknown | 093b7a31 | |
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS (2019-12-26) | PASS (2026-12-06) | 7509 | 2010-04-23 | V1.4 | eb8fae05 | |
 | [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS (2020-02-08) | PASS (2026-12-06) | 9866 | 1996-04-30 | Unknown | ae48c63d | |
-| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | PASS (2026-12-06) | 7434 | 1995-12-07 | | 402d30af | |
+| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | PASS (2026-12-06) | 7434 | 1995-12-07 | Unknown | 402d30af | |
 | [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7976 | 1995-12-07 | | 57143d68 | |
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | PASS (2026-12-06) | 7690 | 1995-12-07 | | a3b52e02 | |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | PASS (2026-12-06) | 7498 | 1995-09-12 | | 2240a2b7 | |
