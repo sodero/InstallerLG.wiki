@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | PASS (2026-12-06) | 2487 | 1996-03-06 | Unknown | 44bdd5fe | |
 | [E-UAEReactionItaCat](http://aminet.net/misc/emu/E-UAEReactionItaCat.lha) | ? | PASS (2026-12-06) | 243 | 2026-11-09 | 1.0 | d0677974 | |
-| [E-UAEReactionItaCat](http://aminet.net/util/misc/E-UAEReactionItaCat.lha) | ? | PASS (2026-12-06) | 256 | 2026-10-31 | | f1f02163 | |
+| [E-UAEReactionItaCat](http://aminet.net/util/misc/E-UAEReactionItaCat.lha) | ? | PASS (2026-12-06) | 256 | 2026-10-31 | 2.0 | f1f02163 | |
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | PASS (2026-12-06) | 2258 | 2018-06-27 | | acad51a3 | |
 | [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | PASS (2026-12-06) | 2332 | 2018-06-27 | | d56514da | |
 | [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 7549 | 1994-12-09 | | af008218 | |
