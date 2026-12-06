@@ -132,7 +132,7 @@
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | ? | PASS (2026-12-06) | 7474 | 2021-10-24 | 42.00 | 6909493d | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. |
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | PASS (2026-12-06) | 2266 | 1995-03-27 | Unknown | 1f427792 | |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | PASS (2026-12-06) | 1971 | 2001-05-15 | 1.01 | da763e8f | |
-| [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | ? | PASS (2026-12-06) | 506 | 2026-05-16 | | dcc12549 | |
+| [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | ? | PASS (2026-12-06) | 506 | 2026-05-16 | 1.0 | dcc12549 | |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS (2026-12-06) | 2167 | 1994-11-30 | | 297d8ee0 | |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 4159 | 1998-12-08 | | 919ee3fd | |
 | [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS (2026-12-06) | 2092 | 1997-12-24 | | 51b89e8b | |
