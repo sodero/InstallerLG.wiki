@@ -104,7 +104,7 @@
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | 2290 | 2002-05-25 | 02bc186f | 2026-12-06 | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | PASS | 2230 | 1997-08-09 | 3c3cc273 | 2026-12-06 | |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | PASS | 2926 | 2011-12-24 | 85898fca | 2026-12-06 | |
-| [FlashMandelNG_OS4](http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha) | ? | PASS | 10531 | 2026-10-19 | 6070bf65 | 2026-12-06 | |
+| [FlashMandelNG_OS4](http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha) | ? | PASS | 10532 | 2026-10-19 | 6070bf65 | 2026-12-06 | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | PASS | 7071 | 2002-01-27 | 69a42fea | 2026-12-06 | |
 | [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | SUCCESS | PASS | 7809 | 2004-03-01 | 6e22b4c2 | 2026-12-05 | Sound isn't supported. |
 | [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | ? | FAIL | 1072 | 2026-09-07 | 5964d1d0 | 2026-12-06 | Syntax: Install line 895: unexpected REBOOT, expecting SYM. (+1 more) |
