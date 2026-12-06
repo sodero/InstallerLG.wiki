@@ -213,7 +213,7 @@
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS | 7653 | 1996-10-18 | cc05c319 | 2026-12-06 | |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | PASS | 8037 | 1995-02-06 | 0aca1528 | 2026-12-06 | |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | 5790 | 2000-01-07 | c9ec7b46 | 2026-12-06 | |
-| [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | 2848 | 2000-02-26 | 840bd5a6 | 2026-12-05 | |
+| [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | 2849 | 2000-02-26 | 840bd5a6 | 2026-12-06 | |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | PASS | 2546 | 1996-05-14 | f0736c10 | 2026-12-05 | |
 | [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | ? | PASS | 2401 | 2005-02-18 | 4adf640f | 2026-12-05 | |
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | 3176 | 1996-08-16 | 2e92fb25 | 2026-12-05 | |
