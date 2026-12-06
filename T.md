@@ -30,7 +30,7 @@
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | PASS | 2070 | 1997-04-02 | b8369ebd | 2026-12-06 | |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | PASS | 2036 | 1998-01-26 | a477feee | 2026-12-06 | |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | PASS | 2221 | 1995-11-14 | 183abef2 | 2026-12-06 | |
-| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | PASS | 3014 | 2023-05-14 | e8d4189e | 2026-12-05 | |
+| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | PASS | 3015 | 2023-05-14 | e8d4189e | 2026-12-06 | |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | PASS | 2098 | 1995-03-13 | 19f3e0a0 | 2026-12-05 | |
 | [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | ? | PASS | 2038 | 1995-03-13 | 36d489d3 | 2026-12-05 | |
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | PASS | 8058 | 1997-12-24 | cb92411b | 2026-12-05 | |
