@@ -175,6 +175,7 @@
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | 2889 | 2000-12-17 | e53aebeb | 2026-12-05 | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | 4277 | 2000-04-19 | 276f7144 | 2026-12-05 | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | FAIL | 3717 | 2001-11-01 | 2e1fdc07 | 2026-12-05 | Syntax: Install_SoftCinema line 379: unexpected CAT. |
+| [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | ? | PASS | 4447 | 2025-04-21 | 81d32b08 | 2026-12-06 | |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | | | | | |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | 2535 | 2000-01-22 | e61a4324 | 2026-12-05 | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | 2139 | 1997-04-26 | a05b8ba0 | 2026-12-05 | |
