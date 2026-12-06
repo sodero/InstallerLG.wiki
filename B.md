@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
-| [BAH](http://aminet.net/text/edit/BAH.lha) | ? | PASS (2026-12-06) | 9025 | 1999-09-08 | | fc7aeffc | |
+| [BAH](http://aminet.net/text/edit/BAH.lha) | ? | PASS (2026-12-06) | 9025 | 1999-09-08 | 3.6 | fc7aeffc | |
 | [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | PASS (2026-12-06) | 7779 | 1997-12-28 | | 4bece8a1 | |
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS (2026-12-06) | 8015 | 1998-02-06 | | 53f180f6 | |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS (2026-12-06) | 7816 | 1998-02-06 | | cd645baf | |
