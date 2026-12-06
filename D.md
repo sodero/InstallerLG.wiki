@@ -212,7 +212,7 @@
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | ? | PASS (2026-12-06) | 2112 | 2021-01-15 | 40.8 | 47b54eee | |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | ? | PASS (2026-12-06) | 2161 | 1993-07-27 | Unknown | 0cfef20c | |
 | [dma043](http://aminet.net/game/role/dma043.lha) | ? | PASS (2026-12-06) | 2281 | 1995-06-30 | Unknown | e203f82e | |
-| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? (2026-12-06) | 2600 | 2026-09-25 | | 3dde24a3 | |
+| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? (2026-12-06) | 2600 | 2026-09-25 | 1.0.7b (beta-test version) | 3dde24a3 | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS (2026-12-06) | 2118 | 1999-07-15 | | 6fcff02e | |
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | ? | PASS (2026-12-06) | 2214 | 2020-11-19 | | 0fb7f622 | |
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS (2026-12-06) | 2115 | 1996-09-03 | | d81b06d6 | |
