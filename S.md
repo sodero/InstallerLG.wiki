@@ -49,7 +49,7 @@
 | [ST25th-Patch](http://aminet.net/game/patch/ST25th-Patch.lha) | ? | PASS (2026-12-06) | 312 | 2026-10-03 | 1.2 | 11a2ad27 | |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | PASS (2026-12-06) | 2429 | 1998-05-02 | 3.2b | 2b65c1ed | |
 | [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | PASS (2026-12-06) | 2581 | 1998-07-08 | | 645300dd | |
-| [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | ? | PASS (2026-12-06) | 2411 | 1998-08-19 | | 1fd19f90 | |
+| [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | ? | PASS (2026-12-06) | 2411 | 1998-08-19 | 3.4 | 1fd19f90 | |
 | [STFax3035Upd](http://aminet.net/comm/misc/STFax3035Upd.lha) | ? | PASS (2026-12-06) | 2248 | 1998-10-13 | | 1b135124 | |
 | [STFax3036Upd](http://aminet.net/comm/misc/STFax3036Upd.lha) | ? | PASS (2026-12-06) | 2290 | 1998-12-07 | | 1446aa75 | |
 | [STFax3036bUpd](http://aminet.net/comm/misc/STFax3036bUpd.lha) | ? | PASS (2026-12-06) | 2327 | 1998-12-12 | | af109863 | |
