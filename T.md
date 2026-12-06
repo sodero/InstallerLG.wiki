@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [T-Net](http://aminet.net/comm/misc/T-Net.lha) | Unknown | PASS (2026-12-06) | 2500 | 2001-12-30 | 1.3 | |
 | [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | Unknown | PASS (2026-12-06) | 2444 | 2001-03-24 | 1.0 | |
-| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | Unknown | FAIL (2026-12-06) | 3189 | 2012-01-23 | 1.26 | Syntax: TA-Install line 248: (delete) has options but no file name. |
+| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | Unknown | PASS (2026-12-06) | 3189 | 2012-01-23 | 1.26 | |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | Unknown | PASS (2026-12-06) | 2148 | 1995-12-07 | TAFileTagger 1.1.6 | |
 | [TB-303](http://aminet.net/mus/misc/TB-303.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2431 | 1997-12-12 | Unknown | |
 | [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | Unknown | Unknown | | | Unknown | |
