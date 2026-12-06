@@ -129,7 +129,7 @@
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | PASS | 2737 | 1995-10-19 | e3e79cd6 | 2026-12-06 | |
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS | 7733 | 2001-06-05 | f6f54fa6 | 2026-12-06 | |
 | [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | ? | PASS | 897 | 2026-03-20 | ff430f68 | 2026-12-06 | |
-| [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | 2406 | 2001-11-01 | 3a960b8d | 2026-12-05 | |
+| [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS | 2407 | 2001-11-01 | 3a960b8d | 2026-12-06 | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS | PASS | 2510 | 1997-02-07 | 0d783c75 | 2026-12-06 | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS | 8106 | 1995-11-13 | da6e2373 | 2026-12-05 | |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | PASS | 2323 | 1997-12-24 | 1d822776 | 2026-12-05 | |
