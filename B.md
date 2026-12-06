@@ -80,6 +80,7 @@
 | [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS | 8623 | 2003-04-27 | e0b166e0 | 2026-12-05 | |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | PASS | 8566 | 1994-11-01 | b23a234e | 2026-12-05 | |
 | [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | ? | PASS | 2442 | 2021-10-29 | ab99b6bf | 2026-12-06 | |
+| [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | ? | PASS | 3869 | 2022-02-12 | 38924794 | 2026-12-06 | |
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS | 7467 | 1998-10-07 | ec952d62 | 2026-12-05 | |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | 7392 | 1998-10-07 | f1270b69 | 2026-12-05 | |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | ? | PASS | 97 | 2026-11-30 | ecc47217 | 2026-12-06 | |
