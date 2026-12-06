@@ -66,7 +66,7 @@
 | [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | ? | PASS (2026-12-06) | 2606 | 2008-05-23 | Unknown | 659ab357 | |
 | [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | ? | PASS (2026-12-06) | 2440 | 1997-10-20 | Unknown | 269412ae | |
 | [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | ? | PASS (2026-12-06) | 3110 | 2008-05-18 | Unknown | c62f25c2 | |
-| [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | FAIL (2026-12-06) | 3042 | 2008-05-18 | Unknown | e637d2a1 | Syntax: Opus_Patch581-582 line 106: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
+| [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | PASS (2026-12-06) | 3043 | 2008-05-18 | Unknown | e637d2a1 | |
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | PASS (2026-12-06) | 2287 | 1996-09-11 | Unknown | 4275fa80 | |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | PASS (2026-12-06) | 2071 | 1998-10-14 | Unknown | d4f23548 | |
 | [DRemind](http://aminet.net/util/time/DRemind.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 3204 | 2009-02-03 | 1.72 (Prefs Ed v2.72) | c2ce7034 | |
