@@ -11,7 +11,7 @@
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS | PASS | 8027 | 1995-08-19 | 9563aa27 | 2026-12-06 | |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS | 2676 | 1996-05-28 | 16036b94 | 2026-12-06 | |
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | PASS | 7266 | 1997-12-10 | 48c1e42e | 2026-12-06 | |
-| [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | ? | PASS | 7859 | 1998-06-04 | c16e652b | 2026-12-06 | (infos) in (tackon). |
+| [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | ? | PASS | 7859 | 1998-06-04 | c16e652b | 2026-12-06 | |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | ? | PASS | 7564 | 2002-03-24 | 9ef0ef42 | 2026-12-06 | |
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | PASS | 7499 | 2003-01-09 | 3bdf7bcc | 2026-12-06 | |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | PASS | 8301 | 1999-02-22 | b2073843 | 2026-12-06 | |
