@@ -178,4 +178,4 @@
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | PASS (2026-12-06) | 3230 | 2010-09-18 | 3.2 (XMP 3.2.0) | 2f4db45e | |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | PASS (2026-12-06) | 2629 | 2002-10-13 | 1.00 | 458916be | |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | ? | PASS (2026-12-06) | 2597 | 2000-12-17 | 0.82 | 5558f4ab | |
-| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | PASS (2026-12-06) | 2545 | 1996-11-11 | | 88e2a45c | |
+| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | ? | PASS (2026-12-06) | 2545 | 1996-11-11 | 4.03 | 88e2a45c | |
