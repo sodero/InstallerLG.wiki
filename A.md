@@ -299,7 +299,7 @@
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS (2026-12-06) | 6825 | 2004-03-08 | Unknown | 4cc9f1fe | |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | PASS (2026-12-06) | 10632 | 1999-08-31 | Unknown | fc0ed5b8 | |
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS (2026-12-06) | 2195 | 1994-03-22 | Unknown | 5930fc62 | |
-| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS (2026-12-06) | 3916 | 2001-03-30 | | d2fad1b6 | |
+| [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS (2026-12-06) | 3916 | 2001-03-30 | 1.0 | d2fad1b6 | |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | PASS (2026-12-06) | 3871 | 2001-11-11 | | 5a5022ac | |
 | [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 3005 | 2001-04-02 | | 4a76e253 | |
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2522 | 2000-08-01 | | bd073aed | |
