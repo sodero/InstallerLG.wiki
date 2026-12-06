@@ -130,7 +130,7 @@
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | 2003 | 2001-12-30 | 644be2b8 | 2026-12-06 | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | PASS | 2229 | 1999-06-29 | 64357c71 | 2026-12-06 | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | PASS | 2146 | 1994-03-09 | ada51d5e | 2026-12-06 | |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | ? | PASS | 13080 | 1996-08-24 | 28e06a60 | 2026-12-06 | (set) embedded in (choices). |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | ? | PASS | 13080 | 1996-08-24 | 28e06a60 | 2026-12-06 | |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | ? | PASS | 2206 | 1995-03-23 | 6c0453ae | 2026-12-06 | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | 2433 | 1996-07-13 | 7d94c5a2 | 2026-12-06 | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | 2362 | 2001-01-17 | 0944900f | 2026-12-06 | |
