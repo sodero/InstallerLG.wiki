@@ -4,7 +4,7 @@
 | [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | ? | PASS (2026-12-06) | 2635 | 1996-06-05 | 37.11 | 05cb7b0d | |
 | [SCANdalItaCat](http://aminet.net/driver/other/SCANdalItaCat.lha) | ? | PASS (2026-12-06) | 2107 | 2025-05-17 | 1.0 | dc29bc35 | |
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 3032 | 2026-11-11 | 1.1 | 38a18097 | |
-| [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2863 | 1996-10-17 | | 2735d95d | |
+| [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2863 | 1996-10-17 | Unknown | 2735d95d | |
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | PASS (2026-12-06) | 2315 | 1997-12-24 | | fc3693ed | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? (2026-12-06) | 3981 | 1995-01-18 | | 172583cf | |
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 3135 | 1999-12-13 | | f5bacda6 | |
