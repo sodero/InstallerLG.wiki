@@ -143,7 +143,7 @@
 | [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | PASS (2026-12-06) | 2083 | 1997-05-24 | Unknown | 1c2b4039 | |
 | [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2149 | 2001-12-06 | 1.4 | c4f602f8 | |
 | [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2004 | 1998-09-18 | 0.46 | 36d4003a | |
-| [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | PASS (2026-12-06) | 2152 | 1995-12-16 | | 8cb648de | |
+| [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | PASS (2026-12-06) | 2152 | 1995-12-16 | Unknown | 8cb648de | |
 | [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2278 | 1997-02-06 | | 07b68db3 | |
 | [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | ? | PASS (2026-12-06) | 2182 | 1998-12-04 | | f3c45194 | |
 | [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | PASS (2026-12-06) | 2672 | 1996-06-14 | | 80f2d873 | |
