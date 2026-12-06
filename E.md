@@ -126,7 +126,7 @@
 | [emutools.i386-aros](http://aminet.net/misc/emu/emutools.i386-aros.lha) | ? | PASS (2026-12-06) | 2473 | 2020-11-27 | 1.1 | bca8b4c9 | |
 | [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS (2026-12-06) | 1918 | 1998-05-13 | Unknown | 83ce6f29 | |
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS (2026-12-06) | 2189 | 2000-01-11 | 2.1 | b2b18fb2 | |
-| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS (2026-12-06) | 2043 | 1997-09-15 | | 42ffccba | |
+| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS (2026-12-06) | 2043 | 1997-09-15 | 4.4 | 42ffccba | |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | PASS (2026-12-06) | 2006 | 1997-09-15 | | 42ffccba | |
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2718 | 2006-08-18 | | 348e74f2 | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS (2020-07-09) | PASS (2026-12-06) | 3124 | 2005-04-20 | | 9ab7aad8 | |
