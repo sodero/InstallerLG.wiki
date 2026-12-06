@@ -12,7 +12,7 @@
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | PASS | 2004 | 2001-10-11 | c6965a53 | 2026-12-06 | |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS | 2055 | 2001-10-11 | 91edb5cb | 2026-12-06 | |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? | 1864 | 1995-04-28 | dc101753 | 2026-12-06 | |
-| [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | FAIL | 1861 | 1995-04-28 | 9d3b88ce | 2026-12-05 | Syntax: Install-GenMailer line 87: unexpected SET. |
+| [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | FAIL | 1862 | 1995-04-28 | 9d3b88ce | 2026-12-06 | Syntax: Install-GenMailer line 87: unexpected SET. |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | PASS | 2749 | 2003-11-16 | 32b4d4be | 2026-12-05 | |
 | [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | ? | PASS | 2667 | 2021-01-06 | 25186bdf | 2026-12-06 | |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | PASS | 9761 | 2017-05-18 | 4555dce6 | 2026-12-05 | |
