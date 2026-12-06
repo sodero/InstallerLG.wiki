@@ -151,7 +151,7 @@
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | PASS (2020-07-18) | PASS (2026-12-06) | 2108 | 2002-06-09 | 0.04 | 9340f087 | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS (2026-12-06) | 2421 | 2005-02-18 | 2.1 | c9b16488 | |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS (2026-12-06) | 2180 | 1995-09-30 | Unknown | 02f86a72 | |
-| [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | | | Unknown | | |
+| [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | | | Unknown | | Syntax: not tested, no longer on Aminet (checked 2026-12-06). |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS (2026-12-06) | 2276 | 1997-08-24 | Unknown | 54f36321 | |
 | [translator42](http://aminet.net/util/libs/translator42.lha) | ? | PASS (2026-12-06) | 5629 | 1995-06-30 | Unknown | 3eb7bc44 | |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | PASS (2026-12-06) | 2951 | 1995-08-26 | Unknown | fa3db78d | |
