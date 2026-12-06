@@ -77,7 +77,7 @@
 | [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | 2282 | 1995-12-17 | 16e849b0 | 2026-12-06 | |
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS | 2423 | 1996-10-03 | 52677fa6 | 2026-12-06 | |
 | [Envoy_FR](http://aminet.net/comm/net/Envoy_FR.lha) | ? | PASS | 2542 | 2023-04-29 | 2dfa8dba | 2026-12-06 | |
-| [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | 1932 | 1997-12-14 | 51fa2850 | 2026-12-06 | |
+| [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | 1933 | 1997-12-14 | 51fa2850 | 2026-12-06 | |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | PASS | 1989 | 1994-11-18 | 950ca028 | 2026-12-06 | |
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | 2127 | 1996-06-27 | d8b9759c | 2026-12-06 | |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | 2135 | 1995-08-21 | e4774c23 | 2026-12-06 | |
