@@ -161,7 +161,7 @@
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | 2839 | 2002-07-25 | b03392b6 | 2026-12-06 | |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | 1973 | 1997-03-20 | 2280e9a9 | 2026-12-06 | |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | 2244 | 1999-11-14 | c2252aa3 | 2026-12-06 | |
-| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | 2208 | 1996-06-02 | 99fb38b7 | 2026-12-05 | |
+| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | 2209 | 1996-06-02 | 99fb38b7 | 2026-12-06 | |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS | 2185 | 1997-11-22 | 75b47629 | 2026-12-05 | |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | 1774 | 1997-07-24 | 18994670 | 2026-12-05 | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | FAIL | 2134 | 1997-04-09 | 6560f4ca | 2026-12-05 | Unterminated (dest). Syntax: Install line 99: unexpected '(', expecting ')'. |
