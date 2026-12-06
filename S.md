@@ -17,7 +17,7 @@
 | [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | ? | PASS (2026-12-06) | 2669 | 2021-01-06 | 1.0 | 25186bdf | |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 9765 | 2017-05-18 | 1.5 | 4555dce6 | |
 | [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2486 | 2000-11-17 | 1.0.8pre | 01347fde | |
-| [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS (2026-12-06) | 2394 | 2000-08-18 | | a58195f5 | |
+| [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS (2026-12-06) | 2394 | 2000-08-18 | 1.0pre | a58195f5 | |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | PASS (2026-12-06) | 2028 | 1996-04-03 | | c144cab7 | |
 | [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2402 | 1998-06-12 | | 2a1c5bd6 | |
 | [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | ? | PASS (2026-12-06) | 2929 | 1998-06-12 | | a9e8edba | |
