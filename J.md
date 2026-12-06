@@ -13,7 +13,7 @@
 | [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2235 | 1997-04-19 | 1.0 | 8cb55789 | |
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | PASS (2026-12-06) | 1887 | 1997-01-19 | 4.6 | a6c9e34e | |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS (2026-12-06) | 3813 | 1993-08-22 | Unknown | 192863dc | |
-| [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 2705 | 2020-03-17 | | 7c05431c | |
+| [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 2705 | 2020-03-17 | 1.1 | 7c05431c | |
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS (2026-12-06) | 1991 | 1997-12-24 | | 504f7473 | |
 | [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2405 | 2008-05-18 | | fc2cfcbb | |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS (2026-12-06) | 2060 | 2002-08-06 | | 486c084c | |
