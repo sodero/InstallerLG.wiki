@@ -5,7 +5,7 @@
 | [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | ? | PASS (2026-12-06) | 2485 | 2017-09-10 | 1.1 | c896c528 | |
 | [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | ? | PASS (2026-12-06) | 2435 | 2017-09-10 | 1.1 | 1e735a22 | |
 | [IBrowse1.02-1.1-68020](http://aminet.net/comm/www/IBrowse1.02-1.1-68020.lha) | ? | PASS (2026-12-06) | 2444 | 2017-09-10 | 1.1 | 6a7b6cb1 | |
-| [IBrowse1.1-1.11-68000](http://aminet.net/comm/www/IBrowse1.1-1.11-68000.lha) | ? | PASS (2026-12-06) | 2405 | 2017-09-10 | | 163143b2 | |
+| [IBrowse1.1-1.11-68000](http://aminet.net/comm/www/IBrowse1.1-1.11-68000.lha) | ? | PASS (2026-12-06) | 2406 | 2017-09-10 | 1.11 | 163143b2 | |
 | [IBrowse1.1-1.11-68020](http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha) | ? | PASS (2026-12-06) | 2480 | 2017-09-10 | | ad18ab33 | |
 | [IBrowse1.x-1.22-68000](http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha) | ? | PASS (2026-12-06) | 2620 | 2017-09-10 | | aac16843 | |
 | [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | ? | PASS (2026-12-06) | 2820 | 2017-09-10 | | bd45cae4 | |
