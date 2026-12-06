@@ -71,7 +71,7 @@
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | PASS | 1950 | 1999-05-03 | d37b819e | 2026-12-06 | |
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS | 2119 | 1995-05-16 | 7a3be9c2 | 2026-12-06 | |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | PASS | 2148 | 2000-09-06 | 314d4694 | 2026-12-06 | |
-| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | PASS | 2255 | 2000-11-22 | 1de089e7 | 2026-12-05 | |
+| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | PASS | 2256 | 2000-11-22 | 1de089e7 | 2026-12-06 | |
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | 2187 | 2000-11-22 | a810377f | 2026-12-05 | |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | PASS | 2054 | 1994-10-13 | d1b4a2d6 | 2026-12-05 | |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | PASS | 45172 | 2026-11-22 | 8e66c03a | 2026-12-05 | |
