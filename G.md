@@ -77,7 +77,7 @@
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | ? | PASS (2026-12-06) | 574 | 2026-10-13 | 0.2 | f2a6174e | |
 | [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | ? | PASS (2026-12-06) | 436 | 2026-10-15 | 0.2 | ccc6b0a7 | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS (2026-12-06) | 3037 | 1999-06-07 | 1.4 | bc961cf1 | |
-| [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS (2026-12-06) | 3107 | 1997-09-28 | | 25ff32ec | |
+| [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS (2026-12-06) | 3107 | 1997-09-28 | Unknown | 25ff32ec | |
 | [GloomReforged](http://aminet.net/game/shoot/GloomReforged.lha) | ? | PASS (2026-12-06) | 2263 | 2026-10-19 | | b4b378ec | |
 | [GloomTrainer](http://aminet.net/game/patch/GloomTrainer.lha) | ? | PASS (2026-12-06) | 2726 | 2020-05-18 | | fa745e1c | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 1719 | 1997-01-17 | | 318f222e | |
