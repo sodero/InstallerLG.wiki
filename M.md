@@ -349,7 +349,7 @@
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL (2026-12-06) | 2509 | 1998-09-30 | 1.13 | e43b8d0f | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS (2026-12-06) | 2790 | 2002-06-16 | Unknown | 1cd428eb | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS (2026-12-06) | 2239 | 2002-06-16 | Unknown | d160a416 | |
-| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS (2026-12-06) | 2598 | 2006-02-03 | | f0e33129 | |
+| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS (2026-12-06) | 2599 | 2006-02-03 | 12.3 | f0e33129 | |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2792 | 2006-02-03 | | f7fb3d4e | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | PASS (2026-12-06) | 2989 | 2006-02-03 | | f6396a9a | |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS (2026-12-06) | 2358 | 2005-07-10 | | 12237771 | |
