@@ -23,7 +23,7 @@
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | PASS | 2356 | 2000-07-22 | e6bc5b10 | 2026-12-06 | |
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | FAIL | 2138 | 1994-12-17 | aac06d5c | 2026-12-06 | Syntax: Install KLS line 55: unexpected HELP. |
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | 2812 | 1998-03-25 | f0b10e4d | 2026-12-06 | |
-| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | 2189 | 1999-12-04 | b96360ad | 2026-12-05 | |
+| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | 2190 | 1999-12-04 | b96360ad | 2026-12-06 | |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS | 2301 | 2000-10-29 | 2f31b543 | 2026-12-05 | |
 | [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | 2320 | 2000-06-28 | c51ebb13 | 2026-12-05 | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS | 2502 | 1999-01-06 | d1969eae | 2026-12-05 | |
