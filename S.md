@@ -276,7 +276,7 @@
 | [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2900 | 1999-05-26 | Unknown | e01b4762 | |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2627 | 2005-12-14 | 0.94 | 6099443f | |
 | [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3890 | 1998-02-14 | Unknown | 34f06df2 | |
-| [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2532 | 1996-10-29 | | ff9f39e1 | |
+| [SysLog](http://aminet.net/util/moni/SysLog.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2532 | 1996-10-29 | 1.20 | ff9f39e1 | |
 | [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | ? | PASS (2026-12-06) | 2288 | 1996-10-05 | | a42e551f | |
 | [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | ? | PASS (2026-12-06) | 3113 | 2001-05-05 | | 05838277 | |
 | [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | SUCCESS (2020-06-27) | PASS (2026-12-06) | 2549 | 2019-02-22 | | d6136ce9 | |
