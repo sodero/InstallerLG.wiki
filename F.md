@@ -118,7 +118,7 @@
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | 2249 | 1998-09-26 | 85f3fe18 | 2026-12-06 | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | PASS | 2566 | 2020-03-10 | 009c7850 | 2026-12-06 | |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | PASS | 3429 | 2001-12-15 | 97df94a1 | 2026-12-06 | |
-| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | ? | FAIL | 2260 | 2000-11-08 | 361b9407 | 2026-12-05 | (all) in (dest). Syntax: Install line 104: unexpected '(', expecting ')'. |
+| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | ? | FAIL | 2261 | 2000-11-08 | 361b9407 | 2026-12-06 | (all) in (dest). Syntax: Install line 104: unexpected '(', expecting ')'. |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS | 2767 | 1998-07-18 | 0cc501b3 | 2026-12-05 | |
 | [French](http://aminet.net/text/misc/French.lha) | ? | PASS | 2142 | 1996-05-03 | a90e2851 | 2026-12-05 | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | PASS | 3104 | 1996-11-20 | 44510ebe | 2026-12-05 | |
