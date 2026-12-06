@@ -366,7 +366,7 @@
 | [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | ? | PASS | 2039 | 1997-02-25 | f6980362 | 2026-12-06 | |
 | [strange68K](http://aminet.net/comm/www/strange68K.lha) | ? | PASS | 3475 | 2026-07-01 | ebd375ee | 2026-12-06 | |
 | [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | SUCCESS | PASS | 3401 | 2024-02-03 | e2f8a29d | 2026-12-06 | |
-| [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS | 5620 | 2020-12-21 | 7d4e5b49 | 2026-12-06 | |
+| [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS | 5621 | 2020-12-21 | 7d4e5b49 | 2026-12-06 | |
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | ? | PASS | 2571 | 2009-08-11 | 05d881f9 | 2026-12-06 | |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | PASS | 2770 | 1997-03-02 | d101b609 | 2026-12-06 | |
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | 2122 | 2005-02-18 | 261b25f4 | 2026-12-06 | |
