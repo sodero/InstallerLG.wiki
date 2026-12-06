@@ -13,7 +13,7 @@ Installers tested with InstallerLG. Each page has one row per package:
   in the Comment column, after `Syntax:`. The date of the last syntax test
   follows in parentheses.
 * **Downloads**: download count, when the row was last tested.
-* **Released**: the package's release date, i.e. how old it is.
+* **Released**: the package's release date.
 * **Version**: the package's version (the `Version:` field of its readme);
   Unknown when it can't be found, as for many older packages.
 * **Checksum**: the first 8 hex digits of the SHA-256 of the archive that was
