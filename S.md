@@ -165,7 +165,7 @@
 | [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | PASS (2026-12-06) | 1990 | 1996-12-29 | Unknown | 711c8c88 | |
 | [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | PASS (2026-12-06) | 2050 | 1996-12-29 | Unknown | 4f3537ed | |
 | [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | ? | PASS (2026-12-06) | 2005 | 1997-09-05 | 1.5 | 46cd9e60 | |
-| [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2107 | 1996-02-07 | | 5b981fdc | |
+| [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2107 | 1996-02-07 | 1.23 | 5b981fdc | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | PASS (2026-12-06) | 2265 | 1995-05-11 | | 5a86176a | |
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2961 | 2020-03-20 | | af2567de | |
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2890 | 2000-01-03 | | 0a95ca47 | Sound isn't supported. |
