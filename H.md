@@ -74,7 +74,7 @@
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | ? | PASS | 682 | 2026-11-22 | 133fc146 | 2026-12-06 | |
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | ? | PASS | 2569 | 2022-12-05 | b40b78d0 | 2026-12-06 | |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | ? | PASS | 2320 | 2024-02-21 | 40381cc2 | 2026-12-06 | |
-| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | 2528 | 1997-06-15 | 2578a6f7 | 2026-12-06 | |
+| [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | 2529 | 1997-06-15 | 2578a6f7 | 2026-12-06 | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | 2244 | 2000-04-20 | bd11b918 | 2026-12-06 | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | 2363 | 1998-05-18 | 0d236c2e | 2026-12-06 | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | 2193 | 1998-05-18 | d23a570e | 2026-12-06 | |
