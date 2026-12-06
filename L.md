@@ -30,7 +30,7 @@
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS (2026-12-06) | 2345 | 1996-03-24 | 1.0 | e54627d0 | |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS (2026-12-06) | 2132 | 1999-09-06 | 1.5 | 6f3d5b06 | |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2399 | 1999-09-06 | | 729e9b61 | |
-| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? (2026-12-06) | 7561 | 1995-01-18 | | c1afba0d | |
+| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? (2026-12-06) | 7561 | 1995-01-18 | 2.0 | c1afba0d | |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | PASS (2026-12-06) | 2628 | 1998-10-28 | | 3218cb8f | |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS (2020-05-10) | PASS (2026-12-06) | 2270 | 1997-01-05 | | f8bcb86d | |
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2121 | 1997-10-13 | | 9c3033c3 | |
