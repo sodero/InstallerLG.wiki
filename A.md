@@ -386,7 +386,7 @@
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | 7576 | 1996-07-10 | f7048fb7 | 2026-12-06 | |
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | 9580 | 2000-05-11 | 33a56856 | 2026-12-06 | |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | 9568 | 1999-11-28 | 80828b3d | 2026-12-06 | |
-| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | 9920 | 2000-07-05 | 2acbd3fc | 2026-12-05 | |
+| [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | 9922 | 2000-07-05 | 2acbd3fc | 2026-12-06 | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | 9717 | 2000-10-04 | b1dbdff1 | 2026-12-05 | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | 10460 | 1998-01-26 | bd254c46 | 2026-12-05 | |
 | [afind](http://aminet.net/util/misc/afind.lha) | ? | FAIL | 11994 | 2003-04-27 | 45f73496 | 2026-12-05 | (infos) in (copyfiles). Syntax: AFind.install line 795: unexpected INFOS, expecting ALL. |
