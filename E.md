@@ -33,7 +33,7 @@
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | PASS (2026-12-06) | 2160 | 1999-04-19 | 2.0 | 550f0fcb | |
 | [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | PASS (2026-12-06) | 2337 | 1995-06-28 | Unknown | 91ddd2b6 | |
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | PASS (2026-12-06) | 2516 | 2007-09-23 | 1.0 | eae1d500 | |
-| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | PASS (2026-12-06) | 2902 | 2007-05-03 | | d3bae6e0 | |
+| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | PASS (2026-12-06) | 2902 | 2007-05-03 | Berruguete | d3bae6e0 | |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS (2026-12-06) | 2547 | 2007-04-04 | | fff76bd0 | |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | PASS (2026-12-06) | 2830 | 2007-02-16 | | e8f1f207 | |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS (2026-12-06) | 2415 | 2006-11-12 | | de37a4ed | |
