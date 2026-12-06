@@ -82,7 +82,7 @@
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 8568 | 1994-11-01 | Unknown | b23a234e | |
 | [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | ? | PASS (2026-12-06) | 2443 | 2021-10-29 | 2.4 | ab99b6bf | |
 | [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | ? | PASS (2026-12-06) | 3872 | 2022-02-12 | 1.5 | 38924794 | |
-| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS (2026-12-06) | 7470 | 1998-10-07 | | ec952d62 | |
+| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS (2026-12-06) | 7470 | 1998-10-07 | Unknown | ec952d62 | |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS (2026-12-06) | 7395 | 1998-10-07 | | f1270b69 | |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | ? | PASS (2026-12-06) | 104 | 2026-11-30 | | ecc47217 | |
 | [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | ? | PASS (2026-12-06) | 3732 | 2022-02-13 | | 2ecefe69 | |
