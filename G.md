@@ -89,7 +89,7 @@
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2632 | 2003-09-21 | 1.1 | 1038892f | |
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS (2026-12-06) | 2169 | 1995-12-05 | Unknown | f38306b2 | |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2149 | 1994-05-19 | Unknown | 32a69b9b | |
-| [Golem](http://aminet.net/biz/misc/Golem.lha) | ? | FAIL (2026-12-06) | 1957 | 2023-02-02 | | 1345d996 | Syntax: Rozpakuj line 215: unexpected ')', expecting end of file. |
+| [Golem](http://aminet.net/biz/misc/Golem.lha) | ? | FAIL (2026-12-06) | 1957 | 2023-02-02 | 1.4 | 1345d996 | Syntax: Rozpakuj line 215: unexpected ')', expecting end of file. |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS (2026-12-06) | 2636 | 1998-01-09 | | 71e68268 | |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS (2026-12-06) | 1893 | 1995-12-21 | | 125a3ad5 | |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS (2020-05-05) | PASS (2026-12-06) | 2616 | 1999-01-23 | | 6b4fc747 | |
