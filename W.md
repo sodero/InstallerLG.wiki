@@ -84,7 +84,7 @@
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS | 4175 | 2012-09-26 | 127d2d44 | 2026-12-06 | |
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS | 6671 | 2012-09-26 | 547275b8 | 2026-12-06 | |
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | ? | PASS | 367 | 2026-11-29 | 6c70f08e | 2026-12-06 | |
-| [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | ? | PASS | 267 | 2026-11-29 | 04fffe70 | 2026-12-06 | |
+| [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | ? | PASS | 268 | 2026-11-29 | 04fffe70 | 2026-12-06 | |
 | [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | ? | PASS | 260 | 2026-11-29 | 325387da | 2026-12-06 | |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | 2552 | 1997-06-25 | 5d82e931 | 2026-12-06 | |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | 2786 | 2000-05-28 | 0e51f09e | 2026-12-06 | |
