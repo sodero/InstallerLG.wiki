@@ -331,7 +331,7 @@
 | [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7831 | 1996-02-28 | Unknown | e3bbce82 | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS (2026-12-06) | 2433 | 1995-07-30 | Unknown | 61d07c24 | |
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS (2026-12-06) | 11286 | 2007-02-18 | 1.4 | b32e62bc | |
-| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS (2026-12-06) | 9481 | 1995-06-22 | | e2b33968 | |
+| [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS (2026-12-06) | 9481 | 1995-06-22 | Unknown | e2b33968 | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS (2026-12-06) | 6506 | 2001-04-17 | | 90bada3c | |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 6662 | 1998-08-28 | | ae1ff782 | |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | PASS (2026-12-06) | 3121 | 2000-08-22 | | 80847848 | |
