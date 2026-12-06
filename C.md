@@ -100,7 +100,7 @@
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | 2355 | 2001-02-04 | a5a7dca7 | 2026-12-06 | |
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | ? | PASS | 2483 | 2025-05-17 | 493fa2e2 | 2026-12-06 | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS | 2460 | 1995-07-07 | 71956b3a | 2026-12-06 | |
-| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | PASS | 2280 | 2000-01-04 | 54d74a2e | 2026-12-05 | |
+| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | PASS | 2281 | 2000-01-04 | 54d74a2e | 2026-12-06 | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS | 2869 | 1999-10-15 | dd3e4ab3 | 2026-12-05 | |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS | PASS | 2583 | 1997-03-31 | 3cb92df7 | 2026-12-05 | |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | SUCCESS | PASS | 8143 | 1997-06-06 | f1d160ff | 2026-12-05 | |
