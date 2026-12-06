@@ -250,7 +250,7 @@
 | [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | ? | PASS | 1906 | 2023-05-08 | 328eb6a0 | 2026-12-06 | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | 2063 | 1994-10-12 | 61aa7650 | 2026-12-06 | |
 | [ps3b3](http://aminet.net/text/dtp/ps3b3.lha) | ? | PASS | 1898 | 2023-05-08 | 2fedba3d | 2026-12-06 | |
-| [ps3ba1](http://aminet.net/text/dtp/ps3ba1.lha) | ? | PASS | 2011 | 2023-05-08 | 28efcc82 | 2026-12-06 | |
+| [ps3ba1](http://aminet.net/text/dtp/ps3ba1.lha) | ? | PASS | 2012 | 2023-05-08 | 28efcc82 | 2026-12-06 | |
 | [ps3btu](http://aminet.net/text/dtp/ps3btu.lha) | ? | PASS | 1766 | 2023-05-08 | 2963ba0d | 2026-12-06 | |
 | [ps3c](http://aminet.net/text/dtp/ps3c.lha) | ? | PASS | 1875 | 2023-05-08 | e051ad38 | 2026-12-06 | |
 | [ps3d](http://aminet.net/text/dtp/ps3d.lha) | ? | PASS | 1861 | 2023-05-08 | 817342a0 | 2026-12-06 | |
