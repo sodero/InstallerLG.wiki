@@ -208,7 +208,7 @@
 | [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 10348 | 1998-09-08 | 0.9.9 Gamma 10 68040 | fd7d90b6 | |
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 9539 | 2002-11-24 | 1.1.1 PPC | 2848ef12 | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS (2026-12-06) | 8132 | 1997-08-18 | 1.10 | 09d70e3a | |
-| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 8788 | 2019-06-28 | | 81bb9432 | |
+| [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 8788 | 2019-06-28 | 4.8 | 81bb9432 | |
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 10375 | 1996-05-03 | | b3d460f1 | |
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 9337 | 1995-07-10 | | 902ddd78 | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS (2026-12-06) | 8275 | 1997-03-01 | | a9ebafc3 | |
