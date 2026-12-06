@@ -19,7 +19,7 @@
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | PASS (2026-12-06) | 2026 | 1996-05-14 | Unknown | 6c6ad4cb | |
 | [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2103 | 1997-08-31 | 3.7 | 63cc352e | |
 | [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 3635 | 1998-04-30 | 1.2 | 0e346683 | |
-| [xSysInfo](http://aminet.net/util/moni/xSysInfo.lha) | ? | PASS (2026-12-06) | 2332 | 2026-10-07 | | 68222971 | |
+| [xSysInfo](http://aminet.net/util/moni/xSysInfo.lha) | ? | PASS (2026-12-06) | 2334 | 2026-10-07 | 0.12.0 | 68222971 | |
 | [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS (2020-07-01) | PASS (2026-12-06) | 14431 | 2017-10-29 | | 670678c7 | |
 | [xad_PackDir](http://aminet.net/dev/src/xad_PackDir.lha) | ? | PASS (2026-12-06) | 1858 | 2025-09-12 | | 69ed38e6 | |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 3496 | 2014-04-07 | | b6b4f783 | |
