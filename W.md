@@ -46,7 +46,7 @@
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | PASS (2026-12-06) | 2593 | 1997-02-17 | Unknown | 44b4b577 | |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS (2026-12-06) | 2705 | 1999-10-17 | Unknown | 930a7e01 | |
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | PASS (2026-12-06) | 2002 | 1997-09-15 | | ab8e79d5 | |
-| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? (2026-12-06) | 2802 | 2000-06-21 | | 32cea5c4 | |
+| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? (2026-12-06) | 2802 | 2000-06-21 | 2.4 | 32cea5c4 | |
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | ? | PASS (2026-12-06) | 3525 | 2026-02-01 | | df86cd52 | |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | ? | PASS (2026-12-06) | 2481 | 1998-10-28 | | 546cadaa | |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | ? | PASS (2026-12-06) | 2018 | 2001-08-01 | | 1de66439 | |
