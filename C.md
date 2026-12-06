@@ -206,7 +206,7 @@
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS | 2319 | 1994-11-11 | 11765fd6 | 2026-12-06 | |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | FAIL | 2091 | 1997-10-05 | eef41f72 | 2026-12-06 | Syntax: InstallCNet_Dist line 616: unexpected HELP. |
 | [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | | | | | |
-| [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | 1894 | 1995-09-07 | dc180506 | 2026-12-05 | |
+| [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | 1895 | 1995-09-07 | dc180506 | 2026-12-06 | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | ? | | | | | |
 | [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | ? | PASS | 5646 | 2024-02-28 | 029d3bf9 | 2026-12-06 | |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | 2628 | 1997-09-27 | 7aaa946f | 2026-12-05 | |
