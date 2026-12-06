@@ -356,7 +356,7 @@
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | PASS | 11193 | 1997-12-24 | 65c67a80 | 2026-12-06 | |
 | [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS | PASS | 2449 | 1997-05-03 | 83464372 | 2026-12-06 | |
 | [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS | PASS | 2697 | 2000-07-08 | 9d0144c6 | 2026-12-06 | |
-| [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | PASS | 7599 | 1995-12-29 | bedfb8f7 | 2026-12-05 | |
+| [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | PASS | 7601 | 1995-12-29 | bedfb8f7 | 2026-12-06 | |
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS | 9051 | 1995-05-08 | fdf421ee | 2026-12-05 | |
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | 9224 | 1995-10-10 | dc943f96 | 2026-12-05 | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | ? | PASS | 7960 | 1997-02-24 | 31abae74 | 2026-12-05 | |
