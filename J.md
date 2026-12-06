@@ -16,7 +16,7 @@
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | PASS | 2705 | 2020-03-17 | 7c05431c | 2026-12-06 | |
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS | 1988 | 1997-12-24 | 504f7473 | 2026-12-05 | |
 | [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS | PASS | 2404 | 2008-05-18 | fc2cfcbb | 2026-12-05 | |
-| [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS | 2059 | 2002-08-06 | 486c084c | 2026-12-05 | |
+| [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS | 2060 | 2002-08-06 | 486c084c | 2026-12-06 | |
 | [jasspa-memacs](http://aminet.net/text/edit/jasspa-memacs.lha) | ? | PASS | 2220 | 2022-07-05 | b68a1aeb | 2026-12-06 | |
 | [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS | 2481 | 1996-10-10 | e832de2c | 2026-12-05 | |
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL | 3285 | 1994-12-13 | 3f6ea0b3 | 2026-12-05 | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
