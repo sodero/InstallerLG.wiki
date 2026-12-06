@@ -204,7 +204,7 @@
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS (2026-12-06) | 7971 | 2002-11-06 | Unknown | 79cff26c | |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2794 | 2000-04-10 | 5.6 (09/04/2000) | 473a3c7f | |
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS (2026-12-06) | 2319 | 1994-11-11 | Unknown | 11765fd6 | |
-| [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | PASS (2026-12-06) | 2091 | 1997-10-05 | | eef41f72 | |
+| [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | PASS (2026-12-06) | 2091 | 1997-10-05 | Unknown | eef41f72 | |
 | [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | | | | | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 1895 | 1995-09-07 | | dc180506 | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS (2018-10-25) | ? | | | | | |
