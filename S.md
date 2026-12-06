@@ -305,7 +305,7 @@
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS (2026-12-06) | 2622 | 2002-05-24 | 2.18 beta | ace35ab1 | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS (2026-12-06) | 2186 | 1997-07-29 | 1.8 | 2cdc1237 | |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS (2026-12-06) | 2325 | 2001-01-24 | 40.18 | 0d397a1f | |
-| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2559 | 2020-04-08 | | a52edd44 | |
+| [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2559 | 2020-04-08 | 1.1.0 | a52edd44 | |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS (2026-12-06) | 3778 | 2007-08-23 | | d12ce953 | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | PASS (2026-12-06) | 2063 | 1998-01-22 | | aa767090 | |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS (2026-12-06) | 1880 | 1996-11-24 | | f5a171a0 | |
