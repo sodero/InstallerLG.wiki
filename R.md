@@ -49,7 +49,7 @@
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | PASS | 2198 | 1996-06-24 | bb234dec | 2026-12-06 | |
 | [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | PASS | 2114 | 1993-04-19 | e5a7d52a | 2026-12-06 | |
 | [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | ? | PASS | 229 | 2026-11-09 | 375ba0b6 | 2026-12-06 | |
-| [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | ? | PASS | 911 | 2026-03-21 | 49549d82 | 2026-12-06 | |
+| [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | ? | PASS | 913 | 2026-03-21 | 49549d82 | 2026-12-06 | |
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | ? | PASS | 3529 | 2023-04-29 | c7eb7992 | 2026-12-06 | |
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | ? | FAIL | 11264 | 2026-10-31 | 3753ea16 | 2026-12-06 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | ? | FAIL | 13981 | 2026-11-03 | f55d93d5 | 2026-12-06 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
