@@ -130,7 +130,7 @@
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | ? | PASS (2026-12-06) | 3518 | 2007-12-25 | 0.11 | a86adbf7 | |
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | PASS (2026-12-06) | 1951 | 1997-06-24 | Unknown | ea8588f4 | |
 | [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | ? (2026-12-06) | 2395 | 2001-06-10 | 0.32 | c6c41939 | |
-| [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | PASS (2026-12-06) | 2031 | 1995-03-17 | | a6cd188c | |
+| [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | PASS (2026-12-06) | 2031 | 1995-03-17 | Unknown | a6cd188c | |
 | [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | PASS (2026-12-06) | 1891 | 1995-03-21 | | 178efd5b | |
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | PASS (2026-12-06) | 2190 | 1995-05-30 | | 6b8bda2a | |
 | [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | PASS (2026-12-06) | 3197 | 2005-07-30 | | 4b7baf39 | |
