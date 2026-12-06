@@ -412,7 +412,7 @@
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS (2020-05-06) | PASS (2026-12-06) | 9500 | 1998-06-24 | 0.7 | e05aa7d1 | |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS (2026-12-06) | 10148 | 2000-01-02 | 1.86 | 3efa73c8 | |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS (2026-12-06) | 11894 | 1995-12-17 | Unknown | a8f23e3a | |
-| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | PASS (2026-12-06) | 10085 | 2001-12-30 | | bea45d12 | |
+| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | PASS (2026-12-06) | 10085 | 2001-12-30 | 2.2 | bea45d12 | |
 | [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS (2026-12-06) | 8367 | 2000-07-06 | | 9e0bf62a | |
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS (2026-12-06) | 6889 | 1995-04-01 | | 13563ff4 | |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS (2026-12-06) | 3057 | 1998-10-21 | | 1cf40775 | |
