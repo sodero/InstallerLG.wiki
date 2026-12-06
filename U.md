@@ -27,7 +27,7 @@
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS (2026-12-06) | 2431 | 1999-09-10 | 1.6 | 13a3ba6a | |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS (2026-12-06) | 2490 | 2000-07-05 | Unknown | 0b1c1b1b | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | PASS (2026-12-06) | 2146 | 1996-09-02 | V2.0 DEMO | 3836f465 | |
-| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS (2026-12-06) | 2310 | 1998-07-17 | | 48f92ebd | |
+| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS (2026-12-06) | 2310 | 1998-07-17 | 1.0 | 48f92ebd | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | ? | PASS (2026-12-06) | 2531 | 1999-02-09 | | c6437ecd | |
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2504 | 1997-09-13 | | fbd0dafb | |
 | [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | ? | PASS (2026-12-06) | 2253 | 2026-10-31 | | d2f00938 | |
