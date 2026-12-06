@@ -101,7 +101,7 @@
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | 2083 | 1998-02-14 | ceeea7cd | 2026-12-06 | Syntax: InstallDT line 38: unexpected SYM, expecting ')' at '#datatype'. |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | 2549 | 1997-02-14 | fb3a0bb8 | 2026-12-06 | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | 3517 | 2026-03-20 | 311dc7a7 | 2026-12-06 | |
-| [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | 2156 | 1994-10-25 | f856bbc8 | 2026-12-05 | |
+| [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | 2157 | 1994-10-25 | f856bbc8 | 2026-12-06 | |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | PASS | 2050 | 1995-12-13 | 253e1df9 | 2026-12-05 | |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS | 2215 | 1997-06-06 | 1b0ac196 | 2026-12-05 | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | PASS | 2097 | 1994-02-03 | 5cd9675c | 2026-12-05 | |
