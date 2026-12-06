@@ -20,7 +20,7 @@
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS (2026-12-06) | 1989 | 2002-05-09 | 1.3.3 | 0d75a9e7 | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 2290 | 2006-01-01 | 1.4.4 beta | c3abb809 | |
 | [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 2336 | 2000-03-24 | 2.1 | 741a8950 | |
-| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS (2020-08-03) | PASS (2026-12-06) | 2600 | 1997-05-21 | | 1947a08b | |
+| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS (2020-08-03) | PASS (2026-12-06) | 2600 | 1997-05-21 | 2.4 | 1947a08b | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS (2018-10-25) | PASS (2026-12-06) | 5406 | 2018-01-18 | | 0aa62aa3 | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS (2026-12-06) | 2106 | 1995-08-15 | | 159c71b9 | |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2430 | 1998-07-08 | | 8791df7f | |
