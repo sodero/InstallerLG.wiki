@@ -46,7 +46,7 @@
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS (2026-12-06) | 1917 | 1999-05-24 | 3.12 | 13c449f4 | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS (2026-12-06) | 7752 | 2000-09-11 | Unknown | 746ab30f | |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE (2020-08-11) | PASS (2026-12-06) | 8601 | 1998-12-03 | Unknown | d24b903d | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
-| [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | PASS (2026-12-06) | 7633 | 1998-11-25 | | e399a6bd | |
+| [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | PASS (2026-12-06) | 7633 | 1998-11-25 | Unknown | e399a6bd | |
 | [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | ? | PASS (2026-12-06) | 6934 | 1997-05-15 | | f9d1d390 | |
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | ? | PASS (2026-12-06) | 8175 | 1997-03-05 | | d34c8639 | |
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | PASS (2026-12-06) | 8437 | 1998-12-09 | | d56ce292 | |
