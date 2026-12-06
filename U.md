@@ -32,7 +32,7 @@
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | SUCCESS | PASS | 2504 | 1997-09-13 | fbd0dafb | 2026-12-06 | |
 | [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | ? | PASS | 2250 | 2026-10-31 | d2f00938 | 2026-12-06 | |
 | [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | PASS | 3509 | 2012-08-26 | 64a276e0 | 2026-12-06 | |
-| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | FAIL | 3916 | 1999-04-26 | f1c8a633 | 2026-12-05 | Syntax: Install line 20: unexpected NOT. |
+| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | PASS | 3917 | 1999-04-26 | f1c8a633 | 2026-12-06 | |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | FAIL | 3013 | 1999-04-29 | 287af5da | 2026-12-05 | Syntax: Install line 20: unexpected NOT. |
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | PASS | 2696 | 1999-06-02 | aa0fec83 | 2026-12-05 | |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | ? | PASS | 2514 | 1995-09-03 | b72ceba8 | 2026-12-05 | |
