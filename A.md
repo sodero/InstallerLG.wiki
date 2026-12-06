@@ -25,7 +25,7 @@
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS (2026-12-06) | 8520 | 1997-08-09 | | 2efcc843 | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | PASS (2026-12-06) | 10732 | 1995-12-15 | | 829d1d22 | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 10182 | 1999-07-23 | v1.41 | ade91dec | |
-| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS (2026-12-06) | 9827 | 1999-05-23 | | da07c0c7 | |
+| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS (2026-12-06) | 9827 | 1999-05-23 | v2.0517 | da07c0c7 | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | PASS (2026-12-06) | 6665 | 1998-06-10 | | 50e1f7d3 | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | PASS (2026-12-06) | 9732 | 2000-04-10 | | b83a4420 | |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL (2026-12-06) | 10571 | 1997-09-17 | | 5de7232f | Syntax: InstallAEP line 197: unexpected '+', expecting '(' or ')'. |
