@@ -54,7 +54,7 @@
 | [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | ? | PASS (2026-12-06) | 419 | 2026-11-21 | 1.5 (14.11.2026) | 3240de02 | |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | PASS (2026-12-06) | 2563 | 2000-06-10 | Unknown | 7655e7bf | |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2012 | 1997-05-21 | v1.04 | 3f8d2e4e | |
-| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS (2026-12-06) | 1916 | 2000-10-10 | | ce75205e | |
+| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS (2026-12-06) | 1916 | 2000-10-10 | 1.1 (10.2000) | ce75205e | |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 1949 | 2000-07-05 | 2.01 | b75feec2 | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS (2026-12-06) | 2299 | 1996-01-11 | | e8b76636 | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 2494 | 2020-04-04 | | fdba5060 | |
