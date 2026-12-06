@@ -416,7 +416,7 @@
 | [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS | 8367 | 2000-07-06 | 9e0bf62a | 2026-12-06 | |
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS | 6889 | 1995-04-01 | 13563ff4 | 2026-12-06 | |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS | 3057 | 1998-10-21 | 1cf40775 | 2026-12-06 | |
-| [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | 10165 | 1998-10-20 | e6c575d6 | 2026-12-06 | |
+| [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | 10169 | 1998-10-20 | e6c575d6 | 2026-12-06 | |
 | [amirc](http://aminet.net/comm/irc/amirc.lha) | ? | PASS | 13867 | 2000-06-26 | 7cfb7b0b | 2026-12-06 | |
 | [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS | 2988 | 1998-01-23 | 7b44ffa6 | 2026-12-06 | |
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS | 9131 | 2002-05-25 | a84680d0 | 2026-12-06 | |
