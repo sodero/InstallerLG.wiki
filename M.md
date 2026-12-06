@@ -232,7 +232,7 @@
 | [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS (2026-12-06) | 2249 | 1997-08-22 | Unknown | eb523972 | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 2420 | 2000-03-25 | 1.1 Beta 1 | 1ba9917e | |
 | [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2473 | 1997-06-24 | 1.0 | 92a3d980 | |
-| [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | PASS (2026-12-06) | 2752 | 1997-06-06 | | b40c97ca | |
+| [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | PASS (2026-12-06) | 2752 | 1997-06-06 | 1.7 | b40c97ca | |
 | [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2342 | 1996-11-10 | | 676650d5 | |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | PASS (2026-12-06) | 1937 | 1998-04-28 | | 8ca9b8a6 | |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | PASS (2026-12-06) | 2061 | 1995-11-10 | | 73a57f22 | |
