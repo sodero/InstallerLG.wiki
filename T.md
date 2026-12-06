@@ -13,7 +13,7 @@
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | ? | PASS | 2383 | 1996-06-30 | 3ac23386 | 2026-12-06 | |
 | [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | ? | PASS | 2363 | 1996-06-30 | 53c22bfe | 2026-12-06 | |
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | PASS | 2708 | 1996-01-21 | 44cb64e6 | 2026-12-06 | |
-| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | PASS | 2044 | 1999-09-01 | 6b79fdf7 | 2026-12-05 | |
+| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | PASS | 2045 | 1999-09-01 | 6b79fdf7 | 2026-12-06 | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | PASS | 4202 | 1998-05-11 | bc7fb9fa | 2026-12-05 | |
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | PASS | 2600 | 1996-08-21 | d89db7bd | 2026-12-05 | |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | ? | PASS | 2307 | 1997-09-16 | 293a1050 | 2026-12-05 | |
