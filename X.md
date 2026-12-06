@@ -36,7 +36,7 @@
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS | PASS | 4748 | 2001-05-15 | c61f5c56 | 2026-12-06 | |
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | ? | PASS | 2619 | 1994-11-30 | 2aea7fe3 | 2026-12-06 | |
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | PASS | 4007 | 2014-08-26 | 6ab754f9 | 2026-12-06 | |
-| [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS | 20914 | 2003-10-18 | 4147a2b2 | 2026-12-06 | |
+| [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS | 20921 | 2003-10-18 | 4147a2b2 | 2026-12-06 | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | PASS | 3060 | 2014-09-12 | 05d5774e | 2026-12-06 | |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | PASS | 1987 | 1995-04-17 | 2e0fd6bc | 2026-12-06 | |
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | 2365 | 1997-04-25 | 71166429 | 2026-12-06 | |
