@@ -48,7 +48,7 @@
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS (2026-12-06) | 1708 | 1998-12-10 | 1.0 | a223655b | |
 | [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS (2026-12-06) | 1687 | 1998-12-11 | 1.0 | 95f473cd | |
 | [unlzx-2.16.i386-aros](http://aminet.net/util/arc/unlzx-2.16.i386-aros.lha) | ? | PASS (2026-12-06) | 2427 | 2021-02-01 | 2.16 | 19b3089d | |
-| [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | ? | PASS (2026-12-06) | 496 | 2026-11-20 | | 3fe44bca | |
+| [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | ? | PASS (2026-12-06) | 496 | 2026-11-20 | Unknown | 3fe44bca | |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS (2026-12-06) | 2070 | 1997-03-31 | | dd7e333e | |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | ? | PASS (2026-12-06) | 2113 | 1997-03-25 | | 050f813b | |
 | [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2330 | 2002-02-08 | | 2dba2b7e | |
