@@ -107,7 +107,7 @@
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS | 2724 | 1997-02-19 | 734b11df | 2026-12-06 | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS | 1843 | 1999-10-28 | b8101c17 | 2026-12-06 | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS | 1841 | 1999-11-18 | ebe7d233 | 2026-12-06 | |
-| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | 1984 | 1996-06-08 | 1c00e25a | 2026-12-05 | |
+| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS | 1985 | 1996-06-08 | 1c00e25a | 2026-12-06 | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS | PASS | 2142 | 1994-05-06 | 44ffd6eb | 2026-12-05 | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL | 2135 | 2000-08-29 | 6326b958 | 2026-12-05 | Syntax: Install_HDPP line 92: unexpected SYM at 'source='. (+1 more) |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS | 2391 | 2003-03-23 | f107c2b3 | 2026-12-05 | |
