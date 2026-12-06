@@ -162,7 +162,7 @@
 | [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | ? | PASS (2026-12-06) | 2267 | 1995-02-01 | Unknown | a86a2d1d | |
 | [fpc-3.2.2-arm-aros](http://aminet.net/dev/lang/fpc-3.2.2-arm-aros.lha) | ? | PASS (2026-12-06) | 2663 | 2021-05-23 | 3.2.2 | 0df515cb | |
 | [fpc-3.2.2-i386-aros](http://aminet.net/dev/lang/fpc-3.2.2-i386-aros.lha) | ? | PASS (2026-12-06) | 3042 | 2021-05-23 | | 3cf9744f | |
-| [fpc-3.2.2-m68k-amiga](http://aminet.net/dev/lang/fpc-3.2.2-m68k-amiga.lha) | ? | PASS (2026-12-06) | 3359 | 2021-05-23 | | 3ebe3d12 | |
+| [fpc-3.2.2-m68k-amiga](http://aminet.net/dev/lang/fpc-3.2.2-m68k-amiga.lha) | ? | PASS (2026-12-06) | 3359 | 2021-05-23 | 3.2.2 | 3ebe3d12 | |
 | [fpc-3.2.2-ppc-amiga](http://aminet.net/dev/lang/fpc-3.2.2-ppc-amiga.lha) | ? | PASS (2026-12-06) | 2858 | 2021-05-23 | | a8059eb2 | |
 | [fpc-3.2.2-ppc-morphos](http://aminet.net/dev/lang/fpc-3.2.2-ppc-morphos.lha) | ? | PASS (2026-12-06) | 2837 | 2021-05-23 | | f7ef21ef | |
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS (2020-06-29) | ? | | | | | |
