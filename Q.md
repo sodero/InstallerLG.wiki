@@ -29,7 +29,7 @@
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | PASS | 2165 | 1995-09-03 | 3b2adf58 | 2026-12-06 | |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS | 2410 | 1993-12-03 | d267b7f6 | 2026-12-06 | |
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS | PASS | 3028 | 2013-07-06 | eaab3a81 | 2026-12-06 | |
-| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | 2652 | 2002-08-18 | 688c1168 | 2026-12-06 | |
+| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS | 2654 | 2002-08-18 | 688c1168 | 2026-12-06 | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS | 2903 | 2011-11-24 | f10fe0fa | 2026-12-06 | |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS | 1946 | 1993-09-03 | e128b802 | 2026-12-06 | |
 | [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | PASS | 2001 | 1999-05-24 | a3883ef1 | 2026-12-06 | |
