@@ -6,17 +6,19 @@ archive:
 * **Execution**: full run of the installer. SUCCESS means that it ran to the
   end and the installed result was checked and found OK. FAILURE otherwise,
   ? if not tested yet.
+* **Executed**: date of that full run (when the result was entered), empty
+  while Execution is ?. Older dates come from the history of this wiki.
 * **Syntax**: `Installer <script> SYNTAX`, the script is parsed but nothing is
   executed. PASS if every installer script in the archive parses, FAIL if any
   of them has a syntax error, ? if not tested or not testable (no installer
   script found, archive not available). The first syntax error is noted last
   in the Comment column, after `Syntax:`.
+* **Checked**: date of the last syntax test.
 * **Downloads**: download count on Aminet, when the row was last tested.
 * **Released**: the package's date on Aminet, i.e. how old it is.
 * **Checksum**: the first 8 hex digits of the SHA-256 of the archive that was
   tested (`sha256sum Name.lha | cut -c1-8`). A new value means the archive on
   Aminet has been replaced.
-* **Tested**: date of the last syntax test.
 
 Execution is reset to ? when the archive is replaced, or when the syntax test
 starts failing, since the old result no longer applies. Comments are kept.
