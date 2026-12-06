@@ -144,7 +144,7 @@
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | ? | PASS | 6013 | 2018-08-10 | bac6b3de | 2026-12-06 | |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | ? | PASS | 2413 | 2020-12-11 | a231f70d | 2026-12-06 | |
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | ? | PASS | 3280 | 2026-03-21 | e40237b3 | 2026-12-06 | |
-| [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | ? | PASS | 336 | 2026-11-20 | 0130f8cd | 2026-12-06 | |
+| [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | ? | PASS | 337 | 2026-11-20 | 0130f8cd | 2026-12-06 | |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | ? | PASS | 423 | 2026-10-15 | a93814a7 | 2026-12-06 | |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | ? | PASS | 289 | 2026-10-25 | 776b7e9b | 2026-12-06 | |
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | ? | FAIL | 16725 | 2026-10-07 | 1b4ae4d7 | 2026-12-06 | Syntax: Install-AmigaGPT line 217: unexpected '(', expecting ')'. |
