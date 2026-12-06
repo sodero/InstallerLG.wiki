@@ -211,7 +211,7 @@
 | [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | ? | PASS | 5646 | 2024-02-28 | 029d3bf9 | 2026-12-06 | |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | 2629 | 1997-09-27 | 7aaa946f | 2026-12-06 | |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS | 7653 | 1996-10-18 | cc05c319 | 2026-12-06 | |
-| [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | PASS | 8036 | 1995-02-06 | 0aca1528 | 2026-12-05 | |
+| [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | PASS | 8037 | 1995-02-06 | 0aca1528 | 2026-12-06 | |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | 5789 | 2000-01-07 | c9ec7b46 | 2026-12-05 | |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | ? | PASS | 2848 | 2000-02-26 | 840bd5a6 | 2026-12-05 | |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | ? | PASS | 2546 | 1996-05-14 | f0736c10 | 2026-12-05 | |
