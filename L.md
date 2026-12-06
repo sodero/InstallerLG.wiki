@@ -6,7 +6,7 @@
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS (2026-12-06) | 2877 | 2007-03-18 | Unknown | be55bc3d | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | PASS (2026-12-06) | 2103 | 1996-07-01 | Unknown | c463624e | |
 | [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | ? | PASS (2026-12-06) | 2216 | 2025-06-24 | 1.30 | b4dc4c87 | |
-| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 3405 | 1998-11-07 | | 01b2e904 | |
+| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 3405 | 1998-11-07 | 3.20 | 01b2e904 | |
 | [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | ? | PASS (2026-12-06) | 2701 | 2026-03-22 | | f407cdbc | |
 | [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | ? | PASS (2026-12-06) | 3545 | 2026-03-22 | | 9c139142 | |
 | [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | ? | PASS (2026-12-06) | 790 | 2026-03-22 | | 082f172f | |
