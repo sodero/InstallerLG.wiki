@@ -85,7 +85,7 @@
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | 2141 | 1998-12-01 | c4181cd3 | 2026-12-06 | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS | 3237 | 2006-05-22 | f711de78 | 2026-12-06 | |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | 1984 | 1995-03-07 | a1dddb2c | 2026-12-06 | |
-| [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | 2104 | 1996-05-31 | b99d156b | 2026-12-05 | |
+| [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | 2105 | 1996-05-31 | b99d156b | 2026-12-06 | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | 2222 | 1994-03-15 | 8b1b1dc5 | 2026-12-05 | |
 | [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS | 2451 | 1996-03-27 | 6fe389fa | 2026-12-05 | |
 | [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | ? | ? | 2420 | 1994-05-10 | 762d624f | 2026-12-05 | |
