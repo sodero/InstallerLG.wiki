@@ -150,7 +150,7 @@
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | ? | FAIL | 16725 | 2026-10-07 | 1b4ae4d7 | 2026-12-06 | Syntax: Install-AmigaGPT line 217: unexpected '(', expecting ')'. |
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | ? | PASS | 968 | 2026-03-30 | e4448027 | 2026-12-06 | |
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | ? | PASS | 290 | 2026-10-13 | ac795575 | 2026-12-06 | |
-| [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
+| [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3092 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | ? | PASS | 5027 | 2021-01-21 | 34c0b8d0 | 2026-12-06 | |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | ? | PASS | 3711 | 2023-08-08 | 9ee08e00 | 2026-12-06 | |
