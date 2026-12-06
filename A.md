@@ -20,7 +20,7 @@
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS (2026-12-06) | 9556 | 1995-11-16 | 1.2 | 00042b43 | |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | FAIL (2026-12-06) | 8263 | 1998-12-01 | Version 1.2 | 76ee05a7 | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS (2026-12-06) | 9869 | 1994-06-16 | Unknown | f0d5856b | |
-| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS (2020-03-20) | PASS (2026-12-06) | 10675 | 1998-10-13 | | 50650ef3 | |
+| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS (2020-03-20) | PASS (2026-12-06) | 10675 | 1998-10-13 | Unknown | 50650ef3 | |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | ? | FAIL (2026-12-06) | 9410 | 1995-12-24 | | d824d36f | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS (2026-12-06) | 8520 | 1997-08-09 | | 2efcc843 | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | ? | PASS (2026-12-06) | 10732 | 1995-12-15 | | 829d1d22 | |
