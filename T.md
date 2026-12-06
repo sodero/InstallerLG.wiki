@@ -155,7 +155,7 @@
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS (2026-12-06) | 2276 | 1997-08-24 | Unknown | 54f36321 | |
 | [translator42](http://aminet.net/util/libs/translator42.lha) | ? | PASS (2026-12-06) | 5629 | 1995-06-30 | Unknown | 3eb7bc44 | |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | PASS (2026-12-06) | 2951 | 1995-08-26 | Unknown | fa3db78d | |
-| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | PASS (2026-12-06) | 2217 | 1996-10-14 | | 205d6b00 | |
+| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | PASS (2026-12-06) | 2217 | 1996-10-14 | Unknown | 205d6b00 | |
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | PASS (2026-12-06) | 2528 | 1997-04-15 | | c6568fae | |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | PASS (2026-12-06) | 2431 | 1995-01-30 | | 8bbffa68 | |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | PASS (2026-12-06) | 1989 | 1996-07-13 | | 7cad52c8 | |
