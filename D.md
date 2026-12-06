@@ -19,7 +19,7 @@
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | ? | PASS | 274 | 2026-11-13 | 5d4b29a4 | 2026-12-06 | |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | ? | PASS | 876 | 2026-11-13 | 1d6ce7fe | 2026-12-06 | |
 | [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | ? | PASS | 385 | 2026-12-06 | 8d60aed9 | 2026-12-06 | |
-| [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | ? | PASS | 438 | 2026-12-06 | 97b2000b | 2026-12-06 | |
+| [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | ? | PASS | 450 | 2026-12-06 | 97b2000b | 2026-12-06 | |
 | [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | ? | PASS | 625 | 2026-12-06 | e5a154bd | 2026-12-06 | |
 | [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | ? | PASS | 442 | 2026-12-06 | 8405ad6b | 2026-12-06 | |
 | [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | ? | PASS | 365 | 2026-12-06 | 93f9ba83 | 2026-12-06 | |
