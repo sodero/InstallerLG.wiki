@@ -292,7 +292,7 @@
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | PASS (2026-12-06) | 2209 | 1997-10-28 | Unknown | 61a2d67c | |
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS (2026-12-06) | 2858 | 1998-01-06 | Unknown | 71a91c0a | |
 | [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS (2019-09-15) | PASS (2026-12-06) | 6216 | 2019-04-21 | 1.4.4 | 465c0cf6 | |
-| [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS (2026-12-06) | 2026 | 2002-09-01 | | 9a168419 | |
+| [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS (2026-12-06) | 2026 | 2002-09-01 | 1.5 | 9a168419 | |
 | [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | PASS (2026-12-06) | 2290 | 1999-06-19 | | c4e7e470 | |
 | [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS (2026-12-06) | 3272 | 2009-08-05 | | 6ebe4d50 | |
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS (2026-12-06) | 2270 | 1999-06-20 | | cfd5f2ed | |
