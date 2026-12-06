@@ -107,7 +107,7 @@
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | PASS (2026-12-06) | 2174 | 1997-04-05 | 1.1 | e6943a9c | |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | PASS (2026-12-06) | 2298 | 1997-10-24 | 2.0 | a33fa668 | |
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | ? | PASS (2026-12-06) | 2213 | 1997-01-18 | 1.0 | 926ea016 | |
-| [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | PASS (2026-12-06) | 2256 | 1995-08-17 | | 33e94411 | |
+| [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | ? | PASS (2026-12-06) | 2256 | 1995-08-17 | Unknown | 33e94411 | |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | ? | PASS (2026-12-06) | 2910 | 2005-09-10 | | e5b4fcb7 | |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | ? | PASS (2026-12-06) | 1962 | 2001-05-28 | | 108f48f7 | |
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | PASS (2026-12-06) | 1791 | 1999-02-16 | | 05dde997 | |
