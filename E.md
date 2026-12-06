@@ -79,7 +79,7 @@
 | [Envoy_FR](http://aminet.net/comm/net/Envoy_FR.lha) | ? | PASS | 2544 | 2023-04-29 | 2dfa8dba | 2026-12-06 | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | 1933 | 1997-12-14 | 51fa2850 | 2026-12-06 | |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | PASS | 1989 | 1994-11-18 | 950ca028 | 2026-12-06 | |
-| [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | 2127 | 1996-06-27 | d8b9759c | 2026-12-06 | |
+| [EqEd](http://aminet.net/misc/math/EqEd.lha) | SUCCESS | PASS | 2128 | 1996-06-27 | d8b9759c | 2026-12-06 | |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | ? | PASS | 2135 | 1995-08-21 | e4774c23 | 2026-12-06 | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | ? | ? | 8641 | 1989-10-20 | e71f46ef | 2026-12-06 | |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | PASS | 2153 | 1998-04-29 | 4f565fd2 | 2026-12-06 | |
