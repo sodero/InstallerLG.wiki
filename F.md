@@ -127,7 +127,7 @@
 | [FriendSh3ep1.1.338](http://aminet.net/comm/net/FriendSh3ep1.1.338.lha) | ? | PASS | 318 | 2026-10-27 | 8c50a364 | 2026-12-06 | |
 | [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | ? | PASS | 2384 | 2023-01-24 | becfb402 | 2026-12-06 | |
 | [Frogger-GUIItaCat](http://aminet.net/util/misc/Frogger-GUIItaCat.lha) | ? | PASS | 324 | 2026-11-09 | 9e22550a | 2026-12-06 | |
-| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS | 2362 | 1996-09-17 | 7870ec7f | 2026-12-05 | |
+| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS | 2363 | 1996-09-17 | 7870ec7f | 2026-12-06 | |
 | [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | 10003 | 1999-05-12 | 4543eda6 | 2026-12-05 | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS | 2118 | 2002-09-10 | 6c57a498 | 2026-12-05 | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | ? | FAIL | 2284 | 1997-06-19 | 7eef7e33 | 2026-12-05 | Unterminated (choices). Syntax: INSTALL line 225: unexpected HELP. |
