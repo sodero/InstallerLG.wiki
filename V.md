@@ -48,7 +48,7 @@
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | PASS (2026-12-06) | 2398 | 1999-09-23 | 1.0 | cbd71c80 | |
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2278 | 1999-12-13 | 1.1 | 9222538e | |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS (2026-12-06) | 2745 | 1997-08-20 | 1.1 | 0fd01f3a | |
-| [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS (2026-12-06) | 2507 | 1997-08-20 | | 0fd01f3a | |
+| [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS (2026-12-06) | 2507 | 1997-08-20 | 1.1 | 0fd01f3a | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | ? | PASS (2026-12-06) | 5895 | 1997-12-24 | | abb753c3 | |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS (2026-12-06) | 2573 | 1995-02-14 | | b51dd4c3 | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS (2026-12-06) | 2373 | 1995-03-05 | | 4674b249 | |
