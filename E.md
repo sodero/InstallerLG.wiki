@@ -62,7 +62,7 @@
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | FAIL | 2163 | 1996-10-05 | 0110d973 | 2026-12-06 | Syntax: Install line 266: unexpected DEFAULT. |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS | 2166 | 1996-07-30 | 86c65257 | 2026-12-06 | |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | PASS | 2187 | 2020-04-24 | f1f02163 | 2026-12-06 | |
-| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | PASS | 2553 | 2007-10-17 | 9d0506d9 | 2026-12-05 | |
+| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | PASS | 2555 | 2007-10-17 | 9d0506d9 | 2026-12-06 | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS | 3094 | 1998-03-27 | f22fefb1 | 2026-12-05 | |
 | [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS | 3072 | 1998-03-27 | b91bebd3 | 2026-12-05 | |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | PASS | 2193 | 1997-05-06 | bc181637 | 2026-12-05 | |
