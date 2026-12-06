@@ -16,7 +16,7 @@
 | [z_lib.m68k-amigaos](http://aminet.net/util/libs/z_lib.m68k-amigaos.lha) | ? | PASS | 2890 | 2023-06-30 | 3a2c4211 | 2026-12-06 | |
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | PASS | 2262 | 1999-08-12 | c0ac9bd8 | 2026-12-06 | |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | PASS | 3120 | 2012-04-10 | 3cd20b09 | 2026-12-06 | |
-| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | PASS | 3282 | 2017-08-28 | a10b9d10 | 2026-12-05 | |
+| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | PASS | 3283 | 2017-08-28 | a10b9d10 | 2026-12-06 | |
 | [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | PASS | 2764 | 2010-04-27 | a34d446c | 2026-12-05 | |
 | [zmakebas.i386-aros](http://aminet.net/util/conv/zmakebas.i386-aros.lha) | ? | PASS | 2181 | 2022-02-13 | cb53a861 | 2026-12-06 | |
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | 2315 | 1997-02-11 | 1ee666f5 | 2026-12-05 | |
