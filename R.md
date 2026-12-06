@@ -29,7 +29,7 @@
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | 2857 | 2000-09-11 | dca1b86c | 2026-12-06 | |
 | [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | 2255 | 1998-04-07 | 384d5135 | 2026-12-06 | |
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | 2197 | 1995-10-20 | 679beb1e | 2026-12-06 | |
-| [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | 2243 | 1997-10-14 | ba25d6ac | 2026-12-05 | |
+| [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | 2244 | 1997-10-14 | ba25d6ac | 2026-12-06 | |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | 1957 | 1997-10-04 | a725a1a5 | 2026-12-05 | |
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | 2176 | 1994-06-09 | 4d348d62 | 2026-12-05 | |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | 2615 | 1995-07-06 | 30d8c420 | 2026-12-05 | |
