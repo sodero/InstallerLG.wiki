@@ -145,7 +145,7 @@
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | ? | PASS (2026-12-06) | 7799 | 2001-09-14 | 3.4 | 26a679db | |
 | [fda](http://aminet.net/disk/cache/fda.lha) | ? | FAIL (2026-12-06) | 8534 | 2001-09-14 | 3.4 | a8cf4083 | Syntax: Install_FDA line 491: unexpected RESIDENT. |
 | [filesysbox.i386-aros](http://aminet.net/util/libs/filesysbox.i386-aros.lha) | ? | PASS (2026-12-06) | 3327 | 2026-02-18 | 54.9 | fe343c15 | |
-| [filesysbox.m68k-amigaos](http://aminet.net/util/libs/filesysbox.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 9644 | 2026-02-18 | | 339fe010 | |
+| [filesysbox.m68k-amigaos](http://aminet.net/util/libs/filesysbox.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 9645 | 2026-02-18 | 54.9 | 339fe010 | |
 | [filesysbox.x86_64-aros](http://aminet.net/util/libs/filesysbox.x86_64-aros.lha) | ? | PASS (2026-12-06) | 716 | 2026-02-18 | | 346b374f | |
 | [filex-2.6-morphos](http://aminet.net/disk/moni/filex-2.6-morphos.lha) | ? | PASS (2026-12-06) | 6673 | 2023-01-09 | | 5d874036 | |
 | [filex-2.7-morphos](http://aminet.net/disk/moni/filex-2.7-morphos.lha) | ? | PASS (2026-12-06) | 5239 | 2021-05-16 | | 4bf57555 | |
