@@ -59,7 +59,7 @@
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | PASS | 20885 | 2025-06-09 | d693e4ae | 2026-12-06 | |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | 2410 | 1997-07-29 | 9021bebd | 2026-12-06 | |
 | [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | ? | PASS | 62 | 2026-12-02 | 85856e2e | 2026-12-06 | |
-| [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | 2400 | 2001-04-02 | 390d72cd | 2026-12-05 | |
+| [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | 2401 | 2001-04-02 | 390d72cd | 2026-12-06 | |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | PASS | 2649 | 1998-12-09 | bb4d804c | 2026-12-05 | |
 | [BootController](http://aminet.net/util/boot/BootController.lha) | ? | PASS | 2180 | 1995-11-04 | 04c5adc4 | 2026-12-05 | |
 | [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | ? | PASS | 2143 | 1998-05-08 | 9829a7a5 | 2026-12-05 | |
