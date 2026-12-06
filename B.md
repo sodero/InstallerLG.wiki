@@ -3,7 +3,7 @@
 | [BAH](http://aminet.net/text/edit/BAH.lha) | ? | PASS (2026-12-06) | 9025 | 1999-09-08 | 3.6 | fc7aeffc | |
 | [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | PASS (2026-12-06) | 7779 | 1997-12-28 | 1.3a (1.1) | 4bece8a1 | |
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS (2026-12-06) | 8015 | 1998-02-06 | Unknown | 53f180f6 | |
-| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS (2026-12-06) | 7816 | 1998-02-06 | | cd645baf | |
+| [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS (2026-12-06) | 7816 | 1998-02-06 | Unknown | cd645baf | |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS (2026-12-06) | 7834 | 1998-02-06 | | 67454654 | |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS (2026-12-06) | 7977 | 1998-02-09 | | 61a519e6 | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 7906 | 1996-01-27 | | ffcdb0d5 | |
