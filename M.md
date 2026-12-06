@@ -136,7 +136,7 @@
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS (2026-12-06) | 2167 | 1994-11-30 | 1.1 | 297d8ee0 | |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 4159 | 1998-12-08 | 40.7 | 919ee3fd | |
 | [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS (2026-12-06) | 2092 | 1997-12-24 | Unknown | 51b89e8b | |
-| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS (2026-12-06) | 1942 | 1998-03-25 | | 1eaadf48 | |
+| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS (2026-12-06) | 1942 | 1998-03-25 | Unknown | 1eaadf48 | |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | PASS (2026-12-06) | 2877 | 1995-12-24 | | c83e8b03 | |
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | PASS (2026-12-06) | 2125 | 1995-08-14 | | 3b3fce63 | |
 | [MagicMenu_3.1](http://aminet.net/util/wb/MagicMenu_3.1.lha) | ? | PASS (2026-12-06) | 723 | 2026-08-15 | | 35ebfbef | |
