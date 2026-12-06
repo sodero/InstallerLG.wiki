@@ -78,7 +78,7 @@
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | ? | FAIL (2026-12-06) | 5462 | 2022-06-19 | 3.16 | 9fb0ef17 | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | PASS (2026-12-06) | 2137 | 2001-08-18 | 1.0 | f2611085 | |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2422 | 1997-03-27 | Unknown | f1419bec | |
-| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2851 | 2006-06-12 | | 6fa40afb | |
+| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2852 | 2006-06-12 | 1.2 | 6fa40afb | |
 | [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2643 | 2006-06-12 | | 0fec878c | |
 | [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2809 | 2006-03-02 | | 5c2ebb0f | |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS (2020-05-03) | PASS (2026-12-06) | 3077 | 2005-02-20 | | 703884f1 | |
