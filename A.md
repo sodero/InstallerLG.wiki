@@ -92,7 +92,7 @@
 | [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | 2677 | 2020-04-04 | 5cc5fc92 | 2026-12-06 | |
 | [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | PASS | 3054 | 1996-11-16 | 337f4fe7 | 2026-12-06 | |
 | [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | 2975 | 1996-11-16 | 7d305d7f | 2026-12-06 | |
-| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | 8432 | 1997-06-10 | cc038a0e | 2026-12-05 | |
+| [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | 8433 | 1997-06-10 | cc038a0e | 2026-12-06 | |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | 7698 | 1999-11-19 | bfd06ebc | 2026-12-06 | |
 | [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | 7894 | 1999-11-22 | bfd06ebc | 2026-12-05 | |
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | 17024 | 2003-01-01 | 61ce8814 | 2026-12-05 | |
