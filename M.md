@@ -109,6 +109,7 @@
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS | 2002 | 1994-04-17 | dbacfcc8 | 2026-12-05 | |
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | PASS | 2162 | 2001-05-28 | 9486ae77 | 2026-12-05 | |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | 2129 | 2001-05-28 | 17b91557 | 2026-12-05 | |
+| [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | ? | PASS | 2038 | 2020-12-11 | 3d803fe8 | 2026-12-06 | |
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | 2140 | 2000-05-19 | 8a95d443 | 2026-12-05 | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | PASS | 4422 | 1997-08-09 | 259a3ed5 | 2026-12-05 | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | 3076 | 1995-06-21 | 51a90d56 | 2026-12-05 | |
