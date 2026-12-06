@@ -15,7 +15,7 @@
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS (2026-12-06) | 3813 | 1993-08-22 | Unknown | 192863dc | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 2705 | 2020-03-17 | 1.1 | 7c05431c | |
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | ? | PASS (2026-12-06) | 1991 | 1997-12-24 | Unknown | 504f7473 | |
-| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2405 | 2008-05-18 | | fc2cfcbb | |
+| [JumpED](http://aminet.net/text/edit/JumpED.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2405 | 2008-05-18 | 5.0 (30.11.2001) | fc2cfcbb | |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS (2026-12-06) | 2060 | 2002-08-06 | | 486c084c | |
 | [jasspa-memacs](http://aminet.net/text/edit/jasspa-memacs.lha) | ? | PASS (2026-12-06) | 2221 | 2022-07-05 | | b68a1aeb | |
 | [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS (2026-12-06) | 2483 | 1996-10-10 | | e832de2c | |
