@@ -210,7 +210,7 @@
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS | 8128 | 1997-08-18 | 09d70e3a | 2026-12-06 | |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | PASS | 8785 | 2019-06-28 | 81bb9432 | 2026-12-06 | |
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | PASS | 10373 | 1996-05-03 | b3d460f1 | 2026-12-06 | |
-| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | 9334 | 1995-07-10 | 902ddd78 | 2026-12-05 | |
+| [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS | PASS | 9335 | 1995-07-10 | 902ddd78 | 2026-12-06 | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS | 8270 | 1997-03-01 | a9ebafc3 | 2026-12-05 | |
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS | PASS | 13847 | 2001-05-22 | eb1c8016 | 2026-12-05 | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS | 8294 | 1994-03-09 | b68b0ecf | 2026-12-05 | |
