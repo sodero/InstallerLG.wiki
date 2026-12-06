@@ -117,7 +117,7 @@
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS (2026-12-06) | 2266 | 1996-01-25 | Unknown | 5d3f3b60 | |
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS (2026-12-06) | 2182 | 1997-02-20 | Homer v1.5P (Patched) | a204e353 | |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS (2026-12-06) | 2717 | 1996-04-09 | Unknown | 612fe9f0 | |
-| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS (2026-12-06) | 1972 | 1996-10-18 | | 504220e4 | |
+| [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS (2026-12-06) | 1972 | 1996-10-18 | Unknown | 504220e4 | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | PASS (2026-12-06) | 1831 | 1996-04-16 | | 6621d73e | |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS (2026-12-06) | 1728 | 1996-10-14 | | dba841c5 | |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | PASS (2026-12-06) | 2438 | 1994-10-13 | | 9d61547b | |
