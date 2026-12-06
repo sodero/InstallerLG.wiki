@@ -101,7 +101,7 @@
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | 2022 | 1997-05-16 | 9ce125f8 | 2026-12-06 | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS | 7928 | 1996-10-10 | 2aae2609 | 2026-12-06 | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS | 7885 | 2008-12-18 | a1006ae9 | 2026-12-06 | |
-| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | 3264 | 1995-12-19 | d36a9415 | 2026-12-06 | |
+| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS | 3265 | 1995-12-19 | d36a9415 | 2026-12-06 | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS | 7359 | 1997-11-10 | 7e4612d9 | 2026-12-06 | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS | 2266 | 1996-04-01 | 2efec859 | 2026-12-06 | |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS | PASS | 9573 | 1995-09-07 | 7bc8a9b7 | 2026-12-06 | |
