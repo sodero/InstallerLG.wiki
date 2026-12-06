@@ -195,7 +195,7 @@
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS (2026-12-06) | 7352 | 1997-08-12 | 1.24 (revised and bugs free) | ea121d99 | |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS (2026-12-06) | 6934 | 1996-10-04 | 1.5 | f4ae1768 | |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | PASS (2026-12-06) | 2570 | 2001-09-09 | 3.741 | a54cbd7c | |
-| [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS (2026-12-06) | 9561 | 1999-04-12 | | 1743c587 | |
+| [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS (2026-12-06) | 9561 | 1999-04-12 | Unknown | 1743c587 | |
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2060 | 1994-06-03 | | 9a8d7424 | |
 | [clamiga](http://aminet.net/dev/basic/clamiga.lha) | ? | FAIL (2026-12-06) | 890 | 2026-08-12 | | 41051cb7 | Syntax: gadtools.lisp line 69: unexpected '*'. |
 | [clamiga](http://aminet.net/dev/lang/clamiga.lha) | ? | FAIL (2026-12-06) | 1761 | 2026-10-07 | | 382af57a | Syntax: gadtools.lisp line 74: unexpected '*'. (+6 more) |
