@@ -34,7 +34,7 @@
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | PASS (2026-12-06) | 8728 | 2001-06-23 | Unknown | 26f005e3 | |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS (2026-12-06) | 2692 | 1998-11-09 | Unknown | 4a616c5e | |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS (2020-02-29) | PASS (2026-12-06) | 2479 | 2020-03-04 | 1.1 | fc85d31d | |
-| [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS (2026-12-06) | 2100 | 1994-05-17 | | 5126ef6f | |
+| [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS (2026-12-06) | 2100 | 1994-05-17 | Unknown | 5126ef6f | |
 | [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | PASS (2026-12-06) | 3036 | 1998-06-25 | | a0b870af | |
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS (2026-12-06) | 1993 | 1997-12-17 | | 819fc496 | |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS (2026-12-06) | 2205 | 1999-03-19 | | 8aa20d0f | |
