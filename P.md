@@ -236,7 +236,7 @@
 | [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | ? | PASS (2026-12-06) | 1863 | 1997-04-16 | Unknown | 625ba780 | |
 | [preferences](http://aminet.net/util/libs/preferences.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2620 | 2000-08-24 | 39.7 | 323321d9 | |
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | ? | PASS (2026-12-06) | 2083 | 1996-02-06 | | f9bab751 | |
-| [prism2](http://aminet.net/driver/net/prism2.lha) | ? | PASS (2026-12-06) | 23819 | 2008-02-10 | | c752bb86 | |
+| [prism2](http://aminet.net/driver/net/prism2.lha) | ? | PASS (2026-12-06) | 23819 | 2008-02-10 | 1.7 | c752bb86 | |
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS (2020-06-27) | PASS (2026-12-06) | 25178 | 2025-03-05 | | 25b400ef | |
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS (2026-12-06) | 2727 | 1996-05-02 | | d7a9cd11 | |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2783 | 1997-01-17 | | b9505816 | |
