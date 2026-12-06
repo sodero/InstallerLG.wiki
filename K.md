@@ -4,7 +4,7 @@
 | [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | PASS | 2224 | 2001-10-21 | 24aa93a5 | 2026-12-06 | |
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS | 1843 | 1996-05-09 | 745c7d40 | 2026-12-06 | |
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | PASS | 2117 | 1996-08-27 | cbfc344b | 2026-12-06 | (set) in (copyfiles). |
-| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | 2470 | 1996-03-08 | 4888b8ad | 2026-12-06 | |
+| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | 2471 | 1996-03-08 | 4888b8ad | 2026-12-06 | |
 | [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | ? | PASS | 661 | 2026-10-10 | ac41b52b | 2026-12-06 | |
 | [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | ? | PASS | 625 | 2026-10-27 | be9eda6c | 2026-12-06 | |
 | [KVICEr4](http://aminet.net/misc/emu/KVICEr4.lha) | ? | PASS | 616 | 2026-10-31 | 8e7f3db5 | 2026-12-06 | |
