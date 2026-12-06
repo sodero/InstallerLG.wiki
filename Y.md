@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
-| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | PASS (2026-12-06) | 3236 | 2001-05-28 | | 65cb5972 | |
+| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | PASS (2026-12-06) | 3236 | 2001-05-28 | 1.0 | 65cb5972 | |
 | [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | PASS (2026-12-06) | 7634 | 1999-01-10 | | c12f13fc | |
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | FAIL (2026-12-06) | 8115 | 1999-07-12 | | 192a9f0b | Syntax: Install_YAM line 133: unexpected '(', expecting ')'. |
 | [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | ? | FAIL (2026-12-06) | 6957 | 2014-04-19 | | 051827fa | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
