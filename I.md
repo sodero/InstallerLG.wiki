@@ -88,7 +88,7 @@
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? (2026-12-06) | 3228 | 1996-12-07 | Unknown | 97cf7ddb | |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS (2026-12-06) | 2564 | 1997-10-05 | Unknown | 1382b823 | |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS (2020-06-27) | PASS (2026-12-06) | 2423 | 2019-02-13 | 1.1 | 5c9ddd91 | |
-| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS (2019-02-19) | PASS (2026-12-06) | 4163 | 2018-11-16 | | af3d42cf | |
+| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS (2019-02-19) | PASS (2026-12-06) | 4163 | 2018-11-16 | 1.5 | af3d42cf | |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2483 | 1996-01-30 | | 2efe0fc9 | |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS (2018-09-19) | PASS (2026-12-06) | 5568 | 2026-12-02 | | 62dd3708 | |
 | [InstallerLG.m68kamigaos](http://aminet.net/util/sys/InstallerLG.m68kamigaos.lha) | ? | PASS (2026-12-06) | 82 | 2026-12-02 | | 97c0d0b4 | |
