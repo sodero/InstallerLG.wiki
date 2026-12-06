@@ -27,7 +27,7 @@
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS | PASS | 2125 | 1994-12-21 | 6d65108e | 2026-12-06 | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS | 2408 | 1995-10-10 | cd5a3c6c | 2026-12-06 | |
 | [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | ? | FAIL | 2560 | 2003-10-18 | f1f38e32 | 2026-12-06 | Syntax: Install line 325: unexpected ')', expecting '('. |
-| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | PASS | 21389 | 1999-06-23 | 143250aa | 2026-12-05 | |
+| [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS | PASS | 21390 | 1999-06-23 | 143250aa | 2026-12-06 | |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS | 4354 | 2001-09-23 | a737d8a8 | 2026-12-05 | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS | 2463 | 1998-07-17 | b2dd3d05 | 2026-12-05 | |
 | [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | ? | PASS | 1963 | 2023-05-03 | b79ca3eb | 2026-12-06 | |
