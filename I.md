@@ -61,7 +61,7 @@
 | [IdentifyLib_FR](http://aminet.net/util/libs/IdentifyLib_FR.lha) | ? | PASS (2026-12-06) | 5045 | 2025-09-11 | 45.1 | 53413959 | |
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 3107 | 2025-05-19 | 2.0 | b9b50e01 | |
 | [IdentifyMOS](http://aminet.net/util/libs/IdentifyMOS.lha) | ? | PASS (2026-12-06) | 399 | 2026-06-30 | 37.1 | 2db74079 | |
-| [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS (2026-12-06) | 13572 | 2026-11-26 | | 2ccdd67a | |
+| [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS (2026-12-06) | 13573 | 2026-11-26 | 45.2.1 | 2ccdd67a | |
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS (2026-12-06) | 2215 | 1997-04-25 | | 367db34f | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | PASS (2026-12-06) | 2050 | 2000-05-17 | | 72d1b59a | |
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL (2026-12-06) | 2040 | 2000-05-17 | | 36919f0c | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unexpected IN. |
