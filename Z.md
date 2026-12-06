@@ -10,7 +10,7 @@
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | 2118 | 1999-01-02 | 42f7914e | 2026-12-06 | Syntax: Install line 1007: unexpected DEFAULT. |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | PASS | 2799 | 2001-01-22 | 04812aaf | 2026-12-06 | |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | 2459 | 2018-06-10 | b357303e | 2026-12-06 | |
-| [Zune68](http://aminet.net/util/libs/Zune68.lha) | ? | PASS | 1568 | 2026-11-27 | 0b54aad2 | 2026-12-06 | |
+| [Zune68](http://aminet.net/util/libs/Zune68.lha) | ? | PASS | 1572 | 2026-11-27 | 0b54aad2 | 2026-12-06 | |
 | [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | ? | PASS | 1930 | 2021-10-27 | becbfd7f | 2026-12-06 | |
 | [z_lib.i386-aros](http://aminet.net/util/libs/z_lib.i386-aros.lha) | ? | PASS | 2148 | 2023-06-30 | 319f1f1c | 2026-12-06 | |
 | [z_lib.m68k-amigaos](http://aminet.net/util/libs/z_lib.m68k-amigaos.lha) | ? | PASS | 2890 | 2023-06-30 | 3a2c4211 | 2026-12-06 | |
