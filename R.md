@@ -31,7 +31,7 @@
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2244 | 1997-10-14 | Unknown | ba25d6ac | |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 1959 | 1997-10-04 | Unknown | a725a1a5 | |
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS (2026-12-06) | 2177 | 1994-06-09 | 2.92 (1994.3.12) | 4d348d62 | |
-| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2618 | 1995-07-06 | | 30d8c420 | |
+| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2618 | 1995-07-06 | Unknown | 30d8c420 | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2148 | 1998-09-24 | | 3670bd82 | |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS (2026-12-06) | 2019 | 1996-12-23 | | 4f2f0f35 | |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS (2026-12-06) | 2349 | 2001-05-24 | | 67da545b | |
