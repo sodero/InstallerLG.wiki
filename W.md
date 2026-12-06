@@ -8,7 +8,7 @@
 | [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2325 | 2000-05-17 | Unknown | f2b429ed | |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 3174 | 2000-04-12 | Unknown | 2eccee27 | |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | PASS (2026-12-06) | 2619 | 1997-01-30 | Unknown | ca864e61 | |
-| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | ? | FAIL (2026-12-06) | 3681 | 2019-08-27 | 1.3 | 6b51b7af | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 767: unexpected end of file, expecting '(' or ')'. |
+| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | ? | FAIL (2026-12-06) | 3681 | 2019-08-27 | 1.3 | 6b51b7af | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 767: unexpected end of file. |
 | [WHDLoadMenu](http://aminet.net/util/misc/WHDLoadMenu.lha) | ? | PASS (2026-12-06) | 7626 | 2024-03-10 | 1.9 | 50f1b3d4 | |
 | [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | PASS (2026-12-06) | 4919 | 2007-08-19 | 16.8 | 1a840cad | |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | PASS (2026-12-06) | 9647 | 2007-08-19 | 16.8 | da55726b | |
