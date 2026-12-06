@@ -41,7 +41,7 @@
 | [BeeBase-1.2](http://aminet.net/biz/dbase/BeeBase-1.2.lha) | ? | PASS | 3320 | 2025-09-07 | e48bfb7f | 2026-12-06 | |
 | [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | PASS | 2830 | 2007-02-27 | 9e7b5797 | 2026-12-06 | |
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | PASS | 5518 | 2026-10-01 | d94d771c | 2026-12-06 | |
-| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | 8485 | 1998-02-26 | 2bb56335 | 2026-12-06 | |
+| [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | 8487 | 1998-02-26 | 2bb56335 | 2026-12-06 | |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | 9363 | 2003-03-23 | f39be065 | 2026-12-06 | |
 | [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS | 7538 | 1997-10-16 | ecec4408 | 2026-12-06 | |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | 9107 | 2010-12-23 | b98f03d9 | 2026-12-06 | |
