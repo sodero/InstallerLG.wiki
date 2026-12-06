@@ -76,7 +76,7 @@
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | ? | PASS | 2280 | 1994-04-14 | 4e4cec75 | 2026-12-06 | |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | ? | PASS | 2707 | 1997-01-08 | 0ed3054c | 2026-12-06 | |
 | [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | ? | PASS | 2361 | 1997-01-05 | 0ed3054c | 2026-12-06 | |
-| [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | PASS | 2513 | 1997-01-06 | d190c1cd | 2026-12-05 | |
+| [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | ? | PASS | 2514 | 1997-01-06 | d190c1cd | 2026-12-06 | |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | PASS | 2401 | 2001-12-06 | 6b9b709c | 2026-12-05 | |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | PASS | 1975 | 1998-03-30 | 1b32e9b2 | 2026-12-05 | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | PASS | 1976 | 1996-05-03 | b1cef657 | 2026-12-05 | |
