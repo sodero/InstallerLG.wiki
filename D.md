@@ -131,7 +131,7 @@
 | [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | ? | PASS (2026-12-06) | 898 | 2026-03-20 | 1.2 | ff430f68 | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS (2026-12-06) | 2407 | 2001-11-01 | 1.0 | 3a960b8d | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2511 | 1997-02-07 | 1.7 | 0d783c75 | |
-| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS (2026-12-06) | 8109 | 1995-11-13 | | da6e2373 | |
+| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS (2026-12-06) | 8109 | 1995-11-13 | Unknown | da6e2373 | |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 2324 | 1997-12-24 | | 1d822776 | |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS (2026-12-06) | 5963 | 1995-01-05 | | eedd7db2 | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 5982 | 1995-10-13 | | 987688da | |
