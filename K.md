@@ -15,7 +15,7 @@
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS (2026-12-06) | 2396 | 1999-10-14 | 1.1 | 4331f738 | |
 | [Kickdown](http://aminet.net/text/edit/Kickdown.lha) | ? | PASS (2026-12-06) | 553 | 2026-11-14 | 1.2 | b5fba132 | |
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | PASS (2026-12-06) | 2402 | 2001-04-23 | v1.26 | aca546d1 | |
-| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | PASS (2026-12-06) | 2380 | 1997-05-21 | | 3e8ecf6b | |
+| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | PASS (2026-12-06) | 2380 | 1997-05-21 | 2.26 | 3e8ecf6b | |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | PASS (2026-12-06) | 2489 | 1997-05-21 | | 83cc0076 | |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | PASS (2026-12-06) | 2335 | 1997-05-21 | | 6c9d512b | |
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS (2026-12-06) | 2708 | 1996-05-15 | | b8eb0fab | |
