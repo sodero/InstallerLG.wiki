@@ -71,7 +71,7 @@
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS | 5957 | 1999-01-10 | 9b5095b2 | 2026-12-06 | |
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS | 6010 | 1999-01-10 | 1e68ce2b | 2026-12-06 | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS | 1951 | 2000-01-27 | 70dbbafe | 2026-12-06 | |
-| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | FAIL | 5690 | 2009-04-08 | 193fb7eb | 2026-12-06 | Syntax: Install_SView5 line 212: unexpected SET. (+1 more) |
+| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | PASS | 5690 | 2009-04-08 | 193fb7eb | 2026-12-06 | |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS | PASS | 2896 | 1999-04-23 | bdf73af9 | 2026-12-06 | |
 | [SWSyncTool_FR](http://aminet.net/disk/bakup/SWSyncTool_FR.lha) | ? | PASS | 2392 | 2020-12-11 | 99decfa7 | 2026-12-06 | |
 | [SWitch_new](http://aminet.net/util/cdity/SWitch_new.lha) | ? | PASS | 2423 | 2020-11-16 | 8a5fa6e2 | 2026-12-06 | |
