@@ -395,7 +395,7 @@
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS | 10395 | 2002-06-16 | 964fa047 | 2026-12-06 | |
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS | 13166 | 2008-12-31 | ab14f157 | 2026-12-06 | |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | PASS | 12781 | 2007-08-06 | 97d1168c | 2026-12-06 | |
-| [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | FAIL | 17832 | 2008-12-31 | 1688c891 | 2026-12-06 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
+| [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | PASS | 17836 | 2008-12-31 | 1688c891 | 2026-12-06 | |
 | [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | 18857 | 2008-12-31 | 6981badf | 2026-12-06 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | FAIL | 13350 | 2007-08-06 | 45c5a35c | 2026-12-06 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS | 9789 | 1998-03-04 | 31c22df6 | 2026-12-06 | |
