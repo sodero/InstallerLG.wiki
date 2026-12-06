@@ -173,7 +173,7 @@
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | ? | PASS | 3177 | 2005-07-20 | 5d520409 | 2026-12-06 | |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS | 3368 | 1993-09-03 | baef3a70 | 2026-12-06 | |
 | [capus2](http://aminet.net/dev/e/capus2.lha) | ? | FAIL | 2449 | 1995-04-12 | 38c1d343 | 2026-12-05 | Syntax: Install-CxXref line 62: unexpected SYM, expecting ')' at 'Extras'. (+1 more) |
-| [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS | 2374 | 1996-01-16 | b472690f | 2026-12-05 | |
+| [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS | 2375 | 1996-01-16 | b472690f | 2026-12-06 | |
 | [cazm-1.27](http://aminet.net/dev/cross/cazm-1.27.lha) | ? | PASS | 5783 | 2020-11-30 | 011cc2e7 | 2026-12-06 | |
 | [cbmconvert.i386-aros](http://aminet.net/util/conv/cbmconvert.i386-aros.lha) | ? | PASS | 3526 | 2022-02-21 | b5586226 | 2026-12-06 | |
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | 2695 | 1996-12-21 | 0bba8ebf | 2026-12-05 | |
