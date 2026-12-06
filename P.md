@@ -68,7 +68,7 @@
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | 2603 | 1995-11-17 | e140d502 | 2026-12-06 | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS | 3755 | 2002-01-07 | fa212bf4 | 2026-12-06 | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | 2126 | 1995-05-31 | 20da10c8 | 2026-12-06 | |
-| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | 2286 | 2020-04-04 | d2b899a4 | 2026-12-05 | |
+| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | 2287 | 2020-04-04 | d2b899a4 | 2026-12-06 | |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | 2235 | 1998-11-03 | a9fd6a19 | 2026-12-05 | |
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | 2153 | 1996-01-29 | d46bbb24 | 2026-12-05 | |
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | PASS | 2349 | 1993-06-03 | ef9b6c72 | 2026-12-05 | |
