@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | PASS | 2077 | 2000-01-07 | 9a693ce5 | 2026-12-06 | |
-| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | PASS | 2221 | 2001-10-21 | 24aa93a5 | 2026-12-05 | |
+| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | PASS | 2222 | 2001-10-21 | 24aa93a5 | 2026-12-06 | |
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS | 1841 | 1996-05-09 | 745c7d40 | 2026-12-05 | |
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | FAIL | 2116 | 1996-08-27 | cbfc344b | 2026-12-05 | (set) in (copyfiles). Syntax: Install_KFracPlus.script line 9: unexpected SET. |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | 2469 | 1996-03-08 | 4888b8ad | 2026-12-05 | |
