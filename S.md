@@ -156,7 +156,7 @@
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS | 2068 | 1995-05-02 | eff9d67c | 2026-12-06 | |
 | [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | ? | FAIL | 2051 | 1997-02-24 | d6ae249f | 2026-12-06 | Unterminated (= ). Syntax: Installation line 19: unexpected '(', expecting ')'. |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | FAIL | 2036 | 1997-02-24 | 739df7c6 | 2026-12-06 | Syntax: Installation line 18: unexpected '(', expecting ')'. |
-| [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | FAIL | 1971 | 1997-02-24 | c6455276 | 2026-12-05 | Syntax: Installation line 19: unexpected '(', expecting ')'. |
+| [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | FAIL | 1973 | 1997-02-24 | c6455276 | 2026-12-06 | Syntax: Installation line 19: unexpected '(', expecting ')'. |
 | [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | FAIL | 2021 | 1997-04-08 | 5a2bd62c | 2026-12-05 | Syntax: Installation line 18: unexpected '(', expecting ')'. |
 | [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS | 1976 | 1996-07-14 | 375d10fb | 2026-12-05 | |
 | [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | ? | FAIL | 2081 | 1997-05-12 | 67223a6c | 2026-12-05 | Unterminated (= ). Syntax: Installation line 18: unexpected '(', expecting ')'. |
