@@ -124,7 +124,7 @@
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | 4350 | 1999-02-07 | 47daab92 | 2026-12-06 | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | 2435 | 1998-02-16 | a11924fd | 2026-12-06 | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | 2055 | 1995-07-20 | 967aa06c | 2026-12-06 | |
-| [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS | 7606 | 2001-03-24 | cc7648ca | 2026-12-05 | |
+| [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS | 7607 | 2001-03-24 | cc7648ca | 2026-12-06 | |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | 2022 | 2005-05-28 | 0a8501c8 | 2026-12-05 | |
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS | 2053 | 1998-07-09 | 346aff1a | 2026-12-05 | |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS | 1995 | 1998-07-09 | c02c8afd | 2026-12-05 | |
