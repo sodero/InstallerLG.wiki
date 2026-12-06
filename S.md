@@ -14,7 +14,7 @@
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? (2026-12-06) | 1867 | 1995-04-28 | Unknown | dc101753 | |
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | PASS (2026-12-06) | 1864 | 1995-04-28 | Unknown | 9d3b88ce | |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2750 | 2003-11-16 | 1.0.1 | 32b4d4be | |
-| [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | ? | PASS (2026-12-06) | 2669 | 2021-01-06 | | 25186bdf | |
+| [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | ? | PASS (2026-12-06) | 2669 | 2021-01-06 | 1.0 | 25186bdf | |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 9764 | 2017-05-18 | | 4555dce6 | |
 | [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2486 | 2000-11-17 | | 01347fde | |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS (2026-12-06) | 2394 | 2000-08-18 | | a58195f5 | |
