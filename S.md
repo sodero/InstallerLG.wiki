@@ -249,7 +249,7 @@
 | [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | FAIL (2026-12-06) | 6134 | 1997-05-30 | Unknown | 73d707a4 | Syntax: Install-StudioUpdate line 622: unexpected INT, expecting '(' or ')' at '1'. |
 | [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | ? | PASS (2026-12-06) | 5921 | 1997-05-30 | Unknown | 6f8a275d | |
 | [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | ? | PASS (2026-12-06) | 5879 | 1997-05-30 | Unknown | b9e44c41 | |
-| [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | ? | PASS (2026-12-06) | 6485 | 1998-12-10 | | 5dc068d1 | |
+| [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | ? | PASS (2026-12-06) | 6485 | 1998-12-10 | Unknown | 5dc068d1 | |
 | [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | ? | PASS (2026-12-06) | 6132 | 1998-12-12 | | caaa3ddf | |
 | [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | ? | PASS (2026-12-06) | 5859 | 1998-12-08 | | 593a6ac6 | |
 | [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | ? | PASS (2026-12-06) | 2159 | 1996-12-29 | | 9d337ecc | |
