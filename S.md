@@ -102,7 +102,7 @@
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS (2026-12-06) | 2550 | 1997-02-14 | Unknown | fb3a0bb8 | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 3519 | 2026-03-20 | 1.2 | 311dc7a7 | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS (2026-12-06) | 2157 | 1994-10-25 | Unknown | f856bbc8 | |
-| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2051 | 1995-12-13 | | 253e1df9 | |
+| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2051 | 1995-12-13 | 1.0 | 253e1df9 | |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS (2026-12-06) | 2216 | 1997-06-06 | | 1b0ac196 | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2100 | 1994-02-03 | | 5cd9675c | |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS (2026-12-06) | 2045 | 1998-11-19 | | 54abe9d7 | |
