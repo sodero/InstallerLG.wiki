@@ -16,7 +16,7 @@
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | ? | PASS | 7497 | 2003-01-09 | 3bdf7bcc | 2026-12-06 | |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | ? | FAIL | 8299 | 1999-02-22 | b2073843 | 2026-12-06 | Syntax: Installer_script line 864: unexpected '(', expecting ')'. |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | SUCCESS | PASS | 2529 | 2020-03-03 | 1d213d2b | 2026-12-06 | |
-| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | 2653 | 1996-05-28 | 2f13bf2b | 2026-12-05 | |
+| [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | 2654 | 1996-05-28 | 2f13bf2b | 2026-12-06 | |
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | PASS | 2186 | 1997-12-24 | 220b4659 | 2026-12-05 | |
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS | 6075 | 2008-06-17 | 470a42f7 | 2026-12-05 | |
 | [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | ? | PASS | 2257 | 2025-01-01 | dfa130b2 | 2026-12-06 | |
