@@ -215,7 +215,7 @@
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | ? | ? | 2599 | 2026-09-25 | 3dde24a3 | 2026-12-06 | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | ? | PASS | 2118 | 1999-07-15 | 6fcff02e | 2026-12-06 | |
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | ? | PASS | 2214 | 2020-11-19 | 0fb7f622 | 2026-12-06 | |
-| [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS | 2113 | 1996-09-03 | d81b06d6 | 2026-12-05 | |
+| [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS | 2114 | 1996-09-03 | d81b06d6 | 2026-12-06 | |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? | 7202 | 2007-04-29 | 919af333 | 2026-12-05 | |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | PASS | 2843 | 1997-12-24 | 8c8d1d8c | 2026-12-05 | |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | PASS | 3211 | 1997-10-01 | 00b014bd | 2026-12-05 | |
