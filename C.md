@@ -59,7 +59,7 @@
 | [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2697 | 1996-11-10 | cd2guide V0.2 | f6a48079 | |
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | PASS (2026-12-06) | 2429 | 1997-09-14 | Unknown | e0c57145 | |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS (2026-12-06) | 2219 | 1997-09-14 | Unknown | 4e2bdcff | |
-| [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS (2026-12-06) | 2661 | 1995-06-06 | | c6b5a6a6 | |
+| [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS (2026-12-06) | 2661 | 1995-06-06 | Unknown | c6b5a6a6 | |
 | [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS (2020-09-29) | PASS (2026-12-06) | 8921 | 1997-03-06 | | c12e7ac3 | |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS (2020-07-19) | PASS (2026-12-06) | 8727 | 2003-07-20 | | ef97e738 | |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 4357 | 2002-01-08 | | 7696c831 | |
