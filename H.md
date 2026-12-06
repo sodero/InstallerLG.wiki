@@ -119,7 +119,7 @@
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS (2026-12-06) | 2717 | 1996-04-09 | Unknown | 612fe9f0 | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS (2026-12-06) | 1972 | 1996-10-18 | Unknown | 504220e4 | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | PASS (2026-12-06) | 1831 | 1996-04-16 | Unknown | 6621d73e | |
-| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS (2026-12-06) | 1728 | 1996-10-14 | | dba841c5 | |
+| [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS (2026-12-06) | 1728 | 1996-10-14 | Unknown | dba841c5 | |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | PASS (2026-12-06) | 2438 | 1994-10-13 | | 9d61547b | |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? (2026-12-06) | 1848 | 1998-11-19 | | 6d96227d | |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS (2026-12-06) | 1852 | 1998-09-24 | | 34d65d1d | |
