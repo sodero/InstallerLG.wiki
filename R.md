@@ -17,7 +17,7 @@
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | PASS | 1959 | 1995-04-27 | 3636d75c | 2026-12-06 | |
 | [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | PASS | 1915 | 1996-01-20 | 62f7e4e6 | 2026-12-06 | |
 | [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | PASS | 3162 | 2011-11-30 | 1d440f1c | 2026-12-06 | |
-| [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | PASS | 2024 | 1997-02-20 | 2f9d0848 | 2026-12-05 | |
+| [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | PASS | 2025 | 1997-02-20 | 2f9d0848 | 2026-12-06 | |
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | 2019 | 1996-11-14 | 4310c2cd | 2026-12-05 | |
 | [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | ? | PASS | 467 | 2026-10-31 | 6a13c5d3 | 2026-12-06 | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | 2738 | 1999-01-14 | 2d3bd75e | 2026-12-05 | |
