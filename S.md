@@ -54,7 +54,7 @@
 | [STFax3036Upd](http://aminet.net/comm/misc/STFax3036Upd.lha) | ? | PASS (2026-12-06) | 2291 | 1998-12-07 | 3.6 | 1446aa75 | |
 | [STFax3036bUpd](http://aminet.net/comm/misc/STFax3036bUpd.lha) | ? | PASS (2026-12-06) | 2327 | 1998-12-12 | 3.6b | af109863 | |
 | [STFax3037Upd](http://aminet.net/comm/misc/STFax3037Upd.lha) | ? | PASS (2026-12-06) | 2320 | 1998-12-23 | 3.7 | e797ca7b | |
-| [STFax3038Upd](http://aminet.net/comm/misc/STFax3038Upd.lha) | ? | PASS (2026-12-06) | 2556 | 1999-03-27 | | 067f97af | |
+| [STFax3038Upd](http://aminet.net/comm/misc/STFax3038Upd.lha) | ? | PASS (2026-12-06) | 2556 | 1999-03-27 | 3.8 | 067f97af | |
 | [STFax31Upd](http://aminet.net/comm/misc/STFax31Upd.lha) | ? | PASS (2026-12-06) | 2312 | 1998-01-22 | 3.1 | 4a678d3a | |
 | [STFax32bUpd](http://aminet.net/comm/misc/STFax32bUpd.lha) | ? | PASS (2026-12-06) | 2606 | 1998-05-02 | | fe808baa | |
 | [STFax33bUpd](http://aminet.net/comm/misc/STFax33bUpd.lha) | ? | PASS (2026-12-06) | 2288 | 1998-07-08 | | 12f86fe4 | |
