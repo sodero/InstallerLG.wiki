@@ -58,7 +58,7 @@
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | ? | PASS | 3203 | 1994-05-13 | 06849209 | 2026-12-06 | |
 | [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | SUCCESS | PASS | 2697 | 1996-11-10 | f6a48079 | 2026-12-06 | |
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | ? | PASS | 2428 | 1997-09-14 | e0c57145 | 2026-12-05 | |
-| [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS | 2218 | 1997-09-14 | 4e2bdcff | 2026-12-05 | |
+| [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS | 2219 | 1997-09-14 | 4e2bdcff | 2026-12-06 | |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS | 2659 | 1995-06-06 | c6b5a6a6 | 2026-12-05 | |
 | [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | 8919 | 1997-03-06 | c12e7ac3 | 2026-12-05 | |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | PASS | 8725 | 2003-07-20 | ef97e738 | 2026-12-05 | |
