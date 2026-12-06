@@ -40,7 +40,7 @@
 | [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | SUCCESS (2020-05-23) | ? | | | Unknown | | |
 | [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | SUCCESS (2020-05-23) | ? | | | Unknown | | |
 | [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | SUCCESS (2018-09-19) | ? | | | Unknown | | |
-| [Vim_8.1-ppc-morphos](http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha) | SUCCESS (2018-09-19) | ? | | | | | |
+| [Vim_8.1-ppc-morphos](http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha) | SUCCESS (2018-09-19) | ? | | | Unknown | | |
 | [Vim_8.2-i386-aros](http://aminet.net/text/edit/Vim_8.2-i386-aros.lha) | SUCCESS (2020-05-23) | ? | | | | | |
 | [Vim_8.2-ppc-amigaos](http://aminet.net/text/edit/Vim_8.2-ppc-amigaos.lha) | SUCCESS (2020-05-23) | ? | | | | | |
 | [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | SUCCESS (2020-05-23) | ? | | | | | |
