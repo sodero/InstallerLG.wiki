@@ -18,7 +18,7 @@
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | ? | PASS (2026-12-06) | 425 | 2026-11-30 | 4.20 | 222bc192 | |
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | ? | PASS (2026-12-06) | 274 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 | 5d4b29a4 | |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | ? | PASS (2026-12-06) | 876 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 | 1d6ce7fe | |
-| [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | ? | PASS (2026-12-06) | 385 | 2026-12-06 | | 8d60aed9 | |
+| [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | ? | PASS (2026-12-06) | 386 | 2026-12-06 | 5.106 | 8d60aed9 | |
 | [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | ? | PASS (2026-12-06) | 450 | 2026-12-06 | | 97b2000b | |
 | [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | ? | PASS (2026-12-06) | 679 | 2026-12-06 | | e5a154bd | |
 | [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | ? | PASS (2026-12-06) | 466 | 2026-12-06 | | 8405ad6b | |
