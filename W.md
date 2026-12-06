@@ -71,7 +71,7 @@
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS (2026-12-06) | 2533 | 1996-09-17 | Unknown | 14708339 | |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 5226 | 2026-12-02 | | d2bcbb86 | |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS (2026-12-06) | 2001 | 1999-10-28 | Unknown | ef9eed75 | |
-| [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS (2026-12-06) | 3433 | 2001-03-24 | | d01ace68 | |
+| [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS (2026-12-06) | 3433 | 2001-03-24 | Unknown | d01ace68 | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 2770 | 2018-09-17 | | 13a2d042 | |
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | ? | PASS (2026-12-06) | 2004 | 1995-02-23 | | 49b9461d | |
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | ? | PASS (2026-12-06) | 2526 | 2007-11-03 | | 944f3d4b | |
