@@ -28,7 +28,7 @@
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | PASS (2026-12-06) | 2395 | 1998-06-12 | 1.0 | b5af2f92 | |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | PASS (2026-12-06) | 2780 | 1998-06-12 | 1.0 | 80a66e20 | |
 | [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2065 | 1995-06-07 | Unknown | 6f81d299 | |
-| [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS (2020-03-03) | PASS (2026-12-06) | 1851 | 1996-01-10 | | 4283223a | |
+| [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | SUCCESS (2020-03-03) | PASS (2026-12-06) | 1851 | 1996-01-10 | Unknown | 4283223a | |
 | [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS (2020-03-03) | PASS (2026-12-06) | 1894 | 1996-01-10 | | 1598a2dc | |
 | [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1865 | 1995-10-24 | | 9feea3ac | |
 | [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1898 | 1995-10-24 | | 3bb6a3e8 | |
