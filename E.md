@@ -97,7 +97,7 @@
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 2937 | 2026-11-13 | 1.2 | d5e2cf4f | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | PASS (2026-12-06) | 2165 | 1996-06-13 | Unknown | 0f775047 | |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | PASS (2026-12-06) | 2264 | 1996-06-13 | Unknown | 9ae9aab8 | |
-| [Executive](http://aminet.net/util/misc/Executive.lha) | ? | PASS (2026-12-06) | 6318 | 1997-03-31 | | 41a54aa0 | |
+| [Executive](http://aminet.net/util/misc/Executive.lha) | ? | PASS (2026-12-06) | 6318 | 1997-03-31 | 2.10 | 41a54aa0 | |
 | [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | ? | PASS (2026-12-06) | 2063 | 1994-08-11 | | 949eb177 | |
 | [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | ? | PASS (2026-12-06) | 2394 | 1998-12-31 | | 36e0adf1 | |
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | PASS (2026-12-06) | 2554 | 2000-03-07 | | 557b8b95 | |
