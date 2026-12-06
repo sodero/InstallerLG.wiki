@@ -68,7 +68,7 @@
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS (2026-12-06) | 2487 | 1999-02-02 | 3.2 | 5b128285 | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 3504 | 2004-01-13 | 0.33 | 417d6cd6 | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS (2026-12-06) | 1938 | 2001-03-24 | Unknown | 22d4edff | |
-| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | PASS (2026-12-06) | 2399 | 1997-05-04 | | c1d3cd26 | |
+| [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | PASS (2026-12-06) | 2399 | 1997-05-04 | 2.057 | c1d3cd26 | |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS (2026-12-06) | 2125 | 1994-09-27 | Unknown | b437b20f | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS (2026-12-06) | 2196 | 1998-12-04 | Unknown | aef13002 | |
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | ? | PASS (2026-12-06) | 682 | 2026-11-22 | | 133fc146 | |
