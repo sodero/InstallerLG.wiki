@@ -139,5 +139,5 @@
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | PASS (2026-12-06) | 2477 | 2000-04-16 | Unknown | 72505762 | |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 2221 | 2015-12-26 | 53.2 | cf5acac0 | |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? (2026-12-06) | 2314 | 2002-04-28 | 0.4.3 | 5c51a769 | |
-| [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 2514 | 2016-03-13 | | 004b50b2 | |
+| [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 2514 | 2016-03-13 | Release4 | 004b50b2 | |
 | [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2396 | 2016-03-13 | | e8261f65 | |
