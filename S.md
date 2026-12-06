@@ -336,7 +336,7 @@
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS (2023-01-28) | PASS (2026-12-06) | 1862 | 1995-10-24 | Unknown | 43e97b21 | |
 | [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | ? | PASS (2026-12-06) | 1846 | 1995-10-24 | Unknown | 2543df57 | |
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | ? | FAIL (2026-12-06) | 2412 | 1995-09-02 | Unknown | 485bd6a6 | Syntax: socklink_install line 78: unexpected ')'. |
-| [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | PASS (2026-12-06) | 2469 | 1998-10-20 | | 0d242038 | |
+| [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | PASS (2026-12-06) | 2469 | 1998-10-20 | 2.0 | 0d242038 | |
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | ? | FAIL (2026-12-06) | 3894 | 2000-11-17 | | 52cb0e23 | Syntax: install line 435: unexpected '(', expecting ')'. |
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS (2026-12-06) | 2334 | 1995-01-05 | | 1bddaf7e | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | | | | | |
