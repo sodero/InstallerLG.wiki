@@ -20,7 +20,7 @@
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS | 2153 | 2000-09-04 | 119dd469 | 2026-12-06 | |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | 2855 | 2020-08-22 | 7a9f4ea2 | 2026-12-06 | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | 2155 | 1998-03-16 | 7be8a73f | 2026-12-06 | |
-| [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | 2421 | 2002-04-14 | e7aee671 | 2026-12-05 | |
+| [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | 2422 | 2002-04-14 | e7aee671 | 2026-12-06 | |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS | 2670 | 1998-02-05 | 1c8ae427 | 2026-12-05 | |
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | ? | PASS | 490 | 2026-11-27 | 399f6e88 | 2026-12-06 | |
 | [GLTron](http://aminet.net/game/actio/GLTron.lha) | ? | PASS | 239 | 2026-11-29 | f33caf1f | 2026-12-06 | |
