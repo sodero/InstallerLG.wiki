@@ -45,7 +45,7 @@
 | [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS (2018-10-28) | PASS (2026-12-06) | 2874 | 1999-01-17 | 13.0 | 9ab48a3b | |
 | [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS (2018-10-21) | ? | | | | | |
 | [MCC_TextEditor-15.56](http://aminet.net/dev/mui/MCC_TextEditor-15.56.lha) | ? | PASS (2026-12-06) | 8471 | 2021-09-01 | 15.56 | d239a832 | |
-| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 3202 | 2019-03-07 | | 610cd400 | |
+| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 3202 | 2019-03-07 | 29.5 | 610cd400 | |
 | [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS (2018-10-21) | ? | | | | | |
 | [MCC_TheBar-26.22](http://aminet.net/dev/mui/MCC_TheBar-26.22.lha) | ? | PASS (2026-12-06) | 7800 | 2021-09-01 | | a7b6f2fe | |
 | [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2546 | 1997-12-28 | | 061386d0 | |
