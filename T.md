@@ -79,7 +79,7 @@
 | [ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha) | ? | PASS | 2778 | 2021-07-26 | 947f56c1 | 2026-12-06 | |
 | [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | PASS | 1821 | 1996-11-10 | bab1a9b5 | 2026-12-06 | |
 | [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | ? | FAIL | 2704 | 1998-03-05 | a1341c6f | 2026-12-06 | Syntax: Install line 77: unexpected PROMPT. |
-| [TossWord](http://aminet.net/game/think/TossWord.lha) | SUCCESS | PASS | 2156 | 1997-06-23 | b435c1de | 2026-12-05 | |
+| [TossWord](http://aminet.net/game/think/TossWord.lha) | SUCCESS | PASS | 2157 | 1997-06-23 | b435c1de | 2026-12-06 | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | PASS | 1905 | 2001-12-17 | 31e9d40b | 2026-12-05 | |
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS | PASS | 2038 | 2001-12-17 | 5ffabb0c | 2026-12-05 | |
 | [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | SUCCESS | PASS | 2037 | 1998-03-29 | 117a7bf1 | 2026-12-05 | |
