@@ -145,7 +145,7 @@
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | PASS (2026-12-06) | 1843 | 1996-08-31 | Unknown | 18d8b94f | |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2134 | 1996-11-04 | 1.01 | b100a901 | |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS (2020-07-12) | PASS (2026-12-06) | 3924 | 2001-01-08 | 3.32 | 8c8d3f10 | |
-| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS (2026-12-06) | 2387 | 1995-03-03 | | ea7f3687 | |
+| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS (2026-12-06) | 2387 | 1995-03-03 | Unknown | ea7f3687 | |
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS (2026-12-06) | 2381 | 2002-01-19 | | 9c35182a | |
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | ? | PASS (2026-12-06) | 3834 | 2000-07-26 | | 07600e90 | |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS (2026-12-06) | 2004 | 2001-11-30 | | 4f046309 | |
