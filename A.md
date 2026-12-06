@@ -113,7 +113,7 @@
 | [AWeb_APL34_full_MOS](http://aminet.net/comm/www/AWeb_APL34_full_MOS.lha) | ? | PASS | 2613 | 2020-07-25 | 64f53e1d | 2026-12-06 | |
 | [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | ? | PASS | 4063 | 2023-05-03 | 1d416b5d | 2026-12-06 | |
 | [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | ? | PASS | 529 | 2026-08-30 | 388e32d9 | 2026-12-06 | |
-| [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS | 5059 | 2020-12-11 | be92feae | 2026-12-06 | |
+| [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS | 5060 | 2020-12-11 | be92feae | 2026-12-06 | |
 | [AmbianceMC](http://aminet.net/mus/play/AmbianceMC.lha) | ? | PASS | 864 | 2026-11-26 | aeffff47 | 2026-12-06 | |
 | [AmiAirPrint](http://aminet.net/driver/print/AmiAirPrint.lha) | ? | PASS | 651 | 2026-08-28 | 26b816ef | 2026-12-06 | |
 | [AmiAirPrintItaCat](http://aminet.net/driver/print/AmiAirPrintItaCat.lha) | ? | PASS | 520 | 2026-09-26 | 0bfaff7f | 2026-12-06 | |
