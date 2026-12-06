@@ -153,7 +153,7 @@
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2536 | 1998-10-21 | Unknown | 04e0c8ce | |
 | [SkinPatch](http://aminet.net/util/wb/SkinPatch.lha) | ? | PASS (2026-12-06) | 265 | 2026-11-23 | 1.3 | 40bda0a6 | |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS (2026-12-06) | 2863 | 2006-12-22 | 2.2 | d21464c8 | |
-| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS (2026-12-06) | 2070 | 1995-05-02 | | eff9d67c | |
+| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS (2026-12-06) | 2070 | 1995-05-02 | 1.16 | eff9d67c | |
 | [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | ? | PASS (2026-12-06) | 2052 | 1997-02-24 | | d6ae249f | |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | PASS (2026-12-06) | 2037 | 1997-02-24 | | 739df7c6 | |
 | [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | PASS (2026-12-06) | 1975 | 1997-02-24 | | c6455276 | |
