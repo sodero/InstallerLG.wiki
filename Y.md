@@ -11,7 +11,7 @@
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | FAIL | 7038 | 2014-04-19 | db652d60 | 2026-12-06 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS | 2410 | 2001-04-18 | 196f1217 | 2026-12-06 | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS | 2509 | 2002-07-13 | ee76b755 | 2026-12-06 | |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | 2805 | 2002-05-11 | 54593604 | 2026-12-06 | |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | 2807 | 2002-05-11 | 54593604 | 2026-12-06 | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS | 2873 | 1999-03-19 | a128c6e0 | 2026-12-06 | |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | FAIL | 2976 | 1996-04-30 | b0ad482c | 2026-12-06 | Syntax: Install Yak line 1103: unexpected DEST, expecting ALL. |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | PASS | 2407 | 2001-03-01 | 3ff824cd | 2026-12-06 | |
