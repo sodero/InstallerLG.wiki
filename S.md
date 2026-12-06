@@ -114,7 +114,7 @@
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | PASS (2026-12-06) | 2442 | 1997-03-28 | Unknown | fd70829e | |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | PASS (2026-12-06) | 2508 | 1996-11-18 | 1.5 | bc86d7a3 | |
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | PASS (2020-07-07) | ? (2026-12-06) | 7696 | 2026-09-04 | 1.6.0.06 | d333b5fa | |
-| [SDL 2](https://www.morphos-storage.net/?id=1715242) | PASS (2023-01-28) | ? | | | Unknown | | Fixed failure (getversion). |
+| [SDL 2](https://www.morphos-storage.net/?id=1715242) | PASS (2023-01-28) | ? | | | Unknown | | Fixed failure (getversion). Syntax: not tested, the link is a download page on another site, not an archive. |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS (2026-12-06) | 1383 | 2001-10-21 | 1.0 | 7d1aa77e | |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | ? | PASS (2026-12-06) | 1353 | 1997-01-06 | 0.8.2.3 | e4c8e6d7 | |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS (2026-12-06) | 2336 | 2000-02-26 | 2.00 | cefd0f0a | |
