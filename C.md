@@ -99,7 +99,7 @@
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2149 | 1997-12-24 | Unknown | 717deb78 | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS (2026-12-06) | 2356 | 2001-02-04 | 1.40 | a5a7dca7 | |
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | ? | PASS (2026-12-06) | 2483 | 2025-05-17 | 1.1 | 493fa2e2 | |
-| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS (2026-12-06) | 2462 | 1995-07-07 | | 71956b3a | |
+| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS (2026-12-06) | 2462 | 1995-07-07 | Unknown | 71956b3a | |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | ? | PASS (2026-12-06) | 2282 | 2000-01-04 | | 54d74a2e | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | ? | PASS (2026-12-06) | 2870 | 1999-10-15 | | dd3e4ab3 | |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2585 | 1997-03-31 | | 3cb92df7 | |
