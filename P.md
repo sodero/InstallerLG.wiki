@@ -19,7 +19,7 @@
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | PASS | 2145 | 1995-02-05 | a958e0ab | 2026-12-06 | |
 | [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | ? | PASS | 2441 | 1996-01-10 | 3ece4d1c | 2026-12-06 | Unterminated (source) in (copyfiles). |
 | [PDFDatatype](http://aminet.net/util/dtype/PDFDatatype.lha) | ? | PASS | 901 | 2026-11-27 | fbb53f3c | 2026-12-06 | |
-| [PDFPrinter](http://aminet.net/driver/print/PDFPrinter.lha) | ? | PASS | 1018 | 2026-09-28 | 17df5dad | 2026-12-06 | |
+| [PDFPrinter](http://aminet.net/driver/print/PDFPrinter.lha) | ? | PASS | 1020 | 2026-09-28 | 17df5dad | 2026-12-06 | |
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS | 2070 | 1995-01-09 | 86c113e4 | 2026-12-06 | |
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS | 2167 | 1996-07-08 | c619e9b0 | 2026-12-06 | |
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | FAIL | 6870 | 1996-11-21 | ff73f58c | 2026-12-06 | Syntax: ProcessEvents13.install line 197: unexpected DEFAULT. |
