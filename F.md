@@ -100,7 +100,7 @@
 | [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS | 2225 | 1997-10-02 | f0979520 | 2026-12-06 | |
 | [FindPlus](http://aminet.net/util/dir/FindPlus.lha) | ? | PASS | 544 | 2026-11-15 | 4f6fed11 | 2026-12-06 | |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | SUCCESS | PASS | 2409 | 1997-08-10 | 5cd5fe0b | 2026-12-06 | |
-| [Fitz](http://aminet.net/comm/tcp/Fitz.lha) | ? | PASS | 1496 | 2026-11-03 | dc4e115d | 2026-12-06 | |
+| [Fitz](http://aminet.net/comm/tcp/Fitz.lha) | ? | PASS | 1498 | 2026-11-03 | dc4e115d | 2026-12-06 | |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | ? | PASS | 2289 | 2002-05-25 | 02bc186f | 2026-12-05 | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | ? | PASS | 2228 | 1997-08-09 | 3c3cc273 | 2026-12-05 | |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | ? | PASS | 2925 | 2011-12-24 | 85898fca | 2026-12-05 | |
