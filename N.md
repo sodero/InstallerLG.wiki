@@ -30,7 +30,7 @@
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 21393 | 1999-06-23 | Unknown | 143250aa | |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | ? | PASS (2026-12-06) | 4357 | 2001-09-23 | Unknown | a737d8a8 | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS (2026-12-06) | 2464 | 1998-07-17 | 1.10 | b2dd3d05 | |
-| [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | ? | PASS (2026-12-06) | 1964 | 2023-05-03 | | b79ca3eb | |
+| [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | ? | PASS (2026-12-06) | 1964 | 2023-05-03 | 1.3 | b79ca3eb | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | PASS (2026-12-06) | 5989 | 1995-10-03 | | 1556a5f6 | |
 | [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 2602 | 2007-09-03 | | b408a71f | |
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS (2026-12-06) | 2062 | 1994-03-23 | | dfa08bcf | |
