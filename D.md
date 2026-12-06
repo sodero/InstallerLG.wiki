@@ -59,7 +59,7 @@
 | [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | ? | PASS (2026-12-06) | 2122 | 1997-10-20 | Unknown | 79573361 | |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | ? | PASS (2026-12-06) | 1973 | 1997-10-20 | Unknown | 38bc02b2 | |
 | [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | ? | PASS (2026-12-06) | 2060 | 1997-10-27 | Unknown | 317b4a6c | |
-| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS (2026-12-06) | 2226 | 1997-10-20 | | f687ad10 | |
+| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | ? | PASS (2026-12-06) | 2226 | 1997-10-20 | Unknown | f687ad10 | |
 | [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | ? | PASS (2026-12-06) | 2050 | 1997-10-20 | | ade248c2 | |
 | [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | ? | PASS (2026-12-06) | 2032 | 1997-10-20 | | 741a4031 | |
 | [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | ? | FAIL (2026-12-06) | 2243 | 1997-11-15 | | 2193b7b3 | Syntax: Opus_Patch562-565 line 115: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
