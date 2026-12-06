@@ -46,7 +46,7 @@
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS | 8248 | 2000-06-04 | 5daf94d1 | 2026-12-06 | |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | PASS | 5777 | 1999-07-18 | 531eb2af | 2026-12-06 | |
 | [PPAGE4-41UPDT](http://aminet.net/text/dtp/PPAGE4-41UPDT.lha) | ? | PASS | 2103 | 2020-09-23 | b9c4bcd4 | 2026-12-06 | |
-| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | PASS | 2445 | 2016-01-17 | 930bf52a | 2026-12-05 | |
+| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | PASS | 2447 | 2016-01-17 | 930bf52a | 2026-12-06 | |
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | PASS | 1976 | 1993-05-14 | d2a7c776 | 2026-12-05 | |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | FAIL | 2406 | 1996-04-04 | 91bfb673 | 2026-12-05 | Syntax: Install_PPMS line 140: unexpected COMMAND. |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | PASS | 2122 | 2000-09-11 | 75950d4d | 2026-12-05 | |
