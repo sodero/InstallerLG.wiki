@@ -97,7 +97,7 @@
 | [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | PASS (2026-12-06) | 7873 | 1995-06-29 | Unknown | 04c17305 | |
 | [MRQ](http://aminet.net/util/cdity/MRQ.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2637 | 2000-10-18 | 2.1 | 66d47bba | |
 | [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | PASS (2026-12-06) | 6334 | 1996-10-19 | Unknown | a5549ff2 | |
-| [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | FAIL (2026-12-06) | 1970 | 1999-02-11 | Unknown | e43d276b | Syntax: Install line 57: unexpected STR, expecting '(' or ')' at '"addition-to-user-startup"'. |
+| [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | FAIL (2026-12-06) | 1970 | 1999-02-11 | Unknown | e43d276b | Syntax: Install line 57: (tackon) with three arguments. |
 | [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 2826 | 1997-02-18 | 1.2 | 671a2441 | |
 | [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | ? | PASS (2026-12-06) | 2525 | 2000-12-11 | Unknown | f524fc45 | |
 | [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | PASS (2026-12-06) | 2675 | 2001-12-17 | Unknown | 78ddc8f2 | |
