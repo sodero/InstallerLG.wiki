@@ -67,7 +67,7 @@
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | ? | PASS (2026-12-06) | 1467 | 2026-09-17 | 1.5 | e37bb4fa | |
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | ? | PASS (2026-12-06) | 477 | 2026-11-09 | 1.4 | 39d2624e | |
 | [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | ? | FAIL (2026-12-06) | 309 | 2026-11-14 | 1.0 | beed2c5e | Syntax: Install line 165: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | ? | FAIL (2026-12-06) | 136 | 2026-11-27 | 0.5 | e40005cc | Syntax: Install line 140: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | ? | FAIL (2026-12-06) | 139 | 2026-11-27 | 0.5 | e40005cc | Syntax: Install line 140: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | ? | FAIL (2026-12-06) | 326 | 2026-10-30 | 1.0 | b39d5d6e | Syntax: Install line 142: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | ? | PASS (2026-12-06) | 691 | 2026-10-12 | 1.4 | 47c590a4 | |
 | [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | ? | FAIL (2026-12-06) | 480 | 2026-10-18 | 1.0 | bf6e6142 | Syntax: Install line 176: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
