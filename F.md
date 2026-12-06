@@ -174,7 +174,7 @@
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS | 4435 | 2007-03-24 | 66a4a52d | 2026-12-06 | |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | ? | PASS | 2137 | 1996-11-25 | 6694c36b | 2026-12-06 | |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | ? | PASS | 2354 | 1995-06-16 | 914ec5ec | 2026-12-06 | |
-| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL | 6198 | 1994-11-16 | 6f8d1ccc | 2026-12-06 | Syntax: install-ftree line 83: unexpected SYM at 'icons'. |
+| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL | 6198 | 1994-11-16 | 6f8d1ccc | 2026-12-06 | Syntax: install-ftree line 153: unexpected '(', expecting SYM or ')'. |
 | [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | ? | PASS | 5998 | 1995-06-08 | 20f101a5 | 2026-12-06 | |
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | PASS | 5987 | 1995-06-16 | 9dcad6aa | 2026-12-06 | |
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | PASS | 6314 | 1995-07-06 | 4276c341 | 2026-12-06 | |
