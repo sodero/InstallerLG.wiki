@@ -37,7 +37,7 @@
 | [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | ? | PASS (2026-12-06) | 268 | 2026-11-15 | 0.2 | 1dd60028 | |
 | [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | PASS (2026-12-06) | 9701 | 1999-02-08 | v2.55 | 52500221 | |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | PASS (2026-12-06) | 9076 | 1999-02-08 | v2.55 | 985b1be1 | |
-| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7807 | 1999-05-24 | | 49af822e | |
+| [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7807 | 1999-05-24 | Unknown | 49af822e | |
 | [BeeBase-1.2](http://aminet.net/biz/dbase/BeeBase-1.2.lha) | ? | PASS (2026-12-06) | 3320 | 2025-09-07 | | e48bfb7f | |
 | [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2830 | 2007-02-27 | | 9e7b5797 | |
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 5518 | 2026-10-01 | | d94d771c | |
