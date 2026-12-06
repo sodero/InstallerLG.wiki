@@ -5,7 +5,7 @@
 | [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | 2197 | 1994-04-03 | aadc6580 | 2026-12-06 | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | 8829 | 1997-12-24 | ef76c82c | 2026-12-06 | Uncommented naked 'else'. |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | PASS | 2294 | 2001-12-26 | 47a8c88d | 2026-12-06 | |
-| [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | FAIL | 1981 | 1999-12-24 | ddb8166b | 2026-12-06 | (noreq) in (tackon). Syntax: Install_REDFiX line 390: unexpected '(', expecting ')'. |
+| [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | PASS | 1982 | 1999-12-24 | ddb8166b | 2026-12-06 | (noreq) in (tackon). |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | PASS | 2082 | 1995-01-25 | 3672a5b1 | 2026-12-06 | |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | PASS | 2007 | 1996-06-18 | 946f859f | 2026-12-06 | |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | PASS | 2065 | 1996-08-31 | 86dec8ef | 2026-12-06 | |
