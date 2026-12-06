@@ -9,7 +9,7 @@
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 7906 | 1996-01-27 | Unknown | ffcdb0d5 | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS (2026-12-06) | 2618 | 2000-05-10 | 1.0 | 6160f50b | |
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 9249 | 1995-09-24 | Unknown | e04320b8 | |
-| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS (2026-12-06) | 7523 | 1995-09-07 | | 1080a097 | |
+| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS (2026-12-06) | 7524 | 1995-09-07 | Unknown | 1080a097 | |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS (2026-12-06) | 8058 | 1996-08-21 | | e1292997 | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 8218 | 1997-12-24 | | 167852d7 | |
 | [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS (2026-12-06) | 6889 | 1999-01-10 | | 16293434 | |
