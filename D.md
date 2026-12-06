@@ -37,7 +37,7 @@
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | ? | PASS | 2569 | 2010-10-15 | 329aa541 | 2026-12-06 | |
 | [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS | 2509 | 1995-04-25 | 79f625a5 | 2026-12-06 | |
 | [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS | PASS | 3148 | 2020-04-12 | 4150f199 | 2026-12-05 | |
-| [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS | 2611 | 2003-04-09 | a399cfd9 | 2026-12-05 | |
+| [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS | 2612 | 2003-04-09 | a399cfd9 | 2026-12-06 | |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS | 3865 | 1993-07-20 | 5f025a0d | 2026-12-06 | |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL | 3358 | 1998-03-20 | acc6d37a | 2026-12-05 | Syntax: installation line 71: unexpected INFOS. |
 | [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | PASS | 2353 | 2002-10-13 | 5728af64 | 2026-12-05 | |
