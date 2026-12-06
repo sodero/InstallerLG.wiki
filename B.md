@@ -87,7 +87,7 @@
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | ? | PASS (2026-12-06) | 106 | 2026-11-30 | 1.0 | ecc47217 | |
 | [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | ? | PASS (2026-12-06) | 3732 | 2022-02-13 | 0.2.2 | 2ecefe69 | |
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS (2026-12-06) | 6781 | 1997-03-29 | Unknown | 31509fe4 | |
-| [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | ? | PASS (2026-12-06) | 2418 | 2021-11-04 | | 0e63811e | |
+| [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | ? | PASS (2026-12-06) | 2418 | 2021-11-04 | 1.2 | 0e63811e | |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | ? | PASS (2026-12-06) | 2506 | 2021-11-05 | | 6bd63f94 | |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL (2026-12-06) | 8471 | 1995-04-13 | | be3addac | Syntax: Install line 49: unexpected SYM, expecting '(' or ')' at '#datatype'. |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS (2026-12-06) | 2481 | 1999-04-22 | | 8e3e28f1 | |
