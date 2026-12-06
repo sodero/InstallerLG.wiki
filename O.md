@@ -42,7 +42,7 @@
 | [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | ? | PASS (2026-12-06) | 6607 | 2026-10-22 | 40.16.1 | 9d360a59 | |
 | [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS (2026-12-06) | 3218 | 1998-05-25 | Unknown | 6cfda028 | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2030 | 1996-06-24 | v1.0 - first public release | eeb71c48 | |
-| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS (2026-12-06) | 1935 | 1998-01-23 | | b6e14b07 | |
+| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS (2026-12-06) | 1935 | 1998-01-23 | Unknown | b6e14b07 | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS (2026-12-06) | 2550 | 1994-01-21 | | dfd749a6 | |
 | [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS (2026-12-06) | 2493 | 1996-01-03 | | abd50fd9 | |
 | [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS (2026-12-06) | 2417 | 1995-05-25 | | 16fe8dfe | |
