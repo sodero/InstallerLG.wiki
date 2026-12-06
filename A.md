@@ -100,7 +100,7 @@
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | 3314 | 1996-11-22 | 4067ad30 | 2026-12-06 | |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS | 7407 | 1996-03-14 | 7c250001 | 2026-12-06 | |
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | ? | FAIL | 7826 | 1996-05-12 | 0fb6d974 | 2026-12-06 | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or ')' at '"Installer program to create a regist...'. (+1 more) |
-| [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | PASS | 2294 | 1998-03-08 | 8c4cd66c | 2026-12-05 | |
+| [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | PASS | 2295 | 1998-03-08 | 8c4cd66c | 2026-12-06 | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS | 6894 | 2001-12-17 | 6dcc8b1a | 2026-12-05 | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | ? | FAIL | 7497 | 1994-02-06 | 5930d0ae | 2026-12-05 | (set) among (copylib) options. Syntax: ASwarmII-Install line 101: unexpected SET. |
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | 2526 | 2000-05-07 | f80b2006 | 2026-12-05 | |
