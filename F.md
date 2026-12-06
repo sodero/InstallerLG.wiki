@@ -131,7 +131,7 @@
 | [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | 10004 | 1999-05-12 | 4543eda6 | 2026-12-06 | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS | 2119 | 2002-09-10 | 6c57a498 | 2026-12-06 | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | ? | FAIL | 2285 | 1997-06-19 | 7eef7e33 | 2026-12-06 | Unterminated (choices). Syntax: INSTALL line 225: unexpected HELP. |
-| [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS | 8879 | 1998-10-06 | 2b7bcd84 | 2026-12-05 | |
+| [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS | 8880 | 1998-10-06 | 2b7bcd84 | 2026-12-06 | |
 | [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS | 2139 | 1999-03-24 | 0c371549 | 2026-12-05 | |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | ? | PASS | 2414 | 1999-11-12 | 9659066f | 2026-12-05 | |
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | PASS | 2547 | 1999-11-12 | 67a880fe | 2026-12-05 | |
