@@ -157,5 +157,5 @@
 | [irslave](http://aminet.net/util/misc/irslave.lha) | ? | FAIL | 2251 | 1997-04-04 | 450f6697 | 2026-12-06 | Misplaced (noreq). Syntax: Install line 295: unexpected NOREQ. |
 | [isomount](http://aminet.net/util/rexx/isomount.lha) | ? | PASS | 8231 | 2026-07-26 | 6f3e200c | 2026-12-06 | |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | ? | 1961 | 1992-11-20 | 6477664d | 2026-12-05 | |
-| [itacats](http://aminet.net/util/misc/itacats.lha) | ? | PASS | 2293 | 1997-04-09 | 75d4527b | 2026-12-05 | |
+| [itacats](http://aminet.net/util/misc/itacats.lha) | ? | PASS | 2294 | 1997-04-09 | 75d4527b | 2026-12-06 | |
 | [ivdemo](http://aminet.net/gfx/misc/ivdemo.lha) | ? | PASS | 2064 | 2020-08-15 | 74996455 | 2026-12-06 | |
