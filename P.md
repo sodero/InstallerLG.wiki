@@ -247,7 +247,7 @@
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS (2026-12-06) | 2071 | 1995-02-18 | 42.50 | acacb839 | |
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS (2026-12-06) | 2214 | 2005-10-01 | 39.36 | 92b6622d | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS (2026-12-06) | 1768 | 2000-01-04 | Unknown | a885b44a | |
-| [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | ? | PASS (2026-12-06) | 1906 | 2023-05-08 | | 328eb6a0 | |
+| [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | ? | PASS (2026-12-06) | 1906 | 2023-05-08 | Unknown | 328eb6a0 | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS (2026-12-06) | 2063 | 1994-10-12 | Unknown | 61aa7650 | |
 | [ps3b3](http://aminet.net/text/dtp/ps3b3.lha) | ? | PASS (2026-12-06) | 1898 | 2023-05-08 | Unknown | 2fedba3d | |
 | [ps3ba1](http://aminet.net/text/dtp/ps3ba1.lha) | ? | PASS (2026-12-06) | 2012 | 2023-05-08 | | 28efcc82 | |
