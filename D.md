@@ -174,7 +174,7 @@
 | [Dungeonkeeper](http://aminet.net/game/strat/Dungeonkeeper.lha) | ? | PASS (2026-12-06) | 1087 | 2026-09-21 | | d8890c58 | |
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS (2026-12-06) | 2129 | 1996-05-03 | Unknown | 8804cd2b | |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS (2026-12-06) | 2113 | 1998-05-10 | 2.5 | 1da8cdfe | |
-| [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS (2026-12-06) | 2700 | 1999-04-14 | | 83d621a5 | |
+| [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS (2026-12-06) | 2700 | 1999-04-14 | Unknown | 83d621a5 | |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2801 | 1997-03-30 | | ac77d2fa | |
 | [d64.i386-aros](http://aminet.net/util/conv/d64.i386-aros.lha) | ? | PASS (2026-12-06) | 3442 | 2022-02-21 | | cafebff8 | |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS (2026-12-06) | 2008 | 1996-10-10 | | a1ceb9b9 | |
