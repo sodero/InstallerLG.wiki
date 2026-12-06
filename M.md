@@ -345,7 +345,7 @@
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | 2634 | 1996-12-10 | 3c00ec5a | 2026-12-06 | |
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | 73525 | 1997-02-15 | f3acb2fe | 2026-12-06 | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | 2487 | 1994-10-01 | 5c1a1d2f | 2026-12-06 | |
-| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | 2291 | 2002-04-23 | c5492bf6 | 2026-12-06 | |
+| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | 2293 | 2002-04-23 | c5492bf6 | 2026-12-06 | |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL | 2509 | 1998-09-30 | e43b8d0f | 2026-12-06 | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | 2788 | 2002-06-16 | 1cd428eb | 2026-12-06 | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | 2238 | 2002-06-16 | d160a416 | 2026-12-06 | |
