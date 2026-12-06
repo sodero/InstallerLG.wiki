@@ -134,7 +134,7 @@
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS | 2149 | 1996-06-13 | 14b44d52 | 2026-12-06 | |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | FAIL | 2156 | 1997-01-18 | 68ec6a4d | 2026-12-06 | Syntax: GuideFormat.install line 189: unexpected SET. |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS | 2131 | 1994-07-14 | 3eb7d59d | 2026-12-06 | |
-| [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | 2667 | 1997-10-07 | 01b80dcb | 2026-12-05 | |
+| [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS | 2669 | 1997-10-07 | 01b80dcb | 2026-12-06 | |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | PASS | 2067 | 1997-10-07 | 428c25af | 2026-12-05 | |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS | 2456 | 1997-10-07 | 8d609482 | 2026-12-05 | |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | PASS | 2480 | 1997-09-29 | d0d41c87 | 2026-12-05 | |
