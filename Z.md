@@ -4,7 +4,7 @@
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | PASS | 2824 | 1997-02-14 | d2113516 | 2026-12-06 | |
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS | 2096 | 1995-10-20 | e9cdf71b | 2026-12-06 | |
 | [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | ? | PASS | 2146 | 2024-04-30 | d2e43943 | 2026-12-06 | |
-| [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | PASS | 2480 | 1994-12-01 | f2e5519e | 2026-12-05 | |
+| [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | PASS | 2481 | 1994-12-01 | f2e5519e | 2026-12-06 | |
 | [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | ? | PASS | 2366 | 2025-04-21 | b9cf7ae2 | 2026-12-06 | |
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | ? | PASS | 3371 | 2022-12-23 | 4c87343e | 2026-12-06 | |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | 2117 | 1999-01-02 | 42f7914e | 2026-12-05 | Syntax: Install line 1007: unexpected DEFAULT. |
