@@ -75,7 +75,7 @@
 | [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS | 2270 | 1996-12-22 | 95e85d89 | 2026-12-06 | |
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS | 2273 | 1995-04-21 | 14e5570e | 2026-12-06 | |
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | PASS | 2643 | 2004-02-08 | 96006fc4 | 2026-12-06 | |
-| [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | 2279 | 1995-12-17 | 16e849b0 | 2026-12-05 | |
+| [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS | 2280 | 1995-12-17 | 16e849b0 | 2026-12-06 | |
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS | 2421 | 1996-10-03 | 52677fa6 | 2026-12-05 | |
 | [Envoy_FR](http://aminet.net/comm/net/Envoy_FR.lha) | ? | PASS | 2541 | 2023-04-29 | 2dfa8dba | 2026-12-06 | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS | 1932 | 1997-12-14 | 51fa2850 | 2026-12-05 | |
