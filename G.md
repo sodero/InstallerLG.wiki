@@ -53,7 +53,7 @@
 | [GeoWorld-Upd08](http://aminet.net/misc/edu/GeoWorld-Upd08.lha) | ? | PASS | 1734 | 1999-04-14 | b0fdf397 | 2026-12-06 | |
 | [GeoWorld-Upd09](http://aminet.net/misc/edu/GeoWorld-Upd09.lha) | ? | PASS | 1758 | 1999-09-02 | 68ad2a92 | 2026-12-06 | |
 | [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | ? | PASS | 1806 | 1999-11-18 | b852f771 | 2026-12-06 | |
-| [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | ? | PASS | 1775 | 2000-02-20 | d9c48645 | 2026-12-05 | |
+| [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | ? | PASS | 1776 | 2000-02-20 | d9c48645 | 2026-12-06 | |
 | [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | PASS | 1760 | 2000-11-14 | e81e2d57 | 2026-12-05 | |
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | PASS | 1733 | 2002-01-27 | 9e5b4ae8 | 2026-12-05 | |
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS | PASS | 1867 | 1997-12-30 | 39175ab4 | 2026-12-05 | |
