@@ -196,7 +196,7 @@
 | [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | ? | PASS (2026-12-06) | 1968 | 1995-03-26 | Unknown | 13354dd0 | |
 | [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | ? | PASS (2026-12-06) | 2089 | 1995-07-07 | Unknown | 8af1e3fe | |
 | [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | PASS (2026-12-06) | 2031 | 1995-10-17 | Unknown | d71ae6e0 | |
-| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | PASS (2026-12-06) | 2134 | 1996-05-24 | | 23ceb515 | |
+| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | PASS (2026-12-06) | 2134 | 1996-05-24 | Unknown | 23ceb515 | |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 1886 | 1996-01-16 | Unknown | dedc3223 | |
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | ? | FAIL (2026-12-06) | 1984 | 1996-06-03 | | 077eace4 | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' or ')' at 'pine-install'. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS (2026-12-06) | 2048 | 1998-06-02 | | 454e3ea5 | |
