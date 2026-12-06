@@ -43,7 +43,7 @@
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 5518 | 2026-10-01 | 1.80 | d94d771c | |
 | [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS (2026-12-06) | 8487 | 1998-02-26 | 2.0 | 2bb56335 | |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS (2026-12-06) | 9366 | 2003-03-23 | 1.0 | f39be065 | |
-| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS (2026-12-06) | 7540 | 1997-10-16 | | ecec4408 | |
+| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS (2026-12-06) | 7540 | 1997-10-16 | Unknown | ecec4408 | |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 9107 | 2010-12-23 | | b98f03d9 | |
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7982 | 1996-07-23 | | 0242cbfb | |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS (2026-12-06) | 2373 | 2001-04-17 | | 21b1228b | |
