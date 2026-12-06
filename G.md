@@ -69,7 +69,7 @@
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS (2026-12-06) | 2205 | 1996-07-17 | 1.0a | b66aad98 | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | PASS (2026-12-06) | 2418 | 1996-07-17 | 1.0a | b66aad98 | |
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS (2026-12-06) | 6765 | 1996-11-29 | Unknown | 2523fd1f | |
-| [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS (2020-04-14) | PASS (2026-12-06) | 2258 | 1998-05-30 | | 41dceaec | |
+| [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS (2020-04-14) | PASS (2026-12-06) | 2258 | 1998-05-30 | 1.1 | 41dceaec | |
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS (2026-12-06) | 2130 | 1996-11-26 | | 4214592d | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS (2026-12-06) | 2134 | 1996-05-03 | | 6750eae6 | |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS (2026-12-06) | 2160 | 2002-01-27 | | 0ba82f50 | |
