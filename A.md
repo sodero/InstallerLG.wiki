@@ -200,7 +200,7 @@
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | PASS (2026-12-06) | 11386 | 1997-09-17 | Unknown | b9dc55c6 | |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | PASS (2026-12-06) | 9656 | 1993-07-29 | Unknown | 228d9f30 | |
 | [Action](http://aminet.net/util/misc/Action.lha) | ? | PASS (2026-12-06) | 12472 | 1998-12-09 | 1.0 | db630b51 | |
-| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | PASS (2026-12-06) | 9213 | 1997-04-21 | | 5f5e82d2 | |
+| [Activity](http://aminet.net/util/cdity/Activity.lha) | ? | PASS (2026-12-06) | 9213 | 1997-04-21 | Unknown | 5f5e82d2 | |
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS (2026-12-06) | 10305 | 2008-09-26 | | d2433ba3 | |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 11111 | 1996-08-10 | | f6cc3ab0 | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS (2020-03-20) | PASS (2026-12-06) | 12159 | 1998-03-21 | | 0cce19ac | |
