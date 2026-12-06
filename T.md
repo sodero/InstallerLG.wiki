@@ -166,7 +166,7 @@
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | PASS (2026-12-06) | 2018 | 2003-05-18 | Unknown | 60766dba | |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | PASS (2026-12-06) | 4017 | 1998-06-02 | Unknown | 3546e639 | |
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | PASS (2026-12-06) | 2692 | 1998-03-26 | 6.9 (24.03.1998) | 96486803 | |
-| [trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha) | ? | PASS (2026-12-06) | 2688 | 2021-02-01 | | 97656d75 | |
+| [trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha) | ? | PASS (2026-12-06) | 2688 | 2021-02-01 | 1.2b3 | 97656d75 | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | PASS (2026-12-06) | 1934 | 1994-12-02 | | f0314bb6 | |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | PASS (2026-12-06) | 1962 | 1995-10-17 | | d0774e18 | |
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS (2026-12-06) | 3177 | 1999-01-01 | | f28243e6 | |
