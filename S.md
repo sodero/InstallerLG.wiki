@@ -91,7 +91,7 @@
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 1901 | 1997-04-09 | 1.3 | d3a15cc8 | |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | SUCCESS (2020-06-27) | PASS (2026-12-06) | 3244 | 2026-11-23 | 1.2b | 057aede7 | |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2633 | 2002-02-08 | 4.6 | ff6839e0 | |
-| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS (2026-12-06) | 2627 | 1999-04-01 | | 61589d84 | |
+| [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS (2026-12-06) | 2627 | 1999-04-01 | 2.2 | 61589d84 | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS (2026-12-06) | 2443 | 1997-03-03 | V1.4 | 13312ade | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 2317 | 1994-08-27 | | 3cf02b5b | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS (2026-12-06) | 2225 | 2000-02-24 | | bd8051a5 | |
