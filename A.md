@@ -134,6 +134,7 @@
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | ? | PASS | 336 | 2026-11-20 | 0130f8cd | 2026-12-06 | |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | ? | PASS | 423 | 2026-10-15 | a93814a7 | 2026-12-06 | |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | ? | PASS | 289 | 2026-10-25 | 776b7e9b | 2026-12-06 | |
+| [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | ? | PASS | 967 | 2026-03-30 | e4448027 | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | ? | PASS | 508 | 2026-08-30 | 3a977ed3 | 2026-12-06 | |
