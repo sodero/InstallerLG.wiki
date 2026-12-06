@@ -5,7 +5,7 @@
 | [A09-1.45](http://aminet.net/dev/cross/A09-1.45.lha) | ? | PASS | 7637 | 2020-11-30 | f2434ad6 | 2026-12-06 | |
 | [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | ? | PASS | 11771 | 1997-12-24 | a5df9ffe | 2026-12-06 | |
 | [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS | PASS | 7186 | 2020-10-13 | 9ee91c96 | 2026-12-06 | |
-| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | 10440 | 1997-12-24 | a9d04073 | 2026-12-05 | |
+| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS | 10441 | 1997-12-24 | a9d04073 | 2026-12-06 | |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS | 10530 | 1997-12-24 | 823154b5 | 2026-12-05 | |
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS | PASS | 12253 | 1998-12-27 | b812a402 | 2026-12-05 | |
 | [AAText](http://aminet.net/util/wb/AAText.lha) | ? | PASS | 1795 | 2026-11-15 | 5089ca37 | 2026-12-06 | |
