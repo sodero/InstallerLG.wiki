@@ -1,132 +1,132 @@
-| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | 2488 | 2020-04-13 | 382617e3 | 2026-12-06 | |
-| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | 2789 | 2000-09-05 | 4c773638 | 2026-12-06 | |
-| [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | 2197 | 1994-04-03 | aadc6580 | 2026-12-06 | |
-| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | PASS | 8829 | 1997-12-24 | ef76c82c | 2026-12-06 | Uncommented naked 'else'. |
-| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | PASS | 2294 | 2001-12-26 | 47a8c88d | 2026-12-06 | |
-| [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | PASS | 1982 | 1999-12-24 | ddb8166b | 2026-12-06 | |
-| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | PASS | 2083 | 1995-01-25 | 3672a5b1 | 2026-12-06 | |
-| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | PASS | 2007 | 1996-06-18 | 946f859f | 2026-12-06 | |
-| [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | PASS | 2066 | 1996-08-31 | 86dec8ef | 2026-12-06 | |
-| [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | PASS | 1915 | 1995-04-28 | e120572a | 2026-12-06 | |
-| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | PASS | 2818 | 2001-07-27 | 064634ab | 2026-12-06 | |
-| [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | PASS | 2908 | 2002-03-31 | dd036a21 | 2026-12-06 | |
-| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | PASS | 6726 | 1994-10-17 | edaa9fe1 | 2026-12-06 | |
-| [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | PASS | 1960 | 1995-04-27 | 3636d75c | 2026-12-06 | |
-| [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | PASS | 1915 | 1996-01-20 | 62f7e4e6 | 2026-12-06 | |
-| [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | PASS | 3164 | 2011-11-30 | 1d440f1c | 2026-12-06 | |
-| [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | PASS | 2025 | 1997-02-20 | 2f9d0848 | 2026-12-06 | |
-| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | 2023 | 1996-11-14 | 4310c2cd | 2026-12-06 | |
-| [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | ? | PASS | 471 | 2026-10-31 | 6a13c5d3 | 2026-12-06 | |
-| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | 2739 | 1999-01-14 | 2d3bd75e | 2026-12-06 | |
-| [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | ? | PASS | 2353 | 2020-05-18 | 7b039064 | 2026-12-06 | |
-| [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | 1877 | 1999-02-15 | 0162c421 | 2026-12-06 | |
-| [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | ? | PASS | 683 | 2026-11-27 | 70b45e1e | 2026-12-06 | |
-| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | 2057 | 2000-02-05 | c67a0edb | 2026-12-06 | |
-| [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | 2311 | 2000-05-03 | 6f657964 | 2026-12-06 | |
-| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | 2857 | 2000-09-11 | dca1b86c | 2026-12-06 | |
-| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | 2256 | 1998-04-07 | 384d5135 | 2026-12-06 | |
-| [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | 2198 | 1995-10-20 | 679beb1e | 2026-12-06 | |
-| [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | 2244 | 1997-10-14 | ba25d6ac | 2026-12-06 | |
-| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | 1959 | 1997-10-04 | a725a1a5 | 2026-12-06 | |
-| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | 2177 | 1994-06-09 | 4d348d62 | 2026-12-06 | |
-| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | 2618 | 1995-07-06 | 30d8c420 | 2026-12-06 | |
-| [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | 2148 | 1998-09-24 | 3670bd82 | 2026-12-06 | |
-| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | 2019 | 1996-12-23 | 4f2f0f35 | 2026-12-06 | |
-| [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | PASS | 2349 | 2001-05-24 | 67da545b | 2026-12-06 | |
-| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | PASS | 2225 | 1995-05-23 | e8067e03 | 2026-12-06 | |
-| [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | PASS | 10732 | 1997-12-24 | 87e430f4 | 2026-12-06 | |
-| [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL | 2052 | 1997-12-24 | 13c94f16 | 2026-12-06 | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
-| [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | 2668 | 1999-11-21 | 887dcd45 | 2026-12-06 | |
-| [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | PASS | 2235 | 1996-10-14 | 047b8c83 | 2026-12-06 | |
-| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | PASS | 2126 | 1995-05-16 | 26234390 | 2026-12-06 | |
-| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | 2079 | 1996-06-21 | f3ec7dcc | 2026-12-06 | |
-| [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | 1835 | 2002-08-04 | f555283e | 2026-12-06 | |
-| [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | ? | PASS | 2425 | 2021-01-19 | e921c811 | 2026-12-06 | |
-| [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | 2437 | 1996-12-06 | 7d0e145d | 2026-12-06 | |
-| [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | PASS | 1877 | 1996-11-20 | 851202d1 | 2026-12-06 | |
-| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | PASS | 2198 | 1996-06-24 | bb234dec | 2026-12-06 | |
-| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | PASS | 2114 | 1993-04-19 | e5a7d52a | 2026-12-06 | |
-| [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | ? | PASS | 229 | 2026-11-09 | 375ba0b6 | 2026-12-06 | |
-| [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | ? | PASS | 913 | 2026-03-21 | 49549d82 | 2026-12-06 | |
-| [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | ? | PASS | 3531 | 2023-04-29 | c7eb7992 | 2026-12-06 | |
-| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | ? | FAIL | 11266 | 2026-10-31 | 3753ea16 | 2026-12-06 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
-| [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | ? | FAIL | 13983 | 2026-11-03 | f55d93d5 | 2026-12-06 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
-| [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | ? | FAIL | 22850 | 2026-10-31 | d9c05019 | 2026-12-06 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
-| [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | 4348 | 2003-10-12 | 58d660ba | 2026-12-06 | |
-| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | PASS | 2810 | 1997-04-03 | b21b3535 | 2026-12-06 | |
-| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | 18948 | 1997-02-25 | 0a70c72f | 2026-12-06 | |
-| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | 1853 | 1995-02-06 | c73f8a5e | 2026-12-06 | |
-| [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | ? | PASS | 2715 | 2025-09-25 | f1fc5e9a | 2026-12-06 | |
-| [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | ? | PASS | 2779 | 2025-08-06 | 0de49de1 | 2026-12-06 | |
-| [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | ? | PASS | 2726 | 2025-09-27 | 5823e1b5 | 2026-12-06 | |
-| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS | 2260 | 1994-04-04 | 9f23c594 | 2026-12-06 | |
-| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | 2247 | 2003-11-09 | a0c8da45 | 2026-12-06 | |
-| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL | 2092 | 1997-10-25 | 681c292d | 2026-12-06 | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
-| [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | PASS | 2418 | 1996-07-24 | 95a7aab4 | 2026-12-06 | |
-| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS | 3251 | 1994-08-31 | 45532344 | 2026-12-06 | |
-| [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | PASS | 2708 | 2026-11-11 | a34fcf71 | 2026-12-06 | |
-| [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | PASS | 6178 | 1996-05-08 | 281c135d | 2026-12-06 | |
-| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | 1907 | 1998-05-03 | ba979966 | 2026-12-06 | |
-| [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | ? | PASS | 274 | 2026-11-09 | 9e25bf2a | 2026-12-06 | |
-| [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | | | | | |
-| [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | ? | PASS | 2970 | 2023-04-29 | 1707f81c | 2026-12-06 | |
-| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | 2415 | 2000-02-26 | 704a011d | 2026-12-06 | |
-| [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | 2167 | 1997-06-18 | bed65e3e | 2026-12-06 | |
-| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | PASS | 2679 | 1996-04-28 | 06b0a040 | 2026-12-06 | |
-| [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | 2030 | 1995-01-29 | 0583d992 | 2026-12-06 | |
-| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | 2260 | 1999-04-13 | f2115207 | 2026-12-06 | |
-| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | 2187 | 1999-05-15 | 9fabddae | 2026-12-06 | |
-| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | PASS | 2040 | 1996-11-26 | f4779039 | 2026-12-06 | |
-| [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | PASS | 2064 | 1998-12-21 | 7ef060dd | 2026-12-06 | |
-| [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | 1882 | 1994-01-25 | d5a6f2d1 | 2026-12-06 | |
-| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | 4550 | 2009-03-29 | b5cc64a4 | 2026-12-06 | |
-| [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS | 2655 | 2001-03-24 | b975a0ff | 2026-12-06 | |
-| [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | PASS | 8315 | 1997-02-21 | 2f80a8ae | 2026-12-06 | |
-| [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS | 6616 | 1997-03-19 | 489700a5 | 2026-12-06 | |
-| [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS | 1943 | 1998-12-22 | 37a07cd3 | 2026-12-06 | |
-| [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | PASS | 2436 | 1995-11-19 | e3c9ca03 | 2026-12-06 | |
-| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS | 2098 | 1999-07-20 | eaa298f1 | 2026-12-06 | |
-| [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | ? | PASS | 2649 | 2020-11-30 | 6207ca91 | 2026-12-06 | |
-| [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | PASS | 2203 | 1997-12-03 | 42dd62ed | 2026-12-06 | |
-| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | PASS | 2399 | 1999-05-11 | 1aaba327 | 2026-12-06 | |
-| [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | PASS | 2534 | 1999-05-11 | 1f4d2c58 | 2026-12-06 | |
-| [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | PASS | 2360 | 1999-05-11 | 67cb1ca3 | 2026-12-06 | |
-| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | PASS | 2289 | 1999-05-11 | 1ce86552 | 2026-12-06 | |
-| [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | PASS | 2024 | 1998-10-25 | 356ab4fd | 2026-12-06 | |
-| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | PASS | 2388 | 1999-05-11 | c0251eb2 | 2026-12-06 | |
-| [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | PASS | 6519 | 2002-11-24 | bab8e391 | 2026-12-06 | |
-| [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | PASS | 2251 | 1999-05-20 | f79c573b | 2026-12-06 | |
-| [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | 2712 | 1997-04-24 | 762eb47a | 2026-12-06 | |
-| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS | 2027 | 1996-03-07 | c871d82f | 2026-12-06 | |
-| [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | 2488 | 1997-10-11 | 86f37033 | 2026-12-06 | |
-| [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | 2800 | 2012-09-25 | eba06203 | 2026-12-06 | |
-| [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | 6607 | 1996-03-08 | 3aabe589 | 2026-12-06 | |
-| [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | 2423 | 1997-01-17 | e00cee6c | 2026-12-06 | |
-| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | 3188 | 2019-02-14 | 8a47891c | 2026-12-06 | |
-| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS | 2096 | 1999-01-01 | f79cab9d | 2026-12-06 | |
-| [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | ? | PASS | 1978 | 2021-02-07 | 3d02972d | 2026-12-06 | |
-| [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | 5067 | 2008-01-03 | 29e8f867 | 2026-12-06 | |
-| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS | 2471 | 2005-02-18 | 5689ac00 | 2026-12-06 | |
-| [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS | 2116 | 1999-07-28 | 1f07a71f | 2026-12-06 | |
-| [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS | 2133 | 1999-07-28 | 5518bf23 | 2026-12-06 | |
-| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS | 2261 | 1997-04-06 | 677f10b4 | 2026-12-06 | |
-| [rsGUIItaCat](http://aminet.net/comm/net/rsGUIItaCat.lha) | ? | PASS | 344 | 2026-09-26 | feffc4ed | 2026-12-06 | |
-| [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | ? | PASS | 1905 | 2021-02-06 | d53b2edc | 2026-12-06 | |
-| [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS | 4749 | 1997-03-03 | 7ef6080d | 2026-12-06 | |
-| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | PASS | 2660 | 1998-10-13 | b647a2a3 | 2026-12-06 | |
-| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | PASS | 7122 | 1998-10-13 | e0fd4eb9 | 2026-12-06 | |
-| [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS | 2464 | 1996-11-08 | 79d94ebb | 2026-12-06 | |
-| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | PASS | 3083 | 2012-12-29 | 580bac4f | 2026-12-06 | |
-| [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS | 2597 | 2002-01-20 | 4497ea9d | 2026-12-06 | |
-| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | 3485 | 2006-02-03 | 10a6f7fb | 2026-12-06 | |
-| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | 2395 | 2006-02-03 | 4e0aba7c | 2026-12-06 | |
-| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | PASS | 2335 | 2006-02-03 | c87ba1e5 | 2026-12-06 | |
-| [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS | 2169 | 2006-02-03 | 77d0bf18 | 2026-12-06 | |
-| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | PASS | 5567 | 2024-05-22 | 5b9dc17c | 2026-12-06 | |
-| [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | 2270 | 2001-12-17 | d3146508 | 2026-12-06 | |
-| [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS | 3381 | 2006-02-03 | 122ae663 | 2026-12-06 | |
-| [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | PASS | 3150 | 2006-02-03 | 411287f8 | 2026-12-06 | |
-| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | PASS | 2189 | 1999-05-26 | 76c5c97e | 2026-12-06 | |
-| [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | PASS | 2113 | 1998-05-21 | cbe5ee95 | 2026-12-06 | |
+| Installer | Execution | Executed   | Syntax | Checked    | Downloads | Released   | Checksum | Comment |
+| :-------  | :-------- | :--------- | :----- | :--------- | --------: | :--------- | :------- | :------ |
+| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | 2020-06-23 | PASS | 2026-12-06 | 2488 | 2020-04-13 | 382617e3 | |
+| [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2789 | 2000-09-05 | 4c773638 | |
+| [RCON](http://aminet.net/util/shell/RCON.lha) | ? | | PASS | 2026-12-06 | 2197 | 1994-04-03 | aadc6580 | |
+| [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE | 2020-11-04 | PASS | 2026-12-06 | 8829 | 1997-12-24 | ef76c82c | Uncommented naked 'else'. |
+| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS | 2020-02-09 | PASS | 2026-12-06 | 2294 | 2001-12-26 | 47a8c88d | |
+| [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | | PASS | 2026-12-06 | 1982 | 1999-12-24 | ddb8166b | |
+| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | | PASS | 2026-12-06 | 2083 | 1995-01-25 | 3672a5b1 | |
+| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS | 2020-10-03 | PASS | 2026-12-06 | 2007 | 1996-06-18 | 946f859f | |
+| [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS | 2020-08-18 | PASS | 2026-12-06 | 2066 | 1996-08-31 | 86dec8ef | |
+| [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | 2020-03-16 | PASS | 2026-12-06 | 1915 | 1995-04-28 | e120572a | |
+| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | 2020-10-03 | PASS | 2026-12-06 | 2818 | 2001-07-27 | 064634ab | |
+| [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | | PASS | 2026-12-06 | 2908 | 2002-03-31 | dd036a21 | |
+| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | | PASS | 2026-12-06 | 6726 | 1994-10-17 | edaa9fe1 | |
+| [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | | PASS | 2026-12-06 | 1960 | 1995-04-27 | 3636d75c | |
+| [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | 2020-03-15 | PASS | 2026-12-06 | 1915 | 1996-01-20 | 62f7e4e6 | |
+| [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | 2020-07-07 | PASS | 2026-12-06 | 3164 | 2011-11-30 | 1d440f1c | |
+| [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | | PASS | 2026-12-06 | 2025 | 1997-02-20 | 2f9d0848 | |
+| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | | PASS | 2026-12-06 | 2023 | 1996-11-14 | 4310c2cd | |
+| [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | ? | | PASS | 2026-12-06 | 471 | 2026-10-31 | 6a13c5d3 | |
+| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | | PASS | 2026-12-06 | 2739 | 1999-01-14 | 2d3bd75e | |
+| [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | ? | | PASS | 2026-12-06 | 2353 | 2020-05-18 | 7b039064 | |
+| [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | 2020-10-03 | PASS | 2026-12-06 | 1877 | 1999-02-15 | 0162c421 | |
+| [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | ? | | PASS | 2026-12-06 | 683 | 2026-11-27 | 70b45e1e | |
+| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | | PASS | 2026-12-06 | 2057 | 2000-02-05 | c67a0edb | |
+| [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | | PASS | 2026-12-06 | 2311 | 2000-05-03 | 6f657964 | |
+| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2857 | 2000-09-11 | dca1b86c | |
+| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | 2020-10-03 | PASS | 2026-12-06 | 2256 | 1998-04-07 | 384d5135 | |
+| [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | | PASS | 2026-12-06 | 2198 | 1995-10-20 | 679beb1e | |
+| [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2244 | 1997-10-14 | ba25d6ac | |
+| [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | 2020-10-03 | PASS | 2026-12-06 | 1959 | 1997-10-04 | a725a1a5 | |
+| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | | PASS | 2026-12-06 | 2177 | 1994-06-09 | 4d348d62 | |
+| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2618 | 1995-07-06 | 30d8c420 | |
+| [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2148 | 1998-09-24 | 3670bd82 | |
+| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | | PASS | 2026-12-06 | 2019 | 1996-12-23 | 4f2f0f35 | |
+| [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | ? | | PASS | 2026-12-06 | 2349 | 2001-05-24 | 67da545b | |
+| [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | ? | | PASS | 2026-12-06 | 2225 | 1995-05-23 | e8067e03 | |
+| [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | SUCCESS | 2020-06-27 | PASS | 2026-12-06 | 10732 | 1997-12-24 | 87e430f4 | |
+| [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | | FAIL | 2026-12-06 | 2052 | 1997-12-24 | 13c94f16 | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
+| [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | 2020-05-16 | PASS | 2026-12-06 | 2668 | 1999-11-21 | 887dcd45 | |
+| [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | | PASS | 2026-12-06 | 2235 | 1996-10-14 | 047b8c83 | |
+| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | | PASS | 2026-12-06 | 2126 | 1995-05-16 | 26234390 | |
+| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | | PASS | 2026-12-06 | 2079 | 1996-06-21 | f3ec7dcc | |
+| [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | | PASS | 2026-12-06 | 1835 | 2002-08-04 | f555283e | |
+| [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | ? | | PASS | 2026-12-06 | 2425 | 2021-01-19 | e921c811 | |
+| [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | | PASS | 2026-12-06 | 2437 | 1996-12-06 | 7d0e145d | |
+| [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 1877 | 1996-11-20 | 851202d1 | |
+| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | 2020-10-03 | PASS | 2026-12-06 | 2198 | 1996-06-24 | bb234dec | |
+| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | | PASS | 2026-12-06 | 2114 | 1993-04-19 | e5a7d52a | |
+| [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | ? | | PASS | 2026-12-06 | 229 | 2026-11-09 | 375ba0b6 | |
+| [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | ? | | PASS | 2026-12-06 | 913 | 2026-03-21 | 49549d82 | |
+| [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | ? | | PASS | 2026-12-06 | 3531 | 2023-04-29 | c7eb7992 | |
+| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | ? | | FAIL | 2026-12-06 | 11266 | 2026-10-31 | 3753ea16 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
+| [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | ? | | FAIL | 2026-12-06 | 13983 | 2026-11-03 | f55d93d5 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
+| [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | ? | | FAIL | 2026-12-06 | 22850 | 2026-10-31 | d9c05019 | Syntax: Install lines 36 and 39: C++ style '//' comments. |
+| [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 4348 | 2003-10-12 | 58d660ba | |
+| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | 2020-08-26 | PASS | 2026-12-06 | 2810 | 1997-04-03 | b21b3535 | |
+| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | | PASS | 2026-12-06 | 18948 | 1997-02-25 | 0a70c72f | |
+| [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | 2020-05-08 | PASS | 2026-12-06 | 1853 | 1995-02-06 | c73f8a5e | |
+| [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | ? | | PASS | 2026-12-06 | 2715 | 2025-09-25 | f1fc5e9a | |
+| [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | ? | | PASS | 2026-12-06 | 2779 | 2025-08-06 | 0de49de1 | |
+| [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | ? | | PASS | 2026-12-06 | 2726 | 2025-09-27 | 5823e1b5 | |
+| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | | PASS | 2026-12-06 | 2260 | 1994-04-04 | 9f23c594 | |
+| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2247 | 2003-11-09 | a0c8da45 | |
+| [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | | FAIL | 2026-12-06 | 2092 | 1997-10-25 | 681c292d | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
+| [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | | PASS | 2026-12-06 | 2418 | 1996-07-24 | 95a7aab4 | |
+| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | | PASS | 2026-12-06 | 3251 | 1994-08-31 | 45532344 | |
+| [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | 2020-04-10 | PASS | 2026-12-06 | 2708 | 2026-11-11 | a34fcf71 | |
+| [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | | PASS | 2026-12-06 | 6178 | 1996-05-08 | 281c135d | |
+| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | | PASS | 2026-12-06 | 1907 | 1998-05-03 | ba979966 | |
+| [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | ? | | PASS | 2026-12-06 | 274 | 2026-11-09 | 9e25bf2a | |
+| [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | 2019-11-11 | ? | | | | | |
+| [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | ? | | PASS | 2026-12-06 | 2970 | 2023-04-29 | 1707f81c | |
+| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | | PASS | 2026-12-06 | 2415 | 2000-02-26 | 704a011d | |
+| [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | | PASS | 2026-12-06 | 2167 | 1997-06-18 | bed65e3e | |
+| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | | PASS | 2026-12-06 | 2679 | 1996-04-28 | 06b0a040 | |
+| [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2030 | 1995-01-29 | 0583d992 | |
+| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2260 | 1999-04-13 | f2115207 | |
+| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2187 | 1999-05-15 | 9fabddae | |
+| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | | PASS | 2026-12-06 | 2040 | 1996-11-26 | f4779039 | |
+| [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | | PASS | 2026-12-06 | 2064 | 1998-12-21 | 7ef060dd | |
+| [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | | PASS | 2026-12-06 | 1882 | 1994-01-25 | d5a6f2d1 | |
+| [r](http://aminet.net/util/cli/r.lha) | SUCCESS | 2020-07-15 | PASS | 2026-12-06 | 4550 | 2009-03-29 | b5cc64a4 | |
+| [ra](http://aminet.net/util/libs/ra.lha) | ? | | PASS | 2026-12-06 | 2655 | 2001-03-24 | b975a0ff | |
+| [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 8315 | 1997-02-21 | 2f80a8ae | |
+| [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | | PASS | 2026-12-06 | 6616 | 1997-03-19 | 489700a5 | |
+| [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | | PASS | 2026-12-06 | 1943 | 1998-12-22 | 37a07cd3 | |
+| [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | 2020-02-08 | PASS | 2026-12-06 | 2436 | 1995-11-19 | e3c9ca03 | |
+| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | | PASS | 2026-12-06 | 2098 | 1999-07-20 | eaa298f1 | |
+| [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | ? | | PASS | 2026-12-06 | 2649 | 2020-11-30 | 6207ca91 | |
+| [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | | PASS | 2026-12-06 | 2203 | 1997-12-03 | 42dd62ed | |
+| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | | PASS | 2026-12-06 | 2399 | 1999-05-11 | 1aaba327 | |
+| [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | | PASS | 2026-12-06 | 2534 | 1999-05-11 | 1f4d2c58 | |
+| [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | | PASS | 2026-12-06 | 2360 | 1999-05-11 | 67cb1ca3 | |
+| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | | PASS | 2026-12-06 | 2289 | 1999-05-11 | 1ce86552 | |
+| [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | | PASS | 2026-12-06 | 2024 | 1998-10-25 | 356ab4fd | |
+| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | | PASS | 2026-12-06 | 2388 | 1999-05-11 | c0251eb2 | |
+| [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | 2019-09-09 | PASS | 2026-12-06 | 6519 | 2002-11-24 | bab8e391 | |
+| [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | 2020-07-20 | PASS | 2026-12-06 | 2251 | 1999-05-20 | f79c573b | |
+| [rebound](http://aminet.net/game/actio/rebound.lha) | ? | | PASS | 2026-12-06 | 2712 | 1997-04-24 | 762eb47a | |
+| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | | PASS | 2026-12-06 | 2027 | 1996-03-07 | c871d82f | |
+| [remote](http://aminet.net/dev/c/remote.lha) | ? | | PASS | 2026-12-06 | 2488 | 1997-10-11 | 86f37033 | |
+| [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | | PASS | 2026-12-06 | 2800 | 2012-09-25 | eba06203 | |
+| [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | | PASS | 2026-12-06 | 6607 | 1996-03-08 | 3aabe589 | |
+| [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | | PASS | 2026-12-06 | 2423 | 1997-01-17 | e00cee6c | |
+| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | 2020-06-23 | PASS | 2026-12-06 | 3188 | 2019-02-14 | 8a47891c | |
+| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | | PASS | 2026-12-06 | 2096 | 1999-01-01 | f79cab9d | |
+| [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | ? | | PASS | 2026-12-06 | 1978 | 2021-02-07 | 3d02972d | |
+| [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | | PASS | 2026-12-06 | 5067 | 2008-01-03 | 29e8f867 | |
+| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | | PASS | 2026-12-06 | 2471 | 2005-02-18 | 5689ac00 | |
+| [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | | PASS | 2026-12-06 | 2116 | 1999-07-28 | 1f07a71f | |
+| [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | | PASS | 2026-12-06 | 2133 | 1999-07-28 | 5518bf23 | |
+| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | | PASS | 2026-12-06 | 2261 | 1997-04-06 | 677f10b4 | |
+| [rsGUIItaCat](http://aminet.net/comm/net/rsGUIItaCat.lha) | ? | | PASS | 2026-12-06 | 344 | 2026-09-26 | feffc4ed | |
+| [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | ? | | PASS | 2026-12-06 | 1905 | 2021-02-06 | d53b2edc | |
+| [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | | PASS | 2026-12-06 | 4749 | 1997-03-03 | 7ef6080d | |
+| [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | | PASS | 2026-12-06 | 2660 | 1998-10-13 | b647a2a3 | |
+| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | | PASS | 2026-12-06 | 7122 | 1998-10-13 | e0fd4eb9 | |
+| [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | | PASS | 2026-12-06 | 2464 | 1996-11-08 | 79d94ebb | |
+| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | | PASS | 2026-12-06 | 3083 | 2012-12-29 | 580bac4f | |
+| [runargs](http://aminet.net/util/wb/runargs.lha) | ? | | PASS | 2026-12-06 | 2597 | 2002-01-20 | 4497ea9d | |
+| [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | | PASS | 2026-12-06 | 3485 | 2006-02-03 | 10a6f7fb | |
+| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | | PASS | 2026-12-06 | 2395 | 2006-02-03 | 4e0aba7c | |
+| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | | PASS | 2026-12-06 | 2335 | 2006-02-03 | c87ba1e5 | |
+| [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | | PASS | 2026-12-06 | 2169 | 2006-02-03 | 77d0bf18 | |
+| [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | 2020-10-31 | PASS | 2026-12-06 | 5567 | 2024-05-22 | 5b9dc17c | |
+| [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | | PASS | 2026-12-06 | 2270 | 2001-12-17 | d3146508 | |
+| [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | | PASS | 2026-12-06 | 3381 | 2006-02-03 | 122ae663 | |
+| [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 3150 | 2006-02-03 | 411287f8 | |
+| [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | | PASS | 2026-12-06 | 2189 | 1999-05-26 | 76c5c97e | |
+| [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | | PASS | 2026-12-06 | 2113 | 1998-05-21 | cbe5ee95 | |

@@ -1,48 +1,48 @@
-| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [OBWorkbench](http://aminet.net/util/wb/OBWorkbench.lha) | ? | PASS | 4224 | 2026-09-30 | 198ad6c4 | 2026-12-06 | |
-| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | FAIL | 2190 | 1998-03-08 | 23cfee49 | 2026-12-06 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
-| [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | PASS | 2165 | 1999-09-25 | 8010e906 | 2026-12-06 | |
-| [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS | 2339 | 2001-01-01 | b1b74bf5 | 2026-12-06 | |
-| [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | ? | PASS | 2531 | 2020-04-10 | ef57b477 | 2026-12-06 | |
-| [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | ? | | | | | |
-| [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS | 2618 | 1995-02-11 | 899bfc47 | 2026-12-06 | |
-| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | 2632 | 1995-01-18 | 769183b2 | 2026-12-06 | |
-| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | 2606 | 1996-11-20 | a2e3a2ac | 2026-12-06 | |
-| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | 2278 | 1998-04-12 | be859055 | 2026-12-06 | |
-| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | 2471 | 1996-11-26 | e917a0fd | 2026-12-06 | |
-| [OctoControlSpeak](http://aminet.net/comm/misc/OctoControlSpeak.lha) | ? | PASS | 890 | 2026-07-21 | ec805fcc | 2026-12-06 | |
-| [OctoControlSpeak_EN](http://aminet.net/comm/misc/OctoControlSpeak_EN.lha) | ? | PASS | 629 | 2026-07-21 | f9d52054 | 2026-12-06 | |
-| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | 2230 | 1997-12-09 | c03d9ac2 | 2026-12-06 | |
-| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | PASS | 2257 | 1996-03-01 | 65d213be | 2026-12-06 | |
-| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | PASS | 2109 | 1996-11-13 | 4e2aff77 | 2026-12-06 | |
-| [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | PASS | 1985 | 1994-03-03 | 47305411 | 2026-12-06 | |
-| [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | 1989 | 2002-05-09 | 0d75a9e7 | 2026-12-06 | |
-| [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | 2290 | 2006-01-01 | c3abb809 | 2026-12-06 | |
-| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | PASS | 2336 | 2000-03-24 | 741a8950 | 2026-12-06 | |
-| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | PASS | 2600 | 1997-05-21 | 1947a08b | 2026-12-06 | |
-| [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | PASS | 5406 | 2018-01-18 | 0aa62aa3 | 2026-12-06 | |
-| [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS | 2106 | 1995-08-15 | 159c71b9 | 2026-12-06 | |
-| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | PASS | 2430 | 1998-07-08 | 8791df7f | 2026-12-06 | |
-| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS | 1931 | 1998-05-26 | 7391e607 | 2026-12-06 | |
-| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS | 1921 | 1998-05-28 | 8a8a5fd5 | 2026-12-06 | |
-| [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS | 1940 | 1998-05-28 | 39656e39 | 2026-12-06 | |
-| [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | PASS | 1972 | 1998-05-28 | 43367503 | 2026-12-06 | |
-| [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | PASS | 1930 | 1998-05-28 | 20b7a5ef | 2026-12-06 | |
-| [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | PASS | 1949 | 1998-05-28 | f9b884a9 | 2026-12-06 | |
-| [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS | PASS | 8633 | 1997-12-24 | bb941e9d | 2026-12-06 | |
-| [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | PASS | 3034 | 2001-10-03 | 325389ac | 2026-12-06 | |
-| [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS | 2153 | 1994-04-27 | 5cf412e1 | 2026-12-06 | |
-| [obvious](http://aminet.net/game/data/obvious.lha) | ? | PASS | 2237 | 2001-07-23 | 6607d939 | 2026-12-06 | |
-| [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL | 2181 | 1997-11-21 | 9538d598 | 2026-12-06 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
-| [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | ? | PASS | 574 | 2026-08-18 | e21a3e1e | 2026-12-06 | |
-| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS | 2193 | 1995-02-17 | 75906e54 | 2026-12-06 | |
-| [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | PASS | 3028 | 1998-02-08 | a27d0913 | 2026-12-06 | |
-| [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | ? | PASS | 160 | 2026-11-24 | 70d7eb6c | 2026-12-06 | |
-| [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | ? | PASS | 6607 | 2026-10-22 | 9d360a59 | 2026-12-06 | |
-| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | 3218 | 1998-05-25 | 6cfda028 | 2026-12-06 | |
-| [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | 2030 | 1996-06-24 | eeb71c48 | 2026-12-06 | |
-| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | 1935 | 1998-01-23 | b6e14b07 | 2026-12-06 | |
-| [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | 2550 | 1994-01-21 | dfd749a6 | 2026-12-06 | |
-| [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS | 2493 | 1996-01-03 | abd50fd9 | 2026-12-06 | |
-| [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS | 2417 | 1995-05-25 | 16fe8dfe | 2026-12-06 | |
+| Installer | Execution | Executed   | Syntax | Checked    | Downloads | Released   | Checksum | Comment |
+| :-------  | :-------- | :--------- | :----- | :--------- | --------: | :--------- | :------- | :------ |
+| [OBWorkbench](http://aminet.net/util/wb/OBWorkbench.lha) | ? | | PASS | 2026-12-06 | 4224 | 2026-09-30 | 198ad6c4 | |
+| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | | FAIL | 2026-12-06 | 2190 | 1998-03-08 | 23cfee49 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
+| [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | | PASS | 2026-12-06 | 2165 | 1999-09-25 | 8010e906 | |
+| [ON](http://aminet.net/comm/irc/ON.lha) | ? | | PASS | 2026-12-06 | 2339 | 2001-01-01 | b1b74bf5 | |
+| [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | ? | | PASS | 2026-12-06 | 2531 | 2020-04-10 | ef57b477 | |
+| [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS | 2018-10-31 | ? | | | | | |
+| [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | | PASS | 2026-12-06 | 2618 | 1995-02-11 | 899bfc47 | |
+| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 2632 | 1995-01-18 | 769183b2 | |
+| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | | PASS | 2026-12-06 | 2606 | 1996-11-20 | a2e3a2ac | |
+| [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 2278 | 1998-04-12 | be859055 | |
+| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2471 | 1996-11-26 | e917a0fd | |
+| [OctoControlSpeak](http://aminet.net/comm/misc/OctoControlSpeak.lha) | ? | | PASS | 2026-12-06 | 890 | 2026-07-21 | ec805fcc | |
+| [OctoControlSpeak_EN](http://aminet.net/comm/misc/OctoControlSpeak_EN.lha) | ? | | PASS | 2026-12-06 | 629 | 2026-07-21 | f9d52054 | |
+| [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | | PASS | 2026-12-06 | 2230 | 1997-12-09 | c03d9ac2 | |
+| [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | 2020-08-26 | PASS | 2026-12-06 | 2257 | 1996-03-01 | 65d213be | |
+| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | SUCCESS | 2020-08-03 | PASS | 2026-12-06 | 2109 | 1996-11-13 | 4e2aff77 | |
+| [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | | PASS | 2026-12-06 | 1985 | 1994-03-03 | 47305411 | |
+| [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | | PASS | 2026-12-06 | 1989 | 2002-05-09 | 0d75a9e7 | |
+| [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | 2020-07-18 | PASS | 2026-12-06 | 2290 | 2006-01-01 | c3abb809 | |
+| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | 2020-05-09 | PASS | 2026-12-06 | 2336 | 2000-03-24 | 741a8950 | |
+| [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | 2020-08-03 | PASS | 2026-12-06 | 2600 | 1997-05-21 | 1947a08b | |
+| [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS | 2018-10-25 | PASS | 2026-12-06 | 5406 | 2018-01-18 | 0aa62aa3 | |
+| [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | | PASS | 2026-12-06 | 2106 | 1995-08-15 | 159c71b9 | |
+| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2430 | 1998-07-08 | 8791df7f | |
+| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | | PASS | 2026-12-06 | 1931 | 1998-05-26 | 7391e607 | |
+| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | | PASS | 2026-12-06 | 1921 | 1998-05-28 | 8a8a5fd5 | |
+| [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | | PASS | 2026-12-06 | 1940 | 1998-05-28 | 39656e39 | |
+| [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | | PASS | 2026-12-06 | 1972 | 1998-05-28 | 43367503 | |
+| [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | | PASS | 2026-12-06 | 1930 | 1998-05-28 | 20b7a5ef | |
+| [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | | PASS | 2026-12-06 | 1949 | 1998-05-28 | f9b884a9 | |
+| [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS | 2020-10-03 | PASS | 2026-12-06 | 8633 | 1997-12-24 | bb941e9d | |
+| [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | | PASS | 2026-12-06 | 3034 | 2001-10-03 | 325389ac | |
+| [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | | PASS | 2026-12-06 | 2153 | 1994-04-27 | 5cf412e1 | |
+| [obvious](http://aminet.net/game/data/obvious.lha) | ? | | PASS | 2026-12-06 | 2237 | 2001-07-23 | 6607d939 | |
+| [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | | FAIL | 2026-12-06 | 2181 | 1997-11-21 | 9538d598 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
+| [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | ? | | PASS | 2026-12-06 | 574 | 2026-08-18 | e21a3e1e | |
+| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | | PASS | 2026-12-06 | 2193 | 1995-02-17 | 75906e54 | |
+| [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | | PASS | 2026-12-06 | 3028 | 1998-02-08 | a27d0913 | |
+| [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | ? | | PASS | 2026-12-06 | 160 | 2026-11-24 | 70d7eb6c | |
+| [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | ? | | PASS | 2026-12-06 | 6607 | 2026-10-22 | 9d360a59 | |
+| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | | PASS | 2026-12-06 | 3218 | 1998-05-25 | 6cfda028 | |
+| [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2030 | 1996-06-24 | eeb71c48 | |
+| [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | | PASS | 2026-12-06 | 1935 | 1998-01-23 | b6e14b07 | |
+| [orexx](http://aminet.net/mus/play/orexx.lha) | ? | | PASS | 2026-12-06 | 2550 | 1994-01-21 | dfd749a6 | |
+| [org11](http://aminet.net/biz/misc/org11.lha) | ? | | PASS | 2026-12-06 | 2493 | 1996-01-03 | abd50fd9 | |
+| [organize](http://aminet.net/biz/misc/organize.lha) | ? | | PASS | 2026-12-06 | 2417 | 1995-05-25 | 16fe8dfe | |

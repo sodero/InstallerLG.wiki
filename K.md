@@ -1,41 +1,41 @@
-| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | PASS | 2077 | 2000-01-07 | 9a693ce5 | 2026-12-06 | |
-| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | PASS | 2224 | 2001-10-21 | 24aa93a5 | 2026-12-06 | |
-| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS | 1843 | 1996-05-09 | 745c7d40 | 2026-12-06 | |
-| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | PASS | 2117 | 1996-08-27 | cbfc344b | 2026-12-06 | |
-| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | PASS | 2471 | 1996-03-08 | 4888b8ad | 2026-12-06 | |
-| [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | ? | PASS | 662 | 2026-10-10 | ac41b52b | 2026-12-06 | |
-| [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | ? | PASS | 627 | 2026-10-27 | be9eda6c | 2026-12-06 | |
-| [KVICEr4](http://aminet.net/misc/emu/KVICEr4.lha) | ? | PASS | 616 | 2026-10-31 | 8e7f3db5 | 2026-12-06 | |
-| [KViceItaCat](http://aminet.net/misc/emu/KViceItaCat.lha) | ? | PASS | 161 | 2026-11-24 | f911a6de | 2026-12-06 | |
-| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | 2379 | 2002-06-10 | a978e361 | 2026-12-06 | |
-| [Kens-Labyrinth](http://aminet.net/game/shoot/Kens-Labyrinth.lha) | ? | PASS | 765 | 2026-10-01 | 8854f8f7 | 2026-12-06 | |
-| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | 2029 | 1998-02-05 | 048c79c8 | 2026-12-06 | |
-| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | 2395 | 1999-10-14 | 4331f738 | 2026-12-06 | |
-| [Kickdown](http://aminet.net/text/edit/Kickdown.lha) | ? | PASS | 553 | 2026-11-14 | b5fba132 | 2026-12-06 | |
-| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | PASS | 2401 | 2001-04-23 | aca546d1 | 2026-12-06 | |
-| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | PASS | 2380 | 1997-05-21 | 3e8ecf6b | 2026-12-06 | |
-| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | PASS | 2489 | 1997-05-21 | 83cc0076 | 2026-12-06 | |
-| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | PASS | 2335 | 1997-05-21 | 6c9d512b | 2026-12-06 | |
-| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | 2708 | 1996-05-15 | b8eb0fab | 2026-12-06 | |
-| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS | 3248 | 1995-02-14 | d30d04fd | 2026-12-06 | |
-| [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | PASS | 2356 | 2000-07-22 | e6bc5b10 | 2026-12-06 | |
-| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | PASS | 2139 | 1994-12-17 | aac06d5c | 2026-12-06 | |
-| [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | 2813 | 1998-03-25 | f0b10e4d | 2026-12-06 | |
-| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | 2190 | 1999-12-04 | b96360ad | 2026-12-06 | |
-| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS | 2303 | 2000-10-29 | 2f31b543 | 2026-12-06 | |
-| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | 2323 | 2000-06-28 | c51ebb13 | 2026-12-06 | |
-| [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS | 2503 | 1999-01-06 | d1969eae | 2026-12-06 | |
-| [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS | 2280 | 1993-07-03 | bd9b4dcd | 2026-12-06 | |
-| [keen4](http://aminet.net/game/jump/keen4.lha) | ? | PASS | 806 | 2026-10-01 | f4248a78 | 2026-12-06 | |
-| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS | 1810 | 1999-02-09 | 6ac13944 | 2026-12-06 | |
-| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | PASS | 1895 | 1999-02-09 | 0f2e5cea | 2026-12-06 | |
-| [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | PASS | 2258 | 1996-09-13 | 9ac40bf7 | 2026-12-06 | |
-| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | PASS | 1989 | 1997-12-24 | c70f7e23 | 2026-12-06 | |
-| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | PASS | 2144 | 1997-09-04 | 7633ec1b | 2026-12-06 | |
-| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | PASS | 2174 | 1997-09-05 | dcf2cabc | 2026-12-06 | |
-| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | PASS | 2317 | 2012-08-04 | 35140b61 | 2026-12-06 | |
-| [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | PASS | 6855 | 1995-10-26 | 993980bc | 2026-12-06 | |
-| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | PASS | 2137 | 2000-12-25 | 29678dee | 2026-12-06 | |
-| [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | PASS | 2104 | 1998-06-03 | f1d1c969 | 2026-12-06 | |
+| Installer | Execution | Executed   | Syntax | Checked    | Downloads | Released   | Checksum | Comment |
+| :-------  | :-------- | :--------- | :----- | :--------- | --------: | :--------- | :------- | :------ |
+| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | | PASS | 2026-12-06 | 2077 | 2000-01-07 | 9a693ce5 | |
+| [KC](http://aminet.net/game/role/KC.lha) | SUCCESS | 2020-07-20 | PASS | 2026-12-06 | 2224 | 2001-10-21 | 24aa93a5 | |
+| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | | PASS | 2026-12-06 | 1843 | 1996-05-09 | 745c7d40 | |
+| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | | PASS | 2026-12-06 | 2117 | 1996-08-27 | cbfc344b | |
+| [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS | 2020-07-29 | PASS | 2026-12-06 | 2471 | 1996-03-08 | 4888b8ad | |
+| [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | ? | | PASS | 2026-12-06 | 662 | 2026-10-10 | ac41b52b | |
+| [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | ? | | PASS | 2026-12-06 | 627 | 2026-10-27 | be9eda6c | |
+| [KVICEr4](http://aminet.net/misc/emu/KVICEr4.lha) | ? | | PASS | 2026-12-06 | 616 | 2026-10-31 | 8e7f3db5 | |
+| [KViceItaCat](http://aminet.net/misc/emu/KViceItaCat.lha) | ? | | PASS | 2026-12-06 | 161 | 2026-11-24 | f911a6de | |
+| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 2379 | 2002-06-10 | a978e361 | |
+| [Kens-Labyrinth](http://aminet.net/game/shoot/Kens-Labyrinth.lha) | ? | | PASS | 2026-12-06 | 765 | 2026-10-01 | 8854f8f7 | |
+| [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 2029 | 1998-02-05 | 048c79c8 | |
+| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | | PASS | 2026-12-06 | 2395 | 1999-10-14 | 4331f738 | |
+| [Kickdown](http://aminet.net/text/edit/Kickdown.lha) | ? | | PASS | 2026-12-06 | 553 | 2026-11-14 | b5fba132 | |
+| [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | ? | | PASS | 2026-12-06 | 2401 | 2001-04-23 | aca546d1 | |
+| [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | ? | | PASS | 2026-12-06 | 2380 | 1997-05-21 | 3e8ecf6b | |
+| [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | | PASS | 2026-12-06 | 2489 | 1997-05-21 | 83cc0076 | |
+| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | | PASS | 2026-12-06 | 2335 | 1997-05-21 | 6c9d512b | |
+| [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | | PASS | 2026-12-06 | 2708 | 1996-05-15 | b8eb0fab | |
+| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | | PASS | 2026-12-06 | 3248 | 1995-02-14 | d30d04fd | |
+| [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | 2020-07-29 | PASS | 2026-12-06 | 2356 | 2000-07-22 | e6bc5b10 | |
+| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | | PASS | 2026-12-06 | 2139 | 1994-12-17 | aac06d5c | |
+| [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | 2020-07-29 | PASS | 2026-12-06 | 2813 | 1998-03-25 | f0b10e4d | |
+| [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | | PASS | 2026-12-06 | 2190 | 1999-12-04 | b96360ad | |
+| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | | PASS | 2026-12-06 | 2303 | 2000-10-29 | 2f31b543 | |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | 2020-02-18 | PASS | 2026-12-06 | 2323 | 2000-06-28 | c51ebb13 | |
+| [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | | PASS | 2026-12-06 | 2503 | 1999-01-06 | d1969eae | |
+| [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | | PASS | 2026-12-06 | 2280 | 1993-07-03 | bd9b4dcd | |
+| [keen4](http://aminet.net/game/jump/keen4.lha) | ? | | PASS | 2026-12-06 | 806 | 2026-10-01 | f4248a78 | |
+| [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | | PASS | 2026-12-06 | 1810 | 1999-02-09 | 6ac13944 | |
+| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | | PASS | 2026-12-06 | 1895 | 1999-02-09 | 0f2e5cea | |
+| [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS | 2020-10-24 | PASS | 2026-12-06 | 2258 | 1996-09-13 | 9ac40bf7 | |
+| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | | PASS | 2026-12-06 | 1989 | 1997-12-24 | c70f7e23 | |
+| [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | | PASS | 2026-12-06 | 2144 | 1997-09-04 | 7633ec1b | |
+| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | | PASS | 2026-12-06 | 2174 | 1997-09-05 | dcf2cabc | |
+| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | | PASS | 2026-12-06 | 2317 | 2012-08-04 | 35140b61 | |
+| [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS | 2020-10-24 | PASS | 2026-12-06 | 6855 | 1995-10-26 | 993980bc | |
+| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | | PASS | 2026-12-06 | 2137 | 2000-12-25 | 29678dee | |
+| [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | | PASS | 2026-12-06 | 2104 | 1998-06-03 | f1d1c969 | |

@@ -1,110 +1,110 @@
-| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | PASS | 2847 | 2007-03-18 | 0fd8bb43 | 2026-12-06 | |
-| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | PASS | 2854 | 2007-03-18 | 3e51a19c | 2026-12-06 | |
-| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | PASS | 2671 | 2007-03-18 | eefdae7c | 2026-12-06 | |
-| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS | 2877 | 2007-03-18 | be55bc3d | 2026-12-06 | |
-| [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | PASS | 2103 | 1996-07-01 | c463624e | 2026-12-06 | |
-| [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | ? | PASS | 2216 | 2025-06-24 | b4dc4c87 | 2026-12-06 | |
-| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | 3405 | 1998-11-07 | 01b2e904 | 2026-12-06 | |
-| [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | ? | PASS | 2701 | 2026-03-22 | f407cdbc | 2026-12-06 | |
-| [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | ? | PASS | 3545 | 2026-03-22 | 9c139142 | 2026-12-06 | |
-| [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | ? | PASS | 790 | 2026-03-22 | 082f172f | 2026-12-06 | |
-| [LHArchiver_OS4](http://aminet.net/util/arc/LHArchiver_OS4.lha) | ? | PASS | 2679 | 2026-03-22 | 978d421e | 2026-12-06 | |
-| [LHArchiver_WOS](http://aminet.net/util/arc/LHArchiver_WOS.lha) | ? | PASS | 2544 | 2026-03-22 | 4d24fdda | 2026-12-06 | |
-| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | 2089 | 1996-03-14 | cb0ef202 | 2026-12-06 | |
-| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | 2180 | 1994-11-02 | f120f786 | 2026-12-06 | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
-| [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | ? | PASS | 230 | 2026-11-15 | 99dc6305 | 2026-12-06 | |
-| [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | 2427 | 2006-12-27 | d796fbdb | 2026-12-06 | |
-| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | 2340 | 2000-12-03 | f367d793 | 2026-12-06 | |
-| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | 2149 | 2001-02-14 | 0a496107 | 2026-12-06 | |
-| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | 2180 | 2001-02-14 | 73722253 | 2026-12-06 | |
-| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | 5835 | 1994-10-13 | eb9dd0c3 | 2026-12-06 | |
-| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS | 1771 | 1996-07-21 | 170a4c20 | 2026-12-06 | |
-| [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | ? | PASS | 155 | 2026-11-24 | 320b4147 | 2026-12-06 | |
-| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | PASS | 1838 | 1998-10-03 | db533ea2 | 2026-12-06 | |
-| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS | 1852 | 1998-10-31 | 14942032 | 2026-12-06 | |
-| [Latin](http://aminet.net/text/misc/Latin.lha) | ? | PASS | 2065 | 1996-05-03 | 1c57ede7 | 2026-12-06 | |
-| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | 2364 | 1996-03-29 | e214c90f | 2026-12-06 | |
-| [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | ? | PASS | 1922 | 2023-02-11 | 997cb79f | 2026-12-06 | |
-| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | 2345 | 1996-03-24 | e54627d0 | 2026-12-06 | |
-| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS | 2131 | 1999-09-06 | 6f3d5b06 | 2026-12-06 | |
-| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | PASS | 2399 | 1999-09-06 | 729e9b61 | 2026-12-06 | |
-| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | 7561 | 1995-01-18 | c1afba0d | 2026-12-06 | |
-| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | PASS | 2628 | 1998-10-28 | 3218cb8f | 2026-12-06 | |
-| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | PASS | 2270 | 1997-01-05 | f8bcb86d | 2026-12-06 | |
-| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | PASS | 2121 | 1997-10-13 | 9c3033c3 | 2026-12-06 | |
-| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | PASS | 2394 | 1997-12-14 | 40f93432 | 2026-12-06 | |
-| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS | 2655 | 2006-04-13 | a6166751 | 2026-12-06 | |
-| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | PASS | 2218 | 2003-02-01 | 09e79564 | 2026-12-06 | |
-| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | PASS | 2209 | 2004-02-29 | 9146a1ce | 2026-12-06 | |
-| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | ? | FAIL | 2145 | 1997-01-04 | 89eaf66e | 2026-12-06 | Syntax: Install-Client line 125: C-style '&&' instead of (AND) in (if). |
-| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | PASS | 2327 | 2000-03-22 | 0ee441c3 | 2026-12-06 | |
-| [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS | 2642 | 2006-02-03 | 17e266d9 | 2026-12-06 | |
-| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS | 2691 | 2000-02-04 | 15920476 | 2026-12-06 | |
-| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | PASS | 2361 | 1997-12-08 | 23e9da3e | 2026-12-06 | |
-| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | 2508 | 1996-01-31 | 41dfb2c0 | 2026-12-06 | |
-| [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | PASS | 2978 | 2001-06-16 | c63e99a9 | 2026-12-06 | |
-| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS | 2383 | 1998-03-17 | 1f03de04 | 2026-12-06 | |
-| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | PASS | 2531 | 2002-11-09 | c2264fbc | 2026-12-06 | |
-| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | PASS | 2056 | 2003-01-26 | 9549c3ee | 2026-12-06 | |
-| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | PASS | 2221 | 1997-04-27 | 43f5999f | 2026-12-06 | |
-| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | PASS | 2293 | 1996-06-06 | 42a28499 | 2026-12-06 | |
-| [Login](http://aminet.net/comm/irc/Login.lha) | ? | PASS | 1904 | 2002-11-06 | b9247b2c | 2026-12-06 | |
-| [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | ? | PASS | 419 | 2026-11-21 | 3240de02 | 2026-12-06 | |
-| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | PASS | 2563 | 2000-06-10 | 7655e7bf | 2026-12-06 | |
-| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | PASS | 2012 | 1997-05-21 | 3f8d2e4e | 2026-12-06 | |
-| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS | 1916 | 2000-10-10 | ce75205e | 2026-12-06 | |
-| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | PASS | 1949 | 2000-07-05 | b75feec2 | 2026-12-06 | |
-| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS | 2299 | 1996-01-11 | e8b76636 | 2026-12-06 | |
-| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | 2494 | 2020-04-04 | fdba5060 | 2026-12-06 | |
-| [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | ? | PASS | 3869 | 2026-07-01 | 4fb5c55e | 2026-12-06 | |
-| [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | ? | FAIL | 337 | 2026-11-03 | e3f85844 | 2026-12-06 | Syntax: Install line 229: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | ? | PASS | 779 | 2026-11-08 | d6e3c92e | 2026-12-06 | |
-| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | FAIL | 1137 | 2026-12-06 | 1846276e | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | FAIL | 790 | 2026-12-06 | beb96ed8 | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | ? | FAIL | 723 | 2026-12-06 | 81673407 | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | ? | PASS | 1467 | 2026-09-17 | e37bb4fa | 2026-12-06 | |
-| [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | ? | PASS | 476 | 2026-11-09 | 39d2624e | 2026-12-06 | |
-| [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | ? | FAIL | 308 | 2026-11-14 | beed2c5e | 2026-12-06 | Syntax: Install line 165: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | ? | FAIL | 135 | 2026-11-27 | e40005cc | 2026-12-06 | Syntax: Install line 140: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | ? | FAIL | 325 | 2026-10-30 | b39d5d6e | 2026-12-06 | Syntax: Install line 142: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | ? | PASS | 691 | 2026-10-12 | 47c590a4 | 2026-12-06 | |
-| [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | ? | FAIL | 480 | 2026-10-18 | bf6e6142 | 2026-12-06 | Syntax: Install line 176: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | 2120 | 1996-10-18 | 564ecc68 | 2026-12-06 | |
-| [Lupa](http://aminet.net/util/cdity/Lupa.lha) | ? | PASS | 588 | 2026-11-27 | b6f372f0 | 2026-12-06 | |
-| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | 2107 | 2002-08-06 | 5ae201ad | 2026-12-06 | |
-| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | 7781 | 2022-05-01 | f865cba1 | 2026-12-06 | |
-| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | PASS | 2321 | 1994-09-16 | cfff50d4 | 2026-12-06 | |
-| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS | 2458 | 1998-12-19 | 5c5f68c6 | 2026-12-06 | |
-| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | PASS | 2343 | 2016-08-18 | e6804d74 | 2026-12-06 | |
-| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | PASS | 2072 | 1996-06-06 | ba9e3b0c | 2026-12-06 | |
-| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | 1907 | 2000-06-21 | 3815c8e5 | 2026-12-06 | |
-| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS | 2262 | 1997-02-27 | d1c3ce67 | 2026-12-06 | |
-| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | 2246 | 1998-06-20 | 60861584 | 2026-12-06 | |
-| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | 2635 | 2011-12-15 | 983fffb7 | 2026-12-06 | |
-| [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS | 2539 | 2010-09-17 | 4f0197e6 | 2026-12-06 | |
-| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS | 2538 | 2010-09-17 | c61eccae | 2026-12-06 | |
-| [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | PASS | 2486 | 2004-01-25 | 1235a201 | 2026-12-06 | |
-| [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | PASS | 2726 | 2006-09-12 | 05e014a2 | 2026-12-06 | |
-| [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | PASS | 3107 | 2010-03-22 | 5c13176b | 2026-12-06 | |
-| [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | PASS | 2577 | 2012-10-13 | fe76d647 | 2026-12-06 | |
-| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? | 2747 | 2013-05-13 | e1fca0bf | 2026-12-06 | |
-| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS | 2420 | 2009-11-29 | 86d84ccf | 2026-12-06 | |
-| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | 1998 | 1996-01-02 | efd8c485 | 2026-12-06 | |
-| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | 6152 | 2025-08-19 | ba4c246b | 2026-12-06 | |
-| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | 6431 | 1995-06-20 | 1b94b9fb | 2026-12-06 | |
-| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | 7189 | 2008-01-03 | 8beb4913 | 2026-12-06 | |
-| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS | 1905 | 1999-02-09 | aa7e395a | 2026-12-06 | |
-| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | PASS | 2240 | 1997-11-17 | cc02542a | 2026-12-06 | |
-| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | FAIL | 1999 | 1996-12-07 | f4d74d8c | 2026-12-06 | Syntax: Install-Client line 125: unexpected '(', expecting ')'. |
-| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? | 2241 | 2001-04-26 | 96a75aa9 | 2026-12-06 | |
-| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | PASS | 1905 | 2001-07-02 | 49a9e413 | 2026-12-06 | |
-| [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | PASS | 747 | 2006-05-07 | 5d28441e | 2026-12-06 | |
-| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | PASS | 2819 | 2010-06-03 | edf846d9 | 2026-12-06 | |
-| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | PASS | 3070 | 2001-02-10 | 642fab94 | 2026-12-06 | |
-| [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | PASS | 3487 | 2022-10-16 | bfa86618 | 2026-12-06 | |
-| [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | ? | PASS | 2440 | 2021-01-31 | b97978d3 | 2026-12-06 | |
-| [lzd-1.2.i386-aros](http://aminet.net/util/arc/lzd-1.2.i386-aros.lha) | ? | PASS | 2403 | 2021-02-01 | ac77be3e | 2026-12-06 | |
-| [lzip-1.22.i386-aros](http://aminet.net/util/pack/lzip-1.22.i386-aros.lha) | ? | PASS | 2432 | 2021-01-30 | 23ad8e67 | 2026-12-06 | |
-| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | PASS | 2894 | 2011-04-12 | c689b534 | 2026-12-06 | |
+| Installer | Execution | Executed   | Syntax | Checked    | Downloads | Released   | Checksum | Comment |
+| :-------  | :-------- | :--------- | :----- | :--------- | --------: | :--------- | :------- | :------ |
+| [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | | PASS | 2026-12-06 | 2847 | 2007-03-18 | 0fd8bb43 | |
+| [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | | PASS | 2026-12-06 | 2854 | 2007-03-18 | 3e51a19c | |
+| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | | PASS | 2026-12-06 | 2671 | 2007-03-18 | eefdae7c | |
+| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | | PASS | 2026-12-06 | 2877 | 2007-03-18 | be55bc3d | |
+| [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | | PASS | 2026-12-06 | 2103 | 1996-07-01 | c463624e | |
+| [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | ? | | PASS | 2026-12-06 | 2216 | 2025-06-24 | b4dc4c87 | |
+| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 3405 | 1998-11-07 | 01b2e904 | |
+| [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | ? | | PASS | 2026-12-06 | 2701 | 2026-03-22 | f407cdbc | |
+| [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | ? | | PASS | 2026-12-06 | 3545 | 2026-03-22 | 9c139142 | |
+| [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | ? | | PASS | 2026-12-06 | 790 | 2026-03-22 | 082f172f | |
+| [LHArchiver_OS4](http://aminet.net/util/arc/LHArchiver_OS4.lha) | ? | | PASS | 2026-12-06 | 2679 | 2026-03-22 | 978d421e | |
+| [LHArchiver_WOS](http://aminet.net/util/arc/LHArchiver_WOS.lha) | ? | | PASS | 2026-12-06 | 2544 | 2026-03-22 | 4d24fdda | |
+| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | | PASS | 2026-12-06 | 2089 | 1996-03-14 | cb0ef202 | |
+| [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | | FAIL | 2026-12-06 | 2180 | 1994-11-02 | f120f786 | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
+| [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | ? | | PASS | 2026-12-06 | 230 | 2026-11-15 | 99dc6305 | |
+| [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | | ? | 2026-12-06 | 2427 | 2006-12-27 | d796fbdb | |
+| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 2340 | 2000-12-03 | f367d793 | |
+| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | | PASS | 2026-12-06 | 2149 | 2001-02-14 | 0a496107 | |
+| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | | PASS | 2026-12-06 | 2180 | 2001-02-14 | 73722253 | |
+| [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 5835 | 1994-10-13 | eb9dd0c3 | |
+| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | | PASS | 2026-12-06 | 1771 | 1996-07-21 | 170a4c20 | |
+| [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | ? | | PASS | 2026-12-06 | 155 | 2026-11-24 | 320b4147 | |
+| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 1838 | 1998-10-03 | db533ea2 | |
+| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | | PASS | 2026-12-06 | 1852 | 1998-10-31 | 14942032 | |
+| [Latin](http://aminet.net/text/misc/Latin.lha) | ? | | PASS | 2026-12-06 | 2065 | 1996-05-03 | 1c57ede7 | |
+| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | 2020-10-24 | PASS | 2026-12-06 | 2364 | 1996-03-29 | e214c90f | |
+| [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | ? | | PASS | 2026-12-06 | 1922 | 2023-02-11 | 997cb79f | |
+| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | | PASS | 2026-12-06 | 2345 | 1996-03-24 | e54627d0 | |
+| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | | PASS | 2026-12-06 | 2131 | 1999-09-06 | 6f3d5b06 | |
+| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 2399 | 1999-09-06 | 729e9b61 | |
+| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | | ? | 2026-12-06 | 7561 | 1995-01-18 | c1afba0d | |
+| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | | PASS | 2026-12-06 | 2628 | 1998-10-28 | 3218cb8f | |
+| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | 2020-05-10 | PASS | 2026-12-06 | 2270 | 1997-01-05 | f8bcb86d | |
+| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 2121 | 1997-10-13 | 9c3033c3 | |
+| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | | PASS | 2026-12-06 | 2394 | 1997-12-14 | 40f93432 | |
+| [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | | PASS | 2026-12-06 | 2655 | 2006-04-13 | a6166751 | |
+| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | | PASS | 2026-12-06 | 2218 | 2003-02-01 | 09e79564 | |
+| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | | PASS | 2026-12-06 | 2209 | 2004-02-29 | 9146a1ce | |
+| [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | ? | | FAIL | 2026-12-06 | 2145 | 1997-01-04 | 89eaf66e | Syntax: Install-Client line 125: C-style '&&' instead of (AND) in (if). |
+| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | 2020-08-09 | PASS | 2026-12-06 | 2327 | 2000-03-22 | 0ee441c3 | |
+| [Ling](http://aminet.net/util/misc/Ling.lha) | ? | | PASS | 2026-12-06 | 2642 | 2006-02-03 | 17e266d9 | |
+| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | | PASS | 2026-12-06 | 2691 | 2000-02-04 | 15920476 | |
+| [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | | PASS | 2026-12-06 | 2361 | 1997-12-08 | 23e9da3e | |
+| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | | PASS | 2026-12-06 | 2508 | 1996-01-31 | 41dfb2c0 | |
+| [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | | PASS | 2026-12-06 | 2978 | 2001-06-16 | c63e99a9 | |
+| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | | PASS | 2026-12-06 | 2383 | 1998-03-17 | 1f03de04 | |
+| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS | 2020-08-09 | PASS | 2026-12-06 | 2531 | 2002-11-09 | c2264fbc | |
+| [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS | 2020-07-20 | PASS | 2026-12-06 | 2056 | 2003-01-26 | 9549c3ee | |
+| [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 2221 | 1997-04-27 | 43f5999f | |
+| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 2293 | 1996-06-06 | 42a28499 | |
+| [Login](http://aminet.net/comm/irc/Login.lha) | ? | | PASS | 2026-12-06 | 1904 | 2002-11-06 | b9247b2c | |
+| [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | ? | | PASS | 2026-12-06 | 419 | 2026-11-21 | 3240de02 | |
+| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | ? | | PASS | 2026-12-06 | 2563 | 2000-06-10 | 7655e7bf | |
+| [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2012 | 1997-05-21 | 3f8d2e4e | |
+| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | | PASS | 2026-12-06 | 1916 | 2000-10-10 | ce75205e | |
+| [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS | 2020-08-09 | PASS | 2026-12-06 | 1949 | 2000-07-05 | b75feec2 | |
+| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | | PASS | 2026-12-06 | 2299 | 1996-01-11 | e8b76636 | |
+| [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | 2020-04-10 | PASS | 2026-12-06 | 2494 | 2020-04-04 | fdba5060 | |
+| [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | ? | | PASS | 2026-12-06 | 3869 | 2026-07-01 | 4fb5c55e | |
+| [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | ? | | FAIL | 2026-12-06 | 337 | 2026-11-03 | e3f85844 | Syntax: Install line 229: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | ? | | PASS | 2026-12-06 | 779 | 2026-11-08 | d6e3c92e | |
+| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | | FAIL | 2026-12-06 | 1137 | 2026-12-06 | 1846276e | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | | FAIL | 2026-12-06 | 790 | 2026-12-06 | beb96ed8 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | ? | | FAIL | 2026-12-06 | 723 | 2026-12-06 | 81673407 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | ? | | PASS | 2026-12-06 | 1467 | 2026-09-17 | e37bb4fa | |
+| [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | ? | | PASS | 2026-12-06 | 476 | 2026-11-09 | 39d2624e | |
+| [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | ? | | FAIL | 2026-12-06 | 308 | 2026-11-14 | beed2c5e | Syntax: Install line 165: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | ? | | FAIL | 2026-12-06 | 135 | 2026-11-27 | e40005cc | Syntax: Install line 140: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | ? | | FAIL | 2026-12-06 | 325 | 2026-10-30 | b39d5d6e | Syntax: Install line 142: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | ? | | PASS | 2026-12-06 | 691 | 2026-10-12 | 47c590a4 | |
+| [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | ? | | FAIL | 2026-12-06 | 480 | 2026-10-18 | bf6e6142 | Syntax: Install line 176: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 2120 | 1996-10-18 | 564ecc68 | |
+| [Lupa](http://aminet.net/util/cdity/Lupa.lha) | ? | | PASS | 2026-12-06 | 588 | 2026-11-27 | b6f372f0 | |
+| [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | 2020-07-15 | PASS | 2026-12-06 | 2107 | 2002-08-06 | 5ae201ad | |
+| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | 2020-05-09 | PASS | 2026-12-06 | 7781 | 2022-05-01 | f865cba1 | |
+| [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | | PASS | 2026-12-06 | 2321 | 1994-09-16 | cfff50d4 | |
+| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | | PASS | 2026-12-06 | 2458 | 1998-12-19 | 5c5f68c6 | |
+| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS | 2020-07-04 | PASS | 2026-12-06 | 2343 | 2016-08-18 | e6804d74 | |
+| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | | PASS | 2026-12-06 | 2072 | 1996-06-06 | ba9e3b0c | |
+| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | | PASS | 2026-12-06 | 1907 | 2000-06-21 | 3815c8e5 | |
+| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | | PASS | 2026-12-06 | 2262 | 1997-02-27 | d1c3ce67 | |
+| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | | PASS | 2026-12-06 | 2246 | 1998-06-20 | 60861584 | |
+| [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | | PASS | 2026-12-06 | 2635 | 2011-12-15 | 983fffb7 | |
+| [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | | PASS | 2026-12-06 | 2539 | 2010-09-17 | 4f0197e6 | |
+| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | | PASS | 2026-12-06 | 2538 | 2010-09-17 | c61eccae | |
+| [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | | PASS | 2026-12-06 | 2486 | 2004-01-25 | 1235a201 | |
+| [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | | PASS | 2026-12-06 | 2726 | 2006-09-12 | 05e014a2 | |
+| [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | | PASS | 2026-12-06 | 3107 | 2010-03-22 | 5c13176b | |
+| [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | | PASS | 2026-12-06 | 2577 | 2012-10-13 | fe76d647 | |
+| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | | ? | 2026-12-06 | 2747 | 2013-05-13 | e1fca0bf | |
+| [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | | PASS | 2026-12-06 | 2420 | 2009-11-29 | 86d84ccf | |
+| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | | PASS | 2026-12-06 | 1998 | 1996-01-02 | efd8c485 | |
+| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | 2020-07-18 | PASS | 2026-12-06 | 6152 | 2025-08-19 | ba4c246b | |
+| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | | PASS | 2026-12-06 | 6431 | 1995-06-20 | 1b94b9fb | |
+| [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 7189 | 2008-01-03 | 8beb4913 | |
+| [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | | PASS | 2026-12-06 | 1905 | 1999-02-09 | aa7e395a | |
+| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS | 2020-04-24 | PASS | 2026-12-06 | 2240 | 1997-11-17 | cc02542a | |
+| [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | | FAIL | 2026-12-06 | 1999 | 1996-12-07 | f4d74d8c | Syntax: Install-Client line 125: unexpected '(', expecting ')'. |
+| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | | ? | 2026-12-06 | 2241 | 2001-04-26 | 96a75aa9 | |
+| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | | PASS | 2026-12-06 | 1905 | 2001-07-02 | 49a9e413 | |
+| [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | 2020-07-15 | PASS | 2026-12-06 | 747 | 2006-05-07 | 5d28441e | |
+| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | | PASS | 2026-12-06 | 2819 | 2010-06-03 | edf846d9 | |
+| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | | PASS | 2026-12-06 | 3070 | 2001-02-10 | 642fab94 | |
+| [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | 2022-07-02 | PASS | 2026-12-06 | 3487 | 2022-10-16 | bfa86618 | |
+| [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | ? | | PASS | 2026-12-06 | 2440 | 2021-01-31 | b97978d3 | |
+| [lzd-1.2.i386-aros](http://aminet.net/util/arc/lzd-1.2.i386-aros.lha) | ? | | PASS | 2026-12-06 | 2403 | 2021-02-01 | ac77be3e | |
+| [lzip-1.22.i386-aros](http://aminet.net/util/pack/lzip-1.22.i386-aros.lha) | ? | | PASS | 2026-12-06 | 2432 | 2021-01-30 | 23ad8e67 | |
+| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | | PASS | 2026-12-06 | 2894 | 2011-04-12 | c689b534 | |

@@ -1,365 +1,365 @@
-| Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
-| :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | PASS | 2178 | 1997-11-28 | aa3efb40 | 2026-12-06 | |
-| [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | PASS | 2384 | 1999-06-20 | b2251d21 | 2026-12-06 | |
-| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | PASS | 2108 | 1998-03-25 | e4adddc8 | 2026-12-06 | |
-| [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | PASS | 2092 | 1999-06-20 | 3040781d | 2026-12-06 | |
-| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | PASS | 2135 | 2002-07-07 | c2c84e96 | 2026-12-06 | |
-| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | PASS | 2077 | 2002-06-23 | f719056a | 2026-12-06 | |
-| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | PASS | 1833 | 1995-10-03 | 571e8479 | 2026-12-06 | |
-| [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | PASS | 1914 | 1997-03-01 | 679f4d9e | 2026-12-06 | |
-| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | PASS | 9438 | 2000-04-02 | 723d1c7c | 2026-12-06 | |
-| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | 9098 | 1996-09-07 | 083ddb00 | 2026-12-06 | |
-| [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS | 10683 | 1998-06-20 | ba40c45a | 2026-12-06 | |
-| [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | 9762 | 2006-02-03 | 701ea899 | 2026-12-06 | |
-| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | 8853 | 1998-06-09 | ac2261f1 | 2026-12-06 | |
-| [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | ? | | | | | |
-| [MCC_BetterString-11.36](http://aminet.net/dev/mui/MCC_BetterString-11.36.lha) | ? | PASS | 8115 | 2021-09-01 | dcba694a | 2026-12-06 | |
-| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | PASS | 8863 | 2006-02-03 | bf1be703 | 2026-12-06 | |
-| [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS | PASS | 9319 | 2006-02-03 | 5c937add | 2026-12-06 | |
-| [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | SUCCESS | PASS | 8244 | 1999-01-17 | 0237056f | 2026-12-06 | |
-| [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | PASS | 4872 | 1998-01-05 | 51d1b57f | 2026-12-06 | |
-| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | PASS | 4833 | 1998-01-05 | 8bdcab5f | 2026-12-06 | |
-| [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS | PASS | 8184 | 1998-01-05 | b160e607 | 2026-12-06 | |
-| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | PASS | 18784 | 2000-10-18 | dcc3e277 | 2026-12-06 | |
-| [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | PASS | 4614 | 1997-09-14 | bfbc4b15 | 2026-12-06 | |
-| [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | ? | | | | | |
-| [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS | 2376 | 1997-07-15 | 4e9fbe00 | 2026-12-06 | |
-| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS | 3942 | 1998-08-20 | 3261495f | 2026-12-06 | |
-| [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | PASS | 4338 | 1997-03-21 | a8d35c85 | 2026-12-06 | |
-| [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | PASS | 4131 | 1998-07-29 | bfd42c08 | 2026-12-06 | |
-| [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS | PASS | 2659 | 1996-09-11 | 63372504 | 2026-12-06 | |
-| [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS | PASS | 2899 | 1998-10-06 | 0da92967 | 2026-12-06 | |
-| [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | SUCCESS | PASS | 2651 | 2006-02-03 | cfaf2e0a | 2026-12-06 | |
-| [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS | PASS | 2407 | 2000-06-22 | ad0fa175 | 2026-12-06 | |
-| [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | SUCCESS | ? | | | | | |
-| [MCC_NList-0.128](http://aminet.net/dev/mui/MCC_NList-0.128.lha) | ? | PASS | 10683 | 2021-09-01 | 639e5466 | 2026-12-06 | |
-| [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | SUCCESS | PASS | 2423 | 1999-05-24 | 48dde4c3 | 2026-12-06 | |
-| [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | SUCCESS | PASS | 7484 | 2000-07-03 | bbd4ba87 | 2026-12-06 | |
-| [MCC_SettingsWi](http://aminet.net/dev/mui/MCC_SettingsWi.lha) | SUCCESS | PASS | 2690 | 1999-02-03 | 9d01f6cd | 2026-12-06 | |
-| [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | SUCCESS | PASS | 3519 | 2006-02-03 | 189772d6 | 2026-12-06 | |
-| [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | SUCCESS | PASS | 4679 | 2006-02-03 | 5aac5b0f | 2026-12-06 | |
-| [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | SUCCESS | PASS | 2445 | 1999-03-24 | 0ea1784a | 2026-12-06 | |
-| [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS | PASS | 3257 | 1999-12-06 | 3d14857a | 2026-12-06 | |
-| [MCC_TabGroup](http://aminet.net/dev/mui/MCC_TabGroup.lha) | ? | PASS | 2303 | 2026-08-05 | 64a6ad21 | 2026-12-06 | |
-| [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | PASS | 2874 | 1999-01-17 | 9ab48a3b | 2026-12-06 | |
-| [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | ? | | | | | |
-| [MCC_TextEditor-15.56](http://aminet.net/dev/mui/MCC_TextEditor-15.56.lha) | ? | PASS | 8471 | 2021-09-01 | d239a832 | 2026-12-06 | |
-| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | PASS | 3202 | 2019-03-07 | 610cd400 | 2026-12-06 | |
-| [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | ? | | | | | |
-| [MCC_TheBar-26.22](http://aminet.net/dev/mui/MCC_TheBar-26.22.lha) | ? | PASS | 7800 | 2021-09-01 | a7b6f2fe | 2026-12-06 | |
-| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | PASS | 2546 | 1997-12-28 | 061386d0 | 2026-12-06 | |
-| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | PASS | 2515 | 1997-12-28 | 335fc54a | 2026-12-06 | |
-| [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | PASS | 2547 | 1997-12-28 | 100e9d2d | 2026-12-06 | |
-| [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | PASS | 3141 | 2000-07-03 | 7c578f3d | 2026-12-06 | |
-| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | PASS | 3141 | 1999-10-14 | df442e0c | 2026-12-06 | |
-| [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | PASS | 3077 | 2006-02-03 | b6be166c | 2026-12-06 | |
-| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | PASS | 4689 | 2006-02-03 | 164af2cd | 2026-12-06 | |
-| [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | PASS | 3309 | 2000-02-08 | 801915d0 | 2026-12-06 | |
-| [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | PASS | 2116 | 1995-04-01 | 5bd4285f | 2026-12-06 | |
-| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | 2334 | 1996-12-28 | 0e9ead32 | 2026-12-06 | |
-| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | 2361 | 1998-03-17 | b8a726ee | 2026-12-06 | |
-| [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | 6798 | 1997-09-18 | 2e2822e5 | 2026-12-06 | |
-| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | 4751 | 2021-11-08 | 79ca1d2f | 2026-12-06 | |
-| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | 2182 | 1999-01-15 | ee6985e9 | 2026-12-06 | |
-| [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | 3266 | 2000-06-10 | 14f11b18 | 2026-12-06 | |
-| [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | 2183 | 1995-10-20 | 8c0d72b6 | 2026-12-06 | |
-| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | PASS | 7010 | 1996-12-10 | af19407e | 2026-12-06 | |
-| [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | PASS | 2101 | 1996-02-07 | 7f0a0ce7 | 2026-12-06 | |
-| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | PASS | 2155 | 1997-02-20 | 8c80a987 | 2026-12-06 | |
-| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | PASS | 2322 | 1996-05-19 | 4012b873 | 2026-12-06 | |
-| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | PASS | 1951 | 1999-05-03 | d37b819e | 2026-12-06 | |
-| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS | 2119 | 1995-05-16 | 7a3be9c2 | 2026-12-06 | |
-| [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | PASS | 2148 | 2000-09-06 | 314d4694 | 2026-12-06 | |
-| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | PASS | 2256 | 2000-11-22 | 1de089e7 | 2026-12-06 | |
-| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | PASS | 2189 | 2000-11-22 | a810377f | 2026-12-06 | |
-| [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | PASS | 2056 | 1994-10-13 | d1b4a2d6 | 2026-12-06 | |
-| [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | PASS | 45178 | 2026-11-22 | 8e66c03a | 2026-12-06 | |
-| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | ? | FAIL | 5461 | 2022-06-19 | 9fb0ef17 | 2026-12-06 | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
-| [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | PASS | 2136 | 2001-08-18 | f2611085 | 2026-12-06 | |
-| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | PASS | 2422 | 1997-03-27 | f1419bec | 2026-12-06 | |
-| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | PASS | 2851 | 2006-06-12 | 6fa40afb | 2026-12-06 | |
-| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | PASS | 2643 | 2006-06-12 | 0fec878c | 2026-12-06 | |
-| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | PASS | 2809 | 2006-03-02 | 5c2ebb0f | 2026-12-06 | |
-| [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | PASS | 3077 | 2005-02-20 | 703884f1 | 2026-12-06 | |
-| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | PASS | 2151 | 2000-03-02 | b1bd28ff | 2026-12-06 | |
-| [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS | PASS | 2415 | 1997-03-24 | 0ebc7015 | 2026-12-06 | |
-| [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | ? | PASS | 2280 | 1997-03-24 | a7df9550 | 2026-12-06 | |
-| [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | ? | PASS | 2146 | 1997-03-24 | d3a60135 | 2026-12-06 | |
-| [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | ? | PASS | 2410 | 1997-03-24 | 54ccc8a7 | 2026-12-06 | |
-| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | PASS | 2775 | 2002-11-18 | 00e060fc | 2026-12-06 | |
-| [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | ? | PASS | 2457 | 2002-11-13 | 20a14f91 | 2026-12-06 | |
-| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | PASS | 2023 | 1997-03-24 | 3e4816f8 | 2026-12-06 | |
-| [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | PASS | 2043 | 1997-03-24 | 84e14eee | 2026-12-06 | |
-| [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | SUCCESS | PASS | 2309 | 2000-12-17 | 6b45d5da | 2026-12-06 | |
-| [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | PASS | 2183 | 1996-08-07 | 558766f1 | 2026-12-06 | |
-| [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | PASS | 7314 | 1995-09-12 | 93ab7cd5 | 2026-12-06 | |
-| [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | PASS | 7873 | 1995-06-29 | 04c17305 | 2026-12-06 | |
-| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | PASS | 2637 | 2000-10-18 | 66d47bba | 2026-12-06 | |
-| [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | PASS | 6334 | 1996-10-19 | a5549ff2 | 2026-12-06 | |
-| [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | FAIL | 1970 | 1999-02-11 | e43d276b | 2026-12-06 | Syntax: Install line 57: unexpected STR, expecting '(' or ')' at '"addition-to-user-startup"'. |
-| [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | PASS | 2826 | 1997-02-18 | 671a2441 | 2026-12-06 | |
-| [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | ? | PASS | 2525 | 2000-12-11 | f524fc45 | 2026-12-06 | |
-| [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | PASS | 2675 | 2001-12-17 | 78ddc8f2 | 2026-12-06 | |
-| [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | PASS | 2391 | 1996-02-07 | 240ee4d5 | 2026-12-06 | |
-| [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | PASS | | | 45992c8f | 2026-12-06 | |
-| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | PASS | 2290 | 1997-01-25 | 562f4849 | 2026-12-06 | |
-| [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | ? | PASS | 116 | 2026-12-06 | c6842ce0 | 2026-12-06 | |
-| [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | ? | PASS | 268 | 2026-12-06 | 520b6919 | 2026-12-06 | |
-| [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | ? | PASS | 143 | 2026-12-06 | 3968e831 | 2026-12-06 | |
-| [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | ? | PASS | 137 | 2026-12-06 | 13133fdf | 2026-12-06 | |
-| [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | ? | PASS | 94 | 2026-12-06 | 2b71aadb | 2026-12-06 | |
-| [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | PASS | 2854 | 1997-11-13 | 18e649aa | 2026-12-06 | |
-| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS | 2079 | 2001-02-23 | 0262d185 | 2026-12-06 | |
-| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS | 2004 | 1994-04-17 | dbacfcc8 | 2026-12-06 | |
-| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | PASS | 2163 | 2001-05-28 | 9486ae77 | 2026-12-06 | |
-| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | 2130 | 2001-05-28 | 17b91557 | 2026-12-06 | |
-| [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | ? | PASS | 2039 | 2020-12-11 | 3d803fe8 | 2026-12-06 | |
-| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | 2142 | 2000-05-19 | 8a95d443 | 2026-12-06 | |
-| [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | PASS | 4423 | 1997-08-09 | 259a3ed5 | 2026-12-06 | |
-| [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | 3078 | 1995-06-21 | 51a90d56 | 2026-12-06 | |
-| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | PASS | 1454 | 2001-10-21 | 342f6dc0 | 2026-12-06 | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | FAIL | 2759 | 1998-11-24 | 8f833ff3 | 2026-12-06 | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
-| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | 2076 | 1996-06-27 | 786f9c83 | 2026-12-06 | |
-| [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | 2268 | 1996-07-20 | 7a9f7982 | 2026-12-06 | |
-| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | 2187 | 1996-01-22 | 17eca995 | 2026-12-06 | |
-| [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | | | | | |
-| [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS | 2174 | 1998-04-12 | 2e8cf382 | 2026-12-06 | |
-| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS | 2350 | 1998-02-09 | e5915c34 | 2026-12-06 | |
-| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | PASS | 2293 | 1998-05-04 | c2db6b62 | 2026-12-06 | |
-| [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | PASS | 2884 | 1999-04-16 | 59df8ce9 | 2026-12-06 | |
-| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | PASS | 2884 | 1998-12-21 | d4d486f8 | 2026-12-06 | |
-| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | ? | PASS | 7474 | 2021-10-24 | 6909493d | 2026-12-06 | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. |
-| [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | PASS | 2266 | 1995-03-27 | 1f427792 | 2026-12-06 | |
-| [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | PASS | 1970 | 2001-05-15 | da763e8f | 2026-12-06 | |
-| [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | ? | PASS | 506 | 2026-05-16 | dcc12549 | 2026-12-06 | |
-| [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | PASS | 2167 | 1994-11-30 | 297d8ee0 | 2026-12-06 | |
-| [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | PASS | 4159 | 1998-12-08 | 919ee3fd | 2026-12-06 | |
-| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | PASS | 2092 | 1997-12-24 | 51b89e8b | 2026-12-06 | |
-| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | PASS | 1942 | 1998-03-25 | 1eaadf48 | 2026-12-06 | |
-| [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | PASS | 2877 | 1995-12-24 | c83e8b03 | 2026-12-06 | |
-| [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | PASS | 2125 | 1995-08-14 | 3b3fce63 | 2026-12-06 | |
-| [MagicMenu_3.1](http://aminet.net/util/wb/MagicMenu_3.1.lha) | ? | PASS | 723 | 2026-08-15 | 35ebfbef | 2026-12-06 | |
-| [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | PASS | 2083 | 1997-05-24 | 1c2b4039 | 2026-12-06 | |
-| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS | PASS | 2149 | 2001-12-06 | c4f602f8 | 2026-12-06 | |
-| [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | SUCCESS | PASS | 2004 | 1998-09-18 | 36d4003a | 2026-12-06 | |
-| [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | PASS | 2152 | 1995-12-16 | 8cb648de | 2026-12-06 | |
-| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | SUCCESS | PASS | 2278 | 1997-02-06 | 07b68db3 | 2026-12-06 | |
-| [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | ? | PASS | 2182 | 1998-12-04 | f3c45194 | 2026-12-06 | |
-| [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | PASS | 2672 | 1996-06-14 | 80f2d873 | 2026-12-06 | |
-| [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | PASS | 2780 | 2001-10-27 | 361d56a7 | 2026-12-06 | |
-| [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | PASS | 2150 | 1995-03-19 | 7a443701 | 2026-12-06 | |
-| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS | 2175 | 1996-10-29 | 3cd85e00 | 2026-12-06 | |
-| [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS | PASS | 2162 | 1998-04-19 | b50c01e5 | 2026-12-06 | |
-| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS | 2140 | 1994-10-26 | 4c488604 | 2026-12-06 | |
-| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | PASS | 1902 | 1998-10-25 | 7906510a | 2026-12-06 | |
-| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | 2259 | 1990-03-05 | 74513660 | 2026-12-06 | |
-| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | 2447 | 1998-06-20 | a7deb103 | 2026-12-06 | |
-| [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS | 2128 | 1997-04-19 | 16a20c00 | 2026-12-06 | |
-| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | PASS | 6592 | 1999-03-24 | 52004818 | 2026-12-06 | |
-| [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | ? | PASS | 2964 | 2021-11-29 | b5a1821c | 2026-12-06 | |
-| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | 2841 | 2002-07-25 | b03392b6 | 2026-12-06 | |
-| [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | 1974 | 1997-03-20 | 2280e9a9 | 2026-12-06 | |
-| [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | 2244 | 1999-11-14 | c2252aa3 | 2026-12-06 | |
-| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | 2210 | 1996-06-02 | 99fb38b7 | 2026-12-06 | |
-| [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS | 2186 | 1997-11-22 | 75b47629 | 2026-12-06 | |
-| [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | 1775 | 1997-07-24 | 18994670 | 2026-12-06 | |
-| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | PASS | 2135 | 1997-04-09 | 6560f4ca | 2026-12-06 | |
-| [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | ? | PASS | 1983 | 2020-12-11 | cc686038 | 2026-12-06 | |
-| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | 1878 | 1997-06-25 | f0032db9 | 2026-12-06 | |
-| [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | ? | PASS | 374 | 2026-10-10 | 4180e839 | 2026-12-06 | |
-| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | PASS | 2226 | 1997-12-24 | b7cd2577 | 2026-12-06 | |
-| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | 1858 | 1996-04-25 | 30e26e81 | 2026-12-06 | |
-| [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | PASS | 1899 | 1997-05-17 | 3f23fab0 | 2026-12-06 | |
-| [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | PASS | 2566 | 1998-06-02 | 358bc27d | 2026-12-06 | |
-| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | PASS | 2793 | 1996-06-14 | c9524fa5 | 2026-12-06 | |
-| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS | PASS | 2334 | 1996-06-16 | 2e23410c | 2026-12-06 | |
-| [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS | PASS | 1896 | 1996-06-14 | bf617e75 | 2026-12-06 | |
-| [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS | PASS | 2304 | 1994-04-03 | 8e5157b8 | 2026-12-06 | |
-| [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | SUCCESS | PASS | 1832 | 1996-06-14 | 9fb8f9b1 | 2026-12-06 | |
-| [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS | PASS | 2439 | 1996-06-14 | 3ed0b39b | 2026-12-06 | |
-| [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | PASS | 2179 | 1995-02-14 | 27679813 | 2026-12-06 | |
-| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | 2198 | 1996-06-14 | 9311f4e7 | 2026-12-06 | |
-| [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | 2392 | 1997-12-01 | 80db8a71 | 2026-12-06 | |
-| [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | 2497 | 1996-12-18 | ed4a7936 | 2026-12-06 | |
-| [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | 2957 | 2001-07-02 | 82da0d13 | 2026-12-06 | |
-| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | 1911 | 1995-02-07 | 01f35932 | 2026-12-06 | |
-| [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | | | |
-| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | PASS | 2287 | 1997-03-30 | 5450b1d4 | 2026-12-06 | |
-| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS | 1468 | 1997-12-24 | cd8006fa | 2026-12-06 | |
-| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS | 2107 | 1997-06-20 | f6aa44b8 | 2026-12-06 | |
-| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS | 3813 | 2000-02-21 | f4898a8e | 2026-12-06 | |
-| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | PASS | 2403 | 1995-11-26 | d272fb04 | 2026-12-06 | |
-| [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | PASS | 2337 | 1995-10-13 | 3478544d | 2026-12-06 | |
-| [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | PASS | 2133 | 1998-10-25 | d8616ccc | 2026-12-06 | |
-| [Messie](http://aminet.net/driver/other/Messie.lha) | ? | PASS | 2576 | 1997-01-26 | 84ab440f | 2026-12-06 | |
-| [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | PASS | 1927 | 1996-06-16 | 835993ce | 2026-12-06 | |
-| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | PASS | 2345 | 2020-03-09 | 5f6d2a6b | 2026-12-06 | |
-| [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | SUCCESS | PASS | 2539 | 2000-06-10 | 700ceab4 | 2026-12-06 | |
-| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | PASS | 3779 | 2000-04-22 | 9737f955 | 2026-12-06 | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
-| [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | PASS | 2357 | 2000-04-22 | 171d7802 | 2026-12-06 | |
-| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | ? | PASS | 4523 | 2000-04-22 | bab0ccea | 2026-12-06 | |
-| [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | ? | PASS | 2375 | 2000-04-22 | cb966b7b | 2026-12-06 | |
-| [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | ? | PASS | 2577 | 2000-04-22 | 20bb4c85 | 2026-12-06 | |
-| [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | ? | PASS | 2406 | 2000-04-22 | ec877175 | 2026-12-06 | |
-| [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | ? | PASS | 2155 | 2000-05-28 | b2c2f946 | 2026-12-06 | |
-| [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | ? | PASS | 2233 | 2000-04-22 | e230d43c | 2026-12-06 | |
-| [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | ? | PASS | 2271 | 2000-04-22 | c0f1c64f | 2026-12-06 | |
-| [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | ? | PASS | 2239 | 2000-04-22 | 11480055 | 2026-12-06 | |
-| [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | PASS | 2268 | 2000-04-22 | e47d81f5 | 2026-12-06 | |
-| [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS | 11976 | 2000-04-22 | cdb2ab1b | 2026-12-06 | |
-| [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS | 19574 | 2000-04-22 | 25b89bf4 | 2026-12-06 | |
-| [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS | 2833 | 1997-05-31 | 07e9b0d9 | 2026-12-06 | |
-| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | PASS | 4622 | 2000-04-22 | 66f4ae0f | 2026-12-06 | |
-| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | PASS | 2296 | 2004-01-13 | 4414fd5b | 2026-12-06 | |
-| [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | PASS | 2351 | 2004-01-13 | 048285aa | 2026-12-06 | |
-| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | PASS | 2279 | 1997-09-10 | ea366566 | 2026-12-06 | |
-| [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | PASS | 2431 | 2003-08-17 | 4317f090 | 2026-12-06 | |
-| [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | PASS | 2928 | 1997-11-10 | 77f869e2 | 2026-12-06 | |
-| [MimePrefsItaCat](http://aminet.net/comm/misc/MimePrefsItaCat.lha) | ? | PASS | 244 | 2026-11-23 | 378863dc | 2026-12-06 | |
-| [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | PASS | 2149 | 1996-08-05 | eee50a58 | 2026-12-06 | |
-| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | 2289 | 1994-01-25 | d7498045 | 2026-12-06 | |
-| [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | PASS | 2016 | 1998-03-02 | 9d3a971b | 2026-12-06 | |
-| [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | ? | PASS | 842 | 2026-09-06 | 000220b5 | 2026-12-06 | |
-| [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | ? | PASS | 550 | 2026-10-10 | f3e29e1c | 2026-12-06 | |
-| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | PASS | 2291 | 1994-07-01 | 866827d8 | 2026-12-06 | |
-| [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | 2372 | 1996-07-17 | 0cb3cf05 | 2026-12-06 | |
-| [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | 1745 | 1995-11-12 | 9921dd84 | 2026-12-06 | |
-| [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS | 2163 | 1996-02-07 | 45c5d9ca | 2026-12-06 | |
-| [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | PASS | 8336 | 2001-01-16 | f36c7af9 | 2026-12-06 | |
-| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS | 2251 | 1994-07-28 | fad8370b | 2026-12-06 | |
-| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | PASS | 2132 | 1997-08-24 | fff3fafd | 2026-12-06 | |
-| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS | 2249 | 1997-08-22 | eb523972 | 2026-12-06 | |
-| [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | PASS | 2420 | 2000-03-25 | 1ba9917e | 2026-12-06 | |
-| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | PASS | 2472 | 1997-06-24 | 92a3d980 | 2026-12-06 | |
-| [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | PASS | 2752 | 1997-06-06 | b40c97ca | 2026-12-06 | |
-| [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | PASS | 2342 | 1996-11-10 | 676650d5 | 2026-12-06 | |
-| [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | PASS | 1937 | 1998-04-28 | 8ca9b8a6 | 2026-12-06 | |
-| [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | PASS | 2061 | 1995-11-10 | 73a57f22 | 2026-12-06 | |
-| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | PASS | 2331 | 2015-06-26 | 6cf966bd | 2026-12-06 | |
-| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | ? | PASS | 130 | 2026-12-04 | 1109140a | 2026-12-06 | |
-| [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | ? | PASS | 146 | 2026-12-04 | c28304cf | 2026-12-06 | |
-| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | 2204 | 1996-03-17 | 8468fc95 | 2026-12-06 | |
-| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | 2953 | 1995-01-18 | ab0c4476 | 2026-12-06 | |
-| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS | 2171 | 1996-01-05 | 41d0ec78 | 2026-12-06 | |
-| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | 1967 | 1998-08-09 | 38edca77 | 2026-12-06 | |
-| [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | PASS | 2621 | 1999-02-20 | b7c3806b | 2026-12-06 | |
-| [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS | 17219 | 2022-08-20 | 884a2b0e | 2026-12-06 | |
-| [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS | 2468 | 1994-02-01 | f8a4d7f2 | 2026-12-06 | |
-| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | PASS | 2303 | 1996-04-03 | 63f7765d | 2026-12-06 | |
-| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | PASS | 2024 | 1996-10-04 | 2f7a5de0 | 2026-12-06 | |
-| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | 1909 | 1994-11-30 | 2cd4fe98 | 2026-12-06 | |
-| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | 5875 | 2011-04-30 | b0c47678 | 2026-12-06 | |
-| [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | | | | | |
-| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | 2385 | 1996-03-14 | f7fbaf62 | 2026-12-06 | |
-| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | 2262 | 1999-06-17 | cae2fb65 | 2026-12-06 | |
-| [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | PASS | 2031 | 1994-02-21 | 699bcd79 | 2026-12-06 | |
-| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | 2158 | 1999-10-13 | cd398efa | 2026-12-06 | |
-| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | 2573 | 1998-03-08 | 57a36b50 | 2026-12-06 | |
-| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | PASS | 2833 | 2003-01-01 | 017707db | 2026-12-06 | |
-| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | ? | 4979 | 2021-10-27 | d83c9cf8 | 2026-12-06 | |
-| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS | 2054 | 1997-10-14 | ac30f6b7 | 2026-12-06 | |
-| [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | PASS | 17891 | 2006-06-26 | de357187 | 2026-12-06 | |
-| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | ? | 15101 | 2006-06-26 | 3a82e92f | 2026-12-06 | |
-| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | PASS | 1809 | 1997-12-08 | ce2b466d | 2026-12-06 | |
-| [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | ? | PASS | 2182 | 1997-05-06 | 89b280b4 | 2026-12-06 | |
-| [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | ? | PASS | 7321 | 1998-06-15 | 7eeac60a | 2026-12-06 | |
-| [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | PASS | 2853 | 1999-06-10 | f5a1035a | 2026-12-06 | |
-| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | 2370 | 1999-06-10 | 32594a59 | 2026-12-06 | |
-| [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | 2027 | 1996-02-10 | 54b54ba0 | 2026-12-06 | |
-| [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | 7756 | 2006-03-25 | c2eca84f | 2026-12-06 | |
-| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | PASS | 2652 | 1997-09-13 | 3e8cef80 | 2026-12-06 | |
-| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS | 2045 | 1998-08-19 | d3525a78 | 2026-12-06 | |
-| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | 3553 | 1998-06-02 | 4c88940b | 2026-12-06 | |
-| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | 2673 | 1996-12-18 | 2261981f | 2026-12-06 | |
-| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | PASS | 2003 | 1995-02-17 | a0812577 | 2026-12-06 | |
-| [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | 2181 | 1993-08-14 | d4b88bad | 2026-12-06 | |
-| [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS | 3344 | 1998-09-23 | 402ff88b | 2026-12-06 | |
-| [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | 3385 | 1998-09-23 | 3c1153ee | 2026-12-06 | |
-| [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS | 4201 | 1999-05-15 | 509eed62 | 2026-12-06 | |
-| [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS | 3074 | 1999-08-31 | d6cc44a1 | 2026-12-06 | |
-| [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS | 3538 | 1999-11-17 | e8157618 | 2026-12-06 | |
-| [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS | 2292 | 1995-05-18 | ad608db7 | 2026-12-06 | |
-| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL | 2211 | 2000-05-20 | 595dd75f | 2026-12-06 | Syntax: Install line 47: unexpected SYM, expecting '(' or ')' at '#datatype'. |
-| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | PASS | 2553 | 2000-05-17 | ceda8d1a | 2026-12-06 | |
-| [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | PASS | 1992 | 1997-08-22 | 3b90c7c3 | 2026-12-06 | |
-| [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | ? | PASS | 249 | 2026-11-15 | abfe7c5f | 2026-12-06 | |
-| [mathx132](http://aminet.net/misc/math/mathx132.lha) | ? | PASS | 2246 | 1998-12-01 | ab60c3f9 | 2026-12-06 | |
-| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS | 2139 | 2009-05-03 | 2f95e68d | 2026-12-06 | |
-| [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | PASS | 2917 | 2000-02-23 | 643f2350 | 2026-12-06 | |
-| [mbench](http://aminet.net/util/wb/mbench.lha) | ? | PASS | 2566 | 1997-07-05 | bf028531 | 2026-12-06 | |
-| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | ? | FAIL | 2619 | 1999-02-26 | e8ae145d | 2026-12-06 | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
-| [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | PASS | 2209 | 1997-10-28 | 61a2d67c | 2026-12-06 | |
-| [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS | 2858 | 1998-01-06 | 71a91c0a | 2026-12-06 | |
-| [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | PASS | 6216 | 2019-04-21 | 465c0cf6 | 2026-12-06 | |
-| [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS | 2026 | 2002-09-01 | 9a168419 | 2026-12-06 | |
-| [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | PASS | 2290 | 1999-06-19 | c4e7e470 | 2026-12-06 | |
-| [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS | 3272 | 2009-08-05 | 6ebe4d50 | 2026-12-06 | |
-| [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS | 2270 | 1999-06-20 | cfd5f2ed | 2026-12-06 | |
-| [memake](http://aminet.net/dev/misc/memake.lha) | ? | PASS | 2336 | 1997-02-01 | 0153b6f3 | 2026-12-06 | |
-| [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | PASS | 2245 | 1999-06-20 | d7aaf142 | 2026-12-06 | |
-| [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | PASS | 3779 | 2009-03-24 | fc8a861b | 2026-12-06 | |
-| [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS | 2549 | 1998-08-08 | cf779961 | 2026-12-06 | |
-| [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS | 3180 | 1999-04-30 | 0c1b9c34 | 2026-12-06 | |
-| [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | PASS | 2138 | 1999-06-21 | f4e9f7b2 | 2026-12-06 | |
-| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS | 2287 | 1997-10-08 | 15b1f249 | 2026-12-06 | |
-| [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | PASS | 2760 | 1995-06-25 | 91e6dc8d | 2026-12-06 | |
-| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS | 2743 | 1996-04-02 | 0d7f3c81 | 2026-12-06 | |
-| [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | ? | | | | | |
-| [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | | | | | |
-| [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS | 8112 | 1994-12-17 | 2249f85a | 2026-12-06 | |
-| [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS | 6513 | 1997-09-21 | ae0ba117 | 2026-12-06 | |
-| [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | PASS | 2146 | 1995-07-27 | 797e7555 | 2026-12-06 | |
-| [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | PASS | 2207 | 2001-05-20 | aa5e3e55 | 2026-12-06 | |
-| [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | PASS | 4164 | 1996-10-24 | 97d61a3a | 2026-12-06 | |
-| [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | PASS | 2823 | 1995-04-30 | ae091e5c | 2026-12-06 | |
-| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS | 1946 | 2000-02-02 | 7788803d | 2026-12-06 | |
-| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | PASS | 7791 | 1996-08-10 | 78a44fa6 | 2026-12-06 | |
-| [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS | 7555 | 1996-08-10 | cd1e28d7 | 2026-12-06 | |
-| [modlist.i386-aros](http://aminet.net/util/shell/modlist.i386-aros.lha) | ? | PASS | 2171 | 2020-12-26 | 93d5bfca | 2026-12-06 | |
-| [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS | 1953 | 1998-04-13 | 563bd1b6 | 2026-12-06 | |
-| [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | PASS | 2206 | 1998-02-25 | e27cd301 | 2026-12-06 | |
-| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS | 2342 | 1998-02-17 | 34134376 | 2026-12-06 | |
-| [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | FAIL | 2759 | 1998-03-17 | 35320273 | 2026-12-06 | Syntax: Install ALS line 56: unexpected INFOS. |
-| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | PASS | 2159 | 2002-05-05 | 9a512122 | 2026-12-06 | |
-| [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS | 2044 | 2002-04-21 | 8f0b959b | 2026-12-06 | |
-| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? | 2298 | 2000-05-17 | e5d61a83 | 2026-12-06 | |
-| [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | PASS | 2027 | 1997-08-22 | bffd4b9a | 2026-12-06 | |
-| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS | 3401 | 2007-08-06 | 3de768f8 | 2026-12-06 | |
-| [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | PASS | 2016 | 1997-09-19 | 3bd1a75d | 2026-12-06 | |
-| [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | FAIL | 2163 | 1996-05-12 | b934d904 | 2026-12-06 | Syntax: MPLS_Patch_v1.4_DEMO/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
-| [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | FAIL | 2220 | 1996-10-04 | 14c49c65 | 2026-12-06 | Syntax: MPLS_Patch_v1.85/Install/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
-| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | PASS | 2054 | 1996-07-02 | 4e980847 | 2026-12-06 | |
-| [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | PASS | 1800 | 1995-06-20 | 9a13e060 | 2026-12-06 | |
-| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | PASS | 2336 | 1997-02-18 | 737adc3e | 2026-12-06 | |
-| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | PASS | 2039 | 1996-12-02 | 5b07f757 | 2026-12-06 | |
-| [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS | 2016 | 1994-09-28 | e738672f | 2026-12-06 | |
-| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS | 2314 | 1996-03-27 | 797f8264 | 2026-12-06 | |
-| [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS | 2745 | 1997-01-11 | 2a8a4491 | 2026-12-06 | |
-| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS | 1919 | 1995-04-28 | 36dd9591 | 2026-12-06 | |
-| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS | 2258 | 1999-11-17 | 36c9a39b | 2026-12-06 | |
-| [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | PASS | 2055 | 1995-05-03 | 0c4a0fb2 | 2026-12-06 | |
-| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS | 5681 | 1995-03-13 | 12062ff0 | 2026-12-06 | |
-| [mui20usr](http://aminet.net/dev/mui/mui20usr.lha) | ? | PASS | 3050 | 2020-07-25 | ae43d85d | 2026-12-06 | |
-| [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS | 2330 | 1996-10-16 | f2a8c2be | 2026-12-06 | |
-| [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS | 2634 | 1996-12-10 | 3c00ec5a | 2026-12-06 | |
-| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS | 73525 | 1997-02-15 | f3acb2fe | 2026-12-06 | |
-| [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | 2487 | 1994-10-01 | 5c1a1d2f | 2026-12-06 | |
-| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | 2293 | 2002-04-23 | c5492bf6 | 2026-12-06 | |
-| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL | 2509 | 1998-09-30 | e43b8d0f | 2026-12-06 | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
-| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | 2789 | 2002-06-16 | 1cd428eb | 2026-12-06 | |
-| [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | 2238 | 2002-06-16 | d160a416 | 2026-12-06 | |
-| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | 2598 | 2006-02-03 | f0e33129 | 2026-12-06 | |
-| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | 2792 | 2006-02-03 | f7fb3d4e | 2026-12-06 | |
-| [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | PASS | 2989 | 2006-02-03 | f6396a9a | 2026-12-06 | |
-| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | 2358 | 2005-07-10 | 12237771 | 2026-12-06 | |
-| [muita](http://aminet.net/comm/bbs/muita.lha) | ? | PASS | 1837 | 1993-09-16 | 337886f9 | 2026-12-06 | |
-| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | ? | 2937 | 2002-04-14 | fcf518df | 2026-12-06 | |
-| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | ? | 2690 | 1999-11-28 | 83e4c9fc | 2026-12-06 | |
-| [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS | 788 | 2006-11-26 | a3d6662e | 2026-12-06 | |
-| [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS | 2710 | 1994-01-05 | 77492546 | 2026-12-06 | |
-| [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | PASS | 2529 | 1997-06-11 | 2daae74c | 2026-12-06 | |
-| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS | 1838 | 1997-12-10 | eebdd3d6 | 2026-12-06 | |
-| [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS | 2116 | 1996-07-15 | 4a14d08d | 2026-12-06 | |
-| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS | 2378 | 2005-03-14 | 3950851b | 2026-12-06 | |
-| [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | PASS | 2089 | 1995-06-25 | 8728d0fa | 2026-12-06 | |
+| Installer | Execution | Executed   | Syntax | Checked    | Downloads | Released   | Checksum | Comment |
+| :-------  | :-------- | :--------- | :----- | :--------- | --------: | :--------- | :------- | :------ |
+| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | ? | | PASS | 2026-12-06 | 2178 | 1997-11-28 | aa3efb40 | |
+| [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 2384 | 1999-06-20 | b2251d21 | |
+| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | ? | | PASS | 2026-12-06 | 2108 | 1998-03-25 | e4adddc8 | |
+| [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | ? | | PASS | 2026-12-06 | 2092 | 1999-06-20 | 3040781d | |
+| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | ? | | PASS | 2026-12-06 | 2135 | 2002-07-07 | c2c84e96 | |
+| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | ? | | PASS | 2026-12-06 | 2077 | 2002-06-23 | f719056a | |
+| [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 1833 | 1995-10-03 | 571e8479 | |
+| [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 1914 | 1997-03-01 | 679f4d9e | |
+| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | | PASS | 2026-12-06 | 9438 | 2000-04-02 | 723d1c7c | |
+| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 9098 | 1996-09-07 | 083ddb00 | |
+| [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | | PASS | 2026-12-06 | 10683 | 1998-06-20 | ba40c45a | |
+| [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | 2020-05-22 | PASS | 2026-12-06 | 9762 | 2006-02-03 | 701ea899 | |
+| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | | PASS | 2026-12-06 | 8853 | 1998-06-09 | ac2261f1 | |
+| [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | 2018-10-20 | ? | | | | | |
+| [MCC_BetterString-11.36](http://aminet.net/dev/mui/MCC_BetterString-11.36.lha) | ? | | PASS | 2026-12-06 | 8115 | 2021-09-01 | dcba694a | |
+| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | 2020-05-22 | PASS | 2026-12-06 | 8863 | 2006-02-03 | bf1be703 | |
+| [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 9319 | 2006-02-03 | 5c937add | |
+| [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 8244 | 1999-01-17 | 0237056f | |
+| [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS | 2020-05-23 | PASS | 2026-12-06 | 4872 | 1998-01-05 | 51d1b57f | |
+| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS | 2020-05-23 | PASS | 2026-12-06 | 4833 | 1998-01-05 | 8bdcab5f | |
+| [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS | 2020-05-23 | PASS | 2026-12-06 | 8184 | 1998-01-05 | b160e607 | |
+| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS | 2020-01-24 | PASS | 2026-12-06 | 18784 | 2000-10-18 | dcc3e277 | |
+| [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS | 2018-10-31 | PASS | 2026-12-06 | 4614 | 1997-09-14 | bfbc4b15 | |
+| [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS | 2019-04-13 | ? | | | | | |
+| [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | | PASS | 2026-12-06 | 2376 | 1997-07-15 | 4e9fbe00 | |
+| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | | PASS | 2026-12-06 | 3942 | 1998-08-20 | 3261495f | |
+| [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS | 2020-05-23 | PASS | 2026-12-06 | 4338 | 1997-03-21 | a8d35c85 | |
+| [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS | 2020-05-23 | PASS | 2026-12-06 | 4131 | 1998-07-29 | bfd42c08 | |
+| [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2659 | 1996-09-11 | 63372504 | |
+| [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2899 | 1998-10-06 | 0da92967 | |
+| [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | SUCCESS | 2020-05-22 | PASS | 2026-12-06 | 2651 | 2006-02-03 | cfaf2e0a | |
+| [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS | 2018-11-01 | PASS | 2026-12-06 | 2407 | 2000-06-22 | ad0fa175 | |
+| [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | SUCCESS | 2018-10-20 | ? | | | | | |
+| [MCC_NList-0.128](http://aminet.net/dev/mui/MCC_NList-0.128.lha) | ? | | PASS | 2026-12-06 | 10683 | 2021-09-01 | 639e5466 | |
+| [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2423 | 1999-05-24 | 48dde4c3 | |
+| [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | SUCCESS | 2018-10-27 | PASS | 2026-12-06 | 7484 | 2000-07-03 | bbd4ba87 | |
+| [MCC_SettingsWi](http://aminet.net/dev/mui/MCC_SettingsWi.lha) | SUCCESS | 2020-01-24 | PASS | 2026-12-06 | 2690 | 1999-02-03 | 9d01f6cd | |
+| [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | SUCCESS | 2018-11-01 | PASS | 2026-12-06 | 3519 | 2006-02-03 | 189772d6 | |
+| [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 4679 | 2006-02-03 | 5aac5b0f | |
+| [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2445 | 1999-03-24 | 0ea1784a | |
+| [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 3257 | 1999-12-06 | 3d14857a | |
+| [MCC_TabGroup](http://aminet.net/dev/mui/MCC_TabGroup.lha) | ? | | PASS | 2026-12-06 | 2303 | 2026-08-05 | 64a6ad21 | |
+| [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | 2018-10-28 | PASS | 2026-12-06 | 2874 | 1999-01-17 | 9ab48a3b | |
+| [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | 2018-10-21 | ? | | | | | |
+| [MCC_TextEditor-15.56](http://aminet.net/dev/mui/MCC_TextEditor-15.56.lha) | ? | | PASS | 2026-12-06 | 8471 | 2021-09-01 | d239a832 | |
+| [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | 2020-06-28 | PASS | 2026-12-06 | 3202 | 2019-03-07 | 610cd400 | |
+| [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | SUCCESS | 2018-10-21 | ? | | | | | |
+| [MCC_TheBar-26.22](http://aminet.net/dev/mui/MCC_TheBar-26.22.lha) | ? | | PASS | 2026-12-06 | 7800 | 2021-09-01 | a7b6f2fe | |
+| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2546 | 1997-12-28 | 061386d0 | |
+| [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | 2020-09-29 | PASS | 2026-12-06 | 2515 | 1997-12-28 | 335fc54a | |
+| [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2547 | 1997-12-28 | 100e9d2d | |
+| [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 3141 | 2000-07-03 | 7c578f3d | |
+| [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | 2020-07-20 | PASS | 2026-12-06 | 3141 | 1999-10-14 | df442e0c | |
+| [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | 2020-05-22 | PASS | 2026-12-06 | 3077 | 2006-02-03 | b6be166c | |
+| [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 4689 | 2006-02-03 | 164af2cd | |
+| [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 3309 | 2000-02-08 | 801915d0 | |
+| [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2116 | 1995-04-01 | 5bd4285f | |
+| [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | 2020-08-26 | PASS | 2026-12-06 | 2334 | 1996-12-28 | 0e9ead32 | |
+| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2361 | 1998-03-17 | b8a726ee | |
+| [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | | PASS | 2026-12-06 | 6798 | 1997-09-18 | 2e2822e5 | |
+| [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | 2020-07-04 | PASS | 2026-12-06 | 4751 | 2021-11-08 | 79ca1d2f | |
+| [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | 2020-08-08 | PASS | 2026-12-06 | 2182 | 1999-01-15 | ee6985e9 | |
+| [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | | PASS | 2026-12-06 | 3266 | 2000-06-10 | 14f11b18 | |
+| [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | | PASS | 2026-12-06 | 2183 | 1995-10-20 | 8c0d72b6 | |
+| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | | PASS | 2026-12-06 | 7010 | 1996-12-10 | af19407e | |
+| [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | | PASS | 2026-12-06 | 2101 | 1996-02-07 | 7f0a0ce7 | |
+| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | 2020-10-24 | PASS | 2026-12-06 | 2155 | 1997-02-20 | 8c80a987 | |
+| [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2322 | 1996-05-19 | 4012b873 | |
+| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | | PASS | 2026-12-06 | 1951 | 1999-05-03 | d37b819e | |
+| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | | PASS | 2026-12-06 | 2119 | 1995-05-16 | 7a3be9c2 | |
+| [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | ? | | PASS | 2026-12-06 | 2148 | 2000-09-06 | 314d4694 | |
+| [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2256 | 2000-11-22 | 1de089e7 | |
+| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | ? | | PASS | 2026-12-06 | 2189 | 2000-11-22 | a810377f | |
+| [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2056 | 1994-10-13 | d1b4a2d6 | |
+| [MMULib](http://aminet.net/util/libs/MMULib.lha) | ? | | PASS | 2026-12-06 | 45178 | 2026-11-22 | 8e66c03a | |
+| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | ? | | FAIL | 2026-12-06 | 5461 | 2022-06-19 | 9fb0ef17 | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
+| [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | ? | | PASS | 2026-12-06 | 2136 | 2001-08-18 | f2611085 | |
+| [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS | 2020-07-29 | PASS | 2026-12-06 | 2422 | 1997-03-27 | f1419bec | |
+| [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2851 | 2006-06-12 | 6fa40afb | |
+| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2643 | 2006-06-12 | 0fec878c | |
+| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2809 | 2006-03-02 | 5c2ebb0f | |
+| [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS | 2020-05-03 | PASS | 2026-12-06 | 3077 | 2005-02-20 | 703884f1 | |
+| [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2151 | 2000-03-02 | b1bd28ff | |
+| [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2415 | 1997-03-24 | 0ebc7015 | |
+| [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | ? | | PASS | 2026-12-06 | 2280 | 1997-03-24 | a7df9550 | |
+| [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | ? | | PASS | 2026-12-06 | 2146 | 1997-03-24 | d3a60135 | |
+| [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | ? | | PASS | 2026-12-06 | 2410 | 1997-03-24 | 54ccc8a7 | |
+| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2775 | 2002-11-18 | 00e060fc | |
+| [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | ? | | PASS | 2026-12-06 | 2457 | 2002-11-13 | 20a14f91 | |
+| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | | PASS | 2026-12-06 | 2023 | 1997-03-24 | 3e4816f8 | |
+| [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | | PASS | 2026-12-06 | 2043 | 1997-03-24 | 84e14eee | |
+| [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2309 | 2000-12-17 | 6b45d5da | |
+| [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | | PASS | 2026-12-06 | 2183 | 1996-08-07 | 558766f1 | |
+| [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS | 2020-05-16 | PASS | 2026-12-06 | 7314 | 1995-09-12 | 93ab7cd5 | |
+| [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | | PASS | 2026-12-06 | 7873 | 1995-06-29 | 04c17305 | |
+| [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2637 | 2000-10-18 | 66d47bba | |
+| [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | ? | | PASS | 2026-12-06 | 6334 | 1996-10-19 | a5549ff2 | |
+| [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | ? | | FAIL | 2026-12-06 | 1970 | 1999-02-11 | e43d276b | Syntax: Install line 57: unexpected STR, expecting '(' or ')' at '"addition-to-user-startup"'. |
+| [MSys-1.2](http://aminet.net/util/sys/MSys-1.2.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 2826 | 1997-02-18 | 671a2441 | |
+| [MTRS_V2.16](http://aminet.net/mus/edit/MTRS_V2.16.lha) | ? | | PASS | 2026-12-06 | 2525 | 2000-12-11 | f524fc45 | |
+| [MTRechIII_1_11](http://aminet.net/biz/dbase/MTRechIII_1_11.lha) | ? | | PASS | 2026-12-06 | 2675 | 2001-12-17 | 78ddc8f2 | |
+| [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | | PASS | 2026-12-06 | 2391 | 1996-02-07 | 240ee4d5 | |
+| [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | 2019-09-20 | PASS | 2026-12-06 | | | 45992c8f | |
+| [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2290 | 1997-01-25 | 562f4849 | |
+| [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | ? | | PASS | 2026-12-06 | 116 | 2026-12-06 | c6842ce0 | |
+| [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | ? | | PASS | 2026-12-06 | 268 | 2026-12-06 | 520b6919 | |
+| [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | ? | | PASS | 2026-12-06 | 143 | 2026-12-06 | 3968e831 | |
+| [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | ? | | PASS | 2026-12-06 | 137 | 2026-12-06 | 13133fdf | |
+| [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | ? | | PASS | 2026-12-06 | 94 | 2026-12-06 | 2b71aadb | |
+| [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | 2020-03-18 | PASS | 2026-12-06 | 2854 | 1997-11-13 | 18e649aa | |
+| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | | PASS | 2026-12-06 | 2079 | 2001-02-23 | 0262d185 | |
+| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | | PASS | 2026-12-06 | 2004 | 1994-04-17 | dbacfcc8 | |
+| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2163 | 2001-05-28 | 9486ae77 | |
+| [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2130 | 2001-05-28 | 17b91557 | |
+| [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | ? | | PASS | 2026-12-06 | 2039 | 2020-12-11 | 3d803fe8 | |
+| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | | PASS | 2026-12-06 | 2142 | 2000-05-19 | 8a95d443 | |
+| [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 4423 | 1997-08-09 | 259a3ed5 | |
+| [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | | PASS | 2026-12-06 | 3078 | 1995-06-21 | 51a90d56 | |
+| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | | PASS | 2026-12-06 | 1454 | 2001-10-21 | 342f6dc0 | |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | | FAIL | 2026-12-06 | 2759 | 1998-11-24 | 8f833ff3 | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
+| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | | PASS | 2026-12-06 | 2076 | 1996-06-27 | 786f9c83 | |
+| [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2268 | 1996-07-20 | 7a9f7982 | |
+| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | | PASS | 2026-12-06 | 2187 | 1996-01-22 | 17eca995 | |
+| [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | 2019-03-29 | ? | | | | | |
+| [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | | PASS | 2026-12-06 | 2174 | 1998-04-12 | 2e8cf382 | |
+| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | | PASS | 2026-12-06 | 2350 | 1998-02-09 | e5915c34 | |
+| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2293 | 1998-05-04 | c2db6b62 | |
+| [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | | PASS | 2026-12-06 | 2884 | 1999-04-16 | 59df8ce9 | |
+| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | | PASS | 2026-12-06 | 2884 | 1998-12-21 | d4d486f8 | |
+| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | ? | | PASS | 2026-12-06 | 7474 | 2021-10-24 | 6909493d | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. |
+| [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | ? | | PASS | 2026-12-06 | 2266 | 1995-03-27 | 1f427792 | |
+| [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | ? | | PASS | 2026-12-06 | 1970 | 2001-05-15 | da763e8f | |
+| [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | ? | | PASS | 2026-12-06 | 506 | 2026-05-16 | dcc12549 | |
+| [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | ? | | PASS | 2026-12-06 | 2167 | 1994-11-30 | 297d8ee0 | |
+| [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 4159 | 1998-12-08 | 919ee3fd | |
+| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ? | | PASS | 2026-12-06 | 2092 | 1997-12-24 | 51b89e8b | |
+| [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ? | | PASS | 2026-12-06 | 1942 | 1998-03-25 | 1eaadf48 | |
+| [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ? | | PASS | 2026-12-06 | 2877 | 1995-12-24 | c83e8b03 | |
+| [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ? | | PASS | 2026-12-06 | 2125 | 1995-08-14 | 3b3fce63 | |
+| [MagicMenu_3.1](http://aminet.net/util/wb/MagicMenu_3.1.lha) | ? | | PASS | 2026-12-06 | 723 | 2026-08-15 | 35ebfbef | |
+| [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ? | | PASS | 2026-12-06 | 2083 | 1997-05-24 | 1c2b4039 | |
+| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | SUCCESS | 2020-07-20 | PASS | 2026-12-06 | 2149 | 2001-12-06 | c4f602f8 | |
+| [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 2004 | 1998-09-18 | 36d4003a | |
+| [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | | PASS | 2026-12-06 | 2152 | 1995-12-16 | 8cb648de | |
+| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2278 | 1997-02-06 | 07b68db3 | |
+| [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | ? | | PASS | 2026-12-06 | 2182 | 1998-12-04 | f3c45194 | |
+| [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | | PASS | 2026-12-06 | 2672 | 1996-06-14 | 80f2d873 | |
+| [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | | PASS | 2026-12-06 | 2780 | 2001-10-27 | 361d56a7 | |
+| [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | | PASS | 2026-12-06 | 2150 | 1995-03-19 | 7a443701 | |
+| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | | PASS | 2026-12-06 | 2175 | 1996-10-29 | 3cd85e00 | |
+| [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS | 2020-10-24 | PASS | 2026-12-06 | 2162 | 1998-04-19 | b50c01e5 | |
+| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | | PASS | 2026-12-06 | 2140 | 1994-10-26 | 4c488604 | |
+| [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS | 2020-08-21 | PASS | 2026-12-06 | 1902 | 1998-10-25 | 7906510a | |
+| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | | ? | 2026-12-06 | 2259 | 1990-03-05 | 74513660 | |
+| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | 2020-05-06 | PASS | 2026-12-06 | 2447 | 1998-06-20 | a7deb103 | |
+| [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | | PASS | 2026-12-06 | 2128 | 1997-04-19 | 16a20c00 | |
+| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | 2020-05-03 | PASS | 2026-12-06 | 6592 | 1999-03-24 | 52004818 | |
+| [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | ? | | PASS | 2026-12-06 | 2964 | 2021-11-29 | b5a1821c | |
+| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 2841 | 2002-07-25 | b03392b6 | |
+| [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | | PASS | 2026-12-06 | 1974 | 1997-03-20 | 2280e9a9 | |
+| [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 2244 | 1999-11-14 | c2252aa3 | |
+| [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | | PASS | 2026-12-06 | 2210 | 1996-06-02 | 99fb38b7 | |
+| [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | | PASS | 2026-12-06 | 2186 | 1997-11-22 | 75b47629 | |
+| [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | 2020-10-24 | PASS | 2026-12-06 | 1775 | 1997-07-24 | 18994670 | |
+| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | | PASS | 2026-12-06 | 2135 | 1997-04-09 | 6560f4ca | |
+| [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | ? | | PASS | 2026-12-06 | 1983 | 2020-12-11 | cc686038 | |
+| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | | PASS | 2026-12-06 | 1878 | 1997-06-25 | f0032db9 | |
+| [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | ? | | PASS | 2026-12-06 | 374 | 2026-10-10 | 4180e839 | |
+| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | 2020-05-09 | PASS | 2026-12-06 | 2226 | 1997-12-24 | b7cd2577 | |
+| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | | PASS | 2026-12-06 | 1858 | 1996-04-25 | 30e26e81 | |
+| [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 1899 | 1997-05-17 | 3f23fab0 | |
+| [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2566 | 1998-06-02 | 358bc27d | |
+| [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 2793 | 1996-06-14 | c9524fa5 | |
+| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS | 2020-08-26 | PASS | 2026-12-06 | 2334 | 1996-06-16 | 2e23410c | |
+| [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 1896 | 1996-06-14 | bf617e75 | |
+| [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 2304 | 1994-04-03 | 8e5157b8 | |
+| [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 1832 | 1996-06-14 | 9fb8f9b1 | |
+| [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 2439 | 1996-06-14 | 3ed0b39b | |
+| [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | | PASS | 2026-12-06 | 2179 | 1995-02-14 | 27679813 | |
+| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 2198 | 1996-06-14 | 9311f4e7 | |
+| [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | 2020-05-10 | PASS | 2026-12-06 | 2392 | 1997-12-01 | 80db8a71 | |
+| [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2497 | 1996-12-18 | ed4a7936 | |
+| [Medication](http://aminet.net/driver/other/Medication.lha) | ? | | PASS | 2026-12-06 | 2957 | 2001-07-02 | 82da0d13 | |
+| [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | | PASS | 2026-12-06 | 1911 | 1995-02-07 | 01f35932 | |
+| [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | | ? | | | | | |
+| [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2287 | 1997-03-30 | 5450b1d4 | |
+| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | | PASS | 2026-12-06 | 1468 | 1997-12-24 | cd8006fa | |
+| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | | PASS | 2026-12-06 | 2107 | 1997-06-20 | f6aa44b8 | |
+| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | | PASS | 2026-12-06 | 3813 | 2000-02-21 | f4898a8e | |
+| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2403 | 1995-11-26 | d272fb04 | |
+| [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | | PASS | 2026-12-06 | 2337 | 1995-10-13 | 3478544d | |
+| [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | | PASS | 2026-12-06 | 2133 | 1998-10-25 | d8616ccc | |
+| [Messie](http://aminet.net/driver/other/Messie.lha) | ? | | PASS | 2026-12-06 | 2576 | 1997-01-26 | 84ab440f | |
+| [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | | PASS | 2026-12-06 | 1927 | 1996-06-16 | 835993ce | |
+| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | 2020-03-10 | PASS | 2026-12-06 | 2345 | 2020-03-09 | 5f6d2a6b | |
+| [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 2539 | 2000-06-10 | 700ceab4 | |
+| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | 2020-07-19 | PASS | 2026-12-06 | 3779 | 2000-04-22 | 9737f955 | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
+| [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | | PASS | 2026-12-06 | 2357 | 2000-04-22 | 171d7802 | |
+| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | ? | | PASS | 2026-12-06 | 4523 | 2000-04-22 | bab0ccea | |
+| [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | ? | | PASS | 2026-12-06 | 2375 | 2000-04-22 | cb966b7b | |
+| [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | ? | | PASS | 2026-12-06 | 2577 | 2000-04-22 | 20bb4c85 | |
+| [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | ? | | PASS | 2026-12-06 | 2406 | 2000-04-22 | ec877175 | |
+| [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | ? | | PASS | 2026-12-06 | 2155 | 2000-05-28 | b2c2f946 | |
+| [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | ? | | PASS | 2026-12-06 | 2233 | 2000-04-22 | e230d43c | |
+| [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | ? | | PASS | 2026-12-06 | 2271 | 2000-04-22 | c0f1c64f | |
+| [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | ? | | PASS | 2026-12-06 | 2239 | 2000-04-22 | 11480055 | |
+| [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | | PASS | 2026-12-06 | 2268 | 2000-04-22 | e47d81f5 | |
+| [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | | PASS | 2026-12-06 | 11976 | 2000-04-22 | cdb2ab1b | |
+| [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | | PASS | 2026-12-06 | 19574 | 2000-04-22 | 25b89bf4 | |
+| [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | | PASS | 2026-12-06 | 2833 | 1997-05-31 | 07e9b0d9 | |
+| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 4622 | 2000-04-22 | 66f4ae0f | |
+| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | | PASS | 2026-12-06 | 2296 | 2004-01-13 | 4414fd5b | |
+| [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | | PASS | 2026-12-06 | 2351 | 2004-01-13 | 048285aa | |
+| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS | 2020-02-08 | PASS | 2026-12-06 | 2279 | 1997-09-10 | ea366566 | |
+| [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | SUCCESS | 2020-07-14 | PASS | 2026-12-06 | 2431 | 2003-08-17 | 4317f090 | |
+| [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | ? | | PASS | 2026-12-06 | 2928 | 1997-11-10 | 77f869e2 | |
+| [MimePrefsItaCat](http://aminet.net/comm/misc/MimePrefsItaCat.lha) | ? | | PASS | 2026-12-06 | 244 | 2026-11-23 | 378863dc | |
+| [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | ? | | PASS | 2026-12-06 | 2149 | 1996-08-05 | eee50a58 | |
+| [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2289 | 1994-01-25 | d7498045 | |
+| [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | | PASS | 2026-12-06 | 2016 | 1998-03-02 | 9d3a971b | |
+| [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | ? | | PASS | 2026-12-06 | 842 | 2026-09-06 | 000220b5 | |
+| [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | ? | | PASS | 2026-12-06 | 550 | 2026-10-10 | f3e29e1c | |
+| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | 2020-08-26 | PASS | 2026-12-06 | 2291 | 1994-07-01 | 866827d8 | |
+| [Misc](http://aminet.net/util/misc/Misc.lha) | ? | | PASS | 2026-12-06 | 2372 | 1996-07-17 | 0cb3cf05 | |
+| [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | 2020-10-02 | PASS | 2026-12-06 | 1745 | 1995-11-12 | 9921dd84 | |
+| [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | | PASS | 2026-12-06 | 2163 | 1996-02-07 | 45c5d9ca | |
+| [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 8336 | 2001-01-16 | f36c7af9 | |
+| [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | | PASS | 2026-12-06 | 2251 | 1994-07-28 | fad8370b | |
+| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS | 2020-04-13 | PASS | 2026-12-06 | 2132 | 1997-08-24 | fff3fafd | |
+| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | | PASS | 2026-12-06 | 2249 | 1997-08-22 | eb523972 | |
+| [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS | 2020-03-14 | PASS | 2026-12-06 | 2420 | 2000-03-25 | 1ba9917e | |
+| [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2472 | 1997-06-24 | 92a3d980 | |
+| [Monitor](http://aminet.net/util/moni/Monitor.lha) | ? | | PASS | 2026-12-06 | 2752 | 1997-06-06 | b40c97ca | |
+| [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | SUCCESS | 2020-08-22 | PASS | 2026-12-06 | 2342 | 1996-11-10 | 676650d5 | |
+| [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | ? | | PASS | 2026-12-06 | 1937 | 1998-04-28 | 8ca9b8a6 | |
+| [Moods10](http://aminet.net/util/wb/Moods10.lha) | ? | | PASS | 2026-12-06 | 2061 | 1995-11-10 | 73a57f22 | |
+| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | ? | | PASS | 2026-12-06 | 2331 | 2015-06-26 | 6cf966bd | |
+| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | ? | | PASS | 2026-12-06 | 130 | 2026-12-04 | 1109140a | |
+| [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | ? | | PASS | 2026-12-06 | 146 | 2026-12-04 | c28304cf | |
+| [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | 2020-08-11 | PASS | 2026-12-06 | 2204 | 1996-03-17 | 8468fc95 | |
+| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | | ? | 2026-12-06 | 2953 | 1995-01-18 | ab0c4476 | |
+| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | | PASS | 2026-12-06 | 2171 | 1996-01-05 | 41d0ec78 | |
+| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | | ? | 2026-12-06 | 1967 | 1998-08-09 | 38edca77 | |
+| [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | | PASS | 2026-12-06 | 2621 | 1999-02-20 | b7c3806b | |
+| [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | | PASS | 2026-12-06 | 17219 | 2022-08-20 | 884a2b0e | |
+| [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | | PASS | 2026-12-06 | 2468 | 1994-02-01 | f8a4d7f2 | |
+| [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS | 2020-08-26 | PASS | 2026-12-06 | 2303 | 1996-04-03 | 63f7765d | |
+| [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | ? | | PASS | 2026-12-06 | 2024 | 1996-10-04 | 2f7a5de0 | |
+| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | | PASS | 2026-12-06 | 1909 | 1994-11-30 | 2cd4fe98 | |
+| [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | 2020-07-07 | PASS | 2026-12-06 | 5875 | 2011-04-30 | b0c47678 | |
+| [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | 2020-08-22 | ? | | | | | |
+| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | | PASS | 2026-12-06 | 2385 | 1996-03-14 | f7fbaf62 | |
+| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | 2020-10-03 | PASS | 2026-12-06 | 2262 | 1999-06-17 | cae2fb65 | |
+| [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | | PASS | 2026-12-06 | 2031 | 1994-02-21 | 699bcd79 | |
+| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | 2020-07-20 | PASS | 2026-12-06 | 2158 | 1999-10-13 | cd398efa | |
+| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | | PASS | 2026-12-06 | 2573 | 1998-03-08 | 57a36b50 | |
+| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS | 2020-08-18 | PASS | 2026-12-06 | 2833 | 2003-01-01 | 017707db | |
+| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS | 2020-07-30 | ? | 2026-12-06 | 4979 | 2021-10-27 | d83c9cf8 | |
+| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | | PASS | 2026-12-06 | 2054 | 1997-10-14 | ac30f6b7 | |
+| [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | | PASS | 2026-12-06 | 17891 | 2006-06-26 | de357187 | |
+| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | | ? | 2026-12-06 | 15101 | 2006-06-26 | 3a82e92f | |
+| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | | PASS | 2026-12-06 | 1809 | 1997-12-08 | ce2b466d | |
+| [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | ? | | PASS | 2026-12-06 | 2182 | 1997-05-06 | 89b280b4 | |
+| [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | ? | | PASS | 2026-12-06 | 7321 | 1998-06-15 | 7eeac60a | |
+| [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | 2020-06-22 | PASS | 2026-12-06 | 2853 | 1999-06-10 | f5a1035a | |
+| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | | PASS | 2026-12-06 | 2370 | 1999-06-10 | 32594a59 | |
+| [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | 2020-03-14 | PASS | 2026-12-06 | 2027 | 1996-02-10 | 54b54ba0 | |
+| [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | 2020-05-16 | PASS | 2026-12-06 | 7756 | 2006-03-25 | c2eca84f | |
+| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | | PASS | 2026-12-06 | 2652 | 1997-09-13 | 3e8cef80 | |
+| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | | PASS | 2026-12-06 | 2045 | 1998-08-19 | d3525a78 | |
+| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | | PASS | 2026-12-06 | 3553 | 1998-06-02 | 4c88940b | |
+| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | | PASS | 2026-12-06 | 2673 | 1996-12-18 | 2261981f | |
+| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | | PASS | 2026-12-06 | 2003 | 1995-02-17 | a0812577 | |
+| [makecat](http://aminet.net/dev/c/makecat.lha) | ? | | PASS | 2026-12-06 | 2181 | 1993-08-14 | d4b88bad | |
+| [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | | PASS | 2026-12-06 | 3344 | 1998-09-23 | 402ff88b | |
+| [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | | PASS | 2026-12-06 | 3385 | 1998-09-23 | 3c1153ee | |
+| [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | | PASS | 2026-12-06 | 4201 | 1999-05-15 | 509eed62 | |
+| [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | | PASS | 2026-12-06 | 3074 | 1999-08-31 | d6cc44a1 | |
+| [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | | PASS | 2026-12-06 | 3538 | 1999-11-17 | e8157618 | |
+| [man3801](http://aminet.net/util/misc/man3801.lha) | ? | | PASS | 2026-12-06 | 2292 | 1995-05-18 | ad608db7 | |
+| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | | FAIL | 2026-12-06 | 2211 | 2000-05-20 | 595dd75f | Syntax: Install line 47: unexpected SYM, expecting '(' or ')' at '#datatype'. |
+| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | | PASS | 2026-12-06 | 2553 | 2000-05-17 | ceda8d1a | |
+| [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | | PASS | 2026-12-06 | 1992 | 1997-08-22 | 3b90c7c3 | |
+| [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | ? | | PASS | 2026-12-06 | 249 | 2026-11-15 | abfe7c5f | |
+| [mathx132](http://aminet.net/misc/math/mathx132.lha) | ? | | PASS | 2026-12-06 | 2246 | 1998-12-01 | ab60c3f9 | |
+| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | | PASS | 2026-12-06 | 2139 | 2009-05-03 | 2f95e68d | |
+| [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | | PASS | 2026-12-06 | 2917 | 2000-02-23 | 643f2350 | |
+| [mbench](http://aminet.net/util/wb/mbench.lha) | ? | | PASS | 2026-12-06 | 2566 | 1997-07-05 | bf028531 | |
+| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | ? | | FAIL | 2026-12-06 | 2619 | 1999-02-26 | e8ae145d | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
+| [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | | PASS | 2026-12-06 | 2209 | 1997-10-28 | 61a2d67c | |
+| [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | | PASS | 2026-12-06 | 2858 | 1998-01-06 | 71a91c0a | |
+| [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | 2019-09-15 | PASS | 2026-12-06 | 6216 | 2019-04-21 | 465c0cf6 | |
+| [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | | PASS | 2026-12-06 | 2026 | 2002-09-01 | 9a168419 | |
+| [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | | PASS | 2026-12-06 | 2290 | 1999-06-19 | c4e7e470 | |
+| [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | | PASS | 2026-12-06 | 3272 | 2009-08-05 | 6ebe4d50 | |
+| [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | | PASS | 2026-12-06 | 2270 | 1999-06-20 | cfd5f2ed | |
+| [memake](http://aminet.net/dev/misc/memake.lha) | ? | | PASS | 2026-12-06 | 2336 | 1997-02-01 | 0153b6f3 | |
+| [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2245 | 1999-06-20 | d7aaf142 | |
+| [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS | 2020-07-15 | PASS | 2026-12-06 | 3779 | 2009-03-24 | fc8a861b | |
+| [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | | PASS | 2026-12-06 | 2549 | 1998-08-08 | cf779961 | |
+| [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | | PASS | 2026-12-06 | 3180 | 1999-04-30 | 0c1b9c34 | |
+| [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2138 | 1999-06-21 | f4e9f7b2 | |
+| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | | PASS | 2026-12-06 | 2287 | 1997-10-08 | 15b1f249 | |
+| [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | | PASS | 2026-12-06 | 2760 | 1995-06-25 | 91e6dc8d | |
+| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | | PASS | 2026-12-06 | 2743 | 1996-04-02 | 0d7f3c81 | |
+| [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS | 2020-05-09 | ? | | | | | |
+| [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | | ? | | | | | |
+| [mi23](http://aminet.net/text/show/mi23.lha) | ? | | PASS | 2026-12-06 | 8112 | 1994-12-17 | 2249f85a | |
+| [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | | PASS | 2026-12-06 | 6513 | 1997-09-21 | ae0ba117 | |
+| [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | | PASS | 2026-12-06 | 2146 | 1995-07-27 | 797e7555 | |
+| [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2207 | 2001-05-20 | aa5e3e55 | |
+| [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | | PASS | 2026-12-06 | 4164 | 1996-10-24 | 97d61a3a | |
+| [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | | PASS | 2026-12-06 | 2823 | 1995-04-30 | ae091e5c | |
+| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | | PASS | 2026-12-06 | 1946 | 2000-02-02 | 7788803d | |
+| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | | PASS | 2026-12-06 | 7791 | 1996-08-10 | 78a44fa6 | |
+| [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | | PASS | 2026-12-06 | 7555 | 1996-08-10 | cd1e28d7 | |
+| [modlist.i386-aros](http://aminet.net/util/shell/modlist.i386-aros.lha) | ? | | PASS | 2026-12-06 | 2171 | 2020-12-26 | 93d5bfca | |
+| [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | | PASS | 2026-12-06 | 1953 | 1998-04-13 | 563bd1b6 | |
+| [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | | PASS | 2026-12-06 | 2206 | 1998-02-25 | e27cd301 | |
+| [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | | PASS | 2026-12-06 | 2342 | 1998-02-17 | 34134376 | |
+| [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | | FAIL | 2026-12-06 | 2759 | 1998-03-17 | 35320273 | Syntax: Install ALS line 56: unexpected INFOS. |
+| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | | PASS | 2026-12-06 | 2159 | 2002-05-05 | 9a512122 | |
+| [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | | PASS | 2026-12-06 | 2044 | 2002-04-21 | 8f0b959b | |
+| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | | ? | 2026-12-06 | 2298 | 2000-05-17 | e5d61a83 | |
+| [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | | PASS | 2026-12-06 | 2027 | 1997-08-22 | bffd4b9a | |
+| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | | PASS | 2026-12-06 | 3401 | 2007-08-06 | 3de768f8 | |
+| [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | | PASS | 2026-12-06 | 2016 | 1997-09-19 | 3bd1a75d | |
+| [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | | FAIL | 2026-12-06 | 2163 | 1996-05-12 | b934d904 | Syntax: MPLS_Patch_v1.4_DEMO/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
+| [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | | FAIL | 2026-12-06 | 2220 | 1996-10-04 | 14c49c65 | Syntax: MPLS_Patch_v1.85/Install/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
+| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | | PASS | 2026-12-06 | 2054 | 1996-07-02 | 4e980847 | |
+| [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | | PASS | 2026-12-06 | 1800 | 1995-06-20 | 9a13e060 | |
+| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | ? | | PASS | 2026-12-06 | 2336 | 1997-02-18 | 737adc3e | |
+| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | ? | | PASS | 2026-12-06 | 2039 | 1996-12-02 | 5b07f757 | |
+| [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | | PASS | 2026-12-06 | 2016 | 1994-09-28 | e738672f | |
+| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | | PASS | 2026-12-06 | 2314 | 1996-03-27 | 797f8264 | |
+| [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | | PASS | 2026-12-06 | 2745 | 1997-01-11 | 2a8a4491 | |
+| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | | PASS | 2026-12-06 | 1919 | 1995-04-28 | 36dd9591 | |
+| [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | | PASS | 2026-12-06 | 2258 | 1999-11-17 | 36c9a39b | |
+| [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2055 | 1995-05-03 | 0c4a0fb2 | |
+| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | | PASS | 2026-12-06 | 5681 | 1995-03-13 | 12062ff0 | |
+| [mui20usr](http://aminet.net/dev/mui/mui20usr.lha) | ? | | PASS | 2026-12-06 | 3050 | 2020-07-25 | ae43d85d | |
+| [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | | PASS | 2026-12-06 | 2330 | 1996-10-16 | f2a8c2be | |
+| [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | | PASS | 2026-12-06 | 2634 | 1996-12-10 | 3c00ec5a | |
+| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | | PASS | 2026-12-06 | 73525 | 1997-02-15 | f3acb2fe | |
+| [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | | PASS | 2026-12-06 | 2487 | 1994-10-01 | 5c1a1d2f | |
+| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | | PASS | 2026-12-06 | 2293 | 2002-04-23 | c5492bf6 | |
+| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | | FAIL | 2026-12-06 | 2509 | 1998-09-30 | e43b8d0f | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
+| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | | PASS | 2026-12-06 | 2789 | 2002-06-16 | 1cd428eb | |
+| [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | | PASS | 2026-12-06 | 2238 | 2002-06-16 | d160a416 | |
+| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | | PASS | 2026-12-06 | 2598 | 2006-02-03 | f0e33129 | |
+| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2792 | 2006-02-03 | f7fb3d4e | |
+| [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | | PASS | 2026-12-06 | 2989 | 2006-02-03 | f6396a9a | |
+| [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | | PASS | 2026-12-06 | 2358 | 2005-07-10 | 12237771 | |
+| [muita](http://aminet.net/comm/bbs/muita.lha) | ? | | PASS | 2026-12-06 | 1837 | 1993-09-16 | 337886f9 | |
+| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | ? | | ? | 2026-12-06 | 2937 | 2002-04-14 | fcf518df | |
+| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | ? | | ? | 2026-12-06 | 2690 | 1999-11-28 | 83e4c9fc | |
+| [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | | PASS | 2026-12-06 | 788 | 2006-11-26 | a3d6662e | |
+| [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | | PASS | 2026-12-06 | 2710 | 1994-01-05 | 77492546 | |
+| [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2529 | 1997-06-11 | 2daae74c | |
+| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | | PASS | 2026-12-06 | 1838 | 1997-12-10 | eebdd3d6 | |
+| [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | | PASS | 2026-12-06 | 2116 | 1996-07-15 | 4a14d08d | |
+| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | | PASS | 2026-12-06 | 2378 | 2005-03-14 | 3950851b | |
+| [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS | 2020-07-30 | PASS | 2026-12-06 | 2089 | 1995-06-25 | 8728d0fa | |
