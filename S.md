@@ -340,7 +340,7 @@
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | ? | FAIL | 2410 | 1995-09-02 | 485bd6a6 | 2026-12-06 | Syntax: socklink_install line 78: unexpected ')'. |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | PASS | 2468 | 1998-10-20 | 0d242038 | 2026-12-06 | |
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | ? | FAIL | 3893 | 2000-11-17 | 52cb0e23 | 2026-12-06 | Syntax: install line 423: unexpected NOREQ. |
-| [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS | 2330 | 1995-01-05 | 1bddaf7e | 2026-12-05 | |
+| [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS | 2332 | 1995-01-05 | 1bddaf7e | 2026-12-06 | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | | | | | |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | FAIL | 2019 | 1998-12-04 | fc4a9da0 | 2026-12-05 | Syntax: Installiere_Sort line 91: unexpected '(', expecting ')'. (+1 more) |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | 2124 | 1997-03-16 | 694949b6 | 2026-12-05 | |
