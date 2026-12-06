@@ -60,7 +60,7 @@
 | [Textra120](http://aminet.net/text/edit/Textra120.lha) | ? | PASS (2026-12-06) | 2300 | 2020-12-16 | 1.20 | 2cce2db1 | |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | PASS (2026-12-06) | 2284 | 1995-02-10 | Unknown | 6a05db51 | |
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | PASS (2026-12-06) | 2183 | 1995-05-08 | Unknown | f6d04442 | |
-| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | PASS (2026-12-06) | 2322 | 1999-04-02 | | ab37317f | |
+| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | PASS (2026-12-06) | 2322 | 1999-04-02 | 2.10 | ab37317f | |
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2358 | 1998-03-01 | | 692d1e88 | |
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | PASS (2026-12-06) | 2147 | 1997-01-05 | | 3392aba3 | |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 1930 | 1996-01-15 | | c416e48b | |
