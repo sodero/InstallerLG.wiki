@@ -66,7 +66,7 @@
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS | 3095 | 1998-03-27 | f22fefb1 | 2026-12-06 | |
 | [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS | 3073 | 1998-03-27 | b91bebd3 | 2026-12-06 | |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | PASS | 2194 | 1997-05-06 | bc181637 | 2026-12-06 | |
-| [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | PASS | 3123 | 2001-09-23 | ee12eaeb | 2026-12-05 | |
+| [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | PASS | 3124 | 2001-09-23 | ee12eaeb | 2026-12-06 | |
 | [EmojiGear6.1](http://aminet.net/text/edit/EmojiGear6.1.lha) | ? | PASS | 538 | 2026-09-30 | 7da9d32e | 2026-12-06 | |
 | [Emperor](http://aminet.net/dev/c/Emperor.lha) | ? | PASS | 2481 | 2002-10-13 | 2ad27fb2 | 2026-12-05 | |
 | [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | ? | PASS | 7447 | 2002-06-23 | ff12d206 | 2026-12-05 | |
