@@ -17,7 +17,7 @@
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | SUCCESS | PASS | 2257 | 1996-03-01 | 65d213be | 2026-12-06 | |
 | [OnGo](http://aminet.net/util/cdity/OnGo.lha) | ? | PASS | 2109 | 1996-11-13 | 4e2aff77 | 2026-12-06 | |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | ? | FAIL | 1984 | 1994-03-03 | 47305411 | 2026-12-06 | Syntax: OneFont.install line 48: unexpected PROMPT. |
-| [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | 1988 | 2002-05-09 | 0d75a9e7 | 2026-12-05 | |
+| [OneLine](http://aminet.net/text/misc/OneLine.lha) | ? | PASS | 1989 | 2002-05-09 | 0d75a9e7 | 2026-12-06 | |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | SUCCESS | PASS | 2288 | 2006-01-01 | c3abb809 | 2026-12-05 | |
 | [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | SUCCESS | PASS | 2335 | 2000-03-24 | 741a8950 | 2026-12-05 | |
 | [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS | PASS | 2598 | 1997-05-21 | 1947a08b | 2026-12-05 | |
