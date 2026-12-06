@@ -21,7 +21,7 @@
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | PASS (2026-12-06) | 2028 | 1996-04-03 | 1.45 | c144cab7 | |
 | [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2402 | 1998-06-12 | 1.0 | 2a1c5bd6 | |
 | [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | ? | PASS (2026-12-06) | 2929 | 1998-06-12 | 1.0 | a9e8edba | |
-| [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2533 | 1998-06-12 | | a0901fb7 | |
+| [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2533 | 1998-06-12 | 1.0 | a0901fb7 | |
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | PASS (2026-12-06) | 2812 | 1998-06-12 | | 694756c6 | |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | ? | PASS (2026-12-06) | 2385 | 1998-06-12 | | 6dbe0bc4 | |
 | [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | PASS (2026-12-06) | 2739 | 1998-06-12 | | 6c9063eb | |
