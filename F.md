@@ -16,7 +16,7 @@
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | PASS (2026-12-06) | 2531 | 1998-06-09 | Unknown | 91dd598c | |
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | PASS (2026-12-06) | 2163 | 1997-10-01 | Unknown | 555fa59c | |
 | [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS (2026-12-06) | 2546 | 1996-10-21 | 1 | b56d1724 | |
-| [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS (2026-12-06) | 2303 | 1998-06-10 | | 37a8e899 | |
+| [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS (2026-12-06) | 2304 | 1998-06-10 | Unknown | 37a8e899 | |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | PASS (2026-12-06) | 2315 | 1996-10-10 | | 0aba2808 | |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS (2026-12-06) | 1927 | 1998-08-07 | | 21c398b1 | |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS (2026-12-06) | 2179 | 1996-09-12 | | 659679c9 | |
