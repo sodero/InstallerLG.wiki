@@ -128,7 +128,7 @@
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | ? | PASS (2026-12-06) | 3004 | 1998-04-14 | Unknown | cccee4dd | |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | ? | PASS (2026-12-06) | 2737 | 1995-10-19 | Unknown | e3e79cd6 | |
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | ? | PASS (2026-12-06) | 7735 | 2001-06-05 | 1.0 | f6f54fa6 | |
-| [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | ? | PASS (2026-12-06) | 898 | 2026-03-20 | | ff430f68 | |
+| [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | ? | PASS (2026-12-06) | 898 | 2026-03-20 | 1.2 | ff430f68 | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | ? | PASS (2026-12-06) | 2407 | 2001-11-01 | | 3a960b8d | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2511 | 1997-02-07 | | 0d783c75 | |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | ? | PASS (2026-12-06) | 8109 | 1995-11-13 | | da6e2373 | |
