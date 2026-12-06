@@ -136,7 +136,7 @@
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS (2026-12-06) | 2132 | 1994-07-14 | Unknown | 3eb7d59d | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS (2026-12-06) | 2670 | 1997-10-07 | 37.10 | 01b80dcb | |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | PASS (2026-12-06) | 2068 | 1997-10-07 | 37.10 | 428c25af | |
-| [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS (2026-12-06) | 2458 | 1997-10-07 | | 8d609482 | |
+| [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS (2026-12-06) | 2458 | 1997-10-07 | 37.10 | 8d609482 | |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | PASS (2026-12-06) | 2482 | 1997-09-29 | | d0d41c87 | |
 | [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | ? | ? (2026-12-06) | 5628 | 1998-03-16 | | fc70cd43 | |
 | [gzrt.i386-aros](http://aminet.net/util/arc/gzrt.i386-aros.lha) | ? | PASS (2026-12-06) | 2378 | 2021-01-29 | | 7972abae | |
