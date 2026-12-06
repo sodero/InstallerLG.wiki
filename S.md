@@ -132,7 +132,7 @@
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | ? | FAIL | 2052 | 2021-04-11 | a1048cf5 | 2026-12-06 | Syntax: Install line 32: unexpected '(', expecting ')'. |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | PASS | 2003 | 1996-04-09 | c284b29d | 2026-12-06 | |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS | 2599 | 2000-02-08 | 8c668a7c | 2026-12-06 | |
-| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | 2272 | 2002-02-08 | 7d18e1a5 | 2026-12-05 | |
+| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | 2273 | 2002-02-08 | 7d18e1a5 | 2026-12-06 | |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS | 1751 | 2002-02-25 | 1c10be37 | 2026-12-05 | |
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS | PASS | 1976 | 1996-08-17 | f010f3e1 | 2026-12-05 | |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS | 2329 | 1997-11-10 | ea2de734 | 2026-12-05 | |
