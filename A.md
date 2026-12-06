@@ -296,7 +296,7 @@
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS (2026-12-06) | 2742 | 1996-04-09 | 1.0 | a60afa5c | |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS (2026-12-06) | 7730 | 1998-07-18 | Unknown | ff5844c0 | |
 | [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 10866 | 2000-05-03 | 1.30 | 40017ad8 | |
-| [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS (2026-12-06) | 6825 | 2004-03-08 | | 4cc9f1fe | |
+| [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS (2026-12-06) | 6825 | 2004-03-08 | Unknown | 4cc9f1fe | |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | PASS (2026-12-06) | 10632 | 1999-08-31 | | fc0ed5b8 | |
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS (2026-12-06) | 2195 | 1994-03-22 | | 5930fc62 | |
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | ? | PASS (2026-12-06) | 3916 | 2001-03-30 | | d2fad1b6 | |
