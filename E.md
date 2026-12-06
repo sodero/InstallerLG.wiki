@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | PASS | 2486 | 1996-03-06 | 44bdd5fe | 2026-12-05 | |
+| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | ? | PASS | 2487 | 1996-03-06 | 44bdd5fe | 2026-12-06 | |
 | [E-UAEReactionItaCat](http://aminet.net/misc/emu/E-UAEReactionItaCat.lha) | ? | PASS | 241 | 2026-11-09 | d0677974 | 2026-12-06 | |
 | [E-UAEReactionItaCat](http://aminet.net/util/misc/E-UAEReactionItaCat.lha) | ? | PASS | 254 | 2026-10-31 | f1f02163 | 2026-12-06 | |
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | PASS | 2256 | 2018-06-27 | acad51a3 | 2026-12-05 | |
