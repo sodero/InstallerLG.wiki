@@ -114,7 +114,7 @@
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2721 | 1997-12-21 | 0.8 | 52775f86 | |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS (2026-12-06) | 2395 | 1998-03-17 | 2.00 | 50d6f4ed | |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | PASS (2026-12-06) | 2229 | 1997-07-24 | 1.1.1 | c83536ea | |
-| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2345 | 1996-08-21 | | 3695117a | |
+| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2345 | 1996-08-21 | Unknown | 3695117a | |
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | PASS (2026-12-06) | 4267 | 2000-01-22 | | 14339cbb | |
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | ? | PASS (2026-12-06) | 1922 | 1996-09-03 | | ed70192a | |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 8591 | 2020-10-21 | | 9b0b9676 | |
