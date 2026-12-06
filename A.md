@@ -448,7 +448,7 @@
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS | 2998 | 1998-03-04 | 72c421ef | 2026-12-06 | |
 | [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | FAIL | 13691 | 1995-07-14 | 5164c829 | 2026-12-06 | Syntax: Install line 45: unexpected '(', expecting ')'. |
 | [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS | PASS | 2805 | 2000-05-19 | a21ad63d | 2026-12-06 | |
-| [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | 2517 | 1997-09-14 | 23813496 | 2026-12-05 | |
+| [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS | 2518 | 1997-09-14 | 23813496 | 2026-12-06 | |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS | 2388 | 1996-06-02 | 154506fa | 2026-12-05 | |
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS | 10537 | 2020-06-24 | 7686ff2d | 2026-12-05 | |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS | 7624 | 1998-02-17 | 3d634599 | 2026-12-05 | |
