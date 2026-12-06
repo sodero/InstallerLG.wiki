@@ -143,6 +143,7 @@
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | ? | PASS | 967 | 2026-03-30 | e4448027 | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | FAIL | 3091 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | FAIL | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | Syntax: Install Ami-Express line 325: unexpected '(', expecting ')'. |
+| [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | ? | PASS | 5027 | 2021-01-21 | 34c0b8d0 | 2026-12-06 | |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | ? | PASS | 3711 | 2023-08-08 | 9ee08e00 | 2026-12-06 | |
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | ? | PASS | 508 | 2026-08-30 | 3a977ed3 | 2026-12-06 | |
 | [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | ? | PASS | 6189 | 2026-07-31 | b16acf73 | 2026-12-06 | |
