@@ -24,7 +24,7 @@
 | [xad_PackDir](http://aminet.net/dev/src/xad_PackDir.lha) | ? | PASS (2026-12-06) | 1858 | 2025-09-12 | 1.0 | 69ed38e6 | |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 3496 | 2014-04-07 | 53.1 | b6b4f783 | |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | PASS (2026-12-06) | 10420 | 2011-02-08 | 1.16 | 32cb5a16 | |
-| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS (2019-06-12) | PASS (2026-12-06) | 3218 | 2019-06-21 | | beec0913 | |
+| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS (2019-06-12) | PASS (2026-12-06) | 3218 | 2019-06-21 | 3.3 | beec0913 | |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | ? | PASS (2026-12-06) | 20560 | 2012-02-12 | | d220d313 | |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | ? | PASS (2026-12-06) | 4033 | 2014-08-26 | | d357a09d | |
 | [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | ? | PASS (2026-12-06) | 3941 | 2012-01-27 | | a1d18658 | |
