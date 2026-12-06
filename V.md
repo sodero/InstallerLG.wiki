@@ -22,7 +22,7 @@
 | [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | PASS (2026-12-06) | 2162 | 2000-01-12 | 1.7a | 20019623 | |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2316 | 2000-03-27 | 2.20.2a | 08d6763a | |
 | [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | ? | FAIL (2026-12-06) | 2243 | 1999-12-16 | 2.19 | 5b2f2816 | Syntax: VersCheckInstallScript line 36: unexpected '(', expecting SYM or ')'. |
-| [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | PASS (2026-12-06) | 2124 | 1999-12-19 | | 83597f57 | |
+| [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | ? | PASS (2026-12-06) | 2124 | 1999-12-19 | 2.19 | 83597f57 | |
 | [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2612 | 1997-06-06 | | 5c859506 | |
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2153 | 1993-07-10 | | a6fa21b1 | |
 | [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 14618 | 2026-11-08 | | 014acd24 | |
