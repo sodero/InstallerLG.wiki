@@ -112,7 +112,7 @@
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | PASS (2026-12-06) | 2001 | 1997-12-24 | Unknown | 7fbb2735 | |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2207 | 1995-06-28 | 2.0 | 6ec06ced | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | ? | PASS (2026-12-06) | 2442 | 1997-03-28 | Unknown | fd70829e | |
-| [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | PASS (2026-12-06) | 2508 | 1996-11-18 | | bc86d7a3 | |
+| [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | ? | PASS (2026-12-06) | 2508 | 1996-11-18 | 1.5 | bc86d7a3 | |
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | SUCCESS (2020-07-07) | ? (2026-12-06) | 7696 | 2026-09-04 | | d333b5fa | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | SUCCESS (2023-01-28) | ? | | | | | Fixed failure (getversion). |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS (2026-12-06) | 1383 | 2001-10-21 | | 7d1aa77e | |
