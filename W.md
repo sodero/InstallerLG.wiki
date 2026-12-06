@@ -38,7 +38,7 @@
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | ? | PASS (2026-12-06) | 2540 | 1999-08-18 | Unknown | b346bdcf | |
 | [WarpWebPdt](http://aminet.net/util/dtype/WarpWebPdt.lha) | ? | PASS (2026-12-06) | 4717 | 2024-01-12 | 45.5 | e4abb737 | |
 | [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2515 | 1996-04-25 | 2.0 | 613fa998 | |
-| [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | ? | PASS (2026-12-06) | 2400 | 1997-08-09 | | b9a3d731 | |
+| [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | ? | PASS (2026-12-06) | 2400 | 1997-08-09 | Unknown | b9a3d731 | |
 | [WebChat](http://aminet.net/util/rexx/WebChat.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2146 | 1997-11-10 | 1.0beta | 1679a49b | |
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | ? | PASS (2026-12-06) | 2501 | 1998-07-19 | | 5325211d | |
 | [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 1974 | 1996-03-31 | | f967dd28 | |
