@@ -255,7 +255,7 @@
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2262 | 1999-06-17 | Unknown | cae2fb65 | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | PASS (2026-12-06) | 2031 | 1994-02-21 | Unknown | 699bcd79 | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2158 | 1999-10-13 | Unknown | cd398efa | |
-| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS (2026-12-06) | 2573 | 1998-03-08 | | 57a36b50 | |
+| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS (2026-12-06) | 2573 | 1998-03-08 | V1.0 | 57a36b50 | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2833 | 2003-01-01 | | 017707db | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS (2020-07-30) | ? (2026-12-06) | 4979 | 2021-10-27 | | d83c9cf8 | |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS (2026-12-06) | 2054 | 1997-10-14 | | ac30f6b7 | |
