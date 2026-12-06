@@ -96,7 +96,7 @@
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? | 8476 | 1998-03-16 | ab0dac6d | 2026-12-06 | |
 | [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | ? | PASS | 350 | 2026-12-01 | 3b222223 | 2026-12-06 | |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | PASS | 12684 | 2005-05-01 | 579b2c30 | 2026-12-06 | |
-| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS | 7732 | 2015-03-27 | 881cf374 | 2026-12-05 | |
+| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS | 7734 | 2015-03-27 | 881cf374 | 2026-12-06 | |
 | [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | ? | PASS | 182 | 2026-12-01 | 9c07fd51 | 2026-12-06 | |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS | PASS | 7799 | 1999-04-02 | 1dd5466c | 2026-12-05 | |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS | 2019 | 1997-05-16 | 9ce125f8 | 2026-12-05 | |
