@@ -61,7 +61,7 @@
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | PASS (2026-12-06) | 2164 | 1996-10-05 | Unknown | 0110d973 | |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS (2026-12-06) | 2166 | 1996-07-30 | 1.0 | 86c65257 | |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 2189 | 2020-04-24 | 2.0 | f1f02163 | |
-| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2555 | 2007-10-17 | | 9d0506d9 | |
+| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2555 | 2007-10-17 | 1.1 | 9d0506d9 | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS (2026-12-06) | 3095 | 1998-03-27 | | f22fefb1 | |
 | [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS (2026-12-06) | 3073 | 1998-03-27 | | b91bebd3 | |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | PASS (2026-12-06) | 2194 | 1997-05-06 | | bc181637 | |
