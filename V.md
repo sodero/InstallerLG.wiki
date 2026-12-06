@@ -50,7 +50,7 @@
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | ? | PASS (2026-12-06) | 2745 | 1997-08-20 | 1.1 | 0fd01f3a | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | ? | PASS (2026-12-06) | 2507 | 1997-08-20 | 1.1 | 0fd01f3a | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | ? | PASS (2026-12-06) | 5895 | 1997-12-24 | Unknown | abb753c3 | |
-| [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS (2026-12-06) | 2573 | 1995-02-14 | | b51dd4c3 | |
+| [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | ? | PASS (2026-12-06) | 2573 | 1995-02-14 | Unknown | b51dd4c3 | |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | ? | PASS (2026-12-06) | 2373 | 1995-03-05 | | 4674b249 | |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 3254 | 2003-11-24 | | 85c7d040 | |
 | [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 11673 | 2021-09-20 | | 5f284746 | |
