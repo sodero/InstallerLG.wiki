@@ -90,7 +90,7 @@
 | [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS (2026-12-06) | 2455 | 1996-03-27 | Unknown | 6fe389fa | |
 | [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | ? | ? (2026-12-06) | 2423 | 1994-05-10 | Unknown | 762d624f | |
 | [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | ? | PASS (2026-12-06) | 2011 | 1997-03-06 | Unknown | 1f9c6181 | |
-| [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 1851 | 2000-02-02 | | 3984e7f4 | |
+| [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 1851 | 2000-02-02 | 2.3b | 3984e7f4 | |
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | ? | FAIL (2026-12-06) | 1766 | 1997-06-08 | | 84de6f10 | Syntax: Install_Vokabi2 line 295: unexpected SYM, expecting '(' or ')' at '#AtLeast20'. |
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | ? | PASS (2026-12-06) | 1813 | 1998-11-05 | | 86b79119 | |
 | [volchange](http://aminet.net/util/cdity/volchange.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2135 | 1999-08-27 | | e9737b9a | |
