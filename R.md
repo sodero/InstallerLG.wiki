@@ -84,7 +84,7 @@
 | [r](http://aminet.net/util/cli/r.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 4550 | 2009-03-29 | 3.11 | b5cc64a4 | |
 | [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS (2026-12-06) | 2655 | 2001-03-24 | Unknown | b975a0ff | |
 | [racer](http://aminet.net/game/race/racer.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 8315 | 1997-02-21 | | 2f80a8ae | |
-| [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS (2026-12-06) | 6616 | 1997-03-19 | | 489700a5 | |
+| [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS (2026-12-06) | 6616 | 1997-03-19 | Unknown | 489700a5 | |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS (2026-12-06) | 1943 | 1998-12-22 | | 37a07cd3 | |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS (2020-02-08) | PASS (2026-12-06) | 2436 | 1995-11-19 | | e3c9ca03 | |
 | [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS (2026-12-06) | 2098 | 1999-07-20 | | eaa298f1 | |
