@@ -270,7 +270,7 @@
 | [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | PASS | 3363 | 1995-07-19 | 7d5304af | 2026-12-06 | |
 | [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS | PASS | 8266 | 1997-09-17 | 9ee62a0f | 2026-12-06 | |
 | [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | SUCCESS | PASS | 6858 | 1998-10-28 | 093b7a31 | 2026-12-06 | |
-| [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | PASS | 7506 | 2010-04-23 | eb8fae05 | 2026-12-05 | |
+| [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | PASS | 7507 | 2010-04-23 | eb8fae05 | 2026-12-06 | |
 | [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | PASS | 9863 | 1996-04-30 | ae48c63d | 2026-12-05 | |
 | [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | PASS | 7433 | 1995-12-07 | 402d30af | 2026-12-05 | |
 | [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | PASS | 7973 | 1995-12-07 | 57143d68 | 2026-12-05 | |
