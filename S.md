@@ -176,7 +176,7 @@
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | 2891 | 2000-12-17 | e53aebeb | 2026-12-06 | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | 4278 | 2000-04-19 | 276f7144 | 2026-12-06 | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | PASS | 3720 | 2001-11-01 | 2e1fdc07 | 2026-12-06 | |
-| [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | ? | PASS | 4448 | 2025-04-21 | 81d32b08 | 2026-12-06 | |
+| [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | ? | PASS | 4449 | 2025-04-21 | 81d32b08 | 2026-12-06 | |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | | | | | |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | 2536 | 2000-01-22 | e61a4324 | 2026-12-06 | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | 2140 | 1997-04-26 | a05b8ba0 | 2026-12-06 | |
