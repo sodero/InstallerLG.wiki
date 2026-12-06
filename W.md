@@ -101,7 +101,7 @@
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2209 | 1997-09-08 | Unknown | 020c5a56 | |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL (2026-12-06) | 1942 | 1995-08-08 | Unknown | 6ecbd4de | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
 | [wordcount.i386-aros](http://aminet.net/util/cli/wordcount.i386-aros.lha) | ? | PASS (2026-12-06) | 2163 | 2021-01-25 | 37.10 | 67769d1c | |
-| [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | PASS (2026-12-06) | 2285 | 1996-11-24 | | 68ced324 | |
+| [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | PASS (2026-12-06) | 2285 | 1996-11-24 | Unknown | 68ced324 | |
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3035 | 2000-08-16 | | aaddc8a0 | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | PASS (2026-12-06) | 2281 | 1996-02-12 | | e50632c5 | |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | PASS (2026-12-06) | 2588 | 2012-10-02 | | efc9681e | |
