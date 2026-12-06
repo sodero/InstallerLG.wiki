@@ -146,7 +146,7 @@
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2299 | 1999-01-22 | 0.2 | 3e7ad678 | |
 | [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | ? | PASS (2026-12-06) | 2548 | 2020-11-12 | 0.3 | 7037d5aa | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS (2026-12-06) | 2283 | 1997-02-26 | | f886dfd0 | |
-| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS (2026-12-06) | 2279 | 1997-02-27 | | a8f577e5 | |
+| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS (2026-12-06) | 2279 | 1997-02-27 | 3.0a | a8f577e5 | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | PASS (2026-12-06) | 2182 | 1997-03-21 | | b093ad84 | |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2969 | 1995-10-31 | | d0a1d007 | |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | ? | PASS (2026-12-06) | 2023 | 1997-06-30 | | 6006fb00 | |
