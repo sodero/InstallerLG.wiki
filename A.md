@@ -59,7 +59,7 @@
 | [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | ? | PASS | 1625 | 1995-05-24 | 267d8e1c | 2026-12-06 | |
 | [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | ? | FAIL | 1684 | 1995-05-24 | 00cde54e | 2026-12-06 | Syntax: CyberGfx_Install line 68: unexpected PROMPT. |
 | [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | ? | PASS | 1738 | 1995-06-02 | 88b01500 | 2026-12-06 | |
-| [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | PASS | 1642 | 1995-06-02 | 19adb982 | 2026-12-05 | |
+| [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | ? | PASS | 1643 | 1995-06-02 | 19adb982 | 2026-12-06 | |
 | [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | ? | PASS | 1706 | 1995-09-02 | b3980fcf | 2026-12-05 | |
 | [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | ? | PASS | 1732 | 1995-09-17 | bf99d773 | 2026-12-05 | |
 | [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | ? | PASS | 1711 | 1995-09-17 | d6ff6b4a | 2026-12-05 | |
