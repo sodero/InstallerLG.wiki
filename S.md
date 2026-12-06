@@ -264,7 +264,7 @@
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | PASS (2026-12-06) | 1764 | 1999-07-02 | Unknown | c3e287b1 | |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS (2026-12-06) | 1696 | 1999-07-02 | Unknown | c6b7b9e1 | |
 | [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS (2026-12-06) | 1671 | 1998-08-24 | Unknown | 8814759b | |
-| [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | PASS (2026-12-06) | 2075 | 2002-07-25 | | 33e32bd9 | |
+| [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | PASS (2026-12-06) | 2075 | 2002-07-25 | Unknown | 33e32bd9 | |
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS (2026-12-06) | 1915 | 2002-07-25 | | e4834ec8 | |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS (2026-12-06) | 2147 | 2007-12-17 | | 8ef7f68a | |
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 2447 | 2002-03-11 | | 6531f1d9 | |
