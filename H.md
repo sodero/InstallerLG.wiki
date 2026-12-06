@@ -43,7 +43,7 @@
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | PASS | 8579 | 2023-05-22 | 37f6d790 | 2026-12-06 | |
 | [HWP_PDF](http://aminet.net/dev/hwood/HWP_PDF.lha) | ? | PASS | 1736 | 2026-03-22 | 6f20d2a1 | 2026-12-06 | |
 | [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | ? | PASS | 4014 | 2024-10-01 | e6343d60 | 2026-12-06 | |
-| [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | ? | PASS | 8496 | 2023-12-11 | 3be575b7 | 2026-12-06 | |
+| [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | ? | PASS | 8497 | 2023-12-11 | 3be575b7 | 2026-12-06 | |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | ? | | | | | |
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | PASS | 8704 | 2020-12-08 | 148cd3b4 | 2026-12-05 | |
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | 10812 | 2024-09-11 | b18ffdd1 | 2026-12-05 | |
