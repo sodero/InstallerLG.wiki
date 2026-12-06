@@ -75,7 +75,7 @@
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | ? | PASS | 9065 | 1996-10-04 | 968c4004 | 2026-12-06 | |
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | PASS | 34688 | 1997-06-14 | 76b275c7 | 2026-12-06 | |
 | [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS | 2567 | 2001-06-05 | 0eb0225e | 2026-12-06 | |
-| [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | 2530 | 2001-08-17 | 23eaa217 | 2026-12-05 | |
+| [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS | 2531 | 2001-08-17 | 23eaa217 | 2026-12-06 | |
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS | 2685 | 1995-11-25 | f079aa3e | 2026-12-05 | |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS | 2733 | 1997-04-13 | 253934de | 2026-12-05 | |
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS | 2214 | 1995-01-04 | f009ea29 | 2026-12-05 | |
