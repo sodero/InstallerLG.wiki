@@ -181,7 +181,7 @@
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2536 | 2000-01-22 | 1.1 | e61a4324 | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2140 | 1997-04-26 | Unknown | a05b8ba0 | |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 2796 | 2020-03-18 | 1.2 | 353f21eb | |
-| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3758 | 1997-07-09 | | 470b65eb | |
+| [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3758 | 1997-07-09 | Unknown | 470b65eb | |
 | [SoundBox_FR](http://aminet.net/mus/misc/SoundBox_FR.lha) | ? | PASS (2026-12-06) | 2171 | 2020-12-11 | | a2181c9d | |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 2628 | 2020-03-25 | | fc4074ac | |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2750 | 1997-05-12 | | f92823cb | |
