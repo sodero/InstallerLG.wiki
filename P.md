@@ -225,7 +225,7 @@
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS (2026-12-06) | 7602 | 1997-09-02 | Unknown | 88450dda | |
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 18684 | 2013-12-23 | 16.1 | 6b26474a | |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | PASS (2026-12-06) | 7538 | 2006-06-26 | 6.0 | 3887e213 | |
-| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? (2026-12-06) | 7731 | 2006-06-26 | | 123fcd3a | |
+| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? (2026-12-06) | 7731 | 2006-06-26 | 6.0 | 123fcd3a | |
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | PASS (2026-12-06) | 7352 | 2006-06-26 | | 5fa8e530 | |
 | [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? (2026-12-06) | 8873 | 2006-06-26 | | 64c7ec99 | |
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | PASS (2026-12-06) | 5912 | 2007-02-19 | | c97c1f3d | |
