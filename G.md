@@ -108,7 +108,7 @@
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 6644 | 2017-05-12 | 1.4 | 5d06723d | |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? (2026-12-06) | 3149 | 1998-03-16 | 4.16 | 7e29d70b | |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | PASS (2026-12-06) | 8256 | 1999-02-15 | Unknown | 48a06df3 | |
-| [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS (2026-12-06) | 2526 | 2006-02-03 | | 298b3992 | |
+| [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS (2026-12-06) | 2527 | 2006-02-03 | 4.9 | 298b3992 | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | PASS (2026-12-06) | 2081 | 1994-11-10 | | 7932368f | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | PASS (2026-12-06) | 2592 | 1995-10-13 | | 0a3b7ead | |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | ? | FAIL (2026-12-06) | 2337 | 2019-12-23 | | 844d0b3c | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. Syntax: Install line 489: unexpected QUIET. |
