@@ -109,7 +109,7 @@
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | PASS | 2984 | 2000-08-03 | 0295aa2d | 2026-12-06 | |
 | [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS | 8837 | 2002-03-03 | d8f19c85 | 2026-12-06 | |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | PASS | 7636 | 1997-02-02 | 0aeee076 | 2026-12-06 | |
-| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS | 2697 | 1999-06-29 | 275e1b21 | 2026-12-05 | |
+| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS | 2698 | 1999-06-29 | 275e1b21 | 2026-12-06 | |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | FAIL | 12144 | 2000-08-07 | b5410eba | 2026-12-05 | Syntax: Install-DT_II line 966: unexpected '(', expecting ')'. |
 | Deluxe Music 2 | SUCCESS | ? | | | | | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | 3378 | 2006-05-22 | 3b619865 | 2026-12-05 | |
