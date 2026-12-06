@@ -326,7 +326,7 @@
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 6589 | 1995-12-27 | 1.1 | 9c79335a | |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS (2026-12-06) | 7706 | 1995-05-19 | Unknown | b490f154 | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 14327 | 2007-01-04 | 1.23 | c52b5876 | |
-| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS (2026-12-06) | 9349 | 1997-06-05 | | 1c71ca07 | |
+| [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS (2026-12-06) | 9350 | 1997-06-05 | Unknown | 1c71ca07 | |
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | PASS (2026-12-06) | 10143 | 1997-06-11 | | fecd192c | |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7830 | 1996-02-28 | | e3bbce82 | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS (2026-12-06) | 2433 | 1995-07-30 | | 61d07c24 | |
