@@ -370,7 +370,7 @@
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS (2026-12-06) | 10206 | 1993-04-10 | Unknown | 5ffab025 | |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS (2026-12-06) | 10310 | 1994-06-22 | Unknown | 5109d7fb | |
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | ? | PASS (2026-12-06) | 7942 | 2001-03-30 | 1.11B | 50cab284 | |
-| [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS (2026-12-06) | 9510 | 2000-01-16 | | b4614888 | |
+| [acd_e](http://aminet.net/game/think/acd_e.lha) | ? | PASS (2026-12-06) | 9510 | 2000-01-16 | Unknown | b4614888 | |
 | [acd_nl](http://aminet.net/game/think/acd_nl.lha) | ? | PASS (2026-12-06) | 9400 | 1999-12-13 | | 65df1e7b | |
 | [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | ? | PASS (2026-12-06) | 10151 | 2001-04-29 | | 664ea495 | |
 | [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS (2026-12-06) | 11116 | 2012-09-09 | | 15b07c4e | |
