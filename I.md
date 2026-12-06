@@ -158,4 +158,4 @@
 | [isomount](http://aminet.net/util/rexx/isomount.lha) | ? | PASS (2026-12-06) | 8234 | 2026-07-26 | 3.3.9 | 6f3e200c | |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | ? (2026-12-06) | 1964 | 1992-11-20 | Unknown | 6477664d | |
 | [itacats](http://aminet.net/util/misc/itacats.lha) | ? | PASS (2026-12-06) | 2294 | 1997-04-09 | 1.5 | 75d4527b | |
-| [ivdemo](http://aminet.net/gfx/misc/ivdemo.lha) | ? | PASS (2026-12-06) | 2067 | 2020-08-15 | | 74996455 | |
+| [ivdemo](http://aminet.net/gfx/misc/ivdemo.lha) | ? | PASS (2026-12-06) | 2067 | 2020-08-15 | Unknown | 74996455 | |
