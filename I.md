@@ -83,7 +83,7 @@
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | PASS (2026-12-06) | 2604 | 1997-08-16 | 1.8c | 2c13b6d3 | |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | PASS (2026-12-06) | 2078 | 1996-10-03 | Unknown | c1ca3726 | |
 | [Install-SCSI-v43.45](http://aminet.net/util/boot/Install-SCSI-v43.45.lha) | ? | PASS (2026-12-06) | 3295 | 2021-12-02 | Unknown | be923403 | |
-| [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL (2026-12-06) | 2198 | 1995-09-04 | | 0fd3c1fe | Syntax: Install_AmiTCP line 61: unexpected '(', expecting SYM or ')'. |
+| [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL (2026-12-06) | 2198 | 1995-09-04 | Unknown | 0fd3c1fe | Syntax: Install_AmiTCP line 61: unexpected '(', expecting SYM or ')'. |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 69968 | 1996-05-13 | | 25da2a3e | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? (2026-12-06) | 3228 | 1996-12-07 | | 97cf7ddb | |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS (2026-12-06) | 2564 | 1997-10-05 | | 1382b823 | |
