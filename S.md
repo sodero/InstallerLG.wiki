@@ -243,7 +243,7 @@
 | [Streamer2ItaCat](http://aminet.net/comm/www/Streamer2ItaCat.lha) | ? | PASS | 2537 | 2020-12-27 | 7ab15dae | 2026-12-06 | |
 | [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | SUCCESS | PASS | 1997 | 1997-11-17 | f25a302b | 2026-12-06 | |
 | [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | ? | PASS | 3362 | 2006-03-08 | c05b8648 | 2026-12-05 | |
-| [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | 2158 | 1998-08-01 | 44cce9ea | 2026-12-05 | |
+| [Stroke](http://aminet.net/util/cdity/Stroke.lha) | ? | PASS | 2160 | 1998-08-01 | 44cce9ea | 2026-12-06 | |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS | 1862 | 1997-06-01 | 31e9e8bc | 2026-12-05 | |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | PASS | 5985 | 1997-05-30 | 6904dea6 | 2026-12-05 | |
 | [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | FAIL | 6132 | 1997-05-30 | 73d707a4 | 2026-12-05 | Syntax: Install-StudioUpdate line 622: unexpected INT, expecting '(' or ')' at '1'. |
