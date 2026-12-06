@@ -107,7 +107,7 @@
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | PASS | 8277 | 1997-12-24 | 2c540144 | 2026-12-06 | |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | PASS | 2114 | 1999-02-02 | 80c2db82 | 2026-12-06 | |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | PASS | 2680 | 1993-09-24 | ae92d04e | 2026-12-06 | |
-| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | FAIL | 2041 | 1996-11-17 | edafff2f | 2026-12-06 | Syntax: AMINET14 line 33: unexpected SET. (+2 more) |
+| [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | PASS | 2041 | 1996-11-17 | edafff2f | 2026-12-06 | |
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | SUCCESS | PASS | 2125 | 1999-10-14 | e7e91c8b | 2026-12-06 | |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | 4178 | 1999-03-19 | b23d103d | 2026-12-06 | |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | 3500 | 1994-02-11 | 4cce57a2 | 2026-12-06 | |
