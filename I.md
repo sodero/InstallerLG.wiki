@@ -134,7 +134,7 @@
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | ? | FAIL | 7547 | 2017-03-05 | 865832ad | 2026-12-06 | Malformed if statement. Malformed procedure call. Syntax: ignition-Installation line 221: unexpected SYM, expecting ')' at '\|f-file'. |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | SUCCESS | PASS | 8464 | 2026-10-31 | dc7cdc59 | 2026-12-06 | |
 | [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | ? | PASS | 1941 | 1995-09-24 | be0ef3a2 | 2026-12-06 | |
-| [imaged](http://aminet.net/gfx/misc/imaged.lha) | SUCCESS | PASS | 2024 | 2001-10-11 | 311fcaee | 2026-12-05 | |
+| [imaged](http://aminet.net/gfx/misc/imaged.lha) | SUCCESS | PASS | 2025 | 2001-10-11 | 311fcaee | 2026-12-06 | |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | ? | PASS | 6467 | 1997-01-13 | 03552a02 | 2026-12-05 | |
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | ? | ? | 2116 | 2004-07-28 | 4ff0527a | 2026-12-05 | |
 | [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | 1890 | 1998-03-15 | ab1ebcde | 2026-12-05 | |
