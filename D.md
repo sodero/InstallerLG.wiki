@@ -98,7 +98,7 @@
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | ? | PASS (2026-12-06) | 8006 | 1995-03-23 | Unknown | f897e691 | |
 | [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | ? | PASS (2026-12-06) | 7782 | 1996-06-07 | Unknown | 43e0963c | |
 | [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | ? | PASS (2026-12-06) | 7801 | 1996-06-29 | 1.0 | 4687d77a | |
-| [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | PASS (2026-12-06) | 8402 | 1996-10-26 | | 2db26511 | |
+| [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | ? | PASS (2026-12-06) | 8402 | 1996-10-26 | Unknown | 2db26511 | |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 8604 | 1997-05-30 | | 25deef16 | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS (2026-12-06) | 7322 | 1998-06-15 | | ff15e31f | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS (2026-12-06) | 4248 | 2000-09-15 | | 921283c1 | |
