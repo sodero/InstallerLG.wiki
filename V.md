@@ -27,6 +27,7 @@
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | SUCCESS | PASS | 2152 | 1993-07-10 | a6fa21b1 | 2026-12-05 | |
 | [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS | PASS | 14613 | 2026-11-08 | 014acd24 | 2026-12-05 | |
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | PASS | 2473 | 1999-07-06 | 169c574d | 2026-12-05 | |
+| [Viaduct_FR](http://aminet.net/misc/emu/Viaduct_FR.lha) | ? | PASS | 868 | 2026-03-30 | 22083720 | 2026-12-06 | |
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS | 2350 | 1996-05-09 | f24fdca5 | 2026-12-05 | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | PASS | 2429 | 1995-05-29 | 0adc966d | 2026-12-05 | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS | 2954 | 1998-06-01 | b1ca12dc | 2026-12-05 | |
