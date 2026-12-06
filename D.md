@@ -121,7 +121,7 @@
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | PASS | 2842 | 1999-01-30 | 67128433 | 2026-12-06 | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | PASS | 3266 | 1997-12-27 | 6c16f028 | 2026-12-06 | |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | PASS | 2333 | 1999-01-30 | 276d7156 | 2026-12-06 | |
-| [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | FAIL | 2313 | 1996-05-21 | 5bef31a2 | 2026-12-06 | Syntax: InstallGfx line 21: unexpected PROMPT. |
+| [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | PASS | 2313 | 1996-05-21 | 5bef31a2 | 2026-12-06 | |
 | [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | ? | PASS | 2303 | 1995-07-09 | 9c64b7db | 2026-12-06 | |
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | ? | FAIL | 2267 | 1996-05-21 | 815af6b0 | 2026-12-06 | Syntax: InstallSfx line 21: unexpected PROMPT. |
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS | 2285 | 1995-06-06 | 1dd11a81 | 2026-12-06 | |
