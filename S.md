@@ -22,7 +22,7 @@
 | [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | PASS | 2402 | 1998-06-12 | 2a1c5bd6 | 2026-12-06 | |
 | [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | ? | PASS | 2929 | 1998-06-12 | a9e8edba | 2026-12-06 | |
 | [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | SUCCESS | PASS | 2532 | 1998-06-12 | a0901fb7 | 2026-12-06 | |
-| [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | PASS | 2811 | 1998-06-12 | 694756c6 | 2026-12-05 | |
+| [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | PASS | 2812 | 1998-06-12 | 694756c6 | 2026-12-06 | |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | ? | PASS | 2384 | 1998-06-12 | 6dbe0bc4 | 2026-12-05 | |
 | [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | PASS | 2738 | 1998-06-12 | 6c9063eb | 2026-12-05 | |
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | PASS | 2393 | 1998-06-12 | b5af2f92 | 2026-12-05 | |
