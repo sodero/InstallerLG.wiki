@@ -156,7 +156,7 @@
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? | 2256 | 1990-03-05 | 74513660 | 2026-12-06 | |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS | PASS | 2444 | 1998-06-20 | a7deb103 | 2026-12-06 | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS | 2128 | 1997-04-19 | 16a20c00 | 2026-12-06 | |
-| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | ? | PASS | 6592 | 1999-03-24 | 52004818 | 2026-12-06 | |
+| [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | PASS | 6592 | 1999-03-24 | 52004818 | 2026-12-06 | |
 | [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | ? | PASS | 2964 | 2021-11-29 | b5a1821c | 2026-12-06 | |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | 2839 | 2002-07-25 | b03392b6 | 2026-12-06 | |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | 1973 | 1997-03-20 | 2280e9a9 | 2026-12-06 | |
