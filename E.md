@@ -120,7 +120,7 @@
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 3228 | 2008-12-06 | 6.0.1 | 4d1a58f5 | |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS (2026-12-06) | 7335 | 1994-08-22 | Unknown | 09b8b00a | |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS (2026-12-06) | 9204 | 2011-08-05 | 0.2 | 255d40ad | |
-| [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS (2026-12-06) | 8728 | 1995-06-03 | | c1e8488c | |
+| [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS (2026-12-06) | 8728 | 1995-06-03 | Unknown | c1e8488c | |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS (2026-12-06) | 2437 | 1998-02-26 | | d581e1f6 | |
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS (2026-12-06) | 7806 | 2005-12-25 | | 3ab0adb2 | |
 | [emutools.i386-aros](http://aminet.net/misc/emu/emutools.i386-aros.lha) | ? | PASS (2026-12-06) | 2473 | 2020-11-27 | | bca8b4c9 | |
