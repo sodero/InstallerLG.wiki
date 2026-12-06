@@ -200,7 +200,7 @@
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | FAIL | 8123 | 1995-05-02 | 6b8431ce | 2026-12-06 | Syntax: Install-DFADT line 47: unexpected SYM, expecting ')' at '#datatype'. |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | PASS | 6406 | 1997-03-21 | 215c9a57 | 2026-12-06 | |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS | PASS | 7580 | 1995-06-27 | d7a33477 | 2026-12-06 | |
-| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | PASS | 3877 | 1997-09-18 | 69bf068c | 2026-12-05 | |
+| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | ? | PASS | 3878 | 1997-09-18 | 69bf068c | 2026-12-06 | |
 | [dilusr](http://aminet.net/util/misc/dilusr.lha) | SUCCESS | PASS | 3444 | 2008-11-09 | 5aae720f | 2026-12-05 | |
 | [dirtree.i386-aros](http://aminet.net/util/cli/dirtree.i386-aros.lha) | ? | PASS | 2045 | 2021-01-19 | 046e0ea9 | 2026-12-06 | |
 | [dis8080.i386-aros](http://aminet.net/dev/cross/dis8080.i386-aros.lha) | ? | PASS | 2241 | 2022-01-29 | 6bfbb3cb | 2026-12-06 | |
