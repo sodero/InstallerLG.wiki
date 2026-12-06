@@ -18,7 +18,7 @@
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 3050 | 2002-03-31 | 43.14a | 93e6e9dd | |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | ? | PASS (2026-12-06) | 2145 | 1995-02-05 | Unknown | a958e0ab | |
 | [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | ? | PASS (2026-12-06) | 2441 | 1996-01-10 | 1.2b | 3ece4d1c | |
-| [PDFDatatype](http://aminet.net/util/dtype/PDFDatatype.lha) | ? | PASS (2026-12-06) | 901 | 2026-11-27 | | fbb53f3c | |
+| [PDFDatatype](http://aminet.net/util/dtype/PDFDatatype.lha) | ? | PASS (2026-12-06) | 901 | 2026-11-27 | 1.12 | fbb53f3c | |
 | [PDFPrinter](http://aminet.net/driver/print/PDFPrinter.lha) | ? | PASS (2026-12-06) | 1020 | 2026-09-28 | | 17df5dad | |
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS (2026-12-06) | 2071 | 1995-01-09 | | 86c113e4 | |
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS (2026-12-06) | 2168 | 1996-07-08 | | c619e9b0 | |
