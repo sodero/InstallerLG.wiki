@@ -446,7 +446,7 @@
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | PASS (2026-12-06) | 8195 | 1998-02-17 | 40.6 | 43073a5c | |
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | ? | PASS (2026-12-06) | 2999 | 1998-03-04 | 2.0 | 72c421ef | |
 | [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | ? | PASS (2026-12-06) | 13694 | 1995-07-14 | Unknown | 5164c829 | |
-| [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2806 | 2000-05-19 | | a21ad63d | |
+| [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2806 | 2000-05-19 | 2.1a | a21ad63d | |
 | [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS (2026-12-06) | 2518 | 1997-09-14 | | 23813496 | |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS (2026-12-06) | 2390 | 1996-06-02 | | 154506fa | |
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS (2026-12-06) | 10542 | 2020-06-24 | | 7686ff2d | |
