@@ -108,7 +108,7 @@
 | [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | ? | PASS (2026-12-06) | 3339 | 1998-01-29 | Unknown | 472a5adc | |
 | [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 3690 | 2006-12-14 | 2.0 | 4f6d733f | |
 | [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | ? | PASS (2026-12-06) | 1926 | 1996-05-18 | Unknown | 17300c8f | |
-| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS (2020-11-04) | PASS (2026-12-06) | 8088 | 2002-02-08 | | eeab13a7 | |
+| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS (2020-11-04) | PASS (2026-12-06) | 8088 | 2002-02-08 | 2.5 (27.01.2002) | eeab13a7 | |
 | [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | ? | PASS (2026-12-06) | 2397 | 1998-02-06 | | 7edfb754 | |
 | [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | ? | PASS (2026-12-06) | 2304 | 1997-06-03 | | 0d988f0a | |
 | [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | ? | PASS (2026-12-06) | 2457 | 1995-07-13 | | 22e90dff | |
