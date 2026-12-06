@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [I2C_Installer](http://aminet.net/driver/other/I2C_Installer.lha) | ? | PASS (2026-12-06) | 107 | 2026-11-30 | 1.1 | 989bf454 | |
-| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | ? | PASS (2026-12-06) | 2502 | 2017-09-10 | | 40b79288 | |
+| [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | ? | PASS (2026-12-06) | 2503 | 2017-09-10 | 1.1 | 40b79288 | |
 | [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | ? | PASS (2026-12-06) | 2485 | 2017-09-10 | 1.1 | c896c528 | |
 | [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | ? | PASS (2026-12-06) | 2434 | 2017-09-10 | | 1e735a22 | |
 | [IBrowse1.02-1.1-68020](http://aminet.net/comm/www/IBrowse1.02-1.1-68020.lha) | ? | PASS (2026-12-06) | 2443 | 2017-09-10 | | 6a7b6cb1 | |
