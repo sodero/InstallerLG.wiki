@@ -132,7 +132,7 @@
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | ? | PASS (2026-12-06) | 2053 | 2021-04-11 | 1.0 | a1048cf5 | |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2004 | 1996-04-09 | 1.3 | c284b29d | |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS (2026-12-06) | 2599 | 2000-02-08 | Unknown | 8c668a7c | |
-| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS (2026-12-06) | 2273 | 2002-02-08 | | 7d18e1a5 | |
+| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS (2026-12-06) | 2273 | 2002-02-08 | Unknown | 7d18e1a5 | |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS (2026-12-06) | 1753 | 2002-02-25 | | 1c10be37 | |
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1978 | 1996-08-17 | | f010f3e1 | |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS (2026-12-06) | 2330 | 1997-11-10 | | ea2de734 | |
