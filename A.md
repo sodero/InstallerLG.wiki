@@ -314,7 +314,7 @@
 | [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 7070 | 2001-11-19 | 0.32 (05 Oct 2001) | c9b6f2a9 | |
 | [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | PASS (2026-12-06) | 11113 | 2001-07-19 | Unknown | 4cd6685f | |
 | [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | PASS (2026-12-06) | 11385 | 2001-07-19 | Unknown | e074f17f | |
-| [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | PASS (2026-12-06) | 11514 | 2001-07-19 | | 43edd144 | |
+| [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | PASS (2026-12-06) | 11514 | 2001-07-19 | Unknown | 43edd144 | |
 | [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | PASS (2026-12-06) | 11654 | 2001-07-19 | | b2563283 | |
 | [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | ? | PASS (2026-12-06) | 11708 | 2001-07-19 | | 7804ec57 | |
 | [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 7578 | 1995-06-27 | | b249401d | |
