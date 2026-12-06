@@ -83,6 +83,7 @@
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS | 7392 | 1998-10-07 | f1270b69 | 2026-12-05 | |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | ? | PASS | 97 | 2026-11-30 | ecc47217 | 2026-12-06 | |
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS | 6780 | 1997-03-29 | 31509fe4 | 2026-12-05 | |
+| [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | ? | PASS | 2417 | 2021-11-04 | 0e63811e | 2026-12-06 | |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL | 8467 | 1995-04-13 | be3addac | 2026-12-05 | Syntax: Install line 49: unexpected SYM, expecting ')' at '#datatype'. |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS | 2480 | 1999-04-22 | 8e3e28f1 | 2026-12-05 | |
 | [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS | PASS | 2303 | 1997-03-18 | 49318d40 | 2026-12-05 | |
