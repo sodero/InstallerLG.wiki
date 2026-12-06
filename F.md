@@ -169,7 +169,7 @@
 | [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS | ? | | | | | |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS | ? | | | | | |
 | [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS | PASS | 2560 | 2006-02-03 | 1947ea6b | 2026-12-06 | |
-| [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | PASS | 2816 | 2006-02-03 | 28983b6d | 2026-12-05 | |
+| [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | PASS | 2817 | 2006-02-03 | 28983b6d | 2026-12-06 | |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | PASS | 2468 | 2001-12-17 | 8d8cc229 | 2026-12-05 | |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS | 4433 | 2007-03-24 | 66a4a52d | 2026-12-05 | |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | ? | PASS | 2136 | 1996-11-25 | 6694c36b | 2026-12-05 | |
