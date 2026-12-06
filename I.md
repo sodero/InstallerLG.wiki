@@ -22,7 +22,7 @@
 | [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | ? | PASS (2026-12-06) | 2139 | 1996-03-24 | 1.0 (20.02.96) | 5382502a | |
 | [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | ? | PASS (2026-12-06) | 2168 | 1996-01-02 | 2.96 (01.01.96) | d04b1504 | |
 | [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | ? | PASS (2026-12-06) | 2101 | 1996-02-10 | 1.1 (08.02.95) | 85d058fb | |
-| [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 40996 | 1999-10-31 | | 7b613901 | |
+| [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 40997 | 1999-10-31 | 3.5 | 7b613901 | |
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | ? | PASS (2026-12-06) | 3625 | 1997-12-29 | | 251c5bd5 | |
 | [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | ? | PASS (2026-12-06) | 2193 | 1998-05-12 | | 55fc868b | |
 | [IFX](http://aminet.net/util/cdity/IFX.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2556 | 1998-02-27 | | ffd6f8c3 | |
