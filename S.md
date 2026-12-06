@@ -134,7 +134,7 @@
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS (2026-12-06) | 2599 | 2000-02-08 | Unknown | 8c668a7c | |
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS (2026-12-06) | 2273 | 2002-02-08 | Unknown | 7d18e1a5 | |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS (2026-12-06) | 1753 | 2002-02-25 | 1.1 | 1c10be37 | |
-| [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1978 | 1996-08-17 | | f010f3e1 | |
+| [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1978 | 1996-08-17 | Unknown | f010f3e1 | |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS (2026-12-06) | 2330 | 1997-11-10 | | ea2de734 | |
 | [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | PASS (2026-12-06) | 2434 | 1996-06-26 | | b6fd99b0 | |
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS (2026-12-06) | 2508 | 1994-12-09 | | ccc9d1a5 | |
