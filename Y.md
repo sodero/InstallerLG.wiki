@@ -14,7 +14,7 @@
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS | 2805 | 2002-05-11 | 54593604 | 2026-12-06 | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS | 2873 | 1999-03-19 | a128c6e0 | 2026-12-06 | |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | FAIL | 2976 | 1996-04-30 | b0ad482c | 2026-12-06 | Syntax: Install Yak line 1103: unexpected DEST, expecting ALL. |
-| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | PASS | 2406 | 2001-03-01 | 3ff824cd | 2026-12-05 | |
+| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | PASS | 2407 | 2001-03-01 | 3ff824cd | 2026-12-06 | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | PASS | 2357 | 1995-06-17 | 034cc0da | 2026-12-05 | |
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS | 2803 | 1999-05-30 | c4afa3c3 | 2026-12-05 | |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | PASS | 2361 | 1998-07-25 | 4fd32800 | 2026-12-05 | |
