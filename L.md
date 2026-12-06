@@ -3,7 +3,7 @@
 | [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | ? | PASS | 2845 | 2007-03-18 | 0fd8bb43 | 2026-12-06 | |
 | [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | ? | PASS | 2852 | 2007-03-18 | 3e51a19c | 2026-12-06 | |
 | [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | ? | PASS | 2670 | 2007-03-18 | eefdae7c | 2026-12-06 | |
-| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS | 2873 | 2007-03-18 | be55bc3d | 2026-12-05 | |
+| [LCR](http://aminet.net/comm/misc/LCR.lha) | ? | PASS | 2874 | 2007-03-18 | be55bc3d | 2026-12-06 | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | ? | PASS | 2102 | 1996-07-01 | c463624e | 2026-12-05 | |
 | [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | ? | PASS | 2213 | 2025-06-24 | b4dc4c87 | 2026-12-06 | |
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | 3402 | 1998-11-07 | 01b2e904 | 2026-12-05 | |
