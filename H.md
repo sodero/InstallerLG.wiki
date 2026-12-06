@@ -45,7 +45,7 @@
 | [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | ? | PASS | 4015 | 2024-10-01 | e6343d60 | 2026-12-06 | |
 | [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | ? | PASS | 8497 | 2023-12-11 | 3be575b7 | 2026-12-06 | |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS | ? | | | | | |
-| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | PASS | 8704 | 2020-12-08 | 148cd3b4 | 2026-12-05 | |
+| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS | PASS | 8705 | 2020-12-08 | 148cd3b4 | 2026-12-06 | |
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | 10815 | 2024-09-11 | b18ffdd1 | 2026-12-06 | |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | PASS | 8446 | 2020-09-28 | a81050b6 | 2026-12-06 | |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | PASS | 7917 | 2024-09-21 | c1731cab | 2026-12-05 | |
