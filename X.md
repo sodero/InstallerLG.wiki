@@ -4,7 +4,6 @@
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | ? | PASS | 2278 | 2001-09-14 | 0e6aa8c2 | 2026-12-06 | |
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | ? | PASS | 2206 | 2001-09-14 | d9d8a446 | 2026-12-06 | |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | ? | PASS | 3179 | 2005-04-29 | 191b1c9f | 2026-12-06 | |
-| [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | 4747 | 2001-05-15 | c61f5c56 | 2026-12-06 | |
 | [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | 2476 | 1995-08-26 | 36cfb0f2 | 2026-12-06 | |
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | 2159 | 1997-02-05 | 86031874 | 2026-12-06 | |
 | [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | 2365 | 1997-04-25 | 71166429 | 2026-12-06 | |
