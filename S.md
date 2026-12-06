@@ -155,7 +155,7 @@
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | ? | PASS | 2863 | 2006-12-22 | d21464c8 | 2026-12-06 | |
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS | 2070 | 1995-05-02 | eff9d67c | 2026-12-06 | |
 | [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | ? | PASS | 2052 | 1997-02-24 | d6ae249f | 2026-12-06 | Unterminated (= ). |
-| [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | FAIL | 2036 | 1997-02-24 | 739df7c6 | 2026-12-06 | Syntax: Installation line 18: unexpected '(', expecting ')'. |
+| [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | PASS | 2037 | 1997-02-24 | 739df7c6 | 2026-12-06 | |
 | [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | FAIL | 1973 | 1997-02-24 | c6455276 | 2026-12-06 | Syntax: Installation line 19: unexpected '(', expecting ')'. |
 | [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | FAIL | 2022 | 1997-04-08 | 5a2bd62c | 2026-12-06 | Syntax: Installation line 18: unexpected '(', expecting ')'. |
 | [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS | 1978 | 1996-07-14 | 375d10fb | 2026-12-06 | |
