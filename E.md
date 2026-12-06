@@ -140,4 +140,4 @@
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | PASS | 2221 | 2015-12-26 | cf5acac0 | 2026-12-06 | |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? | 2314 | 2002-04-28 | 5c51a769 | 2026-12-06 | |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | SUCCESS | PASS | 2514 | 2016-03-13 | 004b50b2 | 2026-12-06 | |
-| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS | PASS | 2395 | 2016-03-13 | e8261f65 | 2026-12-06 | |
+| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | SUCCESS | PASS | 2396 | 2016-03-13 | e8261f65 | 2026-12-06 | |
