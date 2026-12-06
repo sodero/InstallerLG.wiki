@@ -38,7 +38,7 @@
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | PASS (2026-12-06) | 2830 | 2007-02-16 | GoyaSE | e8f1f207 | |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS (2026-12-06) | 2415 | 2006-11-12 | Goya | de37a4ed | |
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS (2026-12-06) | 2476 | 2007-04-06 | 1.00 | 2fe92810 | |
-| [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS (2026-12-06) | 2651 | 2007-03-12 | | 15f33d8d | |
+| [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS (2026-12-06) | 2651 | 2007-03-12 | 3.04 | 15f33d8d | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS (2026-12-06) | 2414 | 2006-06-10 | | 792e63f1 | |
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS (2026-12-06) | 2226 | 1998-01-30 | | c820684a | |
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS (2026-12-06) | 2877 | 2001-04-13 | | d7590b08 | |
