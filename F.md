@@ -78,7 +78,7 @@
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS (2020-02-29) | PASS (2026-12-06) | 3046 | 2022-01-26 | 1.2 | 6f9c009e | |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | PASS (2026-12-06) | 8111 | 2007-08-22 | | f23ed3f3 | |
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS (2026-12-06) | 2261 | 1996-12-28 | 3.5a | 5da2b210 | |
-| [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2245 | 1996-03-19 | | 91f09ba7 | |
+| [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2245 | 1996-03-19 | Unknown | 91f09ba7 | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | PASS (2026-12-06) | 2984 | 1998-12-12 | | 2fc801cb | |
 | [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | PASS (2026-12-06) | 2882 | 1998-12-12 | | b78fefcb | |
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS (2026-12-06) | 2652 | 1998-11-17 | | 28c9e2ef | |
