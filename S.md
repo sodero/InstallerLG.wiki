@@ -371,7 +371,7 @@
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | PASS | 2770 | 1997-03-02 | d101b609 | 2026-12-06 | |
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS | 2122 | 2005-02-18 | 261b25f4 | 2026-12-06 | |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS | 2409 | 1997-05-17 | 16a4559d | 2026-12-06 | |
-| [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS | 2499 | 2008-11-24 | 66c111f3 | 2026-12-06 | |
+| [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS | 2500 | 2008-11-24 | 66c111f3 | 2026-12-06 | |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS | 2191 | 1997-10-07 | 2bee7f50 | 2026-12-06 | |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS | 2250 | 1998-02-23 | b6565348 | 2026-12-06 | |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS | 2292 | 1998-07-09 | 1835dc44 | 2026-12-06 | |
