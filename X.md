@@ -39,7 +39,7 @@
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS (2026-12-06) | 20921 | 2003-10-18 | 1.38 / 39.15 | 4147a2b2 | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3062 | 2014-09-12 | 53.7 | 05d5774e | |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | PASS (2026-12-06) | 1987 | 1995-04-17 | Unknown | 2e0fd6bc | |
-| [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS (2021-09-15) | PASS (2026-12-06) | 2366 | 1997-04-25 | | 71166429 | |
+| [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS (2021-09-15) | PASS (2026-12-06) | 2366 | 1997-04-25 | 1.1 | 71166429 | |
 | [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | ? | PASS (2026-12-06) | 3588 | 2024-12-23 | | aaa154b5 | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 4019 | 2013-03-13 | | c101a748 | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | PASS (2026-12-06) | 3558 | 2005-03-06 | | 8fea74e1 | |
