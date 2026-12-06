@@ -105,7 +105,7 @@
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2472 | 1996-06-03 | Unknown | 4d708b67 | |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS (2026-12-06) | 2457 | 1995-07-27 | Unknown | 60fb5d8e | |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2175 | 2020-04-12 | 16.3 | 25aae012 | |
-| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | PASS (2026-12-06) | 2321 | 1997-06-06 | | 52dfcb52 | |
+| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | ? | PASS (2026-12-06) | 2321 | 1997-06-06 | 1.6 | 52dfcb52 | |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2080 | 1999-08-31 | | 903dff11 | |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | ? | PASS (2026-12-06) | 2434 | 1998-12-14 | | eb14fcc7 | |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2236 | 2000-10-29 | | 2f31b543 | |
