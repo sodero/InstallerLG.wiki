@@ -132,7 +132,7 @@
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | PASS (2026-12-06) | 8204 | 1999-09-10 | Unknown | 7560d9d8 | |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS (2026-12-06) | 2319 | 1997-06-06 | 1.0 | e9cc6651 | |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2470 | 1997-03-21 | Unknown | 98246147 | |
-| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS (2026-12-06) | 3765 | 1998-01-23 | | 843e2081 | |
+| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS (2026-12-06) | 3765 | 1998-01-23 | 1.12 | 843e2081 | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | PASS (2026-12-06) | 2740 | 1999-04-02 | | 219b45ef | |
 | [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2318 | 2000-04-07 | | 7443b045 | |
 | [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | PASS (2026-12-06) | 2080 | 2000-02-03 | | d77c20b3 | |
