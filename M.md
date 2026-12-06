@@ -125,7 +125,7 @@
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS (2026-12-06) | 2187 | 1996-01-22 | Unknown | 17eca995 | |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS (2019-03-29) | ? | | | | | |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS (2026-12-06) | 2175 | 1998-04-12 | Unknown | 2e8cf382 | |
-| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS (2026-12-06) | 2350 | 1998-02-09 | | e5915c34 | |
+| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS (2026-12-06) | 2350 | 1998-02-09 | 1.0A | e5915c34 | |
 | [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2293 | 1998-05-04 | | c2db6b62 | |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | ? | PASS (2026-12-06) | 2884 | 1999-04-16 | | 59df8ce9 | |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | ? | PASS (2026-12-06) | 2884 | 1998-12-21 | | d4d486f8 | |
