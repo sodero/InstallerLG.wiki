@@ -65,7 +65,7 @@
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2715 | 1996-05-03 | 1.33 | 12e40ac6 | |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS (2026-12-06) | 1936 | 1999-07-04 | 1.08 | 572932d4 | |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 4916 | 1997-05-02 | 2.70 | 471d1def | |
-| [v2eth](http://aminet.net/driver/net/v2eth.lha) | ? | PASS (2026-12-06) | 373 | 2026-10-01 | | 0f6adfe9 | |
+| [v2eth](http://aminet.net/driver/net/v2eth.lha) | ? | PASS (2026-12-06) | 373 | 2026-10-01 | 1.0 | 0f6adfe9 | |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | ? | PASS (2026-12-06) | 2531 | 2001-04-26 | | 84e1bae9 | |
 | [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 6171 | 2025-09-28 | | 0a75cf9d | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | ? | PASS (2026-12-06) | 4205 | 2025-09-28 | | fa69ea0f | |
