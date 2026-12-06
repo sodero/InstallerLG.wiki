@@ -157,7 +157,7 @@
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | PASS (2026-12-06) | 2951 | 1995-08-26 | Unknown | fa3db78d | |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | PASS (2026-12-06) | 2217 | 1996-10-14 | Unknown | 205d6b00 | |
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | PASS (2026-12-06) | 2528 | 1997-04-15 | Unknown | c6568fae | |
-| [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | PASS (2026-12-06) | 2431 | 1995-01-30 | | 8bbffa68 | |
+| [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | PASS (2026-12-06) | 2431 | 1995-01-30 | Unknown | 8bbffa68 | |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | PASS (2026-12-06) | 1989 | 1996-07-13 | | 7cad52c8 | |
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS (2026-12-06) | 1970 | 1996-09-03 | | 9ed84ecb | |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | PASS (2026-12-06) | 1944 | 1996-09-04 | | 204f7b7d | |
