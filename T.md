@@ -142,7 +142,7 @@
 | [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | ? | PASS (2026-12-06) | 2351 | 2021-01-20 | 1.0 | 8bbd2003 | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | PASS (2026-12-06) | 2151 | 1996-09-01 | Unknown | 84982681 | |
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | PASS (2026-12-06) | 2650 | 1999-03-03 | Unknown | fc43dac6 | |
-| [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2264 | 2010-05-17 | | 859c0f25 | |
+| [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2264 | 2010-05-17 | 1.0 | 859c0f25 | |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? (2026-12-06) | 5841 | 2012-07-22 | | 79f759f0 | |
 | [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | ? | PASS (2026-12-06) | 2008 | 2021-01-16 | | 4269f679 | |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | PASS (2026-12-06) | 2286 | 1996-05-16 | | 290750a2 | |
