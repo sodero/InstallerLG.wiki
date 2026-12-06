@@ -228,7 +228,7 @@
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS (2026-12-06) | 2163 | 1996-02-07 | release 1.27 including ModPlay 2 | 45c5d9ca | |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 8336 | 2001-01-16 | Unknown | f36c7af9 | |
 | [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS (2026-12-06) | 2251 | 1994-07-28 | | fad8370b | |
-| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS (2020-04-13) | PASS (2026-12-06) | 2132 | 1997-08-24 | | fff3fafd | |
+| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | SUCCESS (2020-04-13) | PASS (2026-12-06) | 2132 | 1997-08-24 | Unknown | fff3fafd | |
 | [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | ? | PASS (2026-12-06) | 2249 | 1997-08-22 | | eb523972 | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 2420 | 2000-03-25 | | 1ba9917e | |
 | [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2472 | 1997-06-24 | | 92a3d980 | |
