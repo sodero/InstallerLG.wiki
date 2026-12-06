@@ -138,7 +138,7 @@
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | FAIL | 2011 | 1996-11-17 | 528f65a7 | 2026-12-06 | Syntax: Update-term4.7 line 67: unexpected ')', expecting end of file. |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | PASS | 1983 | 1997-01-05 | 6735087b | 2026-12-06 | |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | PASS | 2027 | 1997-02-25 | e34e6ad7 | 2026-12-06 | |
-| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | PASS | 2371 | 1995-03-21 | 00d63e64 | 2026-12-06 | |
+| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | PASS | 2373 | 1995-03-21 | 00d63e64 | 2026-12-06 | |
 | [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | ? | PASS | 2350 | 2021-01-20 | 8bbd2003 | 2026-12-06 | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | PASS | 2150 | 1996-09-01 | 84982681 | 2026-12-06 | |
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | FAIL | 2650 | 1999-03-03 | fc43dac6 | 2026-12-06 | Syntax: InstallThor line 1053: unexpected DEFAULT. (+1 more) |
