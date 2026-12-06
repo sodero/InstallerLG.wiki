@@ -219,7 +219,7 @@
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? (2026-12-06) | 7205 | 2007-04-29 | 1.5.12-1 | 919af333 | |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 2845 | 1997-12-24 | Unknown | 8c8d1d8c | |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | PASS (2026-12-06) | 3212 | 1997-10-01 | 2.403 | 00b014bd | |
-| [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | PASS (2026-12-06) | 2062 | 1998-06-10 | | 04c40596 | |
+| [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | PASS (2026-12-06) | 2062 | 1998-06-10 | Unknown | 04c40596 | |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 3163 | 2022-11-03 | | 72ea41cc | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | PASS (2026-12-06) | 7535 | 1996-04-28 | | f986f980 | |
 | [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2571 | 2000-01-24 | | 0328d25e | |
