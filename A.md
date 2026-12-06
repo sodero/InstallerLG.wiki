@@ -365,7 +365,7 @@
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS (2020-04-22) | PASS (2026-12-06) | 2407 | 1997-10-04 | 1.02 | 6b49ba9d | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS (2026-12-06) | 11389 | 1995-05-02 | Unknown | b04d2137 | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 12797 | 1999-08-23 | Unknown | 096d39ea | |
-| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 15193 | 1997-01-06 | | d8152ef5 | |
+| [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 15193 | 1997-01-06 | Unknown | d8152ef5 | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS (2026-12-06) | 11171 | 1996-08-17 | | 666ea730 | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS (2026-12-06) | 10206 | 1993-04-10 | | 5ffab025 | |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | ? | PASS (2026-12-06) | 10310 | 1994-06-22 | | 5109d7fb | |
