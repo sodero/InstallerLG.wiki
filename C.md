@@ -37,7 +37,7 @@
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | PASS | 2272 | 2001-08-17 | 96e7b285 | 2026-12-06 | |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | ? | PASS | 2324 | 2000-05-14 | 13275007 | 2026-12-06 | |
 | [CP](http://aminet.net/misc/kids/CP.lha) | ? | PASS | 8206 | 1998-04-19 | cb7b5141 | 2026-12-06 | |
-| [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | PASS | 7756 | 2015-03-27 | 03f3b4dd | 2026-12-05 | |
+| [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | PASS | 7756 | 2015-03-27 | 03f3b4dd | 2026-12-06 | |
 | [CV101](http://aminet.net/util/boot/CV101.lha) | SUCCESS | PASS | 2105 | 1995-08-14 | fa2f1950 | 2026-12-05 | |
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | 2255 | 2002-11-06 | 42c22341 | 2026-12-05 | |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | 2184 | 1996-11-15 | 148875ae | 2026-12-05 | |
