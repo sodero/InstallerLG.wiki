@@ -153,7 +153,7 @@
 | [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS | 2766 | 2014-04-06 | 03f4b1dd | 2026-12-06 | |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | FAIL | 2169 | 1999-02-02 | 0097970f | 2026-12-06 | Syntax: Install-Flashback line 46: unexpected HELP. |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS | 3252 | 2009-03-27 | b6f98d0f | 2026-12-06 | |
-| [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | PASS | 3610 | 2013-01-26 | a844e364 | 2026-12-05 | |
+| [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS | PASS | 3611 | 2013-01-26 | a844e364 | 2026-12-06 | |
 | [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | PASS | 1934 | 2000-07-22 | 935340c2 | 2026-12-06 | |
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | FAIL | 1986 | 1993-10-14 | 48029630 | 2026-12-06 | Syntax: Install-FMQWK line 112: unexpected SAFE. |
 | [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | PASS | 1875 | 1999-02-15 | 9a5fa3d4 | 2026-12-05 | |
