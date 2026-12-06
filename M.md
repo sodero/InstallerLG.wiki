@@ -9,7 +9,7 @@
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | SUCCESS | PASS | 1833 | 1995-10-03 | 571e8479 | 2026-12-06 | |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | SUCCESS | PASS | 1913 | 1997-03-01 | 679f4d9e | 2026-12-06 | |
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | ? | PASS | 9438 | 2000-04-02 | 723d1c7c | 2026-12-06 | |
-| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | 9095 | 1996-09-07 | 083ddb00 | 2026-12-05 | |
+| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | 9096 | 1996-09-07 | 083ddb00 | 2026-12-06 | |
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS | 10681 | 1998-06-20 | ba40c45a | 2026-12-05 | |
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | 9760 | 2006-02-03 | 701ea899 | 2026-12-05 | |
 | [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | 8852 | 1998-06-09 | ac2261f1 | 2026-12-05 | |
