@@ -276,7 +276,7 @@
 | [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | PASS | 7974 | 1995-12-07 | 57143d68 | 2026-12-06 | |
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | PASS | 7689 | 1995-12-07 | a3b52e02 | 2026-12-06 | |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | PASS | 7498 | 1995-09-12 | 2240a2b7 | 2026-12-06 | |
-| [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | PASS | 7543 | 2010-11-13 | b5b1699a | 2026-12-05 | |
+| [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | PASS | 7544 | 2010-11-13 | b5b1699a | 2026-12-06 | |
 | [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | SUCCESS | PASS | 10097 | 2004-02-15 | db89e06d | 2026-12-05 | |
 | [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | FAIL | 7173 | 1999-03-24 | 62403fc8 | 2026-12-05 | Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | PASS | 8716 | 1995-12-03 | e90ad457 | 2026-12-05 | |
