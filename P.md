@@ -54,7 +54,7 @@
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | PASS | 2957 | 2017-08-31 | 58db7b3e | 2026-12-06 | |
 | [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | PASS | 7613 | 1999-06-15 | ec0be993 | 2026-12-06 | |
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | PASS | 2037 | 1996-10-28 | ebff3b8f | 2026-12-06 | |
-| [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | PASS | 1885 | 1997-12-12 | 71b4d290 | 2026-12-05 | |
+| [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | PASS | 1886 | 1997-12-12 | 71b4d290 | 2026-12-06 | |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS | PASS | 2125 | 1997-07-02 | ee423273 | 2026-12-05 | |
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | PASS | 1923 | 1997-03-17 | 200e9799 | 2026-12-05 | |
 | [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | PASS | 2153 | 1997-08-20 | cf6c7e2c | 2026-12-05 | |
