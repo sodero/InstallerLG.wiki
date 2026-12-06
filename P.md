@@ -133,7 +133,7 @@
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | ? | PASS | 2146 | 1994-03-09 | ada51d5e | 2026-12-06 | |
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | ? | FAIL | 13078 | 1996-08-24 | 28e06a60 | 2026-12-06 | (set) embedded in (choices). Syntax: Protracker-Install line 64: unexpected SET. (+1 more) |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | ? | PASS | 2206 | 1995-03-23 | 6c0453ae | 2026-12-06 | |
-| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | 2432 | 1996-07-13 | 7d94c5a2 | 2026-12-05 | |
+| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | ? | PASS | 2433 | 1996-07-13 | 7d94c5a2 | 2026-12-06 | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | 2360 | 2001-01-17 | 0944900f | 2026-12-05 | |
 | [PureBasicItaCat](http://aminet.net/dev/basic/PureBasicItaCat.lha) | ? | PASS | 2060 | 2023-05-14 | 096c50ab | 2026-12-06 | |
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | PASS | 2609 | 2000-03-29 | b97a9fad | 2026-12-05 | |
