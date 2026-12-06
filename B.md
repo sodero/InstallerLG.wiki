@@ -25,7 +25,7 @@
 | [Background](http://aminet.net/util/wb/Background.lha) | ? | PASS | 2642 | 1996-08-17 | 7cfb6a43 | 2026-12-06 | |
 | [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | ? | FAIL | 8226 | 1997-02-15 | 50762fe4 | 2026-12-06 | Syntax: Backup_Restore/Backup_Src_V3.20.lha.d/Install/Install-Backup line 238: unexpected STR, expecting '(' or ')' at ''newpath''. (+1 more) |
 | [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | ? | PASS | 2370 | 1998-09-29 | c2f05a76 | 2026-12-06 | |
-| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS | 9178 | 1997-02-02 | 06cf5964 | 2026-12-05 | |
+| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | ? | PASS | 9179 | 1997-02-02 | 06cf5964 | 2026-12-06 | |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | SUCCESS | PASS | 9145 | 1997-10-11 | 3ebe302c | 2026-12-05 | |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | SUCCESS | PASS | 2200 | 1997-04-16 | d9a02808 | 2026-12-05 | |
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS | PASS | 2628 | 1997-06-14 | 485461c6 | 2026-12-05 | |
