@@ -114,7 +114,7 @@
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | ? | FAIL (2026-12-06) | 2337 | 2019-12-23 | 1.13 | 844d0b3c | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. Syntax: Install line 489: unexpected QUIET. |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | PASS (2026-12-06) | 2220 | 1997-10-21 | 0.10 | 105e0e09 | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | PASS (2026-12-06) | 2311 | 2000-02-02 | 6.1.3 | 10938044 | |
-| [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS (2020-05-04) | PASS (2026-12-06) | 2428 | 2001-07-30 | | 310872a0 | |
+| [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS (2020-05-04) | PASS (2026-12-06) | 2428 | 2001-07-30 | 6.4 | 310872a0 | |
 | [glUAE](http://aminet.net/misc/emu/glUAE.lha) | SUCCESS (2020-07-01) | ? | | | | | |
 | [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | ? | PASS (2026-12-06) | 9555 | 2011-12-15 | | 772f7227 | |
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | ? | PASS (2026-12-06) | 1940 | 1994-11-30 | | 050baaac | |
