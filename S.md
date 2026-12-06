@@ -9,7 +9,7 @@
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? (2026-12-06) | 3981 | 1995-01-18 | Unknown | 172583cf | |
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 3135 | 1999-12-13 | 2.2 (27/11/99) | f5bacda6 | |
 | [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | PASS (2026-12-06) | 1985 | 2001-05-24 | 1.0 | 67ff3d13 | |
-| [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | PASS (2026-12-06) | 2004 | 2001-10-11 | | c6965a53 | |
+| [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | PASS (2026-12-06) | 2004 | 2001-10-11 | 1.0 | c6965a53 | |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS (2026-12-06) | 2056 | 2001-10-11 | | 91edb5cb | |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? (2026-12-06) | 1867 | 1995-04-28 | | dc101753 | |
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | ? | PASS (2026-12-06) | 1864 | 1995-04-28 | | 9d3b88ce | |
