@@ -5,15 +5,14 @@ archive:
 
 * **Execution**: full run of the installer. SUCCESS means that it ran to the
   end and the installed result was checked and found OK. FAILURE otherwise,
-  ? if not tested yet.
-* **Executed**: date of that full run (when the result was entered), empty
-  while Execution is ?. Older dates come from the history of this wiki.
+  ? if not tested yet. The date of that run (when the result was entered)
+  follows in parentheses; older dates come from the history of this wiki.
 * **Syntax**: `Installer <script> SYNTAX`, the script is parsed but nothing is
   executed. PASS if every installer script in the archive parses, FAIL if any
   of them has a syntax error, ? if not tested or not testable (no installer
   script found, archive not available). The first syntax error is noted last
-  in the Comment column, after `Syntax:`.
-* **Checked**: date of the last syntax test.
+  in the Comment column, after `Syntax:`. The date of the last syntax test
+  follows in parentheses.
 * **Downloads**: download count on Aminet, when the row was last tested.
 * **Released**: the package's date on Aminet, i.e. how old it is.
 * **Checksum**: the first 8 hex digits of the SHA-256 of the archive that was
