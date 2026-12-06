@@ -62,7 +62,7 @@
 | [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | ? | PASS (2026-12-06) | 2779 | 2025-08-06 | | 0de49de1 | |
 | [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | ? | PASS (2026-12-06) | 2726 | 2025-09-27 | V1.20 Release 1.1 | 5823e1b5 | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS (2026-12-06) | 2260 | 1994-04-04 | Unknown | 9f23c594 | |
-| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2247 | 2003-11-09 | | a0c8da45 | |
+| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2247 | 2003-11-09 | 1.1 | a0c8da45 | |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL (2026-12-06) | 2092 | 1997-10-25 | | 681c292d | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | PASS (2026-12-06) | 2418 | 1996-07-24 | | 95a7aab4 | |
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS (2026-12-06) | 3251 | 1994-08-31 | | 45532344 | |
