@@ -83,7 +83,7 @@
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | ? | PASS (2026-12-06) | 1906 | 2001-12-17 | 2.94 | 31e9d40b | |
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2040 | 2001-12-17 | 2.94 | 5ffabb0c | |
 | [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | SUCCESS (2020-10-22) | PASS (2026-12-06) | 2039 | 1998-03-29 | | 117a7bf1 | |
-| [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | PASS (2026-12-06) | 1980 | 1997-08-09 | | c4f6b849 | |
+| [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | PASS (2026-12-06) | 1980 | 1997-08-09 | 1.2 | c4f6b849 | |
 | [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | ? | FAIL (2026-12-06) | 2240 | 1997-08-18 | | 534aaed0 | Double application name in (startup). Syntax: Install_TragicWB line 72: unexpected STR, expecting '(' or ')' at '""'. |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | PASS (2026-12-06) | 2293 | 1997-05-15 | | 036b515e | |
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | PASS (2026-12-06) | 1836 | 1999-10-15 | | 8010a794 | |
