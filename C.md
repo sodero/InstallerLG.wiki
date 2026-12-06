@@ -130,7 +130,7 @@
 | [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | ? | PASS (2026-12-06) | 5956 | 2021-04-14 | 9.0 | 39d5f00e | |
 | [CubicIDE_HW91](http://aminet.net/dev/hwood/CubicIDE_HW91.lha) | ? | PASS (2026-12-06) | 4517 | 2022-05-09 | 9.1 | 5319520c | |
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | PASS (2026-12-06) | 8204 | 1999-09-10 | Unknown | 7560d9d8 | |
-| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS (2026-12-06) | 2319 | 1997-06-06 | | e9cc6651 | |
+| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS (2026-12-06) | 2319 | 1997-06-06 | 1.0 | e9cc6651 | |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2470 | 1997-03-21 | | 98246147 | |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS (2026-12-06) | 3765 | 1998-01-23 | | 843e2081 | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | PASS (2026-12-06) | 2740 | 1999-04-02 | | 219b45ef | |
