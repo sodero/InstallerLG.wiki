@@ -87,7 +87,7 @@
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS | 2317 | 1994-07-10 | 2b14e154 | 2026-12-06 | |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS | 2656 | 1995-03-29 | 36fb8db7 | 2026-12-06 | |
 | [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | ? | PASS | 658 | 2026-04-21 | 520d3e3a | 2026-12-06 | |
-| [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | 1963 | 2001-06-01 | 6cbe9e11 | 2026-12-06 | |
+| [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | 1964 | 2001-06-01 | 6cbe9e11 | 2026-12-06 | |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | 1991 | 1998-03-14 | 09c5979d | 2026-12-06 | |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS | 2516 | 1998-10-22 | 86d6ab45 | 2026-12-06 | |
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | FAIL | 2156 | 2000-12-06 | 3340c1c0 | 2026-12-06 | Syntax: Instaluj Colonization PL line 173: unexpected HELP. |
