@@ -98,7 +98,7 @@
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | PASS | 2179 | 1994-04-27 | 4d4225ea | 2026-12-06 | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | 2364 | 1999-02-01 | 93c7230e | 2026-12-06 | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | ? | PASS | 2750 | 1999-02-22 | f144fd40 | 2026-12-06 | |
-| [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | 2083 | 1998-02-14 | ceeea7cd | 2026-12-06 | Syntax: InstallDT line 38: unexpected SYM, expecting ')' at '#datatype'. |
+| [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | 2083 | 1998-02-14 | ceeea7cd | 2026-12-06 | Syntax: InstallDT line 38: unexpected SYM, expecting '(' or ')' at '#datatype'. |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | 2550 | 1997-02-14 | fb3a0bb8 | 2026-12-06 | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | 3519 | 2026-03-20 | 311dc7a7 | 2026-12-06 | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS | 2157 | 1994-10-25 | f856bbc8 | 2026-12-06 | |
