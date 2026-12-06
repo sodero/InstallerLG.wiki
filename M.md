@@ -307,7 +307,7 @@
 | [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS (2026-12-06) | 2744 | 1996-04-02 | 1.34 | 0d7f3c81 | |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS (2020-05-09) | ? | | | | | |
 | [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | | | | | |
-| [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS (2026-12-06) | 8112 | 1994-12-17 | | 2249f85a | |
+| [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS (2026-12-06) | 8112 | 1994-12-17 | Unknown | 2249f85a | |
 | [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS (2026-12-06) | 6513 | 1997-09-21 | | ae0ba117 | |
 | [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | PASS (2026-12-06) | 2146 | 1995-07-27 | | 797e7555 | |
 | [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2207 | 2001-05-20 | | aa5e3e55 | |
