@@ -79,7 +79,7 @@
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2260 | 1999-04-13 | Pre V1.0 | f2115207 | |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2187 | 1999-05-15 | V1.0 | 9fabddae | |
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | PASS (2026-12-06) | 2040 | 1996-11-26 | 3.1 | f4779039 | |
-| [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | PASS (2026-12-06) | 2064 | 1998-12-21 | | 7ef060dd | |
+| [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | PASS (2026-12-06) | 2064 | 1998-12-21 | Unknown | 7ef060dd | |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS (2026-12-06) | 1882 | 1994-01-25 | | d5a6f2d1 | |
 | [r](http://aminet.net/util/cli/r.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 4550 | 2009-03-29 | | b5cc64a4 | |
 | [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS (2026-12-06) | 2655 | 2001-03-24 | | b975a0ff | |
