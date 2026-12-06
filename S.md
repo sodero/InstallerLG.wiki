@@ -219,7 +219,7 @@
 | [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2291 | 1999-08-16 | 0.4 | 9ce07245 | |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | PASS (2026-12-06) | 2145 | 2000-07-01 | 1.03 | b8a9dd36 | |
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2351 | 2000-07-01 | 1.03 | 83c61398 | |
-| [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS (2026-12-06) | 3397 | 2007-03-27 | | 74803681 | |
+| [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS (2026-12-06) | 3397 | 2007-03-27 | 1.03 | 74803681 | |
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | PASS (2026-12-06) | 2489 | 1997-04-27 | Unknown | f056f454 | |
 | [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | PASS (2026-12-06) | 2713 | 1997-03-20 | | 4ad4da07 | |
 | [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | PASS (2026-12-06) | 2933 | 1996-08-17 | | c090f9da | |
