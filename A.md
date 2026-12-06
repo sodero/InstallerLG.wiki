@@ -178,7 +178,7 @@
 | [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | ? | PASS | 4972 | 2021-01-21 | f5fe5406 | 2026-12-06 | |
 | [atop](http://aminet.net/util/moni/atop.lha) | ? | PASS | 732 | 2026-10-09 | c78ee47d | 2026-12-06 | |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | 11631 | 2026-07-30 | 87371036 | 2026-12-06 | |
-| [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | 7638 | 1999-08-18 | 28744fec | 2026-12-05 | |
+| [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | 7639 | 1999-08-18 | 28744fec | 2026-12-06 | |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS | 8886 | 2001-06-05 | 1c3a6573 | 2026-12-05 | |
 | [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | PASS | 8134 | 2000-08-22 | 4bb41b26 | 2026-12-05 | |
 | [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | PASS | 7114 | 2001-01-15 | 46779231 | 2026-12-05 | |
