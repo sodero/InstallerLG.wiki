@@ -126,7 +126,7 @@
 | [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | ? | PASS (2026-12-06) | 645 | 2026-09-02 | 1.1 | 87cde3ed | |
 | [AmiGemini](http://aminet.net/comm/net/AmiGemini.lha) | ? | PASS (2026-12-06) | 8566 | 2024-02-20 | 0.11 | dd4f1714 | |
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | ? | PASS (2026-12-06) | 786 | 2026-08-31 | 1.12 | 89f1b67b | |
-| [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | ? | PASS (2026-12-06) | 302 | 2026-12-01 | | d22b4bb3 | |
+| [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | ? | PASS (2026-12-06) | 302 | 2026-12-01 | 0.4 | d22b4bb3 | |
 | [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | ? | PASS (2026-12-06) | 1450 | 2026-12-04 | | 88d169db | |
 | [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | ? | PASS (2026-12-06) | 1482 | 2026-11-27 | | af4ecfe6 | |
 | [AmiNetXDuo-1.0.0-beta8](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-beta8.lha) | ? | PASS (2026-12-06) | 881 | 2026-10-09 | | 85376754 | |
