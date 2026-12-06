@@ -150,7 +150,7 @@
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | PASS (2026-12-06) | 2780 | 2001-10-27 | 1.2 (27.08.01) | 361d56a7 | |
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | PASS (2026-12-06) | 2150 | 1995-03-19 | Unknown | 7a443701 | |
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS (2026-12-06) | 2175 | 1996-10-29 | Unknown | 3cd85e00 | |
-| [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2162 | 1998-04-19 | | b50c01e5 | |
+| [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2162 | 1998-04-19 | 1.31 | b50c01e5 | |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS (2026-12-06) | 2140 | 1994-10-26 | | 4c488604 | |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 1902 | 1998-10-25 | | 7906510a | |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? (2026-12-06) | 2259 | 1990-03-05 | | 74513660 | |
