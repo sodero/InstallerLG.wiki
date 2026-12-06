@@ -13,7 +13,7 @@
 | [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS | ? | | | | | |
 | [NetFS-revised](http://aminet.net/comm/net/NetFS-revised.lha) | ? | PASS | 6280 | 2026-09-10 | 1f558c2a | 2026-12-06 | |
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | PASS | 2300 | 1996-10-10 | 5ee10974 | 2026-12-06 | |
-| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | PASS | 2223 | 1996-12-24 | f377f680 | 2026-12-06 | |
+| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | PASS | 2224 | 1996-12-24 | f377f680 | 2026-12-06 | |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS | PASS | 2851 | 2026-11-09 | 3ca48855 | 2026-12-06 | |
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS | PASS | 2233 | 2002-11-05 | f1769bf7 | 2026-12-06 | |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | PASS | 2069 | 1995-10-21 | 4f07b50b | 2026-12-06 | |
