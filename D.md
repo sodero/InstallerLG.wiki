@@ -190,7 +190,7 @@
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | PASS (2026-12-06) | 2407 | 1997-09-28 | Unknown | 5e7fa9b9 | |
 | [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | PASS (2026-12-06) | 2014 | 1997-04-02 | Unknown | 86abfcc2 | |
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | PASS (2026-12-06) | 2081 | 1997-01-05 | v1.5 | 49fc0d54 | |
-| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS (2026-12-06) | 2100 | 1997-06-13 | | f4d896b7 | |
+| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS (2026-12-06) | 2100 | 1997-06-13 | 1.00 | f4d896b7 | |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | PASS (2026-12-06) | 2240 | 1997-12-10 | | 670ea7ef | |
 | [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS (2026-12-06) | 8358 | 2005-02-18 | | efce4b6c | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS (2026-12-06) | 2807 | 1998-05-13 | | dff87025 | |
