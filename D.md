@@ -232,7 +232,7 @@
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | PASS (2026-12-06) | 2398 | 1995-01-25 | Unknown | 72e97272 | |
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS (2026-12-06) | 2402 | 1995-03-13 | Unknown | e3786072 | |
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | PASS (2026-12-06) | 2913 | 1997-02-15 | Unknown | 952f787b | |
-| [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | ? | PASS (2026-12-06) | 6011 | 2021-12-13 | | 7e32137c | |
+| [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | ? | PASS (2026-12-06) | 6011 | 2021-12-13 | 4.15 | 7e32137c | |
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS (2026-12-06) | 2530 | 1994-11-18 | | 8a0779ff | |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | PASS (2026-12-06) | 1994 | 1998-05-07 | | 1334eb97 | |
 | [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | PASS (2026-12-06) | 3566 | 2009-03-08 | | 5dfd8ac9 | |
