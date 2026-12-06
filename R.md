@@ -26,7 +26,7 @@
 | [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | ? | PASS | 676 | 2026-11-27 | 70b45e1e | 2026-12-06 | |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | 2057 | 2000-02-05 | c67a0edb | 2026-12-06 | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS | 2311 | 2000-05-03 | 6f657964 | 2026-12-06 | |
-| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | 2856 | 2000-09-11 | dca1b86c | 2026-12-05 | |
+| [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS | PASS | 2857 | 2000-09-11 | dca1b86c | 2026-12-06 | |
 | [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS | PASS | 2254 | 1998-04-07 | 384d5135 | 2026-12-05 | |
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | 2196 | 1995-10-20 | 679beb1e | 2026-12-05 | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | 2243 | 1997-10-14 | ba25d6ac | 2026-12-05 | |
