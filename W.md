@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | ? | PASS (2026-12-06) | 2103 | 1996-08-02 | Unknown | 15f261ff | |
-| [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 3161 | 2001-02-10 | | 3d9462cf | |
+| [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 3161 | 2001-02-10 | 1.7 | 3d9462cf | |
 | [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2358 | 1999-05-23 | 1.4 | 6e650315 | |
 | [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS (2026-12-06) | 2278 | 2002-01-27 | | a116b514 | |
 | [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | PASS (2026-12-06) | 2428 | 2000-07-17 | | 3a6e7264 | |
