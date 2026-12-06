@@ -7,7 +7,7 @@
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS (2026-12-06) | 3771 | 2001-07-27 | 46.4 | d3379816 | |
 | [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 4765 | 2002-03-31 | 43.6a | 5d88426c | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS (2026-12-06) | 3727 | 2009-11-29 | 1.7a | b3548dbc | |
-| [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | ? | PASS (2026-12-06) | 2492 | 2021-12-17 | | 885db73b | |
+| [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | ? | PASS (2026-12-06) | 2492 | 2021-12-17 | 1.2 | 885db73b | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS (2026-12-06) | 1976 | 1995-10-18 | | f08ffc1d | |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL (2026-12-06) | 1982 | 1998-10-20 | | b9dc5c10 | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
 | [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2235 | 1997-04-19 | | 8cb55789 | |
