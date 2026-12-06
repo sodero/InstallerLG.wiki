@@ -112,7 +112,7 @@
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS (2026-12-06) | 2116 | 1999-07-28 | 1.347 | 1f07a71f | |
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS (2026-12-06) | 2133 | 1999-07-28 | 1.85 | 5518bf23 | |
 | [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS (2026-12-06) | 2261 | 1997-04-06 | 39.1 | 677f10b4 | |
-| [rsGUIItaCat](http://aminet.net/comm/net/rsGUIItaCat.lha) | ? | PASS (2026-12-06) | 344 | 2026-09-26 | | feffc4ed | |
+| [rsGUIItaCat](http://aminet.net/comm/net/rsGUIItaCat.lha) | ? | PASS (2026-12-06) | 344 | 2026-09-26 | 1.0 | feffc4ed | |
 | [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | ? | PASS (2026-12-06) | 1905 | 2021-02-06 | | d53b2edc | |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS (2026-12-06) | 4749 | 1997-03-03 | | 7ef6080d | |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | PASS (2026-12-06) | 2660 | 1998-10-13 | | b647a2a3 | |
