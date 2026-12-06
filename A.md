@@ -239,7 +239,7 @@
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS (2026-12-06) | 20785 | 2006-04-02 | 1.843 | 9b9171a4 | |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS (2020-08-05) | ? (2026-12-06) | 6193 | 2020-12-20 | 0.96 | d91a84d5 | |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 8499 | 1998-02-02 | Unknown | 25af2c1f | |
-| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 3561 | 2006-07-21 | | 82dc9eff | |
+| [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 3561 | 2006-07-21 | 2.52 | 82dc9eff | |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS (2020-08-06) | ? (2026-12-06) | 5476 | 2020-12-20 | | 44737fe7 | |
 | [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 11045 | 2001-04-29 | | f58a1c7a | |
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS (2020-07-18) | ? (2026-12-06) | 5720 | 2020-12-20 | | fe6b69d3 | |
