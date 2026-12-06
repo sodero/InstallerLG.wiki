@@ -23,7 +23,7 @@
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS (2026-12-06) | 1771 | 1996-07-21 | Unknown | 170a4c20 | |
 | [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | ? | PASS (2026-12-06) | 155 | 2026-11-24 | 1.0 | 320b4147 | |
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 1838 | 1998-10-03 | | db533ea2 | |
-| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS (2026-12-06) | 1852 | 1998-10-31 | | 14942032 | |
+| [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS (2026-12-06) | 1852 | 1998-10-31 | 0.13 | 14942032 | |
 | [Latin](http://aminet.net/text/misc/Latin.lha) | ? | PASS (2026-12-06) | 2065 | 1996-05-03 | | 1c57ede7 | |
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2364 | 1996-03-29 | | e214c90f | |
 | [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | ? | PASS (2026-12-06) | 1922 | 2023-02-11 | | 997cb79f | |
