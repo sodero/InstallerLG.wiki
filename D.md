@@ -30,7 +30,7 @@
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | ? | PASS | 6707 | 2001-04-19 | 2d858fa0 | 2026-12-06 | |
 | [DITO41](http://aminet.net/misc/edu/DITO41.lha) | ? | PASS | 6847 | 1997-01-24 | 91aa6a44 | 2026-12-06 | |
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | ? | PASS | 7196 | 1997-02-08 | 2d784b00 | 2026-12-06 | |
-| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | ? | ? | 2214 | 1997-12-06 | 1ece4c00 | 2026-12-05 | |
+| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | ? | ? | 2215 | 1997-12-06 | 1ece4c00 | 2026-12-06 | |
 | [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | ? | ? | 1954 | 1997-12-06 | df0e9f81 | 2026-12-06 | |
 | [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | ? | PASS | 6606 | 1997-01-24 | 6ba8a44e | 2026-12-05 | |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | ? | PASS | 1946 | 1999-04-09 | a9bed977 | 2026-12-05 | |
