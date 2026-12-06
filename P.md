@@ -31,7 +31,7 @@
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS (2026-12-06) | 2516 | 1997-02-05 | Unknown | 1acd1d36 | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2491 | 1997-12-06 | Unknown | 0e3fc377 | |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | PASS (2026-12-06) | 2169 | 1996-05-30 | Unknown | 6630cc6f | |
-| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS (2026-12-06) | 2140 | 2001-11-17 | | 0ad3cfca | |
+| [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS (2026-12-06) | 2141 | 2001-11-17 | 2.2LE | 0ad3cfca | |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | PASS (2026-12-06) | 2068 | 1998-07-08 | | 480b8e14 | |
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | PASS (2026-12-06) | 2052 | 1998-06-09 | | b0efbcac | |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS (2020-03-15) | PASS (2026-12-06) | 1966 | 1996-04-06 | | 4496de65 | |
