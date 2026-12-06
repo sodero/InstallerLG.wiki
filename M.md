@@ -28,7 +28,7 @@
 | [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS (2026-12-06) | 3942 | 1998-08-20 | 11.4 | 3261495f | |
 | [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4338 | 1997-03-21 | Unknown | a8d35c85 | |
 | [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4131 | 1998-07-29 | 3.1 (26.7.98) | bfd42c08 | |
-| [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2659 | 1996-09-11 | | 63372504 | |
+| [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2659 | 1996-09-11 | 1.5 | 63372504 | |
 | [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2899 | 1998-10-06 | | 0da92967 | |
 | [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | SUCCESS (2020-05-22) | PASS (2026-12-06) | 2651 | 2006-02-03 | | cfaf2e0a | |
 | [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS (2018-11-01) | PASS (2026-12-06) | 2407 | 2000-06-22 | | ad0fa175 | |
