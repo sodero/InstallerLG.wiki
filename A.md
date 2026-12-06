@@ -456,7 +456,7 @@
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | PASS (2026-12-06) | 7836 | 1997-08-22 | Unknown | 137b3abc | |
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | ? | PASS (2026-12-06) | 6783 | 2026-08-01 | 4.1 | b4252cf2 | |
 | [aview](http://aminet.net/util/misc/aview.lha) | ? | PASS (2026-12-06) | 3238 | 2001-11-11 | Unknown | ec1471f0 | |
-| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS (2026-12-06) | 2326 | 1997-04-09 | | 8c30d852 | |
+| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS (2026-12-06) | 2326 | 1997-04-09 | Unknown | 8c30d852 | |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS (2026-12-06) | 4228 | 2006-12-06 | | 2917a485 | |
 | [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | ? | PASS (2026-12-06) | 5552 | 2020-07-25 | | 33f19cd8 | |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS (2026-12-06) | 3484 | 2005-02-23 | | 9e5b9f67 | |
