@@ -66,7 +66,7 @@
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | ? | FAIL (2026-12-06) | 2092 | 1997-10-25 | 2.14 | 681c292d | Syntax: Install-RexxLocalDates line 143: unexpected SYM, expecting ')' at 'TRUE'. |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | ? | PASS (2026-12-06) | 2418 | 1996-07-24 | 1.3 | 95a7aab4 | |
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | ? | PASS (2026-12-06) | 3251 | 1994-08-31 | Unknown | 45532344 | |
-| [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 2708 | 2026-11-11 | | a34fcf71 | |
+| [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 2708 | 2026-11-11 | 1.1 | a34fcf71 | |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | PASS (2026-12-06) | 6178 | 1996-05-08 | | 281c135d | |
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS (2026-12-06) | 1907 | 1998-05-03 | | ba979966 | |
 | [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | ? | PASS (2026-12-06) | 274 | 2026-11-09 | | 9e25bf2a | |
