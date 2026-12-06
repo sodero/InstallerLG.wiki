@@ -16,6 +16,7 @@
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS | 2487 | 2004-02-22 | 21bedd63 | 2026-12-05 | |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | ? | PASS | 651 | 2026-10-07 | f6fc96ef | 2026-12-06 | |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | ? | PASS | 411 | 2026-11-30 | 222bc192 | 2026-12-06 | |
+| [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | ? | PASS | 874 | 2026-11-13 | 1d6ce7fe | 2026-12-06 | |
 | [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | ? | PASS | 175 | 2026-11-30 | e81c57c8 | 2026-12-06 | |
 | [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | ? | PASS | 355 | 2026-12-02 | c47ff30c | 2026-12-06 | |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | SUCCESS | ? | | | | | |
