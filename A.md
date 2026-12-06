@@ -94,7 +94,7 @@
 | [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | 2975 | 1996-11-16 | 7d305d7f | 2026-12-06 | |
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | 8433 | 1997-06-10 | cc038a0e | 2026-12-06 | |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS | PASS | 7698 | 1999-11-19 | bfd06ebc | 2026-12-06 | |
-| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | 7894 | 1999-11-22 | bfd06ebc | 2026-12-05 | |
+| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS | 7895 | 1999-11-22 | bfd06ebc | 2026-12-06 | |
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS | PASS | 17024 | 2003-01-01 | 61ce8814 | 2026-12-05 | |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS | 2842 | 1995-07-06 | 18246603 | 2026-12-05 | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS | 3313 | 1996-11-22 | 4067ad30 | 2026-12-05 | |
