@@ -117,7 +117,7 @@
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | 2908 | 2002-06-02 | 8c7ed083 | 2026-12-06 | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | 2914 | 2021-01-25 | 03720dea | 2026-12-06 | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | 2148 | 1995-11-05 | b1e3090c | 2026-12-06 | |
-| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | PASS | 2376 | 1995-02-13 | 1be4e732 | 2026-12-06 | Unterminated (dest). |
+| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | PASS | 2376 | 1995-02-13 | 1be4e732 | 2026-12-06 | |
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | PASS | 2842 | 1999-01-30 | 67128433 | 2026-12-06 | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | PASS | 3266 | 1997-12-27 | 6c16f028 | 2026-12-06 | |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | PASS | 2333 | 1999-01-30 | 276d7156 | 2026-12-06 | |
