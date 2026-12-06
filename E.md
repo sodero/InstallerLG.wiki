@@ -102,7 +102,7 @@
 | [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | ? | PASS (2026-12-06) | 2394 | 1998-12-31 | 4.60 | 36e0adf1 | |
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | ? | PASS (2026-12-06) | 2554 | 2000-03-07 | 5.00 | 557b8b95 | |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | ? | PASS (2026-12-06) | 2402 | 2001-12-09 | 1.0 internal 0.90 BETA | 3c8c0cd9 | |
-| [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | PASS (2026-12-06) | 2671 | 2000-04-24 | | 79031655 | |
+| [Explorer](http://aminet.net/util/wb/Explorer.lha) | ? | PASS (2026-12-06) | 2672 | 2000-04-24 | 5.01 | 79031655 | |
 | [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | ? | PASS (2026-12-06) | 2278 | 1997-09-20 | | 60a279d4 | |
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | ? | PASS (2026-12-06) | 2174 | 1997-04-05 | | e6943a9c | |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | ? | PASS (2026-12-06) | 2298 | 1997-10-24 | | a33fa668 | |
