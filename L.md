@@ -18,7 +18,7 @@
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | 2426 | 2006-12-27 | d796fbdb | 2026-12-06 | |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | 2340 | 2000-12-03 | f367d793 | 2026-12-06 | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | 2148 | 2001-02-14 | 0a496107 | 2026-12-06 | |
-| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | 2176 | 2001-02-14 | 73722253 | 2026-12-05 | |
+| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | 2178 | 2001-02-14 | 73722253 | 2026-12-06 | |
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | 5833 | 1994-10-13 | eb9dd0c3 | 2026-12-05 | |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS | 1770 | 1996-07-21 | 170a4c20 | 2026-12-05 | |
 | [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | ? | PASS | 154 | 2026-11-24 | 320b4147 | 2026-12-06 | |
