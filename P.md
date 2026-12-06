@@ -209,7 +209,7 @@
 | [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS (2026-12-06) | 2250 | 1999-11-12 | 1.43 | a3eba0a1 | |
 | [plone](http://aminet.net/mus/play/plone.lha) | ? | PASS (2026-12-06) | 2678 | 2000-10-22 | Unknown | 16d6bacd | |
 | [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | PASS (2026-12-06) | 2052 | 1998-02-05 | | c8522b0e | |
-| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | PASS (2026-12-06) | 2460 | 2012-08-29 | | 528fc8f2 | |
+| [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | PASS (2026-12-06) | 2461 | 2012-08-29 | 1.1 | 528fc8f2 | |
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | PASS (2026-12-06) | 2546 | 2001-01-29 | | f893130d | |
 | [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | PASS (2026-12-06) | 6893 | 2001-01-29 | | 9d0c73f9 | |
 | [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | ? | PASS (2026-12-06) | 2152 | 2022-12-05 | | c201676f | |
