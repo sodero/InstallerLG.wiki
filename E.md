@@ -135,7 +135,7 @@
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | 2252 | 1994-03-03 | cd0827b6 | 2026-12-06 | |
 | [evo](http://aminet.net/dev/e/evo.lha) | ? | PASS | 6729 | 2026-12-01 | e46a929e | 2026-12-06 | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | 2107 | 1996-07-05 | b5197d34 | 2026-12-06 | |
-| [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | 2219 | 1995-07-06 | d937b568 | 2026-12-06 | |
+| [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | 2220 | 1995-07-06 | d937b568 | 2026-12-06 | |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | FAIL | 2476 | 2000-04-16 | 72505762 | 2026-12-06 | Syntax: Execute64.install line 559: unexpected INFOS, expecting ALL. |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | SUCCESS | PASS | 2218 | 2015-12-26 | cf5acac0 | 2026-12-06 | |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | ? | ? | 2314 | 2002-04-28 | 5c51a769 | 2026-12-06 | |
