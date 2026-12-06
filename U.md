@@ -24,7 +24,7 @@
 | [UnRAR_FR](http://aminet.net/util/arc/UnRAR_FR.lha) | ? | PASS | 2537 | 2020-12-11 | eb327ee1 | 2026-12-06 | |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS | 2607 | 1998-02-17 | bbc2d599 | 2026-12-06 | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS | 2564 | 1997-06-06 | c17655ed | 2026-12-06 | |
-| [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | 2428 | 1999-09-10 | 13a3ba6a | 2026-12-05 | |
+| [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS | 2430 | 1999-09-10 | 13a3ba6a | 2026-12-06 | |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS | 2490 | 2000-07-05 | 0b1c1b1b | 2026-12-06 | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | PASS | 2145 | 1996-09-02 | 3836f465 | 2026-12-05 | |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | ? | PASS | 2308 | 1998-07-17 | 48f92ebd | 2026-12-05 | |
