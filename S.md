@@ -97,7 +97,7 @@
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | 2224 | 2000-02-24 | bd8051a5 | 2026-12-06 | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | PASS | 2179 | 1994-04-27 | 4d4225ea | 2026-12-06 | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | 2363 | 1999-02-01 | 93c7230e | 2026-12-06 | |
-| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | ? | FAIL | 2749 | 1999-02-22 | f144fd40 | 2026-12-05 | Unterminated (prompt). Syntax: InstallScion line 1220: unexpected HELP. |
+| [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | ? | FAIL | 2750 | 1999-02-22 | f144fd40 | 2026-12-06 | Unterminated (prompt). Syntax: InstallScion line 1220: unexpected HELP. |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL | 2082 | 1998-02-14 | ceeea7cd | 2026-12-05 | Syntax: InstallDT line 38: unexpected SYM, expecting ')' at '#datatype'. |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS | 2548 | 1997-02-14 | fb3a0bb8 | 2026-12-05 | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS | PASS | 3516 | 2026-03-20 | 311dc7a7 | 2026-12-05 | |
