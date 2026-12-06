@@ -57,7 +57,7 @@
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS (2026-12-06) | 2292 | 1997-10-21 | Unknown | 806ff684 | |
 | [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS (2026-12-06) | 3881 | 2001-07-22 | 1.9 | e185306f | |
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 4144 | 2014-05-28 | 1.0 | 16497bfc | |
-| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2189 | 1994-05-12 | | 0a1a7564 | |
+| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2189 | 1994-05-12 | Unknown | 0a1a7564 | |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | PASS (2026-12-06) | 2975 | 1998-04-27 | | fda450d8 | |
 | [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | PASS (2026-12-06) | 2137 | 1997-08-15 | | cf6324c8 | |
 | [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 3939 | 2009-01-31 | | a16d933e | |
