@@ -91,7 +91,7 @@
 | [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | ? | PASS (2026-12-06) | 5426 | 2021-11-13 | Unknown | 603be21f | |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | PASS (2026-12-06) | 2069 | 1998-12-13 | 1.20 | 7dddd423 | |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | PASS (2026-12-06) | 2251 | 1998-12-09 | Unknown | 0a8955ba | |
-| [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | FAIL (2026-12-06) | 6270 | 1999-04-04 | 1.1 | 6db2cc62 | Syntax: Install_EvilsDOOM_DEMO line 65: unexpected INCLUDE. |
+| [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | PASS (2026-12-06) | 6271 | 1999-04-04 | 1.1 | 6db2cc62 | |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS (2026-12-06) | 2214 | 1995-02-07 | Unknown | 4916312d | |
 | [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS (2026-12-06) | 3134 | 1997-04-22 | 40.2 | c5a66eeb | |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | PASS (2020-03-31) | PASS (2026-12-06) | 2937 | 2026-11-13 | 1.2 | d5e2cf4f | |
