@@ -230,7 +230,7 @@
 | [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | ? | PASS | 2084 | 1997-05-11 | 2f3414a5 | 2026-12-06 | |
 | [ds11](http://aminet.net/biz/dbase/ds11.lha) | ? | PASS | 2404 | 1996-01-03 | c2109679 | 2026-12-06 | |
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | ? | PASS | 2398 | 1995-01-25 | 72e97272 | 2026-12-06 | |
-| [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | 2401 | 1995-03-13 | e3786072 | 2026-12-05 | |
+| [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | 2402 | 1995-03-13 | e3786072 | 2026-12-06 | |
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | PASS | 2912 | 1997-02-15 | 952f787b | 2026-12-05 | |
 | [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | ? | PASS | 6009 | 2021-12-13 | 7e32137c | 2026-12-06 | |
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS | 2527 | 1994-11-18 | 8a0779ff | 2026-12-05 | |
