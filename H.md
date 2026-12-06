@@ -29,7 +29,7 @@
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 12124 | 2026-10-19 | 1.7 | 76476b8e | |
 | [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 9918 | 2026-05-11 | 1.2 | 6cf0bdf1 | |
 | [HWP_FLIC](http://aminet.net/dev/hwood/HWP_FLIC.lha) | ? | PASS (2026-12-06) | 3634 | 2023-05-22 | 1.2 | 5f7c132d | |
-| [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 9712 | 2015-07-31 | | 12ee79ac | |
+| [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 9712 | 2015-07-31 | 1.1 | 12ee79ac | |
 | [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 10496 | 2017-05-23 | | d3c6e00c | |
 | [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 9844 | 2026-07-13 | | d49c1a13 | |
 | [HWP_Iconic](http://aminet.net/dev/hwood/HWP_Iconic.lha) | ? | PASS (2026-12-06) | 4754 | 2026-05-25 | | 6aa93537 | |
