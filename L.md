@@ -46,7 +46,7 @@
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS (2026-12-06) | 2508 | 1996-01-31 | 2.0 | 41dfb2c0 | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | PASS (2026-12-06) | 2978 | 2001-06-16 | 1.8 | c63e99a9 | |
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS (2026-12-06) | 2383 | 1998-03-17 | Unknown | 1f03de04 | |
-| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2531 | 2002-11-09 | | c2264fbc | |
+| [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2531 | 2002-11-09 | 1.41 | c2264fbc | |
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2056 | 2003-01-26 | | 9549c3ee | |
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2221 | 1997-04-27 | | 43f5999f | |
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2293 | 1996-06-06 | | 42a28499 | |
