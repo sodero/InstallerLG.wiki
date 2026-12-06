@@ -300,7 +300,7 @@
 | [scr2gif.i386-aros](http://aminet.net/gfx/conv/scr2gif.i386-aros.lha) | ? | PASS | 2160 | 2020-11-04 | ad4e01f8 | 2026-12-06 | |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | 3455 | 2008-07-03 | 2d4c68fd | 2026-12-06 | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | 2144 | 1998-12-16 | b73d1044 | 2026-12-05 | |
-| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | 2231 | 1995-04-05 | 5f4fcd08 | 2026-12-05 | |
+| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | 2233 | 1995-04-05 | 5f4fcd08 | 2026-12-06 | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | 2120 | 1999-03-21 | 764ef246 | 2026-12-05 | |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | 2619 | 2002-05-24 | ace35ab1 | 2026-12-05 | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS | 2184 | 1997-07-29 | 2cdc1237 | 2026-12-05 | |
