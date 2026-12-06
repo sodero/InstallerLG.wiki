@@ -66,7 +66,7 @@
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | PASS | 1929 | 1996-01-15 | c416e48b | 2026-12-06 | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | PASS | 2313 | 1998-02-25 | fdb1ba77 | 2026-12-06 | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | PASS | 2357 | 1998-02-25 | 0cbaaf72 | 2026-12-06 | |
-| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | PASS | 2296 | 1996-06-20 | 32da8d9e | 2026-12-05 | |
+| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | PASS | 2297 | 1996-06-20 | 32da8d9e | 2026-12-06 | |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | PASS | 1948 | 1994-09-17 | fa41fbc0 | 2026-12-05 | |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | PASS | 1965 | 1995-01-25 | 58cf9d63 | 2026-12-05 | |
 | [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | ? | PASS | 469 | 2026-11-16 | ecb978a1 | 2026-12-06 | |
