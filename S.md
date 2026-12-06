@@ -286,7 +286,7 @@
 | [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS (2026-12-06) | 3891 | 1996-11-15 | Unknown | a7abdb0c | |
 | [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2409 | 2001-03-13 | Unknown | 637479a1 | |
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2375 | 2001-12-30 | 2.21 | 6553d3fe | |
-| [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS (2026-12-06) | 2277 | 1996-09-04 | | ba811f97 | |
+| [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS (2026-12-06) | 2277 | 1996-09-04 | Unknown | ba811f97 | |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS (2026-12-06) | 2132 | 1997-04-27 | | a05b8ba0 | |
 | [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS (2026-12-06) | 2432 | 1994-03-11 | | 608c1c00 | |
 | [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS (2026-12-06) | 2034 | 1997-08-26 | | 465c1226 | |
