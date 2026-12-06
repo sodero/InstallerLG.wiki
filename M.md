@@ -75,7 +75,7 @@
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | Unknown | PASS (2026-12-06) | 2189 | 2000-11-22 | 0.70beta | |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2056 | 1994-10-13 | 1.0 | |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | Unknown | PASS (2026-12-06) | 45179 | 2026-11-22 | 47.12 | |
-| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | Unknown | FAIL (2026-12-06) | 5462 | 2022-06-19 | 3.16 | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. Syntax: Install-MM line 788: unexpected ')'. |
+| [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | Unknown | PASS (2026-12-06) | 5462 | 2022-06-19 | 3.16 | Malpositioned parenthesis and naked '/'. Developer contacted. Fix provided. |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | Unknown | PASS (2026-12-06) | 2137 | 2001-08-18 | 1.0 | |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2422 | 1997-03-27 | Unknown | |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2852 | 2006-06-12 | 1.2 | |
