@@ -363,7 +363,7 @@
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS (2026-12-06) | 2540 | 1995-09-18 | Unknown | c8343864 | |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | PASS (2026-12-06) | 2457 | 1999-04-04 | v1.31 | 5c3c388c | |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS (2020-04-22) | PASS (2026-12-06) | 2407 | 1997-10-04 | 1.02 | 6b49ba9d | |
-| [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS (2026-12-06) | 11389 | 1995-05-02 | | b04d2137 | |
+| [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS (2026-12-06) | 11389 | 1995-05-02 | Unknown | b04d2137 | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 12797 | 1999-08-23 | | 096d39ea | |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 15193 | 1997-01-06 | | d8152ef5 | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS (2026-12-06) | 11171 | 1996-08-17 | | 666ea730 | |
