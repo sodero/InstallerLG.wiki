@@ -46,7 +46,7 @@
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | PASS (2026-12-06) | 2054 | 1995-04-12 | Unknown | fdb13447 | |
 | [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | PASS (2026-12-06) | 2212 | 2014-09-29 | 1.1 | de9c6e0d | |
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 2167 | 2014-10-14 | 1.1 | 9d8c83a7 | |
-| [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | PASS (2026-12-06) | 11240 | 2014-09-14 | | 5a4ab21f | |
+| [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | PASS (2026-12-06) | 11240 | 2014-09-14 | 2.1 | 5a4ab21f | |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | ? | PASS (2026-12-06) | 18166 | 2000-12-11 | | ec48c282 | |
 | [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | ? | PASS (2026-12-06) | 2950 | 2000-03-28 | | d408a3b6 | |
 | [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | ? | PASS (2026-12-06) | 2766 | 1995-02-04 | | eb1d7077 | |
