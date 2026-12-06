@@ -297,7 +297,7 @@
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | PASS (2026-12-06) | 2804 | 1993-06-17 | Unknown | e62f3067 | |
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | PASS (2026-12-06) | 1952 | 1999-07-10 | Unknown | e94f1179 | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS (2026-12-06) | 2255 | 1993-11-22 | Unknown | 1cfb333c | |
-| [scr2gif.i386-aros](http://aminet.net/gfx/conv/scr2gif.i386-aros.lha) | ? | PASS (2026-12-06) | 2161 | 2020-11-04 | | ad4e01f8 | |
+| [scr2gif.i386-aros](http://aminet.net/gfx/conv/scr2gif.i386-aros.lha) | ? | PASS (2026-12-06) | 2161 | 2020-11-04 | 1.1 | ad4e01f8 | |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS (2026-12-06) | 3455 | 2008-07-03 | | 2d4c68fd | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS (2020-10-22) | PASS (2026-12-06) | 2146 | 1998-12-16 | | b73d1044 | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2233 | 1995-04-05 | | 5f4fcd08 | |
