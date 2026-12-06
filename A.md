@@ -291,7 +291,7 @@
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS (2026-12-06) | 7984 | 1997-07-02 | Unknown | de724176 | |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | PASS (2026-12-06) | 7457 | 1998-06-09 | 5.20 | 4f51df3c | |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? (2026-12-06) | 10327 | 1994-01-29 | Unknown | 7d8ad1ff | |
-| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS (2026-12-06) | 14086 | 2001-12-03 | | a672e550 | |
+| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS (2026-12-06) | 14087 | 2001-12-03 | 4.00 (02.12.2001) | a672e550 | |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7901 | 1997-10-03 | | c55061ef | |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS (2026-12-06) | 2742 | 1996-04-09 | | a60afa5c | |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS (2026-12-06) | 7730 | 1998-07-18 | | ff5844c0 | |
