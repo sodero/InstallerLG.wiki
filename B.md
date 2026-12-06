@@ -104,5 +104,5 @@
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS (2026-12-06) | 3265 | 1995-12-19 | Unknown | d36a9415 | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS (2026-12-06) | 7361 | 1997-11-10 | Unknown | 7e4612d9 | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS (2026-12-06) | 2266 | 1996-04-01 | Unknown | 2efec859 | |
-| [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 9575 | 1995-09-07 | | 7bc8a9b7 | |
+| [bud111](http://aminet.net/biz/misc/bud111.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 9575 | 1995-09-07 | Unknown | 7bc8a9b7 | |
 | [bulder](http://aminet.net/game/misc/bulder.lha) | ? | PASS (2026-12-06) | 2992 | 1995-02-28 | | 3eab3852 | |
