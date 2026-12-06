@@ -37,7 +37,7 @@
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 8809 | 1997-05-23 | | cf22fbdc | |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | PASS (2026-12-06) | 9889 | 1997-11-18 | 2.0 | 820e003b | |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS (2026-12-06) | 9966 | 1997-12-10 | 2.1 | 6a459c15 | |
-| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 10410 | 1997-12-30 | | f3c46bca | |
+| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 10410 | 1997-12-30 | 2.2 | f3c46bca | |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS (2026-12-06) | 8085 | 1993-12-20 | | 8b0f3b93 | |
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS (2026-12-06) | 8082 | 1993-12-20 | | cd994301 | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS (2026-12-06) | 9214 | 1995-03-19 | | 9be8ee44 | |
