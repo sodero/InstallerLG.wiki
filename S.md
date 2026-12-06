@@ -43,7 +43,7 @@
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS (2026-12-06) | 2357 | 1994-12-02 | Unknown | fd07d4cb | |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS (2026-12-06) | 2344 | 2000-03-02 | Unknown | d36d1dba | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS (2019-07-28) | PASS (2026-12-06) | 5580 | 2025-02-16 | | 6965ea2b | |
-| [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2045 | 1998-04-14 | | fee83736 | |
+| [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2045 | 1998-04-14 | Unknown | fee83736 | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2215 | 1999-03-03 | 6.1c | 99cd50c5 | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL (2026-12-06) | 6379 | 1996-01-15 | | 032beebd | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
 | [ST25th-Patch](http://aminet.net/game/patch/ST25th-Patch.lha) | ? | PASS (2026-12-06) | 312 | 2026-10-03 | | 11a2ad27 | |
