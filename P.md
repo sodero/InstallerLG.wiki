@@ -7,7 +7,7 @@
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | ? | PASS (2026-12-06) | 2051 | 2002-03-24 | Unknown | 98e206d8 | |
 | [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | ? | PASS (2026-12-06) | 2016 | 2002-03-24 | Unknown | 90316e1e | |
 | [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | ? | PASS (2026-12-06) | 2291 | 2002-06-30 | Unknown | 50d669b1 | |
-| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS (2026-12-06) | 2694 | 1995-03-27 | | 3fc1243f | |
+| [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS (2026-12-06) | 2694 | 1995-03-27 | Unknown | 3fc1243f | |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | PASS (2026-12-06) | 2701 | 1997-02-22 | | 706bf866 | |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS (2026-12-06) | 2688 | 1997-05-13 | | bfef2483 | |
 | [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS (2026-12-06) | 2716 | 1997-10-19 | | 311c3304 | |
