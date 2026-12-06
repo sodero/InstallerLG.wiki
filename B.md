@@ -2,7 +2,7 @@
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [BAH](http://aminet.net/text/edit/BAH.lha) | ? | PASS | 9025 | 1999-09-08 | fc7aeffc | 2026-12-06 | |
 | [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | ? | PASS | 7779 | 1997-12-28 | 4bece8a1 | 2026-12-06 | |
-| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS | 8013 | 1998-02-06 | 53f180f6 | 2026-12-06 | |
+| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS | 8015 | 1998-02-06 | 53f180f6 | 2026-12-06 | |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS | 7816 | 1998-02-06 | cd645baf | 2026-12-06 | |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS | 7834 | 1998-02-06 | 67454654 | 2026-12-06 | |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS | 7974 | 1998-02-09 | 61a519e6 | 2026-12-06 | |
