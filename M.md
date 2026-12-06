@@ -168,7 +168,7 @@
 | [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | ? | PASS (2026-12-06) | 1983 | 2020-12-11 | 0.5 | cc686038 | |
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS (2026-12-06) | 1878 | 1997-06-25 | 1.1 | f0032db9 | |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | ? | PASS (2026-12-06) | 374 | 2026-10-10 | 0.1 | 4180e839 | |
-| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 2226 | 1997-12-24 | | b7cd2577 | |
+| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 2226 | 1997-12-24 | Unknown | b7cd2577 | |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS (2026-12-06) | 1858 | 1996-04-25 | | 30e26e81 | |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 1899 | 1997-05-17 | | 3f23fab0 | |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2566 | 1998-06-02 | | 358bc27d | |
