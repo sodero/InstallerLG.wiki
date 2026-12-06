@@ -86,7 +86,7 @@
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | ? | PASS | 1980 | 1997-08-09 | c4f6b849 | 2026-12-06 | |
 | [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | ? | FAIL | 2240 | 1997-08-18 | 534aaed0 | 2026-12-06 | Double application name in (startup). Syntax: Install_TragicWB line 72: unexpected STR, expecting '(' at '""'. |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | PASS | 2293 | 1997-05-15 | 036b515e | 2026-12-06 | |
-| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | PASS | 1835 | 1999-10-15 | 8010a794 | 2026-12-05 | |
+| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | PASS | 1836 | 1999-10-15 | 8010a794 | 2026-12-06 | |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | PASS | 2303 | 2020-03-13 | bd23064a | 2026-12-05 | |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | PASS | 1861 | 1994-09-25 | ee708050 | 2026-12-05 | |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | PASS | 1885 | 1995-05-18 | 0410db53 | 2026-12-05 | |
