@@ -60,6 +60,7 @@
 | [IdentifyDev](http://aminet.net/util/libs/IdentifyDev.lha) | ? | PASS | 6577 | 2026-11-26 | bc35d3ad | 2026-12-06 | |
 | [IdentifyLib_FR](http://aminet.net/util/libs/IdentifyLib_FR.lha) | ? | PASS | 5041 | 2025-09-11 | 53413959 | 2026-12-06 | |
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS | PASS | 3105 | 2025-05-19 | b9b50e01 | 2026-12-05 | |
+| [IdentifyMOS](http://aminet.net/util/libs/IdentifyMOS.lha) | ? | PASS | 398 | 2026-06-30 | 2db74079 | 2026-12-06 | |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS | 13564 | 2026-11-26 | 2ccdd67a | 2026-12-05 | |
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS | 2213 | 1997-04-25 | 367db34f | 2026-12-05 | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | PASS | 2049 | 2000-05-17 | 72d1b59a | 2026-12-05 | |
