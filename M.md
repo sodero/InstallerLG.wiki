@@ -359,7 +359,7 @@
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | ? | PASS (2026-12-06) | 788 | 2006-11-26 | 1.3.2 | a3d6662e | |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | ? | PASS (2026-12-06) | 2710 | 1994-01-05 | Unknown | 77492546 | |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2529 | 1997-06-11 | Unknown | 2daae74c | |
-| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS (2026-12-06) | 1838 | 1997-12-10 | | eebdd3d6 | |
+| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS (2026-12-06) | 1839 | 1997-12-10 | 1.32 free | eebdd3d6 | |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS (2026-12-06) | 2116 | 1996-07-15 | | 4a14d08d | |
 | [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS (2026-12-06) | 2378 | 2005-03-14 | | 3950851b | |
 | [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2089 | 1995-06-25 | | 8728d0fa | |
