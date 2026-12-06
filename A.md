@@ -216,7 +216,7 @@
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS | 8298 | 1994-03-09 | b68b0ecf | 2026-12-06 | |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | PASS | 9712 | 1998-08-21 | 9c54a861 | 2026-12-06 | |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | PASS | 8869 | 1998-08-21 | cb02cea5 | 2026-12-06 | |
-| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | PASS | 11090 | 2003-02-02 | 405c3b1e | 2026-12-06 | |
+| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | PASS | 11091 | 2003-02-02 | 405c3b1e | 2026-12-06 | |
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | PASS | 10268 | 1997-01-26 | 4c82d590 | 2026-12-06 | |
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS | 8926 | 2001-08-01 | e7d0fb75 | 2026-12-06 | |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | 8597 | 2001-07-29 | e1971cad | 2026-12-06 | |
