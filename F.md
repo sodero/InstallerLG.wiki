@@ -13,7 +13,7 @@
 | [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS (2026-12-06) | 8996 | 1997-10-23 | 1.1 | 1404d562 | |
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2483 | 2001-10-03 | 0.3 | e5ee8aed | |
 | [F9DASM-1.80](http://aminet.net/dev/cross/F9DASM-1.80.lha) | ? | PASS (2026-12-06) | 2620 | 2020-11-30 | 1.80 | 6c602edb | |
-| [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | PASS (2026-12-06) | 2531 | 1998-06-09 | | 91dd598c | |
+| [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | PASS (2026-12-06) | 2531 | 1998-06-09 | Unknown | 91dd598c | |
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | PASS (2026-12-06) | 2163 | 1997-10-01 | | 555fa59c | |
 | [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS (2026-12-06) | 2546 | 1996-10-21 | | b56d1724 | |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS (2026-12-06) | 2303 | 1998-06-10 | | 37a8e899 | |
