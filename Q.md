@@ -28,7 +28,7 @@
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | SUCCESS (2020-09-30) | PASS (2026-12-06) | 2295 | 1997-09-04 | 1.0 | 160e962a | |
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | ? | PASS (2026-12-06) | 2165 | 1995-09-03 | Unknown | 3b2adf58 | |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | ? | PASS (2026-12-06) | 2410 | 1993-12-03 | Unknown | d267b7f6 | |
-| [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 3028 | 2013-07-06 | | eaab3a81 | |
+| [qdt](http://aminet.net/gfx/misc/qdt.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 3028 | 2013-07-06 | 1.4 | eaab3a81 | |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS (2026-12-06) | 2654 | 2002-08-18 | | 688c1168 | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS (2026-12-06) | 2903 | 2011-11-24 | | f10fe0fa | |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS (2026-12-06) | 1947 | 1993-09-03 | | e128b802 | |
