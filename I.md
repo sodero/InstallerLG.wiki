@@ -72,7 +72,7 @@
 | [Image2PDF_OS3_FPU](http://aminet.net/util/conv/Image2PDF_OS3_FPU.lha) | ? | PASS (2026-12-06) | 1557 | 2026-12-04 | 2.12 | fef7429a | |
 | [Image2PDF_OS4](http://aminet.net/util/conv/Image2PDF_OS4.lha) | ? | PASS (2026-12-06) | 2878 | 2026-12-04 | 2.12 | f2d79a77 | |
 | [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2375 | 1996-06-17 | Unknown | 5785e27b | |
-| [ImageFX](http://apps.amistore.net/imagefx/) | PASS (2024-01-12) | ? | | | Unknown | | https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1 |
+| [ImageFX](http://apps.amistore.net/imagefx/) | PASS (2024-01-12) | ? | | | Unknown | | https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1 Syntax: not tested, the link is a download page on another site, not an archive. |
 | [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | PASS (2026-12-06) | 2154 | 1995-05-26 | Unknown | 385d48f4 | |
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | PASS (2026-12-06) | 4792 | 1995-11-21 | Unknown | b4782614 | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | PASS (2026-12-06) | 2195 | 1996-01-16 | Unknown | 8761eeff | |
