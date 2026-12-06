@@ -6,7 +6,7 @@
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | PASS (2026-12-06) | 2098 | 2000-05-12 | 1.8.16 | 0cbb9f7f | |
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS (2026-12-06) | 2285 | 2003-08-24 | 1.0 | 2e1b7e12 | |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2060 | 1997-12-24 | Unknown | cbc6f555 | |
-| [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 9125 | 2003-04-19 | | 3c790e5f | README isn't shown. Only images are supported by (showmedia) |
+| [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 9125 | 2003-04-19 | Unknown | 3c790e5f | README isn't shown. Only images are supported by (showmedia) |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS (2026-12-06) | 2108 | 1996-10-10 | | 329c4856 | |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS (2026-12-06) | 2118 | 1997-06-11 | | 7b551fe1 | |
 | [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | ? | PASS (2026-12-06) | 2640 | 2026-10-05 | | 3bc1bdf8 | |
