@@ -27,7 +27,7 @@
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | SUCCESS | PASS | 10180 | 1999-07-23 | ade91dec | 2026-12-06 | |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS | 9824 | 1999-05-23 | da07c0c7 | 2026-12-06 | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | PASS | 6664 | 1998-06-10 | 50e1f7d3 | 2026-12-06 | |
-| [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | FAIL | 9729 | 2000-04-10 | b83a4420 | 2026-12-05 | Syntax: Install_AEMail line 515: unexpected HELP. |
+| [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | FAIL | 9731 | 2000-04-10 | b83a4420 | 2026-12-06 | Syntax: Install_AEMail line 515: unexpected HELP. |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL | 10567 | 1997-09-17 | 5de7232f | 2026-12-05 | Syntax: InstallAEP line 197: unexpected '+', expecting ')'. |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS | PASS | 9460 | 2022-11-24 | 07dfce9c | 2026-12-05 | |
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS | 10627 | 2007-04-13 | 6bed5c7a | 2026-12-05 | |
