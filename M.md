@@ -336,7 +336,7 @@
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | ? | PASS (2026-12-06) | 2016 | 1994-09-28 | Unknown | e738672f | |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | ? | PASS (2026-12-06) | 2314 | 1996-03-27 | Unknown | 797f8264 | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | ? | PASS (2026-12-06) | 2745 | 1997-01-11 | Unknown | 2a8a4491 | |
-| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS (2026-12-06) | 1919 | 1995-04-28 | | 36dd9591 | |
+| [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | ? | PASS (2026-12-06) | 1919 | 1995-04-28 | Unknown | 36dd9591 | |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | ? | PASS (2026-12-06) | 2258 | 1999-11-17 | | 36c9a39b | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2055 | 1995-05-03 | | 0c4a0fb2 | |
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | ? | PASS (2026-12-06) | 5681 | 1995-03-13 | | 12062ff0 | |
