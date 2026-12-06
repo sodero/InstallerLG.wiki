@@ -76,7 +76,7 @@
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | 2415 | 2000-02-26 | 704a011d | 2026-12-06 | |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS | 2167 | 1997-06-18 | bed65e3e | 2026-12-06 | |
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | FAIL | 2677 | 1996-04-28 | 06b0a040 | 2026-12-06 | Syntax: Install_RQ line 20: unexpected SET. |
-| [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | 2029 | 1995-01-29 | 0583d992 | 2026-12-05 | |
+| [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | 2030 | 1995-01-29 | 0583d992 | 2026-12-06 | |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | 2259 | 1999-04-13 | f2115207 | 2026-12-05 | |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | 2186 | 1999-05-15 | 9fabddae | 2026-12-05 | |
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | FAIL | 2038 | 1996-11-26 | f4779039 | 2026-12-05 | (default) in (choices). Syntax: Install line 116: unexpected DEFAULT. |
