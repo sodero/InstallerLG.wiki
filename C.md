@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [CA36](http://aminet.net/util/wb/CA36.lha) | ? | PASS (2026-12-06) | 5235 | 1998-04-06 | Unknown | 266d5469 | |
-| [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS (2026-12-06) | 8826 | 1999-04-02 | | fe8b4f18 | |
+| [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS (2026-12-06) | 8826 | 1999-04-02 | Unknown | fe8b4f18 | |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | ? | PASS (2026-12-06) | 2715 | 1998-05-15 | | 7b190e90 | |
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS (2026-12-06) | 2589 | 1999-01-03 | | e9137517 | |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS (2026-12-06) | 2517 | 1997-11-16 | | eabab6dc | |
