@@ -19,7 +19,7 @@
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | PASS | 2489 | 1997-05-21 | 83cc0076 | 2026-12-06 | |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | PASS | 2335 | 1997-05-21 | 6c9d512b | 2026-12-06 | |
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS | 2708 | 1996-05-15 | b8eb0fab | 2026-12-06 | |
-| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS | 3247 | 1995-02-14 | d30d04fd | 2026-12-06 | |
+| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS | 3248 | 1995-02-14 | d30d04fd | 2026-12-06 | |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS | PASS | 2356 | 2000-07-22 | e6bc5b10 | 2026-12-06 | |
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | FAIL | 2138 | 1994-12-17 | aac06d5c | 2026-12-06 | Syntax: Install KLS line 55: unexpected HELP. |
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | 2812 | 1998-03-25 | f0b10e4d | 2026-12-06 | |
