@@ -207,7 +207,7 @@
 | [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | ? | PASS (2026-12-06) | 2272 | 2000-04-22 | 3.2b | c0f1c64f | |
 | [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | ? | PASS (2026-12-06) | 2240 | 2000-04-22 | 3.2b | 11480055 | |
 | [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | PASS (2026-12-06) | 2269 | 2000-04-22 | 3.2b | e47d81f5 | |
-| [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS (2026-12-06) | 11976 | 2000-04-22 | | cdb2ab1b | |
+| [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS (2026-12-06) | 11977 | 2000-04-22 | 3.2b2 | cdb2ab1b | |
 | [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS (2026-12-06) | 19574 | 2000-04-22 | | 25b89bf4 | |
 | [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS (2026-12-06) | 2833 | 1997-05-31 | | 07e9b0d9 | |
 | [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 4622 | 2000-04-22 | | 66f4ae0f | |
