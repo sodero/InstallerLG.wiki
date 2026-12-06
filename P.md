@@ -41,7 +41,7 @@
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | ? | PASS (2026-12-06) | 2190 | 2002-11-06 | Unknown | 8693fbcd | |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | ? | PASS (2026-12-06) | 3658 | 1997-10-27 | Unknown | 552364ec | |
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | PASS (2026-12-06) | 2313 | 1997-12-06 | 3.02c (30-Nov-1997) | bf44bae2 | |
-| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2490 | 1997-12-06 | | f069069d | |
+| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2490 | 1997-12-06 | 3.02c (30-Nov-1997) | f069069d | |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS (2026-12-06) | 2398 | 1997-12-06 | | b7dde8e6 | |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS (2026-12-06) | 8250 | 2000-06-04 | | 5daf94d1 | |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | PASS (2026-12-06) | 5778 | 1999-07-18 | | 531eb2af | |
