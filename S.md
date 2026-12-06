@@ -216,7 +216,7 @@
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | SUCCESS | PASS | 2205 | 1997-10-23 | 924e733f | 2026-12-06 | |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | ? | PASS | 2486 | 1997-11-18 | 39a1ebc0 | 2026-12-06 | |
 | [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | ? | PASS | 2160 | 1995-04-11 | 100c0171 | 2026-12-06 | |
-| [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS | PASS | 2289 | 1999-08-16 | 9ce07245 | 2026-12-05 | |
+| [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | SUCCESS | PASS | 2290 | 1999-08-16 | 9ce07245 | 2026-12-06 | |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | ? | PASS | 2143 | 2000-07-01 | b8a9dd36 | 2026-12-05 | |
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | SUCCESS | PASS | 2349 | 2000-07-01 | 83c61398 | 2026-12-05 | |
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS | 3396 | 2007-03-27 | 74803681 | 2026-12-05 | |
