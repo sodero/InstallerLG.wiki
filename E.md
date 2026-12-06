@@ -119,7 +119,7 @@
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | 2290 | 1994-01-27 | 2246d646 | 2026-12-06 | |
 | [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | ? | PASS | 330 | 2026-11-29 | 76fe6c12 | 2026-12-06 | |
 | [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | ? | PASS | 734 | 2026-11-29 | ed97d772 | 2026-12-06 | |
-| [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | PASS | 3226 | 2008-12-06 | 4d1a58f5 | 2026-12-05 | |
+| [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS | PASS | 3227 | 2008-12-06 | 4d1a58f5 | 2026-12-06 | |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS | 7333 | 1994-08-22 | 09b8b00a | 2026-12-05 | |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | 9203 | 2011-08-05 | 255d40ad | 2026-12-05 | |
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS | 8725 | 1995-06-03 | c1e8488c | 2026-12-05 | |
