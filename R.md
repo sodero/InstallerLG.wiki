@@ -129,4 +129,4 @@
 | [rxsocket](http://aminet.net/comm/tcp/rxsocket.lha) | ? | PASS (2026-12-06) | 3381 | 2006-02-03 | 33.8 | 122ae663 | |
 | [rxwb](http://aminet.net/util/libs/rxwb.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 3150 | 2006-02-03 | 4.2 | 411287f8 | |
 | [rxwiz](http://aminet.net/util/rexx/rxwiz.lha) | ? | PASS (2026-12-06) | 2189 | 1999-05-26 | 7.1 | 76c5c97e | |
-| [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | PASS (2026-12-06) | 2113 | 1998-05-21 | | cbe5ee95 | |
+| [rzreqstring427](http://aminet.net/util/wb/rzreqstring427.lha) | ? | PASS (2026-12-06) | 2113 | 1998-05-21 | 42.7 | cbe5ee95 | |
