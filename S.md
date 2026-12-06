@@ -343,7 +343,7 @@
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS | 2332 | 1995-01-05 | 1bddaf7e | 2026-12-06 | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | | | | | |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | FAIL | 2020 | 1998-12-04 | fc4a9da0 | 2026-12-06 | Syntax: Installiere_Sort line 91: unexpected '(', expecting ')'. (+1 more) |
-| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | 2124 | 1997-03-16 | 694949b6 | 2026-12-05 | |
+| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | 2125 | 1997-03-16 | 694949b6 | 2026-12-06 | |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | 2523 | 1999-01-11 | 38ddeb0a | 2026-12-05 | |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | 3153 | 2005-05-22 | 156c2e76 | 2026-12-05 | |
 | [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | ? | PASS | 2321 | 2021-02-09 | 3010727a | 2026-12-06 | |
