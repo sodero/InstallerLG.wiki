@@ -8,6 +8,7 @@
 | [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | ? | PASS | 2213 | 2025-06-24 | b4dc4c87 | 2026-12-06 | |
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | 3402 | 1998-11-07 | 01b2e904 | 2026-12-05 | |
 | [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | ? | PASS | 2700 | 2026-03-22 | f407cdbc | 2026-12-06 | |
+| [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | ? | PASS | 3543 | 2026-03-22 | 9c139142 | 2026-12-06 | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | 2088 | 1996-03-14 | cb0ef202 | 2026-12-05 | |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | 2177 | 1994-11-02 | f120f786 | 2026-12-05 | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
 | [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | ? | PASS | 228 | 2026-11-15 | 99dc6305 | 2026-12-06 | |
