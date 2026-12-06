@@ -186,7 +186,7 @@
 | [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | ? | PASS | 5271 | 1996-08-17 | a34baae5 | 2026-12-06 | |
 | [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | ? | PASS | 5290 | 1996-09-03 | 87037005 | 2026-12-06 | |
 | [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | ? | PASS | 5399 | 1996-10-25 | 0d19b500 | 2026-12-06 | |
-| [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | ? | PASS | 5447 | 1997-02-13 | 8b469933 | 2026-12-05 | |
+| [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | ? | PASS | 5448 | 1997-02-13 | 8b469933 | 2026-12-06 | |
 | [fw9730r1](http://aminet.net/text/fwrit/fw9730r1.lha) | ? | PASS | 5837 | 1997-05-16 | e5b99b74 | 2026-12-05 | |
 | [fxPAINT10Demo](http://aminet.net/gfx/edit/fxPAINT10Demo.lha) | ? | PASS | 2467 | 2002-06-23 | 52133ae0 | 2026-12-05 | |
 | [fxPAINT_FR](http://aminet.net/gfx/edit/fxPAINT_FR.lha) | ? | PASS | 1987 | 2023-02-02 | 20db1ddd | 2026-12-06 | |
