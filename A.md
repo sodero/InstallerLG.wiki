@@ -295,7 +295,7 @@
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | PASS | 7901 | 1997-10-03 | c55061ef | 2026-12-06 | |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | 2742 | 1996-04-09 | a60afa5c | 2026-12-06 | |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | 7730 | 1998-07-18 | ff5844c0 | 2026-12-06 | |
-| [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | 10864 | 2000-05-03 | 40017ad8 | 2026-12-05 | |
+| [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | 10865 | 2000-05-03 | 40017ad8 | 2026-12-06 | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | 6821 | 2004-03-08 | 4cc9f1fe | 2026-12-05 | |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | ? | FAIL | 10629 | 1999-08-31 | fc0ed5b8 | 2026-12-05 | Syntax: Files_for_install/rmh/install line 7: unexpected HELP. (+1 more) |
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | ? | PASS | 2194 | 1994-03-22 | 5930fc62 | 2026-12-05 | |
