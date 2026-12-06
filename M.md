@@ -211,6 +211,7 @@
 | [Mine](http://aminet.net/game/think/Mine.lha) | SUCCESS | PASS | 2286 | 1994-01-25 | d7498045 | 2026-12-05 | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | ? | PASS | 2015 | 1998-03-02 | 9d3a971b | 2026-12-05 | |
 | [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | ? | PASS | 838 | 2026-09-06 | 000220b5 | 2026-12-06 | |
+| [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | ? | PASS | 547 | 2026-10-10 | f3e29e1c | 2026-12-06 | |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS | PASS | 2290 | 1994-07-01 | 866827d8 | 2026-12-05 | |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS | 2371 | 1996-07-17 | 0cb3cf05 | 2026-12-05 | |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS | PASS | 1744 | 1995-11-12 | 9921dd84 | 2026-12-05 | |
