@@ -195,7 +195,7 @@
 | [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | PASS (2026-12-06) | 2551 | 1995-11-03 | Unknown | b474025c | |
 | [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | PASS (2026-12-06) | 1975 | 1996-05-03 | 1.1 | b7a18fce | |
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2077 | 1997-01-06 | Unknown | e5123def | |
-| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2516 | 2000-02-03 | | 23d05184 | |
+| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2516 | 2000-02-03 | 0.33 | 23d05184 | |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | PASS (2026-12-06) | 2730 | 1998-09-06 | | 94c5891d | |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS (2026-12-06) | 1905 | 1998-04-29 | | 1d7f6ce9 | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS (2026-12-06) | 1968 | 1998-04-29 | | f952f392 | |
