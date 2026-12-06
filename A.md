@@ -194,7 +194,7 @@
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS | 6635 | 1998-07-16 | 8a1131d2 | 2026-12-06 | |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | PASS | 8097 | 1996-02-27 | d5dee0a6 | 2026-12-06 | |
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | PASS | 9506 | 1997-12-24 | 0ed3563d | 2026-12-06 | |
-| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | PASS | 2587 | 2001-01-09 | 7b428d6f | 2026-12-06 | |
+| [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | PASS | 2591 | 2001-01-09 | 7b428d6f | 2026-12-06 | |
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | PASS | 11634 | 1994-06-03 | 1503219c | 2026-12-06 | |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | PASS | 7781 | 2001-10-03 | 01515a8a | 2026-12-06 | |
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | PASS | 11386 | 1997-09-17 | b9dc55c6 | 2026-12-06 | |
