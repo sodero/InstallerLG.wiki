@@ -213,7 +213,7 @@
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | PASS | 2546 | 2001-01-29 | f893130d | 2026-12-06 | |
 | [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | PASS | 6893 | 2001-01-29 | 9d0c73f9 | 2026-12-06 | |
 | [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | ? | PASS | 2152 | 2022-12-05 | c201676f | 2026-12-06 | |
-| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS | 2729 | 2007-04-07 | 4381316c | 2026-12-06 | |
+| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS | 2730 | 2007-04-07 | 4381316c | 2026-12-06 | |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS | 2198 | 1999-01-09 | d51406c4 | 2026-12-06 | |
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | PASS | 2153 | 1995-06-08 | 3f33fdf6 | 2026-12-06 | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS | 1952 | 1995-09-21 | 712a3717 | 2026-12-06 | |
