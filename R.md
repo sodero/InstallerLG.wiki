@@ -86,7 +86,7 @@
 | [racer](http://aminet.net/game/race/racer.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 8315 | 1997-02-21 | Unknown | 2f80a8ae | |
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS (2026-12-06) | 6616 | 1997-03-19 | Unknown | 489700a5 | |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS (2026-12-06) | 1943 | 1998-12-22 | 2.0 | 37a07cd3 | |
-| [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS (2020-02-08) | PASS (2026-12-06) | 2436 | 1995-11-19 | | e3c9ca03 | |
+| [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS (2020-02-08) | PASS (2026-12-06) | 2436 | 1995-11-19 | Unknown | e3c9ca03 | |
 | [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS (2026-12-06) | 2098 | 1999-07-20 | | eaa298f1 | |
 | [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | ? | PASS (2026-12-06) | 2649 | 2020-11-30 | | 6207ca91 | |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | PASS (2026-12-06) | 2203 | 1997-12-03 | | 42dd62ed | |
