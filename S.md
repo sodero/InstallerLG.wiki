@@ -351,7 +351,7 @@
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | 2676 | 2005-07-20 | 5d8611fa | 2026-12-06 | |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | PASS | 3258 | 2011-10-17 | 7fbb5d04 | 2026-12-06 | |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS | 1869 | 1997-01-16 | 4447ed27 | 2026-12-06 | |
-| [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS | 2803 | 1995-02-10 | 60576dcb | 2026-12-05 | |
+| [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS | 2804 | 1995-02-10 | 60576dcb | 2026-12-06 | |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS | 2744 | 1995-02-10 | a8f665d1 | 2026-12-05 | |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | ? | PASS | 3126 | 1995-03-28 | be18fc31 | 2026-12-05 | |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | SUCCESS | PASS | 3859 | 2016-11-17 | 93cd00d9 | 2026-12-05 | |
