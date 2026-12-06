@@ -114,7 +114,7 @@
 | [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | ? | PASS (2026-12-06) | 4063 | 2023-05-03 | 2.20 | 1d416b5d | |
 | [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | ? | PASS (2026-12-06) | 530 | 2026-08-30 | 1.0 | 388e32d9 | |
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS (2026-12-06) | 5062 | 2020-12-11 | 4.4 | be92feae | |
-| [AmbianceMC](http://aminet.net/mus/play/AmbianceMC.lha) | ? | PASS (2026-12-06) | 875 | 2026-11-26 | | aeffff47 | |
+| [AmbianceMC](http://aminet.net/mus/play/AmbianceMC.lha) | ? | PASS (2026-12-06) | 875 | 2026-11-26 | 0.9.7 | aeffff47 | |
 | [AmiAirPrint](http://aminet.net/driver/print/AmiAirPrint.lha) | ? | PASS (2026-12-06) | 652 | 2026-08-28 | | 26b816ef | |
 | [AmiAirPrintItaCat](http://aminet.net/driver/print/AmiAirPrintItaCat.lha) | ? | PASS (2026-12-06) | 523 | 2026-09-26 | | 0bfaff7f | |
 | [AmiBlocks-AmiCC23-free](http://aminet.net/dev/c/AmiBlocks-AmiCC23-free.lha) | ? | PASS (2026-12-06) | 1051 | 2026-08-14 | | 9ef125a2 | |
