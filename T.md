@@ -150,7 +150,7 @@
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | PASS (2026-12-06) | 4684 | 2001-10-24 | Unknown | 2daf2885 | |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 2108 | 2002-06-09 | 0.04 | 9340f087 | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS (2026-12-06) | 2421 | 2005-02-18 | 2.1 | c9b16488 | |
-| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS (2026-12-06) | 2180 | 1995-09-30 | | 02f86a72 | |
+| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS (2026-12-06) | 2180 | 1995-09-30 | Unknown | 02f86a72 | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | | | | | |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS (2026-12-06) | 2276 | 1997-08-24 | | 54f36321 | |
 | [translator42](http://aminet.net/util/libs/translator42.lha) | ? | PASS (2026-12-06) | 5629 | 1995-06-30 | | 3eb7bc44 | |
