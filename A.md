@@ -28,7 +28,7 @@
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | ? | PASS (2026-12-06) | 9827 | 1999-05-23 | v2.0517 | da07c0c7 | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | PASS (2026-12-06) | 6665 | 1998-06-10 | 1.0 | 50e1f7d3 | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | PASS (2026-12-06) | 9734 | 2000-04-10 | 2.30 | b83a4420 | |
-| [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL (2026-12-06) | 10571 | 1997-09-17 | 1.0 | 5de7232f | Syntax: InstallAEP line 197: unexpected '+', expecting '(' or ')'. |
+| [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL (2026-12-06) | 10571 | 1997-09-17 | 1.0 | 5de7232f | Syntax: InstallAEP line 197: unterminated string in (tackon). |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 9466 | 2022-11-24 | 10.0.0.0 | 07dfce9c | |
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS (2026-12-06) | 10630 | 2007-04-13 | 1.0 | 6bed5c7a | |
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS (2026-12-06) | 9240 | 1999-04-05 | Unknown | eb339a2f | |
