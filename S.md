@@ -161,7 +161,7 @@
 | [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS (2026-12-06) | 1980 | 1996-07-14 | 1.2 | 375d10fb | |
 | [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | ? | PASS (2026-12-06) | 2085 | 1997-05-12 | 1.5 | 67223a6c | |
 | [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | ? | PASS (2026-12-06) | 2054 | 1997-02-24 | | cb76a1b5 | |
-| [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | PASS (2026-12-06) | 2014 | 1996-07-14 | | 528bf03c | |
+| [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | PASS (2026-12-06) | 2014 | 1996-07-14 | 1.0 | 528bf03c | |
 | [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | PASS (2026-12-06) | 1990 | 1996-12-29 | | 711c8c88 | |
 | [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | PASS (2026-12-06) | 2049 | 1996-12-29 | | 4f3537ed | |
 | [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | ? | PASS (2026-12-06) | 2005 | 1997-09-05 | | 46cd9e60 | |
