@@ -45,4 +45,4 @@
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS (2026-12-06) | 1935 | 1998-01-23 | Unknown | b6e14b07 | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS (2026-12-06) | 2550 | 1994-01-21 | Unknown | dfd749a6 | |
 | [org11](http://aminet.net/biz/misc/org11.lha) | ? | PASS (2026-12-06) | 2493 | 1996-01-03 | Unknown | abd50fd9 | |
-| [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS (2026-12-06) | 2417 | 1995-05-25 | | 16fe8dfe | |
+| [organize](http://aminet.net/biz/misc/organize.lha) | ? | PASS (2026-12-06) | 2417 | 1995-05-25 | Unknown | 16fe8dfe | |
