@@ -71,7 +71,7 @@
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | 6764 | 1996-11-29 | 2523fd1f | 2026-12-06 | |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS | PASS | 2257 | 1998-05-30 | 41dceaec | 2026-12-06 | |
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS | 2129 | 1996-11-26 | 4214592d | 2026-12-06 | |
-| [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | 2133 | 1996-05-03 | 6750eae6 | 2026-12-05 | |
+| [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | 2134 | 1996-05-03 | 6750eae6 | 2026-12-06 | |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | 2158 | 2002-01-27 | 0ba82f50 | 2026-12-05 | |
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | ? | PASS | 1816 | 2023-09-21 | a5cbbca2 | 2026-12-06 | |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | ? | PASS | 573 | 2026-10-13 | f2a6174e | 2026-12-06 | |
