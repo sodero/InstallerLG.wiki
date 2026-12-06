@@ -19,7 +19,7 @@
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS (2026-12-06) | 2304 | 1998-06-10 | Unknown | 37a8e899 | |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | PASS (2026-12-06) | 2315 | 1996-10-10 | Unknown | 0aba2808 | |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS (2026-12-06) | 1927 | 1998-08-07 | 2.3 | 21c398b1 | |
-| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS (2026-12-06) | 2179 | 1996-09-12 | | 659679c9 | |
+| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS (2026-12-06) | 2179 | 1996-09-12 | Unknown | 659679c9 | |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2807 | 2007-04-01 | | e5ba55dc | |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS (2026-12-06) | 2622 | 2001-04-08 | | 022d4dff | |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | PASS (2026-12-06) | 3264 | 2001-04-08 | | b14cdf54 | |
