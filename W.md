@@ -80,7 +80,7 @@
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | PASS (2026-12-06) | 2840 | 2000-05-25 | 1.45 freeware | e5523e5c | |
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS (2026-12-06) | 2458 | 2003-08-24 | | 6334327b | |
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS (2026-12-06) | 2434 | 2003-08-24 | | 88f7416c | |
-| [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS (2026-12-06) | 2539 | 1999-02-08 | | a2e0affc | |
+| [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS (2026-12-06) | 2539 | 1999-02-08 | Release II Version 0.5 (beta) | a2e0affc | |
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS (2026-12-06) | 4175 | 2012-09-26 | | 127d2d44 | |
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS (2026-12-06) | 6671 | 2012-09-26 | | 547275b8 | |
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 367 | 2026-11-29 | | 6c70f08e | |
