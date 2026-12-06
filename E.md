@@ -85,7 +85,7 @@
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | ? | PASS (2026-12-06) | 2154 | 1998-04-29 | 1.0 | 4f565fd2 | |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | ? | PASS (2026-12-06) | 2122 | 1996-12-27 | Unknown | a040741d | |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | ? | PASS (2026-12-06) | 2148 | 1997-01-05 | Unknown | 1f4de204 | |
-| [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS (2026-12-06) | 2148 | 1996-12-21 | | 3ec384b9 | |
+| [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS (2026-12-06) | 2148 | 1996-12-21 | Unknown | 3ec384b9 | |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2244 | 1997-01-05 | | c0de9316 | |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2239 | 1999-12-10 | | 8febd0e9 | |
 | [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | ? | PASS (2026-12-06) | 5426 | 2021-11-13 | | 603be21f | |
