@@ -33,7 +33,7 @@
 | [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 10496 | 2017-05-23 | 1.1 | d3c6e00c | |
 | [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 9844 | 2026-07-13 | 2.1 | d49c1a13 | |
 | [HWP_Iconic](http://aminet.net/dev/hwood/HWP_Iconic.lha) | ? | PASS (2026-12-06) | 4754 | 2026-05-25 | 1.1 | 6aa93537 | |
-| [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS (2018-10-21) | PASS (2026-12-06) | 9432 | 2023-05-22 | | be27e142 | |
+| [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS (2018-10-21) | PASS (2026-12-06) | 9432 | 2023-05-22 | 1.2 | be27e142 | |
 | [HWP_MP3Enc](http://aminet.net/dev/hwood/HWP_MP3Enc.lha) | ? | PASS (2026-12-06) | 1344 | 2026-03-10 | | 412397ee | |
 | [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS (2020-05-22) | PASS (2026-12-06) | 11777 | 2017-10-02 | | 11dcb09a | |
 | [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 8877 | 2024-10-09 | | 2b9ef64c | |
