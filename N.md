@@ -54,7 +54,7 @@
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 12235 | 2024-01-06 | 3.11 BETA | 70b285cd | |
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS (2026-12-06) | 2118 | 1997-07-04 | V1.20 (27-Jun-97 17:00) | d5d3103a | |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS (2026-12-06) | 2064 | 2000-11-11 | 1.3 | 47d8581d | |
-| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS (2026-12-06) | 8857 | 2003-11-09 | | 3dbaba58 | |
+| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS (2026-12-06) | 8857 | 2003-11-09 | Unknown | 3dbaba58 | |
 | [nfs-handler_rs](http://aminet.net/comm/net/nfs-handler_rs.lha) | ? | PASS (2026-12-06) | 374 | 2026-10-12 | | 4e387bd9 | |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE (2020-07-14) | PASS (2026-12-06) | 2639 | 2013-02-12 | | 96d0279f | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
 | [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS (2020-02-29) | PASS (2026-12-06) | 1901 | 1994-10-25 | | a25fde72 | |
