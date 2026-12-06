@@ -4,7 +4,7 @@
 | [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | ? | PASS (2026-12-06) | 2459 | 2016-01-24 | 1.13 | 74a64767 | |
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2156 | 1996-05-29 | Unknown | 321d24d7 | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | PASS (2026-12-06) | 2201 | 2001-12-30 | Unknown | ddc96948 | |
-| [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS (2026-12-06) | 3771 | 2001-07-27 | | d3379816 | |
+| [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS (2026-12-06) | 3771 | 2001-07-27 | 46.4 | d3379816 | |
 | [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 4765 | 2002-03-31 | | 5d88426c | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS (2026-12-06) | 3727 | 2009-11-29 | | b3548dbc | |
 | [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | ? | PASS (2026-12-06) | 2492 | 2021-12-17 | | 885db73b | |
