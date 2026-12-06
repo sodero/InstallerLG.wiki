@@ -189,7 +189,7 @@
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS (2026-12-06) | 3227 | 2010-06-02 | 2.54 (31/01/2001) | a964b078 | |
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4515 | 2014-03-13 | | 4820d8de | |
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | ? | PASS (2026-12-06) | 2620 | 1999-08-28 | 1.03 | dc4980af | |
-| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS (2026-12-06) | 3825 | 1998-01-24 | | 10d6cc2f | |
+| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | ? | PASS (2026-12-06) | 3826 | 1998-01-24 | 3.1 | 10d6cc2f | |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | ? | PASS (2026-12-06) | 2662 | 1998-03-08 | | ce0050a5 | |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | ? | PASS (2026-12-06) | 6635 | 1998-07-16 | | 8a1131d2 | |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | PASS (2026-12-06) | 8097 | 1996-02-27 | | d5dee0a6 | |
