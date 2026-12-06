@@ -429,7 +429,7 @@
 | [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | e241afb5 | |
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS (2026-12-06) | 13212 | 2008-01-30 | Unknown | 2cec8c44 | |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | c2a744dc | |
-| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS (2018-10-27) | PASS (2026-12-06) | 15343 | 2024-08-01 | | 84749115 | |
+| [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS (2018-10-27) | PASS (2026-12-06) | 15344 | 2024-08-01 | 5.58 | 84749115 | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS (2026-12-06) | 9094 | 1994-04-27 | Unknown | f1f0e80f | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS (2026-12-06) | 2613 | 2011-07-07 | | ae138dba | |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 6152 | 2011-07-07 | | c1a98480 | |
