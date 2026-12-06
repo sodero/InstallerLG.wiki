@@ -440,7 +440,7 @@
 | [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | 8871 | 1996-12-18 | 0e315f0e | 2026-12-06 | |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS | 9033 | 1997-04-07 | 455de4d8 | 2026-12-06 | |
 | [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS | 8943 | 1997-04-09 | 73684951 | 2026-12-06 | |
-| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | PASS | 9016 | 1997-05-15 | ce7bc69b | 2026-12-06 | |
+| [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | PASS | 9019 | 1997-05-15 | ce7bc69b | 2026-12-06 | |
 | [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | PASS | 10047 | 1998-08-09 | 888ca2ba | 2026-12-06 | |
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | PASS | 2198 | 1997-05-21 | 7369a194 | 2026-12-06 | |
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | ? | PASS | 8194 | 1998-02-17 | 43073a5c | 2026-12-06 | |
