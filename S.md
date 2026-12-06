@@ -270,7 +270,7 @@
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 2447 | 2002-03-11 | 1.0 | 6531f1d9 | |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS (2026-12-06) | 2006 | 1996-01-02 | Unknown | 14050df6 | |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS (2026-12-06) | 4152 | 1995-06-18 | Unknown | 280e6a6f | |
-| [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 1955 | 1996-05-03 | | 27582c9d | |
+| [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 1955 | 1996-05-03 | 1.1 | 27582c9d | |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2207 | 1999-02-08 | | cd3c49db | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | ? | PASS (2026-12-06) | 2281 | 1999-05-22 | | 845042c8 | |
 | [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2900 | 1999-05-26 | | e01b4762 | |
