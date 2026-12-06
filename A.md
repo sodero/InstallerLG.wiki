@@ -244,7 +244,7 @@
 | [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 11046 | 2001-04-29 | 3.5 | f58a1c7a | |
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS (2020-07-18) | ? (2026-12-06) | 5720 | 2020-12-20 | 0.91 | fe6b69d3 | |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 4171 | 2006-07-24 | 0.12 | 994f364a | |
-| [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 6826 | 2020-04-05 | | 235e7157 | |
+| [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 6826 | 2020-04-05 | 1.02 | 235e7157 | |
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS (2026-12-06) | 9348 | 1997-05-01 | 1.26 (DEMO) | 3fe3e04b | |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS (2026-12-06) | 10407 | 1996-07-09 | 1.92 | 153926b4 | |
 | [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS (2026-12-06) | 10212 | 1996-12-29 | | dd0c55b0 | |
