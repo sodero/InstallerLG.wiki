@@ -70,7 +70,7 @@
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | PASS (2026-12-06) | 6179 | 1996-05-08 | 38.6 | 281c135d | |
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS (2026-12-06) | 1907 | 1998-05-03 | Unknown | ba979966 | |
 | [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | ? | PASS (2026-12-06) | 274 | 2026-11-09 | 1.0 | 9e25bf2a | |
-| [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | PASS (2019-11-11) | ? | | | Unknown | | |
+| [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | PASS (2019-11-11) | ? | | | Unknown | | Syntax: not tested, the link is a download page on another site, not an archive. |
 | [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | ? | PASS (2026-12-06) | 2970 | 2023-04-29 | 1.18 | 1707f81c | |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS (2026-12-06) | 2415 | 2000-02-26 | 1.0 | 704a011d | |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS (2026-12-06) | 2167 | 1997-06-18 | Unknown | bed65e3e | |
