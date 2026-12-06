@@ -294,7 +294,7 @@
 | [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS (2019-09-15) | PASS (2026-12-06) | 6216 | 2019-04-21 | 1.4.4 | 465c0cf6 | |
 | [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS (2026-12-06) | 2026 | 2002-09-01 | 1.5 | 9a168419 | |
 | [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | PASS (2026-12-06) | 2291 | 1999-06-19 | 1.5 | c4e7e470 | |
-| [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS (2026-12-06) | 3272 | 2009-08-05 | | 6ebe4d50 | |
+| [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | ? | PASS (2026-12-06) | 3272 | 2009-08-05 | 8.7 | 6ebe4d50 | |
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | ? | PASS (2026-12-06) | 2270 | 1999-06-20 | | cfd5f2ed | |
 | [memake](http://aminet.net/dev/misc/memake.lha) | ? | PASS (2026-12-06) | 2336 | 1997-02-01 | | 0153b6f3 | |
 | [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2245 | 1999-06-20 | | d7aaf142 | |
