@@ -37,7 +37,7 @@
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL | 2181 | 1997-11-21 | 9538d598 | 2026-12-06 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
 | [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | ? | PASS | 574 | 2026-08-18 | e21a3e1e | 2026-12-06 | |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS | 2193 | 1995-02-17 | 75906e54 | 2026-12-06 | |
-| [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | 3028 | 1998-02-08 | a27d0913 | 2026-12-06 | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
+| [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | PASS | 3028 | 1998-02-08 | a27d0913 | 2026-12-06 | |
 | [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | ? | FAIL | 157 | 2026-11-24 | 70d7eb6c | 2026-12-06 | Syntax: Install line 124: unexpected '(', expecting ')'. |
 | [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | ? | PASS | 6605 | 2026-10-22 | 9d360a59 | 2026-12-06 | |
 | [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | 3218 | 1998-05-25 | 6cfda028 | 2026-12-06 | |
