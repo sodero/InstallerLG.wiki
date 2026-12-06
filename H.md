@@ -19,7 +19,7 @@
 | [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | PASS (2026-12-06) | 3680 | 2012-02-17 | 46.00 demo (24.09.11) | 744612c0 | |
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | ? | PASS (2026-12-06) | 1903 | 1996-01-16 | Unknown | 8aeb5ef6 | |
 | [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | PASS (2026-12-06) | 2164 | 1998-08-01 | Unknown | 13d01711 | |
-| [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS (2026-12-06) | 1834 | 1997-08-09 | | 9c00de58 | |
+| [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS (2026-12-06) | 1834 | 1997-08-09 | Unknown | 9c00de58 | |
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS (2026-12-06) | 2358 | 2001-03-13 | | f3d85d60 | |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | PASS (2026-12-06) | 2491 | 2001-05-10 | | f89f2f3e | |
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS (2026-12-06) | 2681 | 2016-05-02 | | 88abda9d | |
