@@ -98,7 +98,7 @@
 | [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | PASS | 2388 | 1999-05-11 | c0251eb2 | 2026-12-06 | |
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | PASS | 6519 | 2002-11-24 | bab8e391 | 2026-12-06 | |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | PASS | 2251 | 1999-05-20 | f79c573b | 2026-12-06 | |
-| [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | 2710 | 1997-04-24 | 762eb47a | 2026-12-06 | |
+| [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | 2712 | 1997-04-24 | 762eb47a | 2026-12-06 | |
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS | 2027 | 1996-03-07 | c871d82f | 2026-12-06 | |
 | [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | 2487 | 1997-10-11 | 86f37033 | 2026-12-06 | |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | 2799 | 2012-09-25 | eba06203 | 2026-12-06 | |
