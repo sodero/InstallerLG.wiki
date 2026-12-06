@@ -265,7 +265,7 @@
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS (2026-12-06) | 2441 | 1995-06-10 | Unknown | 862845f4 | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | PASS (2026-12-06) | 4664 | 1993-11-22 | Release 2.2 | 651e25b2 | |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | PASS (2026-12-06) | 16119 | 2012-08-01 | 3.0b2 | add9452c | |
-| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | PASS (2026-12-06) | 9188 | 1994-10-29 | | 18e7a06b | |
+| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | PASS (2026-12-06) | 9188 | 1994-10-29 | Release 4.0 demo version | 18e7a06b | |
 | [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | FAIL (2026-12-06) | 2735 | 1995-03-11 | Unknown | ff51357e | Syntax: Patch_AmiTCP_4.1 line 70: unexpected INT, expecting '(' or ')' at '0'. |
 | [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | PASS (2026-12-06) | 3363 | 1995-07-19 | | 7d5304af | |
 | [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 8267 | 1997-09-17 | | 9ee62a0f | |
