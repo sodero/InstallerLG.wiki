@@ -25,7 +25,7 @@
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS (2026-12-06) | 2106 | 1995-08-15 | Unknown | 159c71b9 | |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2430 | 1998-07-08 | 3.12 | 8791df7f | |
 | [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS (2026-12-06) | 1931 | 1998-05-26 | Unknown | 7391e607 | |
-| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS (2026-12-06) | 1921 | 1998-05-28 | | 8a8a5fd5 | |
+| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS (2026-12-06) | 1921 | 1998-05-28 | 3.9 | 8a8a5fd5 | |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS (2026-12-06) | 1940 | 1998-05-28 | | 39656e39 | |
 | [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | PASS (2026-12-06) | 1972 | 1998-05-28 | | 43367503 | |
 | [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | PASS (2026-12-06) | 1930 | 1998-05-28 | | 20b7a5ef | |
