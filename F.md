@@ -80,7 +80,7 @@
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS | 2261 | 1996-12-28 | 5da2b210 | 2026-12-06 | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | PASS | 2245 | 1996-03-19 | 91f09ba7 | 2026-12-06 | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | ? | PASS | 2984 | 1998-12-12 | 2fc801cb | 2026-12-06 | |
-| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | PASS | 2881 | 1998-12-12 | b78fefcb | 2026-12-05 | |
+| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | ? | PASS | 2882 | 1998-12-12 | b78fefcb | 2026-12-06 | |
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | ? | PASS | 2651 | 1998-11-17 | 28c9e2ef | 2026-12-06 | |
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | ? | PASS | 2583 | 1998-11-17 | 0f99a374 | 2026-12-05 | |
 | [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | ? | PASS | 2707 | 1998-12-13 | 590872ec | 2026-12-05 | |
