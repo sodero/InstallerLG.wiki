@@ -12,7 +12,7 @@
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ? | PASS (2026-12-06) | 2225 | 1996-07-11 | Unknown | de5bb5e9 | |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ? | PASS (2026-12-06) | 2028 | 1996-04-03 | Unknown | 6c1de0c8 | |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ? | PASS (2026-12-06) | 2231 | 1997-05-08 | Unknown | 3cfc5f3f | |
-| [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | ? | PASS (2026-12-06) | 172 | 2026-12-02 | | 3138a98f | |
+| [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | ? | PASS (2026-12-06) | 172 | 2026-12-02 | 6.5.0b-20261202 | 3138a98f | |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS (2026-12-06) | 2110 | 1995-06-26 | Unknown | 96903e8d | |
 | [GDTrainer](http://aminet.net/game/patch/GDTrainer.lha) | ? | PASS (2026-12-06) | 2674 | 2020-05-18 | Unknown | e040ecfa | |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS (2026-12-06) | 2109 | 1996-04-29 | 1.4 | b9e50154 | |
