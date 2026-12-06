@@ -19,7 +19,7 @@
 | [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | PASS | 2486 | 2000-11-17 | 01347fde | 2026-12-06 | |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS | 2393 | 2000-08-18 | a58195f5 | 2026-12-06 | |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | PASS | 2028 | 1996-04-03 | c144cab7 | 2026-12-06 | |
-| [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | PASS | 2401 | 1998-06-12 | 2a1c5bd6 | 2026-12-05 | |
+| [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | PASS | 2402 | 1998-06-12 | 2a1c5bd6 | 2026-12-06 | |
 | [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | ? | PASS | 2928 | 1998-06-12 | a9e8edba | 2026-12-05 | |
 | [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | SUCCESS | PASS | 2531 | 1998-06-12 | a0901fb7 | 2026-12-05 | |
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | PASS | 2811 | 1998-06-12 | 694756c6 | 2026-12-05 | |
