@@ -31,7 +31,7 @@
 | [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2659 | 1996-09-11 | 1.5 | 63372504 | |
 | [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2899 | 1998-10-06 | 1.4 (22-Sep-98) | 0da92967 | |
 | [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | SUCCESS (2020-05-22) | PASS (2026-12-06) | 2652 | 2006-02-03 | 20.1 | cfaf2e0a | |
-| [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS (2018-11-01) | PASS (2026-12-06) | 2407 | 2000-06-22 | | ad0fa175 | |
+| [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | SUCCESS (2018-11-01) | PASS (2026-12-06) | 2407 | 2000-06-22 | 16.8 | ad0fa175 | |
 | [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | SUCCESS (2018-10-20) | ? | | | | | |
 | [MCC_NList-0.128](http://aminet.net/dev/mui/MCC_NList-0.128.lha) | ? | PASS (2026-12-06) | 10683 | 2021-09-01 | | 639e5466 | |
 | [MCC_Pkb14_6](http://aminet.net/dev/mui/MCC_Pkb14_6.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2423 | 1999-05-24 | | 48dde4c3 | |
