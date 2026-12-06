@@ -16,7 +16,7 @@ archive:
 * **Downloads**: download count on Aminet, when the row was last tested.
 * **Released**: the package's date on Aminet, i.e. how old it is.
 * **Version**: the package's version as Aminet lists it (the `Version:` field
-  of its readme); empty when Aminet has none, as for many older packages.
+  of its readme); Unknown when it can't be found, as for many older packages.
 * **Checksum**: the first 8 hex digits of the SHA-256 of the archive that was
   tested (`sha256sum Name.lha | cut -c1-8`). A new value means the archive on
   Aminet has been replaced.
