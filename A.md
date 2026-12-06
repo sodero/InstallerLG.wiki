@@ -19,7 +19,7 @@
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS | 11748 | 2003-06-02 | 45792f84 | 2026-12-06 | |
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS | 9554 | 1995-11-16 | 00042b43 | 2026-12-06 | |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | FAIL | 8259 | 1998-12-01 | 76ee05a7 | 2026-12-05 | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
-| [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS | 9864 | 1994-06-16 | f0d5856b | 2026-12-05 | |
+| [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS | 9866 | 1994-06-16 | f0d5856b | 2026-12-06 | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | PASS | 10673 | 1998-10-13 | 50650ef3 | 2026-12-05 | |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | ? | FAIL | 9405 | 1995-12-24 | d824d36f | 2026-12-05 | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | ? | PASS | 8515 | 1997-08-09 | 2efcc843 | 2026-12-05 | |
