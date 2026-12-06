@@ -5,7 +5,7 @@
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | ? | PASS | 2162 | 2003-08-03 | 76bd0bc9 | 2026-12-06 | |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | PASS | 2352 | 1998-04-14 | 095e3307 | 2026-12-06 | |
 | [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | ? | PASS | 2327 | 2000-01-09 | 19df5a08 | 2026-12-06 | |
-| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | ? | FAIL | 1884 | 1994-08-03 | 47ce3253 | 2026-12-06 | Syntax: Install-UMS line 1617: unexpected SET. |
+| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | ? | PASS | 1886 | 1994-08-03 | 47ce3253 | 2026-12-06 | |
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | ? | PASS | 1887 | 1995-08-04 | 730f12dd | 2026-12-06 | |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | ? | FAIL | 2176 | 1999-06-13 | 4f3b9b03 | 2026-12-06 | Syntax: UMS-Install line 601: unexpected SET. |
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | SUCCESS | PASS | 3679 | 1997-05-21 | fe8bb05e | 2026-12-06 | |
