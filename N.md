@@ -32,7 +32,7 @@
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | ? | PASS (2026-12-06) | 2464 | 1998-07-17 | 1.10 | b2dd3d05 | |
 | [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | ? | PASS (2026-12-06) | 1964 | 2023-05-03 | 1.3 | b79ca3eb | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | ? | PASS (2026-12-06) | 5989 | 1995-10-03 | | 1556a5f6 | |
-| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 2602 | 2007-09-03 | | b408a71f | |
+| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 2602 | 2007-09-03 | 1.00 | b408a71f | |
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | ? | PASS (2026-12-06) | 2062 | 1994-03-23 | Unknown | dfa08bcf | |
 | [NewsCoaster_FR](http://aminet.net/comm/news/NewsCoaster_FR.lha) | ? | PASS (2026-12-06) | 5037 | 2022-09-09 | | 57b0f821 | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS (2020-07-08) | PASS (2026-12-06) | 8897 | 2011-01-12 | | e86abf02 | |
