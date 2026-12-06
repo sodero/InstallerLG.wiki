@@ -42,7 +42,7 @@
 | [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | SUCCESS (2018-09-19) | ? | | | Unknown | | |
 | [Vim_8.1-ppc-morphos](http://aminet.net/text/edit/Vim_8.1-ppc-morphos.lha) | SUCCESS (2018-09-19) | ? | | | Unknown | | |
 | [Vim_8.2-i386-aros](http://aminet.net/text/edit/Vim_8.2-i386-aros.lha) | SUCCESS (2020-05-23) | ? | | | Unknown | | |
-| [Vim_8.2-ppc-amigaos](http://aminet.net/text/edit/Vim_8.2-ppc-amigaos.lha) | SUCCESS (2020-05-23) | ? | | | | | |
+| [Vim_8.2-ppc-amigaos](http://aminet.net/text/edit/Vim_8.2-ppc-amigaos.lha) | SUCCESS (2020-05-23) | ? | | | Unknown | | |
 | [Vim_8.2-ppc-morphos](http://aminet.net/text/edit/Vim_8.2-ppc-morphos.lha) | SUCCESS (2020-05-23) | ? | | | | | |
 | [Vinci26](http://aminet.net/text/show/Vinci26.lha) | ? | PASS (2026-12-06) | 2204 | 1997-05-05 | Unknown | 768c15c2 | |
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | ? | PASS (2026-12-06) | 2398 | 1999-09-23 | 1.0 | cbd71c80 | |
