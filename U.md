@@ -44,7 +44,7 @@
 | [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS | 1861 | 1996-03-25 | 4850b529 | 2026-12-06 | |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | PASS | 1799 | 1998-04-12 | 13b487c2 | 2026-12-06 | |
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS | 2426 | 1999-07-20 | 73f1ec1d | 2026-12-06 | |
-| [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | 2190 | 1994-12-08 | 72bcc731 | 2026-12-05 | |
+| [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? | 2191 | 1994-12-08 | 72bcc731 | 2026-12-06 | |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS | 1706 | 1998-12-10 | a223655b | 2026-12-05 | |
 | [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS | 1686 | 1998-12-11 | 95f473cd | 2026-12-05 | |
 | [unlzx-2.16.i386-aros](http://aminet.net/util/arc/unlzx-2.16.i386-aros.lha) | ? | PASS | 2425 | 2021-02-01 | 19b3089d | 2026-12-06 | |
