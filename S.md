@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
-| [SAGADriver](http://aminet.net/driver/other/SAGADriver.lha) | ? | PASS (2026-12-06) | 1116 | 2026-03-12 | | 43bcac18 | |
+| [SAGADriver](http://aminet.net/driver/other/SAGADriver.lha) | ? | PASS (2026-12-06) | 1116 | 2026-03-12 | 3.4 | 43bcac18 | |
 | [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | ? | PASS (2026-12-06) | 2635 | 1996-06-05 | | 05cb7b0d | |
 | [SCANdalItaCat](http://aminet.net/driver/other/SCANdalItaCat.lha) | ? | PASS (2026-12-06) | 2107 | 2025-05-17 | | dc29bc35 | |
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 3032 | 2026-11-11 | | 38a18097 | |
