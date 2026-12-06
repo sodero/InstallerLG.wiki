@@ -148,7 +148,7 @@
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS | 2283 | 1997-02-26 | f886dfd0 | 2026-12-06 | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS | 2279 | 1997-02-27 | a8f577e5 | 2026-12-06 | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | PASS | 2182 | 1997-03-21 | b093ad84 | 2026-12-06 | |
-| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | PASS | 2967 | 1995-10-31 | d0a1d007 | 2026-12-06 | |
+| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | SUCCESS | PASS | 2969 | 1995-10-31 | d0a1d007 | 2026-12-06 | |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | ? | PASS | 2022 | 1997-06-30 | 6006fb00 | 2026-12-06 | |
 | [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | ? | PASS | 1892 | 1997-06-30 | a8e33ae5 | 2026-12-06 | |
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | SUCCESS | PASS | 6672 | 2020-10-11 | 297d5a6e | 2026-12-06 | |
