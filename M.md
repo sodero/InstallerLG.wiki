@@ -158,7 +158,7 @@
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS (2026-12-06) | 2128 | 1997-04-19 | 2.0 | 16a20c00 | |
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS (2020-05-03) | PASS (2026-12-06) | 6592 | 1999-03-24 | 3.2b | 52004818 | |
 | [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | ? | PASS (2026-12-06) | 2964 | 2021-11-29 | | b5a1821c | |
-| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2841 | 2002-07-25 | | b03392b6 | |
+| [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2841 | 2002-07-25 | 0.95 | b03392b6 | |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS (2026-12-06) | 1974 | 1997-03-20 | | 2280e9a9 | |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2244 | 1999-11-14 | | c2252aa3 | |
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS (2026-12-06) | 2210 | 1996-06-02 | | 99fb38b7 | |
