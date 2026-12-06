@@ -135,7 +135,7 @@
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | 2273 | 2002-02-08 | 7d18e1a5 | 2026-12-06 | |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS | 1752 | 2002-02-25 | 1c10be37 | 2026-12-06 | |
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS | PASS | 1977 | 1996-08-17 | f010f3e1 | 2026-12-06 | |
-| [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS | 2329 | 1997-11-10 | ea2de734 | 2026-12-05 | |
+| [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS | 2330 | 1997-11-10 | ea2de734 | 2026-12-06 | |
 | [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | PASS | 2432 | 1996-06-26 | b6fd99b0 | 2026-12-05 | |
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS | 2507 | 1994-12-09 | ccc9d1a5 | 2026-12-05 | |
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS | 2112 | 2001-09-09 | e299d8b1 | 2026-12-05 | |
