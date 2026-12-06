@@ -76,7 +76,7 @@
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS (2026-12-06) | 2167 | 1997-06-18 | Unknown | bed65e3e | |
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | PASS (2026-12-06) | 2679 | 1996-04-28 | Unknown | 06b0a040 | |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2030 | 1995-01-29 | 1.1 | 0583d992 | |
-| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2260 | 1999-04-13 | | f2115207 | |
+| [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2260 | 1999-04-13 | Pre V1.0 | f2115207 | |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2187 | 1999-05-15 | | 9fabddae | |
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | PASS (2026-12-06) | 2040 | 1996-11-26 | | f4779039 | |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | PASS (2026-12-06) | 2064 | 1998-12-21 | | 7ef060dd | |
