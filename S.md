@@ -76,7 +76,7 @@
 | [SWSyncTool_FR](http://aminet.net/disk/bakup/SWSyncTool_FR.lha) | ? | PASS | 2394 | 2020-12-11 | 99decfa7 | 2026-12-06 | |
 | [SWitch_new](http://aminet.net/util/cdity/SWitch_new.lha) | ? | PASS | 2424 | 2020-11-16 | 8a5fa6e2 | 2026-12-06 | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS | PASS | 6698 | 2001-01-07 | bb334e41 | 2026-12-06 | |
-| [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | 7303 | 2002-06-23 | b8edeb6e | 2026-12-06 | |
+| [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS | 7305 | 2002-06-23 | b8edeb6e | 2026-12-06 | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS | PASS | 2026 | 1997-01-16 | 72586047 | 2026-12-06 | |
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | PASS | 2488 | 2001-12-06 | 12f0f140 | 2026-12-06 | |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS | PASS | 3356 | 2000-04-19 | da0f5c1a | 2026-12-06 | |
