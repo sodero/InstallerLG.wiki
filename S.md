@@ -16,7 +16,7 @@
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | SUCCESS | PASS | 2750 | 2003-11-16 | 32b4d4be | 2026-12-06 | |
 | [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | ? | PASS | 2668 | 2021-01-06 | 25186bdf | 2026-12-06 | |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | SUCCESS | PASS | 9762 | 2017-05-18 | 4555dce6 | 2026-12-06 | |
-| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | PASS | 2485 | 2000-11-17 | 01347fde | 2026-12-05 | |
+| [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | SUCCESS | PASS | 2486 | 2000-11-17 | 01347fde | 2026-12-06 | |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | ? | PASS | 2392 | 2000-08-18 | a58195f5 | 2026-12-05 | |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | ? | PASS | 2027 | 1996-04-03 | c144cab7 | 2026-12-05 | |
 | [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | SUCCESS | PASS | 2401 | 1998-06-12 | 2a1c5bd6 | 2026-12-05 | |
