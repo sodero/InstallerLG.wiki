@@ -323,7 +323,7 @@
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | FAIL | 2757 | 1998-03-17 | 35320273 | 2026-12-06 | Syntax: Install ALS line 56: unexpected INFOS. |
 | [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | PASS | 2159 | 2002-05-05 | 9a512122 | 2026-12-06 | |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS | 2044 | 2002-04-21 | 8f0b959b | 2026-12-06 | |
-| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? | 2296 | 2000-05-17 | e5d61a83 | 2026-12-06 | |
+| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? | 2298 | 2000-05-17 | e5d61a83 | 2026-12-06 | |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | PASS | 2027 | 1997-08-22 | bffd4b9a | 2026-12-06 | |
 | [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS | 3399 | 2007-08-06 | 3de768f8 | 2026-12-06 | |
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | PASS | 2015 | 1997-09-19 | 3bd1a75d | 2026-12-06 | |
