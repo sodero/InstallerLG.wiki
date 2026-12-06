@@ -121,7 +121,7 @@
 | [PreludeSoftwareBundleV4](http://aminet.net/driver/audio/PreludeSoftwareBundleV4.lha) | ? | PASS (2026-12-06) | 4277 | 2024-05-27 | 4.1 | 7b8d516f | |
 | [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | ? | PASS (2026-12-06) | 523 | 2026-08-13 | 0.1 | 45f1538e | |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | PASS (2026-12-06) | 1846 | 1997-06-06 | 1.3 | 33a2839d | |
-| [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | ? | PASS (2026-12-06) | 561 | 2026-11-02 | | af6e0a50 | |
+| [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | ? | PASS (2026-12-06) | 561 | 2026-11-02 | 3.2 | af6e0a50 | |
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | ? | PASS (2026-12-06) | 433 | 2026-11-02 | | 763a93e8 | |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS (2026-12-06) | 2353 | 1997-02-13 | | 06cf7166 | |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS (2026-12-06) | 1881 | 1996-08-14 | | 45afc78d | |
