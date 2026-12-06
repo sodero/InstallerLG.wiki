@@ -111,7 +111,7 @@
 | [getit](http://aminet.net/comm/tcp/getit.lha) | Unknown | PASS (2026-12-06) | 2527 | 2006-02-03 | 4.9 | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | Unknown | PASS (2026-12-06) | 2081 | 1994-11-10 | Unknown | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | Unknown | PASS (2026-12-06) | 2592 | 1995-10-13 | 1.2 | |
-| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | Unknown | PASS (2026-12-06) | 2337 | 2019-12-23 | 1.13 | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. |
+| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | Unknown | PASS (2026-12-06) | 2337 | 2019-12-23 | 1.13 | |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | Unknown | PASS (2026-12-06) | 2220 | 1997-10-21 | 0.10 | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | Unknown | PASS (2026-12-06) | 2311 | 2000-02-02 | 6.1.3 | |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | PASS (2020-05-04) | PASS (2026-12-06) | 2428 | 2001-07-30 | 6.4 | |
