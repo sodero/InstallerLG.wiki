@@ -7,7 +7,7 @@
 | [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | ? | PASS (2026-12-06) | 2004 | 1996-12-27 | Unknown | 52a71828 | |
 | [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | ? | PASS (2026-12-06) | 10711 | 2010-11-04 | 3.44 | e22e324d | |
 | [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | ? | PASS (2026-12-06) | 8826 | 1998-12-08 | Unknown | dd5c7651 | |
-| [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS (2026-12-06) | 8850 | 1998-12-08 | | 63d18366 | |
+| [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS (2026-12-06) | 8850 | 1998-12-08 | Unknown | 63d18366 | |
 | [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS (2026-12-06) | 8926 | 1999-04-19 | | 674a3af2 | |
 | [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | ? | PASS (2026-12-06) | 8849 | 1999-04-19 | | d012ed29 | |
 | [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS (2026-12-06) | 8995 | 1997-10-23 | | 1404d562 | |
