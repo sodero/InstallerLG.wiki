@@ -119,7 +119,7 @@
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 4423 | 1997-08-09 | Unknown | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | Unknown | PASS (2026-12-06) | 3078 | 1995-06-21 | Unknown | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | Unknown | PASS (2026-12-06) | 1454 | 2001-10-21 | 1.0 | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | Unknown | PASS (2026-12-06) | 2759 | 1998-11-24 | 2.36 | Unterminated (<> ). |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | Unknown | PASS (2026-12-06) | 2759 | 1998-11-24 | 2.36 | |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | Unknown | PASS (2026-12-06) | 2076 | 1996-06-27 | Unknown | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2268 | 1996-07-20 | Unknown | |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | Unknown | PASS (2026-12-06) | 2187 | 1996-01-22 | Unknown | |
