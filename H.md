@@ -110,7 +110,7 @@
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS (2026-12-06) | 1986 | 1996-06-08 | 2.01 | 1c00e25a | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2143 | 1994-05-06 | Unknown | 44ffd6eb | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL (2026-12-06) | 2136 | 2000-08-29 | 2.0 (03-02-1999) | 6326b958 | Syntax: UnInstall_HDPP line 27: unexpected ')', expecting end of file. |
-| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS (2026-12-06) | 2394 | 2003-03-23 | | f107c2b3 | |
+| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS (2026-12-06) | 2394 | 2003-03-23 | Unknown | f107c2b3 | |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | PASS (2026-12-06) | 2533 | 1998-06-02 | | b3555895 | |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS (2020-07-08) | PASS (2026-12-06) | 4839 | 2007-12-01 | | 465bbeec | |
 | [hivelyreplay.i386-aros](http://aminet.net/mus/play/hivelyreplay.i386-aros.lha) | ? | PASS (2026-12-06) | 2169 | 2021-01-27 | | 81d79a93 | |
