@@ -312,7 +312,7 @@
 | [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 8690 | 1999-08-02 | Unknown | 9d15c3d2 | |
 | [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | ? | PASS (2026-12-06) | 14244 | 2006-05-26 | 1.00 | 143134a6 | |
 | [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 7070 | 2001-11-19 | 0.32 (05 Oct 2001) | c9b6f2a9 | |
-| [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | PASS (2026-12-06) | 11113 | 2001-07-19 | | 4cd6685f | |
+| [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | ? | PASS (2026-12-06) | 11113 | 2001-07-19 | Unknown | 4cd6685f | |
 | [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | ? | PASS (2026-12-06) | 11385 | 2001-07-19 | | e074f17f | |
 | [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | ? | PASS (2026-12-06) | 11514 | 2001-07-19 | | 43edd144 | |
 | [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | ? | PASS (2026-12-06) | 11654 | 2001-07-19 | | b2563283 | |
