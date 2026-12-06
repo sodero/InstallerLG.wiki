@@ -80,7 +80,7 @@
 | [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2747 | 1997-02-07 | 1.0 | c80ddd18 | |
 | [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS (2026-12-06) | 8627 | 2003-04-27 | Unknown | e0b166e0 | |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 8568 | 1994-11-01 | Unknown | b23a234e | |
-| [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | ? | PASS (2026-12-06) | 2443 | 2021-10-29 | | ab99b6bf | |
+| [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | ? | PASS (2026-12-06) | 2443 | 2021-10-29 | 2.4 | ab99b6bf | |
 | [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | ? | PASS (2026-12-06) | 3872 | 2022-02-12 | | 38924794 | |
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS (2026-12-06) | 7470 | 1998-10-07 | | ec952d62 | |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS (2026-12-06) | 7395 | 1998-10-07 | | f1270b69 | |
