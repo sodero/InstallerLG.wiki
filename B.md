@@ -39,7 +39,7 @@
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | PASS | 9073 | 1999-02-08 | 985b1be1 | 2026-12-06 | |
 | [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | PASS | 7806 | 1999-05-24 | 49af822e | 2026-12-06 | |
 | [BeeBase-1.2](http://aminet.net/biz/dbase/BeeBase-1.2.lha) | ? | PASS | 3318 | 2025-09-07 | e48bfb7f | 2026-12-06 | |
-| [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | PASS | 2829 | 2007-02-27 | 9e7b5797 | 2026-12-05 | |
+| [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | SUCCESS | PASS | 2830 | 2007-02-27 | 9e7b5797 | 2026-12-06 | |
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | SUCCESS | PASS | 5515 | 2026-10-01 | d94d771c | 2026-12-05 | |
 | [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | ? | PASS | 8484 | 1998-02-26 | 2bb56335 | 2026-12-05 | |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | 9361 | 2003-03-23 | f39be065 | 2026-12-05 | |
