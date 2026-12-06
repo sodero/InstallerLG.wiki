@@ -3,7 +3,7 @@
 | [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | PASS (2026-12-06) | 3236 | 2001-05-28 | 1.0 | 65cb5972 | |
 | [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | PASS (2026-12-06) | 7634 | 1999-01-10 | 1.3.5 | c12f13fc | |
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | PASS (2026-12-06) | 8117 | 1999-07-12 | 2.0 (Release 2) | 192a9f0b | |
-| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | ? | FAIL (2026-12-06) | 6957 | 2014-04-19 | 2.9p1 | 051827fa | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
+| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | ? | FAIL (2026-12-06) | 6958 | 2014-04-19 | 2.9p1 | 051827fa | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | FAIL (2026-12-06) | 6779 | 2014-04-19 | 2.9p1 | 7961b088 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
 | [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | ? | FAIL (2026-12-06) | 6800 | 2014-04-19 | 2.9p1 | 5b494268 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | FAIL (2026-12-06) | 8435 | 2014-04-19 | 2.9p1 | 2df01172 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
