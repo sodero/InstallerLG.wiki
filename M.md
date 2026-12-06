@@ -46,7 +46,7 @@
 | [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | PASS (2018-10-21) | ? | | | Unknown | | |
 | [MCC_TextEditor-15.56](http://aminet.net/dev/mui/MCC_TextEditor-15.56.lha) | ? | PASS (2026-12-06) | 8471 | 2021-09-01 | 15.56 | d239a832 | |
 | [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 3202 | 2019-03-07 | 29.5 | 610cd400 | |
-| [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | PASS (2018-10-21) | ? | | | Unknown | | Syntax: not tested, no longer on Aminet (checked 2026-12-06). Replaced by MCC_TheBar-26.22. |
+| [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | PASS (2018-10-21) | ? | | | Unknown | | |
 | [MCC_TheBar-26.22](http://aminet.net/dev/mui/MCC_TheBar-26.22.lha) | ? | PASS (2026-12-06) | 7800 | 2021-09-01 | 26.22 | a7b6f2fe | |
 | [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 2546 | 1997-12-28 | 12.5 | 061386d0 | |
 | [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | PASS (2020-09-29) | PASS (2026-12-06) | 2515 | 1997-12-28 | 12.1 | 335fc54a | |
