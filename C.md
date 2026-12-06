@@ -82,7 +82,7 @@
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2279 | 1995-04-15 | Unknown | cdd5dc8d | |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | PASS (2026-12-06) | 2373 | 1997-01-28 | 1.01 | bf32330a | |
 | [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS (2026-12-06) | 2573 | 2000-04-07 | 4.4 (05/02/00) | 32fec9c9 | |
-| [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS (2026-12-06) | 2044 | 1998-02-02 | | 7df8ef3e | |
+| [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS (2026-12-06) | 2044 | 1998-02-02 | 1.0 | 7df8ef3e | |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2171 | 1995-11-07 | | ea41ce92 | |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS (2026-12-06) | 2317 | 1994-07-10 | | 2b14e154 | |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS (2026-12-06) | 2656 | 1995-03-29 | | 36fb8db7 | |
