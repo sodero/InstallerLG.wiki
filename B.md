@@ -5,7 +5,7 @@
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | ? | PASS (2026-12-06) | 8015 | 1998-02-06 | Unknown | 53f180f6 | |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | ? | PASS (2026-12-06) | 7816 | 1998-02-06 | Unknown | cd645baf | |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | ? | PASS (2026-12-06) | 7835 | 1998-02-06 | Unknown | 67454654 | |
-| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS (2026-12-06) | 7977 | 1998-02-09 | | 61a519e6 | |
+| [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS (2026-12-06) | 7977 | 1998-02-09 | Unknown | 61a519e6 | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 7906 | 1996-01-27 | | ffcdb0d5 | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS (2026-12-06) | 2618 | 2000-05-10 | | 6160f50b | |
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 9249 | 1995-09-24 | | e04320b8 | |
