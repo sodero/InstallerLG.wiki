@@ -42,7 +42,7 @@
 | [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 9485 | 2026-05-03 | 2.0 | d35b13ca | |
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 8580 | 2023-05-22 | 1.2 | 37f6d790 | |
 | [HWP_PDF](http://aminet.net/dev/hwood/HWP_PDF.lha) | ? | PASS (2026-12-06) | 1739 | 2026-03-22 | 2.0 | 6f20d2a1 | |
-| [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | ? | PASS (2026-12-06) | 4016 | 2024-10-01 | | e6343d60 | |
+| [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | ? | PASS (2026-12-06) | 4016 | 2024-10-01 | 2.1 | e6343d60 | |
 | [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | ? | PASS (2026-12-06) | 8497 | 2023-12-11 | 2.2 | 3be575b7 | |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | SUCCESS (2018-10-21) | ? | | | | | |
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | SUCCESS (2018-10-20) | PASS (2026-12-06) | 8706 | 2020-12-08 | | 148cd3b4 | |
