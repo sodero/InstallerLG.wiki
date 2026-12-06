@@ -43,7 +43,7 @@
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS (2020-04-22) | PASS (2026-12-06) | 2187 | 1996-11-15 | 1.3 | 148875ae | |
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS (2026-12-06) | 2283 | 1998-02-25 | Unknown | cb423734 | |
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS (2026-12-06) | 2320 | 1998-11-17 | Unknown | 5ede284e | |
-| [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS (2026-12-06) | 1917 | 1999-05-24 | | 13c449f4 | |
+| [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS (2026-12-06) | 1917 | 1999-05-24 | 3.12 | 13c449f4 | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS (2026-12-06) | 7751 | 2000-09-11 | | 746ab30f | |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE (2020-08-11) | PASS (2026-12-06) | 8601 | 1998-12-03 | | d24b903d | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
 | [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | ? | PASS (2026-12-06) | 7633 | 1998-11-25 | | e399a6bd | |
