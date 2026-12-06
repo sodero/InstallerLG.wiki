@@ -96,7 +96,7 @@
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS (2026-12-06) | 6431 | 1995-06-20 | Unknown | 1b94b9fb | |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 7190 | 2008-01-03 | 1.6 | 8beb4913 | |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS (2026-12-06) | 1905 | 1999-02-09 | freeware,demo only, but you can | aa7e395a | |
-| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS (2020-04-24) | PASS (2026-12-06) | 2240 | 1997-11-17 | | cc02542a | |
+| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS (2020-04-24) | PASS (2026-12-06) | 2240 | 1997-11-17 | 1.0 | cc02542a | |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | ? | FAIL (2026-12-06) | 1999 | 1996-12-07 | | f4d74d8c | Syntax: Install-Client line 125: unexpected '(', expecting ')'. |
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | ? | ? (2026-12-06) | 2241 | 2001-04-26 | | 96a75aa9 | |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | PASS (2026-12-06) | 1905 | 2001-07-02 | | 49a9e413 | |
