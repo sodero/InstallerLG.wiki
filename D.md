@@ -18,6 +18,7 @@
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | ? | PASS | 411 | 2026-11-30 | 222bc192 | 2026-12-06 | |
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | ? | PASS | 271 | 2026-11-13 | 5d4b29a4 | 2026-12-06 | |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | ? | PASS | 874 | 2026-11-13 | 1d6ce7fe | 2026-12-06 | |
+| [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | ? | PASS | 377 | 2026-12-06 | 8d60aed9 | 2026-12-06 | |
 | [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | ? | PASS | 175 | 2026-11-30 | e81c57c8 | 2026-12-06 | |
 | [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | ? | PASS | 355 | 2026-12-02 | c47ff30c | 2026-12-06 | |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | SUCCESS | ? | | | | | |
