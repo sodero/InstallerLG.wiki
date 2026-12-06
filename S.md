@@ -170,7 +170,7 @@
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS | PASS | 2961 | 2020-03-20 | af2567de | 2026-12-06 | |
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS | PASS | 2890 | 2000-01-03 | 0a95ca47 | 2026-12-06 | Sound isn't supported. |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS | 2423 | 1996-12-05 | ce7c3671 | 2026-12-06 | |
-| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | 2057 | 1997-12-16 | 4e7977c5 | 2026-12-05 | |
+| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | 2058 | 1997-12-16 | 4e7977c5 | 2026-12-06 | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | 2018 | 1996-05-12 | 9d02f674 | 2026-12-05 | |
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | 2531 | 2002-01-05 | 054db74f | 2026-12-05 | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | 2889 | 2000-12-17 | e53aebeb | 2026-12-05 | |
