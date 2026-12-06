@@ -80,7 +80,7 @@
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS (2026-12-06) | 3107 | 1997-09-28 | Unknown | 25ff32ec | |
 | [GloomReforged](http://aminet.net/game/shoot/GloomReforged.lha) | ? | PASS (2026-12-06) | 2263 | 2026-10-19 | 2.5.0 | b4b378ec | |
 | [GloomTrainer](http://aminet.net/game/patch/GloomTrainer.lha) | ? | PASS (2026-12-06) | 2726 | 2020-05-18 | Unknown | fa745e1c | |
-| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 1719 | 1997-01-17 | | 318f222e | |
+| [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 1719 | 1997-01-17 | Unknown | 318f222e | |
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2299 | 1997-11-10 | | c2d7088a | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2700 | 1995-08-15 | | 5278cc98 | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS (2026-12-06) | 2620 | 1995-08-15 | | 89cb0378 | |
