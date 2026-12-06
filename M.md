@@ -273,7 +273,7 @@
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS (2026-12-06) | 3553 | 1998-06-02 | 38.1 | 4c88940b | |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS (2026-12-06) | 2673 | 1996-12-18 | Unknown | 2261981f | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | PASS (2026-12-06) | 2003 | 1995-02-17 | | a0812577 | |
-| [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS (2026-12-06) | 2181 | 1993-08-14 | | d4b88bad | |
+| [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS (2026-12-06) | 2181 | 1993-08-14 | Unknown | d4b88bad | |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS (2026-12-06) | 3344 | 1998-09-23 | | 402ff88b | |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS (2026-12-06) | 3385 | 1998-09-23 | | 3c1153ee | |
 | [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS (2026-12-06) | 4201 | 1999-05-15 | | 509eed62 | |
