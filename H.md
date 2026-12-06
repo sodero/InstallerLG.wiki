@@ -125,7 +125,7 @@
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS (2026-12-06) | 1852 | 1998-09-24 | Unknown | 34d65d1d | |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS (2026-12-06) | 2116 | 1998-09-24 | 0.917 | 9df9be75 | |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | PASS (2026-12-06) | 2174 | 1995-04-16 | Unknown | d259fa47 | |
-| [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS (2026-12-06) | 2853 | 2006-02-03 | | f33a204e | |
+| [hserv](http://aminet.net/comm/www/hserv.lha) | ? | PASS (2026-12-06) | 2853 | 2006-02-03 | 35.0 | f33a204e | |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | ? | PASS (2026-12-06) | 2385 | 2002-04-15 | 3.6 | 3480c910 | |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | ? | PASS (2026-12-06) | 1984 | 1996-10-31 | | f927f0d1 | |
 | [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | ? | PASS (2026-12-06) | 585 | 2026-10-18 | | 62fc9c5c | |
