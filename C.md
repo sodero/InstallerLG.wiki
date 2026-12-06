@@ -188,7 +188,7 @@
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL (2026-12-06) | 2542 | 1996-08-15 | 1.00b9-fix4 | 367e3cac | Syntax: Install line 415: unexpected NOREQ. |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | PASS (2026-12-06) | 2419 | 1995-12-21 | 3.20b | 8392c38b | |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS (2026-12-06) | 8255 | 1996-05-26 | 1.17 | 383cbf10 | |
-| [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | ? | PASS (2026-12-06) | 166 | 2026-11-27 | | 1036130d | |
+| [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | ? | PASS (2026-12-06) | 167 | 2026-11-27 | 20261127 | 1036130d | |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 2004 | 1997-12-24 | | cd0d06af | |
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS (2026-12-06) | 9382 | 1998-03-13 | | c5a5679b | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | PASS (2026-12-06) | 8524 | 1999-03-17 | | 276cd4ed | |
