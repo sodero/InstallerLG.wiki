@@ -115,7 +115,7 @@
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | ? | PASS | 1790 | 1999-02-16 | 05dde997 | 2026-12-06 | |
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | ? | PASS | 1702 | 1999-07-30 | b6bf6120 | 2026-12-06 | |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS | PASS | 2342 | 2003-05-18 | 71b94e28 | 2026-12-06 | |
-| [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | 9733 | 1996-10-29 | fd6171df | 2026-12-05 | |
+| [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS | 9734 | 1996-10-29 | fd6171df | 2026-12-06 | |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS | 2289 | 1994-01-27 | 2246d646 | 2026-12-05 | |
 | [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | ? | PASS | 330 | 2026-11-29 | 76fe6c12 | 2026-12-06 | |
 | [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | ? | PASS | 733 | 2026-11-29 | ed97d772 | 2026-12-06 | |
