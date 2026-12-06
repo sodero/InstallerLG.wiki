@@ -224,7 +224,7 @@
 | [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | ? | PASS (2026-12-06) | 551 | 2026-10-10 | 1.1.1 | f3e29e1c | |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2291 | 1994-07-01 | Unknown | 866827d8 | |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | ? | PASS (2026-12-06) | 2372 | 1996-07-17 | 1.11 | 0cb3cf05 | |
-| [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 1745 | 1995-11-12 | | 9921dd84 | |
+| [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 1745 | 1995-11-12 | Unknown | 9921dd84 | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | ? | PASS (2026-12-06) | 2163 | 1996-02-07 | release 1.27 including ModPlay 2 | 45c5d9ca | |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 8336 | 2001-01-16 | | f36c7af9 | |
 | [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | ? | PASS (2026-12-06) | 2251 | 1994-07-28 | | fad8370b | |
