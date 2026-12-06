@@ -130,7 +130,7 @@
 | [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | ? | PASS | 5954 | 2021-04-14 | 39d5f00e | 2026-12-06 | |
 | [CubicIDE_HW91](http://aminet.net/dev/hwood/CubicIDE_HW91.lha) | ? | PASS | 4517 | 2022-05-09 | 5319520c | 2026-12-06 | |
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | FAIL | 8199 | 1999-09-10 | 7560d9d8 | 2026-12-05 | Syntax: Install Cut'n'Paste line 284: unexpected QUIET. |
-| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS | 2318 | 1997-06-06 | e9cc6651 | 2026-12-05 | |
+| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS | 2319 | 1997-06-06 | e9cc6651 | 2026-12-06 | |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | PASS | 2469 | 1997-03-21 | 98246147 | 2026-12-05 | |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS | 3762 | 1998-01-23 | 843e2081 | 2026-12-05 | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | PASS | 2738 | 1999-04-02 | 219b45ef | 2026-12-05 | |
