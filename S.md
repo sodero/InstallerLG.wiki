@@ -119,7 +119,7 @@
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | ? | FAIL | 1351 | 1997-01-06 | e4c8e6d7 | 2026-12-06 | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS | 2336 | 2000-02-26 | cefd0f0a | 2026-12-06 | |
 | [Sensei](http://aminet.net/driver/other/Sensei.lha) | ? | PASS | 3749 | 2022-12-15 | 247ee42c | 2026-12-06 | |
-| [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | 1879 | 1997-01-24 | 0ac1cf4c | 2026-12-05 | |
+| [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | 1880 | 1997-01-24 | 0ac1cf4c | 2026-12-06 | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | 2251 | 1999-01-03 | 09aae34f | 2026-12-05 | |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | 4349 | 1999-02-07 | 47daab92 | 2026-12-05 | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | 2433 | 1998-02-16 | a11924fd | 2026-12-05 | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
