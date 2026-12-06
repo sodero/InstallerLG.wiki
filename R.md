@@ -83,7 +83,7 @@
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | 1882 | 1994-01-25 | d5a6f2d1 | 2026-12-06 | |
 | [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | 4550 | 2009-03-29 | b5cc64a4 | 2026-12-06 | |
 | [ra](http://aminet.net/util/libs/ra.lha) | ? | PASS | 2655 | 2001-03-24 | b975a0ff | 2026-12-06 | |
-| [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | PASS | 8312 | 1997-02-21 | 2f80a8ae | 2026-12-06 | |
+| [racer](http://aminet.net/game/race/racer.lha) | SUCCESS | PASS | 8315 | 1997-02-21 | 2f80a8ae | 2026-12-06 | |
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS | 6615 | 1997-03-19 | 489700a5 | 2026-12-06 | |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS | 1943 | 1998-12-22 | 37a07cd3 | 2026-12-06 | |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | PASS | 2436 | 1995-11-19 | e3c9ca03 | 2026-12-06 | |
