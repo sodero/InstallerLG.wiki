@@ -8,7 +8,7 @@
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2245 | 1999-08-09 | 0.3b | 6c2f2845 | |
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS (2026-12-06) | 2135 | 2001-03-10 | 1.11 | 283fde27 | |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | PASS (2026-12-06) | 2261 | 2003-12-18 | 1.1 | 2ab3f4cd | |
-| [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS (2026-12-06) | 2104 | 1995-02-07 | | ec002b53 | |
+| [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS (2026-12-06) | 2104 | 1995-02-07 | 1.0 | ec002b53 | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1877 | 1995-07-05 | | 04e64ec5 | |
 | [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS (2022-06-13) | ? | | | | | |
 | [NetFS-revised](http://aminet.net/comm/net/NetFS-revised.lha) | ? | PASS (2026-12-06) | 6280 | 2026-09-10 | | 1f558c2a | |
