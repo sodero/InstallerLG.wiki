@@ -379,7 +379,7 @@
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS | 13405 | 1995-08-22 | f8baf9fd | 2026-12-06 | |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS | 10645 | 1994-12-10 | 152e807c | 2026-12-06 | |
 | [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS | ? | | | | | |
-| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | 8832 | 1995-11-08 | 3a772cd5 | 2026-12-05 | |
+| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS | 8833 | 1995-11-08 | 3a772cd5 | 2026-12-06 | |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS | 9375 | 1998-01-26 | 856d77b0 | 2026-12-05 | |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS | PASS | 10438 | 2003-04-01 | 7438cf2d | 2026-12-05 | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | 10762 | 2012-09-17 | c2e3ec79 | 2026-12-05 | |
