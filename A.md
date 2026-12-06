@@ -457,7 +457,7 @@
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | PASS | 7835 | 1997-08-22 | 137b3abc | 2026-12-06 | |
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | ? | PASS | 6779 | 2026-08-01 | b4252cf2 | 2026-12-06 | |
 | [aview](http://aminet.net/util/misc/aview.lha) | ? | FAIL | 3237 | 2001-11-11 | ec1471f0 | 2026-12-06 | Embedded (infos) in (source). Syntax: AView.install line 561: unexpected INFOS, expecting ALL. |
-| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | 2323 | 1997-04-09 | 8c30d852 | 2026-12-05 | |
+| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | ? | PASS | 2324 | 1997-04-09 | 8c30d852 | 2026-12-06 | |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS | 4225 | 2006-12-06 | 2917a485 | 2026-12-05 | |
 | [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | ? | PASS | 5548 | 2020-07-25 | 33f19cd8 | 2026-12-06 | |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS | 3480 | 2005-02-23 | 9e5b9f67 | 2026-12-05 | |
