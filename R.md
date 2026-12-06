@@ -31,7 +31,7 @@
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | ? | PASS | 2197 | 1995-10-20 | 679beb1e | 2026-12-06 | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | SUCCESS | PASS | 2244 | 1997-10-14 | ba25d6ac | 2026-12-06 | |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | SUCCESS | PASS | 1958 | 1997-10-04 | a725a1a5 | 2026-12-06 | |
-| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | 2176 | 1994-06-09 | 4d348d62 | 2026-12-05 | |
+| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | ? | PASS | 2177 | 1994-06-09 | 4d348d62 | 2026-12-06 | |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | SUCCESS | PASS | 2615 | 1995-07-06 | 30d8c420 | 2026-12-05 | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | SUCCESS | PASS | 2147 | 1998-09-24 | 3670bd82 | 2026-12-05 | |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | ? | PASS | 2017 | 1996-12-23 | 4f2f0f35 | 2026-12-05 | |
