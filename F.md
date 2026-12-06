@@ -107,7 +107,7 @@
 | [FlashMandelNG_OS4](http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha) | ? | PASS (2026-12-06) | 10537 | 2026-10-19 | 5.5 (19/10/2026) | 6070bf65 | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | ? | PASS (2026-12-06) | 7073 | 2002-01-27 | 1.0 | 69a42fea | |
 | [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 7811 | 2004-03-01 | 2.5 (15.02.2004) | 6e22b4c2 | Sound isn't supported. |
-| [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | ? | FAIL (2026-12-06) | 1073 | 2026-09-07 | 1.4 (2026-09-06) | 5964d1d0 | Syntax: Install line 895: unexpected REBOOT, expecting SYM. (+1 more) |
+| [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | ? | FAIL (2026-12-06) | 1073 | 2026-09-07 | 1.4 (2026-09-06) | 5964d1d0 | Syntax: Install line 947: unexpected ALL. (+1 more) |
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | PASS (2018-10-25) | PASS (2026-12-06) | 3581 | 2016-04-28 | 2.18 | da0ebcae | |
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | PASS (2026-12-06) | 2847 | 2004-06-06 | 1.4 | 030075b9 | |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS (2026-12-06) | 7692 | 2008-09-26 | 1.00 | 42b5e7e6 | |
