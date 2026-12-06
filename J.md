@@ -28,4 +28,4 @@
 | [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | ? | FAIL (2026-12-06) | 2267 | 2000-04-14 | Unknown | 07160bda | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
 | [jst](http://aminet.net/game/patch/jst.lha) | ? | PASS (2026-12-06) | 7198 | 2001-03-24 | Unknown | f9eb2c85 | |
 | [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | ? | FAIL (2026-12-06) | 2548 | 2000-04-18 | Unknown | 493ebcdb | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
-| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | ? | PASS (2026-12-06) | 3387 | 1997-12-10 | | a0277d31 | |
+| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | ? | PASS (2026-12-06) | 3387 | 1997-12-10 | Unknown | a0277d31 | |
