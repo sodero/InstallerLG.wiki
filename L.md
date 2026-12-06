@@ -41,7 +41,7 @@
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | ? | FAIL | 2143 | 1997-01-04 | 89eaf66e | 2026-12-06 | Syntax: Install-Client line 125: C-style '&&' instead of (AND) in (if). |
 | [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS | PASS | 2327 | 2000-03-22 | 0ee441c3 | 2026-12-06 | |
 | [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS | 2642 | 2006-02-03 | 17e266d9 | 2026-12-06 | |
-| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS | 2690 | 2000-02-04 | 15920476 | 2026-12-06 | |
+| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS | 2691 | 2000-02-04 | 15920476 | 2026-12-06 | |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | PASS | 2361 | 1997-12-08 | 23e9da3e | 2026-12-06 | |
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS | 2506 | 1996-01-31 | 41dfb2c0 | 2026-12-06 | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | FAIL | 2977 | 2001-06-16 | c63e99a9 | 2026-12-06 | Syntax: Instalacja line 98: unexpected CHOICES. |
