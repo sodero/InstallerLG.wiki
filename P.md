@@ -141,7 +141,7 @@
 | [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | PASS | 4390 | 2007-08-26 | 5a544e06 | 2026-12-06 | |
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | PASS | 2422 | 2001-06-12 | 0167e823 | 2026-12-06 | |
 | [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | ? | PASS | 2436 | 2000-09-11 | a772efb5 | 2026-12-06 | |
-| [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS | 2023 | 2002-01-03 | 98e206d8 | 2026-12-06 | |
+| [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS | 2024 | 2002-01-03 | 98e206d8 | 2026-12-06 | |
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | ? | PASS | 2638 | 1999-10-30 | 910fedb9 | 2026-12-06 | |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | PASS | 2782 | 2000-10-15 | 051f0277 | 2026-12-06 | |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS | PASS | 4078 | 2000-10-31 | 3e3ecab6 | 2026-12-06 | |
