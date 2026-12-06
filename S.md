@@ -325,7 +325,7 @@
 | [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS | 2249 | 1994-11-18 | d4f98978 | 2026-12-06 | |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS | 2410 | 1996-01-23 | ec15b5c4 | 2026-12-06 | |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS | 1981 | 1993-12-02 | 113610a2 | 2026-12-06 | |
-| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | 1978 | 1993-12-02 | b4f59c4e | 2026-12-06 | |
+| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS | 1979 | 1993-12-02 | b4f59c4e | 2026-12-06 | |
 | [smb2fs.i386-aros](http://aminet.net/disk/misc/smb2fs.i386-aros.lha) | ? | PASS | 2491 | 2025-06-27 | 302535fb | 2026-12-06 | |
 | [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | ? | PASS | 9453 | 2025-06-27 | 375a5ecf | 2026-12-06 | |
 | [smb2fs.x86_64-aros](http://aminet.net/disk/misc/smb2fs.x86_64-aros.lha) | ? | PASS | 728 | 2026-02-18 | ef8873f3 | 2026-12-06 | |
