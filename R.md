@@ -8,7 +8,7 @@
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | PASS (2026-12-06) | 1982 | 1999-12-24 | 1.5 (21.12.99) | ddb8166b | |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | ? | PASS (2026-12-06) | 2083 | 1995-01-25 | Unknown | 3672a5b1 | |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2007 | 1996-06-18 | 2.22 | 946f859f | |
-| [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2066 | 1996-08-31 | | 86dec8ef | |
+| [RExpand](http://aminet.net/text/misc/RExpand.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2066 | 1996-08-31 | 1.0 | 86dec8ef | |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 1915 | 1995-04-28 | | e120572a | |
 | [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2818 | 2001-07-27 | | 064634ab | |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | PASS (2026-12-06) | 2908 | 2002-03-31 | | dd036a21 | |
