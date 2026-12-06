@@ -335,7 +335,7 @@
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS | 6505 | 2001-04-17 | 90bada3c | 2026-12-06 | |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | PASS | 6661 | 1998-08-28 | ae1ff782 | 2026-12-06 | |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | PASS | 3121 | 2000-08-22 | 80847848 | 2026-12-06 | |
-| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | PASS | 10305 | 1998-09-03 | 781fb22a | 2026-12-05 | |
+| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | PASS | 10306 | 1998-09-03 | 781fb22a | 2026-12-06 | |
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | PASS | 7494 | 2000-05-31 | ace3ac92 | 2026-12-05 | |
 | [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | ? | PASS | 7255 | 1997-01-10 | e4aa6330 | 2026-12-05 | |
 | [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | ? | PASS | 7342 | 1996-10-13 | c12e2be4 | 2026-12-05 | |
