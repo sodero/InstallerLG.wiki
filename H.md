@@ -8,7 +8,7 @@
 | [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS | 2200 | 1995-09-03 | 9627e99b | 2026-12-06 | |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | PASS | 2782 | 1996-10-04 | 8076873c | 2026-12-06 | |
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | PASS | 2350 | 1997-09-23 | 85995bcb | 2026-12-06 | |
-| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | PASS | 2199 | 2000-06-15 | 814ab2fc | 2026-12-06 | |
+| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS | PASS | 2200 | 2000-06-15 | 814ab2fc | 2026-12-06 | |
 | [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS | 2547 | 1997-03-31 | 255cbbca | 2026-12-06 | |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | PASS | 1755 | 1996-08-03 | 9163a00d | 2026-12-06 | |
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS | PASS | 2053 | 1996-08-02 | 20973e2b | 2026-12-06 | |
