@@ -166,7 +166,7 @@
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | 1775 | 1997-07-24 | 18994670 | 2026-12-06 | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | FAIL | 2135 | 1997-04-09 | 6560f4ca | 2026-12-06 | Unterminated (dest). Syntax: Install line 99: unexpected '(', expecting ')'. |
 | [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | ? | PASS | 1983 | 2020-12-11 | cc686038 | 2026-12-06 | |
-| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | 1877 | 1997-06-25 | f0032db9 | 2026-12-05 | |
+| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | 1878 | 1997-06-25 | f0032db9 | 2026-12-06 | |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | ? | PASS | 373 | 2026-10-10 | 4180e839 | 2026-12-06 | |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | PASS | 2225 | 1997-12-24 | b7cd2577 | 2026-12-05 | |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | 1857 | 1996-04-25 | 30e26e81 | 2026-12-05 | |
