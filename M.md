@@ -199,7 +199,7 @@
 | [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | PASS | 3779 | 2000-04-22 | 9737f955 | 2026-12-06 | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
 | [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | PASS | 2357 | 2000-04-22 | 171d7802 | 2026-12-06 | |
 | [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | ? | PASS | 4522 | 2000-04-22 | bab0ccea | 2026-12-06 | |
-| [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | ? | PASS | 2374 | 2000-04-22 | cb966b7b | 2026-12-06 | |
+| [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | ? | PASS | 2375 | 2000-04-22 | cb966b7b | 2026-12-06 | |
 | [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | ? | PASS | 2577 | 2000-04-22 | 20bb4c85 | 2026-12-06 | |
 | [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | ? | PASS | 2406 | 2000-04-22 | ec877175 | 2026-12-06 | |
 | [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | ? | PASS | 2154 | 2000-05-28 | b2c2f946 | 2026-12-06 | |
