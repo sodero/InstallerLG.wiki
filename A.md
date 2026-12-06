@@ -407,7 +407,7 @@
 | [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | PASS (2026-12-06) | 12462 | 2000-01-16 | 6.33 | 6616c8c6 | |
 | [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | PASS (2026-12-06) | 8262 | 2004-01-04 | 1.001 | 87717390 | |
 | [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS (2026-12-06) | 8397 | 1994-09-29 | Unknown | 95022277 | |
-| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS (2026-12-06) | 7859 | 1998-03-10 | | 0b67309a | |
+| [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS (2026-12-06) | 7859 | 1998-03-10 | Unknown | 0b67309a | |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS (2026-12-06) | 7906 | 1998-03-10 | | 830f6cd5 | |
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS (2020-05-06) | PASS (2026-12-06) | 9500 | 1998-06-24 | | e05aa7d1 | |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS (2026-12-06) | 10148 | 2000-01-02 | | 3efa73c8 | |
