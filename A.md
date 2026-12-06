@@ -226,7 +226,7 @@
 | [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 2474 | 1997-09-17 | Unknown | 56586cac | |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 9187 | 1997-02-06 | Unknown | f19f88b1 | |
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | PASS (2026-12-06) | 8882 | 1995-01-26 | Unknown | 41d17611 | |
-| [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | PASS (2026-12-06) | 9480 | 1994-03-29 | | 5b681576 | |
+| [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | PASS (2026-12-06) | 9480 | 1994-03-29 | Unknown | 5b681576 | |
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS (2020-05-03) | PASS (2026-12-06) | 11116 | 2000-01-19 | | 926372e0 | |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | ? | PASS (2026-12-06) | 10774 | 2008-11-29 | | 86eb1ec7 | |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | PASS (2026-12-06) | 10774 | 2008-11-29 | | 9cd43cb9 | |
