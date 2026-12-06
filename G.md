@@ -28,7 +28,7 @@
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS (2026-12-06) | 1923 | 1997-08-09 | 2.62 | e85f7f69 | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 4529 | 1997-05-29 | Unknown | b26ce962 | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2213 | 1996-12-18 | 1.1.85 | 09b3b206 | |
-| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS (2026-12-06) | 2452 | 2001-03-24 | | fabc3056 | |
+| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS (2026-12-06) | 2452 | 2001-03-24 | 1.0 | fabc3056 | |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS (2026-12-06) | 2561 | 1999-01-10 | | a34ad8ce | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2405 | 1996-01-21 | | 8016571f | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | PASS (2026-12-06) | 8728 | 2001-06-23 | | 26f005e3 | |
