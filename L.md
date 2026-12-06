@@ -56,7 +56,7 @@
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2012 | 1997-05-21 | v1.04 | 3f8d2e4e | |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | ? | PASS (2026-12-06) | 1916 | 2000-10-10 | 1.1 (10.2000) | ce75205e | |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 1949 | 2000-07-05 | 2.01 | b75feec2 | |
-| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS (2026-12-06) | 2299 | 1996-01-11 | | e8b76636 | |
+| [Loves](http://aminet.net/misc/misc/Loves.lha) | ? | PASS (2026-12-06) | 2299 | 1996-01-11 | 1.0 | e8b76636 | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 2494 | 2020-04-04 | | fdba5060 | |
 | [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | ? | PASS (2026-12-06) | 3869 | 2026-07-01 | | 4fb5c55e | |
 | [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | ? | FAIL (2026-12-06) | 337 | 2026-11-03 | | e3f85844 | Syntax: Install line 229: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
