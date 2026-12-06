@@ -45,7 +45,7 @@
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | ? | PASS | 9366 | 2003-03-23 | f39be065 | 2026-12-06 | |
 | [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | ? | PASS | 7540 | 1997-10-16 | ecec4408 | 2026-12-06 | |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS | PASS | 9107 | 2010-12-23 | b98f03d9 | 2026-12-06 | |
-| [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | PASS | 7978 | 1996-07-23 | 0242cbfb | 2026-12-06 | |
+| [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS | PASS | 7982 | 1996-07-23 | 0242cbfb | 2026-12-06 | |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS | 2373 | 2001-04-17 | 21b1228b | 2026-12-06 | |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | 2456 | 1997-12-05 | 3567c96c | 2026-12-06 | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | PASS | 10719 | 1997-12-04 | 1b961d1e | 2026-12-06 | |
