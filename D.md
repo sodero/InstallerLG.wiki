@@ -188,7 +188,7 @@
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | PASS (2026-12-06) | 2132 | 1998-02-26 | Unknown | 1aa37c62 | |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 2487 | 1999-07-22 | 2.1 (12.07.1999) | a903b8fd | |
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | ? | PASS (2026-12-06) | 2407 | 1997-09-28 | Unknown | 5e7fa9b9 | |
-| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | PASS (2026-12-06) | 2014 | 1997-04-02 | | 86abfcc2 | |
+| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | ? | PASS (2026-12-06) | 2014 | 1997-04-02 | Unknown | 86abfcc2 | |
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | PASS (2026-12-06) | 2081 | 1997-01-05 | | 49fc0d54 | |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS (2026-12-06) | 2100 | 1997-06-13 | | f4d896b7 | |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | PASS (2026-12-06) | 2240 | 1997-12-10 | | 670ea7ef | |
