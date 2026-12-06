@@ -99,7 +99,7 @@
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS (2026-12-06) | 2843 | 1995-07-06 | Unknown | 18246603 | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS (2026-12-06) | 3314 | 1996-11-22 | 3.1 | 4067ad30 | |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS (2026-12-06) | 7408 | 1996-03-14 | Unknown | 7c250001 | |
-| [ASpell](http://aminet.net/text/misc/ASpell.lha) | ? | FAIL (2026-12-06) | 7829 | 1996-05-12 | Unknown | 0fb6d974 | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or REBOOT or BACK or ')' at '"Installer program to create a regist...'. |
+| [ASpell](http://aminet.net/text/misc/ASpell.lha) | ? | FAIL (2026-12-06) | 7829 | 1996-05-12 | Unknown | 0fb6d974 | (set a "a" "b" "c") Syntax: Register line 7: two strings after the name in (set intro-text ...), so the second one is taken as the next variable name; the Commodore Installer stops there too, at run time ("Symbol name expected"). |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2295 | 1998-03-08 | 4.1 | 8c4cd66c | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS (2026-12-06) | 6896 | 2001-12-17 | 0.94 | 6dcc8b1a | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | ? | PASS (2026-12-06) | 7500 | 1994-02-06 | Unknown | 5930d0ae | |
