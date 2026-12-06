@@ -94,7 +94,7 @@
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | FAIL | 2251 | 1998-12-09 | 0a8955ba | 2026-12-06 | Syntax: Install line 682: unexpected SAFE. |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | FAIL | 6269 | 1999-04-04 | 6db2cc62 | 2026-12-06 | Syntax: Install_EvilsDOOM_DEMO line 65: unexpected INCLUDE. |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS | 2214 | 1995-02-07 | 4916312d | 2026-12-06 | |
-| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS | 3133 | 1997-04-22 | c5a66eeb | 2026-12-05 | |
+| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS | 3134 | 1997-04-22 | c5a66eeb | 2026-12-06 | |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | 2934 | 2026-11-13 | d5e2cf4f | 2026-12-05 | |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | 2934 | 2026-11-13 | d5e2cf4f | 2026-12-05 | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | PASS | 2162 | 1996-06-13 | 0f775047 | 2026-12-05 | |
