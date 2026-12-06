@@ -70,7 +70,7 @@
 | [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | ? | PASS (2026-12-06) | 1776 | 1995-12-11 | | 5f33115e | |
 | [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | ? | ? (2026-12-06) | 2420 | 2008-02-09 | | a922a775 | |
 | [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS (2026-12-06) | 1821 | 1996-01-15 | | 45da7109 | |
-| [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS (2026-12-06) | 11491 | 2000-04-09 | | a9e5f916 | |
+| [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS (2026-12-06) | 11492 | 2000-04-09 | 50.11a | a9e5f916 | |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS (2026-12-06) | 11481 | 2000-08-07 | | 00d8be69 | |
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS (2026-12-06) | 13220 | 2002-05-05 | | 64614088 | |
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 9503 | 2008-02-06 | | 2d92e424 | |
