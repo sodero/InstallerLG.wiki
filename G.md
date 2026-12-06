@@ -66,7 +66,7 @@
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS (2026-12-06) | 2285 | 1997-03-28 | 1.5 | 27bdc2ad | |
 | [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2176 | 1997-06-24 | 1.3 | 53264add | |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS (2026-12-06) | 2477 | 1996-03-21 | Unknown | 3cb8e7f3 | |
-| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS (2026-12-06) | 2204 | 1996-07-17 | | b66aad98 | |
+| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS (2026-12-06) | 2205 | 1996-07-17 | 1.0a | b66aad98 | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | PASS (2026-12-06) | 2418 | 1996-07-17 | | b66aad98 | |
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS (2026-12-06) | 6765 | 1996-11-29 | | 2523fd1f | |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS (2020-04-14) | PASS (2026-12-06) | 2258 | 1998-05-30 | | 41dceaec | |
