@@ -185,7 +185,7 @@
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | PASS | 9730 | 2012-07-24 | 0d8d0b88 | 2026-12-06 | |
 | [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS | PASS | 10470 | 2014-01-07 | 9d09395c | 2026-12-06 | |
 | [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | ? | PASS | 8322 | 1995-11-29 | a6c00788 | 2026-12-06 | |
-| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL | 2537 | 1996-08-15 | 367e3cac | 2026-12-05 | Syntax: Install line 415: unexpected NOREQ. |
+| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL | 2538 | 1996-08-15 | 367e3cac | 2026-12-06 | Syntax: Install line 415: unexpected NOREQ. |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | PASS | 2416 | 1995-12-21 | 8392c38b | 2026-12-05 | |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS | 8254 | 1996-05-26 | 383cbf10 | 2026-12-05 | |
 | [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | ? | PASS | 158 | 2026-11-27 | 1036130d | 2026-12-06 | |
