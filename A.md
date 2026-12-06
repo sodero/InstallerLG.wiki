@@ -339,7 +339,7 @@
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | PASS (2026-12-06) | 7499 | 2000-05-31 | 3.2 | ace3ac92 | |
 | [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | ? | PASS (2026-12-06) | 7259 | 1997-01-10 | Unknown | e4aa6330 | |
 | [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | ? | PASS (2026-12-06) | 7346 | 1996-10-13 | Unknown | c12e2be4 | |
-| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | PASS (2026-12-06) | 7385 | 1998-03-12 | | 1e061c18 | |
+| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | ? | PASS (2026-12-06) | 7385 | 1998-03-12 | Unknown | 1e061c18 | |
 | [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 8137 | 1998-03-13 | | b7abea4c | |
 | [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | ? | PASS (2026-12-06) | 7527 | 1997-01-09 | | 104a79d4 | |
 | [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | ? | PASS (2026-12-06) | 8170 | 1996-11-01 | | 5d6d9efb | |
