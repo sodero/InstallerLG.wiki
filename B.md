@@ -89,7 +89,7 @@
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | Unknown | PASS (2026-12-06) | 6781 | 1997-03-29 | Unknown | |
 | [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2418 | 2021-11-04 | 1.2 | |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | Unknown | PASS (2026-12-06) | 2506 | 2021-11-05 | 1.2 | |
-| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | Unknown | FAIL (2026-12-06) | 8472 | 1995-04-13 | Unknown | Syntax: Install line 49: three arguments to (tackon), which takes two (the Commodore Installer stops there too, with "Too many arguments", when removing). |
+| [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | Unknown | PASS (2026-12-06) | 8472 | 1995-04-13 | Unknown | |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | Unknown | PASS (2026-12-06) | 2481 | 1999-04-22 | Unknown | |
 | [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | PASS (2020-02-08) | PASS (2026-12-06) | 2304 | 1997-03-18 | Unknown | |
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | Unknown | Unknown (2026-12-06) | 8479 | 1998-03-16 | 1.25 | |
