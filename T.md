@@ -37,7 +37,7 @@
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2556 | 2020-04-01 | 1.0 | 0a954c78 | |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | ? | PASS (2026-12-06) | 2891 | 2002-01-05 | 3.19 | fa691e8c | |
 | [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2015 | 2000-10-02 | 1.4 | eb5d2793 | |
-| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | PASS (2026-12-06) | 2495 | 2001-10-25 | | 9edf86c3 | |
+| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | PASS (2026-12-06) | 2495 | 2001-10-25 | 1.0 | 9edf86c3 | |
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | PASS (2026-12-06) | 2381 | 2003-11-09 | | 11046a61 | |
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2426 | 1997-06-07 | | 72a8655b | |
 | [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | PASS (2026-12-06) | 2159 | 1996-11-20 | | ef70fc57 | |
