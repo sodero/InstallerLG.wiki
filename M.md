@@ -288,7 +288,7 @@
 | [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS | 2138 | 2009-05-03 | 2f95e68d | 2026-12-06 | |
 | [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | PASS | 2917 | 2000-02-23 | 643f2350 | 2026-12-06 | |
 | [mbench](http://aminet.net/util/wb/mbench.lha) | ? | PASS | 2566 | 1997-07-05 | bf028531 | 2026-12-06 | |
-| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | ? | FAIL | 2618 | 1999-02-26 | e8ae145d | 2026-12-05 | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
+| [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | ? | FAIL | 2619 | 1999-02-26 | e8ae145d | 2026-12-06 | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | PASS | 2207 | 1997-10-28 | 61a2d67c | 2026-12-05 | |
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS | 2855 | 1998-01-06 | 71a91c0a | 2026-12-05 | |
 | [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | PASS | 6214 | 2019-04-21 | 465c0cf6 | 2026-12-05 | |
