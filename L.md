@@ -61,7 +61,7 @@
 | [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | ? | PASS (2026-12-06) | 3870 | 2026-07-01 | 2.4 | 4fb5c55e | |
 | [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | ? | FAIL (2026-12-06) | 339 | 2026-11-03 | 0.5 | e3f85844 | Syntax: Install line 229: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | ? | PASS (2026-12-06) | 779 | 2026-11-08 | 1.3 | d6e3c92e | |
-| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | FAIL (2026-12-06) | 1141 | 2026-12-06 | 0.5 | 1846276e | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | FAIL (2026-12-06) | 1145 | 2026-12-06 | 0.5 | 1846276e | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | FAIL (2026-12-06) | 791 | 2026-12-06 | 0.5 | beb96ed8 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | ? | FAIL (2026-12-06) | 724 | 2026-12-06 | 0.5 | 81673407 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | ? | PASS (2026-12-06) | 1467 | 2026-09-17 | 1.5 | e37bb4fa | |
