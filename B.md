@@ -75,7 +75,7 @@
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | PASS (2026-12-06) | 2974 | 1999-08-12 | 3.4 | 4c59eac4 | |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | ? | PASS (2026-12-06) | 8870 | 1996-12-30 | 1.0 | d1427314 | |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 7952 | 1998-12-13 | 2.20 | 84c2a52a | |
-| [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS (2026-12-06) | 2493 | 1994-12-09 | | 45d01460 | |
+| [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS (2026-12-06) | 2493 | 1994-12-09 | Unknown | 45d01460 | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS (2026-12-06) | 3475 | 1995-01-16 | | 5a1b63ac | |
 | [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2747 | 1997-02-07 | | c80ddd18 | |
 | [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS (2026-12-06) | 8627 | 2003-04-27 | | e0b166e0 | |
