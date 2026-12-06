@@ -69,7 +69,7 @@
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | 3501 | 2004-01-13 | 417d6cd6 | 2026-12-06 | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | ? | PASS | 1938 | 2001-03-24 | 22d4edff | 2026-12-06 | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | 2393 | 1997-05-04 | c1d3cd26 | 2026-12-05 | Syntax: Install line 27: unexpected SET. |
-| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | 2124 | 1994-09-27 | b437b20f | 2026-12-05 | |
+| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | 2125 | 1994-09-27 | b437b20f | 2026-12-06 | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | 2195 | 1998-12-04 | aef13002 | 2026-12-05 | |
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | ? | PASS | 679 | 2026-11-22 | 133fc146 | 2026-12-06 | |
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | ? | PASS | 2568 | 2022-12-05 | b40b78d0 | 2026-12-06 | |
