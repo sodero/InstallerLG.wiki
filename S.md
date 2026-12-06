@@ -341,7 +341,7 @@
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | ? | PASS (2026-12-06) | 2334 | 1995-01-05 | Unknown | 1bddaf7e | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | ? | ? | | | | | |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | PASS (2026-12-06) | 2020 | 1998-12-04 | Unknown | fc4a9da0 | |
-| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS (2026-12-06) | 2126 | 1997-03-16 | | 694949b6 | |
+| [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS (2026-12-06) | 2126 | 1997-03-16 | 3.35 | 694949b6 | |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS (2026-12-06) | 2524 | 1999-01-11 | | 38ddeb0a | |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS (2026-12-06) | 3156 | 2005-05-22 | | 156c2e76 | |
 | [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | ? | PASS (2026-12-06) | 2322 | 2021-02-09 | | 3010727a | |
