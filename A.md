@@ -195,7 +195,7 @@
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | ? | FAIL | 8096 | 1996-02-27 | d5dee0a6 | 2026-12-06 | Syntax: Install-AXsh line 76: unexpected SET. |
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | ? | PASS | 9504 | 1997-12-24 | 0ed3563d | 2026-12-06 | |
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | SUCCESS | PASS | 2587 | 2001-01-09 | 7b428d6f | 2026-12-06 | |
-| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | PASS | 11633 | 1994-06-03 | 1503219c | 2026-12-05 | |
+| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | SUCCESS | PASS | 11634 | 1994-06-03 | 1503219c | 2026-12-06 | |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | SUCCESS | PASS | 7780 | 2001-10-03 | 01515a8a | 2026-12-05 | |
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | ? | PASS | 11385 | 1997-09-17 | b9dc55c6 | 2026-12-05 | |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | ? | PASS | 9653 | 1993-07-29 | 228d9f30 | 2026-12-05 | |
