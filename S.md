@@ -145,7 +145,7 @@
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | PASS | 1842 | 1996-08-31 | 18d8b94f | 2026-12-06 | |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS | PASS | 2134 | 1996-11-04 | b100a901 | 2026-12-06 | |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | PASS | 3924 | 2001-01-08 | 8c8d3f10 | 2026-12-06 | |
-| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS | 2386 | 1995-03-03 | ea7f3687 | 2026-12-05 | |
+| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS | 2387 | 1995-03-03 | ea7f3687 | 2026-12-06 | |
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS | 2378 | 2002-01-19 | 9c35182a | 2026-12-05 | |
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | FAILURE | PASS | 3830 | 2000-07-26 | 07600e90 | 2026-12-05 | Unterminated (welcome). |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | 2003 | 2001-11-30 | 4f046309 | 2026-12-05 | |
