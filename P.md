@@ -33,7 +33,7 @@
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | PASS (2026-12-06) | 2169 | 1996-05-30 | Unknown | 6630cc6f | |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS (2026-12-06) | 2141 | 2001-11-17 | 2.2LE | 0ad3cfca | |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | ? | PASS (2026-12-06) | 2068 | 1998-07-08 | Unknown | 480b8e14 | |
-| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | PASS (2026-12-06) | 2052 | 1998-06-09 | | b0efbcac | |
+| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | ? | PASS (2026-12-06) | 2052 | 1998-06-09 | Unknown | b0efbcac | |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | SUCCESS (2020-03-15) | PASS (2026-12-06) | 1966 | 1996-04-06 | | 4496de65 | |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | ? | PASS (2026-12-06) | 2134 | 1997-05-25 | | 6ad025d2 | |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | ? | PASS (2026-12-06) | 1852 | 1999-02-15 | | 98f5f9db | |
