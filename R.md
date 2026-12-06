@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2488 | 2020-04-13 | 1.0 | 382617e3 | |
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2789 | 2000-09-05 | Unknown | 4c773638 | |
-| [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS (2026-12-06) | 2197 | 1994-04-03 | | aadc6580 | |
+| [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS (2026-12-06) | 2197 | 1994-04-03 | 1.4 | aadc6580 | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAILURE (2020-11-04) | PASS (2026-12-06) | 8829 | 1997-12-24 | | ef76c82c | Uncommented naked 'else'. |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | SUCCESS (2020-02-09) | PASS (2026-12-06) | 2294 | 2001-12-26 | | 47a8c88d | |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | ? | PASS (2026-12-06) | 1982 | 1999-12-24 | | ddb8166b | |
