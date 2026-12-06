@@ -87,7 +87,7 @@
 | [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | ? | PASS | 265 | 2026-11-29 | 04fffe70 | 2026-12-06 | |
 | [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | ? | PASS | 258 | 2026-11-29 | 325387da | 2026-12-06 | |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | 2552 | 1997-06-25 | 5d82e931 | 2026-12-06 | |
-| [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | 2785 | 2000-05-28 | 0e51f09e | 2026-12-05 | |
+| [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | 2786 | 2000-05-28 | 0e51f09e | 2026-12-06 | |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | 2018 | 1997-08-26 | 5bf9b398 | 2026-12-05 | |
 | [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | 11140 | 2019-03-04 | ce4ddd04 | 2026-12-05 | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | 6421 | 2022-07-14 | 56e554d0 | 2026-12-05 | |
