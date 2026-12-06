@@ -260,4 +260,4 @@
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | Unknown | PASS (2026-12-06) | 2564 | 2012-08-06 | 1.4 | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | Unknown | PASS (2026-12-06) | 3315 | 2009-07-19 | 7.2 | |
 | [puzle_00](http://aminet.net/game/think/puzle_00.lha) | Unknown | PASS (2026-12-06) | 1976 | 1996-06-14 | Unknown | |
-| [pv142](http://aminet.net/dev/debug/pv142.lha) | Unknown | FAIL (2026-12-06) | 2319 | 1992-11-19 | Unknown | (prompt) in (working). Syntax: InstallPV line 452: unexpected PROMPT. |
+| [pv142](http://aminet.net/dev/debug/pv142.lha) | Unknown | PASS (2026-12-06) | 2319 | 1992-11-19 | Unknown | (prompt) in (working). |
