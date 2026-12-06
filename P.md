@@ -150,7 +150,7 @@
 | [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS | 1935 | 2000-01-16 | 0ca068e7 | 2026-12-06 | |
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS | PASS | 2674 | 1996-02-06 | 201e0f5c | 2026-12-06 | |
 | [parent](http://aminet.net/util/dopus/parent.lha) | ? | PASS | 2364 | 2002-11-06 | 21168087 | 2026-12-06 | |
-| [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS | 2604 | 2012-04-08 | da73fe15 | 2026-12-05 | |
+| [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS | 2605 | 2012-04-08 | da73fe15 | 2026-12-06 | |
 | [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS | PASS | 3092 | 2010-10-17 | de6be270 | 2026-12-05 | |
 | [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS | 1855 | 1995-06-20 | a04e33b4 | 2026-12-05 | |
 | [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS | 2155 | 1997-05-12 | 234ef5a8 | 2026-12-05 | |
