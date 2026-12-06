@@ -126,7 +126,7 @@
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | ? | PASS | 5866 | 2002-09-22 | 6e00d3fe | 2026-12-06 | |
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | ? | PASS | 2857 | 1998-12-08 | f5f8a5c9 | 2026-12-06 | |
 | [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | PASS | 2209 | 1995-12-03 | 4e37084f | 2026-12-06 | |
-| [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS | 1879 | 1994-03-21 | a71f1f2f | 2026-12-05 | |
+| [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS | 1880 | 1994-03-21 | a71f1f2f | 2026-12-06 | |
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | PASS | 2154 | 2005-03-28 | 7f71e8a6 | 2026-12-05 | |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS | 2473 | 2018-04-17 | 32dea513 | 2026-12-05 | |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS | 2269 | 2005-02-18 | 2cebe22e | 2026-12-05 | |
