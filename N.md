@@ -5,7 +5,7 @@
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | ? | PASS (2026-12-06) | 2443 | 1998-09-14 | 1.0 | d3655ca0 | |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | ? | PASS (2026-12-06) | 8382 | 1998-07-14 | 43.20 | 8f603825 | |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | ? | PASS (2026-12-06) | 2516 | 1997-07-05 | 1.90 | 8c5e825d | |
-| [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2245 | 1999-08-09 | | 6c2f2845 | |
+| [NameDay](http://aminet.net/util/misc/NameDay.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2245 | 1999-08-09 | 0.3b | 6c2f2845 | |
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | ? | PASS (2026-12-06) | 2135 | 2001-03-10 | | 283fde27 | |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | ? | PASS (2026-12-06) | 2261 | 2003-12-18 | | 2ab3f4cd | |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS (2026-12-06) | 2104 | 1995-02-07 | | ec002b53 | |
