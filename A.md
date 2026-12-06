@@ -7,7 +7,7 @@
 | [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | SUCCESS (2020-10-14) | PASS (2026-12-06) | 7190 | 2020-10-13 | 1.0 | 9ee91c96 | |
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | ? | PASS (2026-12-06) | 10442 | 1997-12-24 | | a9d04073 | |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS (2026-12-06) | 10532 | 1997-12-24 | | 823154b5 | |
-| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 12256 | 1998-12-27 | | b812a402 | |
+| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 12256 | 1998-12-27 | 4.2 Release | b812a402 | |
 | [AAText](http://aminet.net/util/wb/AAText.lha) | ? | PASS (2026-12-06) | 1800 | 2026-11-15 | | 5089ca37 | |
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 12109 | 1997-02-07 | | 7f124904 | |
 | [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | ? | PASS (2026-12-06) | 9195 | 2020-05-17 | | 3dea991b | |
