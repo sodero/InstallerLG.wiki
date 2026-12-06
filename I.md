@@ -128,7 +128,7 @@
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS | 2338 | 1997-09-27 | d06f8c60 | 2026-12-06 | |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS | 2270 | 1995-03-21 | 2a05bd15 | 2026-12-06 | |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS | 5940 | 1995-10-28 | 48aca09f | 2026-12-06 | |
-| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS | 5971 | 1995-10-28 | b72df60e | 2026-12-05 | |
+| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS | 5972 | 1995-10-28 | b72df60e | 2026-12-06 | |
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | ? | PASS | 3973 | 2024-09-28 | 5237195b | 2026-12-06 | |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS | ? | | | | | |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | ? | FAIL | 7546 | 2017-03-05 | 865832ad | 2026-12-05 | Malformed if statement. Malformed procedure call. Syntax: ignition-Installation line 221: unexpected SYM, expecting ')' at '\|f-file'. |
