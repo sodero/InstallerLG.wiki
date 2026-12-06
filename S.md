@@ -267,7 +267,7 @@
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | 2073 | 2002-07-25 | 33e32bd9 | 2026-12-06 | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS | 1913 | 2002-07-25 | e4834ec8 | 2026-12-06 | |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | 2144 | 2007-12-17 | 8ef7f68a | 2026-12-06 | |
-| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | 2445 | 2002-03-11 | 6531f1d9 | 2026-12-05 | |
+| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS | PASS | 2446 | 2002-03-11 | 6531f1d9 | 2026-12-06 | |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS | 2005 | 1996-01-02 | 14050df6 | 2026-12-05 | |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS | 4149 | 1995-06-18 | 280e6a6f | 2026-12-05 | |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS | PASS | 1954 | 1996-05-03 | 27582c9d | 2026-12-05 | |
