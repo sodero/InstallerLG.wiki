@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | ? | PASS (2026-12-06) | 2637 | 2000-10-24 | Unknown | 66f4b6e1 | |
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | ? | PASS (2026-12-06) | 8371 | 1999-05-22 | Unknown | fa375cca | |
-| [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS (2020-02-21) | PASS (2026-12-06) | 2581 | 2020-02-10 | | 060f8233 | |
+| [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS (2020-02-21) | PASS (2026-12-06) | 2581 | 2020-02-10 | 1.0 | 060f8233 | |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | PASS (2026-12-06) | 2098 | 2000-05-12 | | 0cbb9f7f | |
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS (2026-12-06) | 2285 | 2003-08-24 | | 2e1b7e12 | |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2060 | 1997-12-24 | | cbc6f555 | |
