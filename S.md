@@ -267,7 +267,7 @@
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | PASS (2026-12-06) | 2075 | 2002-07-25 | Unknown | 33e32bd9 | |
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS (2026-12-06) | 1915 | 2002-07-25 | Unknown | e4834ec8 | |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS (2026-12-06) | 2147 | 2007-12-17 | Unknown | 8ef7f68a | |
-| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 2447 | 2002-03-11 | | 6531f1d9 | |
+| [Swapper](http://aminet.net/game/think/Swapper.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 2447 | 2002-03-11 | 1.0 | 6531f1d9 | |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | ? | PASS (2026-12-06) | 2006 | 1996-01-02 | | 14050df6 | |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | ? | PASS (2026-12-06) | 4152 | 1995-06-18 | | 280e6a6f | |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 1955 | 1996-05-03 | | 27582c9d | |
