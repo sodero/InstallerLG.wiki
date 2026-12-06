@@ -232,7 +232,7 @@
 | [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | ? | PASS | 2977 | 2006-01-23 | 273a3fc9 | 2026-12-06 | |
 | [StormMesa_Demos3PPC](http://aminet.net/util/libs/StormMesa_Demos3PPC.lha) | ? | PASS | 2713 | 2006-01-23 | 6893de48 | 2026-12-06 | |
 | [StormMesa_Demos468K](http://aminet.net/util/libs/StormMesa_Demos468K.lha) | ? | PASS | 2913 | 2006-01-23 | 51ad252c | 2026-12-06 | |
-| [StormMesa_Demos4PPC](http://aminet.net/util/libs/StormMesa_Demos4PPC.lha) | ? | PASS | 2667 | 2006-01-23 | b9b88cc0 | 2026-12-05 | |
+| [StormMesa_Demos4PPC](http://aminet.net/util/libs/StormMesa_Demos4PPC.lha) | ? | PASS | 2668 | 2006-01-23 | b9b88cc0 | 2026-12-06 | |
 | [StormMesa_Demos568K](http://aminet.net/util/libs/StormMesa_Demos568K.lha) | ? | PASS | 2878 | 2006-01-23 | d5e91b8a | 2026-12-05 | |
 | [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | ? | PASS | 2741 | 2006-01-23 | 2dd53093 | 2026-12-05 | |
 | [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | ? | PASS | 2871 | 2006-01-23 | 73a45a60 | 2026-12-05 | |
