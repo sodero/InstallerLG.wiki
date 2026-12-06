@@ -37,7 +37,7 @@
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | PASS (2026-12-06) | 2697 | 1999-06-02 | Unknown | aa0fec83 | |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | ? | PASS (2026-12-06) | 2516 | 1995-09-03 | Unknown | b72ceba8 | |
 | [ui125](http://aminet.net/util/misc/ui125.lha) | ? | PASS (2026-12-06) | 2754 | 1997-01-09 | Unknown | ae65e929 | |
-| [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | PASS (2026-12-06) | 2332 | 1996-05-03 | | ff809f1d | |
+| [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | PASS (2026-12-06) | 2332 | 1996-05-03 | Unknown | ff809f1d | |
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | ? | PASS (2026-12-06) | 2681 | 2005-11-24 | | 5912eaaa | |
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? (2026-12-06) | 1976 | 1994-05-19 | | 8f03972c | |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | PASS (2026-12-06) | 1815 | 1999-02-22 | | bdd2f804 | |
