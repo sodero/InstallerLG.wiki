@@ -121,7 +121,7 @@
 | [Sensei](http://aminet.net/driver/other/Sensei.lha) | ? | PASS (2026-12-06) | 3751 | 2022-12-15 | 1.6 | 247ee42c | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS (2020-10-22) | PASS (2026-12-06) | 1880 | 1997-01-24 | V1.1 | 0ac1cf4c | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS (2026-12-06) | 2253 | 1999-01-03 | 42.2 | 09aae34f | |
-| [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 4350 | 1999-02-07 | | 47daab92 | |
+| [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 4350 | 1999-02-07 | Unknown | 47daab92 | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | PASS (2026-12-06) | 2436 | 1998-02-16 | | a11924fd | |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2055 | 1995-07-20 | | 967aa06c | |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS (2026-12-06) | 7608 | 2001-03-24 | | cc7648ca | |
