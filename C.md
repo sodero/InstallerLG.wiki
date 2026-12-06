@@ -61,7 +61,7 @@
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | ? | PASS (2026-12-06) | 2219 | 1997-09-14 | Unknown | 4e2bdcff | |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | ? | PASS (2026-12-06) | 2661 | 1995-06-06 | Unknown | c6b5a6a6 | |
 | [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS (2020-09-29) | PASS (2026-12-06) | 8921 | 1997-03-06 | Unknown | c12e7ac3 | |
-| [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS (2020-07-19) | PASS (2026-12-06) | 8727 | 2003-07-20 | | ef97e738 | |
+| [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS (2020-07-19) | PASS (2026-12-06) | 8727 | 2003-07-20 | 2.0b | ef97e738 | |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 4357 | 2002-01-08 | | 7696c831 | |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS (2026-12-06) | 2009 | 1996-08-24 | | 6557e418 | |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS (2026-12-06) | 2828 | 1996-06-23 | | fb4c201d | |
