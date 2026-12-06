@@ -69,7 +69,7 @@
 | [ntfs3g.i386-aros](http://aminet.net/disk/misc/ntfs3g.i386-aros.lha) | ? | PASS | 2667 | 2026-03-04 | 283bc6f0 | 2026-12-06 | |
 | [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | ? | PASS | 1030 | 2026-03-04 | 5b9fbb8e | 2026-12-06 | |
 | [ntfs3g.x86_64-aros](http://aminet.net/disk/misc/ntfs3g.x86_64-aros.lha) | ? | PASS | 733 | 2026-03-04 | 5f3a0503 | 2026-12-06 | |
-| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | 2279 | 1994-10-17 | 02ed2b6f | 2026-12-06 | |
+| [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS | 2280 | 1994-10-17 | 02ed2b6f | 2026-12-06 | |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS | 2536 | 1996-07-14 | be0e2c18 | 2026-12-06 | |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS | 2457 | 2005-02-22 | e6744014 | 2026-12-06 | |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS | 2166 | 2001-09-14 | 8b1bca01 | 2026-12-06 | |
