@@ -304,7 +304,7 @@
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2138 | 1999-06-21 | 2.4 | f4e9f7b2 | |
 | [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS (2026-12-06) | 2287 | 1997-10-08 | V1.27 | 15b1f249 | |
 | [mfs21](http://aminet.net/disk/misc/mfs21.lha) | ? | PASS (2026-12-06) | 2760 | 1995-06-25 | Unknown | 91e6dc8d | |
-| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS (2026-12-06) | 2743 | 1996-04-02 | | 0d7f3c81 | |
+| [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | ? | PASS (2026-12-06) | 2744 | 1996-04-02 | 1.34 | 0d7f3c81 | |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | SUCCESS (2020-05-09) | ? | | | | | |
 | [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | ? | ? | | | | | |
 | [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS (2026-12-06) | 8112 | 1994-12-17 | | 2249f85a | |
