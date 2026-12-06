@@ -95,7 +95,7 @@
 | [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | PASS (2026-12-06) | 2360 | 1999-05-11 | Unknown | 67cb1ca3 | |
 | [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | PASS (2026-12-06) | 2289 | 1999-05-11 | Unknown | 1ce86552 | |
 | [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | PASS (2026-12-06) | 2024 | 1998-10-25 | Unknown | 356ab4fd | |
-| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | PASS (2026-12-06) | 2388 | 1999-05-11 | | c0251eb2 | |
+| [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | PASS (2026-12-06) | 2388 | 1999-05-11 | Unknown | c0251eb2 | |
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS (2019-09-09) | PASS (2026-12-06) | 6519 | 2002-11-24 | Unknown | bab8e391 | |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2251 | 1999-05-20 | | f79c573b | |
 | [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS (2026-12-06) | 2712 | 1997-04-24 | | 762eb47a | |
