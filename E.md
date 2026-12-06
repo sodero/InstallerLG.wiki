@@ -29,7 +29,7 @@
 | [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2256 | 1998-04-23 | Unknown | 4b378019 | |
 | [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2225 | 1998-04-23 | Unknown | 6f845042 | |
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2564 | 1996-09-01 | Unknown | 313cf2a9 | |
-| [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | PASS (2026-12-06) | 1995 | 1999-04-20 | | 5b4294b3 | |
+| [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | PASS (2026-12-06) | 1995 | 1999-04-20 | 2.01 | 5b4294b3 | |
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | PASS (2026-12-06) | 2160 | 1999-04-19 | | 550f0fcb | |
 | [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | ? | PASS (2026-12-06) | 2337 | 1995-06-28 | | 91ddd2b6 | |
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | ? | PASS (2026-12-06) | 2516 | 2007-09-23 | | eae1d500 | |
