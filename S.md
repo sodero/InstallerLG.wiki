@@ -42,7 +42,7 @@
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | PASS | 2410 | 1997-08-16 | f5d2b17b | 2026-12-06 | |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS | 2357 | 1994-12-02 | fd07d4cb | 2026-12-06 | |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS | 2344 | 2000-03-02 | d36d1dba | 2026-12-06 | |
-| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | 5578 | 2025-02-16 | 6965ea2b | 2026-12-06 | |
+| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | SUCCESS | PASS | 5580 | 2025-02-16 | 6965ea2b | 2026-12-06 | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS | PASS | 2045 | 1998-04-14 | fee83736 | 2026-12-06 | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS | PASS | 2215 | 1999-03-03 | 99cd50c5 | 2026-12-06 | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL | 6378 | 1996-01-15 | 032beebd | 2026-12-06 | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
