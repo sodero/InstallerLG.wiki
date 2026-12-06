@@ -52,7 +52,7 @@
 | [GeoWorld-Upd07](http://aminet.net/misc/edu/GeoWorld-Upd07.lha) | ? | PASS (2026-12-06) | 1951 | 1999-01-19 | Unknown | a433356c | |
 | [GeoWorld-Upd08](http://aminet.net/misc/edu/GeoWorld-Upd08.lha) | ? | PASS (2026-12-06) | 1734 | 1999-04-14 | Unknown | b0fdf397 | |
 | [GeoWorld-Upd09](http://aminet.net/misc/edu/GeoWorld-Upd09.lha) | ? | PASS (2026-12-06) | 1760 | 1999-09-02 | Unknown | 68ad2a92 | |
-| [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | ? | PASS (2026-12-06) | 1807 | 1999-11-18 | | b852f771 | |
+| [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | ? | PASS (2026-12-06) | 1807 | 1999-11-18 | Unknown | b852f771 | |
 | [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | ? | PASS (2026-12-06) | 1776 | 2000-02-20 | | d9c48645 | |
 | [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | PASS (2026-12-06) | 1761 | 2000-11-14 | | e81e2d57 | |
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | PASS (2026-12-06) | 1734 | 2002-01-27 | | 9e5b4ae8 | |
