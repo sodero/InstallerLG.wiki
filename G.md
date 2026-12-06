@@ -87,7 +87,7 @@
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS (2026-12-06) | 2282 | 1999-11-05 | 0.95b | 6bc94250 | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2542 | 2000-03-22 | 1.2 | c38e4d11 | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2632 | 2003-09-21 | 1.1 | 1038892f | |
-| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS (2026-12-06) | 2169 | 1995-12-05 | | f38306b2 | |
+| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS (2026-12-06) | 2169 | 1995-12-05 | Unknown | f38306b2 | |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2149 | 1994-05-19 | | 32a69b9b | |
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | ? | FAIL (2026-12-06) | 1957 | 2023-02-02 | | 1345d996 | Syntax: Rozpakuj line 215: unexpected ')', expecting end of file. |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS (2026-12-06) | 2636 | 1998-01-09 | | 71e68268 | |
