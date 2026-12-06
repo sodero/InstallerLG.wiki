@@ -65,7 +65,7 @@
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | 2080 | 1998-10-21 | cc80b0d5 | 2026-12-06 | |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS | PASS | 3472 | 2007-10-10 | a73ebeef | 2026-12-06 | |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS | 3691 | 1993-11-13 | af2c5d1a | 2026-12-06 | |
-| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | FAIL | 2603 | 1995-11-17 | e140d502 | 2026-12-06 | Syntax: Install-ParNFS line 64: unexpected '(', expecting ')'. |
+| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | PASS | 2604 | 1995-11-17 | e140d502 | 2026-12-06 | |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS | 3755 | 2002-01-07 | fa212bf4 | 2026-12-06 | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | 2126 | 1995-05-31 | 20da10c8 | 2026-12-06 | |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | 2287 | 2020-04-04 | d2b899a4 | 2026-12-06 | |
