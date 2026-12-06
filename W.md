@@ -85,7 +85,7 @@
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS | 6670 | 2012-09-26 | 547275b8 | 2026-12-06 | |
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | ? | PASS | 366 | 2026-11-29 | 6c70f08e | 2026-12-06 | |
 | [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | ? | PASS | 267 | 2026-11-29 | 04fffe70 | 2026-12-06 | |
-| [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | ? | PASS | 258 | 2026-11-29 | 325387da | 2026-12-06 | |
+| [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | ? | PASS | 260 | 2026-11-29 | 325387da | 2026-12-06 | |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | ? | PASS | 2552 | 1997-06-25 | 5d82e931 | 2026-12-06 | |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | 2786 | 2000-05-28 | 0e51f09e | 2026-12-06 | |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | 2019 | 1997-08-26 | 5bf9b398 | 2026-12-06 | |
