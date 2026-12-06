@@ -45,7 +45,7 @@
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | PASS (2019-07-28) | PASS (2026-12-06) | 5580 | 2025-02-16 | 0.6 | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2045 | 1998-04-14 | Unknown | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2215 | 1999-03-03 | 6.1c | |
-| [ST210](http://aminet.net/driver/print/ST210.lha) | Unknown | FAIL (2026-12-06) | 6380 | 1996-01-15 | 2.10b | Syntax: Install-StudioUpdate line 461: misplaced parenthesis passes the 1 meant for (=) to (exists), which the Commodore Installer also rejects at run time. |
+| [ST210](http://aminet.net/driver/print/ST210.lha) | Unknown | PASS (2026-12-06) | 6380 | 1996-01-15 | 2.10b | |
 | [ST25th-Patch](http://aminet.net/game/patch/ST25th-Patch.lha) | Unknown | PASS (2026-12-06) | 312 | 2026-10-03 | 1.2 | |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | Unknown | PASS (2026-12-06) | 2429 | 1998-05-02 | 3.2b | |
 | [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | Unknown | PASS (2026-12-06) | 2581 | 1998-07-08 | 3.3b | |
