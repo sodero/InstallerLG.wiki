@@ -253,7 +253,7 @@
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS (2020-08-22) | ? | | | | | |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS (2026-12-06) | 2385 | 1996-03-14 | Unknown | f7fbaf62 | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2262 | 1999-06-17 | Unknown | cae2fb65 | |
-| [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | PASS (2026-12-06) | 2031 | 1994-02-21 | | 699bcd79 | |
+| [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | PASS (2026-12-06) | 2031 | 1994-02-21 | Unknown | 699bcd79 | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2158 | 1999-10-13 | | cd398efa | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS (2026-12-06) | 2573 | 1998-03-08 | | 57a36b50 | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2833 | 2003-01-01 | | 017707db | |
