@@ -3,7 +3,7 @@
 | [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | ? | FAIL | 2103 | 1996-08-02 | 15f261ff | 2026-12-06 | Syntax: Install_W-INFO_d line 20: unexpected SET. (+1 more) |
 | [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | SUCCESS | PASS | 3161 | 2001-02-10 | 3d9462cf | 2026-12-06 | |
 | [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | SUCCESS | PASS | 2358 | 1999-05-23 | 6e650315 | 2026-12-06 | |
-| [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS | 2274 | 2002-01-27 | a116b514 | 2026-12-05 | |
+| [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | ? | PASS | 2277 | 2002-01-27 | a116b514 | 2026-12-06 | |
 | [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | ? | PASS | 2427 | 2000-07-17 | 3a6e7264 | 2026-12-05 | |
 | [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | PASS | 2324 | 2000-05-17 | f2b429ed | 2026-12-05 | |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | PASS | 3173 | 2000-04-12 | 2eccee27 | 2026-12-05 | |
