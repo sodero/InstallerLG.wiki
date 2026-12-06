@@ -90,7 +90,7 @@
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS (2026-12-06) | 1964 | 2001-06-01 | 1.0 | 6cbe9e11 | |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS (2026-12-06) | 1991 | 1998-03-14 | 3.3 | 09c5979d | |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS (2026-12-06) | 2517 | 1998-10-22 | 3.5 | 86d6ab45 | |
-| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | PASS (2026-12-06) | 2156 | 2000-12-06 | | 3340c1c0 | |
+| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | PASS (2026-12-06) | 2156 | 2000-12-06 | Unknown | 3340c1c0 | |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 6796 | 1995-11-24 | | cbcb9ef5 | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 3222 | 1996-02-07 | | 7dabe474 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS (2026-12-06) | 1978 | 1995-02-03 | | ae569f44 | |
