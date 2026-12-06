@@ -1,7 +1,7 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
 | [H2_Big_Data](http://aminet.net/game/shoot/H2_Big_Data.lha) | ? | PASS | 6393 | 2024-04-29 | 7de42c63 | 2026-12-06 | |
-| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS | 2101 | 1998-11-23 | 28de39b9 | 2026-12-05 | |
+| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS | 2102 | 1998-11-23 | 28de39b9 | 2026-12-06 | |
 | [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | FAIL | 2319 | 1996-04-11 | 0288b69a | 2026-12-06 | Syntax: Install-HDEnv line 135: unexpected SYM at 'newnam'. |
 | [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | PASS | 2131 | 1995-06-25 | 4b444aa5 | 2026-12-05 | |
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS | 3206 | 2020-09-07 | 434b003e | 2026-12-05 | |
