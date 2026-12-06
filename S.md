@@ -304,7 +304,7 @@
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | 2122 | 1999-03-21 | 764ef246 | 2026-12-06 | |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | ? | PASS | 2620 | 2002-05-24 | ace35ab1 | 2026-12-06 | |
 | [select18](http://aminet.net/util/cli/select18.lha) | ? | PASS | 2185 | 1997-07-29 | 2cdc1237 | 2026-12-06 | |
-| [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS | 2323 | 2001-01-24 | 0d397a1f | 2026-12-05 | |
+| [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS | 2325 | 2001-01-24 | 0d397a1f | 2026-12-06 | |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS | PASS | 2557 | 2020-04-08 | a52edd44 | 2026-12-05 | |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS | 3777 | 2007-08-23 | d12ce953 | 2026-12-05 | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | FAIL | 2062 | 1998-01-22 | aa767090 | 2026-12-05 | Syntax: Install_SFTrans line 297: unexpected SET. |
