@@ -36,7 +36,7 @@
 | [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | ? | PASS | 2902 | 2007-05-03 | d3bae6e0 | 2026-12-06 | |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | 2547 | 2007-04-04 | fff76bd0 | 2026-12-06 | |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | PASS | 2830 | 2007-02-16 | e8f1f207 | 2026-12-06 | |
-| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | 2413 | 2006-11-12 | de37a4ed | 2026-12-06 | |
+| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | 2415 | 2006-11-12 | de37a4ed | 2026-12-06 | |
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS | 2476 | 2007-04-06 | 2fe92810 | 2026-12-06 | |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS | 2650 | 2007-03-12 | 15f33d8d | 2026-12-06 | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS | 2413 | 2006-06-10 | 792e63f1 | 2026-12-06 | |
