@@ -87,7 +87,7 @@
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | PASS | 1897 | 1997-08-20 | 0a1e482e | 2026-12-06 | |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | PASS | 2540 | 2004-04-12 | e3d9dd0c | 2026-12-06 | |
 | [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | ? | PASS | 294 | 2026-11-30 | d2f1bc5c | 2026-12-06 | |
-| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | 1976 | 1995-12-06 | b1900193 | 2026-12-05 | |
+| [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS | 1977 | 1995-12-06 | b1900193 | 2026-12-06 | |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS | 2046 | 1997-12-24 | 273ee546 | 2026-12-05 | |
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS | ? | 2857 | 2001-08-05 | 6adae758 | 2026-12-05 | |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | PASS | 2183 | 1998-09-15 | f02aff20 | 2026-12-05 | |
