@@ -147,7 +147,7 @@
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS | PASS | 3924 | 2001-01-08 | 8c8d3f10 | 2026-12-06 | |
 | [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | ? | PASS | 2387 | 1995-03-03 | ea7f3687 | 2026-12-06 | |
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | ? | PASS | 2381 | 2002-01-19 | 9c35182a | 2026-12-06 | |
-| [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | ? | PASS | 3834 | 2000-07-26 | 07600e90 | 2026-12-06 | Unterminated (welcome). |
+| [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | ? | PASS | 3834 | 2000-07-26 | 07600e90 | 2026-12-06 | |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | ? | PASS | 2004 | 2001-11-30 | 4f046309 | 2026-12-06 | |
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | ? | PASS | 2083 | 1997-12-24 | 7191c490 | 2026-12-06 | |
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | SUCCESS | PASS | 2536 | 1998-10-21 | 04e0c8ce | 2026-12-06 | |
