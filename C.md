@@ -95,7 +95,7 @@
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | 3220 | 1996-02-07 | 7dabe474 | 2026-12-06 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | 1977 | 1995-02-03 | ae569f44 | 2026-12-06 | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | 2502 | 1996-10-03 | 226fb315 | 2026-12-06 | |
-| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | 2584 | 1997-04-09 | 0fe8128d | 2026-12-05 | Syntax: Install line 63: unexpected DEST, expecting ALL. |
+| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | 2585 | 1997-04-09 | 0fe8128d | 2026-12-06 | Syntax: Install line 63: unexpected DEST, expecting ALL. |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS | PASS | 2148 | 1997-12-24 | 717deb78 | 2026-12-05 | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS | 2354 | 2001-02-04 | a5a7dca7 | 2026-12-05 | |
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | ? | PASS | 2483 | 2025-05-17 | 493fa2e2 | 2026-12-06 | |
