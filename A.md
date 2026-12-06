@@ -435,7 +435,7 @@
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | 2608 | 2011-07-07 | ae138dba | 2026-12-06 | |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | 6149 | 2011-07-07 | c1a98480 | 2026-12-06 | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | 6049 | 2026-07-11 | 19117ae3 | 2026-12-06 | |
-| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | 3425 | 2003-06-22 | 4c767335 | 2026-12-05 | |
+| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | 3426 | 2003-06-22 | 4c767335 | 2026-12-06 | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | 7683 | 1998-04-18 | 7be87757 | 2026-12-05 | |
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | ? | 3220 | 1998-07-09 | 6d23b4f4 | 2026-12-05 | |
 | [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | 8868 | 1996-12-18 | 0e315f0e | 2026-12-05 | |
