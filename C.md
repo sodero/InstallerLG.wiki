@@ -83,7 +83,7 @@
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | ? | PASS | 2373 | 1997-01-28 | bf32330a | 2026-12-06 | |
 | [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | ? | PASS | 2571 | 2000-04-07 | 32fec9c9 | 2026-12-06 | |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS | 2044 | 1998-02-02 | 7df8ef3e | 2026-12-06 | |
-| [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS | PASS | 2169 | 1995-11-07 | ea41ce92 | 2026-12-05 | |
+| [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS | PASS | 2171 | 1995-11-07 | ea41ce92 | 2026-12-06 | |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS | 2315 | 1994-07-10 | 2b14e154 | 2026-12-05 | |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS | 2652 | 1995-03-29 | 36fb8db7 | 2026-12-05 | |
 | [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | ? | PASS | 656 | 2026-04-21 | 520d3e3a | 2026-12-06 | |
