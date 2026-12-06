@@ -439,7 +439,7 @@
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | PASS (2026-12-06) | 3221 | 1998-07-09 | Unknown | f0af3927 | |
 | [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS (2026-12-06) | 8871 | 1996-12-18 | Unknown | 0e315f0e | |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS (2026-12-06) | 9033 | 1997-04-07 | 2.6 | 455de4d8 | |
-| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS (2026-12-06) | 8943 | 1997-04-09 | | 73684951 | |
+| [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS (2026-12-06) | 8943 | 1997-04-09 | 2.8 | 73684951 | |
 | [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | ? | PASS (2026-12-06) | 9019 | 1997-05-15 | | ce7bc69b | |
 | [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | ? | PASS (2026-12-06) | 10049 | 1998-08-09 | | 888ca2ba | |
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | ? | PASS (2026-12-06) | 2198 | 1997-05-21 | | 7369a194 | |
