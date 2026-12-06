@@ -39,7 +39,7 @@
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS | 9964 | 1997-12-10 | 6a459c15 | 2026-12-06 | |
 | [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | SUCCESS | PASS | 10407 | 1997-12-30 | f3c46bca | 2026-12-06 | |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | ? | PASS | 8083 | 1993-12-20 | 8b0f3b93 | 2026-12-05 | |
-| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | 8081 | 1993-12-20 | cd994301 | 2026-12-05 | |
+| [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS | 8082 | 1993-12-20 | cd994301 | 2026-12-06 | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS | 9213 | 1995-03-19 | 9be8ee44 | 2026-12-05 | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS | 9999 | 1996-08-27 | 962060a4 | 2026-12-05 | |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | 9109 | 2000-01-04 | 8335675a | 2026-12-05 | |
