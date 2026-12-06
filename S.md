@@ -284,7 +284,7 @@
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3064 | 2015-03-27 | 4.31 | 3c476f28 | |
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | ? | PASS (2026-12-06) | 4516 | 2008-07-13 | 2.99 | 5a3cc695 | |
 | [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | ? | PASS (2026-12-06) | 3891 | 1996-11-15 | Unknown | a7abdb0c | |
-| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2409 | 2001-03-13 | | 637479a1 | |
+| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2409 | 2001-03-13 | Unknown | 637479a1 | |
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2374 | 2001-12-30 | | 6553d3fe | |
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS (2026-12-06) | 2277 | 1996-09-04 | | ba811f97 | |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS (2026-12-06) | 2132 | 1997-04-27 | | a05b8ba0 | |
