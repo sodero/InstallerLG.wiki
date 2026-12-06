@@ -12,7 +12,7 @@
 | [VS122](http://aminet.net/util/misc/VS122.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2645 | 1994-12-16 | Unknown | 030a7b8f | |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | PASS (2026-12-06) | 2035 | 1995-11-03 | Unknown | 27aa60c8 | |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS (2026-12-06) | 2505 | 1997-11-10 | 3.0 | 3158d0a8 | |
-| [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2036 | 1996-02-10 | | efa49835 | |
+| [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2036 | 1996-02-10 | Unknown | efa49835 | |
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS (2026-12-06) | 2801 | 2002-12-15 | | 67a043df | |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | PASS (2026-12-06) | 2514 | 1996-08-30 | | 7d2ffa72 | |
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS (2026-12-06) | 1937 | 1995-05-12 | | 8db94704 | |
