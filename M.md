@@ -107,7 +107,7 @@
 | [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | ? | PASS | 116 | 2026-12-06 | c6842ce0 | 2026-12-06 | |
 | [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | ? | PASS | 268 | 2026-12-06 | 520b6919 | 2026-12-06 | |
 | [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | ? | PASS | 143 | 2026-12-06 | 3968e831 | 2026-12-06 | |
-| [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | ? | PASS | 135 | 2026-12-06 | 13133fdf | 2026-12-06 | |
+| [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | ? | PASS | 137 | 2026-12-06 | 13133fdf | 2026-12-06 | |
 | [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | ? | PASS | 91 | 2026-12-06 | 2b71aadb | 2026-12-06 | |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | PASS | 2854 | 1997-11-13 | 18e649aa | 2026-12-06 | |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS | 2079 | 2001-02-23 | 0262d185 | 2026-12-06 | |
