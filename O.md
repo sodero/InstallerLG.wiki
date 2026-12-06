@@ -38,7 +38,7 @@
 | [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | ? | PASS (2026-12-06) | 574 | 2026-08-18 | 1.0 | e21a3e1e | |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS (2026-12-06) | 2193 | 1995-02-17 | Unknown | 75906e54 | |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | PASS (2026-12-06) | 3028 | 1998-02-08 | 1.06 | a27d0913 | |
-| [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | ? | PASS (2026-12-06) | 160 | 2026-11-24 | | 70d7eb6c | |
+| [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | ? | PASS (2026-12-06) | 161 | 2026-11-24 | 2.0 | 70d7eb6c | |
 | [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | ? | PASS (2026-12-06) | 6607 | 2026-10-22 | | 9d360a59 | |
 | [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS (2026-12-06) | 3218 | 1998-05-25 | | 6cfda028 | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2030 | 1996-06-24 | | eeb71c48 | |
