@@ -375,5 +375,5 @@
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS (2026-12-06) | 2192 | 1997-10-07 | Unknown | 2bee7f50 | |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS (2026-12-06) | 2250 | 1998-02-23 | Unknown | b6565348 | |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS (2026-12-06) | 2292 | 1998-07-09 | Unknown | 1835dc44 | |
-| [sylpheed](http://aminet.net/comm/mail/sylpheed.lha) | ? | PASS (2026-12-06) | 2308 | 2023-08-13 | | f5cd0aa8 | |
+| [sylpheed](http://aminet.net/comm/mail/sylpheed.lha) | ? | PASS (2026-12-06) | 2309 | 2023-08-13 | 3.7.0 | f5cd0aa8 | |
 | [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS (2026-12-06) | 2011 | 1999-10-28 | Unknown | d6f4dc2d | |
