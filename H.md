@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [H2_Big_Data](http://aminet.net/game/shoot/H2_Big_Data.lha) | ? | PASS (2026-12-06) | 6394 | 2024-04-29 | | 7de42c63 | |
 | [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS (2026-12-06) | 2105 | 1998-11-23 | | 28de39b9 | |
-| [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | PASS (2026-12-06) | 2322 | 1996-04-11 | | 0288b69a | |
+| [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | PASS (2026-12-06) | 2322 | 1996-04-11 | Unknown | 0288b69a | |
 | [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | PASS (2026-12-06) | 2132 | 1995-06-25 | | 4b444aa5 | |
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS (2026-12-06) | 3208 | 2020-09-07 | | 434b003e | |
 | [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS (2026-12-06) | 2200 | 1995-09-03 | | 9627e99b | |
