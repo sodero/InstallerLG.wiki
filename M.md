@@ -251,7 +251,7 @@
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS (2026-12-06) | 1909 | 1994-11-30 | 1.1 | 2cd4fe98 | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 5875 | 2011-04-30 | 1.71 | b0c47678 | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS (2020-08-22) | ? | | | | | |
-| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS (2026-12-06) | 2385 | 1996-03-14 | | f7fbaf62 | |
+| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS (2026-12-06) | 2385 | 1996-03-14 | Unknown | f7fbaf62 | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2262 | 1999-06-17 | | cae2fb65 | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | PASS (2026-12-06) | 2031 | 1994-02-21 | | 699bcd79 | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2158 | 1999-10-13 | | cd398efa | |
