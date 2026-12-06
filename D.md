@@ -121,7 +121,7 @@
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | PASS (2026-12-06) | 2842 | 1999-01-30 | 2.9 | 67128433 | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | PASS (2026-12-06) | 3266 | 1997-12-27 | 1.4 | 6c16f028 | |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | PASS (2026-12-06) | 2333 | 1999-01-30 | Unknown | 276d7156 | |
-| [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | PASS (2026-12-06) | 2313 | 1996-05-21 | | 5bef31a2 | |
+| [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | PASS (2026-12-06) | 2313 | 1996-05-21 | Unknown | 5bef31a2 | |
 | [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | ? | PASS (2026-12-06) | 2303 | 1995-07-09 | | 9c64b7db | |
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | ? | PASS (2026-12-06) | 2268 | 1996-05-21 | | 815af6b0 | |
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | ? | PASS (2026-12-06) | 2286 | 1995-06-06 | | 1dd11a81 | |
