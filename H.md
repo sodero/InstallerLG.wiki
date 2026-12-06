@@ -39,7 +39,7 @@
 | [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 8877 | 2024-10-09 | 1.5 | 2b9ef64c | |
 | [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 9264 | 2015-07-31 | 1.2 | 0c4a8a9e | |
 | [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 9006 | 2026-05-25 | 1.2 | 94c7dbbc | |
-| [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 9485 | 2026-05-03 | | d35b13ca | |
+| [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 9485 | 2026-05-03 | 2.0 | d35b13ca | |
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 8580 | 2023-05-22 | | 37f6d790 | |
 | [HWP_PDF](http://aminet.net/dev/hwood/HWP_PDF.lha) | ? | PASS (2026-12-06) | 1739 | 2026-03-22 | | 6f20d2a1 | |
 | [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | ? | PASS (2026-12-06) | 4016 | 2024-10-01 | | e6343d60 | |
