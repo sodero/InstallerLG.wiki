@@ -135,7 +135,7 @@
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | 10105 | 2019-01-27 | f36bf44c | 2026-12-06 | |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | 2406 | 2006-02-02 | f65360a4 | 2026-12-06 | |
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | 2252 | 1994-03-03 | cd0827b6 | 2026-12-06 | |
-| [evo](http://aminet.net/dev/e/evo.lha) | ? | FAIL | 6720 | 2026-12-01 | e46a929e | 2026-12-06 | Syntax: E-VO_Install line 57: unexpected SET. |
+| [evo](http://aminet.net/dev/e/evo.lha) | ? | FAIL | 6722 | 2026-12-01 | e46a929e | 2026-12-06 | Syntax: E-VO_Install line 57: unexpected SET. |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | 2106 | 1996-07-05 | b5197d34 | 2026-12-05 | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS | 2218 | 1995-07-06 | d937b568 | 2026-12-05 | |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | FAIL | 2475 | 2000-04-16 | 72505762 | 2026-12-05 | Syntax: Execute64.install line 559: unexpected INFOS, expecting ALL. |
