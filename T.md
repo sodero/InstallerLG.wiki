@@ -123,7 +123,7 @@
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | ? | PASS (2026-12-06) | 2280 | 2003-11-09 | 2.5 | 61d6028b | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | ? | PASS (2026-12-06) | 2000 | 1998-01-07 | 1.1 | fcef69c5 | |
 | [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | ? | PASS (2026-12-06) | 2469 | 2021-03-16 | 1.0 | 99772636 | |
-| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | PASS (2026-12-06) | 1952 | 1998-05-28 | | f656d540 | |
+| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | ? | PASS (2026-12-06) | 1952 | 1998-05-28 | Unknown | f656d540 | |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | ? | PASS (2026-12-06) | 2978 | 1997-03-02 | | 76b7f2b9 | |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | ? | PASS (2026-12-06) | 2896 | 1996-11-17 | | 84d735be | |
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | ? | PASS (2026-12-06) | 1950 | 1995-08-24 | | d2ba1bfe | |
