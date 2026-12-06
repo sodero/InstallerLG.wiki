@@ -389,7 +389,7 @@
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | 9722 | 2000-10-04 | b1dbdff1 | 2026-12-06 | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | 10462 | 1998-01-26 | bd254c46 | 2026-12-06 | |
 | [afind](http://aminet.net/util/misc/afind.lha) | ? | PASS | 11998 | 2003-04-27 | 45f73496 | 2026-12-06 | (infos) in (copyfiles). |
-| [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS | 9485 | 1994-07-25 | 2a8b0663 | 2026-12-06 | |
+| [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS | 9487 | 1994-07-25 | 2a8b0663 | 2026-12-06 | |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS | 25076 | 2008-12-04 | eed8202c | 2026-12-06 | |
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS | PASS | 11896 | 2005-12-30 | 7013c271 | 2026-12-06 | |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS | 10394 | 2002-06-16 | 964fa047 | 2026-12-06 | |
