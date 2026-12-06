@@ -88,7 +88,7 @@
 | [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | PASS (2026-12-06) | 2195 | 1998-11-24 | Unknown | fef5aad7 | |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS (2026-12-06) | 2036 | 2000-08-25 | 0.1b | 975e63c5 | |
 | [HuntnGather](http://aminet.net/util/dir/HuntnGather.lha) | ? | PASS (2026-12-06) | 3356 | 2021-12-10 | 1.7.7 | a674291e | |
-| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2161 | 1999-06-01 | | 6a6e2f91 | |
+| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2161 | 1999-06-01 | 2.15 | 6a6e2f91 | |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | PASS (2026-12-06) | 2833 | 1999-08-18 | | 53165a28 | |
 | [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | ? | PASS (2026-12-06) | 1909 | 1999-08-18 | | 346bb8d3 | |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | ? | PASS (2026-12-06) | 1861 | 1999-09-01 | | e8479668 | |
