@@ -135,7 +135,7 @@
 | [AmiNetXDuo-1.0.0-rc7](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc7.lha) | ? | PASS | 608 | 2026-11-20 | c3a55ae0 | 2026-12-06 | |
 | [AmiNotis](http://aminet.net/util/wb/AmiNotis.lha) | ? | PASS | 136 | 2026-12-01 | 4acee841 | 2026-12-06 | |
 | [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | ? | PASS | 398 | 2026-11-20 | 2eafe0d5 | 2026-12-06 | |
-| [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | ? | PASS | 643 | 2026-12-01 | a41baf21 | 2026-12-06 | |
+| [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | ? | PASS | 645 | 2026-12-01 | a41baf21 | 2026-12-06 | |
 | [AmiSSL-v5-OS3](http://aminet.net/util/libs/AmiSSL-v5-OS3.lha) | ? | PASS | 24870 | 2026-04-09 | 722476cf | 2026-12-06 | |
 | [AmiSSL-v5-OS4](http://aminet.net/util/libs/AmiSSL-v5-OS4.lha) | ? | PASS | 8503 | 2026-04-09 | c9f3d80b | 2026-12-06 | |
 | [AmiSSL-v6-OS3](http://aminet.net/util/libs/AmiSSL-v6-OS3.lha) | ? | PASS | 1426 | 2026-12-02 | fc233211 | 2026-12-06 | |
