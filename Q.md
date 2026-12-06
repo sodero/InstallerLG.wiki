@@ -32,5 +32,5 @@
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | ? | PASS (2026-12-06) | 2654 | 2002-08-18 | Unknown | 688c1168 | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | ? | PASS (2026-12-06) | 2903 | 2011-11-24 | 2.6 | f10fe0fa | |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | ? | PASS (2026-12-06) | 1947 | 1993-09-03 | Unknown | e128b802 | |
-| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | PASS (2026-12-06) | 2001 | 1999-05-24 | | a3883ef1 | |
+| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | ? | PASS (2026-12-06) | 2001 | 1999-05-24 | Unknown | a3883ef1 | |
 | [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | ? | PASS (2026-12-06) | 1929 | 1996-03-24 | | 8fc65bfa | |
