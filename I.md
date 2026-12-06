@@ -121,7 +121,7 @@
 | [iGame-v2.1](http://aminet.net/util/misc/iGame-v2.1.lha) | ? | PASS (2026-12-06) | 4489 | 2022-06-05 | 2.1 | 9fe1012a | |
 | [icdb](http://aminet.net/biz/dbase/icdb.lha) | ? | PASS (2026-12-06) | 2248 | 1997-02-27 | V1.35 (2/97) | 947e6e78 | |
 | [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | PASS (2026-12-06) | 2594 | 1997-03-18 | Unknown | 31a1f817 | |
-| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS (2026-12-06) | 2915 | 2010-11-29 | | 7dc177e3 | |
+| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS (2026-12-06) | 2915 | 2010-11-29 | 1.1 (libiconv 1.13.1) | 7dc177e3 | |
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS (2026-12-06) | 1939 | 1999-02-20 | | 6b8ec716 | |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | PASS (2026-12-06) | 2441 | 1998-07-09 | | ee633832 | |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? (2026-12-06) | 2543 | 1997-09-01 | | fdeb85d3 | |
