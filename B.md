@@ -50,8 +50,8 @@
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS | PASS | 2456 | 1997-12-05 | 3567c96c | 2026-12-06 | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | PASS | 10719 | 1997-12-04 | 1b961d1e | 2026-12-06 | |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS | 7550 | 1993-08-17 | 16f6d7cc | 2026-12-06 | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | PASS | 9216 | 1997-05-28 | 28c3a78f | 2026-12-05 | |
-| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | 9216 | 1997-05-28 | 28c3a78f | 2026-12-05 | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | ? | PASS | 9217 | 1997-05-28 | 28c3a78f | 2026-12-06 | |
+| [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS | PASS | 9217 | 1997-05-28 | 28c3a78f | 2026-12-06 | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS | PASS | 9162 | 1997-03-15 | b3f54d02 | 2026-12-05 | |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | ? | FAIL | 10126 | 2008-12-05 | 806c0c87 | 2026-12-05 | Options in (choices). Syntax: cgxv3_install line 602: unexpected PROMPT. |
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS | 7741 | 1996-05-24 | b977821b | 2026-12-05 | |
