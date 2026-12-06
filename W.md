@@ -25,7 +25,7 @@
 | [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | SUCCESS | PASS | 6461 | 2020-05-10 | 4172ec85 | 2026-12-06 | |
 | [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | SUCCESS | PASS | 6078 | 2023-05-21 | 47e23d44 | 2026-12-06 | |
 | [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | SUCCESS | PASS | 10027 | 2022-10-09 | 5bec9b3a | 2026-12-06 | |
-| [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | SUCCESS | PASS | 4291 | 2009-03-16 | 8c84eb5a | 2026-12-05 | |
+| [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | SUCCESS | PASS | 4292 | 2009-03-16 | 8c84eb5a | 2026-12-06 | |
 | [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | SUCCESS | PASS | 4453 | 2020-05-10 | e89f69ff | 2026-12-05 | |
 | [WarpPNGdt](http://aminet.net/util/dtype/WarpPNGdt.lha) | SUCCESS | PASS | 12362 | 2023-05-09 | d1126194 | 2026-12-05 | |
 | [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | SUCCESS | PASS | 5968 | 2021-10-28 | 45d384ea | 2026-12-05 | |
