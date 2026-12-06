@@ -76,7 +76,7 @@
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2107 | 2002-08-06 | 1.1 | 5ae201ad | |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 7781 | 2022-05-01 | 1.01 | f865cba1 | |
 | [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | ? | PASS (2026-12-06) | 2321 | 1994-09-16 | Unknown | cfff50d4 | |
-| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS (2026-12-06) | 2458 | 1998-12-19 | | 5c5f68c6 | |
+| [lazymines](http://aminet.net/game/think/lazymines.lha) | ? | PASS (2026-12-06) | 2458 | 1998-12-19 | 3.2 | 5c5f68c6 | |
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 2343 | 2016-08-18 | | e6804d74 | |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | PASS (2026-12-06) | 2072 | 1996-06-06 | | ba9e3b0c | |
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS (2026-12-06) | 1907 | 2000-06-21 | | 3815c8e5 | |
