@@ -263,7 +263,7 @@
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | PASS | 2544 | 2001-01-31 | 350bbc9d | 2026-12-06 | |
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | FAIL | 1763 | 1999-07-02 | c3e287b1 | 2026-12-06 | Syntax: Install_SViewII line 157: unexpected SET. (+1 more) |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS | 1692 | 1999-07-02 | c6b7b9e1 | 2026-12-06 | |
-| [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS | 1670 | 1998-08-24 | 8814759b | 2026-12-05 | |
+| [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS | 1671 | 1998-08-24 | 8814759b | 2026-12-06 | |
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | 2072 | 2002-07-25 | 33e32bd9 | 2026-12-05 | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | ? | PASS | 1912 | 2002-07-25 | e4834ec8 | 2026-12-05 | |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | ? | PASS | 2143 | 2007-12-17 | 8ef7f68a | 2026-12-05 | |
