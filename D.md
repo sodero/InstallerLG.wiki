@@ -16,7 +16,7 @@
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS (2026-12-06) | 2490 | 2004-02-22 | Unknown | 21bedd63 | |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | ? | PASS (2026-12-06) | 654 | 2026-10-07 | Unknown | f6fc96ef | |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | ? | PASS (2026-12-06) | 424 | 2026-11-30 | | 222bc192 | |
-| [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | ? | PASS (2026-12-06) | 274 | 2026-11-13 | | 5d4b29a4 | |
+| [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | ? | PASS (2026-12-06) | 274 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 | 5d4b29a4 | |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | ? | PASS (2026-12-06) | 876 | 2026-11-13 | | 1d6ce7fe | |
 | [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | ? | PASS (2026-12-06) | 385 | 2026-12-06 | | 8d60aed9 | |
 | [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | ? | PASS (2026-12-06) | 450 | 2026-12-06 | | 97b2000b | |
