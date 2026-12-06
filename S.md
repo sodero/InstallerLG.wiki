@@ -183,7 +183,7 @@
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 2796 | 2020-03-18 | 1.2 | 353f21eb | |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3758 | 1997-07-09 | Unknown | 470b65eb | |
 | [SoundBox_FR](http://aminet.net/mus/misc/SoundBox_FR.lha) | ? | PASS (2026-12-06) | 2171 | 2020-12-11 | 0.12 | a2181c9d | |
-| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 2628 | 2020-03-25 | | fc4074ac | |
+| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 2628 | 2020-03-25 | 1.0 | fc4074ac | |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2750 | 1997-05-12 | | f92823cb | |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2063 | 1996-08-10 | | a64e6595 | |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2415 | 1997-06-06 | | 3f227fd1 | |
