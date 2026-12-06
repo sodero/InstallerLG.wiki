@@ -9,7 +9,7 @@
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | FAIL (2026-12-06) | 8435 | 2014-04-19 | 2.9p1 | 2df01172 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
 | [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | ? | FAIL (2026-12-06) | 7109 | 2014-04-19 | 2.9p1 | 65faea57 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | FAIL (2026-12-06) | 7041 | 2014-04-19 | 2.9p1 | db652d60 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
-| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS (2026-12-06) | 2410 | 2001-04-18 | | 196f1217 | |
+| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS (2026-12-06) | 2410 | 2001-04-18 | 1.0 | 196f1217 | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS (2026-12-06) | 2509 | 2002-07-13 | | ee76b755 | |
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS (2026-12-06) | 2807 | 2002-05-11 | | 54593604 | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS (2026-12-06) | 2873 | 1999-03-19 | | a128c6e0 | |
