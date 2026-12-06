@@ -23,7 +23,7 @@
 | [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | ? | PASS (2026-12-06) | 2353 | 2020-05-18 | Unknown | 7b039064 | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 1877 | 1999-02-15 | 2.0 | 0162c421 | |
 | [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | ? | PASS (2026-12-06) | 683 | 2026-11-27 | 0.20 | 70b45e1e | |
-| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS (2026-12-06) | 2057 | 2000-02-05 | | c67a0edb | |
+| [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS (2026-12-06) | 2057 | 2000-02-05 | Unknown | c67a0edb | |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | ? | PASS (2026-12-06) | 2311 | 2000-05-03 | | 6f657964 | |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2857 | 2000-09-11 | | dca1b86c | |
 | [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2256 | 1998-04-07 | | 384d5135 | |
