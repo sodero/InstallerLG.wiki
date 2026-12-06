@@ -51,7 +51,7 @@
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | ? | PASS | 4303 | 1997-04-20 | ae1f6a31 | 2026-12-06 | |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | FAIL | 22596 | 2001-07-01 | 4e4ee907 | 2026-12-06 | Syntax: Install line 459: unexpected '(', expecting ')'. |
 | [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | PASS | 2141 | 1995-09-07 | 9bddc2df | 2026-12-06 | |
-| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS | 2007 | 1995-07-18 | f12eaaff | 2026-12-05 | |
+| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS | 2008 | 1995-07-18 | f12eaaff | 2026-12-06 | |
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | PASS | 2043 | 1995-07-18 | af98e184 | 2026-12-05 | |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | PASS | 2059 | 1997-02-23 | ab5fe78c | 2026-12-05 | |
 | [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | PASS | 2071 | 1996-10-14 | 4ae9b2b3 | 2026-12-05 | |
