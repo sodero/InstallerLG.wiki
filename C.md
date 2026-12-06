@@ -51,7 +51,7 @@
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | ? | PASS | 8174 | 1997-03-05 | d34c8639 | 2026-12-06 | |
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | ? | PASS | 8436 | 1998-12-09 | d56ce292 | 2026-12-06 | |
 | [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | ? | PASS | 8458 | 1998-03-14 | 815f7d5b | 2026-12-06 | |
-| [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | ? | PASS | 7950 | 1998-12-08 | 09a217da | 2026-12-05 | |
+| [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | ? | PASS | 7951 | 1998-12-08 | 09a217da | 2026-12-06 | |
 | [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | ? | PASS | 3405 | 1995-03-28 | 2e8e669c | 2026-12-05 | |
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | SUCCESS | PASS | 4615 | 1997-12-24 | 586723b6 | 2026-12-05 | |
 | [Catapults](http://aminet.net/game/2play/Catapults.lha) | ? | PASS | 2178 | 1995-03-31 | eba8cd91 | 2026-12-05 | |
