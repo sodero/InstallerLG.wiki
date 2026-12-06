@@ -160,7 +160,7 @@
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | SUCCESS (2020-10-22) | PASS (2026-12-06) | 2429 | 1996-06-23 | Unknown | 5e18b2a3 | |
 | [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | ? | PASS (2026-12-06) | 8080 | 2008-12-05 | 42.7/r3 | 34bd9fdb | |
 | [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | SUCCESS (2020-10-22) | PASS (2026-12-06) | 7212 | 2000-01-04 | 0.5.1 | db99230d | |
-| [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | ? | PASS (2026-12-06) | 2690 | 2005-04-20 | | 368bf266 | |
+| [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | ? | PASS (2026-12-06) | 2690 | 2005-04-20 | 1.78 | 368bf266 | |
 | [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | PASS (2026-12-06) | 4008 | 2005-04-20 | | 7c56b5ff | |
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | PASS (2026-12-06) | 2639 | 1998-12-31 | | d2bdc315 | |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | PASS (2026-12-06) | 2656 | 1998-12-31 | | addb096b | |
