@@ -84,7 +84,7 @@
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | PASS | 2078 | 1996-10-03 | c1ca3726 | 2026-12-06 | |
 | [Install-SCSI-v43.45](http://aminet.net/util/boot/Install-SCSI-v43.45.lha) | ? | PASS | 3295 | 2021-12-02 | be923403 | 2026-12-06 | |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL | 2198 | 1995-09-04 | 0fd3c1fe | 2026-12-06 | Syntax: Install_AmiTCP line 57: unexpected DEFAULT. |
-| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | 69962 | 1996-05-13 | 25da2a3e | 2026-12-06 | |
+| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | 69968 | 1996-05-13 | 25da2a3e | 2026-12-06 | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | 3228 | 1996-12-07 | 97cf7ddb | 2026-12-06 | |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS | 2564 | 1997-10-05 | 1382b823 | 2026-12-06 | |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | 2423 | 2019-02-13 | 5c9ddd91 | 2026-12-06 | |
