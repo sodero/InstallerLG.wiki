@@ -169,7 +169,7 @@
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | 1878 | 1997-06-25 | f0032db9 | 2026-12-06 | |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | ? | PASS | 374 | 2026-10-10 | 4180e839 | 2026-12-06 | |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | SUCCESS | PASS | 2226 | 1997-12-24 | b7cd2577 | 2026-12-06 | |
-| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | 1857 | 1996-04-25 | 30e26e81 | 2026-12-05 | |
+| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | ? | PASS | 1858 | 1996-04-25 | 30e26e81 | 2026-12-06 | |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS | PASS | 1898 | 1997-05-17 | 3f23fab0 | 2026-12-05 | |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS | PASS | 2565 | 1998-06-02 | 358bc27d | 2026-12-05 | |
 | [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS | PASS | 2791 | 1996-06-14 | c9524fa5 | 2026-12-05 | |
