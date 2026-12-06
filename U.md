@@ -16,7 +16,7 @@
 | [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | ? | PASS (2026-12-06) | 1982 | 2002-04-24 | Unknown | 9a495666 | |
 | [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | ? | PASS (2026-12-06) | 2032 | 2002-04-24 | Unknown | 5292c3ec | |
 | [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | ? | PASS (2026-12-06) | 1967 | 2002-04-24 | Unknown | b352a41d | |
-| [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | ? | PASS (2026-12-06) | 2072 | 2002-04-24 | | 3ae0d89e | |
+| [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | ? | PASS (2026-12-06) | 2072 | 2002-04-24 | Unknown | 3ae0d89e | |
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | ? | PASS (2026-12-06) | 1983 | 2002-04-24 | | c91fa9c2 | |
 | [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2471 | 2011-10-06 | | 7d7658d4 | |
 | [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS (2022-05-16) | PASS (2026-12-06) | 2727 | 2002-03-24 | | 06a2b76d | |
