@@ -20,7 +20,7 @@
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | ? | FAIL | 1903 | 1996-01-16 | 8aeb5ef6 | 2026-12-06 | Unterminated (prompt). Syntax: Install line 98: unexpected CHOICES. |
 | [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | PASS | 2164 | 1998-08-01 | 13d01711 | 2026-12-06 | |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS | 1834 | 1997-08-09 | 9c00de58 | 2026-12-06 | |
-| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS | 2357 | 2001-03-13 | f3d85d60 | 2026-12-05 | |
+| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS | 2358 | 2001-03-13 | f3d85d60 | 2026-12-06 | |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | PASS | 2488 | 2001-05-10 | f89f2f3e | 2026-12-05 | |
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS | 2679 | 2016-05-02 | 88abda9d | 2026-12-05 | |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS | PASS | 11138 | 2026-05-11 | 0de77199 | 2026-12-05 | |
