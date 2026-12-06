@@ -92,7 +92,7 @@
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | ? | FAIL | 1956 | 2023-02-02 | 1345d996 | 2026-12-06 | Syntax: Rozpakuj line 215: unexpected ')', expecting end of file. |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | ? | PASS | 2634 | 1998-01-09 | 71e68268 | 2026-12-06 | |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | ? | PASS | 1893 | 1995-12-21 | 125a3ad5 | 2026-12-06 | |
-| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | 2615 | 1999-01-23 | 6b4fc747 | 2026-12-05 | |
+| [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | SUCCESS | PASS | 2616 | 1999-01-23 | 6b4fc747 | 2026-12-06 | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | SUCCESS | PASS | 4471 | 2019-06-28 | 489c2d7a | 2026-12-05 | |
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | ? | PASS | 2550 | 2002-03-11 | d0558eef | 2026-12-05 | |
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS | PASS | 2082 | 2000-07-05 | 0f87db60 | 2026-12-05 | |
