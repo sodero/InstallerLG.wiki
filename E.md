@@ -69,7 +69,7 @@
 | [EmojiGear6.1](http://aminet.net/text/edit/EmojiGear6.1.lha) | ? | PASS (2026-12-06) | 539 | 2026-09-30 | 6.1 | 7da9d32e | |
 | [Emperor](http://aminet.net/dev/c/Emperor.lha) | ? | PASS (2026-12-06) | 2483 | 2002-10-13 | 4.5 | 2ad27fb2 | |
 | [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | ? | PASS (2026-12-06) | 7450 | 2002-06-23 | 4.3 | ff12d206 | |
-| [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | ? | PASS (2026-12-06) | 2167 | 2000-04-10 | | b5ed9d71 | |
+| [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | ? | PASS (2026-12-06) | 2167 | 2000-04-10 | Unknown | b5ed9d71 | |
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | ? | PASS (2026-12-06) | 2303 | 1997-09-10 | | df2d737d | |
 | [Envman](http://aminet.net/util/wb/Envman.lha) | ? | PASS (2026-12-06) | 2270 | 1996-12-22 | | 95e85d89 | |
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS (2026-12-06) | 2274 | 1995-04-21 | | 14e5570e | |
