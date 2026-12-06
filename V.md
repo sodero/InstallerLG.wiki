@@ -67,7 +67,7 @@
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS | PASS | 4912 | 1997-05-02 | 471d1def | 2026-12-06 | |
 | [v2eth](http://aminet.net/driver/net/v2eth.lha) | ? | PASS | 371 | 2026-10-01 | 0f6adfe9 | 2026-12-06 | |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | ? | PASS | 2530 | 2001-04-26 | 84e1bae9 | 2026-12-06 | |
-| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | PASS | 6167 | 2025-09-28 | 0a75cf9d | 2026-12-05 | |
+| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS | PASS | 6168 | 2025-09-28 | 0a75cf9d | 2026-12-06 | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | ? | PASS | 4203 | 2025-09-28 | fa69ea0f | 2026-12-05 | |
 | [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | SUCCESS | PASS | 4463 | 2025-09-28 | 7fe779c4 | 2026-12-05 | |
 | [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | ? | PASS | 3714 | 2022-04-17 | 7f3891f1 | 2026-12-05 | |
