@@ -8,7 +8,7 @@
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | 2159 | 1997-02-05 | 86031874 | 2026-12-06 | |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | PASS | 2117 | 1997-12-01 | baa75309 | 2026-12-06 | |
 | [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | PASS | 2928 | 1995-06-21 | 193ebd63 | 2026-12-06 | |
-| [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | ? | FAIL | 693 | 2026-07-21 | d5b75f4f | 2026-12-06 | Syntax: Install line 33: unexpected PROTECT. |
+| [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | ? | PASS | 695 | 2026-07-21 | d5b75f4f | 2026-12-06 | |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | PASS | 2457 | 1998-10-20 | 4018aa0f | 2026-12-06 | |
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | PASS | 3312 | 2000-01-28 | 5d265a79 | 2026-12-06 | |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | ? | PASS | 2468 | 1995-11-25 | 24953dd4 | 2026-12-06 | |
