@@ -218,7 +218,7 @@
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | PASS (2026-12-06) | 8869 | 1998-08-21 | Unknown | cb02cea5 | |
 | [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 11091 | 2003-02-02 | 1.37 | 405c3b1e | |
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | PASS (2026-12-06) | 10271 | 1997-01-26 | Unknown | 4c82d590 | |
-| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS (2026-12-06) | 8927 | 2001-08-01 | | e7d0fb75 | |
+| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS (2026-12-06) | 8927 | 2001-08-01 | 2.98 | e7d0fb75 | |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS (2026-12-06) | 8599 | 2001-07-29 | AmBoS 2.98 | e1971cad | |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 17278 | 2000-09-19 | | e79a7f35 | |
 | [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 12931 | 1998-04-12 | | 337fadcc | |
