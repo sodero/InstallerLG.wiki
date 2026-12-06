@@ -115,7 +115,7 @@
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | PASS | 2163 | 2001-05-28 | 9486ae77 | 2026-12-06 | |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | 2130 | 2001-05-28 | 17b91557 | 2026-12-06 | |
 | [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | ? | PASS | 2039 | 2020-12-11 | 3d803fe8 | 2026-12-06 | |
-| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | 2141 | 2000-05-19 | 8a95d443 | 2026-12-06 | |
+| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS | 2142 | 2000-05-19 | 8a95d443 | 2026-12-06 | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | PASS | 4423 | 1997-08-09 | 259a3ed5 | 2026-12-06 | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | 3078 | 1995-06-21 | 51a90d56 | 2026-12-06 | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | PASS | 1454 | 2001-10-21 | 342f6dc0 | 2026-12-06 | |
