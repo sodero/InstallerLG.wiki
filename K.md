@@ -37,5 +37,5 @@
 | [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | PASS (2026-12-06) | 2174 | 1997-09-05 | 1.0 | dcf2cabc | |
 | [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | PASS (2026-12-06) | 2318 | 2012-08-04 | 1.2 | 35140b61 | |
 | [kms20](http://aminet.net/comm/ums/kms20.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 6856 | 1995-10-26 | Unknown | 993980bc | |
-| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | PASS (2026-12-06) | 2137 | 2000-12-25 | | 29678dee | |
+| [ksmED](http://aminet.net/comm/irc/ksmED.lha) | ? | PASS (2026-12-06) | 2137 | 2000-12-25 | 2.2 (18.06.00) Final | 29678dee | |
 | [kulthd](http://aminet.net/game/patch/kulthd.lha) | ? | PASS (2026-12-06) | 2104 | 1998-06-03 | | f1d1c969 | |
