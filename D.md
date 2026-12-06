@@ -196,7 +196,7 @@
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS (2026-12-06) | 2807 | 1998-05-13 | 5.20.3 | dff87025 | |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS (2026-12-06) | 2456 | 1997-12-24 | Unknown | 3e60ca41 | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS (2020-10-13) | PASS (2026-12-06) | 2539 | 1997-03-25 | 37.3 | e4c2f72d | |
-| [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | PASS (2026-12-06) | 2476 | 2006-12-13 | | 88a9122f | |
+| [devedie](http://aminet.net/gfx/show/devedie.lha) | ? | PASS (2026-12-06) | 2476 | 2006-12-13 | 1.1.3 | 88a9122f | |
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | ? | FAIL (2026-12-06) | 8125 | 1995-05-02 | | 6b8431ce | Syntax: Install-DFADT line 47: unexpected SYM, expecting '(' or ')' at '#datatype'. |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | ? | PASS (2026-12-06) | 6406 | 1997-03-21 | | 215c9a57 | |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | SUCCESS (2020-04-24) | PASS (2026-12-06) | 7580 | 1995-06-27 | | d7a33477 | |
