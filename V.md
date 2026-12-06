@@ -84,7 +84,7 @@
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS (2026-12-06) | 2137 | 1996-02-29 | Unknown | 867e915c | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2141 | 1998-12-01 | Unknown | c4181cd3 | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS (2026-12-06) | 3237 | 2006-05-22 | 7.0 | f711de78 | |
-| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS (2026-12-06) | 1984 | 1995-03-07 | | a1dddb2c | |
+| [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS (2026-12-06) | 1984 | 1995-03-07 | Unknown | a1dddb2c | |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS (2026-12-06) | 2105 | 1996-05-31 | | b99d156b | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? (2026-12-06) | 2226 | 1994-03-15 | | 8b1b1dc5 | |
 | [visualed](http://aminet.net/dev/e/visualed.lha) | ? | PASS (2026-12-06) | 2455 | 1996-03-27 | | 6fe389fa | |
