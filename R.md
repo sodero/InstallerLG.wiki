@@ -105,7 +105,7 @@
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | 6607 | 1996-03-08 | 3aabe589 | 2026-12-06 | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | 2423 | 1997-01-17 | e00cee6c | 2026-12-06 | |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS | PASS | 3188 | 2019-02-14 | 8a47891c | 2026-12-06 | |
-| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS | 2095 | 1999-01-01 | f79cab9d | 2026-12-06 | |
+| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS | 2096 | 1999-01-01 | f79cab9d | 2026-12-06 | |
 | [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | ? | PASS | 1978 | 2021-02-07 | 3d02972d | 2026-12-06 | |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS | 5066 | 2008-01-03 | 29e8f867 | 2026-12-06 | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS | 2469 | 2005-02-18 | 5689ac00 | 2026-12-06 | |
