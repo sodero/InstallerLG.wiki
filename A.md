@@ -346,7 +346,7 @@
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | SUCCESS | PASS | 3453 | 2000-05-30 | a250adfc | 2026-12-06 | |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | ? | PASS | 9865 | 1999-09-11 | 720617f8 | 2026-12-06 | |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | ? | PASS | 2537 | 1996-04-16 | ee91f357 | 2026-12-05 | |
-| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | 2394 | 1993-08-04 | c65d7042 | 2026-12-05 | |
+| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS | 2395 | 1993-08-04 | c65d7042 | 2026-12-06 | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS | PASS | 5775 | 2026-11-11 | f20e5547 | 2026-12-05 | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS | PASS | 8133 | 1997-01-10 | 3cd92ce8 | 2026-12-05 | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | PASS | 2759 | 1997-05-17 | 9fb0278c | 2026-12-05 | |
