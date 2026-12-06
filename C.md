@@ -91,7 +91,7 @@
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | 1991 | 1998-03-14 | 09c5979d | 2026-12-06 | |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS | 2517 | 1998-10-22 | 86d6ab45 | 2026-12-06 | |
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | PASS | 2156 | 2000-12-06 | 3340c1c0 | 2026-12-06 | |
-| [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | 6795 | 1995-11-24 | cbcb9ef5 | 2026-12-06 | |
+| [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | 6796 | 1995-11-24 | cbcb9ef5 | 2026-12-06 | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | 3222 | 1996-02-07 | 7dabe474 | 2026-12-06 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | 1977 | 1995-02-03 | ae569f44 | 2026-12-06 | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | 2502 | 1996-10-03 | 226fb315 | 2026-12-06 | |
