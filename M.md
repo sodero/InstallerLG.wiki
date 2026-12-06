@@ -269,7 +269,7 @@
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | 2027 | 1996-02-10 | 54b54ba0 | 2026-12-06 | |
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | 7756 | 2006-03-25 | c2eca84f | 2026-12-06 | |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | FAIL | 2652 | 1997-09-13 | 3e8cef80 | 2026-12-06 | Syntax: MADS Install line 241: unexpected '(', expecting ')'. |
-| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS | 2044 | 1998-08-19 | d3525a78 | 2026-12-05 | |
+| [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS | 2045 | 1998-08-19 | d3525a78 | 2026-12-06 | |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | 3551 | 1998-06-02 | 4c88940b | 2026-12-05 | |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | 2668 | 1996-12-18 | 2261981f | 2026-12-05 | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | 2001 | 1995-02-17 | a0812577 | 2026-12-05 | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
