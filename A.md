@@ -169,7 +169,7 @@
 | [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | ? | PASS | 482 | 2026-10-15 | 568584db | 2026-12-06 | |
 | [amicygnix-base](http://aminet.net/misc/x11/amicygnix-base.lha) | ? | PASS | 3673 | 2023-03-13 | 38b5e44d | 2026-12-06 | |
 | [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | ? | PASS | 4090 | 2023-01-06 | 8f0fe409 | 2026-12-06 | |
-| [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | ? | PASS | 305 | 2026-11-10 | d391f44b | 2026-12-06 | |
+| [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | ? | PASS | 306 | 2026-11-10 | d391f44b | 2026-12-06 | |
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | ? | PASS | 2671 | 2020-11-24 | 669037d9 | 2026-12-06 | |
 | [amilisp](http://aminet.net/dev/lang/amilisp.lha) | ? | FAIL | 862 | 2026-10-30 | f0503ffc | 2026-12-06 | Syntax: gadtools.lisp line 74: unexpected '*'. (+8 more) |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | ? | PASS | 1028 | 2026-10-23 | 4b6fbf8a | 2026-12-06 | |
