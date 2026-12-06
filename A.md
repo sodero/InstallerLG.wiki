@@ -328,7 +328,7 @@
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 14327 | 2007-01-04 | 1.23 | c52b5876 | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS (2026-12-06) | 9350 | 1997-06-05 | Unknown | 1c71ca07 | |
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | PASS (2026-12-06) | 10144 | 1997-06-11 | Unknown | fecd192c | |
-| [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7830 | 1996-02-28 | | e3bbce82 | |
+| [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7831 | 1996-02-28 | Unknown | e3bbce82 | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS (2026-12-06) | 2433 | 1995-07-30 | | 61d07c24 | |
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS (2026-12-06) | 11286 | 2007-02-18 | | b32e62bc | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS (2026-12-06) | 9481 | 1995-06-22 | | e2b33968 | |
