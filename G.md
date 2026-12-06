@@ -28,7 +28,7 @@
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | 1923 | 1997-08-09 | e85f7f69 | 2026-12-06 | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | PASS | 4529 | 1997-05-29 | b26ce962 | 2026-12-06 | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | PASS | 2213 | 1996-12-18 | 09b3b206 | 2026-12-06 | |
-| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | 2450 | 2001-03-24 | fabc3056 | 2026-12-06 | |
+| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | 2452 | 2001-03-24 | fabc3056 | 2026-12-06 | |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS | 2560 | 1999-01-10 | a34ad8ce | 2026-12-06 | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS | PASS | 2402 | 1996-01-21 | 8016571f | 2026-12-06 | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | FAIL | 8728 | 2001-06-23 | 26f005e3 | 2026-12-06 | Syntax: InstallPicasso96 line 3334: unexpected '(', expecting ')'. (+1 more) |
