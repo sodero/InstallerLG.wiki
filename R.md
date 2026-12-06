@@ -72,7 +72,7 @@
 | [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | ? | PASS (2026-12-06) | 274 | 2026-11-09 | 1.0 | 9e25bf2a | |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS (2019-11-11) | ? | | | | | |
 | [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | ? | PASS (2026-12-06) | 2970 | 2023-04-29 | 1.18 | 1707f81c | |
-| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS (2026-12-06) | 2415 | 2000-02-26 | | 704a011d | |
+| [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS (2026-12-06) | 2415 | 2000-02-26 | 1.0 | 704a011d | |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | ? | PASS (2026-12-06) | 2167 | 1997-06-18 | | bed65e3e | |
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | ? | PASS (2026-12-06) | 2679 | 1996-04-28 | | 06b0a040 | |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2030 | 1995-01-29 | | 0583d992 | |
