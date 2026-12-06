@@ -100,7 +100,7 @@
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 7802 | 1999-04-02 | Unknown | 1dd5466c | |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | ? | PASS (2026-12-06) | 2022 | 1997-05-16 | 1.0ß | 9ce125f8 | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | ? | PASS (2026-12-06) | 7928 | 1996-10-10 | Unknown | 2aae2609 | |
-| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS (2026-12-06) | 7885 | 2008-12-18 | | a1006ae9 | |
+| [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | ? | PASS (2026-12-06) | 7885 | 2008-12-18 | 0.2 | a1006ae9 | |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | ? | PASS (2026-12-06) | 3265 | 1995-12-19 | | d36a9415 | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | ? | PASS (2026-12-06) | 7361 | 1997-11-10 | | 7e4612d9 | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | ? | PASS (2026-12-06) | 2266 | 1996-04-01 | | 2efec859 | |
