@@ -180,7 +180,7 @@
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS (2022-01-18) | PASS (2026-12-06) | 11636 | 2026-07-30 | 4.1 | 87371036 | |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7640 | 1999-08-18 | 1.00 | 28744fec | |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | ? | PASS (2026-12-06) | 8888 | 2001-06-05 | 1.0 | 1c3a6573 | |
-| [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | PASS (2026-12-06) | 8135 | 2000-08-22 | | 4bb41b26 | |
+| [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | ? | PASS (2026-12-06) | 8135 | 2000-08-22 | 2.20 | 4bb41b26 | |
 | [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | PASS (2026-12-06) | 7116 | 2001-01-15 | | 46779231 | |
 | [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | PASS (2026-12-06) | 6792 | 2001-11-24 | | 95017c83 | |
 | [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | PASS (2026-12-06) | 2395 | 1996-10-04 | | b3a9af29 | |
