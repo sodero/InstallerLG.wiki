@@ -123,7 +123,7 @@
 | [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS | 2597 | 2002-01-20 | 4497ea9d | 2026-12-06 | |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS | 3484 | 2006-02-03 | 10a6f7fb | 2026-12-06 | |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS | 2394 | 2006-02-03 | 4e0aba7c | 2026-12-06 | |
-| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | FAIL | 2332 | 2006-02-03 | c87ba1e5 | 2026-12-05 | Syntax: install line 29: unexpected HELP. |
+| [rxchild](http://aminet.net/util/rexx/rxchild.lha) | ? | FAIL | 2333 | 2006-02-03 | c87ba1e5 | 2026-12-06 | Syntax: install line 29: unexpected HELP. |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | ? | PASS | 2168 | 2006-02-03 | 77d0bf18 | 2026-12-05 | |
 | [rxmui](http://aminet.net/util/rexx/rxmui.lha) | SUCCESS | PASS | 5564 | 2024-05-22 | 5b9dc17c | 2026-12-05 | |
 | [rxserial](http://aminet.net/util/rexx/rxserial.lha) | ? | PASS | 2266 | 2001-12-17 | d3146508 | 2026-12-05 | |
