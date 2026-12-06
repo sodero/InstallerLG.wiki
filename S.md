@@ -202,7 +202,7 @@
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2762 | 2001-09-09 | 1.3 | eb676c90 | |
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | ? | ? (2026-12-06) | 3462 | 2021-11-08 | 1.7.5 | a486ae33 | |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS (2026-12-06) | 7923 | 2006-12-13 | 2.31 | d342d2b2 | |
-| [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | ? | ? | | | Unknown | | |
+| [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | ? | PASS (2026-12-06) | 6176 | 2006-12-13 | 2.31 | 7bcf156b | |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 2405 | 2000-12-09 | Unknown | 3faf5945 | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | PASS (2026-12-06) | 2967 | 2007-04-01 | Unknown | 55875a85 | |
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | PASS (2022-08-20) | PASS (2026-12-06) | | | Unknown | 2f0dcca5 | |
