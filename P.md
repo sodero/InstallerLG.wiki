@@ -212,7 +212,7 @@
 | [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | ? | PASS | 2052 | 1998-02-05 | c8522b0e | 2026-12-06 | |
 | [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | ? | PASS | 2460 | 2012-08-29 | 528fc8f2 | 2026-12-06 | |
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | ? | PASS | 2545 | 2001-01-29 | f893130d | 2026-12-06 | |
-| [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | PASS | 6892 | 2001-01-29 | 9d0c73f9 | 2026-12-05 | |
+| [pmuser](http://aminet.net/util/libs/pmuser.lha) | ? | PASS | 6893 | 2001-01-29 | 9d0c73f9 | 2026-12-06 | |
 | [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | ? | PASS | 2150 | 2022-12-05 | c201676f | 2026-12-06 | |
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS | 2728 | 2007-04-07 | 4381316c | 2026-12-05 | |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS | 2197 | 1999-01-09 | d51406c4 | 2026-12-05 | |
