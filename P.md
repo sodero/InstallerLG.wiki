@@ -256,7 +256,7 @@
 | [ps3d](http://aminet.net/text/dtp/ps3d.lha) | ? | PASS (2026-12-06) | 1863 | 2023-05-08 | Unknown | 817342a0 | |
 | [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | ? | PASS (2026-12-06) | 2317 | 2021-07-06 | 2.1 | 43954e81 | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | PASS (2026-12-06) | 2246 | 1996-02-07 | | 5b5704f1 | |
-| [ptable.v20261127](http://aminet.net/util/libs/ptable.v20261127.lha) | ? | PASS (2026-12-06) | 157 | 2026-11-27 | | 939c08db | |
+| [ptable.v20261127](http://aminet.net/util/libs/ptable.v20261127.lha) | ? | PASS (2026-12-06) | 157 | 2026-11-27 | 20261127 | 939c08db | |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS (2026-12-06) | 2564 | 2012-08-06 | | 9c5925ff | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS (2026-12-06) | 3315 | 2009-07-19 | | 74552e1e | |
 | [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS (2026-12-06) | 1976 | 1996-06-14 | | fb9b52a0 | |
