@@ -414,7 +414,7 @@
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS | 10148 | 2000-01-02 | 3efa73c8 | 2026-12-06 | |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | 11892 | 1995-12-17 | a8f23e3a | 2026-12-06 | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | FAIL | 10083 | 2001-12-30 | bea45d12 | 2026-12-06 | Syntax: AmigaNCP-22/AmigaNCP-22/Install-AmigaNCP line 141: unexpected EXECUTE. |
-| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS | 8365 | 2000-07-06 | 9e0bf62a | 2026-12-05 | |
+| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | ? | PASS | 8366 | 2000-07-06 | 9e0bf62a | 2026-12-06 | |
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | ? | PASS | 6886 | 1995-04-01 | 13563ff4 | 2026-12-05 | |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | ? | PASS | 3054 | 1998-10-21 | 1cf40775 | 2026-12-05 | |
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | ? | PASS | 10164 | 1998-10-20 | e6c575d6 | 2026-12-05 | |
