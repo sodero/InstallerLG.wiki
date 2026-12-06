@@ -40,7 +40,7 @@
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | FAIL | 3028 | 1998-02-08 | a27d0913 | 2026-12-06 | Syntax: Install_OnEscapee_Rtg line 20: unexpected NOREQ. |
 | [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | ? | FAIL | 157 | 2026-11-24 | 70d7eb6c | 2026-12-06 | Syntax: Install line 124: unexpected '(', expecting ')'. |
 | [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | ? | PASS | 6605 | 2026-10-22 | 9d360a59 | 2026-12-06 | |
-| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | 3217 | 1998-05-25 | 6cfda028 | 2026-12-05 | |
+| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | ? | PASS | 3218 | 1998-05-25 | 6cfda028 | 2026-12-06 | |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | SUCCESS | PASS | 2028 | 1996-06-24 | eeb71c48 | 2026-12-05 | |
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | ? | PASS | 1934 | 1998-01-23 | b6e14b07 | 2026-12-05 | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | ? | PASS | 2548 | 1994-01-21 | dfd749a6 | 2026-12-05 | |
