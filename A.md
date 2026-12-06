@@ -15,7 +15,7 @@
 | [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | ? | PASS | 295 | 2026-11-08 | 21c56bf9 | 2026-12-06 | |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS | 11456 | 1995-02-14 | 36703f15 | 2026-12-06 | |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | PASS | 12110 | 1996-07-30 | 991a3290 | 2026-12-06 | |
-| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | PASS | 11069 | 1998-07-29 | bd80973b | 2026-12-05 | |
+| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | PASS | 11071 | 1998-07-29 | bd80973b | 2026-12-06 | |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS | 11747 | 2003-06-02 | 45792f84 | 2026-12-05 | |
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS | 9552 | 1995-11-16 | 00042b43 | 2026-12-05 | |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | FAIL | 8259 | 1998-12-01 | 76ee05a7 | 2026-12-05 | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
