@@ -65,7 +65,7 @@
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS | 2593 | 2010-11-22 | 54326c43 | 2026-12-06 | |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS | PASS | 2434 | 2021-02-04 | 15d0637e | 2026-12-06 | |
 | [nspark.i386-aros](http://aminet.net/util/arc/nspark.i386-aros.lha) | ? | PASS | 2434 | 2021-02-04 | 453a0b4e | 2026-12-06 | |
-| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | 2041 | 1997-02-12 | 611f5841 | 2026-12-06 | |
+| [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS | 2044 | 1997-02-12 | 611f5841 | 2026-12-06 | |
 | [ntfs3g.i386-aros](http://aminet.net/disk/misc/ntfs3g.i386-aros.lha) | ? | PASS | 2667 | 2026-03-04 | 283bc6f0 | 2026-12-06 | |
 | [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | ? | PASS | 1028 | 2026-03-04 | 5b9fbb8e | 2026-12-06 | |
 | [ntfs3g.x86_64-aros](http://aminet.net/disk/misc/ntfs3g.x86_64-aros.lha) | ? | PASS | 732 | 2026-03-04 | 5f3a0503 | 2026-12-06 | |
