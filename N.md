@@ -18,7 +18,7 @@
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2234 | 2002-11-05 | 3.3 | f1769bf7 | |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | ? | PASS (2026-12-06) | 2069 | 1995-10-21 | 1.3 | 4f07b50b | |
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | SUCCESS (2020-03-10) | PASS (2026-12-06) | 2989 | 2026-11-13 | 1.2 | a2313f62 | |
-| [NetPrinter_FR](http://aminet.net/comm/tcp/NetPrinter_FR.lha) | ? | PASS (2026-12-06) | 2445 | 2020-12-11 | | fed8e41c | |
+| [NetPrinter_FR](http://aminet.net/comm/tcp/NetPrinter_FR.lha) | ? | PASS (2026-12-06) | 2446 | 2020-12-11 | 1.15.1 | fed8e41c | |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS (2026-12-06) | 2169 | 1997-07-21 | | 7daa2f35 | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 2542 | 2020-03-29 | | 1e7a693b | |
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2127 | 1998-04-03 | | 2804bcfc | |
