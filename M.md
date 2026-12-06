@@ -164,7 +164,7 @@
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | 2209 | 1996-06-02 | 99fb38b7 | 2026-12-06 | |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS | 2186 | 1997-11-22 | 75b47629 | 2026-12-06 | |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | SUCCESS | PASS | 1775 | 1997-07-24 | 18994670 | 2026-12-06 | |
-| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | FAIL | 2134 | 1997-04-09 | 6560f4ca | 2026-12-05 | Unterminated (dest). Syntax: Install line 99: unexpected '(', expecting ')'. |
+| [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | ? | FAIL | 2135 | 1997-04-09 | 6560f4ca | 2026-12-06 | Unterminated (dest). Syntax: Install line 99: unexpected '(', expecting ')'. |
 | [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | ? | PASS | 1982 | 2020-12-11 | cc686038 | 2026-12-06 | |
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | ? | PASS | 1877 | 1997-06-25 | f0032db9 | 2026-12-05 | |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | ? | PASS | 373 | 2026-10-10 | 4180e839 | 2026-12-06 | |
