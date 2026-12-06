@@ -69,7 +69,7 @@
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | ? | FAIL (2026-12-06) | 3042 | 2008-05-18 | Unknown | e637d2a1 | Syntax: Opus_Patch581-582 line 106: unexpected SYM, expecting '(' or ')' at 'clear_assigns'. |
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | ? | PASS (2026-12-06) | 2287 | 1996-09-11 | Unknown | 4275fa80 | |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | ? | PASS (2026-12-06) | 2071 | 1998-10-14 | Unknown | d4f23548 | |
-| [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 3204 | 2009-02-03 | | c2ce7034 | |
+| [DRemind](http://aminet.net/util/time/DRemind.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 3204 | 2009-02-03 | 1.72 (Prefs Ed v2.72) | c2ce7034 | |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | SUCCESS (2020-03-12) | PASS (2026-12-06) | 2637 | 2026-11-11 | | f08ea423 | |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | ? | PASS (2026-12-06) | 2500 | 1996-11-24 | | 70c5a528 | |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | ? | FAIL (2026-12-06) | 3854 | 2001-11-06 | | 793754ee | Syntax: MakeDrivers line 1554: unexpected DEFAULT. |
