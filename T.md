@@ -152,7 +152,7 @@
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | ? | PASS (2026-12-06) | 2421 | 2005-02-18 | 2.1 | c9b16488 | |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | ? | PASS (2026-12-06) | 2180 | 1995-09-30 | Unknown | 02f86a72 | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | ? | ? | | | | | |
-| [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS (2026-12-06) | 2276 | 1997-08-24 | | 54f36321 | |
+| [transacheat](http://aminet.net/game/edit/transacheat.lha) | ? | PASS (2026-12-06) | 2276 | 1997-08-24 | Unknown | 54f36321 | |
 | [translator42](http://aminet.net/util/libs/translator42.lha) | ? | PASS (2026-12-06) | 5629 | 1995-06-30 | | 3eb7bc44 | |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | PASS (2026-12-06) | 2951 | 1995-08-26 | | fa3db78d | |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | PASS (2026-12-06) | 2217 | 1996-10-14 | | 205d6b00 | |
