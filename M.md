@@ -15,7 +15,7 @@
 | [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS (2026-12-06) | 8853 | 1998-06-09 | 11.1 | ac2261f1 | |
 | [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS (2018-10-20) | ? | | | | | |
 | [MCC_BetterString-11.36](http://aminet.net/dev/mui/MCC_BetterString-11.36.lha) | ? | PASS (2026-12-06) | 8115 | 2021-09-01 | 11.36 | dcba694a | |
-| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS (2020-05-22) | PASS (2026-12-06) | 8863 | 2006-02-03 | | bf1be703 | |
+| [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS (2020-05-22) | PASS (2026-12-06) | 8863 | 2006-02-03 | 18.3 | bf1be703 | |
 | [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 9319 | 2006-02-03 | | 5c937add | |
 | [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 8244 | 1999-01-17 | | 0237056f | |
 | [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4872 | 1998-01-05 | | 51d1b57f | |
