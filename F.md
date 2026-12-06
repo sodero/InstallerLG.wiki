@@ -128,7 +128,7 @@
 | [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | ? | PASS | 2386 | 2023-01-24 | becfb402 | 2026-12-06 | |
 | [Frogger-GUIItaCat](http://aminet.net/util/misc/Frogger-GUIItaCat.lha) | ? | PASS | 326 | 2026-11-09 | 9e22550a | 2026-12-06 | |
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS | 2363 | 1996-09-17 | 7870ec7f | 2026-12-06 | |
-| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | 10004 | 1999-05-12 | 4543eda6 | 2026-12-06 | |
+| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS | PASS | 10006 | 1999-05-12 | 4543eda6 | 2026-12-06 | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS | 2119 | 2002-09-10 | 6c57a498 | 2026-12-06 | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | ? | FAIL | 2285 | 1997-06-19 | 7eef7e33 | 2026-12-06 | Unterminated (choices). Syntax: INSTALL line 225: unexpected HELP. |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS | 8880 | 1998-10-06 | 2b7bcd84 | 2026-12-06 | |
