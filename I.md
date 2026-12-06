@@ -64,7 +64,7 @@
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS (2026-12-06) | 13573 | 2026-11-26 | 45.2.1 | 2ccdd67a | |
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS (2026-12-06) | 2216 | 1997-04-25 | 1.3 | 367db34f | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | PASS (2026-12-06) | 2050 | 2000-05-17 | Unknown | 72d1b59a | |
-| [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL (2026-12-06) | 2040 | 2000-05-17 | Unknown | 36919f0c | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unexpected IN. |
+| [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL (2026-12-06) | 2040 | 2000-05-17 | Unknown | 36919f0c | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unterminated string "directory. |
 | [Image2PDF_AK](http://aminet.net/util/conv/Image2PDF_AK.lha) | ? | PASS (2026-12-06) | 2451 | 2026-12-04 | 2.12 | 2b66fa49 | |
 | [Image2PDF_AROS](http://aminet.net/util/conv/Image2PDF_AROS.lha) | ? | PASS (2026-12-06) | 2578 | 2026-12-04 | 2.12 | 48a54fe4 | |
 | [Image2PDF_MOS](http://aminet.net/util/conv/Image2PDF_MOS.lha) | ? | PASS (2026-12-06) | 2822 | 2026-12-04 | 2.12 | c2a2860e | |
