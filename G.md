@@ -76,7 +76,7 @@
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | ? | PASS | 1817 | 2023-09-21 | a5cbbca2 | 2026-12-06 | |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | ? | PASS | 574 | 2026-10-13 | f2a6174e | 2026-12-06 | |
 | [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | ? | PASS | 435 | 2026-10-15 | ccc6b0a7 | 2026-12-06 | |
-| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | 3035 | 1999-06-07 | bc961cf1 | 2026-12-05 | |
+| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | 3036 | 1999-06-07 | bc961cf1 | 2026-12-06 | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | ? | PASS | 3105 | 1997-09-28 | 25ff32ec | 2026-12-05 | |
 | [GloomReforged](http://aminet.net/game/shoot/GloomReforged.lha) | ? | PASS | 2261 | 2026-10-19 | b4b378ec | 2026-12-06 | |
 | [GloomTrainer](http://aminet.net/game/patch/GloomTrainer.lha) | ? | PASS | 2725 | 2020-05-18 | fa745e1c | 2026-12-06 | |
