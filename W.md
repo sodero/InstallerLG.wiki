@@ -43,7 +43,7 @@
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | ? | PASS | 2500 | 1998-07-19 | 5325211d | 2026-12-06 | |
 | [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | SUCCESS | PASS | 1974 | 1996-03-31 | f967dd28 | 2026-12-06 | |
 | [WebPDatatype](http://aminet.net/util/dtype/WebPDatatype.lha) | ? | PASS | 344 | 2026-10-01 | 641daf0a | 2026-12-06 | |
-| [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | PASS | 2592 | 1997-02-17 | 44b4b577 | 2026-12-05 | |
+| [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | PASS | 2593 | 1997-02-17 | 44b4b577 | 2026-12-06 | |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS | 2703 | 1999-10-17 | 930a7e01 | 2026-12-05 | |
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | ? | PASS | 1999 | 1997-09-15 | ab8e79d5 | 2026-12-05 | |
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | ? | ? | 2798 | 2000-06-21 | 32cea5c4 | 2026-12-05 | |
