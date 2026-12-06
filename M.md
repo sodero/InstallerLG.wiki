@@ -273,7 +273,7 @@
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS | 3552 | 1998-06-02 | 4c88940b | 2026-12-06 | |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS | 2670 | 1996-12-18 | 2261981f | 2026-12-06 | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | 2002 | 1995-02-17 | a0812577 | 2026-12-06 | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
-| [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | 2179 | 1993-08-14 | d4b88bad | 2026-12-05 | |
+| [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | 2180 | 1993-08-14 | d4b88bad | 2026-12-06 | |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS | 3340 | 1998-09-23 | 402ff88b | 2026-12-05 | |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | 3382 | 1998-09-23 | 3c1153ee | 2026-12-05 | |
 | [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS | 4197 | 1999-05-15 | 509eed62 | 2026-12-05 | |
