@@ -125,7 +125,7 @@
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | ? | PASS (2026-12-06) | 433 | 2026-11-02 | 1.0 | 763a93e8 | |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS (2026-12-06) | 2353 | 1997-02-13 | 3.1 | 06cf7166 | |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS (2026-12-06) | 1881 | 1996-08-14 | 1.3 | 45afc78d | |
-| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL (2026-12-06) | 2104 | 1999-09-20 | Unknown | 59edc1d4 | Syntax: Install_PPW line 15: invalid option (force) in (delete), meant as (optional "force"); the Commodore Installer stops there too, at run time ("Executing non-function"). |
+| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL (2026-12-06) | 2105 | 1999-09-20 | Unknown | 59edc1d4 | Syntax: Install_PPW line 15: invalid option (force) in (delete), meant as (optional "force"); the Commodore Installer stops there too, at run time ("Executing non-function"). |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1937 | 1997-12-21 | ProRen V2.02 | 4884b193 | |
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2003 | 2001-12-30 | 1.0 | 644be2b8 | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | PASS (2026-12-06) | 2229 | 1999-06-29 | 0.26 | 64357c71 | |
