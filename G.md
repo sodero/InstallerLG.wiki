@@ -65,7 +65,7 @@
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS | 2141 | 1998-05-11 | 64f142ff | 2026-12-06 | |
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS | 2283 | 1997-03-28 | 27bdc2ad | 2026-12-06 | |
 | [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | PASS | 2176 | 1997-06-24 | 53264add | 2026-12-06 | |
-| [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | 2475 | 1996-03-21 | 3cb8e7f3 | 2026-12-05 | |
+| [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | 2477 | 1996-03-21 | 3cb8e7f3 | 2026-12-06 | |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS | 2203 | 1996-07-17 | b66aad98 | 2026-12-06 | |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | ? | PASS | 2416 | 1996-07-17 | b66aad98 | 2026-12-05 | |
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | ? | PASS | 6763 | 1996-11-29 | 2523fd1f | 2026-12-05 | |
