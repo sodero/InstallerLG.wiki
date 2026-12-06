@@ -47,7 +47,7 @@
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 9107 | 2010-12-23 | 2.0 | b98f03d9 | |
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7982 | 1996-07-23 | 2.0 | 0242cbfb | |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | ? | PASS (2026-12-06) | 2373 | 2001-04-17 | 1.0 | 21b1228b | |
-| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 2456 | 1997-12-05 | | 3567c96c | |
+| [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 2456 | 1997-12-05 | Unknown | 3567c96c | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | ? | PASS (2026-12-06) | 10721 | 1997-12-04 | | 1b961d1e | |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | ? | PASS (2026-12-06) | 7551 | 1993-08-17 | | 16f6d7cc | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS (2020-11-04) | PASS (2026-12-06) | 9217 | 1997-05-28 | | 28c3a78f | |
