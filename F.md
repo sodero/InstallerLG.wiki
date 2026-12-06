@@ -168,7 +168,7 @@
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS (2020-06-29) | ? | | | | | |
 | [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS (2020-06-29) | ? | | | | | |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS (2019-12-27) | ? | | | | | |
-| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2560 | 2006-02-03 | | 1947ea6b | |
+| [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2562 | 2006-02-03 | 13.2 | 1947ea6b | |
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | PASS (2026-12-06) | 2817 | 2006-02-03 | | 28983b6d | |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | PASS (2026-12-06) | 2469 | 2001-12-17 | | 8d8cc229 | |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS (2026-12-06) | 4435 | 2007-03-24 | | 66a4a52d | |
