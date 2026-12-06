@@ -32,7 +32,7 @@
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | ? | PASS (2026-12-06) | 2370 | 1996-08-22 | 0.99c (beta) | f8b58359 | |
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | ? | FAIL (2026-12-06) | 2732 | 2002-12-15 | 37.20 | f7d2c23e | Syntax: Install Ethernet line 71: unexpected STR, expecting SYM or ')' at '"\n"'. |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | ? | PASS (2026-12-06) | 2031 | 1996-04-24 | Unknown | 2c1190fb | |
-| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 2508 | 2008-01-16 | | 27ec234e | |
+| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 2509 | 2008-01-16 | 1.0 | 27ec234e | |
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2119 | 1998-07-09 | | 1c6370b1 | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL (2026-12-06) | 2849 | 1999-08-27 | | 018f36bb | Syntax: UnInstall-ISEP line 39: unexpected '('. |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | PASS (2026-12-06) | 4065 | 2001-10-13 | | 30583c74 | |
