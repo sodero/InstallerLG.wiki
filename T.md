@@ -91,7 +91,7 @@
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | PASS | 1862 | 1994-09-25 | ee708050 | 2026-12-06 | |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | PASS | 1886 | 1995-05-18 | 0410db53 | 2026-12-06 | |
 | [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | ? | PASS | 287 | 2026-11-22 | e4522570 | 2026-12-06 | |
-| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | 1822 | 1995-09-11 | e3135554 | 2026-12-05 | |
+| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | 1823 | 1995-09-11 | e3135554 | 2026-12-06 | |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | PASS | 1742 | 1995-02-04 | 7bd13e1b | 2026-12-05 | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | FAIL | 2100 | 1996-12-05 | 7741ba84 | 2026-12-05 | Syntax: Install-Trashman line 55: unexpected ')'. |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | FAIL | 2337 | 2000-08-31 | b456c80f | 2026-12-05 | Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
