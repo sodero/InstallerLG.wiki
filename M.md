@@ -322,7 +322,7 @@
 | [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS (2026-12-06) | 2342 | 1998-02-17 | Unknown | 34134376 | |
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | ? | FAIL (2026-12-06) | 2759 | 1998-03-17 | 1.0 (als.library 6.12) | 35320273 | Syntax: Install ALS line 56: unexpected INFOS. |
 | [mp32html](http://aminet.net/mus/misc/mp32html.lha) | ? | PASS (2026-12-06) | 2159 | 2002-05-05 | 3.0.20 | 9a512122 | |
-| [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS (2026-12-06) | 2044 | 2002-04-21 | | 8f0b959b | |
+| [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS (2026-12-06) | 2044 | 2002-04-21 | Unknown | 8f0b959b | |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? (2026-12-06) | 2298 | 2000-05-17 | | e5d61a83 | |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | PASS (2026-12-06) | 2027 | 1997-08-22 | | bffd4b9a | |
 | [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS (2026-12-06) | 3401 | 2007-08-06 | | 3de768f8 | |
