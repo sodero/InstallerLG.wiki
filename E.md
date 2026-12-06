@@ -95,7 +95,6 @@
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | ? | PASS | 2214 | 1995-02-07 | 4916312d | 2026-12-06 | |
 | [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | ? | PASS | 3134 | 1997-04-22 | c5a66eeb | 2026-12-06 | |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | 2937 | 2026-11-13 | d5e2cf4f | 2026-12-06 | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | SUCCESS | PASS | 2937 | 2026-11-13 | d5e2cf4f | 2026-12-06 | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | ? | PASS | 2163 | 1996-06-13 | 0f775047 | 2026-12-06 | |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | ? | PASS | 2263 | 1996-06-13 | 9ae9aab8 | 2026-12-06 | |
 | [Executive](http://aminet.net/util/misc/Executive.lha) | ? | PASS | 6315 | 1997-03-31 | 41a54aa0 | 2026-12-06 | |
