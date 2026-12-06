@@ -313,7 +313,7 @@
 | [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2207 | 2001-05-20 | Unknown | aa5e3e55 | |
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | PASS (2026-12-06) | 4164 | 1996-10-24 | Unknown | 97d61a3a | |
 | [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | PASS (2026-12-06) | 2823 | 1995-04-30 | Unknown | ae091e5c | |
-| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS (2026-12-06) | 1946 | 2000-02-02 | | 7788803d | |
+| [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS (2026-12-06) | 1946 | 2000-02-02 | 0.9a | 7788803d | |
 | [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | PASS (2026-12-06) | 7791 | 1996-08-10 | | 78a44fa6 | |
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS (2026-12-06) | 7555 | 1996-08-10 | | cd1e28d7 | |
 | [modlist.i386-aros](http://aminet.net/util/shell/modlist.i386-aros.lha) | ? | PASS (2026-12-06) | 2171 | 2020-12-26 | | 93d5bfca | |
