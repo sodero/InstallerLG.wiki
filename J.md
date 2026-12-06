@@ -5,7 +5,7 @@
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | PASS | 2155 | 1996-05-29 | 321d24d7 | 2026-12-06 | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | FAIL | 2201 | 2001-12-30 | ddc96948 | 2026-12-06 | Syntax: Install_JPEG-Box line 32: unexpected SET. |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS | 3771 | 2001-07-27 | d3379816 | 2026-12-06 | |
-| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | 4764 | 2002-03-31 | 5d88426c | 2026-12-05 | |
+| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | 4765 | 2002-03-31 | 5d88426c | 2026-12-06 | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS | 3727 | 2009-11-29 | b3548dbc | 2026-12-06 | |
 | [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | ? | PASS | 2491 | 2021-12-17 | 885db73b | 2026-12-06 | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS | 1975 | 1995-10-18 | f08ffc1d | 2026-12-05 | |
