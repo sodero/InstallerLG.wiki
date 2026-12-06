@@ -72,7 +72,7 @@
 | [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | ? | PASS (2026-12-06) | 473 | 2026-11-16 | 1.0 | ecb978a1 | |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 4482 | 1996-06-03 | Unknown | e5f4d12a | |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | PASS (2026-12-06) | 2997 | 2008-03-13 | | f5eca395 | |
-| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 8543 | 1998-06-02 | | 884c3c1d | |
+| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 8543 | 1998-06-02 | 3.1 | 884c3c1d | |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | PASS (2026-12-06) | 2055 | 1996-08-17 | | 44b6a278 | |
 | [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2268 | 1997-06-06 | | 0e28d652 | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | PASS (2026-12-06) | 12048 | 1994-01-31 | | 32e89440 | |
