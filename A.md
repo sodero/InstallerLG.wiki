@@ -143,7 +143,7 @@
 | [AmiSnip](http://aminet.net/util/cdity/AmiSnip.lha) | ? | PASS (2026-12-06) | 243 | 2026-11-24 | 1.3 | 65e4f813 | |
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | ? | PASS (2026-12-06) | 6015 | 2018-08-10 | 1.05 | bac6b3de | |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | ? | PASS (2026-12-06) | 2416 | 2020-12-11 | 1.4 | a231f70d | |
-| [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | ? | PASS (2026-12-06) | 3280 | 2026-03-21 | | e40237b3 | |
+| [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | ? | PASS (2026-12-06) | 3280 | 2026-03-21 | 1.1 | e40237b3 | |
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | ? | PASS (2026-12-06) | 340 | 2026-11-20 | | 0130f8cd | |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | ? | PASS (2026-12-06) | 424 | 2026-10-15 | | a93814a7 | |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | ? | PASS (2026-12-06) | 292 | 2026-10-25 | | 776b7e9b | |
