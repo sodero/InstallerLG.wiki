@@ -73,7 +73,7 @@
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS | 2129 | 1996-11-26 | 4214592d | 2026-12-06 | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS | 2134 | 1996-05-03 | 6750eae6 | 2026-12-06 | |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS | 2159 | 2002-01-27 | 0ba82f50 | 2026-12-06 | |
-| [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | ? | PASS | 1816 | 2023-09-21 | a5cbbca2 | 2026-12-06 | |
+| [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | ? | PASS | 1817 | 2023-09-21 | a5cbbca2 | 2026-12-06 | |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | ? | PASS | 573 | 2026-10-13 | f2a6174e | 2026-12-06 | |
 | [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | ? | PASS | 434 | 2026-10-15 | ccc6b0a7 | 2026-12-06 | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | ? | PASS | 3035 | 1999-06-07 | bc961cf1 | 2026-12-05 | |
