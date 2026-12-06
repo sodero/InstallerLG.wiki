@@ -146,7 +146,7 @@
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | ? | PASS (2026-12-06) | 2783 | 2000-10-15 | Unknown | 051f0277 | |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 4078 | 2000-10-31 | Unknown | 3e3ecab6 | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | ? | PASS (2026-12-06) | 3504 | 2006-05-29 | 1.4 | 26c4024e | |
-| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS (2026-12-06) | 1936 | 2000-01-16 | | 0ca068e7 | |
+| [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | ? | PASS (2026-12-06) | 1936 | 2000-01-16 | Unknown | 0ca068e7 | |
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2677 | 1996-02-06 | | 201e0f5c | |
 | [parent](http://aminet.net/util/dopus/parent.lha) | ? | PASS (2026-12-06) | 2366 | 2002-11-06 | | 21168087 | |
 | [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS (2026-12-06) | 2605 | 2012-04-08 | | da73fe15 | |
