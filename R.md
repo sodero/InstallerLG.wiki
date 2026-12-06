@@ -116,7 +116,7 @@
 | [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | ? | PASS (2026-12-06) | 1905 | 2021-02-06 | 3.97 | d53b2edc | |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | ? | PASS (2026-12-06) | 4749 | 1997-03-03 | Unknown | 7ef6080d | |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | PASS (2026-12-06) | 2660 | 1998-10-13 | | b647a2a3 | |
-| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | PASS (2026-12-06) | 7122 | 1998-10-13 | | e0fd4eb9 | |
+| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | PASS (2026-12-06) | 7122 | 1998-10-13 | Unknown | e0fd4eb9 | |
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS (2026-12-06) | 2464 | 1996-11-08 | | 79d94ebb | |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | PASS (2026-12-06) | 3083 | 2012-12-29 | | 580bac4f | |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS (2026-12-06) | 2597 | 2002-01-20 | | 4497ea9d | |
