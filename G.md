@@ -111,7 +111,7 @@
 | [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS | 2526 | 2006-02-03 | 298b3992 | 2026-12-06 | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | PASS | 2081 | 1994-11-10 | 7932368f | 2026-12-06 | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | ? | PASS | 2592 | 1995-10-13 | 0a3b7ead | 2026-12-06 | |
-| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | ? | FAIL | 2336 | 2019-12-23 | 844d0b3c | 2026-12-06 | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. Syntax: Install line 489: unexpected QUIET. |
+| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | ? | FAIL | 2337 | 2019-12-23 | 844d0b3c | 2026-12-06 | Script broken beyond repair. It doesn't work with the CBM installer (44.10) either. Syntax: Install line 489: unexpected QUIET. |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | ? | PASS | 2220 | 1997-10-21 | 105e0e09 | 2026-12-06 | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | ? | PASS | 2311 | 2000-02-02 | 10938044 | 2026-12-06 | |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | SUCCESS | PASS | 2428 | 2001-07-30 | 310872a0 | 2026-12-06 | |
