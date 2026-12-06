@@ -188,7 +188,7 @@
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2287 | 1997-03-30 | 1.2 | 5450b1d4 | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS (2026-12-06) | 1468 | 1997-12-24 | Unknown | cd8006fa | |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS (2026-12-06) | 2107 | 1997-06-20 | Unknown | f6aa44b8 | |
-| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS (2026-12-06) | 3813 | 2000-02-21 | | f4898a8e | |
+| [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | ? | PASS (2026-12-06) | 3813 | 2000-02-21 | Menu-Lzx&Lha 5.0 | f4898a8e | |
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2403 | 1995-11-26 | | d272fb04 | |
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | PASS (2026-12-06) | 2337 | 1995-10-13 | | 3478544d | |
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | PASS (2026-12-06) | 2133 | 1998-10-25 | | d8616ccc | |
