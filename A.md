@@ -134,6 +134,7 @@
 | [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | ? | PASS | 397 | 2026-11-20 | 2eafe0d5 | 2026-12-06 | |
 | [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | ? | PASS | 643 | 2026-12-01 | a41baf21 | 2026-12-06 | |
 | [AmiSSL-v5-OS3](http://aminet.net/util/libs/AmiSSL-v5-OS3.lha) | ? | PASS | 24870 | 2026-04-09 | 722476cf | 2026-12-06 | |
+| [AmiSSL-v5-OS4](http://aminet.net/util/libs/AmiSSL-v5-OS4.lha) | ? | PASS | 8503 | 2026-04-09 | c9f3d80b | 2026-12-06 | |
 | [AmiSnip](http://aminet.net/util/cdity/AmiSnip.lha) | ? | PASS | 241 | 2026-11-24 | 65e4f813 | 2026-12-06 | |
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | ? | PASS | 6013 | 2018-08-10 | bac6b3de | 2026-12-06 | |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | ? | PASS | 2412 | 2020-12-11 | a231f70d | 2026-12-06 | |
