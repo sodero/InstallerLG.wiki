@@ -37,7 +37,7 @@
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | ? | FAIL (2026-12-06) | 2849 | 1999-08-27 | 2.0 | 018f36bb | Syntax: UnInstall-ISEP line 39: unexpected '('. |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | ? | PASS (2026-12-06) | 4065 | 2001-10-13 | Unknown | 30583c74 | |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | PASS (2026-12-06) | 3421 | 2001-10-13 | Unknown | fbf1eb5b | |
-| [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS (2026-12-06) | 2169 | 1999-07-04 | | 27cfc51e | |
+| [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS (2026-12-06) | 2169 | 1999-07-04 | 1.1 | 27cfc51e | |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | ? | PASS (2026-12-06) | 2188 | 1999-02-26 | | c3e6efc0 | |
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | PASS (2026-12-06) | 2192 | 1999-08-31 | | a5405493 | |
 | [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | PASS (2026-12-06) | 3317 | 1998-07-10 | | 290a956b | |
