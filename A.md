@@ -453,7 +453,7 @@
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS | 10539 | 2020-06-24 | 7686ff2d | 2026-12-06 | |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS | 7626 | 1998-02-17 | 3d634599 | 2026-12-06 | |
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS | PASS | 9915 | 1998-10-21 | 090d35a2 | 2026-12-06 | |
-| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | 10041 | 1997-10-07 | a15c7b7a | 2026-12-05 | |
+| [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS | PASS | 10043 | 1997-10-07 | a15c7b7a | 2026-12-06 | |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | ? | PASS | 7833 | 1997-08-22 | 137b3abc | 2026-12-05 | |
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | ? | PASS | 6779 | 2026-08-01 | b4252cf2 | 2026-12-06 | |
 | [aview](http://aminet.net/util/misc/aview.lha) | ? | FAIL | 3235 | 2001-11-11 | ec1471f0 | 2026-12-05 | Embedded (infos) in (source). Syntax: AView.install line 561: unexpected INFOS, expecting ALL. |
