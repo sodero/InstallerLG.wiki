@@ -11,7 +11,7 @@
 | [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | ? | PASS | 3544 | 2026-03-22 | 9c139142 | 2026-12-06 | |
 | [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | ? | PASS | 788 | 2026-03-22 | 082f172f | 2026-12-06 | |
 | [LHArchiver_OS4](http://aminet.net/util/arc/LHArchiver_OS4.lha) | ? | PASS | 2678 | 2026-03-22 | 978d421e | 2026-12-06 | |
-| [LHArchiver_WOS](http://aminet.net/util/arc/LHArchiver_WOS.lha) | ? | PASS | 2543 | 2026-03-22 | 4d24fdda | 2026-12-06 | |
+| [LHArchiver_WOS](http://aminet.net/util/arc/LHArchiver_WOS.lha) | ? | PASS | 2544 | 2026-03-22 | 4d24fdda | 2026-12-06 | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | 2088 | 1996-03-14 | cb0ef202 | 2026-12-05 | |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | 2177 | 1994-11-02 | f120f786 | 2026-12-05 | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
 | [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | ? | PASS | 228 | 2026-11-15 | 99dc6305 | 2026-12-06 | |
