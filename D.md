@@ -180,7 +180,7 @@
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS | 2008 | 1996-10-10 | a1ceb9b9 | 2026-12-06 | |
 | [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | PASS | 1999 | 1996-10-14 | 749e17ef | 2026-12-06 | |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | 2002 | 1997-03-12 | 3afa1df7 | 2026-12-06 | |
-| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | 2057 | 1996-09-11 | ed872cb0 | 2026-12-06 | |
+| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | 2058 | 1996-09-11 | ed872cb0 | 2026-12-06 | |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | PASS | 2097 | 1996-09-17 | 09dfa712 | 2026-12-06 | |
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | 2023 | 1996-09-14 | 66b9edb1 | 2026-12-06 | |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | PASS | 6707 | 1994-08-31 | 8d85699b | 2026-12-06 | |
