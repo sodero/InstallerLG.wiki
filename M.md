@@ -120,7 +120,7 @@
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | 3078 | 1995-06-21 | 51a90d56 | 2026-12-06 | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | PASS | 1454 | 2001-10-21 | 342f6dc0 | 2026-12-06 | |
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | FAIL | 2757 | 1998-11-24 | 8f833ff3 | 2026-12-05 | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
-| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | 2074 | 1996-06-27 | 786f9c83 | 2026-12-05 | |
+| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | 2075 | 1996-06-27 | 786f9c83 | 2026-12-06 | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | 2267 | 1996-07-20 | 7a9f7982 | 2026-12-05 | |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | 2185 | 1996-01-22 | 17eca995 | 2026-12-05 | |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | | | | | |
