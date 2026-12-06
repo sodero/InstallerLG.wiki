@@ -22,7 +22,7 @@
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? | 2155 | 1998-03-16 | 7be8a73f | 2026-12-06 | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS | 2422 | 2002-04-14 | e7aee671 | 2026-12-06 | |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS | 2671 | 1998-02-05 | 1c8ae427 | 2026-12-06 | |
-| [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | ? | PASS | 490 | 2026-11-27 | 399f6e88 | 2026-12-06 | |
+| [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | ? | PASS | 492 | 2026-11-27 | 399f6e88 | 2026-12-06 | |
 | [GLTron](http://aminet.net/game/actio/GLTron.lha) | ? | PASS | 239 | 2026-11-29 | f33caf1f | 2026-12-06 | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | PASS | 2174 | 1997-04-29 | b09701ef | 2026-12-05 | |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | 1921 | 1997-08-09 | e85f7f69 | 2026-12-05 | |
