@@ -76,7 +76,7 @@
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | ? | PASS (2026-12-06) | 34688 | 1997-06-14 | Unknown | 76b275c7 | |
 | [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | ? | PASS (2026-12-06) | 2568 | 2001-06-05 | 1.0 | 0eb0225e | |
 | [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | ? | PASS (2026-12-06) | 2531 | 2001-08-17 | 1.0 | 23eaa217 | |
-| [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS (2026-12-06) | 2688 | 1995-11-25 | | f079aa3e | |
+| [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | ? | PASS (2026-12-06) | 2688 | 1995-11-25 | Unknown | f079aa3e | |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | ? | PASS (2026-12-06) | 2734 | 1997-04-13 | | 253934de | |
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | ? | PASS (2026-12-06) | 2216 | 1995-01-04 | | f009ea29 | |
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2279 | 1995-04-15 | | cdd5dc8d | |
