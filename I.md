@@ -139,7 +139,7 @@
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | ? | ? (2026-12-06) | 2120 | 2004-07-28 | Unknown | 4ff0527a | |
 | [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS (2026-12-06) | 1892 | 1998-03-15 | Unknown | ab1ebcde | |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS (2026-12-06) | 8208 | 2010-05-17 | 1.4 | cd2555b2 | |
-| [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | PASS (2026-12-06) | 2079 | 2010-05-17 | | a342d5c2 | |
+| [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | PASS (2026-12-06) | 2079 | 2010-05-17 | 1.6 | a342d5c2 | |
 | [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS (2026-12-06) | 7857 | 2010-05-17 | | 65abc453 | |
 | [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | ? | PASS (2026-12-06) | 2044 | 2010-05-17 | | 6dfbf525 | |
 | [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | ? | PASS (2026-12-06) | 7878 | 2010-05-17 | | 328287cd | |
