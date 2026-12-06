@@ -372,7 +372,7 @@
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS (2026-12-06) | 2122 | 2005-02-18 | 2.0 | 261b25f4 | |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS (2026-12-06) | 2409 | 1997-05-17 | Unknown | 16a4559d | |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS (2026-12-06) | 2500 | 2008-11-24 | 52.1 | 66c111f3 | |
-| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS (2026-12-06) | 2191 | 1997-10-07 | | 2bee7f50 | |
+| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS (2026-12-06) | 2192 | 1997-10-07 | Unknown | 2bee7f50 | |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS (2026-12-06) | 2250 | 1998-02-23 | | b6565348 | |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS (2026-12-06) | 2292 | 1998-07-09 | | 1835dc44 | |
 | [sylpheed](http://aminet.net/comm/mail/sylpheed.lha) | ? | PASS (2026-12-06) | 2308 | 2023-08-13 | | f5cd0aa8 | |
