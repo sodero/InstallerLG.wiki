@@ -63,7 +63,7 @@
 | [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | ? | PASS (2026-12-06) | 779 | 2026-11-08 | 1.3 | d6e3c92e | |
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | PASS (2026-12-06) | 1147 | 2026-12-06 | 0.5 | 1846276e | |
 | [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | FAIL (2026-12-06) | 797 | 2026-12-06 | 0.5 | beb96ed8 | Syntax: Install line 183: InstallerLG rejects a statement sequence that ends in a variable as the (procedure) body. |
-| [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | ? | FAIL (2026-12-06) | 726 | 2026-12-06 | 0.5 | 81673407 | Syntax: Install line 183: InstallerLG rejects a statement sequence that ends in a variable as the (procedure) body. |
+| [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | ? | PASS (2026-12-06) | 726 | 2026-12-06 | 0.5 | 81673407 | |
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | ? | PASS (2026-12-06) | 1467 | 2026-09-17 | 1.5 | e37bb4fa | |
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | ? | PASS (2026-12-06) | 477 | 2026-11-09 | 1.4 | 39d2624e | |
 | [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | ? | FAIL (2026-12-06) | 309 | 2026-11-14 | 1.0 | beed2c5e | Syntax: Install line 165: InstallerLG rejects a statement sequence that ends in a variable as the (procedure) body. |
