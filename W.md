@@ -78,7 +78,7 @@
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | ? | PASS (2026-12-06) | 1759 | 1998-05-06 | Unknown | 06e6edae | |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | ? | PASS (2026-12-06) | 2480 | 1998-09-24 | Unknown | 72c38172 | |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | ? | PASS (2026-12-06) | 2840 | 2000-05-25 | 1.45 freeware | e5523e5c | |
-| [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS (2026-12-06) | 2458 | 2003-08-24 | | 6334327b | |
+| [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | ? | PASS (2026-12-06) | 2458 | 2003-08-24 | 2.01.10 | 6334327b | |
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS (2026-12-06) | 2434 | 2003-08-24 | | 88f7416c | |
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS (2026-12-06) | 2539 | 1999-02-08 | Release II Version 0.5 (beta) | a2e0affc | |
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS (2026-12-06) | 4175 | 2012-09-26 | | 127d2d44 | |
