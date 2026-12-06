@@ -60,7 +60,7 @@
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | SUCCESS | PASS | 2494 | 2020-04-04 | fdba5060 | 2026-12-06 | |
 | [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | ? | PASS | 3868 | 2026-07-01 | 4fb5c55e | 2026-12-06 | |
 | [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | ? | FAIL | 335 | 2026-11-03 | e3f85844 | 2026-12-06 | Syntax: Install line 229: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | ? | PASS | 776 | 2026-11-08 | d6e3c92e | 2026-12-06 | |
+| [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | ? | PASS | 777 | 2026-11-08 | d6e3c92e | 2026-12-06 | |
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | ? | FAIL | 1100 | 2026-11-25 | 43005e9a | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | ? | FAIL | 768 | 2026-11-25 | 773b187a | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | ? | FAIL | 701 | 2026-11-25 | ba2a00d1 | 2026-12-06 | Syntax: Install line 183: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
