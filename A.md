@@ -17,7 +17,7 @@
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS | PASS | 12110 | 1996-07-30 | 991a3290 | 2026-12-06 | |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS | PASS | 11071 | 1998-07-29 | bd80973b | 2026-12-06 | |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS | 11748 | 2003-06-02 | 45792f84 | 2026-12-06 | |
-| [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS | 9552 | 1995-11-16 | 00042b43 | 2026-12-05 | |
+| [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS | 9554 | 1995-11-16 | 00042b43 | 2026-12-06 | |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | FAIL | 8259 | 1998-12-01 | 76ee05a7 | 2026-12-05 | Binary junk in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS | 9864 | 1994-06-16 | f0d5856b | 2026-12-05 | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | SUCCESS | PASS | 10673 | 1998-10-13 | 50650ef3 | 2026-12-05 | |
