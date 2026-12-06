@@ -80,7 +80,7 @@
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2422 | 1997-03-27 | Unknown | f1419bec | |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2852 | 2006-06-12 | 1.2 | 6fa40afb | |
 | [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2644 | 2006-06-12 | 0.2 | 0fec878c | |
-| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2809 | 2006-03-02 | | 5c2ebb0f | |
+| [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2810 | 2006-03-02 | 4.6 | 5c2ebb0f | |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | SUCCESS (2020-05-03) | PASS (2026-12-06) | 3077 | 2005-02-20 | | 703884f1 | |
 | [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2151 | 2000-03-02 | | b1bd28ff | |
 | [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2415 | 1997-03-24 | | 0ebc7015 | |
