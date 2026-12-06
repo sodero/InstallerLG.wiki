@@ -28,7 +28,7 @@
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | SUCCESS | PASS | 2363 | 1996-03-29 | e214c90f | 2026-12-06 | |
 | [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | ? | PASS | 1922 | 2023-02-11 | 997cb79f | 2026-12-06 | |
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | ? | PASS | 2345 | 1996-03-24 | e54627d0 | 2026-12-06 | |
-| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS | 2128 | 1999-09-06 | 6f3d5b06 | 2026-12-05 | |
+| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | ? | PASS | 2129 | 1999-09-06 | 6f3d5b06 | 2026-12-06 | |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | PASS | 2396 | 1999-09-06 | 729e9b61 | 2026-12-05 | |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | 7558 | 1995-01-18 | c1afba0d | 2026-12-05 | |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | PASS | 2627 | 1998-10-28 | 3218cb8f | 2026-12-05 | |
