@@ -89,7 +89,7 @@
 | [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | PASS (2026-12-06) | 2727 | 2006-09-12 | 1.0 | 05e014a2 | |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | PASS (2026-12-06) | 3107 | 2010-03-22 | 3.8.2 | 5c13176b | |
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | PASS (2026-12-06) | 2577 | 2012-10-13 | 0.8.0 | fe76d647 | |
-| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? (2026-12-06) | 2747 | 2013-05-13 | | e1fca0bf | |
+| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? (2026-12-06) | 2747 | 2013-05-13 | 0.1.6 | e1fca0bf | |
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS (2026-12-06) | 2420 | 2009-11-29 | | 86d84ccf | |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS (2026-12-06) | 1998 | 1996-01-02 | | efd8c485 | |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 6152 | 2025-08-19 | | ba4c246b | |
