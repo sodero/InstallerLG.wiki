@@ -3,7 +3,7 @@
 | [KC1.0](http://aminet.net/game/role/KC1.0.lha) | Unknown | PASS (2026-12-06) | 2077 | 2000-01-07 | 1.0 | |
 | [KC](http://aminet.net/game/role/KC.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2225 | 2001-10-21 | 2.0 | |
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | Unknown | PASS (2026-12-06) | 1843 | 1996-05-09 | 2.5 | |
-| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | Unknown | PASS (2026-12-06) | 2117 | 1996-08-27 | Unknown | |
+| [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | Unknown | FAIL (2026-12-06) | 2118 | 1996-08-27 | Unknown | Syntax: Install_KFracPlus.script line 19: Undefined function, at the top level so always executed at 'dirs'. |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2471 | 1996-03-08 | Unknown | |
 | [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | Unknown | PASS (2026-12-06) | 663 | 2026-10-10 | 1.0 | |
 | [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | Unknown | PASS (2026-12-06) | 627 | 2026-10-27 | 2.0 | |
