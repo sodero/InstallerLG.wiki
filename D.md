@@ -192,7 +192,7 @@
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | ? | PASS | 2080 | 1997-01-05 | 49fc0d54 | 2026-12-06 | |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | ? | PASS | 2098 | 1997-06-13 | f4d896b7 | 2026-12-06 | |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | ? | PASS | 2236 | 1997-12-10 | 670ea7ef | 2026-12-06 | |
-| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | 8354 | 2005-02-18 | efce4b6c | 2026-12-05 | |
+| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | ? | PASS | 8355 | 2005-02-18 | efce4b6c | 2026-12-06 | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | ? | PASS | 2803 | 1998-05-13 | dff87025 | 2026-12-05 | |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | ? | PASS | 2454 | 1997-12-24 | 3e60ca41 | 2026-12-05 | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | SUCCESS | PASS | 2538 | 1997-03-25 | e4c2f72d | 2026-12-05 | |
