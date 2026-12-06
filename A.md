@@ -14,7 +14,7 @@
 | [ABBS340_999](http://aminet.net/comm/bbs/ABBS340_999.lha) | ? | PASS (2026-12-06) | 299 | 2026-11-03 | 3.4 | f6550a9c | |
 | [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | ? | PASS (2026-12-06) | 298 | 2026-11-08 | 3.4.2 | 21c56bf9 | |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ? | PASS (2026-12-06) | 11456 | 1995-02-14 | Unknown | 36703f15 | |
-| [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS (2020-03-20) | PASS (2026-12-06) | 12111 | 1996-07-30 | | 991a3290 | |
+| [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | SUCCESS (2020-03-20) | PASS (2026-12-06) | 12111 | 1996-07-30 | Unknown | 991a3290 | |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 11073 | 1998-07-29 | | bd80973b | |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS (2026-12-06) | 11752 | 2003-06-02 | 1.2 | 45792f84 | |
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS (2026-12-06) | 9556 | 1995-11-16 | 1.2 | 00042b43 | |
