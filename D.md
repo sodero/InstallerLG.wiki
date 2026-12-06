@@ -113,7 +113,7 @@
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | PASS | 12149 | 2000-08-07 | b5410eba | 2026-12-06 | |
 | Deluxe Music 2 | SUCCESS | ? | | | | | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS | 3379 | 2006-05-22 | 3b619865 | 2026-12-06 | |
-| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | 7858 | 2002-05-25 | 6cd60bc7 | 2026-12-06 | |
+| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS | 7860 | 2002-05-25 | 6cd60bc7 | 2026-12-06 | |
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS | PASS | 2907 | 2002-06-02 | 8c7ed083 | 2026-12-06 | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | 2911 | 2021-01-25 | 03720dea | 2026-12-06 | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | 2147 | 1995-11-05 | b1e3090c | 2026-12-06 | |
