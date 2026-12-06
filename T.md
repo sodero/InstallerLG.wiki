@@ -63,7 +63,7 @@
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | PASS | 2322 | 1999-04-02 | ab37317f | 2026-12-06 | |
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS | PASS | 2358 | 1998-03-01 | 692d1e88 | 2026-12-06 | |
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | PASS | 2147 | 1997-01-05 | 3392aba3 | 2026-12-06 | |
-| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | PASS | 1929 | 1996-01-15 | c416e48b | 2026-12-06 | |
+| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS | PASS | 1930 | 1996-01-15 | c416e48b | 2026-12-06 | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | PASS | 2313 | 1998-02-25 | fdb1ba77 | 2026-12-06 | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS | PASS | 2357 | 1998-02-25 | 0cbaaf72 | 2026-12-06 | |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS | PASS | 2297 | 1996-06-20 | 32da8d9e | 2026-12-06 | |
