@@ -103,7 +103,7 @@
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS | PASS | 2295 | 1998-03-08 | 8c4cd66c | 2026-12-06 | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS | 6895 | 2001-12-17 | 6dcc8b1a | 2026-12-06 | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | ? | FAIL | 7498 | 1994-02-06 | 5930d0ae | 2026-12-06 | (set) among (copylib) options. Syntax: ASwarmII-Install line 101: unexpected SET. |
-| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | 2526 | 2000-05-07 | f80b2006 | 2026-12-05 | |
+| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS | 2527 | 2000-05-07 | f80b2006 | 2026-12-06 | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | PASS | 8671 | 2000-01-03 | ec8ab03f | 2026-12-05 | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS | 8444 | 1994-11-01 | d06b9fbd | 2026-12-05 | |
 | [AWeb_APL34_full_020](http://aminet.net/comm/www/AWeb_APL34_full_020.lha) | ? | PASS | 3529 | 2020-07-25 | a8947125 | 2026-12-06 | |
