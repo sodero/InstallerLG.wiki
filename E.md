@@ -54,7 +54,7 @@
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | 1976 | 1997-05-20 | 58a91b1c | 2026-12-06 | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | 2361 | 1996-10-04 | 998e79d6 | 2026-12-06 | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | PASS | 2552 | 1995-12-04 | d348f3b0 | 2026-12-06 | |
-| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | ? | PASS | 2842 | 1995-12-09 | 73a38834 | 2026-12-06 | Unterminated (choices). |
+| [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | ? | PASS | 2842 | 1995-12-09 | 73a38834 | 2026-12-06 | |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS | 2222 | 1996-05-29 | 44521e1e | 2026-12-06 | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | PASS | 2230 | 1997-08-30 | 2720970c | 2026-12-06 | Unterminated (prompt). |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS | 2802 | 1995-04-01 | ab74ebd3 | 2026-12-06 | |
