@@ -28,7 +28,7 @@
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS | PASS | 28328 | 2011-04-22 | 171f03ad | 2026-12-06 | |
 | [PFSSalv2_FR](http://aminet.net/disk/salv/PFSSalv2_FR.lha) | ? | PASS | 5792 | 2020-12-18 | be9161c2 | 2026-12-06 | |
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | FAIL | 3015 | 1994-11-05 | 3d8cdc73 | 2026-12-06 | Syntax: PGP-Installer-Script line 473: unexpected SYM, expecting ')' at 'advancedcpu'. |
-| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | 2514 | 1997-02-05 | 1acd1d36 | 2026-12-05 | |
+| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS | 2515 | 1997-02-05 | 1acd1d36 | 2026-12-06 | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | SUCCESS | PASS | 2491 | 1997-12-06 | 0e3fc377 | 2026-12-06 | |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | PASS | 2169 | 1996-05-30 | 6630cc6f | 2026-12-06 | |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | ? | PASS | 2138 | 2001-11-17 | 0ad3cfca | 2026-12-05 | |
