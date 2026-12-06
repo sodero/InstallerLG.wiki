@@ -290,7 +290,7 @@
 | [mbench](http://aminet.net/util/wb/mbench.lha) | ? | PASS | 2566 | 1997-07-05 | bf028531 | 2026-12-06 | |
 | [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | ? | FAIL | 2619 | 1999-02-26 | e8ae145d | 2026-12-06 | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | ? | PASS | 2209 | 1997-10-28 | 61a2d67c | 2026-12-06 | |
-| [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS | 2855 | 1998-01-06 | 71a91c0a | 2026-12-05 | |
+| [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | ? | PASS | 2857 | 1998-01-06 | 71a91c0a | 2026-12-06 | |
 | [md2_14](http://aminet.net/comm/news/md2_14.lha) | SUCCESS | PASS | 6214 | 2019-04-21 | 465c0cf6 | 2026-12-05 | |
 | [md2v](http://aminet.net/comm/mail/md2v.lha) | ? | PASS | 2024 | 2002-09-01 | 9a168419 | 2026-12-05 | |
 | [meautostart](http://aminet.net/util/cdity/meautostart.lha) | ? | PASS | 2288 | 1999-06-19 | c4e7e470 | 2026-12-05 | |
