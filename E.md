@@ -133,7 +133,7 @@
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | 2717 | 2006-08-18 | 348e74f2 | 2026-12-06 | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | PASS | 3123 | 2005-04-20 | 9ab7aad8 | 2026-12-06 | |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | 10105 | 2019-01-27 | f36bf44c | 2026-12-06 | |
-| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | 2405 | 2006-02-02 | f65360a4 | 2026-12-05 | |
+| [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | 2406 | 2006-02-02 | f65360a4 | 2026-12-06 | |
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS | PASS | 2250 | 1994-03-03 | cd0827b6 | 2026-12-05 | |
 | [evo](http://aminet.net/dev/e/evo.lha) | ? | FAIL | 6720 | 2026-12-01 | e46a929e | 2026-12-06 | Syntax: E-VO_Install line 57: unexpected SET. |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS | 2106 | 1996-07-05 | b5197d34 | 2026-12-05 | |
