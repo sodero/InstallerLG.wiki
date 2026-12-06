@@ -50,7 +50,7 @@
 | [MCC_TheBar-26.22](http://aminet.net/dev/mui/MCC_TheBar-26.22.lha) | ? | PASS | 7799 | 2021-09-01 | a7b6f2fe | 2026-12-06 | |
 | [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | SUCCESS | PASS | 2546 | 1997-12-28 | 061386d0 | 2026-12-06 | |
 | [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | SUCCESS | PASS | 2515 | 1997-12-28 | 335fc54a | 2026-12-06 | |
-| [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | PASS | 2546 | 1997-12-28 | 100e9d2d | 2026-12-05 | |
+| [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | SUCCESS | PASS | 2547 | 1997-12-28 | 100e9d2d | 2026-12-06 | |
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | SUCCESS | PASS | 3140 | 2000-07-03 | 7c578f3d | 2026-12-05 | |
 | [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | SUCCESS | PASS | 3140 | 1999-10-14 | df442e0c | 2026-12-05 | |
 | [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | SUCCESS | PASS | 3076 | 2006-02-03 | b6be166c | 2026-12-05 | |
