@@ -49,7 +49,7 @@
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | PASS (2026-12-06) | 11240 | 2014-09-14 | 2.1 | 5a4ab21f | |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | ? | PASS (2026-12-06) | 18167 | 2000-12-11 | 5.2a | ec48c282 | |
 | [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | ? | PASS (2026-12-06) | 2950 | 2000-03-28 | 43.2 | d408a3b6 | |
-| [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | ? | PASS (2026-12-06) | 2766 | 1995-02-04 | | eb1d7077 | |
+| [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | ? | PASS (2026-12-06) | 2766 | 1995-02-04 | Unknown | eb1d7077 | |
 | [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | ? | PASS (2026-12-06) | 2666 | 1997-03-27 | | bd380757 | |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | ? | PASS (2026-12-06) | 2041 | 1999-05-18 | | d33a5cf3 | |
 | [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | ? | PASS (2026-12-06) | 2014 | 1995-02-27 | | 66a50d0f | |
