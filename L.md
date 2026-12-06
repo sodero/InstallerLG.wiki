@@ -16,7 +16,7 @@
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | ? | FAIL | 2178 | 1994-11-02 | f120f786 | 2026-12-06 | Syntax: Installation line 11: unexpected '*', expecting SYM or DEFAULT. |
 | [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | ? | PASS | 229 | 2026-11-15 | 99dc6305 | 2026-12-06 | |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | ? | ? | 2426 | 2006-12-27 | d796fbdb | 2026-12-06 | |
-| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | 2339 | 2000-12-03 | f367d793 | 2026-12-05 | |
+| [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | SUCCESS | PASS | 2340 | 2000-12-03 | f367d793 | 2026-12-06 | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS | 2147 | 2001-02-14 | 0a496107 | 2026-12-05 | |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS | 2176 | 2001-02-14 | 73722253 | 2026-12-05 | |
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS | PASS | 5833 | 1994-10-13 | eb9dd0c3 | 2026-12-05 | |
