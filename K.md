@@ -25,7 +25,7 @@
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2813 | 1998-03-25 | 1.16 | f0b10e4d | |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS (2026-12-06) | 2191 | 1999-12-04 | 1.12 | b96360ad | |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS (2026-12-06) | 2304 | 2000-10-29 | 1.14 | 2f31b543 | |
-| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS (2020-02-18) | PASS (2026-12-06) | 2323 | 2000-06-28 | | c51ebb13 | |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS (2020-02-18) | PASS (2026-12-06) | 2323 | 2000-06-28 | 3.1 | c51ebb13 | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS (2026-12-06) | 2503 | 1999-01-06 | | d1969eae | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS (2026-12-06) | 2280 | 1993-07-03 | | bd9b4dcd | |
 | [keen4](http://aminet.net/game/jump/keen4.lha) | ? | PASS (2026-12-06) | 806 | 2026-10-01 | | f4248a78 | |
