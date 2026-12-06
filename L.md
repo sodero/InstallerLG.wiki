@@ -70,7 +70,7 @@
 | [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | ? | FAIL (2026-12-06) | 136 | 2026-11-27 | 0.5 | e40005cc | Syntax: Install line 140: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | ? | FAIL (2026-12-06) | 326 | 2026-10-30 | 1.0 | b39d5d6e | Syntax: Install line 142: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | ? | PASS (2026-12-06) | 691 | 2026-10-12 | 1.4 | 47c590a4 | |
-| [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | ? | FAIL (2026-12-06) | 480 | 2026-10-18 | | bf6e6142 | Syntax: Install line 176: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
+| [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | ? | FAIL (2026-12-06) | 480 | 2026-10-18 | 1.0 | bf6e6142 | Syntax: Install line 176: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2120 | 1996-10-18 | | 564ecc68 | |
 | [Lupa](http://aminet.net/util/cdity/Lupa.lha) | ? | PASS (2026-12-06) | 588 | 2026-11-27 | | b6f372f0 | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2107 | 2002-08-06 | | 5ae201ad | |
