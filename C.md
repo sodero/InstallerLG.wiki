@@ -96,7 +96,7 @@
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS (2026-12-06) | 1979 | 1995-02-03 | 1.0 (Initial Release) | ae569f44 | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS (2026-12-06) | 2504 | 1996-10-03 | Unknown | 226fb315 | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | PASS (2026-12-06) | 2586 | 1997-04-09 | 1.1 | 0fe8128d | |
-| [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2149 | 1997-12-24 | | 717deb78 | |
+| [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2149 | 1997-12-24 | Unknown | 717deb78 | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS (2026-12-06) | 2356 | 2001-02-04 | | a5a7dca7 | |
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | ? | PASS (2026-12-06) | 2483 | 2025-05-17 | | 493fa2e2 | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | ? | PASS (2026-12-06) | 2462 | 1995-07-07 | | 71956b3a | |
