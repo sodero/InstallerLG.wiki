@@ -87,7 +87,7 @@
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | ? | PASS | 6616 | 1997-03-19 | 489700a5 | 2026-12-06 | |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS | 1943 | 1998-12-22 | 37a07cd3 | 2026-12-06 | |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS | PASS | 2436 | 1995-11-19 | e3c9ca03 | 2026-12-06 | |
-| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS | 2097 | 1999-07-20 | eaa298f1 | 2026-12-06 | |
+| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS | 2098 | 1999-07-20 | eaa298f1 | 2026-12-06 | |
 | [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | ? | PASS | 2648 | 2020-11-30 | 6207ca91 | 2026-12-06 | |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | FAIL | 2201 | 1997-12-03 | 42dd62ed | 2026-12-06 | Syntax: Install_RayStorm line 51: unexpected '(', expecting ')'. |
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | FAIL | 2398 | 1999-05-11 | 1aaba327 | 2026-12-06 | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
