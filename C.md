@@ -94,7 +94,7 @@
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 6797 | 1995-11-24 | 2.1 | cbcb9ef5 | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 3222 | 1996-02-07 | 1.3 | 7dabe474 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS (2026-12-06) | 1978 | 1995-02-03 | | ae569f44 | |
-| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS (2026-12-06) | 2504 | 1996-10-03 | | 226fb315 | |
+| [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS (2026-12-06) | 2504 | 1996-10-03 | Unknown | 226fb315 | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | PASS (2026-12-06) | 2586 | 1997-04-09 | | 0fe8128d | |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2149 | 1997-12-24 | | 717deb78 | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | ? | PASS (2026-12-06) | 2356 | 2001-02-04 | | a5a7dca7 | |
