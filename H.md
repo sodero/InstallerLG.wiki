@@ -72,6 +72,7 @@
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | 2124 | 1994-09-27 | b437b20f | 2026-12-05 | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | 2195 | 1998-12-04 | aef13002 | 2026-12-05 | |
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | ? | PASS | 679 | 2026-11-22 | 133fc146 | 2026-12-06 | |
+| [HexSee](http://aminet.net/util/misc/HexSee.lha) | ? | PASS | 2568 | 2022-12-05 | b40b78d0 | 2026-12-06 | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | 2527 | 1997-06-15 | 2578a6f7 | 2026-12-05 | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS | 2241 | 2000-04-20 | bd11b918 | 2026-12-05 | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS | PASS | 2360 | 1998-05-18 | 0d236c2e | 2026-12-05 | |
