@@ -46,7 +46,7 @@
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS (2026-12-06) | 2427 | 1999-07-20 | Unknown | 73f1ec1d | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? (2026-12-06) | 2192 | 1994-12-08 | Unknown | 72bcc731 | |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS (2026-12-06) | 1708 | 1998-12-10 | 1.0 | a223655b | |
-| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS (2026-12-06) | 1687 | 1998-12-11 | | 95f473cd | |
+| [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS (2026-12-06) | 1687 | 1998-12-11 | 1.0 | 95f473cd | |
 | [unlzx-2.16.i386-aros](http://aminet.net/util/arc/unlzx-2.16.i386-aros.lha) | ? | PASS (2026-12-06) | 2427 | 2021-02-01 | | 19b3089d | |
 | [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | ? | PASS (2026-12-06) | 496 | 2026-11-20 | | 3fe44bca | |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS (2026-12-06) | 2070 | 1997-03-31 | | dd7e333e | |
