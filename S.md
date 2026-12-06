@@ -197,7 +197,7 @@
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS | PASS | 2077 | 1997-01-06 | e5123def | 2026-12-06 | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS | PASS | 2516 | 2000-02-03 | 23d05184 | 2026-12-06 | |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | ? | PASS | 2730 | 1998-09-06 | 94c5891d | 2026-12-06 | |
-| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | 1903 | 1998-04-29 | 1d7f6ce9 | 2026-12-06 | |
+| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | ? | PASS | 1905 | 1998-04-29 | 1d7f6ce9 | 2026-12-06 | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | ? | PASS | 1968 | 1998-04-29 | f952f392 | 2026-12-06 | |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | SUCCESS | PASS | 2761 | 2001-09-09 | eb676c90 | 2026-12-06 | |
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | ? | FAIL | 3462 | 2021-11-08 | a486ae33 | 2026-12-06 | Syntax: Install line 2: unexpected end of file, expecting '('. |
