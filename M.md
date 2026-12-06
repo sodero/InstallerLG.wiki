@@ -13,7 +13,7 @@
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS (2026-12-06) | 10684 | 1998-06-20 | 11.2 | ba40c45a | |
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | PASS (2020-05-22) | PASS (2026-12-06) | 9762 | 2006-02-03 | 22.0 | 701ea899 | |
 | [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS (2026-12-06) | 8853 | 1998-06-09 | 11.1 | ac2261f1 | |
-| [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | PASS (2018-10-20) | ? | | | Unknown | | |
+| [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | PASS (2018-10-20) | ? | | | Unknown | | Syntax: not tested, no longer on Aminet (checked 2026-12-06). Replaced by MCC_BetterString-11.36. |
 | [MCC_BetterString-11.36](http://aminet.net/dev/mui/MCC_BetterString-11.36.lha) | ? | PASS (2026-12-06) | 8115 | 2021-09-01 | 11.36 | dcba694a | |
 | [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | PASS (2020-05-22) | PASS (2026-12-06) | 8863 | 2006-02-03 | 18.3 | bf1be703 | |
 | [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 9319 | 2006-02-03 | 18.3 | 5c937add | |
