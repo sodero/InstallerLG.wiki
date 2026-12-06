@@ -72,7 +72,7 @@
 | [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | ? | PASS (2026-12-06) | 1821 | 1996-01-15 | | 45da7109 | |
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | ? | PASS (2026-12-06) | 11492 | 2000-04-09 | 50.11a | a9e5f916 | |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | ? | PASS (2026-12-06) | 11482 | 2000-08-07 | 51.4 | 00d8be69 | |
-| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS (2026-12-06) | 13220 | 2002-05-05 | | 64614088 | |
+| [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS (2026-12-06) | 13221 | 2002-05-05 | 54.0 | 64614088 | |
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 9503 | 2008-02-06 | | 2d92e424 | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 10472 | 1998-02-16 | | df528757 | |
 | [ANSI-Draw_v097](http://aminet.net/text/edit/ANSI-Draw_v097.lha) | ? | PASS (2026-12-06) | 3370 | 2023-07-31 | | 166eba9c | |
