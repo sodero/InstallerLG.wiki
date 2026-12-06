@@ -44,7 +44,7 @@
 | [Tachyon](http://aminet.net/comm/www/Tachyon.lha) | ? | PASS | 643 | 2026-11-17 | 18d3429c | 2026-12-06 | |
 | [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | PASS | 2037 | 1996-05-29 | b6e95832 | 2026-12-06 | |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS | PASS | 2390 | 1999-04-23 | 39dfa9c8 | 2026-12-06 | |
-| [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | PASS | 4854 | 2002-03-03 | 840eec6d | 2026-12-05 | |
+| [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | PASS | 4855 | 2002-03-03 | 840eec6d | 2026-12-06 | |
 | [TankMouse](http://aminet.net/driver/input/TankMouse.lha) | ? | PASS | 5164 | 2025-04-06 | d768f89b | 2026-12-06 | |
 | [TaskForce](http://aminet.net/game/think/TaskForce.lha) | SUCCESS | PASS | 2457 | 2000-04-07 | 6babd0d0 | 2026-12-05 | |
 | [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | SUCCESS | PASS | 2535 | 2001-12-30 | ad407866 | 2026-12-05 | |
