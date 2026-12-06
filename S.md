@@ -252,7 +252,7 @@
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | ? | PASS | 6485 | 1998-12-10 | 5dc068d1 | 2026-12-06 | |
 | [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | ? | PASS | 6132 | 1998-12-12 | caaa3ddf | 2026-12-06 | |
 | [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | ? | PASS | 5859 | 1998-12-08 | 593a6ac6 | 2026-12-06 | |
-| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | ? | PASS | 2157 | 1996-12-29 | 9d337ecc | 2026-12-05 | |
+| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | ? | PASS | 2158 | 1996-12-29 | 9d337ecc | 2026-12-06 | |
 | [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | SUCCESS | PASS | 2150 | 1997-12-03 | c5436fc1 | 2026-12-05 | |
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | ? | PASS | 2537 | 1998-10-25 | fa93c34c | 2026-12-05 | |
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | SUCCESS | PASS | 2853 | 2002-06-16 | cb4a7411 | 2026-12-05 | |
