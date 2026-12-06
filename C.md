@@ -176,7 +176,7 @@
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS | 2375 | 1996-01-16 | b472690f | 2026-12-06 | |
 | [cazm-1.27](http://aminet.net/dev/cross/cazm-1.27.lha) | ? | PASS | 5784 | 2020-11-30 | 011cc2e7 | 2026-12-06 | |
 | [cbmconvert.i386-aros](http://aminet.net/util/conv/cbmconvert.i386-aros.lha) | ? | PASS | 3526 | 2022-02-21 | b5586226 | 2026-12-06 | |
-| [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | 2695 | 1996-12-21 | 0bba8ebf | 2026-12-05 | |
+| [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS | 2697 | 1996-12-21 | 0bba8ebf | 2026-12-06 | |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | PASS | 8021 | 1996-01-03 | afd01ad1 | 2026-12-05 | |
 | [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | ? | PASS | 7602 | 1997-12-24 | 635cec93 | 2026-12-05 | |
 | [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS | 2498 | 1997-04-25 | 94f3df8c | 2026-12-05 | |
