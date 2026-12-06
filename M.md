@@ -64,7 +64,7 @@
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | 2182 | 1999-01-15 | ee6985e9 | 2026-12-06 | |
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | 3266 | 2000-06-10 | 14f11b18 | 2026-12-06 | |
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS | 2183 | 1995-10-20 | 8c0d72b6 | 2026-12-06 | |
-| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | FAIL | 7010 | 1996-12-10 | af19407e | 2026-12-06 | Syntax: Install line 103: unexpected CHOICES. |
+| [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | PASS | 7010 | 1996-12-10 | af19407e | 2026-12-06 | |
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | PASS | 2101 | 1996-02-07 | 7f0a0ce7 | 2026-12-06 | |
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS | PASS | 2154 | 1997-02-20 | 8c80a987 | 2026-12-06 | |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS | PASS | 2321 | 1996-05-19 | 4012b873 | 2026-12-06 | |
