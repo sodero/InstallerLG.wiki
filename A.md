@@ -391,7 +391,7 @@
 | [afind](http://aminet.net/util/misc/afind.lha) | ? | PASS (2026-12-06) | 11998 | 2003-04-27 | Unknown | 45f73496 | |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | ? | PASS (2026-12-06) | 9487 | 1994-07-25 | Unknown | 2a8b0663 | |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | ? | PASS (2026-12-06) | 25082 | 2008-12-04 | 4.18 | eed8202c | |
-| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 11901 | 2005-12-30 | | 7013c271 | |
+| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 11901 | 2005-12-30 | 7.2 | 7013c271 | |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | ? | PASS (2026-12-06) | 10395 | 2002-06-16 | | 964fa047 | |
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS (2026-12-06) | 13166 | 2008-12-31 | | ab14f157 | |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | PASS (2026-12-06) | 12781 | 2007-08-06 | | 97d1168c | |
