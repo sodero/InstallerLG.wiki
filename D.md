@@ -178,7 +178,7 @@
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | 2801 | 1997-03-30 | ac77d2fa | 2026-12-06 | |
 | [d64.i386-aros](http://aminet.net/util/conv/d64.i386-aros.lha) | ? | PASS | 3442 | 2022-02-21 | cafebff8 | 2026-12-06 | |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS | 2008 | 1996-10-10 | a1ceb9b9 | 2026-12-06 | |
-| [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | FAIL | 1997 | 1996-10-14 | 749e17ef | 2026-12-06 | Syntax: Install dCN!mULTiTOP line 94: unexpected '(', expecting ')'. |
+| [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | PASS | 1999 | 1996-10-14 | 749e17ef | 2026-12-06 | |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | 2001 | 1997-03-12 | 3afa1df7 | 2026-12-06 | |
 | [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | 2057 | 1996-09-11 | ed872cb0 | 2026-12-06 | |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | PASS | 2097 | 1996-09-17 | 09dfa712 | 2026-12-06 | |
