@@ -132,7 +132,7 @@
 | [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | ? (2026-12-06) | 2395 | 2001-06-10 | 0.32 | c6c41939 | |
 | [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | PASS (2026-12-06) | 2031 | 1995-03-17 | Unknown | a6cd188c | |
 | [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | PASS (2026-12-06) | 1891 | 1995-03-21 | Unknown | 178efd5b | |
-| [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | PASS (2026-12-06) | 2190 | 1995-05-30 | | 6b8bda2a | |
+| [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | PASS (2026-12-06) | 2191 | 1995-05-30 | Unknown | 6b8bda2a | |
 | [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | PASS (2026-12-06) | 3197 | 2005-07-30 | | 4b7baf39 | |
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | PASS (2026-12-06) | 5272 | 1996-03-20 | | 37eaa436 | |
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | FAIL (2026-12-06) | 2011 | 1996-11-17 | | 528f65a7 | Syntax: Update-term4.7 line 67: unexpected ')', expecting end of file. |
