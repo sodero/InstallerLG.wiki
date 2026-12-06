@@ -289,7 +289,7 @@
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | PASS (2026-12-06) | 9874 | 1999-10-17 | 1.4 | 6bde904c | |
 | [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 10433 | 2005-02-14 | V2.7 | 0e58bb09 | |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS (2026-12-06) | 7984 | 1997-07-02 | Unknown | de724176 | |
-| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | PASS (2026-12-06) | 7457 | 1998-06-09 | | 4f51df3c | |
+| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | ? | PASS (2026-12-06) | 7457 | 1998-06-09 | 5.20 | 4f51df3c | |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? (2026-12-06) | 10327 | 1994-01-29 | | 7d8ad1ff | |
 | [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS (2026-12-06) | 14086 | 2001-12-03 | | a672e550 | |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7901 | 1997-10-03 | | c55061ef | |
