@@ -131,7 +131,7 @@
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | ? | PASS | 1950 | 1997-06-24 | ea8588f4 | 2026-12-06 | |
 | [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | ? | ? | 2395 | 2001-06-10 | c6c41939 | 2026-12-06 | |
 | [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | ? | PASS | 2031 | 1995-03-17 | a6cd188c | 2026-12-06 | |
-| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | PASS | 1890 | 1995-03-21 | 178efd5b | 2026-12-06 | |
+| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | ? | PASS | 1891 | 1995-03-21 | 178efd5b | 2026-12-06 | |
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | ? | PASS | 2189 | 1995-05-30 | 6b8bda2a | 2026-12-06 | |
 | [telnet](http://aminet.net/comm/tcp/telnet.lha) | ? | PASS | 3197 | 2005-07-30 | 4b7baf39 | 2026-12-06 | |
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | PASS | 5270 | 1996-03-20 | 37eaa436 | 2026-12-06 | |
