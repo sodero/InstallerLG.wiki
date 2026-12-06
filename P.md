@@ -241,6 +241,7 @@
 | [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | ? | PASS | 1905 | 2023-05-08 | 328eb6a0 | 2026-12-06 | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | 2061 | 1994-10-12 | 61aa7650 | 2026-12-05 | |
 | [ps3b3](http://aminet.net/text/dtp/ps3b3.lha) | ? | PASS | 1897 | 2023-05-08 | 2fedba3d | 2026-12-06 | |
+| [ps3ba1](http://aminet.net/text/dtp/ps3ba1.lha) | ? | PASS | 2010 | 2023-05-08 | 28efcc82 | 2026-12-06 | |
 | [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | ? | PASS | 2316 | 2021-07-06 | 43954e81 | 2026-12-06 | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | 2245 | 1996-02-07 | 5b5704f1 | 2026-12-05 | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | 2562 | 2012-08-06 | 9c5925ff | 2026-12-05 | |
