@@ -15,7 +15,7 @@
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2036 | 1996-02-10 | Unknown | efa49835 | |
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS (2026-12-06) | 2801 | 2002-12-15 | 37.20 | 67a043df | |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | PASS (2026-12-06) | 2514 | 1996-08-30 | Unknown | 7d2ffa72 | |
-| [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS (2026-12-06) | 1937 | 1995-05-12 | | 8db94704 | |
+| [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS (2026-12-06) | 1937 | 1995-05-12 | Unknown | 8db94704 | |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS (2026-12-06) | 2014 | 1996-03-27 | | 8ad9a787 | |
 | [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2374 | 1996-03-09 | | d801facb | |
 | [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2426 | 1997-10-13 | | 1a3248fd | |
