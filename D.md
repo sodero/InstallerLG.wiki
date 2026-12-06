@@ -118,7 +118,7 @@
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS (2020-03-10) | PASS (2026-12-06) | 2914 | 2021-01-25 | 1.3 | 03720dea | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS (2026-12-06) | 2148 | 1995-11-05 | Unknown | b1e3090c | |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | PASS (2026-12-06) | 2376 | 1995-02-13 | Unknown | 1be4e732 | |
-| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | PASS (2026-12-06) | 2842 | 1999-01-30 | | 67128433 | |
+| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | PASS (2026-12-06) | 2842 | 1999-01-30 | 2.9 | 67128433 | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | PASS (2026-12-06) | 3266 | 1997-12-27 | | 6c16f028 | |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | PASS (2026-12-06) | 2333 | 1999-01-30 | | 276d7156 | |
 | [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | PASS (2026-12-06) | 2313 | 1996-05-21 | | 5bef31a2 | |
