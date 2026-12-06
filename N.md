@@ -37,7 +37,7 @@
 | [NewsCoaster_FR](http://aminet.net/comm/news/NewsCoaster_FR.lha) | ? | PASS (2026-12-06) | 5037 | 2022-09-09 | 2.0 | 57b0f821 | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | SUCCESS (2020-07-08) | PASS (2026-12-06) | 8897 | 2011-01-12 | 1.64p1 | e86abf02 | |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS (2026-12-06) | 7456 | 1999-06-30 | 1.7b | 719c42eb | |
-| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS (2020-08-03) | PASS (2026-12-06) | 1924 | 1998-04-12 | | 614b6fc0 | |
+| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS (2020-08-03) | PASS (2026-12-06) | 1924 | 1998-04-12 | Unknown | 614b6fc0 | |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2309 | 2020-04-15 | | 3b41c2b2 | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS (2026-12-06) | 2094 | 1996-12-04 | | 9da08724 | |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS (2026-12-06) | 2031 | 1996-05-03 | | 8af60c8e | |
