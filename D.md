@@ -80,7 +80,7 @@
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | ? | PASS | 2402 | 2001-12-06 | 6b9b709c | 2026-12-06 | |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | PASS | 1976 | 1998-03-30 | 1b32e9b2 | 2026-12-06 | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | PASS | 1977 | 1996-05-03 | b1cef657 | 2026-12-06 | |
-| [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | FAIL | 2596 | 1996-07-20 | a6db4aea | 2026-12-05 | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
+| [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | FAIL | 2597 | 1996-07-20 | a6db4aea | 2026-12-06 | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [DataM_II](http://aminet.net/biz/dbase/DataM_II.lha) | FAILURE | ? | | | | | Unterminated (<> ). |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | PASS | 2425 | 1997-05-20 | f26dea43 | 2026-12-05 | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | PASS | 2451 | 1998-01-23 | c752ce45 | 2026-12-05 | |
