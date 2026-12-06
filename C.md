@@ -187,7 +187,7 @@
 | [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | ? | PASS (2026-12-06) | 8323 | 1995-11-29 | Unknown | a6c00788 | |
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL (2026-12-06) | 2542 | 1996-08-15 | 1.00b9-fix4 | 367e3cac | Syntax: Install line 415: unexpected NOREQ. |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | ? | PASS (2026-12-06) | 2419 | 1995-12-21 | 3.20b | 8392c38b | |
-| [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS (2026-12-06) | 8255 | 1996-05-26 | | 383cbf10 | |
+| [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | ? | PASS (2026-12-06) | 8255 | 1996-05-26 | 1.17 | 383cbf10 | |
 | [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | ? | PASS (2026-12-06) | 166 | 2026-11-27 | | 1036130d | |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 2004 | 1997-12-24 | | cd0d06af | |
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS (2026-12-06) | 9382 | 1998-03-13 | | c5a5679b | |
