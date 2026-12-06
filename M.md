@@ -346,7 +346,7 @@
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS (2026-12-06) | 73525 | 1997-02-15 | 3.8 | f3acb2fe | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS (2026-12-06) | 2487 | 1994-10-01 | Unknown | 5c1a1d2f | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS (2026-12-06) | 2293 | 2002-04-23 | Unknown | c5492bf6 | |
-| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL (2026-12-06) | 2509 | 1998-09-30 | | e43b8d0f | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
+| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL (2026-12-06) | 2509 | 1998-09-30 | 1.13 | e43b8d0f | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS (2026-12-06) | 2790 | 2002-06-16 | Unknown | 1cd428eb | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS (2026-12-06) | 2238 | 2002-06-16 | | d160a416 | |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS (2026-12-06) | 2598 | 2006-02-03 | | f0e33129 | |
