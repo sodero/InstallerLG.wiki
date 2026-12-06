@@ -187,7 +187,7 @@
 | [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | ? | PASS | 1987 | 1996-10-13 | f1c18032 | 2026-12-06 | |
 | [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | ? | PASS | 2008 | 1996-03-18 | 7f465384 | 2026-12-06 | |
 | [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | ? | PASS | 1953 | 1996-11-26 | ecf7be54 | 2026-12-06 | |
-| [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | ? | PASS | 2425 | 2016-08-02 | cb68d677 | 2026-12-06 | |
+| [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | ? | PASS | 2426 | 2016-08-02 | cb68d677 | 2026-12-06 | |
 | [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | ? | PASS | 2063 | 1995-02-16 | 14e5fb13 | 2026-12-06 | |
 | [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | ? | PASS | 2092 | 1995-02-16 | c1e28b0e | 2026-12-06 | |
 | [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | ? | PASS | 2421 | 1995-02-16 | d2cf81d1 | 2026-12-06 | |
