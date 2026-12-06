@@ -63,7 +63,7 @@
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS | PASS | 7069 | 2023-05-22 | 32eb56e8 | 2026-12-06 | |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS | PASS | 7678 | 2026-03-02 | 4e31192c | 2026-12-06 | |
 | [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | ? | PASS | 3749 | 2024-06-03 | b0a710ac | 2026-12-06 | |
-| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | 9351 | 2026-09-21 | f9add4e7 | 2026-12-05 | |
+| [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS | PASS | 9354 | 2026-09-21 | f9add4e7 | 2026-12-06 | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS | 2275 | 1997-12-18 | db0db21b | 2026-12-06 | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS | 2485 | 1999-02-02 | 5b128285 | 2026-12-05 | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | SUCCESS | PASS | 3500 | 2004-01-13 | 417d6cd6 | 2026-12-05 | |
