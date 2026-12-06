@@ -9,7 +9,7 @@
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS | PASS | 3403 | 1998-11-07 | 01b2e904 | 2026-12-06 | |
 | [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | ? | PASS | 2701 | 2026-03-22 | f407cdbc | 2026-12-06 | |
 | [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | ? | PASS | 3544 | 2026-03-22 | 9c139142 | 2026-12-06 | |
-| [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | ? | PASS | 787 | 2026-03-22 | 082f172f | 2026-12-06 | |
+| [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | ? | PASS | 788 | 2026-03-22 | 082f172f | 2026-12-06 | |
 | [LHArchiver_OS4](http://aminet.net/util/arc/LHArchiver_OS4.lha) | ? | PASS | 2677 | 2026-03-22 | 978d421e | 2026-12-06 | |
 | [LHArchiver_WOS](http://aminet.net/util/arc/LHArchiver_WOS.lha) | ? | PASS | 2543 | 2026-03-22 | 4d24fdda | 2026-12-06 | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | ? | PASS | 2088 | 1996-03-14 | cb0ef202 | 2026-12-05 | |
