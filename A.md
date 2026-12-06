@@ -403,7 +403,7 @@
 | [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | ? | PASS (2026-12-06) | 19561 | 2008-12-31 | 45.95 | 0fa61eac | |
 | [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | PASS (2026-12-06) | 9125 | 2009-04-07 | 45.92 | 81d3f70e | |
 | [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | ? | PASS (2026-12-06) | 12759 | 2008-03-19 | 45.91 | cac9457f | |
-| [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | PASS (2026-12-06) | 16999 | 2009-04-01 | | d8d5499e | |
+| [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | PASS (2026-12-06) | 16999 | 2009-04-01 | 45.96 | d8d5499e | |
 | [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | PASS (2026-12-06) | 12462 | 2000-01-16 | | 6616c8c6 | |
 | [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | PASS (2026-12-06) | 8262 | 2004-01-04 | | 87717390 | |
 | [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS (2026-12-06) | 8397 | 1994-09-29 | | 95022277 | |
