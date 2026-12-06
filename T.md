@@ -97,7 +97,7 @@
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | ? | FAIL (2026-12-06) | 2339 | 2000-08-31 | Unknown | b456c80f | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. Syntax: InstallTrekkie line 61: unexpected SYM, expecting '(' or ')' at 'TRUE'. |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | ? | PASS (2026-12-06) | 2286 | 2002-11-06 | 1.25 | d74ebf98 | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | ? | PASS (2026-12-06) | 2714 | 1995-09-24 | Unknown | d679a609 | |
-| [TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha) | ? | PASS (2026-12-06) | 4175 | 2026-10-31 | | 8db3554e | |
+| [TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha) | ? | PASS (2026-12-06) | 4175 | 2026-10-31 | 1.5 | 8db3554e | |
 | [TuneFinderMUI](http://aminet.net/comm/misc/TuneFinderMUI.lha) | ? | PASS (2026-12-06) | 3915 | 2026-10-31 | | 88a6cd03 | |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | PASS (2026-12-06) | 2754 | 1994-04-09 | | 08774367 | |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | PASS (2026-12-06) | 4436 | 1997-01-29 | | 19fcf3f6 | |
