@@ -5,7 +5,7 @@
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | SUCCESS | PASS | 2581 | 2020-02-10 | 060f8233 | 2026-12-06 | |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | ? | PASS | 2098 | 2000-05-12 | 0cbb9f7f | 2026-12-06 | |
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | ? | PASS | 2284 | 2003-08-24 | 2e1b7e12 | 2026-12-06 | |
-| [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | PASS | 2057 | 1997-12-24 | cbc6f555 | 2026-12-05 | |
+| [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | SUCCESS | PASS | 2059 | 1997-12-24 | cbc6f555 | 2026-12-06 | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | SUCCESS | PASS | 9124 | 2003-04-19 | 3c790e5f | 2026-12-05 | README isn't shown. Only images are supported by (showmedia) |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | ? | PASS | 2105 | 1996-10-10 | 329c4856 | 2026-12-05 | |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | ? | PASS | 2115 | 1997-06-11 | 7b551fe1 | 2026-12-05 | |
