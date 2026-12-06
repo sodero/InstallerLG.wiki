@@ -111,7 +111,7 @@
 | [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | ? | PASS | 81 | 2026-12-06 | 2b71aadb | 2026-12-06 | |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS | PASS | 2854 | 1997-11-13 | 18e649aa | 2026-12-06 | |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS | 2079 | 2001-02-23 | 0262d185 | 2026-12-06 | |
-| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS | 2002 | 1994-04-17 | dbacfcc8 | 2026-12-05 | |
+| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS | 2003 | 1994-04-17 | dbacfcc8 | 2026-12-06 | |
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS | PASS | 2162 | 2001-05-28 | 9486ae77 | 2026-12-05 | |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS | PASS | 2129 | 2001-05-28 | 17b91557 | 2026-12-05 | |
 | [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | ? | PASS | 2038 | 2020-12-11 | 3d803fe8 | 2026-12-06 | |
