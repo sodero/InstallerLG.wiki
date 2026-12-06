@@ -49,7 +49,7 @@
 | [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | ? | PASS | 2216 | 2003-02-07 | a6d93998 | 2026-12-06 | |
 | [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | PASS | 2212 | 2003-02-07 | b00cf89c | 2026-12-06 | |
 | [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | PASS | 2213 | 2003-02-07 | 27668e8b | 2026-12-06 | |
-| [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | PASS | 2234 | 2003-02-07 | 1dc44c02 | 2026-12-05 | |
+| [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | PASS | 2235 | 2003-02-07 | 1dc44c02 | 2026-12-06 | |
 | [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS | PASS | 2273 | 2003-02-07 | 4681b4b4 | 2026-12-05 | |
 | [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | PASS | 2246 | 2003-02-07 | cc098be1 | 2026-12-05 | |
 | [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS | 2299 | 2003-02-07 | ae755f1a | 2026-12-05 | |
