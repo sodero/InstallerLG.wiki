@@ -22,7 +22,7 @@
 | [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS | PASS | 3956 | 2013-01-05 | 11ff0db0 | 2026-12-06 | |
 | [THE](http://aminet.net/util/wb/THE.lha) | ? | PASS | 3177 | 2000-04-10 | bf00ffae | 2026-12-06 | |
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | ? | PASS | 3035 | 1996-05-21 | 4795231a | 2026-12-06 | |
-| [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | PASS | 2194 | 1995-08-20 | 4cfb1cfd | 2026-12-06 | |
+| [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | PASS | 2195 | 1995-08-20 | 4cfb1cfd | 2026-12-06 | |
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | SUCCESS | PASS | 1934 | 1995-06-05 | fc4246a9 | 2026-12-06 | |
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | SUCCESS | PASS | 1902 | 1995-06-07 | 581272bf | 2026-12-06 | |
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | PASS | 2243 | 1998-08-05 | f6db7c04 | 2026-12-06 | |
