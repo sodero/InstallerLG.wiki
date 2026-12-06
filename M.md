@@ -12,7 +12,7 @@
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | SUCCESS | PASS | 9096 | 1996-09-07 | 083ddb00 | 2026-12-06 | |
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | ? | PASS | 10682 | 1998-06-20 | ba40c45a | 2026-12-06 | |
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | SUCCESS | PASS | 9761 | 2006-02-03 | 701ea899 | 2026-12-06 | |
-| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | 8852 | 1998-06-09 | ac2261f1 | 2026-12-05 | |
+| [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | ? | PASS | 8853 | 1998-06-09 | ac2261f1 | 2026-12-06 | |
 | [MCC_BetterString-11.32](http://aminet.net/dev/mui/MCC_BetterString-11.32.lha) | SUCCESS | ? | | | | | |
 | [MCC_BetterString-11.36](http://aminet.net/dev/mui/MCC_BetterString-11.36.lha) | ? | PASS | 8110 | 2021-09-01 | dcba694a | 2026-12-06 | |
 | [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS | PASS | 8861 | 2006-02-03 | bf1be703 | 2026-12-05 | |
