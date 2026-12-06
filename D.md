@@ -157,7 +157,7 @@
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | ? | PASS (2026-12-06) | 2259 | 1998-04-06 | 0.8r3 | 96deae72 | |
 | [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | ? | PASS (2026-12-06) | 2224 | 1998-04-08 | Unknown | 4f673fb0 | |
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | SUCCESS (2020-09-30) | PASS (2026-12-06) | 8784 | 1996-07-10 | 1.20 | 3de590d7 | |
-| [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS (2026-12-06) | 2237 | 1995-07-09 | | 5b77f31e | |
+| [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS (2026-12-06) | 2237 | 1995-07-09 | Unknown | 5b77f31e | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | PASS (2026-12-06) | 2677 | 1995-06-24 | | 4d8886e6 | |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | PASS (2026-12-06) | 2412 | 2002-03-11 | | e99e944b | |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS (2026-12-06) | 4673 | 2001-06-03 | | 7a77d74e | |
