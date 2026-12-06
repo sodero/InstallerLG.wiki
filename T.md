@@ -36,7 +36,7 @@
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | PASS | 8062 | 1997-12-24 | cb92411b | 2026-12-06 | |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS | PASS | 2556 | 2020-04-01 | 0a954c78 | 2026-12-06 | |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | ? | PASS | 2891 | 2002-01-05 | fa691e8c | 2026-12-06 | |
-| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | PASS | 2014 | 2000-10-02 | eb5d2793 | 2026-12-06 | |
+| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | SUCCESS | PASS | 2015 | 2000-10-02 | eb5d2793 | 2026-12-06 | |
 | [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | ? | PASS | 2495 | 2001-10-25 | 9edf86c3 | 2026-12-06 | |
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | ? | PASS | 2381 | 2003-11-09 | 11046a61 | 2026-12-06 | |
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS | PASS | 2426 | 1997-06-07 | 72a8655b | 2026-12-06 | |
