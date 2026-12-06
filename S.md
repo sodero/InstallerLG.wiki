@@ -315,7 +315,7 @@
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS (2026-12-06) | 1756 | 1995-06-20 | Unknown | 6c99e149 | |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | PASS (2026-12-06) | 1960 | 1996-10-15 | Unknown | c03820ec | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS (2026-12-06) | 1969 | 1996-08-16 | Unknown | c9d64bdf | |
-| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3460 | 2013-01-04 | | 0e27c45f | |
+| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3460 | 2013-01-04 | 1.0 | 0e27c45f | |
 | [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS (2026-12-06) | 2879 | 2001-03-24 | Unknown | 1b821129 | |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS (2026-12-06) | 2082 | 1997-04-02 | | 719cad0c | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | PASS (2026-12-06) | 2315 | 1996-10-10 | | 44dba258 | |
