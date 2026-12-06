@@ -115,7 +115,7 @@
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | SUCCESS (2020-03-21) | PASS (2026-12-06) | 2342 | 2003-05-18 | 1.10 | 71b94e28 | |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | ? | PASS (2026-12-06) | 9738 | 1996-10-29 | 1.23 (7.1.93) | fd6171df | |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | ? | PASS (2026-12-06) | 2292 | 1994-01-27 | Unknown | 2246d646 | |
-| [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | ? | PASS (2026-12-06) | 330 | 2026-11-29 | | 76fe6c12 | |
+| [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | ? | PASS (2026-12-06) | 330 | 2026-11-29 | 0.55 | 76fe6c12 | |
 | [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | ? | PASS (2026-12-06) | 737 | 2026-11-29 | | ed97d772 | |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 3228 | 2008-12-06 | | 4d1a58f5 | |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | ? | PASS (2026-12-06) | 7335 | 1994-08-22 | | 09b8b00a | |
