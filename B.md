@@ -57,7 +57,7 @@
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | PASS | 3140 | 1997-01-04 | 86a94509 | 2026-12-06 | |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS | PASS | 20889 | 2025-06-09 | d693e4ae | 2026-12-06 | |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS | PASS | 2411 | 1997-07-29 | 9021bebd | 2026-12-06 | |
-| [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | ? | PASS | 66 | 2026-12-02 | 85856e2e | 2026-12-06 | |
+| [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | ? | PASS | 68 | 2026-12-02 | 85856e2e | 2026-12-06 | |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS | 2401 | 2001-04-02 | 390d72cd | 2026-12-06 | |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS | PASS | 2650 | 1998-12-09 | bb4d804c | 2026-12-06 | |
 | [BootController](http://aminet.net/util/boot/BootController.lha) | ? | PASS | 2181 | 1995-11-04 | 04c5adc4 | 2026-12-06 | |
