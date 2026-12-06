@@ -180,7 +180,7 @@
 | [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS | PASS | 2439 | 1996-06-14 | 3ed0b39b | 2026-12-06 | |
 | [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | PASS | 2179 | 1995-02-14 | 27679813 | 2026-12-06 | |
 | [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS | PASS | 2198 | 1996-06-14 | 9311f4e7 | 2026-12-06 | |
-| [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | 2391 | 1997-12-01 | 80db8a71 | 2026-12-05 | |
+| [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS | PASS | 2392 | 1997-12-01 | 80db8a71 | 2026-12-06 | |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS | PASS | 2495 | 1996-12-18 | ed4a7936 | 2026-12-05 | |
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS | 2954 | 2001-07-02 | 82da0d13 | 2026-12-05 | |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS | 1910 | 1995-02-07 | 01f35932 | 2026-12-05 | |
