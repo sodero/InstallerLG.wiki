@@ -206,7 +206,7 @@
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS | PASS | 12158 | 1998-03-21 | 0cce19ac | 2026-12-06 | |
 | [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS | PASS | 10416 | 1998-09-08 | 76464464 | 2026-12-06 | |
 | [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS | PASS | 10347 | 1998-09-08 | fd7d90b6 | 2026-12-06 | |
-| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | PASS | 9533 | 2002-11-24 | 2848ef12 | 2026-12-05 | |
+| [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS | PASS | 9534 | 2002-11-24 | 2848ef12 | 2026-12-06 | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS | 8127 | 1997-08-18 | 09d70e3a | 2026-12-05 | |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | SUCCESS | PASS | 8784 | 2019-06-28 | 81bb9432 | 2026-12-05 | |
 | [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | SUCCESS | PASS | 10372 | 1996-05-03 | b3d460f1 | 2026-12-05 | |
