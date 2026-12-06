@@ -59,7 +59,7 @@
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS | PASS | 2116 | 1995-04-01 | 5bd4285f | 2026-12-06 | |
 | [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS | PASS | 2334 | 1996-12-28 | 0e9ead32 | 2026-12-06 | |
 | [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS | PASS | 2361 | 1998-03-17 | b8a726ee | 2026-12-06 | |
-| [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | 6794 | 1997-09-18 | 2e2822e5 | 2026-12-05 | |
+| [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS | 6796 | 1997-09-18 | 2e2822e5 | 2026-12-06 | |
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS | PASS | 4746 | 2021-11-08 | 79ca1d2f | 2026-12-05 | |
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS | PASS | 2181 | 1999-01-15 | ee6985e9 | 2026-12-05 | |
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS | 3264 | 2000-06-10 | 14f11b18 | 2026-12-05 | |
