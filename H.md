@@ -49,7 +49,7 @@
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | SUCCESS | PASS | 10815 | 2024-09-11 | b18ffdd1 | 2026-12-06 | |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | SUCCESS | PASS | 8446 | 2020-09-28 | a81050b6 | 2026-12-06 | |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | SUCCESS | PASS | 7918 | 2024-09-21 | c1731cab | 2026-12-06 | |
-| [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | PASS | 8995 | 2017-04-02 | 9ec537c1 | 2026-12-05 | |
+| [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | SUCCESS | PASS | 8996 | 2017-04-02 | 9ec537c1 | 2026-12-06 | |
 | [HWP_SVG](http://aminet.net/dev/hwood/HWP_SVG.lha) | ? | PASS | 987 | 2026-05-25 | 6f7e24b9 | 2026-12-06 | |
 | [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | SUCCESS | PASS | 8593 | 2018-02-20 | a1028634 | 2026-12-05 | |
 | [HWP_SoundFX](http://aminet.net/dev/hwood/HWP_SoundFX.lha) | ? | PASS | 980 | 2026-06-30 | 94b88613 | 2026-12-06 | |
