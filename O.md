@@ -4,7 +4,7 @@
 | [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | ? | FAIL (2026-12-06) | 2191 | 1998-03-08 | 4.13 pro 3.3.1998 | 23cfee49 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | ? | PASS (2026-12-06) | 2165 | 1999-09-25 | Olga v1.23 | 8010e906 | |
 | [ON](http://aminet.net/comm/irc/ON.lha) | ? | PASS (2026-12-06) | 2339 | 2001-01-01 | Unknown | b1b74bf5 | |
-| [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | ? | PASS (2026-12-06) | 2531 | 2020-04-10 | | ef57b477 | |
+| [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | ? | PASS (2026-12-06) | 2531 | 2020-04-10 | 2.0 | ef57b477 | |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | SUCCESS (2018-10-31) | ? | | | | | |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | ? | PASS (2026-12-06) | 2618 | 1995-02-11 | | 899bfc47 | |
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2632 | 1995-01-18 | | 769183b2 | |
