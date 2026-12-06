@@ -127,7 +127,7 @@
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? (2026-12-06) | 2543 | 1997-09-01 | Second version | fdeb85d3 | |
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS (2026-12-06) | 2340 | 1997-09-27 | 40.2 | d06f8c60 | |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS (2026-12-06) | 2270 | 1995-03-21 | Unknown | 2a05bd15 | |
-| [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS (2026-12-06) | 5943 | 1995-10-28 | | 48aca09f | |
+| [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS (2026-12-06) | 5943 | 1995-10-28 | Unknown | 48aca09f | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS (2026-12-06) | 5973 | 1995-10-28 | | b72df60e | |
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | ? | PASS (2026-12-06) | 3975 | 2024-09-28 | | 5237195b | |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | SUCCESS (2018-09-29) | ? | | | | | |
