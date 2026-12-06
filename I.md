@@ -112,7 +112,7 @@
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | ? | PASS | 2250 | 1996-11-11 | 3da36579 | 2026-12-06 | |
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | ? | PASS | 2044 | 1999-12-14 | 5a2af47a | 2026-12-06 | |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | ? | PASS | 2253 | 2001-08-05 | 211228ea | 2026-12-06 | |
-| [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS | 3564 | 1996-05-21 | fb3c8ba2 | 2026-12-05 | |
+| [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS | 3565 | 1996-05-21 | fb3c8ba2 | 2026-12-06 | |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | PASS | 7814 | 2006-06-26 | b0328f30 | 2026-12-05 | |
 | [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | ? | ? | 7685 | 2006-06-26 | 7ef55fdb | 2026-12-05 | |
 | [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | PASS | 7666 | 2006-06-26 | cefb4874 | 2026-12-05 | |
