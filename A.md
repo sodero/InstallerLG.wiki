@@ -333,7 +333,7 @@
 | [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS (2026-12-06) | 11286 | 2007-02-18 | 1.4 | b32e62bc | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS (2026-12-06) | 9481 | 1995-06-22 | Unknown | e2b33968 | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS (2026-12-06) | 6506 | 2001-04-17 | 1.0 | 90bada3c | |
-| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 6662 | 1998-08-28 | | ae1ff782 | |
+| [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 6662 | 1998-08-28 | 2.6 | ae1ff782 | |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | ? | PASS (2026-12-06) | 3121 | 2000-08-22 | | 80847848 | |
 | [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | ? | PASS (2026-12-06) | 10307 | 1998-09-03 | | 781fb22a | |
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | ? | PASS (2026-12-06) | 7498 | 2000-05-31 | | ace3ac92 | |
