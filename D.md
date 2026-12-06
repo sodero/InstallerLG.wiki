@@ -20,7 +20,7 @@
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | ? | PASS (2026-12-06) | 876 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 | 1d6ce7fe | |
 | [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | ? | PASS (2026-12-06) | 386 | 2026-12-06 | 5.106 | 8d60aed9 | |
 | [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | ? | PASS (2026-12-06) | 451 | 2026-12-06 | 5.106 | 97b2000b | |
-| [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | ? | PASS (2026-12-06) | 679 | 2026-12-06 | | e5a154bd | |
+| [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | ? | PASS (2026-12-06) | 687 | 2026-12-06 | 5.106 | e5a154bd | |
 | [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | ? | PASS (2026-12-06) | 466 | 2026-12-06 | | 8405ad6b | |
 | [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | ? | PASS (2026-12-06) | 379 | 2026-12-06 | | 93f9ba83 | |
 | [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | ? | PASS (2026-12-06) | 183 | 2026-11-30 | | e81c57c8 | |
