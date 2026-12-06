@@ -106,7 +106,7 @@
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS (2026-12-06) | 2423 | 1997-01-17 | Unknown | e00cee6c | |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 3188 | 2019-02-14 | 2.3 | 8a47891c | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS (2026-12-06) | 2096 | 1999-01-01 | 1.4 | f79cab9d | |
-| [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | ? | PASS (2026-12-06) | 1978 | 2021-02-07 | | 3d02972d | |
+| [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | ? | PASS (2026-12-06) | 1978 | 2021-02-07 | 3.3 | 3d02972d | |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS (2026-12-06) | 5067 | 2008-01-03 | | 29e8f867 | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS (2026-12-06) | 2471 | 2005-02-18 | | 5689ac00 | |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS (2026-12-06) | 2116 | 1999-07-28 | | 1f07a71f | |
