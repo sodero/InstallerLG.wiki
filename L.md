@@ -107,4 +107,4 @@
 | [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | ? | PASS (2026-12-06) | 2440 | 2021-01-31 | 1.12 | b97978d3 | |
 | [lzd-1.2.i386-aros](http://aminet.net/util/arc/lzd-1.2.i386-aros.lha) | ? | PASS (2026-12-06) | 2404 | 2021-02-01 | 1.2 | ac77be3e | |
 | [lzip-1.22.i386-aros](http://aminet.net/util/pack/lzip-1.22.i386-aros.lha) | ? | PASS (2026-12-06) | 2432 | 2021-01-30 | 1.22 | 23ad8e67 | |
-| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | PASS (2026-12-06) | 2894 | 2011-04-12 | | c689b534 | |
+| [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | PASS (2026-12-06) | 2894 | 2011-04-12 | 5.1a (liblzma 5.0.2) | c689b534 | |
