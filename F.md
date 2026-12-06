@@ -160,7 +160,7 @@
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | ? | PASS | 1879 | 2000-02-08 | 450e05be | 2026-12-06 | |
 | [format171](http://aminet.net/util/sys/format171.lha) | ? | PASS | 2378 | 1998-02-28 | 5a04e301 | 2026-12-06 | |
 | [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | ? | PASS | 2267 | 1995-02-01 | a86a2d1d | 2026-12-06 | |
-| [fpc-3.2.2-arm-aros](http://aminet.net/dev/lang/fpc-3.2.2-arm-aros.lha) | ? | PASS | 2661 | 2021-05-23 | 0df515cb | 2026-12-06 | |
+| [fpc-3.2.2-arm-aros](http://aminet.net/dev/lang/fpc-3.2.2-arm-aros.lha) | ? | PASS | 2662 | 2021-05-23 | 0df515cb | 2026-12-06 | |
 | [fpc-3.2.2-i386-aros](http://aminet.net/dev/lang/fpc-3.2.2-i386-aros.lha) | ? | PASS | 3040 | 2021-05-23 | 3cf9744f | 2026-12-06 | |
 | [fpc-3.2.2-m68k-amiga](http://aminet.net/dev/lang/fpc-3.2.2-m68k-amiga.lha) | ? | PASS | 3356 | 2021-05-23 | 3ebe3d12 | 2026-12-06 | |
 | [fpc-3.2.2-ppc-amiga](http://aminet.net/dev/lang/fpc-3.2.2-ppc-amiga.lha) | ? | PASS | 2857 | 2021-05-23 | a8059eb2 | 2026-12-06 | |
