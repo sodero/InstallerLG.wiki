@@ -317,7 +317,7 @@
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS (2026-12-06) | 1969 | 1996-08-16 | Unknown | c9d64bdf | |
 | [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3460 | 2013-01-04 | 1.0 | 0e27c45f | |
 | [showurl](http://aminet.net/comm/www/showurl.lha) | ? | PASS (2026-12-06) | 2879 | 2001-03-24 | Unknown | 1b821129 | |
-| [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS (2026-12-06) | 2082 | 1997-04-02 | | 719cad0c | |
+| [siWB](http://aminet.net/util/wb/siWB.lha) | ? | PASS (2026-12-06) | 2082 | 1997-04-02 | 1.3 | 719cad0c | |
 | [side12](http://aminet.net/game/think/side12.lha) | ? | PASS (2026-12-06) | 2315 | 1996-10-10 | | 44dba258 | |
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | ? | PASS (2026-12-06) | 1922 | 1998-04-04 | | 893cb4f3 | |
 | [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS (2026-12-06) | 2422 | 1997-10-29 | | 2c73edfc | |
