@@ -359,7 +359,7 @@
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | PASS (2026-12-06) | 2809 | 2002-04-15 | Unknown | 6811dcec | |
 | [st2iff.i386-aros](http://aminet.net/gfx/conv/st2iff.i386-aros.lha) | ? | PASS (2026-12-06) | 2133 | 2020-11-03 | 1.1 | 0e7be158 | |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS (2026-12-06) | 2074 | 1996-10-10 | Unknown | 16b8d81d | |
-| [starter](http://aminet.net/util/boot/starter.lha) | ? | PASS (2026-12-06) | 2546 | 1996-12-18 | | 006cc610 | |
+| [starter](http://aminet.net/util/boot/starter.lha) | ? | PASS (2026-12-06) | 2546 | 1996-12-18 | Unknown | 006cc610 | |
 | [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS (2020-10-13) | PASS (2026-12-06) | 2353 | 1996-08-24 | | 110d27b0 | |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | PASS (2026-12-06) | 2394 | 2005-02-18 | | d1301762 | |
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | ? | PASS (2026-12-06) | 2982 | 2001-02-19 | | 3be29234 | |
