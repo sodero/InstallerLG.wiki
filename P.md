@@ -256,7 +256,7 @@
 | [ps3d](http://aminet.net/text/dtp/ps3d.lha) | ? | PASS | 1863 | 2023-05-08 | 817342a0 | 2026-12-06 | |
 | [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | ? | PASS | 2317 | 2021-07-06 | 43954e81 | 2026-12-06 | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | 2246 | 1996-02-07 | 5b5704f1 | 2026-12-06 | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
-| [ptable.v20261127](http://aminet.net/util/libs/ptable.v20261127.lha) | ? | PASS | 155 | 2026-11-27 | 939c08db | 2026-12-06 | |
+| [ptable.v20261127](http://aminet.net/util/libs/ptable.v20261127.lha) | ? | PASS | 157 | 2026-11-27 | 939c08db | 2026-12-06 | |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS | 2563 | 2012-08-06 | 9c5925ff | 2026-12-06 | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS | 3315 | 2009-07-19 | 74552e1e | 2026-12-06 | |
 | [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS | 1975 | 1996-06-14 | fb9b52a0 | 2026-12-06 | |
