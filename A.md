@@ -349,7 +349,7 @@
 | [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | ? | PASS (2026-12-06) | 2395 | 1993-08-04 | Unknown | c65d7042 | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | SUCCESS (2020-03-03) | PASS (2026-12-06) | 5781 | 2026-11-11 | 1.2 | f20e5547 | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 8138 | 1997-01-10 | Unknown | 3cd92ce8 | |
-| [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | PASS (2026-12-06) | 2761 | 1997-05-17 | | 9fb0278c | |
+| [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | ? | PASS (2026-12-06) | 2761 | 1997-05-17 | 0.5 | 9fb0278c | |
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | ? | PASS (2026-12-06) | 2827 | 1997-08-18 | 1.0 | b85201cf | |
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 7671 | 1993-08-27 | | 5f33198c | |
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | PASS (2026-12-06) | 3870 | 2005-09-25 | | 6244470f | |
