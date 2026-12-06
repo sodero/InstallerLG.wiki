@@ -97,7 +97,7 @@
 | [HydraBBSu2](http://aminet.net/comm/bbs/HydraBBSu2.lha) | ? | PASS (2026-12-06) | 2093 | 1999-07-05 | 1.02 | 210fd615 | |
 | [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | ? | PASS (2026-12-06) | 2116 | 1999-07-05 | 1.03 | ded0c338 | |
 | [HydraBBSu4](http://aminet.net/comm/bbs/HydraBBSu4.lha) | ? | PASS (2026-12-06) | 1867 | 1999-07-12 | 1.04 | 4b7a2e6a | |
-| [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | PASS (2026-12-06) | 1877 | 1999-07-17 | | 600ec8b0 | |
+| [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | PASS (2026-12-06) | 1877 | 1999-07-17 | 1.05 | 600ec8b0 | |
 | [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | PASS (2026-12-06) | 1863 | 1999-07-31 | | 6a4df97b | |
 | [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | ? | PASS (2026-12-06) | 1843 | 1999-08-06 | | a47046bc | |
 | [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | PASS (2026-12-06) | 1843 | 1999-08-09 | | 85b631f2 | |
