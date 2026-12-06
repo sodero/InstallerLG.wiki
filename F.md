@@ -90,7 +90,7 @@
 | [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | ? | PASS | 2378 | 2001-01-29 | f2f6325f | 2026-12-06 | |
 | [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | ? | PASS | 2503 | 1998-01-27 | 71a9dcb4 | 2026-12-06 | |
 | [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | SUCCESS | PASS | 2608 | 1999-10-15 | 9c5695e0 | 2026-12-06 | |
-| [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | PASS | 1927 | 1997-07-11 | 7c9ca8b6 | 2026-12-05 | |
+| [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | PASS | 1928 | 1997-07-11 | 7c9ca8b6 | 2026-12-06 | |
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | PASS | 6401 | 1997-03-12 | 565aa638 | 2026-12-05 | |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS | ? | | | | | |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS | PASS | 2665 | 2020-04-17 | 27e29b6b | 2026-12-05 | |
