@@ -376,4 +376,4 @@
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | ? | PASS | 2250 | 1998-02-23 | b6565348 | 2026-12-06 | |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | ? | PASS | 2292 | 1998-07-09 | 1835dc44 | 2026-12-06 | |
 | [sylpheed](http://aminet.net/comm/mail/sylpheed.lha) | ? | PASS | 2305 | 2023-08-13 | f5cd0aa8 | 2026-12-06 | |
-| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS | 2010 | 1999-10-28 | d6f4dc2d | 2026-12-06 | |
+| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | ? | PASS | 2011 | 1999-10-28 | d6f4dc2d | 2026-12-06 | |
