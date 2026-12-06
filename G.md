@@ -24,7 +24,7 @@
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS (2026-12-06) | 2671 | 1998-02-05 | Unknown | 1c8ae427 | |
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | ? | PASS (2026-12-06) | 495 | 2026-11-27 | 1.7.1 | 399f6e88 | |
 | [GLTron](http://aminet.net/game/actio/GLTron.lha) | ? | PASS (2026-12-06) | 249 | 2026-11-29 | 1.0 | f33caf1f | |
-| [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2179 | 1997-04-29 | | b09701ef | |
+| [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2179 | 1997-04-29 | Unknown | b09701ef | |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS (2026-12-06) | 1923 | 1997-08-09 | | e85f7f69 | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 4529 | 1997-05-29 | | b26ce962 | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2213 | 1996-12-18 | | 09b3b206 | |
