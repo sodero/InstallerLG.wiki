@@ -120,7 +120,7 @@
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS | 2336 | 2000-02-26 | cefd0f0a | 2026-12-06 | |
 | [Sensei](http://aminet.net/driver/other/Sensei.lha) | ? | PASS | 3750 | 2022-12-15 | 247ee42c | 2026-12-06 | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | 1880 | 1997-01-24 | 0ac1cf4c | 2026-12-06 | |
-| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | 2252 | 1999-01-03 | 09aae34f | 2026-12-06 | |
+| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | 2253 | 1999-01-03 | 09aae34f | 2026-12-06 | |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | 4350 | 1999-02-07 | 47daab92 | 2026-12-06 | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | 2435 | 1998-02-16 | a11924fd | 2026-12-06 | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | 2055 | 1995-07-20 | 967aa06c | 2026-12-06 | |
