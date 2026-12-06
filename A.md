@@ -361,7 +361,7 @@
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS | PASS | 9227 | 1995-10-10 | dc943f96 | 2026-12-06 | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS | PASS | 7963 | 1997-02-24 | 31abae74 | 2026-12-06 | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS | 2540 | 1995-09-18 | c8343864 | 2026-12-06 | |
-| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | 2456 | 1999-04-04 | 5c3c388c | 2026-12-06 | Syntax: Install line 100: unexpected '(', expecting ')'. |
+| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | PASS | 2456 | 1999-04-04 | 5c3c388c | 2026-12-06 | |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | 2407 | 1997-10-04 | 6b49ba9d | 2026-12-06 | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | 11388 | 1995-05-02 | b04d2137 | 2026-12-06 | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | 12797 | 1999-08-23 | 096d39ea | 2026-12-06 | |
