@@ -122,7 +122,7 @@
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | 1880 | 1997-01-24 | 0ac1cf4c | 2026-12-06 | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | 2252 | 1999-01-03 | 09aae34f | 2026-12-06 | |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | 4350 | 1999-02-07 | 47daab92 | 2026-12-06 | |
-| [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | 2433 | 1998-02-16 | a11924fd | 2026-12-05 | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
+| [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | ? | FAIL | 2435 | 1998-02-16 | a11924fd | 2026-12-06 | Syntax: Install_Eng line 45: unexpected DEFAULT. (+1 more) |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | SUCCESS | PASS | 2054 | 1995-07-20 | 967aa06c | 2026-12-05 | |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS | 7606 | 2001-03-24 | cc7648ca | 2026-12-05 | |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS | 2022 | 2005-05-28 | 0a8501c8 | 2026-12-05 | |
