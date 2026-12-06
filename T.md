@@ -5,7 +5,7 @@
 | [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | ? | FAIL (2026-12-06) | 3189 | 2012-01-23 | 1.26 | c4797d1d | Syntax: TA-Install line 248: (delete) has options but no file name. |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | ? | PASS (2026-12-06) | 2148 | 1995-12-07 | TAFileTagger 1.1.6 | 5f3e64a0 | |
 | [TB-303](http://aminet.net/mus/misc/TB-303.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2431 | 1997-12-12 | Unknown | f91906a1 | |
-| [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | ? | ? | | | Unknown | | Syntax: not tested, no longer on Aminet (checked 2026-12-06). |
+| [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | ? | ? | | | Unknown | | |
 | [TB4.0](http://aminet.net/biz/dbase/TB4.0.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2411 | 1998-03-09 | 4.0 | 0261961b | |
 | [TBSource](http://aminet.net/dev/asm/TBSource.lha) | ? | PASS (2026-12-06) | 2496 | 1993-11-18 | Unknown | 04620937 | |
 | [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 1873 | 1996-09-11 | Unknown | bbfce74b | |
