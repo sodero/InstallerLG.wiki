@@ -105,7 +105,7 @@
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS | PASS | 2051 | 1995-12-13 | 253e1df9 | 2026-12-06 | |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | ? | PASS | 2216 | 1997-06-06 | 1b0ac196 | 2026-12-06 | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS | PASS | 2099 | 1994-02-03 | 5cd9675c | 2026-12-06 | |
-| [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS | 2043 | 1998-11-19 | 54abe9d7 | 2026-12-05 | |
+| [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS | 2045 | 1998-11-19 | 54abe9d7 | 2026-12-06 | |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS | 2116 | 1998-03-29 | c772da06 | 2026-12-05 | |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS | 2978 | 1997-04-11 | c9c4ae4e | 2026-12-05 | |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS | PASS | 2342 | 1997-01-06 | e7267f07 | 2026-12-05 | |
