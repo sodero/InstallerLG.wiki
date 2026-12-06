@@ -64,7 +64,7 @@
 | [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS | PASS | 4845 | 2009-01-31 | c8e863fd | 2026-12-06 | |
 | [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | ? | PASS | 3278 | 2009-01-31 | 2a806c5b | 2026-12-06 | |
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | SUCCESS | PASS | 2307 | 1999-09-16 | 2f5e63ef | 2026-12-06 | |
-| [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | PASS | 8612 | 2026-09-07 | 261d7871 | 2026-12-05 | |
+| [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | PASS | 8613 | 2026-09-07 | 261d7871 | 2026-12-06 | |
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | PASS | 9609 | 2026-09-08 | 453ecd4d | 2026-12-05 | |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | PASS | 12624 | 2026-09-07 | 1438944a | 2026-12-05 | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS | 2050 | 1996-11-26 | a050b37e | 2026-12-05 | |
