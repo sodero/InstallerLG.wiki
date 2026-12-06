@@ -119,7 +119,7 @@
 | [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | ? | ? (2026-12-06) | 8217 | 2006-06-26 | 6.0 | 38c87a26 | |
 | [iGame](http://aminet.net/util/misc/iGame.lha) | ? | PASS (2026-12-06) | 10973 | 2026-05-03 | v2.6.1 | 964462bf | |
 | [iGame-v2.1](http://aminet.net/util/misc/iGame-v2.1.lha) | ? | PASS (2026-12-06) | 4489 | 2022-06-05 | 2.1 | 9fe1012a | |
-| [icdb](http://aminet.net/biz/dbase/icdb.lha) | ? | PASS (2026-12-06) | 2248 | 1997-02-27 | | 947e6e78 | |
+| [icdb](http://aminet.net/biz/dbase/icdb.lha) | ? | PASS (2026-12-06) | 2248 | 1997-02-27 | V1.35 (2/97) | 947e6e78 | |
 | [icearc150](http://aminet.net/util/arc/icearc150.lha) | ? | PASS (2026-12-06) | 2594 | 1997-03-18 | | 31a1f817 | |
 | [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | ? | PASS (2026-12-06) | 2915 | 2010-11-29 | | 7dc177e3 | |
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS (2026-12-06) | 1939 | 1999-02-20 | | 6b8ec716 | |
