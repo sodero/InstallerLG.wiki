@@ -20,7 +20,7 @@
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | 2023 | 1996-11-14 | 4310c2cd | 2026-12-06 | |
 | [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | ? | PASS | 471 | 2026-10-31 | 6a13c5d3 | 2026-12-06 | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | 2739 | 1999-01-14 | 2d3bd75e | 2026-12-06 | |
-| [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | ? | PASS | 2352 | 2020-05-18 | 7b039064 | 2026-12-06 | |
+| [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | ? | PASS | 2353 | 2020-05-18 | 7b039064 | 2026-12-06 | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | 1876 | 1999-02-15 | 0162c421 | 2026-12-06 | |
 | [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | ? | PASS | 682 | 2026-11-27 | 70b45e1e | 2026-12-06 | |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | ? | PASS | 2057 | 2000-02-05 | c67a0edb | 2026-12-06 | |
