@@ -6,7 +6,7 @@
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | PASS | 2257 | 2018-06-27 | acad51a3 | 2026-12-06 | |
 | [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | PASS | 2332 | 2018-06-27 | d56514da | 2026-12-06 | |
 | [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS | PASS | 7549 | 1994-12-09 | af008218 | 2026-12-06 | |
-| [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | PASS | 2089 | 1994-08-26 | cb90431c | 2026-12-05 | |
+| [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | PASS | 2090 | 1994-08-26 | cb90431c | 2026-12-06 | |
 | [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | ? | PASS | 2234 | 1995-06-13 | 7f1a868d | 2026-12-05 | |
 | [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | ? | PASS | 2055 | 1998-06-02 | 56be5ef0 | 2026-12-05 | |
 | [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | ? | PASS | 2025 | 1998-06-02 | 1a67d05e | 2026-12-05 | |
