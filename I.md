@@ -77,7 +77,7 @@
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | ? | PASS | 4790 | 1995-11-21 | b4782614 | 2026-12-06 | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | ? | PASS | 2194 | 1996-01-16 | 8761eeff | 2026-12-06 | |
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | SUCCESS | PASS | 2324 | 2020-04-12 | ec8140fb | 2026-12-06 | |
-| [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS | 6507 | 1996-03-09 | 31481070 | 2026-12-05 | |
+| [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS | 6508 | 1996-03-09 | 31481070 | 2026-12-06 | |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS | 2100 | 1997-02-23 | 4d31004c | 2026-12-05 | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | 2384 | 2006-04-20 | 8e6e1ff5 | 2026-12-05 | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | FAIL | 2601 | 1997-08-16 | 2c13b6d3 | 2026-12-05 | Syntax: Install line 241: unexpected CHOICES. |
