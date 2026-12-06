@@ -57,7 +57,7 @@
 | [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | ? | PASS (2026-12-06) | 1761 | 2000-11-14 | Unknown | e81e2d57 | |
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | ? | PASS (2026-12-06) | 1734 | 2002-01-27 | Unknown | 9e5b4ae8 | |
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 1868 | 1997-12-30 | Unknown | 39175ab4 | |
-| [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | PASS (2026-12-06) | 1854 | 1998-11-07 | | aada46a4 | |
+| [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | PASS (2026-12-06) | 1854 | 1998-11-07 | 1.6 | aada46a4 | |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | ? | PASS (2026-12-06) | 1833 | 1998-03-29 | | 73193407 | |
 | [German](http://aminet.net/text/misc/German.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2274 | 1996-05-03 | | 0d63b5d8 | |
 | [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | ? | PASS (2026-12-06) | 2164 | 1998-05-11 | | 40b7bba5 | |
