@@ -130,7 +130,7 @@
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS (2026-12-06) | 5943 | 1995-10-28 | Unknown | 48aca09f | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS (2026-12-06) | 5973 | 1995-10-28 | Unknown | b72df60e | |
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | ? | PASS (2026-12-06) | 3975 | 2024-09-28 | 0.12 | 5237195b | |
-| [ign-addon-ods](http://aminet.net/biz/spread/ign-AddOn-ODS.lha) | PASS (2018-09-29) | ? | | | Unknown | | |
+| [ign-addon-ods](http://aminet.net/biz/spread/ign-AddOn-ODS.lha) | PASS (2018-09-29) | PASS (2026-12-06) | 8921 | 2024-09-28 | 0.40 | ea279ed3 | |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | ? | PASS (2026-12-06) | 7552 | 2017-03-05 | Beta 1 | 865832ad | |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 8466 | 2026-10-31 | 1.31 | dc7cdc59 | |
 | [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | ? | PASS (2026-12-06) | 1942 | 1995-09-24 | Unknown | be0ef3a2 | |
