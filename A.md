@@ -354,7 +354,7 @@
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 7671 | 1993-08-27 | Unknown | 5f33198c | |
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | ? | PASS (2026-12-06) | 3870 | 2005-09-25 | 1.4 | 6244470f | |
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | ? | PASS (2026-12-06) | 11194 | 1997-12-24 | 3.00 | 65c67a80 | |
-| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 2449 | 1997-05-03 | | 83464372 | |
+| [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 2449 | 1997-05-03 | 1.1 | 83464372 | |
 | [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2698 | 2000-07-08 | | 9d0144c6 | |
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | PASS (2026-12-06) | 7602 | 1995-12-29 | | bedfb8f7 | |
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS (2026-12-06) | 9054 | 1995-05-08 | | fdf421ee | |
