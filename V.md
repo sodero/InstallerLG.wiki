@@ -80,7 +80,7 @@
 | [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS (2026-12-06) | 3771 | 2020-12-02 | 0.9g | 3c51b7b8 | |
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS (2026-12-06) | 2940 | 1994-11-04 | Unknown | 26235847 | |
 | [version](http://aminet.net/util/dopus/version.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2291 | 2002-11-05 | Unknown | 4e9731ad | |
-| [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS (2026-12-06) | 2541 | 2012-10-03 | | b71fc087 | |
+| [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS (2026-12-06) | 2541 | 2012-10-03 | 1.1 | b71fc087 | |
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS (2026-12-06) | 2137 | 1996-02-29 | | 867e915c | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2141 | 1998-12-01 | | c4181cd3 | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS (2026-12-06) | 3237 | 2006-05-22 | | f711de78 | |
