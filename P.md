@@ -138,7 +138,7 @@
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | PASS (2026-12-06) | 2610 | 2000-03-29 | 1.40 | b97a9fad | |
 | [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS (2026-12-06) | 2364 | 2000-05-21 | 1.43 | 00546ae5 | |
 | [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | PASS (2026-12-06) | 2441 | 2001-06-14 | 2.32b | d6afc4cd | |
-| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 4390 | 2007-08-26 | | 5a544e06 | |
+| [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 4390 | 2007-08-26 | 4.00 | 5a544e06 | |
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | PASS (2026-12-06) | 2422 | 2001-06-12 | | 0167e823 | |
 | [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | ? | PASS (2026-12-06) | 2436 | 2000-09-11 | | a772efb5 | |
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | ? | PASS (2026-12-06) | 2024 | 2002-01-03 | | 98e206d8 | |
