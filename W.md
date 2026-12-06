@@ -93,7 +93,7 @@
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS (2020-06-28) | PASS (2026-12-06) | 6424 | 2022-07-14 | 6.9 | 56e554d0 | |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | PASS (2026-12-06) | 2170 | 1997-05-03 | Unknown | 47bf93ae | |
 | [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS (2026-12-06) | 2469 | 1998-02-05 | Unknown | 0e700a5b | |
-| [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS (2020-07-04) | ? (2026-12-06) | 4003 | 2013-03-16 | | 468c51d0 | |
+| [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS (2020-07-04) | ? (2026-12-06) | 4003 | 2013-03-16 | build-17 | 468c51d0 | |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | PASS (2026-12-06) | 2844 | 2002-10-13 | Unknown | 4a45fe44 | |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS (2026-12-06) | 1985 | 1998-05-08 | Unknown | 2685aa65 | |
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS (2026-12-06) | 2601 | 1995-07-08 | Unknown | d9c8660c | |
