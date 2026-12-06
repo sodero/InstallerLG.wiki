@@ -102,7 +102,7 @@
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | 1942 | 1995-08-08 | 6ecbd4de | 2026-12-06 | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
 | [wordcount.i386-aros](http://aminet.net/util/cli/wordcount.i386-aros.lha) | ? | PASS | 2162 | 2021-01-25 | 67769d1c | 2026-12-06 | |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | PASS | 2284 | 1996-11-24 | 68ced324 | 2026-12-06 | |
-| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | PASS | 3031 | 2000-08-16 | aaddc8a0 | 2026-12-05 | |
+| [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS | PASS | 3032 | 2000-08-16 | aaddc8a0 | 2026-12-06 | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | PASS | 2279 | 1996-02-12 | e50632c5 | 2026-12-05 | |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | PASS | 2586 | 2012-10-02 | efc9681e | 2026-12-05 | |
 | [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | PASS | 2809 | 1995-03-01 | f8d7fe64 | 2026-12-05 | |
