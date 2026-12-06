@@ -43,7 +43,7 @@
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS (2026-12-06) | 9214 | 1995-03-19 | 36.89 | 9be8ee44 | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS (2026-12-06) | 10003 | 1996-08-27 | | 962060a4 | |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 9112 | 2000-01-04 | | 8335675a | |
-| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS (2026-12-06) | 8913 | 2002-07-13 | | a847349d | |
+| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS (2026-12-06) | 8914 | 2002-07-13 | | a847349d | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS (2026-12-06) | 13179 | 2003-09-14 | | c77b2dc2 | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | ? | PASS (2026-12-06) | 11077 | 2008-09-15 | | 63431e74 | |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 4210 | 1996-09-18 | | a356c6e7 | |
