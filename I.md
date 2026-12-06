@@ -17,7 +17,7 @@
 | [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | ? | FAIL (2026-12-06) | 2507 | 2018-07-04 | 1.0 | a634d27c | Syntax: Install_Translation line 122: unexpected NOREQ. |
 | [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | ? | PASS (2026-12-06) | 2955 | 2018-09-02 | 1.3 | 0f16397c | |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | ? | PASS (2026-12-06) | 2997 | 1999-04-20 | | 7fe86114 | |
-| [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 2650 | 2020-03-16 | | 2c9e2f42 | |
+| [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 2650 | 2020-03-16 | 1.0 | 2c9e2f42 | |
 | [ICS](http://aminet.net/driver/other/ICS.lha) | ? | PASS (2026-12-06) | 4097 | 2002-07-31 | | 8bf661bd | |
 | [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | ? | PASS (2026-12-06) | 2139 | 1996-03-24 | | 5382502a | |
 | [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | ? | PASS (2026-12-06) | 2168 | 1996-01-02 | | d04b1504 | |
