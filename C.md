@@ -198,7 +198,7 @@
 | [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS | 9560 | 1999-04-12 | 1743c587 | 2026-12-06 | |
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | 2060 | 1994-06-03 | 9a8d7424 | 2026-12-06 | |
 | [clamiga](http://aminet.net/dev/basic/clamiga.lha) | ? | FAIL | 889 | 2026-08-12 | 41051cb7 | 2026-12-06 | Syntax: gadtools.lisp line 69: unexpected '*'. |
-| [clamiga](http://aminet.net/dev/lang/clamiga.lha) | ? | FAIL | 1760 | 2026-10-07 | 382af57a | 2026-12-06 | Syntax: gadtools.lisp line 74: unexpected '*'. (+6 more) |
+| [clamiga](http://aminet.net/dev/lang/clamiga.lha) | ? | FAIL | 1761 | 2026-10-07 | 382af57a | 2026-12-06 | Syntax: gadtools.lisp line 74: unexpected '*'. (+6 more) |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | ? | PASS | 4071 | 2002-05-05 | 80b2aa53 | 2026-12-05 | |
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | PASS | 8141 | 1997-04-06 | 326b0ee9 | 2026-12-05 | |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | 7968 | 2002-11-06 | 79cff26c | 2026-12-05 | |
