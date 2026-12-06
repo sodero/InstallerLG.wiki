@@ -247,7 +247,7 @@
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | PASS | 6825 | 2020-04-05 | 235e7157 | 2026-12-06 | |
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS | 9348 | 1997-05-01 | 3fe3e04b | 2026-12-06 | |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS | 10399 | 1996-07-09 | 153926b4 | 2026-12-06 | |
-| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS | 10206 | 1996-12-29 | dd0c55b0 | 2026-12-05 | |
+| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS | 10208 | 1996-12-29 | dd0c55b0 | 2026-12-06 | |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS | 5961 | 1998-03-14 | 89dee61c | 2026-12-06 | |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | FAIL | 3681 | 2007-07-10 | 5503b859 | 2026-12-05 | Syntax: Install line 54: unexpected DEST, expecting ALL. |
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | PASS | 9591 | 2001-01-31 | d843612b | 2026-12-05 | |
