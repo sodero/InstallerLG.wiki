@@ -108,7 +108,7 @@
 | [Convert](http://aminet.net/util/app/Convert.lha) | ? | PASS (2026-12-06) | 7004 | 1995-09-11 | Unknown | dbf1e339 | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | ? | PASS (2026-12-06) | 2671 | 2001-09-14 | 1.0 | f738f41b | |
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | ? | PASS (2026-12-06) | 4902 | 1999-04-23 | 0.76 | d4fa2a57 | |
-| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 7528 | 1997-07-09 | | 726a070c | |
+| [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 7528 | 1997-07-09 | Unknown | 726a070c | |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 7688 | 1998-05-03 | | 04bf88d9 | |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | PASS (2026-12-06) | 7444 | 1997-11-21 | | b246e3db | |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | PASS (2026-12-06) | 2184 | 1999-07-12 | | 4649fd5d | |
