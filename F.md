@@ -74,7 +74,7 @@
 | [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | PASS (2026-12-06) | 2779 | 2002-07-25 | Unknown | 09098bce | |
 | [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS (2026-12-06) | 1787 | 1994-05-20 | Unknown | be039f34 | |
 | [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2033 | 2000-07-20 | 3 | 14b4a82d | |
-| [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS (2026-12-06) | 2447 | 1996-07-18 | | d9c0d766 | |
+| [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS (2026-12-06) | 2447 | 1996-07-18 | 1.11 (12.7.96) | d9c0d766 | |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS (2020-02-29) | PASS (2026-12-06) | 3045 | 2022-01-26 | | 6f9c009e | |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | PASS (2026-12-06) | 8111 | 2007-08-22 | | f23ed3f3 | |
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS (2026-12-06) | 2261 | 1996-12-28 | | 5da2b210 | |
