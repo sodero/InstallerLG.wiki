@@ -116,7 +116,7 @@
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | ? | PASS (2026-12-06) | 5062 | 2020-12-11 | 4.4 | be92feae | |
 | [AmbianceMC](http://aminet.net/mus/play/AmbianceMC.lha) | ? | PASS (2026-12-06) | 875 | 2026-11-26 | 0.9.7 | aeffff47 | |
 | [AmiAirPrint](http://aminet.net/driver/print/AmiAirPrint.lha) | ? | PASS (2026-12-06) | 653 | 2026-08-28 | 1.2 | 26b816ef | |
-| [AmiAirPrintItaCat](http://aminet.net/driver/print/AmiAirPrintItaCat.lha) | ? | PASS (2026-12-06) | 523 | 2026-09-26 | | 0bfaff7f | |
+| [AmiAirPrintItaCat](http://aminet.net/driver/print/AmiAirPrintItaCat.lha) | ? | PASS (2026-12-06) | 524 | 2026-09-26 | 1.2 | 0bfaff7f | |
 | [AmiBlocks-AmiCC23-free](http://aminet.net/dev/c/AmiBlocks-AmiCC23-free.lha) | ? | PASS (2026-12-06) | 1051 | 2026-08-14 | | 9ef125a2 | |
 | [AmiCanPrint](http://aminet.net/driver/print/AmiCanPrint.lha) | ? | PASS (2026-12-06) | 90 | 2026-12-01 | | 964b8c63 | |
 | [AmiCanScan](http://aminet.net/gfx/misc/AmiCanScan.lha) | ? | PASS (2026-12-06) | 83 | 2026-12-01 | | 9929f906 | |
