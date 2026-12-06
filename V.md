@@ -28,7 +28,7 @@
 | [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 14619 | 2026-11-08 | 3.110 | 014acd24 | |
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | ? | PASS (2026-12-06) | 2475 | 1999-07-06 | 3.69.1 | 169c574d | |
 | [Viaduct_FR](http://aminet.net/misc/emu/Viaduct_FR.lha) | ? | PASS (2026-12-06) | 871 | 2026-03-30 | 1.5 | 22083720 | |
-| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS (2026-12-06) | 2351 | 1996-05-09 | | f24fdca5 | |
+| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS (2026-12-06) | 2351 | 1996-05-09 | 2.0 | f24fdca5 | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 2430 | 1995-05-29 | | 0adc966d | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS (2026-12-06) | 2955 | 1998-06-01 | | b1ca12dc | |
 | [VieIII](http://aminet.net/game/misc/VieIII.lha) | ? | PASS (2026-12-06) | 2865 | 2020-12-12 | | b34b9553 | |
