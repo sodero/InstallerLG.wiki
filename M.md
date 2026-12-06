@@ -264,7 +264,7 @@
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | PASS | 1809 | 1997-12-08 | ce2b466d | 2026-12-06 | |
 | [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | ? | PASS | 2182 | 1997-05-06 | 89b280b4 | 2026-12-06 | |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | ? | PASS | 7321 | 1998-06-15 | 7eeac60a | 2026-12-06 | |
-| [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | PASS | 2852 | 1999-06-10 | f5a1035a | 2026-12-05 | |
+| [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | SUCCESS | PASS | 2853 | 1999-06-10 | f5a1035a | 2026-12-06 | |
 | [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | ? | PASS | 2369 | 1999-06-10 | 32594a59 | 2026-12-05 | |
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | SUCCESS | PASS | 2026 | 1996-02-10 | 54b54ba0 | 2026-12-05 | |
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS | PASS | 7755 | 2006-03-25 | c2eca84f | 2026-12-05 | |
