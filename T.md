@@ -158,7 +158,7 @@
 | [translator42](http://aminet.net/util/libs/translator42.lha) | ? | PASS | 5628 | 1995-06-30 | 3eb7bc44 | 2026-12-06 | |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | ? | PASS | 2951 | 1995-08-26 | fa3db78d | 2026-12-06 | |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | ? | PASS | 2216 | 1996-10-14 | 205d6b00 | 2026-12-06 | |
-| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | PASS | 2526 | 1997-04-15 | c6568fae | 2026-12-05 | |
+| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | ? | PASS | 2527 | 1997-04-15 | c6568fae | 2026-12-06 | |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | ? | PASS | 2429 | 1995-01-30 | 8bbffa68 | 2026-12-05 | |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | PASS | 1986 | 1996-07-13 | 7cad52c8 | 2026-12-05 | |
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS | 1967 | 1996-09-03 | 9ed84ecb | 2026-12-05 | |
