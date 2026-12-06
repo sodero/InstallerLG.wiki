@@ -89,7 +89,7 @@
 | [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | PASS | 3005 | 1997-09-19 | 3262046c | 2026-12-06 | |
 | [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | PASS | 4262 | 1994-07-12 | 8fa3cf67 | 2026-12-06 | |
 | [ARead](http://aminet.net/text/show/ARead.lha) | ? | FAIL | 9468 | 1998-04-12 | 793057f9 | 2026-12-06 | Syntax: Install line 43: unexpected HELP. |
-| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | 2677 | 2020-04-04 | 5cc5fc92 | 2026-12-06 | |
+| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | 2681 | 2020-04-04 | 5cc5fc92 | 2026-12-06 | |
 | [AS3Images](http://aminet.net/game/data/AS3Images.lha) | ? | PASS | 3054 | 1996-11-16 | 337f4fe7 | 2026-12-06 | |
 | [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | ? | PASS | 2975 | 1996-11-16 | 7d305d7f | 2026-12-06 | |
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS | 8433 | 1997-06-10 | cc038a0e | 2026-12-06 | |
