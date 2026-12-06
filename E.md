@@ -133,7 +133,7 @@
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 10110 | 2019-01-27 | 2.01 | f36bf44c | |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2406 | 2006-02-02 | 1.2 | f65360a4 | |
 | [event12](http://aminet.net/util/cdity/event12.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2252 | 1994-03-03 | Unknown | cd0827b6 | |
-| [evo](http://aminet.net/dev/e/evo.lha) | ? | PASS (2026-12-06) | 6729 | 2026-12-01 | | e46a929e | |
+| [evo](http://aminet.net/dev/e/evo.lha) | ? | PASS (2026-12-06) | 6729 | 2026-12-01 | 3.10.0 | e46a929e | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | ? | PASS (2026-12-06) | 2107 | 1996-07-05 | | b5197d34 | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | ? | PASS (2026-12-06) | 2220 | 1995-07-06 | | d937b568 | |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | ? | PASS (2026-12-06) | 2477 | 2000-04-16 | | 72505762 | |
