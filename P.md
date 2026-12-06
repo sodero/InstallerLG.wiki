@@ -217,7 +217,7 @@
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS | 2729 | 2007-04-07 | 4381316c | 2026-12-06 | |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS | 2198 | 1999-01-09 | d51406c4 | 2026-12-06 | |
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS | PASS | 2153 | 1995-06-08 | 3f33fdf6 | 2026-12-06 | |
-| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS | 1950 | 1995-09-21 | 712a3717 | 2026-12-05 | |
+| [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS | 1952 | 1995-09-21 | 712a3717 | 2026-12-06 | |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS | 2114 | 1998-03-26 | 5cd755e3 | 2026-12-05 | |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS | 2041 | 1998-11-03 | b7701359 | 2026-12-05 | |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | PASS | 2161 | 1999-10-27 | e6ab6d1d | 2026-12-05 | |
