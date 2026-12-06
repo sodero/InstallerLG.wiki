@@ -209,7 +209,7 @@
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | 1895 | 1995-09-07 | dc180506 | 2026-12-06 | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS | ? | | | | | |
 | [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | ? | PASS | 5646 | 2024-02-28 | 029d3bf9 | 2026-12-06 | |
-| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | 2628 | 1997-09-27 | 7aaa946f | 2026-12-05 | |
+| [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS | PASS | 2629 | 1997-09-27 | 7aaa946f | 2026-12-06 | |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS | 7652 | 1996-10-18 | cc05c319 | 2026-12-05 | |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | ? | PASS | 8036 | 1995-02-06 | 0aca1528 | 2026-12-05 | |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | ? | PASS | 5789 | 2000-01-07 | c9ec7b46 | 2026-12-05 | |
