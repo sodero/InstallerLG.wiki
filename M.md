@@ -159,7 +159,7 @@
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS | PASS | 6592 | 1999-03-24 | 52004818 | 2026-12-06 | |
 | [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | ? | PASS | 2964 | 2021-11-29 | b5a1821c | 2026-12-06 | |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | SUCCESS | PASS | 2841 | 2002-07-25 | b03392b6 | 2026-12-06 | |
-| [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | 1973 | 1997-03-20 | 2280e9a9 | 2026-12-06 | |
+| [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | ? | PASS | 1974 | 1997-03-20 | 2280e9a9 | 2026-12-06 | |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | SUCCESS | PASS | 2244 | 1999-11-14 | c2252aa3 | 2026-12-06 | |
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | ? | PASS | 2209 | 1996-06-02 | 99fb38b7 | 2026-12-06 | |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | ? | PASS | 2186 | 1997-11-22 | 75b47629 | 2026-12-06 | |
