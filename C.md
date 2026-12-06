@@ -33,7 +33,7 @@
 | [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | ? | PASS | 2184 | 1998-01-07 | 50a1290f | 2026-12-06 | |
 | [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | SUCCESS | PASS | 3313 | 2006-02-03 | e414354c | 2026-12-06 | |
 | [CManager](http://aminet.net/comm/misc/CManager.lha) | ? | PASS | 4873 | 2006-02-03 | 8c3b3ace | 2026-12-06 | |
-| [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | ? | PASS | 2637 | 2006-02-03 | d70de77c | 2026-12-05 | |
+| [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | ? | PASS | 2639 | 2006-02-03 | d70de77c | 2026-12-06 | |
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | ? | PASS | 2271 | 2001-08-17 | 96e7b285 | 2026-12-05 | |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | ? | PASS | 2323 | 2000-05-14 | 13275007 | 2026-12-05 | |
 | [CP](http://aminet.net/misc/kids/CP.lha) | ? | PASS | 8205 | 1998-04-19 | cb7b5141 | 2026-12-05 | |
