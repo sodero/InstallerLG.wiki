@@ -47,7 +47,7 @@
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS (2026-12-06) | 13179 | 2003-09-14 | 0.24 | c77b2dc2 | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | ? | PASS (2026-12-06) | 11077 | 2008-09-15 | 6.8 (13.9.2008) | 63431e74 | |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 4210 | 1996-09-18 | 1.1 | a356c6e7 | |
-| [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS (2026-12-06) | 6816 | 1992-12-03 | | dfe75069 | |
+| [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS (2026-12-06) | 6816 | 1992-12-03 | Unknown | dfe75069 | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | PASS (2026-12-06) | 1867 | 1994-10-31 | | 8fbf197e | |
 | [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | ? | PASS (2026-12-06) | 1758 | 1994-10-31 | | 308944a8 | |
 | [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | ? | PASS (2026-12-06) | 1917 | 1994-10-09 | | 03f693da | |
