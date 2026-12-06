@@ -430,7 +430,7 @@
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | 13211 | 2008-01-30 | 2cec8c44 | 2026-12-06 | |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | PASS | 13945 | 2008-01-30 | c2a744dc | 2026-12-06 | |
 | [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | 15343 | 2024-08-01 | 84749115 | 2026-12-06 | |
-| [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | 9092 | 1994-04-27 | f1f0e80f | 2026-12-06 | |
+| [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | 9094 | 1994-04-27 | f1f0e80f | 2026-12-06 | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | ? | PASS | 2608 | 2011-07-07 | ae138dba | 2026-12-06 | |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | SUCCESS | PASS | 6149 | 2011-07-07 | c1a98480 | 2026-12-06 | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | 6049 | 2026-07-11 | 19117ae3 | 2026-12-06 | |
