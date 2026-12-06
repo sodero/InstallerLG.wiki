@@ -193,7 +193,7 @@
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | ? | PASS (2026-12-06) | 2337 | 1995-10-13 | Unknown | 3478544d | |
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | PASS (2026-12-06) | 2134 | 1998-10-25 | Unknown | d8616ccc | |
 | [Messie](http://aminet.net/driver/other/Messie.lha) | ? | PASS (2026-12-06) | 2576 | 1997-01-26 | 1.01 | 84ab440f | |
-| [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | PASS (2026-12-06) | 1927 | 1996-06-16 | | 835993ce | |
+| [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | PASS (2026-12-06) | 1927 | 1996-06-16 | 1.6a | 835993ce | |
 | [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS (2020-03-10) | PASS (2026-12-06) | 2345 | 2020-03-09 | | 5f6d2a6b | |
 | [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2539 | 2000-06-10 | | 700ceab4 | |
 | [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE (2020-07-19) | PASS (2026-12-06) | 3779 | 2000-04-22 | | 9737f955 | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
