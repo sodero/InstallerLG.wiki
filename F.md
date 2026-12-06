@@ -113,7 +113,7 @@
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | 7684 | 2008-09-26 | 42b5e7e6 | 2026-12-06 | |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS | 2651 | 2005-07-30 | 20d6cd64 | 2026-12-06 | |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | 3260 | 1996-06-10 | 0b9be66d | 2026-12-06 | |
-| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | 2030 | 1998-10-14 | 633b3097 | 2026-12-05 | |
+| [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | 2031 | 1998-10-14 | 633b3097 | 2026-12-06 | |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS | 2339 | 1996-12-04 | d2ab9ac7 | 2026-12-05 | |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS | 2248 | 1998-09-26 | 85f3fe18 | 2026-12-05 | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS | PASS | 2565 | 2020-03-10 | 009c7850 | 2026-12-05 | |
