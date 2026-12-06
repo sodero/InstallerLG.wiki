@@ -360,7 +360,7 @@
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | PASS | 16836 | 1998-04-06 | d264c990 | 2026-12-06 | |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | PASS | 2809 | 2002-04-15 | 6811dcec | 2026-12-06 | |
 | [st2iff.i386-aros](http://aminet.net/gfx/conv/st2iff.i386-aros.lha) | ? | PASS | 2133 | 2020-11-03 | 0e7be158 | 2026-12-06 | |
-| [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | 2073 | 1996-10-10 | 16b8d81d | 2026-12-05 | |
+| [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | 2074 | 1996-10-10 | 16b8d81d | 2026-12-06 | |
 | [starter](http://aminet.net/util/boot/starter.lha) | ? | PASS | 2545 | 1996-12-18 | 006cc610 | 2026-12-05 | |
 | [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | 2350 | 1996-08-24 | 110d27b0 | 2026-12-05 | |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | ? | PASS | 2393 | 2005-02-18 | d1301762 | 2026-12-05 | |
