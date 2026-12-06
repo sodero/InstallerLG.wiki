@@ -41,7 +41,7 @@
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | 2668 | 1999-11-21 | 887dcd45 | 2026-12-06 | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | PASS | 2235 | 1996-10-14 | 047b8c83 | 2026-12-06 | |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | PASS | 2126 | 1995-05-16 | 26234390 | 2026-12-06 | Embedded options in (choices). |
-| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | 2075 | 1996-06-21 | f3ec7dcc | 2026-12-06 | |
+| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | 2079 | 1996-06-21 | f3ec7dcc | 2026-12-06 | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | 1834 | 2002-08-04 | f555283e | 2026-12-06 | |
 | [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | ? | PASS | 2424 | 2021-01-19 | e921c811 | 2026-12-06 | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | 2437 | 1996-12-06 | 7d0e145d | 2026-12-06 | |
