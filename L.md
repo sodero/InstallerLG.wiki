@@ -104,7 +104,7 @@
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | PASS | 2819 | 2010-06-03 | edf846d9 | 2026-12-06 | |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | PASS | 3070 | 2001-02-10 | 642fab94 | 2026-12-06 | |
 | [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | PASS | 3486 | 2022-10-16 | bfa86618 | 2026-12-06 | |
-| [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | ? | PASS | 2437 | 2021-01-31 | b97978d3 | 2026-12-06 | |
+| [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | ? | PASS | 2438 | 2021-01-31 | b97978d3 | 2026-12-06 | |
 | [lzd-1.2.i386-aros](http://aminet.net/util/arc/lzd-1.2.i386-aros.lha) | ? | PASS | 2400 | 2021-02-01 | ac77be3e | 2026-12-06 | |
 | [lzip-1.22.i386-aros](http://aminet.net/util/pack/lzip-1.22.i386-aros.lha) | ? | PASS | 2431 | 2021-01-30 | 23ad8e67 | 2026-12-06 | |
 | [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | ? | PASS | 2893 | 2011-04-12 | c689b534 | 2026-12-05 | |
