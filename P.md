@@ -21,7 +21,7 @@
 | [PDFDatatype](http://aminet.net/util/dtype/PDFDatatype.lha) | ? | PASS | 901 | 2026-11-27 | fbb53f3c | 2026-12-06 | |
 | [PDFPrinter](http://aminet.net/driver/print/PDFPrinter.lha) | ? | PASS | 1020 | 2026-09-28 | 17df5dad | 2026-12-06 | |
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS | 2071 | 1995-01-09 | 86c113e4 | 2026-12-06 | |
-| [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS | 2167 | 1996-07-08 | c619e9b0 | 2026-12-06 | |
+| [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS | 2168 | 1996-07-08 | c619e9b0 | 2026-12-06 | |
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | FAIL | 6870 | 1996-11-21 | ff73f58c | 2026-12-06 | Syntax: ProcessEvents13.install line 197: unexpected DEFAULT. |
 | [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | PASS | 2226 | 1998-11-17 | 501bfefe | 2026-12-06 | |
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS | 3964 | 1999-11-20 | ccf155ed | 2026-12-06 | |
