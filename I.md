@@ -80,7 +80,7 @@
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | ? | PASS (2026-12-06) | 6508 | 1996-03-09 | Unknown | 31481070 | |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | ? | PASS (2026-12-06) | 2102 | 1997-02-23 | v1.24 | 4d31004c | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2386 | 2006-04-20 | 1.0 | 8e6e1ff5 | |
-| [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | PASS (2026-12-06) | 2604 | 1997-08-16 | | 2c13b6d3 | |
+| [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | PASS (2026-12-06) | 2604 | 1997-08-16 | 1.8c | 2c13b6d3 | |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | PASS (2026-12-06) | 2078 | 1996-10-03 | | c1ca3726 | |
 | [Install-SCSI-v43.45](http://aminet.net/util/boot/Install-SCSI-v43.45.lha) | ? | PASS (2026-12-06) | 3295 | 2021-12-02 | | be923403 | |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL (2026-12-06) | 2198 | 1995-09-04 | | 0fd3c1fe | Syntax: Install_AmiTCP line 61: unexpected '(', expecting SYM or ')'. |
