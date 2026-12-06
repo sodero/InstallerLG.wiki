@@ -68,7 +68,7 @@
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 9612 | 2026-09-08 | 9.37 | 453ecd4d | |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS (2019-02-17) | PASS (2026-12-06) | 12627 | 2026-09-07 | 9.37 | 1438944a | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS (2026-12-06) | 2051 | 1996-11-26 | 0.4 (beta) | a050b37e | |
-| [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS (2026-12-06) | 2533 | 1996-09-17 | | 14708339 | |
+| [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS (2026-12-06) | 2533 | 1996-09-17 | Unknown | 14708339 | |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 5226 | 2026-12-02 | | d2bcbb86 | |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | ? | PASS (2026-12-06) | 2001 | 1999-10-28 | | ef9eed75 | |
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | ? | PASS (2026-12-06) | 3433 | 2001-03-24 | | d01ace68 | |
