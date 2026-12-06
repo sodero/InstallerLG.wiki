@@ -5,7 +5,7 @@
 | [E-UAEReactionItaCat](http://aminet.net/util/misc/E-UAEReactionItaCat.lha) | ? | PASS (2026-12-06) | 256 | 2026-10-31 | 2.0 | f1f02163 | |
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | ? | PASS (2026-12-06) | 2258 | 2018-06-27 | 06.01.02 | acad51a3 | |
 | [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | ? | PASS (2026-12-06) | 2332 | 2018-06-27 | 02.04.01 | d56514da | |
-| [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 7549 | 1994-12-09 | | af008218 | |
+| [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 7549 | 1994-12-09 | Unknown | af008218 | |
 | [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | ? | PASS (2026-12-06) | 2090 | 1994-08-26 | | cb90431c | |
 | [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | ? | PASS (2026-12-06) | 2236 | 1995-06-13 | | 7f1a868d | |
 | [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | ? | PASS (2026-12-06) | 2056 | 1998-06-02 | | 56be5ef0 | |
