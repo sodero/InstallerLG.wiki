@@ -89,7 +89,7 @@
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | ? | PASS | 2564 | 1997-10-05 | 1382b823 | 2026-12-06 | |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | SUCCESS | PASS | 2423 | 2019-02-13 | 5c9ddd91 | 2026-12-06 | |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | SUCCESS | PASS | 4163 | 2018-11-16 | af3d42cf | 2026-12-06 | |
-| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | 2481 | 1996-01-30 | 2efe0fc9 | 2026-12-05 | |
+| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | SUCCESS | PASS | 2483 | 1996-01-30 | 2efe0fc9 | 2026-12-06 | |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | SUCCESS | PASS | 5561 | 2026-12-02 | 62dd3708 | 2026-12-05 | |
 | [InstallerLG.m68kamigaos](http://aminet.net/util/sys/InstallerLG.m68kamigaos.lha) | ? | PASS | 74 | 2026-12-02 | 97c0d0b4 | 2026-12-06 | |
 | [InstallerLG.ppc-amigaos](http://aminet.net/util/sys/InstallerLG.ppc-amigaos.lha) | ? | PASS | 2393 | 2026-12-02 | 801e094b | 2026-12-06 | |
