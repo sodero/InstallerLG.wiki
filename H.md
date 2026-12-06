@@ -114,7 +114,7 @@
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | ? | PASS | 2533 | 1998-06-02 | b3555895 | 2026-12-06 | |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | SUCCESS | PASS | 4839 | 2007-12-01 | 465bbeec | 2026-12-06 | |
 | [hivelyreplay.i386-aros](http://aminet.net/mus/play/hivelyreplay.i386-aros.lha) | ? | PASS | 2169 | 2021-01-27 | 81d79a93 | 2026-12-06 | |
-| [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | 2265 | 1996-01-25 | 5d3f3b60 | 2026-12-06 | |
+| [hlink2](http://aminet.net/util/cli/hlink2.lha) | ? | PASS | 2266 | 1996-01-25 | 5d3f3b60 | 2026-12-06 | |
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | ? | PASS | 2182 | 1997-02-20 | a204e353 | 2026-12-06 | |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | ? | PASS | 2717 | 1996-04-09 | 612fe9f0 | 2026-12-06 | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | ? | PASS | 1971 | 1996-10-18 | 504220e4 | 2026-12-06 | |
