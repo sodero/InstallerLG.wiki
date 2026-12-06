@@ -51,7 +51,7 @@
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | ? | PASS (2026-12-06) | 4303 | 1997-04-20 | Unknown | ae1f6a31 | |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | PASS (2026-12-06) | 22600 | 2001-07-01 | 4.16 | 4e4ee907 | |
 | [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | ? | PASS (2026-12-06) | 2142 | 1995-09-07 | Unknown | 9bddc2df | |
-| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS (2026-12-06) | 2008 | 1995-07-18 | | f12eaaff | |
+| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | ? | PASS (2026-12-06) | 2008 | 1995-07-18 | Unknown | f12eaaff | |
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | ? | PASS (2026-12-06) | 2044 | 1995-07-18 | | af98e184 | |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | ? | PASS (2026-12-06) | 2060 | 1997-02-23 | | ab5fe78c | |
 | [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | ? | PASS (2026-12-06) | 2072 | 1996-10-14 | | 4ae9b2b3 | |
