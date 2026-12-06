@@ -275,7 +275,7 @@
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | FAIL | 2002 | 1995-02-17 | a0812577 | 2026-12-06 | Syntax: Install-Scripts line 90: unexpected PATTERN, expecting ALL. |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS | 2180 | 1993-08-14 | d4b88bad | 2026-12-06 | |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | ? | PASS | 3341 | 1998-09-23 | 402ff88b | 2026-12-06 | |
-| [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | 3382 | 1998-09-23 | 3c1153ee | 2026-12-05 | |
+| [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | 3383 | 1998-09-23 | 3c1153ee | 2026-12-06 | |
 | [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS | 4197 | 1999-05-15 | 509eed62 | 2026-12-05 | |
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS | 3071 | 1999-08-31 | d6cc44a1 | 2026-12-05 | |
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS | 3533 | 1999-11-17 | e8157618 | 2026-12-05 | |
