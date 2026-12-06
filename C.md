@@ -164,7 +164,7 @@
 | [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | ? | PASS (2026-12-06) | 4008 | 2005-04-20 | 1.78 | 7c56b5ff | |
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | ? | PASS (2026-12-06) | 2639 | 1998-12-31 | 1.78 | d2bdc315 | |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | ? | PASS (2026-12-06) | 2656 | 1998-12-31 | 1.78 | addb096b | |
-| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | PASS (2026-12-06) | 7419 | 1997-03-30 | | d29a10c3 | |
+| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | ? | PASS (2026-12-06) | 7419 | 1997-03-30 | Unknown | d29a10c3 | |
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | ? | PASS (2026-12-06) | 7423 | 1997-06-08 | | e7d288bf | |
 | [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | ? | PASS (2026-12-06) | 3022 | 1999-03-05 | | e1c820f6 | |
 | [Czech](http://aminet.net/text/misc/Czech.lha) | ? | PASS (2026-12-06) | 2101 | 1997-10-27 | | 4016a3bf | |
