@@ -46,7 +46,7 @@
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2045 | 1998-04-14 | Unknown | fee83736 | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2215 | 1999-03-03 | 6.1c | 99cd50c5 | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | ? | FAIL (2026-12-06) | 6379 | 1996-01-15 | 2.10b | 032beebd | Syntax: Install-StudioUpdate line 461: unexpected INT, expecting '(' or ')' at '1'. |
-| [ST25th-Patch](http://aminet.net/game/patch/ST25th-Patch.lha) | ? | PASS (2026-12-06) | 312 | 2026-10-03 | | 11a2ad27 | |
+| [ST25th-Patch](http://aminet.net/game/patch/ST25th-Patch.lha) | ? | PASS (2026-12-06) | 312 | 2026-10-03 | 1.2 | 11a2ad27 | |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | ? | PASS (2026-12-06) | 2429 | 1998-05-02 | | 2b65c1ed | |
 | [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | ? | PASS (2026-12-06) | 2581 | 1998-07-08 | | 645300dd | |
 | [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | ? | PASS (2026-12-06) | 2411 | 1998-08-19 | | 1fd19f90 | |
