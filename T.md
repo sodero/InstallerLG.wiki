@@ -58,7 +58,7 @@
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | SUCCESS | PASS | 2450 | 2001-10-07 | 1dc3dad4 | 2026-12-06 | |
 | [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS | PASS | 2598 | 2005-02-14 | 5a541e4b | 2026-12-06 | |
 | [Textra120](http://aminet.net/text/edit/Textra120.lha) | ? | PASS | 2300 | 2020-12-16 | 2cce2db1 | 2026-12-06 | |
-| [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | PASS | 2282 | 1995-02-10 | 6a05db51 | 2026-12-06 | |
+| [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | PASS | 2284 | 1995-02-10 | 6a05db51 | 2026-12-06 | |
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | PASS | 2181 | 1995-05-08 | f6d04442 | 2026-12-06 | |
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | PASS | 2321 | 1999-04-02 | ab37317f | 2026-12-06 | |
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS | PASS | 2357 | 1998-03-01 | 692d1e88 | 2026-12-06 | |
