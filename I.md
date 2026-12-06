@@ -59,7 +59,7 @@
 | [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2010 | 1996-09-12 | Unknown | c22000f6 | |
 | [IdentifyDev](http://aminet.net/util/libs/IdentifyDev.lha) | ? | PASS (2026-12-06) | 6583 | 2026-11-26 | 45.2 | bc35d3ad | |
 | [IdentifyLib_FR](http://aminet.net/util/libs/IdentifyLib_FR.lha) | ? | PASS (2026-12-06) | 5045 | 2025-09-11 | 45.1 | 53413959 | |
-| [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 3107 | 2025-05-19 | | b9b50e01 | |
+| [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 3107 | 2025-05-19 | 2.0 | b9b50e01 | |
 | [IdentifyMOS](http://aminet.net/util/libs/IdentifyMOS.lha) | ? | PASS (2026-12-06) | 399 | 2026-06-30 | | 2db74079 | |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS (2026-12-06) | 13572 | 2026-11-26 | | 2ccdd67a | |
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS (2026-12-06) | 2215 | 1997-04-25 | | 367db34f | |
