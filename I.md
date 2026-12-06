@@ -125,7 +125,7 @@
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | ? | PASS (2026-12-06) | 1939 | 1999-02-20 | 1.4.3 | 6b8ec716 | |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | ? | PASS (2026-12-06) | 2441 | 1998-07-09 | 4.00 | ee633832 | |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | ? | ? (2026-12-06) | 2543 | 1997-09-01 | Second version | fdeb85d3 | |
-| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS (2026-12-06) | 2340 | 1997-09-27 | | d06f8c60 | |
+| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | ? | PASS (2026-12-06) | 2340 | 1997-09-27 | 40.2 | d06f8c60 | |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | ? | PASS (2026-12-06) | 2270 | 1995-03-21 | | 2a05bd15 | |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | ? | PASS (2026-12-06) | 5943 | 1995-10-28 | | 48aca09f | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS (2026-12-06) | 5973 | 1995-10-28 | | b72df60e | |
