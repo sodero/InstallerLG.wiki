@@ -251,7 +251,7 @@
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | ? | PASS | 1909 | 1994-11-30 | 2cd4fe98 | 2026-12-06 | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | 5873 | 2011-04-30 | b0c47678 | 2026-12-06 | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | | | | | |
-| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | 2384 | 1996-03-14 | f7fbaf62 | 2026-12-05 | |
+| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | 2385 | 1996-03-14 | f7fbaf62 | 2026-12-06 | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | 2260 | 1999-06-17 | cae2fb65 | 2026-12-05 | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | FAIL | 2028 | 1994-02-21 | 699bcd79 | 2026-12-05 | Syntax: MyFont.install line 48: unexpected PROMPT. |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | 2157 | 1999-10-13 | cd398efa | 2026-12-05 | |
