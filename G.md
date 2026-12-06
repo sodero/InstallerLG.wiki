@@ -130,7 +130,7 @@
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | PASS (2026-12-06) | 2156 | 2005-03-28 | 3.0 | 7f71e8a6 | |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS (2026-12-06) | 2474 | 2018-04-17 | 1.0 | 32dea513 | |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS (2026-12-06) | 2271 | 2005-02-18 | 2.3 | 2cebe22e | |
-| [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2871 | 2000-02-21 | | 9804515f | |
+| [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2871 | 2000-02-21 | Unknown | 9804515f | |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS (2026-12-06) | 2150 | 1996-06-13 | | 14b44d52 | |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | PASS (2026-12-06) | 2156 | 1997-01-18 | | 68ec6a4d | |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS (2026-12-06) | 2132 | 1994-07-14 | | 3eb7d59d | |
