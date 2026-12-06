@@ -111,7 +111,7 @@
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS (2018-10-25) | PASS (2026-12-06) | 3581 | 2016-04-28 | 2.18 | da0ebcae | |
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | PASS (2026-12-06) | 2847 | 2004-06-06 | 1.4 | 030075b9 | |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS (2026-12-06) | 7692 | 2008-09-26 | 1.00 | 42b5e7e6 | |
-| [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS (2026-12-06) | 2651 | 2005-07-30 | | 20d6cd64 | |
+| [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS (2026-12-06) | 2651 | 2005-07-30 | Unknown | 20d6cd64 | |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS (2026-12-06) | 3260 | 1996-06-10 | | 0b9be66d | |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2031 | 1998-10-14 | | 633b3097 | |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS (2026-12-06) | 2340 | 1996-12-04 | | d2ab9ac7 | |
