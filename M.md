@@ -252,7 +252,7 @@
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | SUCCESS | PASS | 5875 | 2011-04-30 | b0c47678 | 2026-12-06 | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | SUCCESS | ? | | | | | |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | ? | PASS | 2385 | 1996-03-14 | f7fbaf62 | 2026-12-06 | |
-| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | 2261 | 1999-06-17 | cae2fb65 | 2026-12-06 | |
+| [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | SUCCESS | PASS | 2262 | 1999-06-17 | cae2fb65 | 2026-12-06 | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | ? | PASS | 2031 | 1994-02-21 | 699bcd79 | 2026-12-06 | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | SUCCESS | PASS | 2158 | 1999-10-13 | cd398efa | 2026-12-06 | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS | 2573 | 1998-03-08 | 57a36b50 | 2026-12-06 | |
