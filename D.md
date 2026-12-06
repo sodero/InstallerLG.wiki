@@ -81,7 +81,7 @@
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | ? | PASS (2026-12-06) | 1977 | 1998-03-30 | 1.1 | 1b32e9b2 | |
 | [Danish](http://aminet.net/text/misc/Danish.lha) | ? | PASS (2026-12-06) | 1977 | 1996-05-03 | 1.1 | b1cef657 | |
 | [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | ? | PASS (2026-12-06) | 2597 | 1996-07-20 | Unknown | a6db4aea | |
-| [DataM_II](http://aminet.net/biz/spread/DataM_II.lha) | ? | FAIL (2026-12-06) | 6276 | 2001-01-28 | 0.12 beta | d493e387 | Unterminated (<> ). Syntax: DataM_II.install line 533: unexpected INFOS. |
+| [DataM_II](http://aminet.net/biz/spread/DataM_II.lha) | ? | FAIL (2026-12-06) | 6276 | 2001-01-28 | 0.12 beta | d493e387 | Unterminated (<> ). Syntax: DataM_II.install line 533: a misplaced ')' makes (infos) the second value of (<>) instead of an option of (copyfiles), the error the comment before this one describes. |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | ? | PASS (2026-12-06) | 2426 | 1997-05-20 | 1.0 | f26dea43 | |
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | ? | PASS (2026-12-06) | 2452 | 1998-01-23 | 1.3 | c752ce45 | |
 | [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | ? | PASS (2026-12-06) | 2480 | 1997-09-09 | 1.3 | ab98bcee | |
