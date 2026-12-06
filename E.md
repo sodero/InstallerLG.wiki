@@ -55,7 +55,7 @@
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS (2026-12-06) | 2361 | 1996-10-04 | Unknown | 998e79d6 | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | PASS (2026-12-06) | 2552 | 1995-12-04 | Unknown | d348f3b0 | |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | ? | PASS (2026-12-06) | 2842 | 1995-12-09 | Unknown | 73a38834 | |
-| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS (2026-12-06) | 2222 | 1996-05-29 | | 44521e1e | |
+| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS (2026-12-06) | 2222 | 1996-05-29 | 1.1 | 44521e1e | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | PASS (2026-12-06) | 2230 | 1997-08-30 | | 2720970c | |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS (2026-12-06) | 2802 | 1995-04-01 | | ab74ebd3 | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | PASS (2026-12-06) | 2164 | 1996-10-05 | | 0110d973 | |
