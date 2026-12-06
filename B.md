@@ -93,7 +93,7 @@
 | [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS (2026-12-06) | 2481 | 1999-04-22 | Unknown | 8e3e28f1 | |
 | [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS (2020-02-08) | PASS (2026-12-06) | 2304 | 1997-03-18 | Unknown | 49318d40 | |
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? (2026-12-06) | 8479 | 1998-03-16 | 1.25 | ab0dac6d | |
-| [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | ? | PASS (2026-12-06) | 356 | 2026-12-01 | | 3b222223 | |
+| [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | ? | PASS (2026-12-06) | 356 | 2026-12-01 | 0.3 | 3b222223 | |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | ? | PASS (2026-12-06) | 12686 | 2005-05-01 | | 579b2c30 | |
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | ? | PASS (2026-12-06) | 7735 | 2015-03-27 | | 881cf374 | |
 | [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | ? | PASS (2026-12-06) | 190 | 2026-12-01 | | 9c07fd51 | |
