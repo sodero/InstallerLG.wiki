@@ -18,7 +18,7 @@
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2087 | 1995-05-18 | Unknown | 80725c0a | |
 | [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS (2020-05-16) | PASS (2026-12-06) | 2385 | 1994-07-07 | Unknown | 31a54664 | |
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2464 | 1999-02-06 | 1.3 FULL VERSION - FREEWARE | 8c2edfd2 | |
-| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS (2026-12-06) | 2263 | 1997-06-17 | | 91f56352 | |
+| [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS (2026-12-06) | 2264 | 1997-06-17 | 1.00B | 91f56352 | |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 3246 | 1994-11-16 | | 4c2cbea8 | |
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS (2026-12-06) | 2270 | 2000-06-04 | | 5e71a046 | |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1955 | 1998-05-16 | | c003537f | |
