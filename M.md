@@ -153,7 +153,7 @@
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2162 | 1998-04-19 | 1.31 | b50c01e5 | |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | ? | PASS (2026-12-06) | 2140 | 1994-10-26 | Unknown | 4c488604 | |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 1902 | 1998-10-25 | Unknown | 7906510a | |
-| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? (2026-12-06) | 2259 | 1990-03-05 | | 74513660 | |
+| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | ? | ? (2026-12-06) | 2260 | 1990-03-05 | 2.01 | 74513660 | |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | SUCCESS (2020-05-06) | PASS (2026-12-06) | 2447 | 1998-06-20 | | a7deb103 | |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | ? | PASS (2026-12-06) | 2128 | 1997-04-19 | | 16a20c00 | |
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | SUCCESS (2020-05-03) | PASS (2026-12-06) | 6592 | 1999-03-24 | | 52004818 | |
