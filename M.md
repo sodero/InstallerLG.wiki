@@ -21,7 +21,7 @@
 | [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4872 | 1998-01-05 | Unknown | 51d1b57f | |
 | [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4833 | 1998-01-05 | Unknown | 8bdcab5f | |
 | [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 8184 | 1998-01-05 | Unknown | b160e607 | |
-| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS (2020-01-24) | PASS (2026-12-06) | 18784 | 2000-10-18 | | dcc3e277 | |
+| [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS (2020-01-24) | PASS (2026-12-06) | 18784 | 2000-10-18 | 19.2 | dcc3e277 | |
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS (2018-10-31) | PASS (2026-12-06) | 4614 | 1997-09-14 | | bfbc4b15 | |
 | [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS (2019-04-13) | ? | | | | | |
 | [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS (2026-12-06) | 2376 | 1997-07-15 | | 4e9fbe00 | |
