@@ -128,7 +128,7 @@
 | [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | ? | PASS (2026-12-06) | 2386 | 2023-01-24 | 2.4 | becfb402 | |
 | [Frogger-GUIItaCat](http://aminet.net/util/misc/Frogger-GUIItaCat.lha) | ? | PASS (2026-12-06) | 326 | 2026-11-09 | 1.0 | 9e22550a | |
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS (2026-12-06) | 2363 | 1996-09-17 | Unknown | 7870ec7f | |
-| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 10006 | 1999-05-12 | | 4543eda6 | |
+| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 10006 | 1999-05-12 | 40.22 | 4543eda6 | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | ? | PASS (2026-12-06) | 2123 | 2002-09-10 | | 6c57a498 | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | ? | PASS (2026-12-06) | 2285 | 1997-06-19 | | 7eef7e33 | |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | ? | PASS (2026-12-06) | 8883 | 1998-10-06 | | 2b7bcd84 | |
