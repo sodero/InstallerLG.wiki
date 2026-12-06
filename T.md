@@ -90,7 +90,7 @@
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 2305 | 2020-03-13 | 1.0 | bd23064a | |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 1863 | 1994-09-25 | Unknown | ee708050 | |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 1887 | 1995-05-18 | Unknown | 0410db53 | |
-| [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | ? | PASS (2026-12-06) | 291 | 2026-11-22 | | e4522570 | |
+| [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | ? | PASS (2026-12-06) | 291 | 2026-11-22 | 2.9.13 | e4522570 | |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS (2026-12-06) | 1823 | 1995-09-11 | | e3135554 | |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | ? | PASS (2026-12-06) | 1743 | 1995-02-04 | | 7bd13e1b | |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | ? | FAIL (2026-12-06) | 2104 | 1996-12-05 | | 7741ba84 | Syntax: Install-Trashman line 55: unexpected ')'. |
