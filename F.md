@@ -92,7 +92,7 @@
 | [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2609 | 1999-10-15 | Unknown | 9c5695e0 | |
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | ? | PASS (2026-12-06) | 1929 | 1997-07-11 | 2.50 | 7c9ca8b6 | |
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | ? | PASS (2026-12-06) | 6403 | 1997-03-12 | Unknown | 565aa638 | |
-| [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS (2020-04-10) | ? | | | | | |
+| [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS (2020-04-10) | ? | | | Unknown | | |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 2666 | 2020-04-17 | 1.1 | 27e29b6b | |
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | PASS (2026-12-06) | 2488 | 1996-03-29 | Unknown | a20bcceb | |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | PASS (2026-12-06) | 2035 | 1997-07-02 | Unknown | 7e563315 | |
