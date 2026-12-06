@@ -45,7 +45,7 @@
 | [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | ? | PASS | 3583 | 2024-12-23 | aaa154b5 | 2026-12-06 | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | PASS | 4019 | 2013-03-13 | c101a748 | 2026-12-06 | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | PASS | 3557 | 2005-03-06 | 8fea74e1 | 2026-12-06 | |
-| [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | PASS | 2051 | 1995-04-12 | fdb13447 | 2026-12-05 | |
+| [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | ? | PASS | 2052 | 1995-04-12 | fdb13447 | 2026-12-06 | |
 | [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | ? | PASS | 2210 | 2014-09-29 | de9c6e0d | 2026-12-05 | |
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | SUCCESS | PASS | 2165 | 2014-10-14 | 9d8c83a7 | 2026-12-05 | |
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | ? | PASS | 11238 | 2014-09-14 | 5a4ab21f | 2026-12-05 | |
