@@ -8,7 +8,7 @@
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | ? | PASS | 2314 | 1997-12-24 | fc3693ed | 2026-12-06 | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | ? | ? | 3980 | 1995-01-18 | 172583cf | 2026-12-06 | |
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | SUCCESS | PASS | 3134 | 1999-12-13 | f5bacda6 | 2026-12-06 | |
-| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | PASS | 1984 | 2001-05-24 | 67ff3d13 | 2026-12-05 | |
+| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | ? | PASS | 1985 | 2001-05-24 | 67ff3d13 | 2026-12-06 | |
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | ? | PASS | 2003 | 2001-10-11 | c6965a53 | 2026-12-05 | |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | ? | PASS | 2054 | 2001-10-11 | 91edb5cb | 2026-12-05 | |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | ? | ? | 1863 | 1995-04-28 | dc101753 | 2026-12-05 | |
