@@ -365,7 +365,7 @@
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | FAIL | 2456 | 1999-04-04 | 5c3c388c | 2026-12-06 | Syntax: Install line 100: unexpected '(', expecting ')'. |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS | PASS | 2406 | 1997-10-04 | 6b49ba9d | 2026-12-06 | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | ? | PASS | 11388 | 1995-05-02 | b04d2137 | 2026-12-06 | |
-| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | 12796 | 1999-08-23 | 096d39ea | 2026-12-05 | |
+| [abackup](http://aminet.net/disk/bakup/abackup.lha) | SUCCESS | PASS | 12797 | 1999-08-23 | 096d39ea | 2026-12-06 | |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | SUCCESS | PASS | 15191 | 1997-01-06 | d8152ef5 | 2026-12-05 | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | ? | PASS | 11168 | 1996-08-17 | 666ea730 | 2026-12-05 | |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | ? | PASS | 10205 | 1993-04-10 | 5ffab025 | 2026-12-05 | |
