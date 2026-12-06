@@ -23,7 +23,7 @@
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | ? | PASS (2026-12-06) | 2071 | 1995-01-09 | Unknown | 86c113e4 | |
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | ? | PASS (2026-12-06) | 2168 | 1996-07-08 | 1.2 | c619e9b0 | |
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | ? | PASS (2026-12-06) | 6871 | 1996-11-21 | Unknown | ff73f58c | |
-| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | PASS (2026-12-06) | 2226 | 1998-11-17 | | 501bfefe | |
+| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | ? | PASS (2026-12-06) | 2226 | 1998-11-17 | Unknown | 501bfefe | |
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS (2026-12-06) | 3964 | 1999-11-20 | | ccf155ed | |
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 28336 | 2011-04-22 | | 171f03ad | |
 | [PFSSalv2_FR](http://aminet.net/disk/salv/PFSSalv2_FR.lha) | ? | PASS (2026-12-06) | 5796 | 2020-12-18 | | be9161c2 | |
