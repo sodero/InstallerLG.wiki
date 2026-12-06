@@ -85,7 +85,7 @@
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2862 | 2005-02-14 | 1.0 | c05712c4 | |
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | ? | PASS (2026-12-06) | 2147 | 2003-02-23 | 3.1 | 9af4acf7 | |
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 5302 | 2000-04-19 | | ec828593 | |
-| [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | PASS (2026-12-06) | 2166 | 2001-10-07 | | 1a8e8f9f | |
+| [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | ? | PASS (2026-12-06) | 2166 | 2001-10-07 | 3.0b (12.09.2001) | 1a8e8f9f | |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | ? | PASS (2026-12-06) | 2115 | 2003-04-26 | | 65dd07bc | |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | ? | PASS (2026-12-06) | 2077 | 2001-10-07 | | 432883a1 | |
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 1901 | 1997-04-09 | | d3a15cc8 | |
