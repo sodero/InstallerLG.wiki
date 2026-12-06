@@ -96,7 +96,7 @@
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | PASS (2018-09-19) | PASS (2026-12-06) | 5797 | 2026-12-02 | 1.0.6 | |
 | [InstallerLG.src](http://aminet.net/util/sys/InstallerLG.src.lha) | Unknown | PASS (2026-12-06) | 7116 | 2023-11-11 | 1.0.3 | |
 | [InstallerLG.x86_64-aros](http://aminet.net/util/sys/InstallerLG.x86_64-aros.lha) | Unknown | PASS (2026-12-06) | 1080 | 2026-12-02 | 1.0.6 | |
-| [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | Unknown | PASS (2026-12-06) | 12420 | 2001-02-22 | 1.5 pre, Feb 20, 2001 | |
+| [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | Unknown | FAIL (2026-12-06) | 12421 | 2001-02-22 | 1.5 pre, Feb 20, 2001 | Syntax: Install line 252: Undefined function, at the top level so always executed at 'swing'. (+1 more) |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | Unknown | PASS (2026-12-06) | 2955 | 1999-12-02 | 37.2 | |
 | [Installer](http://aminet.net/util/misc/Installer.lha) | Unknown | PASS (2026-12-06) | 12990 | 2007-03-24 | 43.3 | |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | Unknown | PASS (2026-12-06) | 13115 | 2011-06-03 | 1.37 | |
