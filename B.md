@@ -66,7 +66,7 @@
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2166 | 1996-06-15 | Unknown | 152c12c4 | |
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | ? | PASS (2026-12-06) | 2778 | 1993-11-22 | Unknown | 10491f58 | |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2774 | 2001-11-06 | 1.2 | 6e081b85 | |
-| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2414 | 1994-03-08 | | b9efcec5 | |
+| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2414 | 1994-03-08 | Unknown | b9efcec5 | |
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | ? | PASS (2026-12-06) | 7928 | 1993-01-13 | | 4641c334 | |
 | [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 7920 | 1996-04-30 | | 78bd7d3e | |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | ? | PASS (2026-12-06) | 8021 | 1996-03-04 | | 24638ffd | |
