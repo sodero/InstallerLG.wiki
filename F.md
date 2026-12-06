@@ -122,7 +122,7 @@
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS (2026-12-06) | 2769 | 1998-07-18 | 0.8 | 0cc501b3 | |
 | [French](http://aminet.net/text/misc/French.lha) | ? | PASS (2026-12-06) | 2144 | 1996-05-03 | 1.1 | a90e2851 | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | PASS (2026-12-06) | 3105 | 1996-11-20 | 2.0 | 44510ebe | |
-| [FriendSh3ep1.0.1](http://aminet.net/comm/net/FriendSh3ep1.0.1.lha) | ? | PASS (2026-12-06) | 407 | 2026-08-24 | | 458a3aa6 | |
+| [FriendSh3ep1.0.1](http://aminet.net/comm/net/FriendSh3ep1.0.1.lha) | ? | PASS (2026-12-06) | 407 | 2026-08-24 | 1.0.1 | 458a3aa6 | |
 | [FriendSh3ep1.1.337](http://aminet.net/comm/net/FriendSh3ep1.1.337.lha) | ? | PASS (2026-12-06) | 352 | 2026-09-30 | | fdb88d22 | |
 | [FriendSh3ep1.1.338](http://aminet.net/comm/net/FriendSh3ep1.1.338.lha) | ? | PASS (2026-12-06) | 320 | 2026-10-27 | | 8c50a364 | |
 | [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | ? | PASS (2026-12-06) | 2386 | 2023-01-24 | | becfb402 | |
