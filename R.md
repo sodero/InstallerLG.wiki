@@ -70,7 +70,7 @@
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | SUCCESS | PASS | 2708 | 2026-11-11 | a34fcf71 | 2026-12-06 | |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | ? | PASS | 6177 | 1996-05-08 | 281c135d | 2026-12-06 | |
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | ? | PASS | 1907 | 1998-05-03 | ba979966 | 2026-12-06 | |
-| [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | ? | PASS | 272 | 2026-11-09 | 9e25bf2a | 2026-12-06 | |
+| [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | ? | PASS | 273 | 2026-11-09 | 9e25bf2a | 2026-12-06 | |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | SUCCESS | ? | | | | | |
 | [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | ? | PASS | 2969 | 2023-04-29 | 1707f81c | 2026-12-06 | |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | ? | PASS | 2414 | 2000-02-26 | 704a011d | 2026-12-05 | |
