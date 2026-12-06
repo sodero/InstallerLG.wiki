@@ -50,7 +50,7 @@
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | PASS | 7678 | 1996-10-14 | 344e9a69 | 2026-12-06 | |
 | [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | 2188 | 1998-05-26 | acee3c85 | 2026-12-06 | |
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | PASS | 2284 | 1998-09-08 | 55bbc381 | 2026-12-06 | |
-| [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | 2106 | 1997-05-20 | 20e1b6e3 | 2026-12-05 | |
+| [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | 2107 | 1997-05-20 | 20e1b6e3 | 2026-12-06 | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | 1975 | 1997-05-20 | 58a91b1c | 2026-12-05 | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | ? | PASS | 2360 | 1996-10-04 | 998e79d6 | 2026-12-05 | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | ? | FAIL | 2550 | 1995-12-04 | d348f3b0 | 2026-12-05 | Syntax: Install line 266: unexpected DEFAULT. |
