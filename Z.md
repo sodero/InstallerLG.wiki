@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
-| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3209 | 1998-07-18 | | 6de5644b | |
+| [Z100](http://aminet.net/disk/misc/Z100.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3209 | 1998-07-18 | 1.5 | 6de5644b | |
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | ? | PASS (2026-12-06) | 2824 | 1997-02-14 | Unknown | d2113516 | |
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | ? | PASS (2026-12-06) | 2096 | 1995-10-20 | | e9cdf71b | |
 | [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | ? | PASS (2026-12-06) | 2149 | 2024-04-30 | | d2e43943 | |
