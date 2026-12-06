@@ -81,7 +81,7 @@
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS (2026-12-06) | 2323 | 2000-04-20 | 1.1r | 09b1e644 | |
 | [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS (2026-12-06) | 2185 | 1996-12-23 | Unknown | 41108224 | |
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS (2026-12-06) | 2142 | 2000-04-20 | 1.0 | 503ec17c | |
-| [HollywoodPlayer](http://aminet.net/dev/hwood/HollywoodPlayer.lha) | ? | PASS (2026-12-06) | 8201 | 2026-01-26 | | 3b4a8e98 | |
+| [HollywoodPlayer](http://aminet.net/dev/hwood/HollywoodPlayer.lha) | ? | PASS (2026-12-06) | 8201 | 2026-01-26 | 11.0 | 3b4a8e98 | |
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 3968 | 2005-04-26 | | c713acb9 | |
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | FAIL (2026-12-06) | 2385 | 2002-01-05 | | 3f564e46 | Syntax: HB.install line 22: unexpected '('. |
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2334 | 1996-05-15 | | cf3d3cff | |
