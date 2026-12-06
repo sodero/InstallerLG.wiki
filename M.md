@@ -325,7 +325,7 @@
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | ? | PASS (2026-12-06) | 2044 | 2002-04-21 | Unknown | 8f0b959b | |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | ? | ? (2026-12-06) | 2298 | 2000-05-17 | Unknown | e5d61a83 | |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | PASS (2026-12-06) | 2028 | 1997-08-22 | 2.1 | bffd4b9a | |
-| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS (2026-12-06) | 3401 | 2007-08-06 | | 3de768f8 | |
+| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS (2026-12-06) | 3401 | 2007-08-06 | 20.5 | 3de768f8 | |
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | PASS (2026-12-06) | 2016 | 1997-09-19 | | 3bd1a75d | |
 | [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | FAIL (2026-12-06) | 2163 | 1996-05-12 | | b934d904 | Syntax: MPLS_Patch_v1.4_DEMO/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | FAIL (2026-12-06) | 2220 | 1996-10-04 | | 14c49c65 | Syntax: MPLS_Patch_v1.85/Install/DataTypes/JFIF.LHA.d/JFIF/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. (+1 more) |
