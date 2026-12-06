@@ -95,7 +95,7 @@
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | ? | PASS (2026-12-06) | 8436 | 1997-06-10 | | cc038a0e | |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7703 | 1999-11-19 | 2.00 | bfd06ebc | |
 | [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | ? | PASS (2026-12-06) | 7898 | 1999-11-22 | 2.00 | bfd06ebc | |
-| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 17028 | 2003-01-01 | | 61ce8814 | |
+| [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 17028 | 2003-01-01 | V1.48 | 61ce8814 | |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | ? | PASS (2026-12-06) | 2843 | 1995-07-06 | | 18246603 | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | ? | PASS (2026-12-06) | 3314 | 1996-11-22 | | 4067ad30 | |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | ? | PASS (2026-12-06) | 7408 | 1996-03-14 | | 7c250001 | |
