@@ -130,7 +130,7 @@
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS | 2189 | 2000-01-11 | b2b18fb2 | 2026-12-06 | |
 | [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS | 2042 | 1997-09-15 | 42ffccba | 2026-12-06 | |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | PASS | 2004 | 1997-09-15 | 42ffccba | 2026-12-06 | |
-| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | 2716 | 2006-08-18 | 348e74f2 | 2026-12-05 | |
+| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | SUCCESS | PASS | 2717 | 2006-08-18 | 348e74f2 | 2026-12-06 | |
 | [escape](http://aminet.net/game/think/escape.lha) | SUCCESS | PASS | 3122 | 2005-04-20 | 9ab7aad8 | 2026-12-05 | |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | SUCCESS | PASS | 10104 | 2019-01-27 | f36bf44c | 2026-12-05 | |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | SUCCESS | PASS | 2405 | 2006-02-02 | f65360a4 | 2026-12-05 | |
