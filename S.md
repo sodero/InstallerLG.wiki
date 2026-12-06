@@ -168,7 +168,7 @@
 | [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2107 | 1996-02-07 | 1.23 | 5b981fdc | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | ? | PASS (2026-12-06) | 2265 | 1995-05-11 | Unknown | 5a86176a | |
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2961 | 2020-03-20 | 1.1 | af2567de | |
-| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2890 | 2000-01-03 | | 0a95ca47 | Sound isn't supported. |
+| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2890 | 2000-01-03 | 1.04 | 0a95ca47 | Sound isn't supported. |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS (2026-12-06) | 2423 | 1996-12-05 | | ce7c3671 | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS (2026-12-06) | 2058 | 1997-12-16 | | 4e7977c5 | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS (2026-12-06) | 2020 | 1996-05-12 | | 9d02f674 | |
