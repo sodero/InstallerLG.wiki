@@ -101,7 +101,7 @@
 | [PointerEyes](http://aminet.net/util/wb/PointerEyes.lha) | ? | PASS (2026-12-06) | 2363 | 2020-11-08 | 1.2 | 5fc84714 | |
 | [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS (2026-12-06) | 2084 | 1996-01-27 | Unknown | c116bf92 | |
 | [PolarClock](http://aminet.net/util/time/PolarClock.lha) | ? | PASS (2026-12-06) | 249 | 2026-11-11 | 0.12.6 | 056188cd | |
-| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2112 | 1995-04-06 | | b1f54756 | |
+| [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2112 | 1995-04-06 | Unknown | b1f54756 | |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS (2026-12-06) | 5312 | 2004-01-04 | | 2b9030b9 | |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS (2020-03-15) | PASS (2026-12-06) | 2158 | 1995-10-31 | | e90aacba | |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | PASS (2026-12-06) | 8277 | 1997-12-24 | | 2c540144 | |
