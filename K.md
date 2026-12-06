@@ -19,7 +19,7 @@
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | ? | PASS (2026-12-06) | 2489 | 1997-05-21 | 2.26 | 83cc0076 | |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | ? | PASS (2026-12-06) | 2335 | 1997-05-21 | 2.26 | 6c9d512b | |
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | ? | PASS (2026-12-06) | 2708 | 1996-05-15 | Unknown | b8eb0fab | |
-| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS (2026-12-06) | 3248 | 1995-02-14 | | d30d04fd | |
+| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | ? | PASS (2026-12-06) | 3248 | 1995-02-14 | Unknown | d30d04fd | |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2356 | 2000-07-22 | | e6bc5b10 | |
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | ? | PASS (2026-12-06) | 2139 | 1994-12-17 | | aac06d5c | |
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2813 | 1998-03-25 | | f0b10e4d | |
