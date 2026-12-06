@@ -173,7 +173,7 @@
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS | 2058 | 1997-12-16 | 4e7977c5 | 2026-12-06 | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS | 2019 | 1996-05-12 | 9d02f674 | 2026-12-06 | |
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS | PASS | 2533 | 2002-01-05 | 054db74f | 2026-12-06 | |
-| [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | 2889 | 2000-12-17 | e53aebeb | 2026-12-05 | |
+| [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS | PASS | 2891 | 2000-12-17 | e53aebeb | 2026-12-06 | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS | 4277 | 2000-04-19 | 276f7144 | 2026-12-05 | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | FAIL | 3717 | 2001-11-01 | 2e1fdc07 | 2026-12-05 | Syntax: Install_SoftCinema line 379: unexpected CAT. |
 | [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | ? | PASS | 4447 | 2025-04-21 | 81d32b08 | 2026-12-06 | |
