@@ -173,7 +173,7 @@
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 1899 | 1997-05-17 | Unknown | 3f23fab0 | |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2566 | 1998-06-02 | Unknown | 358bc27d | |
 | [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2793 | 1996-06-14 | Unknown | c9524fa5 | |
-| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2334 | 1996-06-16 | | 2e23410c | |
+| [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2334 | 1996-06-16 | Unknown | 2e23410c | |
 | [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 1896 | 1996-06-14 | | bf617e75 | |
 | [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2304 | 1994-04-03 | | 8e5157b8 | |
 | [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 1832 | 1996-06-14 | | 9fb8f9b1 | |
