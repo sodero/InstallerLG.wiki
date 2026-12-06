@@ -30,7 +30,7 @@
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2213 | 1996-12-18 | 1.1.85 | 09b3b206 | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS (2026-12-06) | 2452 | 2001-03-24 | 1.0 | fabc3056 | |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | ? | PASS (2026-12-06) | 2561 | 1999-01-10 | 0.42 | a34ad8ce | |
-| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2405 | 1996-01-21 | | 8016571f | |
+| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2405 | 1996-01-21 | Unknown | 8016571f | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | ? | PASS (2026-12-06) | 8728 | 2001-06-23 | | 26f005e3 | |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | ? | PASS (2026-12-06) | 2692 | 1998-11-09 | | 4a616c5e | |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | SUCCESS (2020-02-29) | PASS (2026-12-06) | 2479 | 2020-03-04 | | fc85d31d | |
