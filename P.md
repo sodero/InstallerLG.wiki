@@ -64,7 +64,7 @@
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | PASS (2026-12-06) | 2127 | 1998-09-22 | 1.0 | e036e32b | |
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS (2026-12-06) | 2080 | 1998-10-21 | 2.1 | cc80b0d5 | |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 3472 | 2007-10-10 | 1.1 | a73ebeef | |
-| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS (2026-12-06) | 3691 | 1993-11-13 | | af2c5d1a | |
+| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | ? | PASS (2026-12-06) | 3691 | 1993-11-13 | Unknown | af2c5d1a | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | ? | PASS (2026-12-06) | 2604 | 1995-11-17 | | e140d502 | |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS (2026-12-06) | 3758 | 2002-01-07 | | fa212bf4 | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2126 | 1995-05-31 | | 20da10c8 | |
