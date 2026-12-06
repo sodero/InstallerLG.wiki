@@ -245,7 +245,7 @@
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | 5718 | 2020-12-20 | fe6b69d3 | 2026-12-06 | |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | PASS | 4170 | 2006-07-24 | 994f364a | 2026-12-06 | |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | PASS | 6824 | 2020-04-05 | 235e7157 | 2026-12-05 | |
-| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS | 9347 | 1997-05-01 | 3fe3e04b | 2026-12-05 | |
+| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | ? | PASS | 9348 | 1997-05-01 | 3fe3e04b | 2026-12-06 | |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | ? | PASS | 10398 | 1996-07-09 | 153926b4 | 2026-12-05 | |
 | [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | ? | PASS | 10206 | 1996-12-29 | dd0c55b0 | 2026-12-05 | |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS | 5960 | 1998-03-14 | 89dee61c | 2026-12-05 | |
