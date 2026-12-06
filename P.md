@@ -48,7 +48,7 @@
 | [PPAGE4-41UPDT](http://aminet.net/text/dtp/PPAGE4-41UPDT.lha) | ? | PASS | 2103 | 2020-09-23 | b9c4bcd4 | 2026-12-06 | |
 | [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS | PASS | 2447 | 2016-01-17 | 930bf52a | 2026-12-06 | |
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | PASS | 1978 | 1993-05-14 | d2a7c776 | 2026-12-06 | |
-| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | FAIL | 2407 | 1996-04-04 | 91bfb673 | 2026-12-06 | Syntax: Install_PPMS line 140: unexpected COMMAND. |
+| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | PASS | 2409 | 1996-04-04 | 91bfb673 | 2026-12-06 | |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS | PASS | 2123 | 2000-09-11 | 75950d4d | 2026-12-06 | |
 | [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS | PASS | 4142 | 1994-02-21 | 66383bf5 | 2026-12-06 | |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS | PASS | 2957 | 2017-08-31 | 58db7b3e | 2026-12-06 | |
