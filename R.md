@@ -104,7 +104,7 @@
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS (2026-12-06) | 2800 | 2012-09-25 | 1.2 | eba06203 | |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS (2026-12-06) | 6607 | 1996-03-08 | Unknown | 3aabe589 | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS (2026-12-06) | 2423 | 1997-01-17 | Unknown | e00cee6c | |
-| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 3188 | 2019-02-14 | | 8a47891c | |
+| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 3188 | 2019-02-14 | 2.3 | 8a47891c | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS (2026-12-06) | 2096 | 1999-01-01 | | f79cab9d | |
 | [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | ? | PASS (2026-12-06) | 1978 | 2021-02-07 | | 3d02972d | |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS (2026-12-06) | 5067 | 2008-01-03 | | 29e8f867 | |
