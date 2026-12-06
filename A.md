@@ -421,7 +421,7 @@
 | [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | ? | PASS (2026-12-06) | 2993 | 1998-01-23 | 2.0 | 7b44ffa6 | |
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | ? | PASS (2026-12-06) | 9132 | 2002-05-25 | 6.0 (11.02.2002) | a84680d0 | |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | ? | PASS (2026-12-06) | 8822 | 1997-04-08 | 1.21 | 9bd9a3c6 | |
-| [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | PASS (2026-12-06) | 13815 | 1997-04-11 | | fc7b0468 | |
+| [amis_html](http://aminet.net/comm/www/amis_html.lha) | ? | PASS (2026-12-06) | 13816 | 1997-04-11 | 0.55 | fc7b0468 | |
 | [amisounded](http://aminet.net/mus/edit/amisounded.lha) | SUCCESS (2020-07-09) | PASS (2026-12-06) | 11047 | 2009-01-31 | | c3677805 | |
 | [ampop140](http://aminet.net/comm/misc/ampop140.lha) | ? | PASS (2026-12-06) | 2720 | 1999-07-19 | | 04195f8d | |
 | [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | PASS (2026-12-06) | 8310 | 2009-01-22 | | a584ec38 | |
