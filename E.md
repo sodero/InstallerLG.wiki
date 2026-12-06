@@ -10,7 +10,7 @@
 | [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | ? | PASS | 2236 | 1995-06-13 | 7f1a868d | 2026-12-06 | |
 | [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | ? | PASS | 2056 | 1998-06-02 | 56be5ef0 | 2026-12-06 | |
 | [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | ? | PASS | 2026 | 1998-06-02 | 1a67d05e | 2026-12-06 | |
-| [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | ? | PASS | 2184 | 1994-02-25 | e7821e96 | 2026-12-05 | |
+| [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | ? | PASS | 2185 | 1994-02-25 | e7821e96 | 2026-12-06 | |
 | [EDm_game](http://aminet.net/game/role/EDm_game.lha) | ? | ? | | | | | |
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | PASS | 7925 | 1996-01-28 | f180a773 | 2026-12-05 | |
 | [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | ? | PASS | 4847 | 1996-12-19 | 50e4150e | 2026-12-05 | |
