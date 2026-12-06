@@ -58,7 +58,7 @@
 | [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 2285 | 2020-03-31 | 3.2 | 5fddf999 | |
 | [IdB](http://aminet.net/gfx/misc/IdB.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2010 | 1996-09-12 | Unknown | c22000f6 | |
 | [IdentifyDev](http://aminet.net/util/libs/IdentifyDev.lha) | ? | PASS (2026-12-06) | 6583 | 2026-11-26 | 45.2 | bc35d3ad | |
-| [IdentifyLib_FR](http://aminet.net/util/libs/IdentifyLib_FR.lha) | ? | PASS (2026-12-06) | 5045 | 2025-09-11 | | 53413959 | |
+| [IdentifyLib_FR](http://aminet.net/util/libs/IdentifyLib_FR.lha) | ? | PASS (2026-12-06) | 5045 | 2025-09-11 | 45.1 | 53413959 | |
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 3107 | 2025-05-19 | | b9b50e01 | |
 | [IdentifyMOS](http://aminet.net/util/libs/IdentifyMOS.lha) | ? | PASS (2026-12-06) | 399 | 2026-06-30 | | 2db74079 | |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | ? | PASS (2026-12-06) | 13572 | 2026-11-26 | | 2ccdd67a | |
