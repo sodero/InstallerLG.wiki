@@ -241,7 +241,7 @@
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS (2026-12-06) | 2727 | 1996-05-02 | Unknown | d7a9cd11 | |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2783 | 1997-01-17 | Unknown | b9505816 | |
 | [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS (2026-12-06) | 2530 | 1995-04-12 | Unknown | fb1e75cd | |
-| [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS (2026-12-06) | 2251 | 1997-05-12 | | 4b46d28d | |
+| [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS (2026-12-06) | 2251 | 1997-05-12 | Unknown | 4b46d28d | |
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | PASS (2026-12-06) | 1958 | 1997-07-05 | Unknown | 6d4d980d | |
 | [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2518 | 1994-06-23 | | e6022413 | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS (2026-12-06) | 2071 | 1995-02-18 | | acacb839 | |
