@@ -28,7 +28,7 @@
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | ? | PASS (2026-12-06) | 2245 | 1998-08-05 | 2.3.1 | f6db7c04 | |
 | [TPP500](http://aminet.net/text/tex/TPP500.lha) | ? | PASS (2026-12-06) | 1918 | 1994-01-10 | Unknown | 76b56693 | |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | ? | PASS (2026-12-06) | 2070 | 1997-04-02 | Unknown | b8369ebd | |
-| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | PASS (2026-12-06) | 2036 | 1998-01-26 | | a477feee | |
+| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | ? | PASS (2026-12-06) | 2036 | 1998-01-26 | 1.0 | a477feee | |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | PASS (2026-12-06) | 2222 | 1995-11-14 | | 183abef2 | |
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 3016 | 2023-05-14 | | e8d4189e | |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | PASS (2026-12-06) | 2099 | 1995-03-13 | | 19f3e0a0 | |
