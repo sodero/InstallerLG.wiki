@@ -95,7 +95,7 @@
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | SUCCESS (2020-04-10) | ? | | | | | |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 2666 | 2020-04-17 | 1.1 | 27e29b6b | |
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | ? | PASS (2026-12-06) | 2488 | 1996-03-29 | Unknown | a20bcceb | |
-| [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | PASS (2026-12-06) | 2035 | 1997-07-02 | | 7e563315 | |
+| [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | ? | PASS (2026-12-06) | 2035 | 1997-07-02 | Unknown | 7e563315 | |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | ? | PASS (2026-12-06) | 2256 | 1998-02-10 | | 26e83ca2 | |
 | [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | ? | PASS (2026-12-06) | 2225 | 1997-10-02 | | f0979520 | |
 | [FindPlus](http://aminet.net/util/dir/FindPlus.lha) | ? | PASS (2026-12-06) | 546 | 2026-11-15 | | 4f6fed11 | |
