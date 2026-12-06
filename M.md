@@ -204,7 +204,7 @@
 | [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | ? | PASS (2026-12-06) | 2407 | 2000-04-22 | 3.2b | ec877175 | |
 | [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | ? | PASS (2026-12-06) | 2155 | 2000-05-28 | | b2c2f946 | |
 | [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | ? | PASS (2026-12-06) | 2233 | 2000-04-22 | | e230d43c | |
-| [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | ? | PASS (2026-12-06) | 2271 | 2000-04-22 | | c0f1c64f | |
+| [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | ? | PASS (2026-12-06) | 2272 | 2000-04-22 | 3.2b | c0f1c64f | |
 | [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | ? | PASS (2026-12-06) | 2239 | 2000-04-22 | | 11480055 | |
 | [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | ? | PASS (2026-12-06) | 2268 | 2000-04-22 | | e47d81f5 | |
 | [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS (2026-12-06) | 11976 | 2000-04-22 | | cdb2ab1b | |
