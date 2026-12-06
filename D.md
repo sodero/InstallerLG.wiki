@@ -16,7 +16,7 @@
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS | 2490 | 2004-02-22 | 21bedd63 | 2026-12-06 | |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | ? | PASS | 654 | 2026-10-07 | f6fc96ef | 2026-12-06 | |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | ? | PASS | 424 | 2026-11-30 | 222bc192 | 2026-12-06 | |
-| [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | ? | PASS | 271 | 2026-11-13 | 5d4b29a4 | 2026-12-06 | |
+| [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | ? | PASS | 274 | 2026-11-13 | 5d4b29a4 | 2026-12-06 | |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | ? | PASS | 874 | 2026-11-13 | 1d6ce7fe | 2026-12-06 | |
 | [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | ? | PASS | 377 | 2026-12-06 | 8d60aed9 | 2026-12-06 | |
 | [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | ? | PASS | 438 | 2026-12-06 | 97b2000b | 2026-12-06 | |
