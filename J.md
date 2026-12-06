@@ -19,7 +19,7 @@
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | ? | PASS (2026-12-06) | 2060 | 2002-08-06 | 1.1 | 486c084c | |
 | [jasspa-memacs](http://aminet.net/text/edit/jasspa-memacs.lha) | ? | PASS (2026-12-06) | 2221 | 2022-07-05 | 1.5 | b68a1aeb | |
 | [jdl](http://aminet.net/game/role/jdl.lha) | ? | PASS (2026-12-06) | 2484 | 1996-10-10 | 2.20 | e832de2c | |
-| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL (2026-12-06) | 3287 | 1994-12-13 | Unknown | 3f6ea0b3 | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
+| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | PASS (2026-12-06) | 3287 | 1994-12-13 | Unknown | 3f6ea0b3 | |
 | [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | PASS (2026-12-06) | 2242 | 1996-10-15 | Unknown | 3a664f6c | |
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | PASS (2026-12-06) | 4059 | 2009-03-13 | 1.3 | 9e311145 | |
 | [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | PASS (2020-07-01) | PASS (2026-12-06) | 2360 | 2017-12-23 | 53.2 | b65776cf | |
