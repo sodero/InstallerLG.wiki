@@ -99,7 +99,7 @@
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS (2019-09-09) | PASS (2026-12-06) | 6519 | 2002-11-24 | Unknown | bab8e391 | |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2251 | 1999-05-20 | Unknown | f79c573b | |
 | [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS (2026-12-06) | 2712 | 1997-04-24 | Unknown | 762eb47a | |
-| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS (2026-12-06) | 2027 | 1996-03-07 | | c871d82f | |
+| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS (2026-12-06) | 2027 | 1996-03-07 | Unknown | c871d82f | |
 | [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS (2026-12-06) | 2488 | 1997-10-11 | | 86f37033 | |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS (2026-12-06) | 2800 | 2012-09-25 | | eba06203 | |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS (2026-12-06) | 6607 | 1996-03-08 | | 3aabe589 | |
