@@ -218,7 +218,7 @@
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | FAIL | 8867 | 1998-08-21 | cb02cea5 | 2026-12-06 | Syntax: Install line 170: unexpected '(', expecting ')'. |
 | [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS | PASS | 11090 | 2003-02-02 | 405c3b1e | 2026-12-06 | |
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | ? | PASS | 10268 | 1997-01-26 | 4c82d590 | 2026-12-06 | |
-| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS | 8925 | 2001-08-01 | e7d0fb75 | 2026-12-05 | |
+| [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | ? | PASS | 8926 | 2001-08-01 | e7d0fb75 | 2026-12-06 | |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | ? | PASS | 8596 | 2001-07-29 | e1971cad | 2026-12-05 | |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | SUCCESS | PASS | 17272 | 2000-09-19 | e79a7f35 | 2026-12-05 | |
 | [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | SUCCESS | PASS | 12928 | 1998-04-12 | 337fadcc | 2026-12-05 | |
