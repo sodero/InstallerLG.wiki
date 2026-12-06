@@ -38,7 +38,7 @@
 | [MCC_Popph](http://aminet.net/dev/mui/MCC_Popph.lha) | SUCCESS (2018-10-27) | PASS (2026-12-06) | 7484 | 2000-07-03 | 15.5 | bbd4ba87 | |
 | [MCC_SettingsWi](http://aminet.net/dev/mui/MCC_SettingsWi.lha) | SUCCESS (2020-01-24) | PASS (2026-12-06) | 2690 | 1999-02-03 | 1.01 (03.01.1999) | 9d01f6cd | |
 | [MCC_SpeedBarMOS](http://aminet.net/dev/mui/MCC_SpeedBarMOS.lha) | SUCCESS (2018-11-01) | PASS (2026-12-06) | 3519 | 2006-02-03 | 19.4 | 189772d6 | |
-| [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 4679 | 2006-02-03 | | 5aac5b0f | |
+| [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 4679 | 2006-02-03 | 19.4 | 5aac5b0f | |
 | [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2445 | 1999-03-24 | | 0ea1784a | |
 | [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 3257 | 1999-12-06 | | 3d14857a | |
 | [MCC_TabGroup](http://aminet.net/dev/mui/MCC_TabGroup.lha) | ? | PASS (2026-12-06) | 2303 | 2026-08-05 | | 64a6ad21 | |
