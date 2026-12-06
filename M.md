@@ -270,7 +270,7 @@
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | SUCCESS (2020-05-16) | PASS (2026-12-06) | 7756 | 2006-03-25 | 2.0 | c2eca84f | |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | ? | PASS (2026-12-06) | 2652 | 1997-09-13 | Unknown | 3e8cef80 | |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | ? | PASS (2026-12-06) | 2045 | 1998-08-19 | Unknown | d3525a78 | |
-| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS (2026-12-06) | 3553 | 1998-06-02 | | 4c88940b | |
+| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | ? | PASS (2026-12-06) | 3553 | 1998-06-02 | 38.1 | 4c88940b | |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | ? | PASS (2026-12-06) | 2673 | 1996-12-18 | | 2261981f | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | ? | PASS (2026-12-06) | 2003 | 1995-02-17 | | a0812577 | |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | ? | PASS (2026-12-06) | 2181 | 1993-08-14 | | d4b88bad | |
