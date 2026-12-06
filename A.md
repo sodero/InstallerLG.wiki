@@ -75,7 +75,7 @@
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | ? | PASS | 13220 | 2002-05-05 | 64614088 | 2026-12-06 | |
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS | PASS | 9503 | 2008-02-06 | 2d92e424 | 2026-12-06 | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS | PASS | 10472 | 1998-02-16 | df528757 | 2026-12-06 | |
-| [ANSI-Draw_v097](http://aminet.net/text/edit/ANSI-Draw_v097.lha) | ? | PASS | 3369 | 2023-07-31 | 166eba9c | 2026-12-06 | |
+| [ANSI-Draw_v097](http://aminet.net/text/edit/ANSI-Draw_v097.lha) | ? | PASS | 3370 | 2023-07-31 | 166eba9c | 2026-12-06 | |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS | PASS | 2414 | 1997-04-25 | 83f376db | 2026-12-06 | |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS | PASS | 8058 | 1995-03-08 | 6187f2c0 | 2026-12-06 | |
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | PASS | 7546 | 1998-02-27 | 7b8d3e45 | 2026-12-06 | |
