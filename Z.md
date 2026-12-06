@@ -8,7 +8,7 @@
 | [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | ? | PASS (2026-12-06) | 2373 | 2025-04-21 | 1.71 | b9cf7ae2 | |
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | ? | PASS (2026-12-06) | 3375 | 2022-12-23 | 1.36 | 4c87343e | |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | PASS (2026-12-06) | 2118 | 1999-01-02 | 2.66 | 42f7914e | |
-| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2800 | 2001-01-22 | | 04812aaf | |
+| [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2800 | 2001-01-22 | 2.39 | 04812aaf | |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS (2020-06-29) | PASS (2026-12-06) | 2459 | 2018-06-10 | | b357303e | |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | ? | PASS (2026-12-06) | 1572 | 2026-11-27 | | 0b54aad2 | |
 | [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | ? | PASS (2026-12-06) | 1930 | 2021-10-27 | | becbfd7f | |
