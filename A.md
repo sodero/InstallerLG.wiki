@@ -99,7 +99,7 @@
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | Unknown | PASS (2026-12-06) | 2843 | 1995-07-06 | Unknown | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | Unknown | PASS (2026-12-06) | 3314 | 1996-11-22 | 3.1 | |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | Unknown | PASS (2026-12-06) | 7408 | 1996-03-14 | Unknown | |
-| [ASpell](http://aminet.net/text/misc/ASpell.lha) | Unknown | FAIL (2026-12-06) | 7830 | 1996-05-12 | Unknown | (set a "a" "b" "c") Syntax: Register line 7: two strings after the name in (set intro-text ...), so the second one is taken as the next variable name; the Commodore Installer stops there too, at run time ("Symbol name expected"). |
+| [ASpell](http://aminet.net/text/misc/ASpell.lha) | Unknown | FAIL (2026-12-06) | 7831 | 1996-05-12 | Unknown | (set a "a" "b" "c") Syntax: Register line 7: two strings after the name in (set intro-text ...), so the second one is taken as the next variable name; the Commodore Installer stops there too, at run time ("Symbol name expected"). |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2295 | 1998-03-08 | 4.1 | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | Unknown | PASS (2026-12-06) | 6896 | 2001-12-17 | 0.94 | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | Unknown | PASS (2026-12-06) | 7500 | 1994-02-06 | Unknown | |
