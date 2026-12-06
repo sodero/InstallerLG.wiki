@@ -234,7 +234,7 @@
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 10685 | 2005-09-13 | Unknown | 203166a2 | |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | PASS (2026-12-06) | 11857 | 2003-06-02 | 2.4 | fe8c21e8 | |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE (2020-07-14) | PASS (2026-12-06) | 10987 | 2008-12-22 | 2.02 | 662614a0 | Source dir is the same as choice file. |
-| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 11554 | 1997-02-20 | | fa916a42 | |
+| [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 11554 | 1997-02-20 | V3R2 | fa916a42 | |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 6661 | 2020-03-23 | | 9197f275 | |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | ? | PASS (2026-12-06) | 20784 | 2006-04-02 | | 9b9171a4 | |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | SUCCESS (2020-08-05) | ? (2026-12-06) | 6193 | 2020-12-20 | | d91a84d5 | |
