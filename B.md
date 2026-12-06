@@ -90,7 +90,7 @@
 | [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | ? | PASS (2026-12-06) | 2418 | 2021-11-04 | 1.2 | 0e63811e | |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | ? | PASS (2026-12-06) | 2506 | 2021-11-05 | 1.2 | 6bd63f94 | |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | ? | FAIL (2026-12-06) | 8471 | 1995-04-13 | Unknown | be3addac | Syntax: Install line 49: unexpected SYM, expecting '(' or ')' at '#datatype'. |
-| [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS (2026-12-06) | 2481 | 1999-04-22 | | 8e3e28f1 | |
+| [binstall](http://aminet.net/util/wb/binstall.lha) | ? | PASS (2026-12-06) | 2481 | 1999-04-22 | Unknown | 8e3e28f1 | |
 | [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | SUCCESS (2020-02-08) | PASS (2026-12-06) | 2304 | 1997-03-18 | | 49318d40 | |
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | ? | ? (2026-12-06) | 8479 | 1998-03-16 | | ab0dac6d | |
 | [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | ? | PASS (2026-12-06) | 356 | 2026-12-01 | | 3b222223 | |
