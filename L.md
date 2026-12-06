@@ -68,7 +68,7 @@
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | ? | PASS (2026-12-06) | 477 | 2026-11-09 | 1.4 | 39d2624e | |
 | [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | ? | PASS (2026-12-06) | 309 | 2026-11-14 | 1.0 | beed2c5e | |
 | [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | ? | PASS (2026-12-06) | 140 | 2026-11-27 | 0.5 | e40005cc | |
-| [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | ? | FAIL (2026-12-06) | 327 | 2026-10-30 | 1.0 | b39d5d6e | Syntax: Install line 142: InstallerLG rejects a statement sequence that ends in a variable as the (procedure) body. |
+| [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | ? | PASS (2026-12-06) | 327 | 2026-10-30 | 1.0 | b39d5d6e | |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | ? | PASS (2026-12-06) | 691 | 2026-10-12 | 1.4 | 47c590a4 | |
 | [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | ? | FAIL (2026-12-06) | 480 | 2026-10-18 | 1.0 | bf6e6142 | Syntax: Install line 176: InstallerLG rejects a statement sequence that ends in a variable as the (procedure) body. |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2120 | 1996-10-18 | 1.0 | 564ecc68 | |
