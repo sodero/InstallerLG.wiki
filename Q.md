@@ -16,7 +16,7 @@
 | [Q2_Modpack7_68k](http://aminet.net/game/shoot/Q2_Modpack7_68k.lha) | ? | PASS (2026-12-06) | 2325 | 2024-04-30 | 1.0.0 | b3b197c2 | |
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2065 | 1996-01-17 | v1.16e (EVALUATION) | 7d3099f8 | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2087 | 1995-05-18 | Unknown | 80725c0a | |
-| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS (2020-05-16) | PASS (2026-12-06) | 2385 | 1994-07-07 | | 31a54664 | |
+| [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS (2020-05-16) | PASS (2026-12-06) | 2385 | 1994-07-07 | Unknown | 31a54664 | |
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2464 | 1999-02-06 | | 8c2edfd2 | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS (2026-12-06) | 2263 | 1997-06-17 | | 91f56352 | |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 3246 | 1994-11-16 | | 4c2cbea8 | |
