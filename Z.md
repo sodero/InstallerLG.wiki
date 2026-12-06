@@ -12,6 +12,7 @@
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | 2458 | 2018-06-10 | b357303e | 2026-12-05 | |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | ? | PASS | 1566 | 2026-11-27 | 0b54aad2 | 2026-12-06 | |
 | [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | ? | PASS | 1929 | 2021-10-27 | becbfd7f | 2026-12-06 | |
+| [z_lib.i386-aros](http://aminet.net/util/libs/z_lib.i386-aros.lha) | ? | PASS | 2147 | 2023-06-30 | 319f1f1c | 2026-12-06 | |
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | ? | PASS | 2261 | 1999-08-12 | c0ac9bd8 | 2026-12-05 | |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | PASS | 3119 | 2012-04-10 | 3cd20b09 | 2026-12-05 | |
 | [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS | PASS | 3282 | 2017-08-28 | a10b9d10 | 2026-12-05 | |
