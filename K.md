@@ -28,7 +28,7 @@
 | [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS (2020-02-18) | PASS (2026-12-06) | 2323 | 2000-06-28 | 3.1 | c51ebb13 | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS (2026-12-06) | 2503 | 1999-01-06 | 3.0 | d1969eae | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS (2026-12-06) | 2280 | 1993-07-03 | Unknown | bd9b4dcd | |
-| [keen4](http://aminet.net/game/jump/keen4.lha) | ? | PASS (2026-12-06) | 806 | 2026-10-01 | | f4248a78 | |
+| [keen4](http://aminet.net/game/jump/keen4.lha) | ? | PASS (2026-12-06) | 806 | 2026-10-01 | 0.1.0 | f4248a78 | |
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS (2026-12-06) | 1810 | 1999-02-09 | | 6ac13944 | |
 | [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | PASS (2026-12-06) | 1895 | 1999-02-09 | | 0f2e5cea | |
 | [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2258 | 1996-09-13 | | 9ac40bf7 | |
