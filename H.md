@@ -24,7 +24,7 @@
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | PASS (2026-12-06) | 2491 | 2001-05-10 | 1.0 | f89f2f3e | |
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS (2026-12-06) | 2682 | 2016-05-02 | 2.0b | 88abda9d | |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 11141 | 2026-05-11 | 1.4 | 0de77199 | |
-| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 10306 | 2018-02-20 | | 2b0b8faa | |
+| [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 10306 | 2018-02-20 | 1.2 | 2b0b8faa | |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 10894 | 2026-05-25 | | 3b6db275 | |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 12124 | 2026-10-19 | | 76476b8e | |
 | [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 9917 | 2026-05-11 | | 6cf0bdf1 | |
