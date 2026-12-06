@@ -25,7 +25,7 @@
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | SUCCESS | PASS | 2812 | 1998-03-25 | f0b10e4d | 2026-12-06 | |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | ? | PASS | 2190 | 1999-12-04 | b96360ad | 2026-12-06 | |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | ? | PASS | 2302 | 2000-10-29 | 2f31b543 | 2026-12-06 | |
-| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | 2320 | 2000-06-28 | c51ebb13 | 2026-12-05 | |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | SUCCESS | PASS | 2321 | 2000-06-28 | c51ebb13 | 2026-12-06 | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | ? | PASS | 2502 | 1999-01-06 | d1969eae | 2026-12-05 | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | ? | PASS | 2278 | 1993-07-03 | bd9b4dcd | 2026-12-05 | |
 | [keen4](http://aminet.net/game/jump/keen4.lha) | ? | FAIL | 800 | 2026-10-01 | f4248a78 | 2026-12-06 | Syntax: Install line 60: unexpected SYM, expecting ')' at '`'. |
