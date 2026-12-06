@@ -137,7 +137,7 @@
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | ? | PASS (2026-12-06) | 5272 | 1996-03-20 | Unknown | 37eaa436 | |
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | ? | FAIL (2026-12-06) | 2011 | 1996-11-17 | Unknown | 528f65a7 | Syntax: Update-term4.7 line 67: unexpected ')', expecting end of file. |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | ? | PASS (2026-12-06) | 1983 | 1997-01-05 | Unknown | 6735087b | |
-| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | PASS (2026-12-06) | 2027 | 1997-02-25 | | e34e6ad7 | |
+| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | ? | PASS (2026-12-06) | 2027 | 1997-02-25 | Unknown | e34e6ad7 | |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | ? | PASS (2026-12-06) | 2373 | 1995-03-21 | | 00d63e64 | |
 | [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | ? | PASS (2026-12-06) | 2351 | 2021-01-20 | | 8bbd2003 | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | ? | PASS (2026-12-06) | 2151 | 1996-09-01 | | 84982681 | |
