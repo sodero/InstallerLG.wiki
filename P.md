@@ -259,5 +259,5 @@
 | [ptable.v20261127](http://aminet.net/util/libs/ptable.v20261127.lha) | ? | PASS (2026-12-06) | 157 | 2026-11-27 | 20261127 | 939c08db | |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | ? | PASS (2026-12-06) | 2564 | 2012-08-06 | 1.4 | 9c5925ff | |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | ? | PASS (2026-12-06) | 3315 | 2009-07-19 | 7.2 | 74552e1e | |
-| [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS (2026-12-06) | 1976 | 1996-06-14 | | fb9b52a0 | |
+| [puzle_00](http://aminet.net/game/think/puzle_00.lha) | ? | PASS (2026-12-06) | 1976 | 1996-06-14 | Unknown | fb9b52a0 | |
 | [pv142](http://aminet.net/dev/debug/pv142.lha) | ? | FAIL (2026-12-06) | 2318 | 1992-11-19 | | 3918f0fb | (prompt) in (working). Syntax: InstallPV line 452: unexpected PROMPT. |
