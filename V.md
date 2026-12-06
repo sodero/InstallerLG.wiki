@@ -61,7 +61,7 @@
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS (2026-12-06) | 2116 | 1999-08-23 | Unknown | c450c1c5 | |
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS (2026-12-06) | 13245 | 2001-10-21 | 1.5k | bb120276 | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS (2026-12-06) | 2283 | 2000-12-26 | Unknown | c2006f5d | |
-| [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS (2026-12-06) | 2286 | 1998-11-18 | | 02fde135 | |
+| [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS (2026-12-06) | 2286 | 1998-11-18 | 2.4 | 02fde135 | |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2715 | 1996-05-03 | | 12e40ac6 | |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | ? | PASS (2026-12-06) | 1936 | 1999-07-04 | | 572932d4 | |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 4916 | 1997-05-02 | | 471d1def | |
