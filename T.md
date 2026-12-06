@@ -32,7 +32,7 @@
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | ? | PASS | 2221 | 1995-11-14 | 183abef2 | 2026-12-06 | |
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | SUCCESS | PASS | 3015 | 2023-05-14 | e8d4189e | 2026-12-06 | |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | ? | PASS | 2099 | 1995-03-13 | 19f3e0a0 | 2026-12-06 | |
-| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | ? | PASS | 2038 | 1995-03-13 | 36d489d3 | 2026-12-05 | |
+| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | ? | PASS | 2039 | 1995-03-13 | 36d489d3 | 2026-12-06 | |
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | ? | PASS | 8059 | 1997-12-24 | cb92411b | 2026-12-06 | |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | SUCCESS | PASS | 2553 | 2020-04-01 | 0a954c78 | 2026-12-05 | |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | ? | PASS | 2888 | 2002-01-05 | fa691e8c | 2026-12-05 | |
