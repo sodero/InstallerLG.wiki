@@ -102,7 +102,7 @@
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 8604 | 1997-05-30 | 43.1 | 25deef16 | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | ? | PASS (2026-12-06) | 7322 | 1998-06-15 | Unknown | ff15e31f | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | ? | PASS (2026-12-06) | 4248 | 2000-09-15 | Unknown | 921283c1 | |
-| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS (2026-12-06) | 2619 | 1997-05-27 | | c97537f9 | |
+| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | ? | PASS (2026-12-06) | 2619 | 1997-05-27 | Unknown | c97537f9 | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | ? | PASS (2026-12-06) | 2115 | 1998-03-08 | | 8bec3ab0 | |
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | ? | PASS (2026-12-06) | 2493 | 1994-11-17 | | 0f8cfd95 | |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | ? | PASS (2026-12-06) | 8280 | 2003-12-18 | | 382320ed | |
