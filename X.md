@@ -7,7 +7,7 @@
 | [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS (2026-12-06) | 2478 | 1995-08-26 | Unknown | 36cfb0f2 | |
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 2159 | 1997-02-05 | 1.0 | 86031874 | |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | PASS (2026-12-06) | 2117 | 1997-12-01 | V1.24a | baa75309 | |
-| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2928 | 1995-06-21 | | 193ebd63 | |
+| [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2928 | 1995-06-21 | Unknown | 193ebd63 | |
 | [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | ? | PASS (2026-12-06) | 695 | 2026-07-21 | | d5b75f4f | |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | PASS (2026-12-06) | 2457 | 1998-10-20 | | 4018aa0f | |
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | PASS (2026-12-06) | 3312 | 2000-01-28 | | 5d265a79 | |
