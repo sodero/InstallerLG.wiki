@@ -160,7 +160,7 @@
 | [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | PASS | 2022 | 1997-04-08 | 5a2bd62c | 2026-12-06 | |
 | [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS | 1980 | 1996-07-14 | 375d10fb | 2026-12-06 | |
 | [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | ? | PASS | 2085 | 1997-05-12 | 67223a6c | 2026-12-06 | Unterminated (= ). |
-| [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | ? | PASS | 2053 | 1997-02-24 | cb76a1b5 | 2026-12-06 | |
+| [SkyPollKosten](http://aminet.net/comm/bbs/SkyPollKosten.lha) | ? | PASS | 2054 | 1997-02-24 | cb76a1b5 | 2026-12-06 | |
 | [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | ? | PASS | 2013 | 1996-07-14 | 528bf03c | 2026-12-06 | |
 | [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | ? | FAIL | 1988 | 1996-12-29 | 711c8c88 | 2026-12-06 | Syntax: Installation line 18: unexpected '(', expecting ')'. |
 | [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | ? | FAIL | 2048 | 1996-12-29 | 4f3537ed | 2026-12-06 | Syntax: Installation line 19: unexpected '(', expecting ')'. |
