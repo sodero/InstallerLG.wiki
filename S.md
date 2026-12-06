@@ -309,7 +309,7 @@
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS (2026-12-06) | 3778 | 2007-08-23 | 0.14c | d12ce953 | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | PASS (2026-12-06) | 2063 | 1998-01-22 | 1.0 | aa767090 | |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS (2026-12-06) | 1880 | 1996-11-24 | Unknown | f5a171a0 | |
-| [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | ? | PASS (2026-12-06) | 2868 | 2000-02-26 | | 2af492cf | |
+| [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | ? | PASS (2026-12-06) | 2868 | 2000-02-26 | 2.2 (24/02/00) | 2af492cf | |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2479 | 1995-06-28 | | 2496d391 | |
 | [sguard](http://aminet.net/util/time/sguard.lha) | ? | PASS (2026-12-06) | 2262 | 1999-03-19 | | ad0d4b88 | |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS (2026-12-06) | 1756 | 1995-06-20 | | 6c99e149 | |
