@@ -327,7 +327,7 @@
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | ? | PASS (2026-12-06) | 2028 | 1997-08-22 | 2.1 | bffd4b9a | |
 | [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | ? | PASS (2026-12-06) | 3401 | 2007-08-06 | 20.5 | 3de768f8 | |
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | ? | PASS (2026-12-06) | 2016 | 1997-09-19 | 2.3 | 3bd1a75d | |
-| [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | FAIL (2026-12-06) | 2164 | 1996-05-12 | Unknown | b934d904 | Syntax: Install MPLS Patch DEMO line 234: unexpected CHOICES. |
+| [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | ? | FAIL (2026-12-06) | 2164 | 1996-05-12 | Unknown | b934d904 | Syntax: Install MPLS Patch DEMO line 234: (choices) as the else branch of an (if) inside (copyfiles) whose other branch is a block; InstallerLG rejects that mix, which the Commodore Installer accepts. |
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | ? | FAIL (2026-12-06) | 2220 | 1996-10-04 | Unknown | 14c49c65 | Syntax: Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on. |
 | [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | ? | PASS (2026-12-06) | 2054 | 1996-07-02 | 1.00 | 4e980847 | |
 | [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | ? | PASS (2026-12-06) | 1800 | 1995-06-20 | Unknown | 9a13e060 | |
