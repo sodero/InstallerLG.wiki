@@ -15,7 +15,7 @@
 | [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | ? | PASS | 159 | 2026-12-02 | 3138a98f | 2026-12-06 | |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ? | PASS | 2110 | 1995-06-26 | 96903e8d | 2026-12-06 | |
 | [GDTrainer](http://aminet.net/game/patch/GDTrainer.lha) | ? | PASS | 2674 | 2020-05-18 | e040ecfa | 2026-12-06 | |
-| [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | 2108 | 1996-04-29 | b9e50154 | 2026-12-05 | |
+| [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS | 2109 | 1996-04-29 | b9e50154 | 2026-12-06 | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS | PASS | 2351 | 2018-03-08 | 7900faaf | 2026-12-05 | |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS | 2151 | 2000-09-04 | 119dd469 | 2026-12-05 | |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS | PASS | 2854 | 2020-08-22 | 7a9f4ea2 | 2026-12-05 | |
