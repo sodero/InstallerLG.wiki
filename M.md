@@ -361,5 +361,5 @@
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2529 | 1997-06-11 | Unknown | 2daae74c | |
 | [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | ? | PASS (2026-12-06) | 1839 | 1997-12-10 | 1.32 free | eebdd3d6 | |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | ? | PASS (2026-12-06) | 2116 | 1996-07-15 | Unknown | 4a14d08d | |
-| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS (2026-12-06) | 2378 | 2005-03-14 | | 3950851b | |
+| [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | ? | PASS (2026-12-06) | 2378 | 2005-03-14 | 1.0 | 3950851b | |
 | [mykinf](http://aminet.net/util/cli/mykinf.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2089 | 1995-06-25 | | 8728d0fa | |
