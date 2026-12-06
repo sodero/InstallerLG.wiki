@@ -293,7 +293,7 @@
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | ? | ? | 10324 | 1994-01-29 | 7d8ad1ff | 2026-12-06 | |
 | [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | ? | PASS | 14084 | 2001-12-03 | a672e550 | 2026-12-06 | |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | SUCCESS | PASS | 7901 | 1997-10-03 | c55061ef | 2026-12-06 | |
-| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | 2739 | 1996-04-09 | a60afa5c | 2026-12-05 | |
+| [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | ? | PASS | 2742 | 1996-04-09 | a60afa5c | 2026-12-06 | |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | ? | PASS | 7729 | 1998-07-18 | ff5844c0 | 2026-12-05 | |
 | [AmisED](http://aminet.net/text/edit/AmisED.lha) | SUCCESS | PASS | 10864 | 2000-05-03 | 40017ad8 | 2026-12-05 | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | ? | PASS | 6821 | 2004-03-08 | 4cc9f1fe | 2026-12-05 | |
