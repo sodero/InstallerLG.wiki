@@ -10,7 +10,7 @@
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | SUCCESS | PASS | 2632 | 1995-01-18 | 769183b2 | 2026-12-06 | |
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | ? | PASS | 2606 | 1996-11-20 | a2e3a2ac | 2026-12-06 | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | SUCCESS | PASS | 2274 | 1998-04-12 | be859055 | 2026-12-05 | |
-| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | 2469 | 1996-11-26 | e917a0fd | 2026-12-05 | |
+| [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | SUCCESS | PASS | 2470 | 1996-11-26 | e917a0fd | 2026-12-06 | |
 | [OctoControlSpeak](http://aminet.net/comm/misc/OctoControlSpeak.lha) | ? | PASS | 887 | 2026-07-21 | ec805fcc | 2026-12-06 | |
 | [OctoControlSpeak_EN](http://aminet.net/comm/misc/OctoControlSpeak_EN.lha) | ? | PASS | 627 | 2026-07-21 | f9d52054 | 2026-12-06 | |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | ? | PASS | 2229 | 1997-12-09 | c03d9ac2 | 2026-12-05 | |
