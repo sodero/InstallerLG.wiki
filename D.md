@@ -118,7 +118,7 @@
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS | PASS | 2914 | 2021-01-25 | 03720dea | 2026-12-06 | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS | 2148 | 1995-11-05 | b1e3090c | 2026-12-06 | |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | PASS | 2376 | 1995-02-13 | 1be4e732 | 2026-12-06 | Unterminated (dest). |
-| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | FAIL | 2842 | 1999-01-30 | 67128433 | 2026-12-06 | Syntax: InstallGame line 22: unexpected PROMPT. (+1 more) |
+| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | ? | PASS | 2842 | 1999-01-30 | 67128433 | 2026-12-06 | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | ? | FAIL | 3265 | 1997-12-27 | 6c16f028 | 2026-12-06 | Syntax: Update line 21: unexpected PROMPT. |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | ? | FAIL | 2333 | 1999-01-30 | 276d7156 | 2026-12-06 | Syntax: InstallEditor line 21: unexpected PROMPT. |
 | [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | ? | FAIL | 2313 | 1996-05-21 | 5bef31a2 | 2026-12-06 | Syntax: InstallGfx line 21: unexpected PROMPT. |
