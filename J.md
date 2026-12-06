@@ -10,7 +10,7 @@
 | [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | ? | PASS | 2491 | 2021-12-17 | 885db73b | 2026-12-06 | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS | 1976 | 1995-10-18 | f08ffc1d | 2026-12-06 | |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL | 1981 | 1998-10-20 | b9dc5c10 | 2026-12-06 | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
-| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | PASS | 2234 | 1997-04-19 | 8cb55789 | 2026-12-05 | |
+| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS | PASS | 2235 | 1997-04-19 | 8cb55789 | 2026-12-06 | |
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | PASS | 1884 | 1997-01-19 | a6c9e34e | 2026-12-05 | |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS | 3811 | 1993-08-22 | 192863dc | 2026-12-05 | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | SUCCESS | PASS | 2704 | 2020-03-17 | 7c05431c | 2026-12-05 | |
