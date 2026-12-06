@@ -127,7 +127,7 @@
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | ? | PASS (2026-12-06) | 7609 | 2001-03-24 | 1.9 | cc7648ca | |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | ? | PASS (2026-12-06) | 2023 | 2005-05-28 | 1.0 | 0a8501c8 | |
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | ? | PASS (2026-12-06) | 2055 | 1998-07-09 | 1.1 | 346aff1a | |
-| [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS (2026-12-06) | 1997 | 1998-07-09 | | c02c8afd | |
+| [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS (2026-12-06) | 1997 | 1998-07-09 | 1.1 | c02c8afd | |
 | [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2175 | 1999-05-02 | | c1d57e07 | |
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | ? | PASS (2026-12-06) | 2053 | 2021-04-11 | | a1048cf5 | |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2004 | 1996-04-09 | | c284b29d | |
