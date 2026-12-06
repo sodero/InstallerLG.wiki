@@ -171,7 +171,7 @@
 | [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2562 | 2006-02-03 | 13.2 | 1947ea6b | |
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | ? | PASS (2026-12-06) | 2818 | 2006-02-03 | 13.2 | 28983b6d | |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | ? | PASS (2026-12-06) | 2470 | 2001-12-17 | 3.1 | 8d8cc229 | |
-| [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS (2026-12-06) | 4435 | 2007-03-24 | | 66a4a52d | |
+| [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS (2026-12-06) | 4436 | 2007-03-24 | 1.3 | 66a4a52d | |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | ? | PASS (2026-12-06) | 2137 | 1996-11-25 | | 6694c36b | |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | ? | PASS (2026-12-06) | 2354 | 1995-06-16 | | 914ec5ec | |
 | [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL (2026-12-06) | 6198 | 1994-11-16 | | 6f8d1ccc | Syntax: install-ftree line 153: unexpected '(', expecting SYM or ')'. |
