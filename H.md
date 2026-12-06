@@ -71,7 +71,7 @@
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | ? | FAIL | 2394 | 1997-05-04 | c1d3cd26 | 2026-12-06 | Syntax: Install line 27: unexpected SET. |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | ? | PASS | 2125 | 1994-09-27 | b437b20f | 2026-12-06 | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | ? | PASS | 2196 | 1998-12-04 | aef13002 | 2026-12-06 | |
-| [Herald](http://aminet.net/util/cdity/Herald.lha) | ? | PASS | 679 | 2026-11-22 | 133fc146 | 2026-12-06 | |
+| [Herald](http://aminet.net/util/cdity/Herald.lha) | ? | PASS | 680 | 2026-11-22 | 133fc146 | 2026-12-06 | |
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | ? | PASS | 2568 | 2022-12-05 | b40b78d0 | 2026-12-06 | |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | ? | PASS | 2319 | 2024-02-21 | 40381cc2 | 2026-12-06 | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS | PASS | 2527 | 1997-06-15 | 2578a6f7 | 2026-12-05 | |
