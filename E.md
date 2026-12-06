@@ -75,7 +75,7 @@
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | ? | PASS (2026-12-06) | 2274 | 1995-04-21 | Unknown | 14e5570e | |
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | ? | PASS (2026-12-06) | 2644 | 2004-02-08 | Unknown | 96006fc4 | |
 | [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | ? | PASS (2026-12-06) | 2282 | 1995-12-17 | Unknown | 16e849b0 | |
-| [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS (2026-12-06) | 2423 | 1996-10-03 | | 52677fa6 | |
+| [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | ? | PASS (2026-12-06) | 2423 | 1996-10-03 | 1.1 | 52677fa6 | |
 | [Envoy_FR](http://aminet.net/comm/net/Envoy_FR.lha) | ? | PASS (2026-12-06) | 2544 | 2023-04-29 | | 2dfa8dba | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | ? | PASS (2026-12-06) | 1933 | 1997-12-14 | | 51fa2850 | |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | ? | PASS (2026-12-06) | 1989 | 1994-11-18 | | 950ca028 | |
