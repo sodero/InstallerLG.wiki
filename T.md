@@ -170,7 +170,7 @@
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | PASS (2026-12-06) | 1934 | 1994-12-02 | Unknown | f0314bb6 | |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | PASS (2026-12-06) | 1962 | 1995-10-17 | Unknown | d0774e18 | |
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS (2026-12-06) | 3177 | 1999-01-01 | 0.7.8 | f28243e6 | |
-| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | PASS (2026-12-06) | 2155 | 1999-03-05 | | ffce1e3c | |
+| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | PASS (2026-12-06) | 2156 | 1999-03-05 | Unknown | ffce1e3c | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | PASS (2026-12-06) | 2139 | 1997-02-01 | | 0657ba90 | |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | PASS (2026-12-06) | 2194 | 1994-12-20 | | 4c197057 | |
 | [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | ? | PASS (2026-12-06) | 144 | 2026-12-03 | | d7c6ff4f | |
