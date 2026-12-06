@@ -132,7 +132,7 @@
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | FAIL | 8201 | 1999-09-10 | 7560d9d8 | 2026-12-06 | Syntax: Install Cut'n'Paste line 284: unexpected QUIET. |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | ? | PASS | 2319 | 1997-06-06 | e9cc6651 | 2026-12-06 | |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | SUCCESS | PASS | 2470 | 1997-03-21 | 98246147 | 2026-12-06 | |
-| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS | 3762 | 1998-01-23 | 843e2081 | 2026-12-05 | |
+| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | ? | PASS | 3764 | 1998-01-23 | 843e2081 | 2026-12-06 | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | PASS | 2738 | 1999-04-02 | 219b45ef | 2026-12-05 | |
 | [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS | PASS | 2316 | 2000-04-07 | 7443b045 | 2026-12-05 | |
 | [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | PASS | 2079 | 2000-02-03 | d77c20b3 | 2026-12-05 | |
