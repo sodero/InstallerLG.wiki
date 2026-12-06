@@ -323,7 +323,7 @@
 | [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | SUCCESS | PASS | 12607 | 2000-04-10 | 249c3a4a | 2026-12-06 | |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | ? | PASS | 8149 | 1996-01-30 | 2960867a | 2026-12-06 | |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | ? | PASS | 7343 | 1997-03-11 | f1a4a290 | 2026-12-06 | |
-| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | PASS | 6587 | 1995-12-27 | 9c79335a | 2026-12-05 | |
+| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | SUCCESS | PASS | 6588 | 1995-12-27 | 9c79335a | 2026-12-06 | |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | ? | PASS | 7703 | 1995-05-19 | b490f154 | 2026-12-05 | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | SUCCESS | PASS | 14322 | 2007-01-04 | c52b5876 | 2026-12-05 | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | ? | PASS | 9344 | 1997-06-05 | 1c71ca07 | 2026-12-05 | |
