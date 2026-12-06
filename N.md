@@ -64,7 +64,7 @@
 | [novadock](http://aminet.net/util/wb/novadock.lha) | ? | PASS (2026-12-06) | 923 | 2026-12-01 | 0.7 | 70f0d4df | |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS (2026-12-06) | 2593 | 2010-11-22 | 1.3 | 54326c43 | |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | SUCCESS (2020-07-08) | PASS (2026-12-06) | 2434 | 2021-02-04 | 1.7.8b2 | 15d0637e | |
-| [nspark.i386-aros](http://aminet.net/util/arc/nspark.i386-aros.lha) | ? | PASS (2026-12-06) | 2434 | 2021-02-04 | | 453a0b4e | |
+| [nspark.i386-aros](http://aminet.net/util/arc/nspark.i386-aros.lha) | ? | PASS (2026-12-06) | 2434 | 2021-02-04 | 1.7.8b2 | 453a0b4e | |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | ? | PASS (2026-12-06) | 2044 | 1997-02-12 | | 611f5841 | |
 | [ntfs3g.i386-aros](http://aminet.net/disk/misc/ntfs3g.i386-aros.lha) | ? | PASS (2026-12-06) | 2667 | 2026-03-04 | | 283bc6f0 | |
 | [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 1030 | 2026-03-04 | | 5b9fbb8e | |
