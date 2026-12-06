@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
-| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | ? | PASS (2026-12-06) | 2500 | 2001-12-30 | | 0862a08f | |
+| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | ? | PASS (2026-12-06) | 2500 | 2001-12-30 | 1.3 | 0862a08f | |
 | [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | ? | PASS (2026-12-06) | 2444 | 2001-03-24 | | 68c384cc | |
 | [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | ? | FAIL (2026-12-06) | 3188 | 2012-01-23 | | c4797d1d | Syntax: TA-Install line 248: unexpected ')'. |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | ? | PASS (2026-12-06) | 2148 | 1995-12-07 | | 5f3e64a0 | |
