@@ -111,7 +111,7 @@
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | PASS (2026-12-06) | 7638 | 1997-02-02 | Unknown | 0aeee076 | |
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS (2026-12-06) | 2698 | 1999-06-29 | Unknown | 275e1b21 | |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | PASS (2026-12-06) | 12150 | 2000-08-07 | V2.32 (06-Aug-00) | b5410eba | |
-| Deluxe Music 2 | SUCCESS (2019-11-11) | ? | | | | | Full version. The Aminet archive lacks an installer |
+| Deluxe Music 2 | SUCCESS (2019-11-11) | ? | | | Unknown | | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS (2026-12-06) | 3379 | 2006-05-22 | 2.43 | 3b619865 | |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS (2026-12-06) | 7860 | 2002-05-25 | Unknown | 6cd60bc7 | |
 | [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2908 | 2002-06-02 | 3.2beta3 | 8c7ed083 | |
