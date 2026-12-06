@@ -146,7 +146,7 @@
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | ? | PASS (2026-12-06) | 3280 | 2026-03-21 | 1.1 | e40237b3 | |
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | ? | PASS (2026-12-06) | 340 | 2026-11-20 | 0.11 | 0130f8cd | |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | ? | PASS (2026-12-06) | 424 | 2026-10-15 | 3.5 | a93814a7 | |
-| [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | ? | PASS (2026-12-06) | 292 | 2026-10-25 | | 776b7e9b | |
+| [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | ? | PASS (2026-12-06) | 292 | 2026-10-25 | 1.0 | 776b7e9b | |
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | ? | PASS (2026-12-06) | 16728 | 2026-10-07 | | 1b4ae4d7 | |
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | ? | PASS (2026-12-06) | 970 | 2026-03-30 | | e4448027 | |
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | ? | PASS (2026-12-06) | 290 | 2026-10-13 | | ac795575 | |
