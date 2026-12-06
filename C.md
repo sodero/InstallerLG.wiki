@@ -92,7 +92,7 @@
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS | 2516 | 1998-10-22 | 86d6ab45 | 2026-12-06 | |
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | FAIL | 2156 | 2000-12-06 | 3340c1c0 | 2026-12-06 | Syntax: Instaluj Colonization PL line 173: unexpected HELP. |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | 6795 | 1995-11-24 | cbcb9ef5 | 2026-12-06 | |
-| [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | 3219 | 1996-02-07 | 7dabe474 | 2026-12-05 | |
+| [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | 3220 | 1996-02-07 | 7dabe474 | 2026-12-06 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | 1976 | 1995-02-03 | ae569f44 | 2026-12-05 | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS | 2501 | 1996-10-03 | 226fb315 | 2026-12-05 | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | FAIL | 2584 | 1997-04-09 | 0fe8128d | 2026-12-05 | Syntax: Install line 63: unexpected DEST, expecting ALL. |
