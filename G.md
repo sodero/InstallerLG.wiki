@@ -106,7 +106,7 @@
 | [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | PASS (2026-12-06) | 8997 | 1995-09-02 | Unknown | 5d882289 | |
 | [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? (2026-12-06) | 8460 | 1993-03-19 | Unknown | 195aa166 | |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 6644 | 2017-05-12 | 1.4 | 5d06723d | |
-| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? (2026-12-06) | 3149 | 1998-03-16 | | 7e29d70b | |
+| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? (2026-12-06) | 3149 | 1998-03-16 | 4.16 | 7e29d70b | |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | PASS (2026-12-06) | 8255 | 1999-02-15 | | 48a06df3 | |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | ? | PASS (2026-12-06) | 2526 | 2006-02-03 | | 298b3992 | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | ? | PASS (2026-12-06) | 2081 | 1994-11-10 | | 7932368f | |
