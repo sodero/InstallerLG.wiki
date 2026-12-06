@@ -204,7 +204,7 @@
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2947 | 2018-12-21 | 53.4 | c18cea4f | |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | PASS (2026-12-06) | 1970 | 1996-12-18 | Unknown | 45012f69 | |
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | PASS (2026-12-06) | 2701 | 1996-12-18 | Unknown | 16b62a96 | |
-| [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS (2026-12-06) | 2230 | 1999-04-09 | | 62b852fe | |
+| [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS (2026-12-06) | 2231 | 1999-04-09 | 0.5 | 62b852fe | |
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | PASS (2026-12-06) | 1917 | 1995-11-12 | | 42476a12 | |
 | [playpac](http://aminet.net/game/misc/playpac.lha) | ? | PASS (2026-12-06) | 2250 | 1999-11-12 | | a3eba0a1 | |
 | [plone](http://aminet.net/mus/play/plone.lha) | ? | PASS (2026-12-06) | 2677 | 2000-10-22 | | 16d6bacd | |
