@@ -465,4 +465,4 @@
 | [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | PASS | 2607 | 2002-02-17 | fe9904d7 | 2026-12-06 | |
 | [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | PASS | 2566 | 2002-02-17 | 2978fee9 | 2026-12-06 | |
 | [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | PASS | 2612 | 2002-02-17 | 2eb8840e | 2026-12-06 | |
-| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | PASS | 2777 | 2000-02-06 | 9db08338 | 2026-12-05 | |
+| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | ? | PASS | 2779 | 2000-02-06 | 9db08338 | 2026-12-06 | |
