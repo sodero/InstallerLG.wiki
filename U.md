@@ -48,6 +48,7 @@
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS | 1706 | 1998-12-10 | a223655b | 2026-12-05 | |
 | [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | ? | PASS | 1686 | 1998-12-11 | 95f473cd | 2026-12-05 | |
 | [unlzx-2.16.i386-aros](http://aminet.net/util/arc/unlzx-2.16.i386-aros.lha) | ? | PASS | 2425 | 2021-02-01 | 19b3089d | 2026-12-06 | |
+| [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | ? | FAIL | 491 | 2026-11-20 | 3fe44bca | 2026-12-06 | Syntax: Install line 94: unexpected SYM, expecting ')' at '#rest'. |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS | 2068 | 1997-03-31 | dd7e333e | 2026-12-05 | |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | ? | PASS | 2111 | 1997-03-25 | 050f813b | 2026-12-05 | |
 | [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | PASS | 2327 | 2002-02-08 | 2dba2b7e | 2026-12-05 | |
