@@ -73,7 +73,7 @@
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | ? | PASS | 7570 | 1996-02-10 | 831ef822 | 2026-12-06 | |
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | ? | PASS | 10258 | 1995-10-06 | e4b25d48 | 2026-12-06 | |
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | ? | PASS | 2974 | 1999-08-12 | 4c59eac4 | 2026-12-06 | |
-| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | ? | FAIL | 8868 | 1996-12-30 | d1427314 | 2026-12-06 | Garbage in (dest). Syntax: BurnGUI_Install line 137: unexpected SYM at 'destç'. |
+| [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | ? | PASS | 8870 | 1996-12-30 | d1427314 | 2026-12-06 | Garbage in (dest). |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | PASS | 7948 | 1998-12-13 | 84c2a52a | 2026-12-06 | |
 | [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | 2493 | 1994-12-09 | 45d01460 | 2026-12-06 | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS | 3475 | 1995-01-16 | 5a1b63ac | 2026-12-06 | |
