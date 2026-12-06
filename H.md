@@ -9,7 +9,7 @@
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | PASS (2026-12-06) | 2782 | 1996-10-04 | Unknown | 8076873c | |
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | PASS (2026-12-06) | 2350 | 1997-09-23 | Unknown | 85995bcb | |
 | [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2200 | 2000-06-15 | 1.0 | 814ab2fc | |
-| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS (2026-12-06) | 2547 | 1997-03-31 | | 255cbbca | |
+| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | ? | PASS (2026-12-06) | 2547 | 1997-03-31 | HotListHandler 1.10 (30-Mar-97) | 255cbbca | |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | ? | PASS (2026-12-06) | 1755 | 1996-08-03 | | 9163a00d | |
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2053 | 1996-08-02 | | 20973e2b | |
 | [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | ? | PASS (2026-12-06) | 1747 | 1996-06-24 | | 00f450bc | |
