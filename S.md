@@ -130,7 +130,7 @@
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | ? | PASS | 1996 | 1998-07-09 | c02c8afd | 2026-12-06 | |
 | [Shania](http://aminet.net/util/wb/Shania.lha) | SUCCESS | PASS | 2175 | 1999-05-02 | c1d57e07 | 2026-12-06 | |
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | ? | FAIL | 2052 | 2021-04-11 | a1048cf5 | 2026-12-06 | Syntax: Install line 32: unexpected '(', expecting ')'. |
-| [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | PASS | 2002 | 1996-04-09 | c284b29d | 2026-12-05 | |
+| [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | SUCCESS | PASS | 2003 | 1996-04-09 | c284b29d | 2026-12-06 | |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | ? | PASS | 2598 | 2000-02-08 | 8c668a7c | 2026-12-05 | |
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | ? | PASS | 2272 | 2002-02-08 | 7d18e1a5 | 2026-12-05 | |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS | 1751 | 2002-02-25 | 1c10be37 | 2026-12-05 | |
