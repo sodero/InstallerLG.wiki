@@ -149,7 +149,7 @@
 | [filesysbox.x86_64-aros](http://aminet.net/util/libs/filesysbox.x86_64-aros.lha) | ? | PASS | 715 | 2026-02-18 | 346b374f | 2026-12-06 | |
 | [filex-2.6-morphos](http://aminet.net/disk/moni/filex-2.6-morphos.lha) | ? | PASS | 6672 | 2023-01-09 | 5d874036 | 2026-12-06 | |
 | [filex-2.7-morphos](http://aminet.net/disk/moni/filex-2.7-morphos.lha) | ? | PASS | 5239 | 2021-05-16 | 4bf57555 | 2026-12-06 | |
-| [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS | 2056 | 1997-12-24 | 5c517f4d | 2026-12-05 | |
+| [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS | 2057 | 1997-12-24 | 5c517f4d | 2026-12-06 | |
 | [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS | 2765 | 2014-04-06 | 03f4b1dd | 2026-12-05 | |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | FAIL | 2168 | 1999-02-02 | 0097970f | 2026-12-05 | Syntax: Install-Flashback line 46: unexpected HELP. |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS | 3251 | 2009-03-27 | b6f98d0f | 2026-12-05 | |
