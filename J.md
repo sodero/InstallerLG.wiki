@@ -9,7 +9,7 @@
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS (2026-12-06) | 3727 | 2009-11-29 | 1.7a | b3548dbc | |
 | [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | ? | PASS (2026-12-06) | 2492 | 2021-12-17 | 1.2 | 885db73b | |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | ? | PASS (2026-12-06) | 1976 | 1995-10-18 | Unknown | f08ffc1d | |
-| [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL (2026-12-06) | 1982 | 1998-10-20 | | b9dc5c10 | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
+| [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | ? | FAIL (2026-12-06) | 1982 | 1998-10-20 | 0.8 | b9dc5c10 | Syntax: Install_JC line 451: unexpected '(', expecting ')'. |
 | [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2235 | 1997-04-19 | | 8cb55789 | |
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | ? | PASS (2026-12-06) | 1887 | 1997-01-19 | | a6c9e34e | |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | ? | PASS (2026-12-06) | 3813 | 1993-08-22 | | 192863dc | |
