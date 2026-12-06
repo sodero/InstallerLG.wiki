@@ -359,7 +359,7 @@
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | ? | PASS (2026-12-06) | 7603 | 1995-12-29 | Unknown | bedfb8f7 | |
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | ? | PASS (2026-12-06) | 9054 | 1995-05-08 | Unknown | fdf421ee | |
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 9227 | 1995-10-10 | | dc943f96 | |
-| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS (2023-03-12) | PASS (2026-12-06) | 7963 | 1997-02-24 | | 31abae74 | |
+| [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | SUCCESS (2023-03-12) | PASS (2026-12-06) | 7963 | 1997-02-24 | 1.55 | 31abae74 | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | ? | PASS (2026-12-06) | 2540 | 1995-09-18 | | c8343864 | |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | ? | PASS (2026-12-06) | 2456 | 1999-04-04 | | 5c3c388c | |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | SUCCESS (2020-04-22) | PASS (2026-12-06) | 2407 | 1997-10-04 | | 6b49ba9d | |
