@@ -65,7 +65,7 @@
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | ? | PASS (2026-12-06) | 2216 | 1997-04-25 | 1.3 | 367db34f | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | ? | PASS (2026-12-06) | 2050 | 2000-05-17 | Unknown | 72d1b59a | |
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL (2026-12-06) | 2040 | 2000-05-17 | Unknown | 36919f0c | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unexpected IN. |
-| [Image2PDF_AK](http://aminet.net/util/conv/Image2PDF_AK.lha) | ? | PASS (2026-12-06) | 2450 | 2026-12-04 | | 2b66fa49 | |
+| [Image2PDF_AK](http://aminet.net/util/conv/Image2PDF_AK.lha) | ? | PASS (2026-12-06) | 2451 | 2026-12-04 | 2.12 | 2b66fa49 | |
 | [Image2PDF_AROS](http://aminet.net/util/conv/Image2PDF_AROS.lha) | ? | PASS (2026-12-06) | 2577 | 2026-12-04 | | 48a54fe4 | |
 | [Image2PDF_MOS](http://aminet.net/util/conv/Image2PDF_MOS.lha) | ? | PASS (2026-12-06) | 2821 | 2026-12-04 | | c2a2860e | |
 | [Image2PDF_OS3](http://aminet.net/util/conv/Image2PDF_OS3.lha) | ? | PASS (2026-12-06) | 3173 | 2026-12-04 | | 1d25c9b4 | |
