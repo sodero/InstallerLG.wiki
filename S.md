@@ -78,7 +78,7 @@
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 6698 | 2001-01-07 | 14.5 (01.01.2001) | bb334e41 | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS (2026-12-06) | 7305 | 2002-06-23 | 18.0 (20.06.2002) | b8edeb6e | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2026 | 1997-01-16 | Unknown | 72586047 | |
-| [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | PASS (2026-12-06) | 2488 | 2001-12-06 | | 12f0f140 | |
+| [SamX26](http://aminet.net/mus/midi/SamX26.lha) | ? | PASS (2026-12-06) | 2488 | 2001-12-06 | 2.6 | 12f0f140 | |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 3357 | 2000-04-19 | | da0f5c1a | |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | SUCCESS (2020-05-04) | PASS (2026-12-06) | 1944 | 1995-12-19 | | 35dccf5c | |
 | [SavePage](http://aminet.net/comm/www/SavePage.lha) | ? | PASS (2026-12-06) | 2728 | 1999-02-15 | | 791e3c77 | |
