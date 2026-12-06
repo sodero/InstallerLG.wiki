@@ -46,7 +46,7 @@
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS (2026-12-06) | 2155 | 1997-07-09 | | 34c6cb6f | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS (2026-12-06) | 2351 | 2003-01-01 | Unknown | bf9f3a4c | |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS (2026-12-06) | 2320 | 2003-01-01 | Unknown | 0553531a | |
-| [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS (2026-12-06) | 2213 | 2002-12-22 | | dd336b3e | |
+| [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS (2026-12-06) | 2214 | 2002-12-22 | Unknown | dd336b3e | |
 | [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2881 | 2012-04-07 | | 1435df86 | |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS (2020-07-01) | PASS (2026-12-06) | 3656 | 2016-07-22 | | ff568740 | |
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | ? | PASS (2026-12-06) | 2578 | 1995-07-26 | | 9439a96e | |
