@@ -427,7 +427,7 @@
 | [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | ? | PASS | 8310 | 2009-01-22 | a584ec38 | 2026-12-06 | |
 | [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | ? | PASS | 7922 | 2008-11-06 | ab3343a2 | 2026-12-06 | |
 | [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | ? | PASS | 13945 | 2008-01-30 | e241afb5 | 2026-12-06 | |
-| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | 13209 | 2008-01-30 | 2cec8c44 | 2026-12-06 | |
+| [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | ? | PASS | 13211 | 2008-01-30 | 2cec8c44 | 2026-12-06 | |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | ? | PASS | 13945 | 2008-01-30 | c2a744dc | 2026-12-06 | |
 | [amrss](http://aminet.net/comm/www/amrss.lha) | SUCCESS | PASS | 15340 | 2024-08-01 | 84749115 | 2026-12-06 | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | ? | PASS | 9092 | 1994-04-27 | f1f0e80f | 2026-12-06 | |
