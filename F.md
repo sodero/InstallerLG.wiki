@@ -75,7 +75,7 @@
 | [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | ? | PASS | 1787 | 1994-05-20 | be039f34 | 2026-12-06 | |
 | [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | SUCCESS | PASS | 2033 | 2000-07-20 | 14b4a82d | 2026-12-06 | |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | ? | PASS | 2447 | 1996-07-18 | d9c0d766 | 2026-12-06 | |
-| [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | PASS | 3044 | 2022-01-26 | 6f9c009e | 2026-12-05 | |
+| [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | SUCCESS | PASS | 3045 | 2022-01-26 | 6f9c009e | 2026-12-06 | |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | ? | PASS | 8108 | 2007-08-22 | f23ed3f3 | 2026-12-05 | |
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | ? | PASS | 2260 | 1996-12-28 | 5da2b210 | 2026-12-05 | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | SUCCESS | PASS | 2244 | 1996-03-19 | 91f09ba7 | 2026-12-05 | |
