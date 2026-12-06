@@ -43,7 +43,7 @@
 | [Ling](http://aminet.net/util/misc/Ling.lha) | ? | PASS (2026-12-06) | 2642 | 2006-02-03 | 1.5 | 17e266d9 | |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | ? | PASS (2026-12-06) | 2691 | 2000-02-04 | 2.0 | 15920476 | |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | ? | PASS (2026-12-06) | 2361 | 1997-12-08 | 6 | 23e9da3e | |
-| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS (2026-12-06) | 2508 | 1996-01-31 | | 41dfb2c0 | |
+| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | ? | PASS (2026-12-06) | 2508 | 1996-01-31 | 2.0 | 41dfb2c0 | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | ? | PASS (2026-12-06) | 2978 | 2001-06-16 | | c63e99a9 | |
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | ? | PASS (2026-12-06) | 2383 | 1998-03-17 | | 1f03de04 | |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2531 | 2002-11-09 | | c2264fbc | |
