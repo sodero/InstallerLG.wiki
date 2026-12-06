@@ -257,7 +257,7 @@
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS (2026-12-06) | 2055 | 1997-11-10 | 2.1 | 348906d8 | |
 | [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 2149 | 1998-01-07 | 2.3 | 98d775c4 | |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS (2026-12-06) | 2593 | 1996-01-28 | 1.4 | 1c0edf07 | |
-| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS (2026-12-06) | 2487 | 1996-12-29 | | 38952bb3 | |
+| [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | ? | PASS (2026-12-06) | 2487 | 1996-12-29 | 1.0 | 38952bb3 | |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS (2026-12-06) | 9560 | 2001-03-10 | | cc62c156 | |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 7234 | 2003-03-08 | | 40059913 | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS (2026-12-06) | 2711 | 2003-01-25 | | 669e8d93 | |
