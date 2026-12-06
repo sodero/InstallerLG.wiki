@@ -62,7 +62,7 @@
 | [German](http://aminet.net/text/misc/German.lha) | SUCCESS | PASS | 2274 | 1996-05-03 | 0d63b5d8 | 2026-12-06 | |
 | [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | ? | PASS | 2164 | 1998-05-11 | 40b7bba5 | 2026-12-06 | |
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | PASS | 2200 | 1998-05-11 | 570a699f | 2026-12-06 | |
-| [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS | 2140 | 1998-05-11 | 64f142ff | 2026-12-05 | |
+| [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS | 2141 | 1998-05-11 | 64f142ff | 2026-12-06 | |
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS | 2282 | 1997-03-28 | 27bdc2ad | 2026-12-05 | |
 | [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS | PASS | 2175 | 1997-06-24 | 53264add | 2026-12-05 | |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS | 2475 | 1996-03-21 | 3cb8e7f3 | 2026-12-05 | |
