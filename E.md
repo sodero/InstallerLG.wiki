@@ -27,7 +27,7 @@
 | [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2346 | 2000-10-29 | Unknown | 5c95e93d | |
 | [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2211 | 2002-04-28 | 2 | d060bc38 | |
 | [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2256 | 1998-04-23 | Unknown | 4b378019 | |
-| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2224 | 1998-04-23 | | 6f845042 | |
+| [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2225 | 1998-04-23 | Unknown | 6f845042 | |
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2564 | 1996-09-01 | | 313cf2a9 | |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | ? | PASS (2026-12-06) | 1995 | 1999-04-20 | | 5b4294b3 | |
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | ? | PASS (2026-12-06) | 2160 | 1999-04-19 | | 550f0fcb | |
