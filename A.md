@@ -132,7 +132,7 @@
 | [AmiNetXDuo-1.0.0-beta8](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-beta8.lha) | ? | PASS | 877 | 2026-10-09 | 85376754 | 2026-12-06 | |
 | [AmiNetXDuo-1.0.0-rc1](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc1.lha) | ? | PASS | 964 | 2026-10-15 | 28dcec55 | 2026-12-06 | |
 | [AmiNetXDuo-1.0.0-rc3](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc3.lha) | ? | PASS | 840 | 2026-11-03 | 47f62c5f | 2026-12-06 | |
-| [AmiNetXDuo-1.0.0-rc7](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc7.lha) | ? | PASS | 606 | 2026-11-20 | c3a55ae0 | 2026-12-06 | |
+| [AmiNetXDuo-1.0.0-rc7](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc7.lha) | ? | PASS | 608 | 2026-11-20 | c3a55ae0 | 2026-12-06 | |
 | [AmiNotis](http://aminet.net/util/wb/AmiNotis.lha) | ? | PASS | 136 | 2026-12-01 | 4acee841 | 2026-12-06 | |
 | [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | ? | PASS | 397 | 2026-11-20 | 2eafe0d5 | 2026-12-06 | |
 | [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | ? | PASS | 643 | 2026-12-01 | a41baf21 | 2026-12-06 | |
