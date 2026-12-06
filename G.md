@@ -18,7 +18,7 @@
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | ? | PASS (2026-12-06) | 2109 | 1996-04-29 | 1.4 | b9e50154 | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 2352 | 2018-03-08 | 0.75 | 7900faaf | |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | ? | PASS (2026-12-06) | 2154 | 2000-09-04 | Unknown | 119dd469 | |
-| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2856 | 2020-08-22 | | 7a9f4ea2 | |
+| [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2856 | 2020-08-22 | 1.3 | 7a9f4ea2 | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | ? | ? (2026-12-06) | 2156 | 1998-03-16 | | 7be8a73f | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | ? | PASS (2026-12-06) | 2422 | 2002-04-14 | | e7aee671 | |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | ? | PASS (2026-12-06) | 2671 | 1998-02-05 | | 1c8ae427 | |
