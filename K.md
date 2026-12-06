@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [KC1.0](http://aminet.net/game/role/KC1.0.lha) | ? | PASS (2026-12-06) | 2077 | 2000-01-07 | 1.0 | 9a693ce5 | |
 | [KC](http://aminet.net/game/role/KC.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2225 | 2001-10-21 | 2.0 | 24aa93a5 | |
-| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS (2026-12-06) | 1843 | 1996-05-09 | | 745c7d40 | |
+| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | ? | PASS (2026-12-06) | 1843 | 1996-05-09 | 2.5 | 745c7d40 | |
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | PASS (2026-12-06) | 2117 | 1996-08-27 | | cbfc344b | |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2471 | 1996-03-08 | | 4888b8ad | |
 | [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | ? | PASS (2026-12-06) | 662 | 2026-10-10 | | ac41b52b | |
