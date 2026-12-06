@@ -9,7 +9,7 @@
 | [IBrowse1.1-1.11-68020](http://aminet.net/comm/www/IBrowse1.1-1.11-68020.lha) | ? | PASS (2026-12-06) | 2482 | 2017-09-10 | 1.11 | ad18ab33 | |
 | [IBrowse1.x-1.22-68000](http://aminet.net/comm/www/IBrowse1.x-1.22-68000.lha) | ? | PASS (2026-12-06) | 2621 | 2017-09-10 | 1.22 | aac16843 | |
 | [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | ? | PASS (2026-12-06) | 2821 | 2017-09-10 | 1.22 | bd45cae4 | |
-| [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | PASS (2026-12-06) | 2295 | 1997-06-24 | | 378d1387 | |
+| [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | ? | PASS (2026-12-06) | 2295 | 1997-06-24 | 1.12a | 378d1387 | |
 | [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | ? | PASS (2026-12-06) | 2330 | 1997-06-24 | | 28667d0a | |
 | [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | ? | PASS (2026-12-06) | 2431 | 2002-01-27 | | 1d9d019e | |
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | SUCCESS (2019-04-22) | PASS (2026-12-06) | | | | 03068b22 | |
