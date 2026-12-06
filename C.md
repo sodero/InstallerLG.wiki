@@ -203,7 +203,7 @@
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | ? | PASS | 8142 | 1997-04-06 | 326b0ee9 | 2026-12-06 | |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | ? | PASS | 7969 | 2002-11-06 | 79cff26c | 2026-12-06 | |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | SUCCESS | PASS | 2793 | 2000-04-10 | 473a3c7f | 2026-12-06 | |
-| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS | 2318 | 1994-11-11 | 11765fd6 | 2026-12-05 | |
+| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | ? | PASS | 2319 | 1994-11-11 | 11765fd6 | 2026-12-06 | |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | FAIL | 2090 | 1997-10-05 | eef41f72 | 2026-12-05 | Syntax: InstallCNet_Dist line 616: unexpected HELP. |
 | [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | | | | | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS | PASS | 1894 | 1995-09-07 | dc180506 | 2026-12-05 | |
