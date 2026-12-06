@@ -303,7 +303,7 @@
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | ? | PASS (2026-12-06) | 3871 | 2001-11-11 | 1.0 | 5a5022ac | |
 | [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 3005 | 2001-04-02 | 0.8a | 4a76e253 | |
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2522 | 2000-08-01 | 0.7a | bd073aed | |
-| [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS (2026-12-06) | 8932 | 1995-08-15 | | 89dadab4 | |
+| [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | ? | PASS (2026-12-06) | 8932 | 1995-08-15 | 330.5 | 89dadab4 | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | ? | PASS (2026-12-06) | 8780 | 1995-08-15 | | 101d3123 | |
 | [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | ? | PASS (2026-12-06) | 9695 | 2001-03-10 | | b9994733 | |
 | [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | ? | PASS (2026-12-06) | 10003 | 1997-05-26 | | d1b90bb9 | |
