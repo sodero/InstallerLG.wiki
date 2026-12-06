@@ -96,7 +96,7 @@
 | [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | ? | 4000 | 2013-03-16 | 468c51d0 | 2026-12-05 | |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | ? | PASS | 2844 | 2002-10-13 | 4a45fe44 | 2026-12-06 | |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS | 1985 | 1998-05-08 | 2685aa65 | 2026-12-06 | |
-| [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS | 2599 | 1995-07-08 | d9c8660c | 2026-12-05 | |
+| [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS | 2601 | 1995-07-08 | d9c8660c | 2026-12-06 | |
 | [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | PASS | 2149 | 1996-03-29 | 8772846f | 2026-12-05 | |
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | PASS | 2207 | 1997-09-08 | 020c5a56 | 2026-12-05 | |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | 1941 | 1995-08-08 | 6ecbd4de | 2026-12-05 | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
