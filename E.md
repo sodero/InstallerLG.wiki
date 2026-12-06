@@ -126,7 +126,7 @@
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | 2436 | 1998-02-26 | d581e1f6 | 2026-12-06 | |
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS | 7805 | 2005-12-25 | 3ab0adb2 | 2026-12-06 | |
 | [emutools.i386-aros](http://aminet.net/misc/emu/emutools.i386-aros.lha) | ? | PASS | 2473 | 2020-11-27 | bca8b4c9 | 2026-12-06 | |
-| [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | 1917 | 1998-05-13 | 83ce6f29 | 2026-12-05 | |
+| [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | 1918 | 1998-05-13 | 83ce6f29 | 2026-12-06 | |
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS | 2188 | 2000-01-11 | b2b18fb2 | 2026-12-05 | |
 | [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | ? | PASS | 2041 | 1997-09-15 | 42ffccba | 2026-12-05 | |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | ? | PASS | 2003 | 1997-09-15 | 42ffccba | 2026-12-05 | |
