@@ -12,7 +12,7 @@
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | ? | PASS (2026-12-06) | 2457 | 1998-10-20 | Unknown | 4018aa0f | |
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | ? | PASS (2026-12-06) | 3312 | 2000-01-28 | Unknown | 5d265a79 | |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | ? | PASS (2026-12-06) | 2468 | 1995-11-25 | Unknown | 24953dd4 | |
-| [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 2409 | 1995-05-19 | | 6eb69884 | |
+| [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 2409 | 1995-05-19 | Unknown | 6eb69884 | |
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | ? | PASS (2026-12-06) | 3592 | 2000-04-13 | | a693a729 | |
 | [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | ? | PASS (2026-12-06) | 1871 | 1996-03-25 | | 67d708a4 | |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | PASS (2026-12-06) | 2125 | 1998-03-25 | | e60f594c | |
