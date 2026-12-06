@@ -48,7 +48,7 @@
 | [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | PASS (2026-12-06) | 2209 | 2003-02-07 | Unknown | 078da24a | |
 | [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | ? | PASS (2026-12-06) | 2216 | 2003-02-07 | Unknown | a6d93998 | |
 | [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | ? | PASS (2026-12-06) | 2213 | 2003-02-07 | Unknown | b00cf89c | |
-| [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | PASS (2026-12-06) | 2214 | 2003-02-07 | | 27668e8b | |
+| [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | ? | PASS (2026-12-06) | 2214 | 2003-02-07 | Unknown | 27668e8b | |
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | ? | PASS (2026-12-06) | 2236 | 2003-02-07 | | 1dc44c02 | |
 | [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2276 | 2003-02-07 | | 4681b4b4 | |
 | [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | ? | PASS (2026-12-06) | 2248 | 2003-02-07 | | cc098be1 | |
