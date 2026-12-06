@@ -135,7 +135,7 @@
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | SUCCESS | PASS | 2324 | 1997-12-24 | 1d822776 | 2026-12-06 | |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | ? | PASS | 5962 | 1995-01-05 | eedd7db2 | 2026-12-06 | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | PASS | 5980 | 1995-10-13 | 987688da | 2026-12-06 | |
-| [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | 2419 | 2002-09-01 | 032f679f | 2026-12-05 | |
+| [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | 2420 | 2002-09-01 | 032f679f | 2026-12-06 | |
 | [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | 6241 | 2020-03-21 | 9f9bee25 | 2026-12-05 | |
 | [DiskMimic](http://aminet.net/disk/misc/DiskMimic.lha) | ? | PASS | 3542 | 2021-06-30 | 6fcc3d4f | 2026-12-06 | |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS | 6711 | 1996-05-27 | 06247dfa | 2026-12-05 | |
