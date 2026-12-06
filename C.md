@@ -219,6 +219,6 @@
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | ? | PASS | 3177 | 1996-08-16 | 2e92fb25 | 2026-12-06 | |
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS | PASS | 2309 | 1994-10-27 | 9ce917c5 | 2026-12-06 | |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? | 2286 | 1998-03-16 | ceee1d0e | 2026-12-06 | |
-| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | PASS | 4981 | 1995-11-16 | e69b93a7 | 2026-12-05 | |
+| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | PASS | 4983 | 1995-11-16 | e69b93a7 | 2026-12-06 | |
 | [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | ? | PASS | 8059 | 1998-02-26 | 2bc2779c | 2026-12-05 | |
 | [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | SUCCESS | PASS | 7520 | 1997-07-21 | da223c06 | 2026-12-05 | |
