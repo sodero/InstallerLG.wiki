@@ -147,6 +147,7 @@
 | [afid.i386-aros](http://aminet.net/misc/emu/afid.i386-aros.lha) | ? | PASS | 6550 | 2020-11-18 | 02447f2f | 2026-12-06 | |
 | [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | ? | PASS | 1089 | 2026-03-30 | c15f9bb2 | 2026-12-06 | |
 | [ahidev_4.18](http://aminet.net/dev/misc/ahidev_4.18.lha) | ? | PASS | 1260 | 2026-03-30 | c15f9bb2 | 2026-12-06 | |
+| [alac.i386-aros](http://aminet.net/mus/misc/alac.i386-aros.lha) | ? | PASS | 5541 | 2021-01-19 | 3b2d5d19 | 2026-12-06 | |
 | [ami2ha-0.3.1](http://aminet.net/comm/tcp/ami2ha-0.3.1.lha) | ? | PASS | 618 | 2026-08-30 | a798e17f | 2026-12-06 | |
 | [ami2ha-0.4](http://aminet.net/comm/tcp/ami2ha-0.4.lha) | ? | PASS | 661 | 2026-09-07 | b9f97418 | 2026-12-06 | |
 | [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | ? | PASS | 481 | 2026-10-15 | 568584db | 2026-12-06 | |
