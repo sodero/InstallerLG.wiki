@@ -8,7 +8,7 @@
 | [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | SUCCESS | PASS | 2325 | 2000-05-17 | f2b429ed | 2026-12-06 | |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | SUCCESS | PASS | 3174 | 2000-04-12 | 2eccee27 | 2026-12-06 | |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | ? | PASS | 2619 | 1997-01-30 | ca864e61 | 2026-12-06 | |
-| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | ? | FAIL | 3678 | 2019-08-27 | 6b51b7af | 2026-12-05 | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 481: unexpected '(', expecting ')'. |
+| [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | ? | FAIL | 3679 | 2019-08-27 | 6b51b7af | 2026-12-06 | It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. Syntax: Install line 481: unexpected '(', expecting ')'. |
 | [WHDLoadMenu](http://aminet.net/util/misc/WHDLoadMenu.lha) | ? | PASS | 7625 | 2024-03-10 | 50f1b3d4 | 2026-12-06 | |
 | [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | ? | PASS | 4918 | 2007-08-19 | 1a840cad | 2026-12-05 | |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | ? | PASS | 9644 | 2007-08-19 | da55726b | 2026-12-05 | |
