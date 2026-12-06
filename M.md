@@ -23,7 +23,7 @@
 | [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | PASS (2020-05-23) | PASS (2026-12-06) | 8184 | 1998-01-05 | Unknown | b160e607 | |
 | [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | PASS (2020-01-24) | PASS (2026-12-06) | 18784 | 2000-10-18 | 19.2 | dcc3e277 | |
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | PASS (2018-10-31) | PASS (2026-12-06) | 4614 | 1997-09-14 | 14.8 | bfbc4b15 | |
-| [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | PASS (2019-04-13) | ? | | | Unknown | | Syntax: not tested, no longer on Aminet (checked 2026-12-06). |
+| [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | PASS (2019-04-13) | ? | | | Unknown | | |
 | [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS (2026-12-06) | 2376 | 1997-07-15 | 11.2 | 4e9fbe00 | |
 | [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS (2026-12-06) | 3942 | 1998-08-20 | 11.4 | 3261495f | |
 | [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | PASS (2020-05-23) | PASS (2026-12-06) | 4338 | 1997-03-21 | Unknown | a8d35c85 | |
