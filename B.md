@@ -10,7 +10,7 @@
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS | 2618 | 2000-05-10 | 6160f50b | 2026-12-06 | |
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | PASS | 9249 | 1995-09-24 | e04320b8 | 2026-12-06 | |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS | 7523 | 1995-09-07 | 1080a097 | 2026-12-06 | |
-| [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS | 8055 | 1996-08-21 | e1292997 | 2026-12-06 | |
+| [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS | 8058 | 1996-08-21 | e1292997 | 2026-12-06 | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | PASS | 8215 | 1997-12-24 | 167852d7 | 2026-12-06 | |
 | [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS | 6887 | 1999-01-10 | 16293434 | 2026-12-06 | |
 | [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | PASS | 2595 | 1996-04-28 | 32ddb854 | 2026-12-06 | |
