@@ -110,7 +110,7 @@
 | [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | ? | FAIL | 1073 | 2026-09-07 | 5964d1d0 | 2026-12-06 | Syntax: Install line 895: unexpected REBOOT, expecting SYM. (+1 more) |
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | SUCCESS | PASS | 3581 | 2016-04-28 | da0ebcae | 2026-12-06 | |
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | ? | PASS | 2847 | 2004-06-06 | 030075b9 | 2026-12-06 | |
-| [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | 7684 | 2008-09-26 | 42b5e7e6 | 2026-12-06 | |
+| [Flowers](http://aminet.net/util/blank/Flowers.lha) | ? | PASS | 7689 | 2008-09-26 | 42b5e7e6 | 2026-12-06 | |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | ? | PASS | 2651 | 2005-07-30 | 20d6cd64 | 2026-12-06 | |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | ? | PASS | 3260 | 1996-06-10 | 0b9be66d | 2026-12-06 | |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | SUCCESS | PASS | 2031 | 1998-10-14 | 633b3097 | 2026-12-06 | |
