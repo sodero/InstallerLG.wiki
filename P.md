@@ -238,6 +238,7 @@
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS | 2070 | 1995-02-18 | acacb839 | 2026-12-05 | |
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | 2212 | 2005-10-01 | 92b6622d | 2026-12-05 | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | 1767 | 2000-01-04 | a885b44a | 2026-12-05 | |
+| [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | ? | PASS | 1905 | 2023-05-08 | 328eb6a0 | 2026-12-06 | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | 2061 | 1994-10-12 | 61aa7650 | 2026-12-05 | |
 | [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | ? | PASS | 2316 | 2021-07-06 | 43954e81 | 2026-12-06 | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | ? | FAIL | 2245 | 1996-02-07 | 5b5704f1 | 2026-12-05 | Syntax: Install.HD line 967: unexpected '(', expecting ')'. |
