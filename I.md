@@ -137,7 +137,7 @@
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | SUCCESS | PASS | 2025 | 2001-10-11 | 311fcaee | 2026-12-06 | |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | ? | PASS | 6469 | 1997-01-13 | 03552a02 | 2026-12-06 | |
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | ? | ? | 2117 | 2004-07-28 | 4ff0527a | 2026-12-06 | |
-| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | 1890 | 1998-03-15 | ab1ebcde | 2026-12-05 | |
+| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | ? | PASS | 1891 | 1998-03-15 | ab1ebcde | 2026-12-06 | |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | ? | PASS | 8206 | 2010-05-17 | cd2555b2 | 2026-12-05 | |
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | ? | PASS | 2077 | 2010-05-17 | a342d5c2 | 2026-12-05 | |
 | [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | ? | PASS | 7856 | 2010-05-17 | 65abc453 | 2026-12-05 | |
