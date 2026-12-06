@@ -222,7 +222,7 @@
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | PASS (2026-12-06) | 2062 | 1998-06-10 | Unknown | 04c40596 | |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 3163 | 2022-11-03 | 53.9 | 72ea41cc | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | ? | PASS (2026-12-06) | 7535 | 1996-04-28 | 1.50 | f986f980 | |
-| [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2571 | 2000-01-24 | | 0328d25e | |
+| [dring](http://aminet.net/comm/misc/dring.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2571 | 2000-01-24 | 1.12 | 0328d25e | |
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | ? | PASS (2026-12-06) | 2083 | 1997-01-14 | | 30e7d452 | |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | ? | PASS (2026-12-06) | 2061 | 1997-05-11 | | a40ca70b | |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | ? | PASS (2026-12-06) | 2103 | 1997-01-14 | | 54851541 | |
