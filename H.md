@@ -103,7 +103,7 @@
 | [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | PASS (2026-12-06) | 1843 | 1999-08-09 | 1.08 | 85b631f2 | |
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | PASS (2026-12-06) | 2472 | 1996-01-18 | Unknown | 25c59f4e | |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | ? | PASS (2026-12-06) | 2502 | 1994-05-19 | Unknown | cfb65cab | |
-| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS (2026-12-06) | 1715 | 1997-05-25 | | b38c2521 | |
+| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | ? | PASS (2026-12-06) | 1715 | 1997-05-25 | 2.22 | b38c2521 | |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS (2026-12-06) | 2725 | 1997-02-19 | | 734b11df | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS (2026-12-06) | 1844 | 1999-10-28 | | b8101c17 | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS (2026-12-06) | 1841 | 1999-11-18 | | ebe7d233 | |
