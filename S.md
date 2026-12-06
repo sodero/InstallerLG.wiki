@@ -34,7 +34,7 @@
 | [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | SUCCESS | PASS | 1898 | 1995-10-24 | 3bb6a3e8 | 2026-12-06 | |
 | [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS | PASS | 1827 | 1995-10-24 | ee2233eb | 2026-12-06 | |
 | [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | SUCCESS | PASS | 1854 | 1996-01-10 | a589f38f | 2026-12-06 | |
-| [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | PASS | 1831 | 1995-12-20 | b9e7b2f6 | 2026-12-05 | |
+| [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS | PASS | 1832 | 1995-12-20 | b9e7b2f6 | 2026-12-06 | |
 | [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS | PASS | 1896 | 1995-12-20 | f1d8d696 | 2026-12-05 | |
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS | PASS | 1842 | 1995-10-24 | 09e47b75 | 2026-12-05 | |
 | [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS | PASS | 2477 | 1997-09-17 | 36f66a6c | 2026-12-05 | |
