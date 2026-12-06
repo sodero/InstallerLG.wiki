@@ -93,7 +93,7 @@
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | PASS (2026-12-06) | 2156 | 2000-12-06 | Unknown | 3340c1c0 | |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 6797 | 1995-11-24 | 2.1 | cbcb9ef5 | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 3222 | 1996-02-07 | 1.3 | 7dabe474 | |
-| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS (2026-12-06) | 1978 | 1995-02-03 | | ae569f44 | |
+| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS (2026-12-06) | 1979 | 1995-02-03 | 1.0 (Initial Release) | ae569f44 | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | ? | PASS (2026-12-06) | 2504 | 1996-10-03 | Unknown | 226fb315 | |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | ? | PASS (2026-12-06) | 2586 | 1997-04-09 | | 0fe8128d | |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2149 | 1997-12-24 | | 717deb78 | |
