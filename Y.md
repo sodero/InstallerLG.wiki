@@ -11,7 +11,7 @@
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | ? | FAIL (2026-12-06) | 7041 | 2014-04-19 | 2.9p1 | db652d60 | Syntax: Install-YAM line 124: space in variable name '#no_way_back_ arning' in (set). |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | ? | PASS (2026-12-06) | 2410 | 2001-04-18 | 1.0 | 196f1217 | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | ? | PASS (2026-12-06) | 2509 | 2002-07-13 | 1.0 | ee76b755 | |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS (2026-12-06) | 2807 | 2002-05-11 | | 54593604 | |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | ? | PASS (2026-12-06) | 2807 | 2002-05-11 | 2.7 | 54593604 | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | ? | PASS (2026-12-06) | 2873 | 1999-03-19 | | a128c6e0 | |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | PASS (2026-12-06) | 2978 | 1996-04-30 | | b0ad482c | |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 2407 | 2001-03-01 | | 3ff824cd | |
