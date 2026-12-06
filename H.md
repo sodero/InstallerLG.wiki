@@ -86,7 +86,7 @@
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | FAIL (2026-12-06) | 2385 | 2002-01-05 | 4.4 (release 0) | 3f564e46 | Syntax: HB.install line 22: unexpected '('. |
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2334 | 1996-05-15 | 1.5 | cf3d3cff | |
 | [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | ? | PASS (2026-12-06) | 2195 | 1998-11-24 | Unknown | fef5aad7 | |
-| [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS (2026-12-06) | 2035 | 2000-08-25 | | 975e63c5 | |
+| [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | ? | PASS (2026-12-06) | 2036 | 2000-08-25 | 0.1b | 975e63c5 | |
 | [HuntnGather](http://aminet.net/util/dir/HuntnGather.lha) | ? | PASS (2026-12-06) | 3356 | 2021-12-10 | | a674291e | |
 | [Hurl](http://aminet.net/comm/mail/Hurl.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2161 | 1999-06-01 | | 6a6e2f91 | |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | ? | PASS (2026-12-06) | 2833 | 1999-08-18 | | 53165a28 | |
