@@ -150,7 +150,7 @@
 | [filex-2.6-morphos](http://aminet.net/disk/moni/filex-2.6-morphos.lha) | ? | PASS (2026-12-06) | 6673 | 2023-01-09 | 2.6 | 5d874036 | |
 | [filex-2.7-morphos](http://aminet.net/disk/moni/filex-2.7-morphos.lha) | ? | PASS (2026-12-06) | 5239 | 2021-05-16 | 2.7 | 4bf57555 | |
 | [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | ? | PASS (2026-12-06) | 2057 | 1997-12-24 | Unknown | 5c517f4d | |
-| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS (2026-12-06) | 2766 | 2014-04-06 | | 03f4b1dd | |
+| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS (2026-12-06) | 2766 | 2014-04-06 | 0.19 | 03f4b1dd | |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | PASS (2026-12-06) | 2169 | 1999-02-02 | Unknown | 0097970f | |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS (2026-12-06) | 3252 | 2009-03-27 | 1.8 | b6f98d0f | |
 | [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3611 | 2013-01-26 | | a844e364 | |
