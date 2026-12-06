@@ -191,7 +191,7 @@
 | [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | ? | PASS | 160 | 2026-11-27 | 1036130d | 2026-12-06 | |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | SUCCESS | PASS | 2004 | 1997-12-24 | cd0d06af | 2026-12-06 | |
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | 9381 | 1998-03-13 | c5a5679b | 2026-12-06 | |
-| [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | 8522 | 1999-03-17 | 276cd4ed | 2026-12-05 | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
+| [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | 8523 | 1999-03-17 | 276cd4ed | 2026-12-06 | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | 7350 | 1997-08-12 | ea121d99 | 2026-12-05 | |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | 6930 | 1996-10-04 | f4ae1768 | 2026-12-05 | |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | 2564 | 2001-09-09 | a54cbd7c | 2026-12-05 | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
