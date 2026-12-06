@@ -59,7 +59,7 @@
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE (2020-07-14) | PASS (2026-12-06) | 2639 | 2013-02-12 | 1.0 | 96d0279f | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
 | [nlv103](http://aminet.net/comm/fido/nlv103.lha) | SUCCESS (2020-02-29) | PASS (2026-12-06) | 1901 | 1994-10-25 | Unknown | a25fde72 | |
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | ? | PASS (2026-12-06) | 2475 | 2002-06-26 | 2.81 | 7f06411e | |
-| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS (2026-12-06) | 2503 | 2002-04-15 | | 187dbfa1 | |
+| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | ? | PASS (2026-12-06) | 2503 | 2002-04-15 | 3.0beta | 187dbfa1 | |
 | [nomarch-1.4.i386-aros](http://aminet.net/util/arc/nomarch-1.4.i386-aros.lha) | ? | PASS (2026-12-06) | 2340 | 2021-02-03 | | 1c991d87 | |
 | [novadock](http://aminet.net/util/wb/novadock.lha) | ? | PASS (2026-12-06) | 923 | 2026-12-01 | | 70f0d4df | |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | ? | PASS (2026-12-06) | 2593 | 2010-11-22 | | 54326c43 | |
