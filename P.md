@@ -165,7 +165,7 @@
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? | 3250 | 2002-08-04 | 7abaaf17 | 2026-12-06 | |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS | PASS | 2643 | 1997-03-14 | ccbd9f99 | 2026-12-06 | |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | ? | PASS | 2074 | 1995-12-29 | 157b8525 | 2026-12-06 | |
-| [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | ? | PASS | 1872 | 2023-05-08 | 94c6cd65 | 2026-12-06 | |
+| [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | ? | PASS | 1873 | 2023-05-08 | 94c6cd65 | 2026-12-06 | |
 | [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | ? | PASS | 2410 | 1995-02-15 | 74676259 | 2026-12-06 | |
 | [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | ? | PASS | 2146 | 1996-10-23 | 1b6bcfda | 2026-12-06 | |
 | [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | ? | PASS | 2032 | 1996-11-11 | 1ab6efbb | 2026-12-06 | |
