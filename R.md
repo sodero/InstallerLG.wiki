@@ -88,7 +88,7 @@
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | ? | PASS (2026-12-06) | 1943 | 1998-12-22 | 2.0 | 37a07cd3 | |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | SUCCESS (2020-02-08) | PASS (2026-12-06) | 2436 | 1995-11-19 | Unknown | e3c9ca03 | |
 | [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS (2026-12-06) | 2098 | 1999-07-20 | Unknown | eaa298f1 | |
-| [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | ? | PASS (2026-12-06) | 2649 | 2020-11-30 | | 6207ca91 | |
+| [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | ? | PASS (2026-12-06) | 2649 | 2020-11-30 | 1.3 | 6207ca91 | |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | PASS (2026-12-06) | 2203 | 1997-12-03 | | 42dd62ed | |
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | PASS (2026-12-06) | 2399 | 1999-05-11 | | 1aaba327 | |
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | PASS (2026-12-06) | 2534 | 1999-05-11 | | 1f4d2c58 | |
