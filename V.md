@@ -57,7 +57,7 @@
 | [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | ? | PASS | 1815 | 2001-03-24 | a577046b | 2026-12-06 | |
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | PASS | 1793 | 2001-03-10 | 54b59952 | 2026-12-06 | |
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS | PASS | 8217 | 1998-11-03 | e8089d1a | 2026-12-06 | |
-| [VisageItaCat](http://aminet.net/gfx/show/VisageItaCat.lha) | ? | PASS | 454 | 2026-10-13 | e90237fd | 2026-12-06 | |
+| [VisageItaCat](http://aminet.net/gfx/show/VisageItaCat.lha) | ? | PASS | 455 | 2026-10-13 | e90237fd | 2026-12-06 | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS | 2116 | 1999-08-23 | c450c1c5 | 2026-12-06 | |
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS | 13237 | 2001-10-21 | bb120276 | 2026-12-05 | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS | 2281 | 2000-12-26 | c2006f5d | 2026-12-05 | |
