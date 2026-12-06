@@ -154,7 +154,7 @@
 | [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | FAIL | 9456 | 2008-12-05 | 935cab39 | 2026-12-06 | Syntax: CGXV4_Update line 251: unexpected PROMPT. |
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS | PASS | 2684 | 1998-01-23 | 0915f976 | 2026-12-06 | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS | 2267 | 1996-04-20 | ae6bdec6 | 2026-12-06 | |
-| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | 2395 | 1996-07-26 | 725b7997 | 2026-12-05 | |
+| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS | 2397 | 1996-07-26 | 725b7997 | 2026-12-06 | |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | ? | FAIL | 9262 | 1998-02-26 | b5dc9e2e | 2026-12-05 | Reserved keyword (reboot) as variable name. Syntax: Install_CV64-3D line 952: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | FAIL | 8293 | 2008-12-05 | 51b0d9dc | 2026-12-05 | Syntax: cgxv3_install line 602: unexpected PROMPT. |
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | SUCCESS | PASS | 2427 | 1996-06-23 | 5e18b2a3 | 2026-12-05 | |
