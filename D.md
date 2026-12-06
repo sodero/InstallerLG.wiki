@@ -46,7 +46,7 @@
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | ? | PASS (2026-12-06) | 2522 | 2002-12-22 | 2.00 | 32a4609d | |
 | [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | ? | PASS (2026-12-06) | 2334 | 2002-10-13 | 1.4 | 1c362e2f | |
 | [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | ? | PASS (2026-12-06) | 2481 | 2002-10-13 | 1.4 | 5c1644de | |
-| [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | ? | PASS (2026-12-06) | 2330 | 2002-10-13 | | 32c988c2 | |
+| [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | ? | PASS (2026-12-06) | 2330 | 2002-10-13 | 1.4 | 32c988c2 | |
 | [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | ? | PASS (2026-12-06) | 2139 | 1997-12-11 | | 8afa7030 | |
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | ? | PASS (2026-12-06) | 4303 | 1997-04-20 | | ae1f6a31 | |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | ? | PASS (2026-12-06) | 22599 | 2001-07-01 | | 4e4ee907 | |
