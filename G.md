@@ -37,7 +37,7 @@
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | ? | PASS | 2100 | 1994-05-17 | 5126ef6f | 2026-12-06 | |
 | [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | ? | PASS | 3036 | 1998-06-25 | a0b870af | 2026-12-06 | |
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | ? | PASS | 1993 | 1997-12-17 | 819fc496 | 2026-12-06 | |
-| [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS | 2204 | 1999-03-19 | 8aa20d0f | 2026-12-06 | |
+| [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | ? | PASS | 2205 | 1999-03-19 | 8aa20d0f | 2026-12-06 | |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | ? | PASS | 2095 | 1994-09-26 | 0bd214b8 | 2026-12-06 | |
 | [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | SUCCESS | PASS | 2031 | 1999-11-12 | e308c2a3 | 2026-12-06 | |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | ? | PASS | 2183 | 1999-01-30 | f1a4e052 | 2026-12-06 | |
