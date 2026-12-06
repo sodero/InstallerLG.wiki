@@ -41,7 +41,7 @@
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS (2026-12-06) | 2651 | 2007-03-12 | 3.04 | 15f33d8d | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS (2026-12-06) | 2414 | 2006-06-10 | Unknown | 792e63f1 | |
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS (2026-12-06) | 2226 | 1998-01-30 | Release 3 v3.046 | c820684a | |
-| [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS (2026-12-06) | 2877 | 2001-04-13 | | d7590b08 | |
+| [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | ? | PASS (2026-12-06) | 2877 | 2001-04-13 | 1.7 | d7590b08 | |
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS (2026-12-06) | 2891 | 1997-11-11 | | 5f5b4688 | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | PASS (2026-12-06) | 2120 | 1997-01-09 | | 01121739 | |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | PASS (2026-12-06) | 2317 | 2000-07-23 | | 60e68ab6 | |
