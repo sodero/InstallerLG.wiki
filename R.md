@@ -94,7 +94,7 @@
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | PASS | 2534 | 1999-05-11 | 1f4d2c58 | 2026-12-06 | |
 | [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | PASS | 2360 | 1999-05-11 | 67cb1ca3 | 2026-12-06 | |
 | [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | PASS | 2289 | 1999-05-11 | 1ce86552 | 2026-12-06 | |
-| [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | PASS | 2023 | 1998-10-25 | 356ab4fd | 2026-12-06 | |
+| [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | ? | PASS | 2024 | 1998-10-25 | 356ab4fd | 2026-12-06 | |
 | [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | ? | FAIL | 2385 | 1999-05-11 | c0251eb2 | 2026-12-06 | Syntax: Install_RayStorm line 53: unexpected '(', expecting ')'. |
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | SUCCESS | PASS | 6516 | 2002-11-24 | bab8e391 | 2026-12-06 | |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | PASS | 2251 | 1999-05-20 | f79c573b | 2026-12-06 | |
