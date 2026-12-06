@@ -16,7 +16,7 @@
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | ? | FAIL | 2976 | 1996-04-30 | b0ad482c | 2026-12-06 | Syntax: Install Yak line 1103: unexpected DEST, expecting ALL. |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | SUCCESS | PASS | 2407 | 2001-03-01 | 3ff824cd | 2026-12-06 | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | SUCCESS | PASS | 2358 | 1995-06-17 | 034cc0da | 2026-12-06 | |
-| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS | 2803 | 1999-05-30 | c4afa3c3 | 2026-12-05 | |
+| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | ? | PASS | 2804 | 1999-05-30 | c4afa3c3 | 2026-12-06 | |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | ? | PASS | 2361 | 1998-07-25 | 4fd32800 | 2026-12-05 | |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | SUCCESS | PASS | 2534 | 2016-08-18 | 4ec83b2c | 2026-12-05 | |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | ? | PASS | 7036 | 1999-12-14 | d752849e | 2026-12-05 | |
