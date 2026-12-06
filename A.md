@@ -76,7 +76,7 @@
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 9504 | 2008-02-06 | 1.05 | 2d92e424 | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 10472 | 1998-02-16 | V1.60 | df528757 | |
 | [ANSI-Draw_v097](http://aminet.net/text/edit/ANSI-Draw_v097.lha) | ? | PASS (2026-12-06) | 3370 | 2023-07-31 | 0.97 | 166eba9c | |
-| [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2414 | 1997-04-25 | | 83f376db | |
+| [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2414 | 1997-04-25 | 1.1 | 83f376db | |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 8060 | 1995-03-08 | | 6187f2c0 | |
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 7546 | 1998-02-27 | | 7b8d3e45 | |
 | [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS (2026-12-06) | 7726 | 1997-05-05 | | b32d2575 | |
