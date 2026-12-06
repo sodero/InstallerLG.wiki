@@ -63,7 +63,7 @@
 | [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | SUCCESS | PASS | 8921 | 1997-03-06 | c12e7ac3 | 2026-12-06 | |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | SUCCESS | PASS | 8727 | 2003-07-20 | ef97e738 | 2026-12-06 | |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | SUCCESS | PASS | 4357 | 2002-01-08 | 7696c831 | 2026-12-06 | |
-| [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS | 2007 | 1996-08-24 | 6557e418 | 2026-12-06 | |
+| [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | ? | PASS | 2009 | 1996-08-24 | 6557e418 | 2026-12-06 | |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS | 2827 | 1996-06-23 | fb4c201d | 2026-12-06 | |
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | PASS | 7242 | 1996-06-05 | c1f87689 | 2026-12-06 | |
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | PASS | 2586 | 1996-09-03 | b60a4158 | 2026-12-06 | |
