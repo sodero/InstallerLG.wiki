@@ -43,7 +43,7 @@
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS | 2031 | 1996-05-03 | 8af60c8e | 2026-12-06 | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS | PASS | 3537 | 2005-03-23 | 7055751f | 2026-12-06 | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS | PASS | 2121 | 1998-07-25 | 333dcbf2 | 2026-12-06 | |
-| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | 2154 | 1997-07-09 | 34c6cb6f | 2026-12-05 | |
+| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS | 2155 | 1997-07-09 | 34c6cb6f | 2026-12-06 | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS | 2347 | 2003-01-01 | bf9f3a4c | 2026-12-05 | |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS | 2313 | 2003-01-01 | 0553531a | 2026-12-05 | |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS | 2209 | 2002-12-22 | dd336b3e | 2026-12-05 | |
