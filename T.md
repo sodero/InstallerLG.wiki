@@ -88,7 +88,7 @@
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | ? | PASS | 2293 | 1997-05-15 | 036b515e | 2026-12-06 | |
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | ? | PASS | 1836 | 1999-10-15 | 8010a794 | 2026-12-06 | |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | SUCCESS | PASS | 2305 | 2020-03-13 | bd23064a | 2026-12-06 | |
-| [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | PASS | 1862 | 1994-09-25 | ee708050 | 2026-12-06 | |
+| [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | SUCCESS | PASS | 1863 | 1994-09-25 | ee708050 | 2026-12-06 | |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | SUCCESS | PASS | 1886 | 1995-05-18 | 0410db53 | 2026-12-06 | |
 | [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | ? | PASS | 287 | 2026-11-22 | e4522570 | 2026-12-06 | |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | ? | PASS | 1823 | 1995-09-11 | e3135554 | 2026-12-06 | |
