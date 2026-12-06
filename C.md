@@ -90,7 +90,7 @@
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS | 1963 | 2001-06-01 | 6cbe9e11 | 2026-12-06 | |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS | 1991 | 1998-03-14 | 09c5979d | 2026-12-06 | |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | ? | PASS | 2516 | 1998-10-22 | 86d6ab45 | 2026-12-06 | |
-| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | FAIL | 2155 | 2000-12-06 | 3340c1c0 | 2026-12-05 | Syntax: Instaluj Colonization PL line 173: unexpected HELP. |
+| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | ? | FAIL | 2156 | 2000-12-06 | 3340c1c0 | 2026-12-06 | Syntax: Instaluj Colonization PL line 173: unexpected HELP. |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | SUCCESS | PASS | 6794 | 1995-11-24 | cbcb9ef5 | 2026-12-05 | |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | SUCCESS | PASS | 3219 | 1996-02-07 | 7dabe474 | 2026-12-05 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | ? | PASS | 1976 | 1995-02-03 | ae569f44 | 2026-12-05 | |
