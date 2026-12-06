@@ -261,7 +261,7 @@
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | PASS | 2438 | 1994-08-17 | fd07d4cb | 2026-12-06 | |
 | [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS | 1904 | 1999-06-27 | b97560fc | 2026-12-06 | |
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | PASS | 2544 | 2001-01-31 | 350bbc9d | 2026-12-06 | |
-| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | FAIL | 1762 | 1999-07-02 | c3e287b1 | 2026-12-05 | Syntax: Install_SViewII line 157: unexpected SET. (+1 more) |
+| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | FAIL | 1763 | 1999-07-02 | c3e287b1 | 2026-12-06 | Syntax: Install_SViewII line 157: unexpected SET. (+1 more) |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS | 1691 | 1999-07-02 | c6b7b9e1 | 2026-12-05 | |
 | [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS | 1670 | 1998-08-24 | 8814759b | 2026-12-05 | |
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | FAIL | 2072 | 2002-07-25 | 33e32bd9 | 2026-12-05 | Syntax: Install_SViewIV line 229: unexpected SET. (+1 more) |
