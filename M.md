@@ -242,7 +242,7 @@
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | 2204 | 1996-03-17 | 8468fc95 | 2026-12-06 | |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | 2953 | 1995-01-18 | ab0c4476 | 2026-12-06 | |
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS | 2171 | 1996-01-05 | 41d0ec78 | 2026-12-06 | |
-| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | 1965 | 1998-08-09 | 38edca77 | 2026-12-06 | |
+| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | 1966 | 1998-08-09 | 38edca77 | 2026-12-06 | |
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | PASS | 2621 | 1999-02-20 | b7c3806b | 2026-12-06 | |
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS | 17219 | 2022-08-20 | 884a2b0e | 2026-12-06 | |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS | 2468 | 1994-02-01 | f8a4d7f2 | 2026-12-06 | |
