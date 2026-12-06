@@ -233,7 +233,7 @@
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | ? | PASS | 2402 | 1995-03-13 | e3786072 | 2026-12-06 | |
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | ? | PASS | 2913 | 1997-02-15 | 952f787b | 2026-12-06 | |
 | [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | ? | PASS | 6010 | 2021-12-13 | 7e32137c | 2026-12-06 | |
-| [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS | 2527 | 1994-11-18 | 8a0779ff | 2026-12-05 | |
+| [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | ? | PASS | 2528 | 1994-11-18 | 8a0779ff | 2026-12-06 | |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | ? | FAIL | 1993 | 1998-05-07 | 1334eb97 | 2026-12-05 | Syntax: Install_Dtr!Drop line 25: unexpected '(', expecting ')'. |
 | [dudemo](http://aminet.net/misc/sci/dudemo.lha) | ? | PASS | 3565 | 2009-03-08 | 5dfd8ac9 | 2026-12-05 | |
 | [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | SUCCESS | PASS | 2570 | 2006-04-23 | 64860419 | 2026-12-05 | |
