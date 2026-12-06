@@ -23,7 +23,7 @@
 | [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS | PASS | 3633 | 1998-04-30 | 0e346683 | 2026-12-06 | |
 | [xSysInfo](http://aminet.net/util/moni/xSysInfo.lha) | ? | PASS | 2328 | 2026-10-07 | 68222971 | 2026-12-06 | |
 | [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | SUCCESS | PASS | 14429 | 2017-10-29 | 670678c7 | 2026-12-06 | |
-| [xad_PackDir](http://aminet.net/dev/src/xad_PackDir.lha) | ? | PASS | 1855 | 2025-09-12 | 69ed38e6 | 2026-12-06 | |
+| [xad_PackDir](http://aminet.net/dev/src/xad_PackDir.lha) | ? | PASS | 1856 | 2025-09-12 | 69ed38e6 | 2026-12-06 | |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | SUCCESS | PASS | 3494 | 2014-04-07 | b6b4f783 | 2026-12-05 | |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | ? | PASS | 10417 | 2011-02-08 | 32cb5a16 | 2026-12-05 | |
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | SUCCESS | PASS | 3216 | 2019-06-21 | beec0913 | 2026-12-05 | |
