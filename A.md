@@ -330,7 +330,7 @@
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | ? | PASS | 10143 | 1997-06-11 | fecd192c | 2026-12-06 | |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | SUCCESS | PASS | 7830 | 1996-02-28 | e3bbce82 | 2026-12-06 | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | ? | PASS | 2433 | 1995-07-30 | 61d07c24 | 2026-12-06 | |
-| [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | 11282 | 2007-02-18 | b32e62bc | 2026-12-06 | |
+| [Argue](http://aminet.net/util/sys/Argue.lha) | ? | PASS | 11286 | 2007-02-18 | b32e62bc | 2026-12-06 | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | ? | PASS | 9481 | 1995-06-22 | e2b33968 | 2026-12-06 | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | ? | PASS | 6505 | 2001-04-17 | 90bada3c | 2026-12-06 | |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | SUCCESS | PASS | 6661 | 1998-08-28 | ae1ff782 | 2026-12-06 | |
