@@ -125,7 +125,7 @@
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | ? | PASS | 433 | 2026-11-02 | 763a93e8 | 2026-12-06 | |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | 2353 | 1997-02-13 | 06cf7166 | 2026-12-06 | |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS | 1881 | 1996-08-14 | 45afc78d | 2026-12-06 | |
-| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL | 2102 | 1999-09-20 | 59edc1d4 | 2026-12-06 | Syntax: Install_PPW line 15: unexpected SYM at 'force'. |
+| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL | 2104 | 1999-09-20 | 59edc1d4 | 2026-12-06 | Syntax: Install_PPW line 15: unexpected SYM at 'force'. |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | PASS | 1937 | 1997-12-21 | 4884b193 | 2026-12-06 | |
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | SUCCESS | PASS | 2003 | 2001-12-30 | 644be2b8 | 2026-12-06 | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | ? | PASS | 2229 | 1999-06-29 | 64357c71 | 2026-12-06 | |
