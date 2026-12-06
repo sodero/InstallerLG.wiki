@@ -112,7 +112,7 @@
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | SUCCESS | PASS | 4179 | 1999-03-19 | b23d103d | 2026-12-06 | |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | ? | PASS | 3503 | 1994-02-11 | 4cce57a2 | 2026-12-06 | |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | SUCCESS | PASS | 2721 | 1997-12-21 | 52775f86 | 2026-12-06 | |
-| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS | 2392 | 1998-03-17 | 50d6f4ed | 2026-12-06 | |
+| [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | ? | PASS | 2395 | 1998-03-17 | 50d6f4ed | 2026-12-06 | |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | ? | PASS | 2228 | 1997-07-24 | c83536ea | 2026-12-06 | |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | SUCCESS | PASS | 2344 | 1996-08-21 | 3695117a | 2026-12-06 | |
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | ? | PASS | 4266 | 2000-01-22 | 14339cbb | 2026-12-06 | |
