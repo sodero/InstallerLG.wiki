@@ -20,7 +20,7 @@
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | ? | PASS (2026-12-06) | 2149 | 2001-02-14 | 0.95 beta | 0a496107 | |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | ? | PASS (2026-12-06) | 2180 | 2001-02-14 | 0.95 beta | 73722253 | |
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 5835 | 1994-10-13 | Unknown | eb9dd0c3 | |
-| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS (2026-12-06) | 1771 | 1996-07-21 | | 170a4c20 | |
+| [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | ? | PASS (2026-12-06) | 1771 | 1996-07-21 | Unknown | 170a4c20 | |
 | [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | ? | PASS (2026-12-06) | 155 | 2026-11-24 | | 320b4147 | |
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 1838 | 1998-10-03 | | db533ea2 | |
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | ? | PASS (2026-12-06) | 1852 | 1998-10-31 | | 14942032 | |
