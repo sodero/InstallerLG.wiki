@@ -210,7 +210,7 @@
 | [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | ? | PASS (2026-12-06) | 11977 | 2000-04-22 | 3.2b2 | cdb2ab1b | |
 | [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | ? | PASS (2026-12-06) | 19575 | 2000-04-22 | 3.2b2 | 25b89bf4 | |
 | [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | ? | PASS (2026-12-06) | 2834 | 1997-05-31 | 1.1 | 07e9b0d9 | |
-| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 4622 | 2000-04-22 | | 66f4ae0f | |
+| [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 4623 | 2000-04-22 | 2.21 | 66f4ae0f | |
 | [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | ? | PASS (2026-12-06) | 2296 | 2004-01-13 | | 4414fd5b | |
 | [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | ? | PASS (2026-12-06) | 2351 | 2004-01-13 | | 048285aa | |
 | [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | SUCCESS (2020-02-08) | PASS (2026-12-06) | 2279 | 1997-09-10 | | ea366566 | |
