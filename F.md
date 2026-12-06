@@ -24,7 +24,7 @@
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS (2026-12-06) | 2622 | 2001-04-08 | 1.25 | 022d4dff | |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | PASS (2026-12-06) | 3264 | 2001-04-08 | 1.25 | b14cdf54 | |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | PASS (2026-12-06) | 1894 | 1996-12-07 | Unknown | 921173cb | |
-| [FResample](http://aminet.net/util/libs/FResample.lha) | ? | PASS (2026-12-06) | 2426 | 2021-08-05 | | a4bd1aca | |
+| [FResample](http://aminet.net/util/libs/FResample.lha) | ? | PASS (2026-12-06) | 2426 | 2021-08-05 | 2.0 | a4bd1aca | |
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | PASS (2026-12-06) | 2315 | 2003-02-07 | | 5660d6a2 | |
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | ? | PASS (2026-12-06) | 2261 | 2003-02-07 | | 76974f4e | |
 | [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | ? | PASS (2026-12-06) | 2244 | 2003-02-07 | | 63f0f27f | |
