@@ -20,7 +20,7 @@
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | ? | PASS | 2025 | 1997-02-20 | 2f9d0848 | 2026-12-06 | |
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | ? | PASS | 2021 | 1996-11-14 | 4310c2cd | 2026-12-06 | |
 | [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | ? | PASS | 469 | 2026-10-31 | 6a13c5d3 | 2026-12-06 | |
-| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | 2738 | 1999-01-14 | 2d3bd75e | 2026-12-05 | |
+| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | ? | PASS | 2739 | 1999-01-14 | 2d3bd75e | 2026-12-06 | |
 | [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | ? | PASS | 2351 | 2020-05-18 | 7b039064 | 2026-12-06 | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | SUCCESS | PASS | 1875 | 1999-02-15 | 0162c421 | 2026-12-05 | |
 | [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | ? | PASS | 674 | 2026-11-27 | 70b45e1e | 2026-12-06 | |
