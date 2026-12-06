@@ -157,7 +157,7 @@
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | ? | PASS (2026-12-06) | 510 | 2026-08-30 | 1.0 | 3a977ed3 | |
 | [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | ? | PASS (2026-12-06) | 6191 | 2026-07-31 | 3.4 | b16acf73 | |
 | [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | ? | PASS (2026-12-06) | 1841 | 2026-02-10 | 1.1 | 7d7df8e8 | |
-| [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | ? | PASS (2026-12-06) | 7360 | 2020-11-24 | | e7eb7cea | |
+| [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | ? | PASS (2026-12-06) | 7360 | 2020-11-24 | 0.0 | e7eb7cea | |
 | [aamp](http://aminet.net/comm/www/aamp.lha) | ? | PASS (2026-12-06) | 5357 | 2023-12-21 | | 3e53278d | |
 | [abcm2ps.i386-aros](http://aminet.net/mus/misc/abcm2ps.i386-aros.lha) | ? | PASS (2026-12-06) | 5326 | 2021-07-01 | | 1fa3494c | |
 | [afid.i386-aros](http://aminet.net/misc/emu/afid.i386-aros.lha) | ? | PASS (2026-12-06) | 6556 | 2020-11-18 | | 02447f2f | |
