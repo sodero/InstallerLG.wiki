@@ -169,7 +169,7 @@
 | [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | ? | PASS | 3552 | 2024-10-01 | 70821ed7 | 2026-12-06 | |
 | [DropBox-Handler](http://aminet.net/comm/net/DropBox-Handler.lha) | ? | PASS | 875 | 2026-10-12 | 13ef562d | 2026-12-06 | |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS | 2361 | 1994-12-01 | 40996e73 | 2026-12-06 | |
-| [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | 2133 | 1998-10-19 | bce2f1d1 | 2026-12-05 | |
+| [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS | PASS | 2134 | 1998-10-19 | bce2f1d1 | 2026-12-06 | |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | 2233 | 2018-08-02 | 7072d5a7 | 2026-12-05 | Syntax: Install_Translation line 118: unexpected NOREQ. |
 | [Dungeonkeeper](http://aminet.net/game/strat/Dungeonkeeper.lha) | ? | PASS | 1085 | 2026-09-21 | d8890c58 | 2026-12-06 | |
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | 2126 | 1996-05-03 | 8804cd2b | 2026-12-05 | |
