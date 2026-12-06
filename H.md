@@ -22,7 +22,7 @@
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS (2026-12-06) | 1834 | 1997-08-09 | Unknown | 9c00de58 | |
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS (2026-12-06) | 2358 | 2001-03-13 | 1.1 | f3d85d60 | |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | ? | PASS (2026-12-06) | 2491 | 2001-05-10 | 1.0 | f89f2f3e | |
-| [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS (2026-12-06) | 2681 | 2016-05-02 | | 88abda9d | |
+| [HTTX](http://aminet.net/comm/www/HTTX.lha) | ? | PASS (2026-12-06) | 2682 | 2016-05-02 | 2.0b | 88abda9d | |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 11141 | 2026-05-11 | | 0de77199 | |
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 10306 | 2018-02-20 | | 2b0b8faa | |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 10894 | 2026-05-25 | | 3b6db275 | |
