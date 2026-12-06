@@ -118,7 +118,7 @@
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | ? | PASS (2026-12-06) | 2660 | 1998-10-13 | Unknown | b647a2a3 | |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | ? | PASS (2026-12-06) | 7122 | 1998-10-13 | Unknown | e0fd4eb9 | |
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | ? | PASS (2026-12-06) | 2464 | 1996-11-08 | Unknown | 79d94ebb | |
-| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | PASS (2026-12-06) | 3083 | 2012-12-29 | | 580bac4f | |
+| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | ? | PASS (2026-12-06) | 3083 | 2012-12-29 | 1.9.3r1 | 580bac4f | |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | ? | PASS (2026-12-06) | 2597 | 2002-01-20 | 3.2 | 4497ea9d | |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | ? | PASS (2026-12-06) | 3485 | 2006-02-03 | 17.4 | 10a6f7fb | |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | ? | PASS (2026-12-06) | 2395 | 2006-02-03 | | 4e0aba7c | |
