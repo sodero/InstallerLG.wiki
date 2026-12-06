@@ -57,7 +57,7 @@
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | ? | FAIL | 22846 | 2026-10-31 | d9c05019 | 2026-12-06 | Syntax: Install line 36: unexpected '/'. |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | 4348 | 2003-10-12 | 58d660ba | 2026-12-06 | |
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | PASS | 2810 | 1997-04-03 | b21b3535 | 2026-12-06 | |
-| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | 18940 | 1997-02-25 | 0a70c72f | 2026-12-05 | |
+| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | 18942 | 1997-02-25 | 0a70c72f | 2026-12-06 | |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | 1851 | 1995-02-06 | c73f8a5e | 2026-12-05 | |
 | [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | ? | PASS | 2711 | 2025-09-25 | f1fc5e9a | 2026-12-06 | |
 | [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | ? | PASS | 2774 | 2025-08-06 | 0de49de1 | 2026-12-06 | |
