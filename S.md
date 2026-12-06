@@ -352,6 +352,7 @@
 | [ssh2fs.m68k-amigaos](http://aminet.net/disk/misc/ssh2fs.m68k-amigaos.lha) | ? | PASS | 2265 | 2023-06-30 | 1c4f2934 | 2026-12-06 | |
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | ? | PASS | 16835 | 1998-04-06 | d264c990 | 2026-12-05 | |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | ? | PASS | 2807 | 2002-04-15 | 6811dcec | 2026-12-05 | |
+| [st2iff.i386-aros](http://aminet.net/gfx/conv/st2iff.i386-aros.lha) | ? | PASS | 2132 | 2020-11-03 | 0e7be158 | 2026-12-06 | |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | ? | PASS | 2073 | 1996-10-10 | 16b8d81d | 2026-12-05 | |
 | [starter](http://aminet.net/util/boot/starter.lha) | ? | PASS | 2545 | 1996-12-18 | 006cc610 | 2026-12-05 | |
 | [startmem](http://aminet.net/util/boot/startmem.lha) | SUCCESS | PASS | 2350 | 1996-08-24 | 110d27b0 | 2026-12-05 | |
