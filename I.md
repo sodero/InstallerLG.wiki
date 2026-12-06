@@ -39,7 +39,7 @@
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | ? | PASS | 3420 | 2001-10-13 | fbf1eb5b | 2026-12-06 | |
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | ? | PASS | 2167 | 1999-07-04 | 27cfc51e | 2026-12-06 | |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | ? | PASS | 2186 | 1999-02-26 | c3e6efc0 | 2026-12-06 | |
-| [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | PASS | 2188 | 1999-08-31 | a5405493 | 2026-12-05 | |
+| [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | ? | PASS | 2190 | 1999-08-31 | a5405493 | 2026-12-06 | |
 | [IT_2](http://aminet.net/game/strat/IT_2.lha) | ? | PASS | 3315 | 1998-07-10 | 290a956b | 2026-12-05 | |
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | ? | PASS | 2491 | 1999-06-27 | 4eda1f02 | 2026-12-05 | |
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | ? | PASS | 1867 | 1996-05-03 | d04d5fe9 | 2026-12-05 | |
