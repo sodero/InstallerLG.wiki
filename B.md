@@ -53,7 +53,7 @@
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | SUCCESS (2020-11-04) | PASS (2026-12-06) | 9217 | 1997-05-28 | 2.30 | 28c3a78f | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 9165 | 1997-03-15 | 1.12 | b3f54d02 | |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | ? | PASS (2026-12-06) | 10127 | 2008-12-05 | 41.19/r70a | 806c0c87 | |
-| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS (2026-12-06) | 7743 | 1996-05-24 | | b977821b | |
+| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS (2026-12-06) | 7743 | 1996-05-24 | Unknown | b977821b | |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | PASS (2026-12-06) | 3140 | 1997-01-04 | | 86a94509 | |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS (2020-06-29) | PASS (2026-12-06) | 20889 | 2025-06-09 | | d693e4ae | |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2411 | 1997-07-29 | | 9021bebd | |
