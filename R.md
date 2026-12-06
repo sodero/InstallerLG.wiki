@@ -56,6 +56,7 @@
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | SUCCESS | PASS | 2809 | 1997-04-03 | b21b3535 | 2026-12-05 | |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS | 18940 | 1997-02-25 | 0a70c72f | 2026-12-05 | |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS | PASS | 1851 | 1995-02-06 | c73f8a5e | 2026-12-05 | |
+| [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | ? | PASS | 2774 | 2025-08-06 | 0de49de1 | 2026-12-06 | |
 | [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | ? | PASS | 2723 | 2025-09-27 | 5823e1b5 | 2026-12-06 | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS | 2258 | 1994-04-04 | 9f23c594 | 2026-12-05 | |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS | PASS | 2245 | 2003-11-09 | a0c8da45 | 2026-12-05 | |
