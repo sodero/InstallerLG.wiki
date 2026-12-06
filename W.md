@@ -53,7 +53,7 @@
 | [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | ? | PASS (2026-12-06) | 2101 | 1998-02-21 | Unknown | e46f31f7 | |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | ? | PASS (2026-12-06) | 2083 | 1996-02-04 | | c485d6e9 | |
 | [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | ? | PASS (2026-12-06) | 196 | 2026-11-21 | | 5ed855f6 | |
-| [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2475 | 2002-03-03 | | eaee6bf3 | |
+| [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2475 | 2002-03-03 | 1.3 | eaee6bf3 | |
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS (2026-12-06) | 2292 | 1997-10-21 | | 806ff684 | |
 | [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS (2026-12-06) | 3881 | 2001-07-22 | | e185306f | |
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 4144 | 2014-05-28 | | 16497bfc | |
