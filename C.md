@@ -113,7 +113,7 @@
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | ? | PASS | 7444 | 1997-11-21 | b246e3db | 2026-12-06 | |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | ? | PASS | 2184 | 1999-07-12 | 4649fd5d | 2026-12-06 | |
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | ? | PASS | 2313 | 1996-05-24 | f3ab3fab | 2026-12-06 | |
-| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | PASS | 2210 | 1999-05-22 | cea14ea8 | 2026-12-06 | |
+| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | ? | PASS | 2211 | 1999-05-22 | cea14ea8 | 2026-12-06 | |
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | ? | PASS | 2165 | 1998-06-09 | 48773462 | 2026-12-06 | |
 | [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | ? | PASS | 4185 | 1998-06-04 | a3df4cc3 | 2026-12-06 | |
 | [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | ? | PASS | 3020 | 1995-11-23 | 759391a4 | 2026-12-06 | |
