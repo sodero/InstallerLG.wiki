@@ -177,7 +177,7 @@
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS (2026-12-06) | 2700 | 1999-04-14 | Unknown | 83d621a5 | |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2801 | 1997-03-30 | 2.0 | ac77d2fa | |
 | [d64.i386-aros](http://aminet.net/util/conv/d64.i386-aros.lha) | ? | PASS (2026-12-06) | 3442 | 2022-02-21 | 0.2 | cafebff8 | |
-| [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS (2026-12-06) | 2008 | 1996-10-10 | | a1ceb9b9 | |
+| [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS (2026-12-06) | 2008 | 1996-10-10 | v1.0 | a1ceb9b9 | |
 | [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | PASS (2026-12-06) | 1999 | 1996-10-14 | | 749e17ef | |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS (2026-12-06) | 2002 | 1997-03-12 | | 3afa1df7 | |
 | [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS (2026-12-06) | 2058 | 1996-09-11 | | ed872cb0 | |
