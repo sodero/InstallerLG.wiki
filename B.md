@@ -85,7 +85,7 @@
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | ? | PASS (2026-12-06) | 7470 | 1998-10-07 | Unknown | ec952d62 | |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | ? | PASS (2026-12-06) | 7395 | 1998-10-07 | Unknown | f1270b69 | |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | ? | PASS (2026-12-06) | 106 | 2026-11-30 | 1.0 | ecc47217 | |
-| [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | ? | PASS (2026-12-06) | 3732 | 2022-02-13 | | 2ecefe69 | |
+| [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | ? | PASS (2026-12-06) | 3732 | 2022-02-13 | 0.2.2 | 2ecefe69 | |
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | ? | PASS (2026-12-06) | 6781 | 1997-03-29 | | 31509fe4 | |
 | [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | ? | PASS (2026-12-06) | 2418 | 2021-11-04 | | 0e63811e | |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | ? | PASS (2026-12-06) | 2506 | 2021-11-05 | | 6bd63f94 | |
