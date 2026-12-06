@@ -15,7 +15,7 @@
 | [F9DASM-1.80](http://aminet.net/dev/cross/F9DASM-1.80.lha) | ? | PASS | 2620 | 2020-11-30 | 6c602edb | 2026-12-06 | |
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | PASS | 2531 | 1998-06-09 | 91dd598c | 2026-12-06 | |
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | PASS | 2163 | 1997-10-01 | 555fa59c | 2026-12-06 | |
-| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | 2545 | 1996-10-21 | b56d1724 | 2026-12-06 | |
+| [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | ? | PASS | 2546 | 1996-10-21 | b56d1724 | 2026-12-06 | |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | ? | PASS | 2300 | 1998-06-10 | 37a8e899 | 2026-12-06 | |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | FAIL | 2314 | 1996-10-10 | 0aba2808 | 2026-12-06 | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | 1927 | 1998-08-07 | 21c398b1 | 2026-12-06 | |
