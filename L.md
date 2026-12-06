@@ -81,7 +81,7 @@
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | FAIL | 2071 | 1996-06-06 | ba9e3b0c | 2026-12-06 | Syntax: install line 348: unexpected NOREQ. |
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS | 1907 | 2000-06-21 | 3815c8e5 | 2026-12-06 | |
 | [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS | 2262 | 1997-02-27 | d1c3ce67 | 2026-12-06 | |
-| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | 2245 | 1998-06-20 | 60861584 | 2026-12-05 | |
+| [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS | 2246 | 1998-06-20 | 60861584 | 2026-12-06 | |
 | [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS | 2634 | 2011-12-15 | 983fffb7 | 2026-12-05 | |
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS | 2537 | 2010-09-17 | 4f0197e6 | 2026-12-05 | |
 | [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS | 2537 | 2010-09-17 | c61eccae | 2026-12-05 | |
