@@ -179,7 +179,7 @@
 | [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 1832 | 1996-06-14 | Unknown | 9fb8f9b1 | |
 | [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2439 | 1996-06-14 | Unknown | 3ed0b39b | |
 | [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | ? | PASS (2026-12-06) | 2179 | 1995-02-14 | Unknown | 27679813 | |
-| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2198 | 1996-06-14 | | 9311f4e7 | |
+| [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2198 | 1996-06-14 | Unknown | 9311f4e7 | |
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | SUCCESS (2020-05-10) | PASS (2026-12-06) | 2392 | 1997-12-01 | 5.1 | 80db8a71 | |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2497 | 1996-12-18 | | ed4a7936 | |
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS (2026-12-06) | 2957 | 2001-07-02 | | 82da0d13 | |
