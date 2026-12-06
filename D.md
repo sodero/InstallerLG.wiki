@@ -160,7 +160,7 @@
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | ? | PASS (2026-12-06) | 2237 | 1995-07-09 | Unknown | 5b77f31e | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | ? | PASS (2026-12-06) | 2677 | 1995-06-24 | Unknown | 4d8886e6 | |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | PASS (2026-12-06) | 2412 | 2002-03-11 | 0.91 | e99e944b | |
-| [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS (2026-12-06) | 4673 | 2001-06-03 | | 7a77d74e | |
+| [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS (2026-12-06) | 4673 | 2001-06-03 | 6.0m | 7a77d74e | |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS (2026-12-06) | 2145 | 1995-03-20 | | 550205a2 | |
 | [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | ? | PASS (2026-12-06) | 2051 | 2022-11-17 | | 65787c57 | |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS (2026-12-06) | 2536 | 1994-01-08 | | a048ad49 | |
