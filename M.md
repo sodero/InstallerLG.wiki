@@ -122,7 +122,7 @@
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | FAIL | 2758 | 1998-11-24 | 8f833ff3 | 2026-12-06 | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | 2075 | 1996-06-27 | 786f9c83 | 2026-12-06 | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | 2268 | 1996-07-20 | 7a9f7982 | 2026-12-06 | |
-| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | 2185 | 1996-01-22 | 17eca995 | 2026-12-05 | |
+| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | 2186 | 1996-01-22 | 17eca995 | 2026-12-06 | |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | SUCCESS | ? | | | | | |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | ? | PASS | 2172 | 1998-04-12 | 2e8cf382 | 2026-12-05 | |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | ? | PASS | 2349 | 1998-02-09 | e5915c34 | 2026-12-05 | |
