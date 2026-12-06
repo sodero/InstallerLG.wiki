@@ -173,7 +173,7 @@
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | ? | FAIL | 2234 | 2018-08-02 | 7072d5a7 | 2026-12-06 | Syntax: Install_Translation line 118: unexpected NOREQ. |
 | [Dungeonkeeper](http://aminet.net/game/strat/Dungeonkeeper.lha) | ? | PASS | 1085 | 2026-09-21 | d8890c58 | 2026-12-06 | |
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | ? | PASS | 2127 | 1996-05-03 | 8804cd2b | 2026-12-06 | |
-| [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | 2111 | 1998-05-10 | 1da8cdfe | 2026-12-05 | |
+| [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | 2113 | 1998-05-10 | 1da8cdfe | 2026-12-06 | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS | 2698 | 1999-04-14 | 83d621a5 | 2026-12-05 | |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | 2800 | 1997-03-30 | ac77d2fa | 2026-12-05 | |
 | [d64.i386-aros](http://aminet.net/util/conv/d64.i386-aros.lha) | ? | PASS | 3440 | 2022-02-21 | cafebff8 | 2026-12-06 | |
