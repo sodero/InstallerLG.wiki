@@ -86,7 +86,7 @@
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | 2620 | 1995-08-15 | 89cb0378 | 2026-12-06 | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | 2280 | 1999-11-05 | 6bc94250 | 2026-12-06 | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS | PASS | 2541 | 2000-03-22 | c38e4d11 | 2026-12-06 | |
-| [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | PASS | 2631 | 2003-09-21 | 1038892f | 2026-12-05 | |
+| [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS | PASS | 2632 | 2003-09-21 | 1038892f | 2026-12-06 | |
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | ? | PASS | 2167 | 1995-12-05 | f38306b2 | 2026-12-05 | |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | SUCCESS | PASS | 2148 | 1994-05-19 | 32a69b9b | 2026-12-05 | |
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | ? | FAIL | 1955 | 2023-02-02 | 1345d996 | 2026-12-06 | Syntax: Rozpakuj line 215: unexpected ')', expecting end of file. |
