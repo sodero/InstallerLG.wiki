@@ -58,7 +58,7 @@
 | [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 3309 | 2000-02-08 | 1.0 beta, 04.02.2000 | 801915d0 | |
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2116 | 1995-04-01 | Unknown | 5bd4285f | |
 | [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2334 | 1996-12-28 | 4.13 (26.12.96) | 0e9ead32 | |
-| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2361 | 1998-03-17 | | b8a726ee | |
+| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2361 | 1998-03-17 | Unknown | b8a726ee | |
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS (2026-12-06) | 6798 | 1997-09-18 | | 2e2822e5 | |
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 4751 | 2021-11-08 | | 79ca1d2f | |
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2182 | 1999-01-15 | | ee6985e9 | |
