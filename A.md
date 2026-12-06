@@ -263,7 +263,7 @@
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS (2026-12-06) | 2711 | 2003-01-25 | Unknown | 669e8d93 | |
 | [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 6987 | 2001-12-17 | 0.94 | 26d193eb | |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS (2026-12-06) | 2441 | 1995-06-10 | Unknown | 862845f4 | |
-| [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | PASS (2026-12-06) | 4664 | 1993-11-22 | | 651e25b2 | |
+| [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | PASS (2026-12-06) | 4664 | 1993-11-22 | Release 2.2 | 651e25b2 | |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | PASS (2026-12-06) | 16119 | 2012-08-01 | | add9452c | |
 | [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | PASS (2026-12-06) | 9188 | 1994-10-29 | | 18e7a06b | |
 | [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | FAIL (2026-12-06) | 2735 | 1995-03-11 | | ff51357e | Syntax: Patch_AmiTCP_4.1 line 70: unexpected INT, expecting '(' or ')' at '0'. |
