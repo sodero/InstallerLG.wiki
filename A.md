@@ -42,7 +42,7 @@
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | ? | PASS (2026-12-06) | 8082 | 1993-12-20 | Unknown | cd994301 | |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | ? | PASS (2026-12-06) | 9214 | 1995-03-19 | 36.89 | 9be8ee44 | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | ? | PASS (2026-12-06) | 10003 | 1996-08-27 | Unknown | 962060a4 | |
-| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 9112 | 2000-01-04 | | 8335675a | |
+| [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 9112 | 2000-01-04 | Unknown | 8335675a | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS (2026-12-06) | 8914 | 2002-07-13 | | a847349d | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS (2026-12-06) | 13179 | 2003-09-14 | 0.24 | c77b2dc2 | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | ? | PASS (2026-12-06) | 11077 | 2008-09-15 | 6.8 (13.9.2008) | 63431e74 | |
