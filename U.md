@@ -6,7 +6,7 @@
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | ? | PASS (2026-12-06) | 2352 | 1998-04-14 | 1.2 | 095e3307 | |
 | [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | ? | PASS (2026-12-06) | 2327 | 2000-01-09 | 1.3beta6 | 19df5a08 | |
 | [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | ? | PASS (2026-12-06) | 1886 | 1994-08-03 | Unknown | 47ce3253 | |
-| [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | ? | PASS (2026-12-06) | 1887 | 1995-08-04 | | 730f12dd | |
+| [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | ? | PASS (2026-12-06) | 1887 | 1995-08-04 | Unknown | 730f12dd | |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | ? | PASS (2026-12-06) | 2178 | 1999-06-13 | | 4f3b9b03 | |
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 3679 | 1997-05-21 | | fe8bb05e | |
 | [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | ? | PASS (2026-12-06) | 1990 | 2002-03-24 | | 87e11e61 | |
