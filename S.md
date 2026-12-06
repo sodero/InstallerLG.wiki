@@ -95,7 +95,7 @@
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS (2026-12-06) | 2443 | 1997-03-03 | V1.4 | 13312ade | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 2317 | 1994-08-27 | Unknown | 3cf02b5b | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS (2026-12-06) | 2225 | 2000-02-24 | 1.0.0 | bd8051a5 | |
-| [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 2179 | 1994-04-27 | | 4d4225ea | |
+| [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 2179 | 1994-04-27 | Unknown | 4d4225ea | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS (2026-12-06) | 2364 | 1999-02-01 | | 93c7230e | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | ? | PASS (2026-12-06) | 2750 | 1999-02-22 | | f144fd40 | |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL (2026-12-06) | 2083 | 1998-02-14 | | ceeea7cd | Syntax: InstallDT line 38: unexpected SYM, expecting '(' or ')' at '#datatype'. |
