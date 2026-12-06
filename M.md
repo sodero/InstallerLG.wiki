@@ -258,7 +258,7 @@
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | ? | PASS (2026-12-06) | 2573 | 1998-03-08 | V1.0 | 57a36b50 | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2833 | 2003-01-01 | 0.5 | 017707db | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | SUCCESS (2020-07-30) | ? (2026-12-06) | 4979 | 2021-10-27 | v1.07 | d83c9cf8 | |
-| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS (2026-12-06) | 2054 | 1997-10-14 | | ac30f6b7 | |
+| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | ? | PASS (2026-12-06) | 2054 | 1997-10-14 | Unknown | ac30f6b7 | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | ? | PASS (2026-12-06) | 17891 | 2006-06-26 | | de357187 | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | ? | ? (2026-12-06) | 15101 | 2006-06-26 | | 3a82e92f | |
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | ? | PASS (2026-12-06) | 1809 | 1997-12-08 | | ce2b466d | |
