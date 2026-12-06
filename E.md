@@ -37,7 +37,7 @@
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | ? | PASS | 2547 | 2007-04-04 | fff76bd0 | 2026-12-06 | |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | ? | FAIL | 2827 | 2007-02-16 | e8f1f207 | 2026-12-06 | Syntax: Instalador line 527: unexpected SET. |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | ? | PASS | 2413 | 2006-11-12 | de37a4ed | 2026-12-06 | |
-| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS | 2475 | 2007-04-06 | 2fe92810 | 2026-12-05 | |
+| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | ? | PASS | 2476 | 2007-04-06 | 2fe92810 | 2026-12-06 | |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | ? | PASS | 2649 | 2007-03-12 | 15f33d8d | 2026-12-05 | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | ? | PASS | 2412 | 2006-06-10 | 792e63f1 | 2026-12-05 | |
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | ? | PASS | 2225 | 1998-01-30 | c820684a | 2026-12-05 | |
