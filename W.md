@@ -20,7 +20,7 @@
 | [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | ? | PASS | 2527 | 1995-03-14 | 7e07cc67 | 2026-12-06 | |
 | [Warden](http://aminet.net/util/cdity/Warden.lha) | ? | PASS | 306 | 2026-10-22 | 188c51bd | 2026-12-06 | |
 | [Warhammer](http://aminet.net/game/role/Warhammer.lha) | ? | PASS | 2164 | 1997-01-16 | 2ae09e9b | 2026-12-06 | |
-| [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | ? | PASS | 3751 | 2001-04-07 | a1da7fd8 | 2026-12-05 | |
+| [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | ? | PASS | 3752 | 2001-04-07 | a1da7fd8 | 2026-12-06 | |
 | [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | ? | PASS | 7561 | 2002-10-13 | 68a18bc7 | 2026-12-06 | |
 | [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | SUCCESS | PASS | 6461 | 2020-05-10 | 4172ec85 | 2026-12-06 | |
 | [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | SUCCESS | PASS | 6077 | 2023-05-21 | 47e23d44 | 2026-12-05 | |
