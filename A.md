@@ -130,7 +130,7 @@
 | [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | ? | PASS (2026-12-06) | 1450 | 2026-12-04 | 2.4.0 | 88d169db | |
 | [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | ? | PASS (2026-12-06) | 1483 | 2026-11-27 | 2.3 | af4ecfe6 | |
 | [AmiNetXDuo-1.0.0-beta8](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-beta8.lha) | ? | PASS (2026-12-06) | 882 | 2026-10-09 | 1.0.0-beta8 | 85376754 | |
-| [AmiNetXDuo-1.0.0-rc1](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc1.lha) | ? | PASS (2026-12-06) | 968 | 2026-10-15 | | 28dcec55 | |
+| [AmiNetXDuo-1.0.0-rc1](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc1.lha) | ? | PASS (2026-12-06) | 969 | 2026-10-15 | 1.0.0-rc1 | 28dcec55 | |
 | [AmiNetXDuo-1.0.0-rc3](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc3.lha) | ? | PASS (2026-12-06) | 848 | 2026-11-03 | | 47f62c5f | |
 | [AmiNetXDuo-1.0.0-rc7](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc7.lha) | ? | PASS (2026-12-06) | 616 | 2026-11-20 | | c3a55ae0 | |
 | [AmiNotis](http://aminet.net/util/wb/AmiNotis.lha) | ? | PASS (2026-12-06) | 141 | 2026-12-01 | | 4acee841 | |
