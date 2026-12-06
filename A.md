@@ -134,6 +134,7 @@
 | [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | ? | PASS | 397 | 2026-11-20 | 2eafe0d5 | 2026-12-06 | |
 | [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | ? | PASS | 643 | 2026-12-01 | a41baf21 | 2026-12-06 | |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | ? | PASS | 2412 | 2020-12-11 | a231f70d | 2026-12-06 | |
+| [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | ? | PASS | 3280 | 2026-03-21 | e40237b3 | 2026-12-06 | |
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | ? | PASS | 336 | 2026-11-20 | 0130f8cd | 2026-12-06 | |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | ? | PASS | 423 | 2026-10-15 | a93814a7 | 2026-12-06 | |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | ? | PASS | 289 | 2026-10-25 | 776b7e9b | 2026-12-06 | |
