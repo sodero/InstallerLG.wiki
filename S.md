@@ -293,7 +293,7 @@
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? (2026-12-06) | 2274 | 2001-12-18 | Unknown | d3a8958f | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? (2026-12-06) | 2239 | 2001-12-18 | Unknown | 07a0bf08 | |
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | PASS (2026-12-06) | 2881 | 2005-09-25 | 1.7 | 47076972 | |
-| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | PASS (2026-12-06) | 3323 | 1995-03-06 | | 5a313db4 | |
+| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | ? | PASS (2026-12-06) | 3323 | 1995-03-06 | Unknown | 5a313db4 | |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | ? | PASS (2026-12-06) | 2804 | 1993-06-17 | | e62f3067 | |
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | PASS (2026-12-06) | 1952 | 1999-07-10 | | e94f1179 | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS (2026-12-06) | 2255 | 1993-11-22 | | 1cfb333c | |
