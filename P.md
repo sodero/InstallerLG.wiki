@@ -160,7 +160,7 @@
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | ? | PASS (2026-12-06) | 2092 | 2006-07-06 | 2.6.3in | 41940a33 | |
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | ? | PASS (2026-12-06) | 2352 | 2001-05-15 | 3.0 | 61283b4b | |
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | ? | PASS (2026-12-06) | 2426 | 2009-10-12 | 3.3 | 89adfc8e | |
-| [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2694 | 2008-11-13 | | 6afff09d | |
+| [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2695 | 2008-11-13 | 3.2 | 6afff09d | |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | ? | PASS (2026-12-06) | 2352 | 1997-12-12 | | 9b4cce71 | |
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | ? | ? (2026-12-06) | 3250 | 2002-08-04 | | 7abaaf17 | |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2643 | 1997-03-14 | | ccbd9f99 | |
