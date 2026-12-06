@@ -74,7 +74,7 @@
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | ? | PASS | 2994 | 2008-03-13 | f5eca395 | 2026-12-05 | |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | SUCCESS | PASS | 8543 | 1998-06-02 | 884c3c1d | 2026-12-06 | |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | ? | PASS | 2055 | 1996-08-17 | 44b6a278 | 2026-12-06 | |
-| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | PASS | 2266 | 1997-06-06 | 0e28d652 | 2026-12-05 | |
+| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | SUCCESS | PASS | 2268 | 1997-06-06 | 0e28d652 | 2026-12-06 | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | ? | PASS | 12045 | 1994-01-31 | 32e89440 | 2026-12-05 | |
 | [ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha) | ? | PASS | 2777 | 2021-07-26 | 947f56c1 | 2026-12-06 | |
 | [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | SUCCESS | PASS | 1820 | 1996-11-10 | bab1a9b5 | 2026-12-05 | |
