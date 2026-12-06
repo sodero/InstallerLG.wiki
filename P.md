@@ -137,7 +137,7 @@
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | ? | PASS | 2362 | 2001-01-17 | 0944900f | 2026-12-06 | |
 | [PureBasicItaCat](http://aminet.net/dev/basic/PureBasicItaCat.lha) | ? | PASS | 2061 | 2023-05-14 | 096c50ab | 2026-12-06 | |
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | ? | PASS | 2610 | 2000-03-29 | b97a9fad | 2026-12-06 | |
-| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | 2363 | 2000-05-21 | 00546ae5 | 2026-12-05 | |
+| [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | ? | PASS | 2364 | 2000-05-21 | 00546ae5 | 2026-12-06 | |
 | [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | ? | PASS | 2441 | 2001-06-14 | d6afc4cd | 2026-12-06 | |
 | [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | SUCCESS | PASS | 4388 | 2007-08-26 | 5a544e06 | 2026-12-06 | |
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | ? | PASS | 2420 | 2001-06-12 | 0167e823 | 2026-12-05 | |
