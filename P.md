@@ -69,7 +69,7 @@
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | ? | PASS | 3758 | 2002-01-07 | fa212bf4 | 2026-12-06 | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | SUCCESS | PASS | 2126 | 1995-05-31 | 20da10c8 | 2026-12-06 | |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | SUCCESS | PASS | 2287 | 2020-04-04 | d2b899a4 | 2026-12-06 | |
-| [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | 2236 | 1998-11-03 | a9fd6a19 | 2026-12-06 | |
+| [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | SUCCESS | PASS | 2238 | 1998-11-03 | a9fd6a19 | 2026-12-06 | |
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | 2154 | 1996-01-29 | d46bbb24 | 2026-12-06 | |
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | PASS | 2350 | 1993-06-03 | ef9b6c72 | 2026-12-06 | |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | FAIL | 2420 | 1997-04-14 | 158f6e8b | 2026-12-06 | Broken beyond the scope of this table. Syntax: Install_PM5 line 79: unexpected SET. |
