@@ -51,7 +51,7 @@
 | [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | ? | PASS | 496 | 2026-11-20 | 3fe44bca | 2026-12-06 | |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | ? | PASS | 2070 | 1997-03-31 | dd7e333e | 2026-12-06 | |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | ? | PASS | 2113 | 1997-03-25 | 050f813b | 2026-12-06 | |
-| [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | PASS | 2328 | 2002-02-08 | 2dba2b7e | 2026-12-06 | |
+| [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS | PASS | 2330 | 2002-02-08 | 2dba2b7e | 2026-12-06 | |
 | [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | ? | PASS | 2599 | 1996-04-09 | 24fd0f98 | 2026-12-06 | |
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | ? | PASS | 2124 | 1998-07-29 | 5eefe136 | 2026-12-06 | |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | PASS | 1734 | 1995-06-20 | 8f349ec5 | 2026-12-06 | |
