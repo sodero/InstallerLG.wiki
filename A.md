@@ -227,7 +227,7 @@
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | SUCCESS | PASS | 9186 | 1997-02-06 | f19f88b1 | 2026-12-06 | |
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | ? | PASS | 8882 | 1995-01-26 | 41d17611 | 2026-12-06 | |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | ? | PASS | 9480 | 1994-03-29 | 5b681576 | 2026-12-06 | |
-| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | PASS | 11114 | 2000-01-19 | 926372e0 | 2026-12-05 | |
+| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | SUCCESS | PASS | 11115 | 2000-01-19 | 926372e0 | 2026-12-06 | |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | ? | FAIL | 10770 | 2008-11-29 | 86eb1ec7 | 2026-12-05 | Unmatched and malplaced parenthesis. Syntax: Install English line 354: unexpected '(', expecting ')'. |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | PASS | 10770 | 2008-11-29 | 9cd43cb9 | 2026-12-05 | |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | PASS | 16720 | 1997-12-24 | 01f0ce48 | 2026-12-05 | |
