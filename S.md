@@ -38,7 +38,7 @@
 | [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1897 | 1995-12-20 | Unknown | f1d8d696 | |
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1844 | 1995-10-24 | Unknown | 09e47b75 | |
 | [SOpt](http://aminet.net/dev/basic/SOpt.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2478 | 1997-09-17 | 2.28 | 36f66a6c | |
-| [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | PASS (2026-12-06) | 2378 | 1998-02-21 | | 1736c377 | |
+| [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | ? | PASS (2026-12-06) | 2378 | 1998-02-21 | 1.01 | 1736c377 | |
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | ? | PASS (2026-12-06) | 2410 | 1997-08-16 | | f5d2b17b | |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | ? | PASS (2026-12-06) | 2357 | 1994-12-02 | | fd07d4cb | |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | ? | PASS (2026-12-06) | 2344 | 2000-03-02 | | d36d1dba | |
