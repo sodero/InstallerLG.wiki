@@ -193,7 +193,7 @@
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | ? | PASS | 9382 | 1998-03-13 | c5a5679b | 2026-12-06 | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | PASS | 8524 | 1999-03-17 | 276cd4ed | 2026-12-06 | |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | 7352 | 1997-08-12 | ea121d99 | 2026-12-06 | |
-| [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | 6931 | 1996-10-04 | f4ae1768 | 2026-12-06 | |
+| [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | 6933 | 1996-10-04 | f4ae1768 | 2026-12-06 | |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | 2567 | 2001-09-09 | a54cbd7c | 2026-12-06 | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS | 9560 | 1999-04-12 | 1743c587 | 2026-12-06 | |
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | 2060 | 1994-06-03 | 9a8d7424 | 2026-12-06 | |
