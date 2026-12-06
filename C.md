@@ -174,7 +174,7 @@
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | ? | PASS (2026-12-06) | 3369 | 1993-09-03 | Unknown | baef3a70 | |
 | [capus2](http://aminet.net/dev/e/capus2.lha) | ? | FAIL (2026-12-06) | 2450 | 1995-04-12 | Unknown | 38c1d343 | Syntax: Install-CxXref line 62: unexpected SYM, expecting ')' at 'Extras'. (+1 more) |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | ? | PASS (2026-12-06) | 2375 | 1996-01-16 | Unknown | b472690f | |
-| [cazm-1.27](http://aminet.net/dev/cross/cazm-1.27.lha) | ? | PASS (2026-12-06) | 5784 | 2020-11-30 | | 011cc2e7 | |
+| [cazm-1.27](http://aminet.net/dev/cross/cazm-1.27.lha) | ? | PASS (2026-12-06) | 5784 | 2020-11-30 | 1.27 | 011cc2e7 | |
 | [cbmconvert.i386-aros](http://aminet.net/util/conv/cbmconvert.i386-aros.lha) | ? | PASS (2026-12-06) | 3529 | 2022-02-21 | | b5586226 | |
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | ? | PASS (2026-12-06) | 2697 | 1996-12-21 | | 0bba8ebf | |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | ? | PASS (2026-12-06) | 8024 | 1996-01-03 | | afd01ad1 | |
