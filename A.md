@@ -86,7 +86,7 @@
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | PASS | 8734 | 1996-10-04 | 2a2ecb81 | 2026-12-06 | |
 | [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | PASS | 2925 | 1999-04-02 | 0333c373 | 2026-12-06 | |
 | [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | ? | PASS | 9623 | 1995-10-06 | dc25d001 | 2026-12-06 | |
-| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | PASS | 3004 | 1997-09-19 | 3262046c | 2026-12-05 | |
+| [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | SUCCESS | PASS | 3005 | 1997-09-19 | 3262046c | 2026-12-06 | |
 | [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | ? | PASS | 4260 | 1994-07-12 | 8fa3cf67 | 2026-12-06 | |
 | [ARead](http://aminet.net/text/show/ARead.lha) | ? | FAIL | 9467 | 1998-04-12 | 793057f9 | 2026-12-05 | Syntax: Install line 43: unexpected HELP. |
 | [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | SUCCESS | PASS | 2676 | 2020-04-04 | 5cc5fc92 | 2026-12-05 | |
