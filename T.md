@@ -65,7 +65,7 @@
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | PASS (2026-12-06) | 2147 | 1997-01-05 | 2.4/2 | 3392aba3 | |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 1930 | 1996-01-15 | Unknown | c416e48b | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | PASS (2026-12-06) | 2314 | 1998-02-25 | 1.0 | fdb1ba77 | |
-| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS (2020-10-13) | PASS (2026-12-06) | 2359 | 1998-02-25 | | 0cbaaf72 | |
+| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS (2020-10-13) | PASS (2026-12-06) | 2359 | 1998-02-25 | 1.0 | 0cbaaf72 | |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2297 | 1996-06-20 | | 32da8d9e | |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | ? | PASS (2026-12-06) | 1949 | 1994-09-17 | | fa41fbc0 | |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | ? | PASS (2026-12-06) | 1966 | 1995-01-25 | | 58cf9d63 | |
