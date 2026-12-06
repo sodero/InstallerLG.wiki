@@ -128,7 +128,7 @@
 | [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | ? | PASS (2026-12-06) | 2210 | 1995-12-03 | Unknown | 4e37084f | |
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | ? | PASS (2026-12-06) | 1881 | 1994-03-21 | Unknown | a71f1f2f | |
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | ? | PASS (2026-12-06) | 2156 | 2005-03-28 | | 7f71e8a6 | |
-| [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS (2026-12-06) | 2474 | 2018-04-17 | | 32dea513 | |
+| [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | ? | PASS (2026-12-06) | 2474 | 2018-04-17 | 1.0 | 32dea513 | |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS (2026-12-06) | 2270 | 2005-02-18 | | 2cebe22e | |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2871 | 2000-02-21 | | 9804515f | |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS (2026-12-06) | 2150 | 1996-06-13 | | 14b44d52 | |
