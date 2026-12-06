@@ -330,7 +330,7 @@
 | [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | ? | PASS | 9455 | 2025-06-27 | 375a5ecf | 2026-12-06 | |
 | [smb2fs.x86_64-aros](http://aminet.net/disk/misc/smb2fs.x86_64-aros.lha) | ? | PASS | 729 | 2026-02-18 | ef8873f3 | 2026-12-06 | |
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | ? | PASS | 3225 | 2006-05-20 | f86de08e | 2026-12-06 | |
-| [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | ? | PASS | 97 | 2026-12-01 | 36489f32 | 2026-12-06 | |
+| [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | ? | PASS | 99 | 2026-12-01 | 36489f32 | 2026-12-06 | |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | PASS | 1855 | 1995-10-24 | aafeef5f | 2026-12-06 | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | PASS | 1822 | 1995-10-24 | cab1b210 | 2026-12-06 | |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | PASS | 1862 | 1995-10-24 | 43e97b21 | 2026-12-06 | |
