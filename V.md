@@ -31,7 +31,7 @@
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | ? | PASS (2026-12-06) | 2351 | 1996-05-09 | 2.0 | f24fdca5 | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 2430 | 1995-05-29 | Unknown | 0adc966d | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS (2026-12-06) | 2956 | 1998-06-01 | 5.41+ | b1ca12dc | |
-| [VieIII](http://aminet.net/game/misc/VieIII.lha) | ? | PASS (2026-12-06) | 2865 | 2020-12-12 | | b34b9553 | |
+| [VieIII](http://aminet.net/game/misc/VieIII.lha) | ? | PASS (2026-12-06) | 2865 | 2020-12-12 | 0.19 | b34b9553 | |
 | [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | ? | PASS (2026-12-06) | 3445 | 2014-03-09 | | e0695f77 | |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | PASS (2026-12-06) | 2337 | 1998-10-25 | | ddfdcf62 | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS (2020-05-03) | PASS (2026-12-06) | 2349 | 2000-02-03 | | 9682ebe1 | |
