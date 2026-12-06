@@ -62,7 +62,7 @@
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | ? | PASS (2026-12-06) | 6798 | 1997-09-18 | Unknown | 2e2822e5 | |
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 4752 | 2021-11-08 | 1.33ß1 | 79ca1d2f | |
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2182 | 1999-01-15 | 0.5 | ee6985e9 | |
-| [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS (2026-12-06) | 3266 | 2000-06-10 | | 14f11b18 | |
+| [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | ? | PASS (2026-12-06) | 3266 | 2000-06-10 | 2.1 | 14f11b18 | |
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS (2026-12-06) | 2183 | 1995-10-20 | | 8c0d72b6 | |
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | PASS (2026-12-06) | 7010 | 1996-12-10 | | af19407e | |
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | PASS (2026-12-06) | 2101 | 1996-02-07 | | 7f0a0ce7 | |
