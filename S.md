@@ -347,7 +347,7 @@
 | [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | ? | PASS (2026-12-06) | 2322 | 2021-02-09 | 6.51 rel 4 | 3010727a | |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | PASS (2026-12-06) | 2181 | 1996-09-14 | 3.2 DEMO | 112d2ab6 | |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS (2026-12-06) | 2676 | 2005-07-20 | 1.9se | 5d8611fa | |
-| [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | PASS (2026-12-06) | 3259 | 2011-10-17 | | 7fbb5d04 | |
+| [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | ? | PASS (2026-12-06) | 3259 | 2011-10-17 | 2.4 | 7fbb5d04 | |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | ? | PASS (2026-12-06) | 1869 | 1997-01-16 | | 4447ed27 | |
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | ? | PASS (2026-12-06) | 2804 | 1995-02-10 | | 60576dcb | |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | ? | PASS (2026-12-06) | 2745 | 1995-02-10 | | a8f665d1 | |
