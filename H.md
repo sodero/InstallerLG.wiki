@@ -56,7 +56,7 @@
 | [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 7834 | 2026-05-25 | 1.3 | d98d023c | |
 | [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 8470 | 2026-05-25 | 1.3 | 851116bc | |
 | [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 7298 | 2026-05-31 | 1.1 | 023f19b1 | |
-| [HWP_XLSX](http://aminet.net/dev/hwood/HWP_XLSX.lha) | ? | PASS (2026-12-06) | 3256 | 2026-09-15 | | f738b4a3 | |
+| [HWP_XLSX](http://aminet.net/dev/hwood/HWP_XLSX.lha) | ? | PASS (2026-12-06) | 3256 | 2026-09-15 | 1.1 | f738b4a3 | |
 | [HWP_XML](http://aminet.net/dev/hwood/HWP_XML.lha) | ? | PASS (2026-12-06) | 3457 | 2026-06-08 | | 2d860a59 | |
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | SUCCESS (2018-10-17) | ? | | | | | |
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 6064 | 2026-05-11 | | 2c50a3bf | |
