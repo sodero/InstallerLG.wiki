@@ -17,7 +17,7 @@
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | PASS | 2514 | 1996-08-30 | 7d2ffa72 | 2026-12-06 | |
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS | 1937 | 1995-05-12 | 8db94704 | 2026-12-06 | |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS | 2014 | 1996-03-27 | 8ad9a787 | 2026-12-06 | |
-| [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | PASS | 2373 | 1996-03-09 | d801facb | 2026-12-06 | |
+| [Verbes](http://aminet.net/misc/edu/Verbes.lha) | SUCCESS | PASS | 2374 | 1996-03-09 | d801facb | 2026-12-06 | |
 | [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | SUCCESS | PASS | 2426 | 1997-10-13 | 1a3248fd | 2026-12-06 | |
 | [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | ? | PASS | 2162 | 2000-01-12 | 20019623 | 2026-12-06 | |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | SUCCESS | PASS | 2316 | 2000-03-27 | 08d6763a | 2026-12-06 | |
