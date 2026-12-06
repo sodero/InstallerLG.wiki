@@ -108,7 +108,7 @@
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS (2026-12-06) | 2096 | 1999-01-01 | 1.4 | f79cab9d | |
 | [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | ? | PASS (2026-12-06) | 1978 | 2021-02-07 | 3.3 | 3d02972d | |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | ? | PASS (2026-12-06) | 5067 | 2008-01-03 | 23.2 | 29e8f867 | |
-| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS (2026-12-06) | 2471 | 2005-02-18 | | 5689ac00 | |
+| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | ? | PASS (2026-12-06) | 2471 | 2005-02-18 | 3.0 | 5689ac00 | |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | ? | PASS (2026-12-06) | 2116 | 1999-07-28 | | 1f07a71f | |
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | ? | PASS (2026-12-06) | 2133 | 1999-07-28 | | 5518bf23 | |
 | [root-handler](http://aminet.net/disk/misc/root-handler.lha) | ? | PASS (2026-12-06) | 2261 | 1997-04-06 | | 677f10b4 | |
