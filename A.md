@@ -33,7 +33,7 @@
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS (2026-12-06) | 10630 | 2007-04-13 | 1.0 | 6bed5c7a | |
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS (2026-12-06) | 9240 | 1999-04-05 | Unknown | eb339a2f | |
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 9885 | 1997-06-24 | Unknown | 8134d67c | |
-| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | PASS (2026-12-06) | 10126 | 1995-06-20 | | 175dddb0 | |
+| [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | ? | PASS (2026-12-06) | 10126 | 1995-06-20 | Unknown | 175dddb0 | |
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 8809 | 1997-05-23 | | cf22fbdc | |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | ? | PASS (2026-12-06) | 9889 | 1997-11-18 | 2.0 | 820e003b | |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | ? | PASS (2026-12-06) | 9966 | 1997-12-10 | 2.1 | 6a459c15 | |
