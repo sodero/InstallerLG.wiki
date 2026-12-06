@@ -152,7 +152,7 @@
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | ? | PASS | 290 | 2026-10-13 | ac795575 | 2026-12-06 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | PASS | 3094 | 2024-01-03 | c2c3f5c9 | 2026-12-06 | |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | PASS | 3060 | 2024-03-02 | f49d0512 | 2026-12-06 | |
-| [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | ? | PASS | 5027 | 2021-01-21 | 34c0b8d0 | 2026-12-06 | |
+| [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | ? | PASS | 5029 | 2021-01-21 | 34c0b8d0 | 2026-12-06 | |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | ? | PASS | 3711 | 2023-08-08 | 9ee08e00 | 2026-12-06 | |
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | ? | PASS | 509 | 2026-08-30 | 3a977ed3 | 2026-12-06 | |
 | [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | ? | PASS | 6189 | 2026-07-31 | b16acf73 | 2026-12-06 | |
