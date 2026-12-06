@@ -66,7 +66,7 @@
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | SUCCESS | PASS | 2308 | 1999-09-16 | 2f5e63ef | 2026-12-06 | |
 | [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | SUCCESS | PASS | 8613 | 2026-09-07 | 261d7871 | 2026-12-06 | |
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | SUCCESS | PASS | 9612 | 2026-09-08 | 453ecd4d | 2026-12-06 | |
-| [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | PASS | 12625 | 2026-09-07 | 1438944a | 2026-12-06 | |
+| [WormWars](http://aminet.net/game/actio/WormWars.lha) | SUCCESS | PASS | 12627 | 2026-09-07 | 1438944a | 2026-12-06 | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | ? | PASS | 2051 | 1996-11-26 | a050b37e | 2026-12-06 | |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | ? | PASS | 2533 | 1996-09-17 | 14708339 | 2026-12-06 | |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | SUCCESS | PASS | 5226 | 2026-12-02 | d2bcbb86 | 2026-12-06 | |
