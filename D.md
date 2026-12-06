@@ -162,7 +162,7 @@
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | ? | PASS | 2409 | 2002-03-11 | e99e944b | 2026-12-06 | |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | ? | PASS | 4672 | 2001-06-03 | 7a77d74e | 2026-12-06 | |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | ? | PASS | 2145 | 1995-03-20 | 550205a2 | 2026-12-06 | |
-| [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | ? | PASS | 2049 | 2022-11-17 | 65787c57 | 2026-12-06 | |
+| [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | ? | PASS | 2050 | 2022-11-17 | 65787c57 | 2026-12-06 | |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS | 2534 | 1994-01-08 | a048ad49 | 2026-12-05 | |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS | 2538 | 2002-01-20 | 7e514b72 | 2026-12-05 | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS | 2530 | 2001-01-29 | 3bba1772 | 2026-12-05 | |
