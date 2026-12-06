@@ -59,7 +59,7 @@
 | [Textloader](http://aminet.net/text/edit/Textloader.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2598 | 2005-02-14 | Unknown | 5a541e4b | |
 | [Textra120](http://aminet.net/text/edit/Textra120.lha) | ? | PASS (2026-12-06) | 2300 | 2020-12-16 | 1.20 | 2cce2db1 | |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | ? | PASS (2026-12-06) | 2284 | 1995-02-10 | Unknown | 6a05db51 | |
-| [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | PASS (2026-12-06) | 2183 | 1995-05-08 | | f6d04442 | |
+| [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | PASS (2026-12-06) | 2183 | 1995-05-08 | Unknown | f6d04442 | |
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | PASS (2026-12-06) | 2322 | 1999-04-02 | | ab37317f | |
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2358 | 1998-03-01 | | 692d1e88 | |
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | PASS (2026-12-06) | 2147 | 1997-01-05 | | 3392aba3 | |
