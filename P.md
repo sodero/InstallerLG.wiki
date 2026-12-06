@@ -245,7 +245,7 @@
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | PASS | 1957 | 1997-07-05 | 6d4d980d | 2026-12-06 | |
 | [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | PASS | 2518 | 1994-06-23 | e6022413 | 2026-12-06 | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | ? | PASS | 2071 | 1995-02-18 | acacb839 | 2026-12-06 | |
-| [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | 2213 | 2005-10-01 | 92b6622d | 2026-12-06 | |
+| [prtman39](http://aminet.net/text/print/prtman39.lha) | ? | PASS | 2214 | 2005-10-01 | 92b6622d | 2026-12-06 | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | ? | PASS | 1768 | 2000-01-04 | a885b44a | 2026-12-06 | |
 | [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | ? | PASS | 1906 | 2023-05-08 | 328eb6a0 | 2026-12-06 | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | ? | PASS | 2062 | 1994-10-12 | 61aa7650 | 2026-12-06 | |
