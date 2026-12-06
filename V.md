@@ -83,7 +83,7 @@
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS | 2540 | 2012-10-03 | b71fc087 | 2026-12-06 | |
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | ? | PASS | 2136 | 1996-02-29 | 867e915c | 2026-12-06 | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | SUCCESS | PASS | 2141 | 1998-12-01 | c4181cd3 | 2026-12-06 | |
-| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS | 3236 | 2006-05-22 | f711de78 | 2026-12-05 | |
+| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | ? | PASS | 3237 | 2006-05-22 | f711de78 | 2026-12-06 | |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | ? | PASS | 1984 | 1995-03-07 | a1dddb2c | 2026-12-06 | |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | ? | PASS | 2104 | 1996-05-31 | b99d156b | 2026-12-05 | |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | ? | ? | 2222 | 1994-03-15 | 8b1b1dc5 | 2026-12-05 | |
