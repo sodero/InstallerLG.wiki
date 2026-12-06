@@ -4,7 +4,7 @@
 | [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | ? | PASS (2026-12-06) | 2444 | 2001-03-24 | 1.0 | 68c384cc | |
 | [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | ? | FAIL (2026-12-06) | 3188 | 2012-01-23 | 1.26 | c4797d1d | Syntax: TA-Install line 248: unexpected ')'. |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | ? | PASS (2026-12-06) | 2148 | 1995-12-07 | TAFileTagger 1.1.6 | 5f3e64a0 | |
-| [TB-303](http://aminet.net/mus/misc/TB-303.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2431 | 1997-12-12 | | f91906a1 | |
+| [TB-303](http://aminet.net/mus/misc/TB-303.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2431 | 1997-12-12 | Unknown | f91906a1 | |
 | [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | ? | ? | | | | | |
 | [TB4.0](http://aminet.net/util/misc/TB4.0.lha) | SUCCESS (2020-08-16) | ? | | | | | |
 | [TBSource](http://aminet.net/dev/asm/TBSource.lha) | ? | PASS (2026-12-06) | 2496 | 1993-11-18 | | 04620937 | |
