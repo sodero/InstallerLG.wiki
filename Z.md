@@ -7,7 +7,7 @@
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | SUCCESS | PASS | 2481 | 1994-12-01 | f2e5519e | 2026-12-06 | |
 | [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | ? | PASS | 2368 | 2025-04-21 | b9cf7ae2 | 2026-12-06 | |
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | ? | PASS | 3373 | 2022-12-23 | 4c87343e | 2026-12-06 | |
-| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | 2117 | 1999-01-02 | 42f7914e | 2026-12-05 | Syntax: Install line 1007: unexpected DEFAULT. |
+| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | 2118 | 1999-01-02 | 42f7914e | 2026-12-06 | Syntax: Install line 1007: unexpected DEFAULT. |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | PASS | 2798 | 2001-01-22 | 04812aaf | 2026-12-05 | |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | 2458 | 2018-06-10 | b357303e | 2026-12-05 | |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | ? | PASS | 1566 | 2026-11-27 | 0b54aad2 | 2026-12-06 | |
