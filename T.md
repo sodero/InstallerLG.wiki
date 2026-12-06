@@ -93,7 +93,7 @@
 | [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | Unknown | PASS (2026-12-06) | 291 | 2026-11-22 | 2.9.13 | |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | Unknown | PASS (2026-12-06) | 1823 | 1995-09-11 | Unknown | |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | Unknown | PASS (2026-12-06) | 1743 | 1995-02-04 | Unknown | |
-| [Trashman](http://aminet.net/util/wb/Trashman.lha) | Unknown | FAIL (2026-12-06) | 2104 | 1996-12-05 | Unknown | Syntax: Install-Trashman lines 55 and 59: empty clause () as the (if) branch, which the Commodore Installer also rejects ("empty clause not allowed"). |
+| [Trashman](http://aminet.net/util/wb/Trashman.lha) | Unknown | PASS (2026-12-06) | 2104 | 1996-12-05 | Unknown | |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | Unknown | PASS (2026-12-06) | 2340 | 2000-08-31 | Unknown | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | Unknown | PASS (2026-12-06) | 2286 | 2002-11-06 | 1.25 | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | Unknown | PASS (2026-12-06) | 2714 | 1995-09-24 | Unknown | |
