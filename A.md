@@ -103,7 +103,7 @@
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2295 | 1998-03-08 | 4.1 | 8c4cd66c | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS (2026-12-06) | 6896 | 2001-12-17 | 0.94 | 6dcc8b1a | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | ? | PASS (2026-12-06) | 7500 | 1994-02-06 | | 5930d0ae | |
-| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS (2026-12-06) | 2527 | 2000-05-07 | | f80b2006 | |
+| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS (2026-12-06) | 2527 | 2000-05-07 | 0.9 (07.05.00) | f80b2006 | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | PASS (2026-12-06) | 8674 | 2000-01-03 | | ec8ab03f | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS (2026-12-06) | 8447 | 1994-11-01 | | d06b9fbd | |
 | [AWeb_APL34_full_020](http://aminet.net/comm/www/AWeb_APL34_full_020.lha) | ? | PASS (2026-12-06) | 3533 | 2020-07-25 | | a8947125 | |
