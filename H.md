@@ -17,7 +17,7 @@
 | [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | PASS | 4068 | 2012-02-17 | e4b30d37 | 2026-12-06 | |
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | PASS | 3864 | 2012-02-17 | 7e7b2164 | 2026-12-06 | |
 | [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | PASS | 3680 | 2012-02-17 | 744612c0 | 2026-12-06 | |
-| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | ? | PASS | 1903 | 1996-01-16 | 8aeb5ef6 | 2026-12-06 | Unterminated (prompt). |
+| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | ? | PASS | 1903 | 1996-01-16 | 8aeb5ef6 | 2026-12-06 | |
 | [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | PASS | 2164 | 1998-08-01 | 13d01711 | 2026-12-06 | |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS | 1834 | 1997-08-09 | 9c00de58 | 2026-12-06 | |
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | ? | PASS | 2358 | 2001-03-13 | f3d85d60 | 2026-12-06 | |
