@@ -18,7 +18,7 @@
 | [MCC_CalendarMOS](http://aminet.net/dev/mui/MCC_CalendarMOS.lha) | SUCCESS (2020-05-22) | PASS (2026-12-06) | 8863 | 2006-02-03 | 18.3 | bf1be703 | |
 | [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 9319 | 2006-02-03 | 18.3 | 5c937add | |
 | [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 8244 | 1999-01-17 | 12.5 | 0237056f | |
-| [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4872 | 1998-01-05 | | 51d1b57f | |
+| [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4872 | 1998-01-05 | Unknown | 51d1b57f | |
 | [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4833 | 1998-01-05 | | 8bdcab5f | |
 | [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 8184 | 1998-01-05 | | b160e607 | |
 | [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | SUCCESS (2020-01-24) | PASS (2026-12-06) | 18784 | 2000-10-18 | | dcc3e277 | |
