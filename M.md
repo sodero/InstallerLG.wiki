@@ -310,7 +310,7 @@
 | [mi23](http://aminet.net/text/show/mi23.lha) | ? | PASS (2026-12-06) | 8112 | 1994-12-17 | Unknown | 2249f85a | |
 | [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | ? | PASS (2026-12-06) | 6513 | 1997-09-21 | 1.16 | ae0ba117 | |
 | [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | ? | PASS (2026-12-06) | 2146 | 1995-07-27 | | 797e7555 | |
-| [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2207 | 2001-05-20 | | aa5e3e55 | |
+| [mirror](http://aminet.net/util/cli/mirror.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2207 | 2001-05-20 | Unknown | aa5e3e55 | |
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | ? | PASS (2026-12-06) | 4164 | 1996-10-24 | | 97d61a3a | |
 | [mlink132](http://aminet.net/comm/net/mlink132.lha) | ? | PASS (2026-12-06) | 2823 | 1995-04-30 | | ae091e5c | |
 | [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS (2026-12-06) | 1946 | 2000-02-02 | | 7788803d | |
