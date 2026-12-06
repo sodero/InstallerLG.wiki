@@ -229,7 +229,7 @@
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | ? | PASS (2026-12-06) | 7352 | 2006-06-26 | 6.0 | 5fa8e530 | |
 | [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | ? | ? (2026-12-06) | 8873 | 2006-06-26 | 6.0 | 64c7ec99 | |
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | ? | PASS (2026-12-06) | 5912 | 2007-02-19 | 0.9d | c97c1f3d | |
-| [ppcrack.i386-aros](http://aminet.net/util/crypt/ppcrack.i386-aros.lha) | ? | PASS (2026-12-06) | 2082 | 2021-01-28 | | 8c91f59e | |
+| [ppcrack.i386-aros](http://aminet.net/util/crypt/ppcrack.i386-aros.lha) | ? | PASS (2026-12-06) | 2082 | 2021-01-28 | 1.0a | 8c91f59e | |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | ? | PASS (2026-12-06) | 2197 | 1996-02-13 | | 7ce62f3a | |
 | [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | ? | PASS (2026-12-06) | 2112 | 1998-08-12 | | c764ab43 | |
 | [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | ? | PASS (2026-12-06) | 6499 | 2008-06-29 | | 9fdc0c70 | |
