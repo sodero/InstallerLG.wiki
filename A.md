@@ -383,7 +383,7 @@
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 10442 | 2003-04-01 | 1.031 | 7438cf2d | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS (2026-12-06) | 10765 | 2012-09-17 | 1.8 | c2e3ec79 | |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS (2026-12-06) | 7580 | 1996-07-10 | Unknown | f7048fb7 | |
-| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS (2026-12-06) | 9582 | 2000-05-11 | | 33a56856 | |
+| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS (2026-12-06) | 9583 | 2000-05-11 | 2.0 | 33a56856 | |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS (2026-12-06) | 9571 | 1999-11-28 | | 80828b3d | |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS (2026-12-06) | 9924 | 2000-07-05 | | 2acbd3fc | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS (2026-12-06) | 9722 | 2000-10-04 | | b1dbdff1 | |
