@@ -199,7 +199,7 @@
 | [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | ? | PASS | 2031 | 1995-10-17 | d71ae6e0 | 2026-12-06 | |
 | [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | ? | PASS | 2134 | 1996-05-24 | 23ceb515 | 2026-12-06 | |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | SUCCESS | PASS | 1886 | 1996-01-16 | dedc3223 | 2026-12-06 | |
-| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | ? | FAIL | 1982 | 1996-06-03 | 077eace4 | 2026-12-05 | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' at 'pine-install'. |
+| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | ? | FAIL | 1984 | 1996-06-03 | 077eace4 | 2026-12-06 | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' at 'pine-install'. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS | 2047 | 1998-06-02 | 454e3ea5 | 2026-12-05 | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | PASS | 8737 | 2004-06-27 | bc646c82 | 2026-12-05 | |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | PASS | 2944 | 2018-12-21 | c18cea4f | 2026-12-05 | |
