@@ -90,7 +90,7 @@
 | [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | ? | PASS (2026-12-06) | 2098 | 1999-07-20 | Unknown | eaa298f1 | |
 | [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | ? | PASS (2026-12-06) | 2649 | 2020-11-30 | 1.3 | 6207ca91 | |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | ? | PASS (2026-12-06) | 2203 | 1997-12-03 | Unknown | 42dd62ed | |
-| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | PASS (2026-12-06) | 2399 | 1999-05-11 | | 1aaba327 | |
+| [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | ? | PASS (2026-12-06) | 2399 | 1999-05-11 | Unknown | 1aaba327 | |
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | ? | PASS (2026-12-06) | 2534 | 1999-05-11 | | 1f4d2c58 | |
 | [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | ? | PASS (2026-12-06) | 2360 | 1999-05-11 | | 67cb1ca3 | |
 | [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | ? | PASS (2026-12-06) | 2289 | 1999-05-11 | | 1ce86552 | |
