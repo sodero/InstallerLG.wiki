@@ -53,7 +53,7 @@
 | [netsurf](http://aminet.net/comm/www/netsurf.lha) | SUCCESS | PASS | 18738 | 2024-01-04 | 7888d141 | 2026-12-06 | |
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | SUCCESS | PASS | 12231 | 2024-01-06 | 70b285cd | 2026-12-06 | |
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | ? | PASS | 2117 | 1997-07-04 | d5d3103a | 2026-12-06 | |
-| [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | 2062 | 2000-11-11 | 47d8581d | 2026-12-05 | |
+| [newmastermind](http://aminet.net/game/think/newmastermind.lha) | ? | PASS | 2063 | 2000-11-11 | 47d8581d | 2026-12-06 | |
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | ? | PASS | 8856 | 2003-11-09 | 3dbaba58 | 2026-12-05 | |
 | [nfs-handler_rs](http://aminet.net/comm/net/nfs-handler_rs.lha) | ? | PASS | 371 | 2026-10-12 | 4e387bd9 | 2026-12-06 | |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | FAILURE | PASS | 2635 | 2013-02-12 | 96d0279f | 2026-12-05 | Broken script and archive. It doesn't work with the CBM installer (44.10) either. |
