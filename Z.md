@@ -21,5 +21,5 @@
 | [zmakebas.i386-aros](http://aminet.net/util/conv/zmakebas.i386-aros.lha) | ? | PASS | 2183 | 2022-02-13 | cb53a861 | 2026-12-06 | |
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS | 2316 | 1997-02-11 | 1ee666f5 | 2026-12-06 | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | PASS | 2918 | 1997-04-02 | 77d5baf5 | 2026-12-06 | |
-| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | PASS | 4087 | 2008-06-28 | 3433f6a1 | 2026-12-06 | |
+| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS | PASS | 4088 | 2008-06-28 | 3433f6a1 | 2026-12-06 | |
 | [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | ? | PASS | 2609 | 2012-09-09 | 9ef1532d | 2026-12-06 | |
