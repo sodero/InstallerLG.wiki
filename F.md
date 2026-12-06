@@ -125,7 +125,7 @@
 | [FriendSh3ep1.0.1](http://aminet.net/comm/net/FriendSh3ep1.0.1.lha) | ? | PASS (2026-12-06) | 407 | 2026-08-24 | 1.0.1 | 458a3aa6 | |
 | [FriendSh3ep1.1.337](http://aminet.net/comm/net/FriendSh3ep1.1.337.lha) | ? | PASS (2026-12-06) | 352 | 2026-09-30 | 1.1.337 | fdb88d22 | |
 | [FriendSh3ep1.1.338](http://aminet.net/comm/net/FriendSh3ep1.1.338.lha) | ? | PASS (2026-12-06) | 320 | 2026-10-27 | 1.1.338 | 8c50a364 | |
-| [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | ? | PASS (2026-12-06) | 2386 | 2023-01-24 | | becfb402 | |
+| [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | ? | PASS (2026-12-06) | 2386 | 2023-01-24 | 2.4 | becfb402 | |
 | [Frogger-GUIItaCat](http://aminet.net/util/misc/Frogger-GUIItaCat.lha) | ? | PASS (2026-12-06) | 326 | 2026-11-09 | | 9e22550a | |
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | ? | PASS (2026-12-06) | 2363 | 1996-09-17 | | 7870ec7f | |
 | [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 10006 | 1999-05-12 | | 4543eda6 | |
