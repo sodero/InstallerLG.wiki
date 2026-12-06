@@ -187,7 +187,7 @@
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2750 | 1997-05-12 | Unknown | f92823cb | |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2063 | 1996-08-10 | 1.1 | a64e6595 | |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2415 | 1997-06-06 | 1.2 | 3f227fd1 | |
-| [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | PASS (2026-12-06) | 2428 | 1997-12-21 | | 74251b6c | |
+| [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | ? | PASS (2026-12-06) | 2428 | 1997-12-21 | Unknown | 74251b6c | |
 | [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | ? | PASS (2026-12-06) | 2480 | 2013-09-09 | | 15aadd5c | |
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS (2026-12-06) | 2530 | 2013-09-09 | | 5f827e4f | |
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | PASS (2026-12-06) | 2446 | 2013-09-09 | | 0e226b9d | |
