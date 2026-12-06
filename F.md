@@ -11,7 +11,7 @@
 | [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS | 8924 | 1999-04-19 | 674a3af2 | 2026-12-06 | |
 | [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | ? | PASS | 8848 | 1999-04-19 | d012ed29 | 2026-12-06 | |
 | [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS | 8991 | 1997-10-23 | 1404d562 | 2026-12-06 | |
-| [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | PASS | 2481 | 2001-10-03 | e5ee8aed | 2026-12-05 | |
+| [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | PASS | 2482 | 2001-10-03 | e5ee8aed | 2026-12-06 | |
 | [F9DASM-1.80](http://aminet.net/dev/cross/F9DASM-1.80.lha) | ? | PASS | 2619 | 2020-11-30 | 6c602edb | 2026-12-06 | |
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | ? | FAIL | 2530 | 1998-06-09 | 91dd598c | 2026-12-05 | Syntax: akDT_Install line 159: unexpected DEST, expecting ALL. |
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | ? | FAIL | 2161 | 1997-10-01 | 555fa59c | 2026-12-05 | Syntax: akDT_Install line 146: unexpected DEST, expecting ALL. |
