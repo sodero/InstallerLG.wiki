@@ -42,7 +42,7 @@
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2426 | 1997-06-07 | 1.2 | 72a8655b | |
 | [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | ? | PASS (2026-12-06) | 2159 | 1996-11-20 | 1.10 | ef70fc57 | |
 | [Tachyon](http://aminet.net/comm/www/Tachyon.lha) | ? | PASS (2026-12-06) | 643 | 2026-11-17 | | 18d3429c | |
-| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | PASS (2026-12-06) | 2039 | 1996-05-29 | | b6e95832 | |
+| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | ? | PASS (2026-12-06) | 2039 | 1996-05-29 | 1.1 | b6e95832 | |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2390 | 1999-04-23 | | 39dfa9c8 | |
 | [Tango](http://aminet.net/comm/tcp/Tango.lha) | ? | PASS (2026-12-06) | 4857 | 2002-03-03 | | 840eec6d | |
 | [TankMouse](http://aminet.net/driver/input/TankMouse.lha) | ? | PASS (2026-12-06) | 5166 | 2025-04-06 | | d768f89b | |
