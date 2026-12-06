@@ -94,7 +94,7 @@
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | ? | PASS | 2627 | 1999-04-01 | 61589d84 | 2026-12-06 | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | ? | PASS | 2443 | 1997-03-03 | 13312ade | 2026-12-06 | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | SUCCESS | PASS | 2317 | 1994-08-27 | 3cf02b5b | 2026-12-06 | |
-| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | 2224 | 2000-02-24 | bd8051a5 | 2026-12-06 | |
+| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | ? | PASS | 2225 | 2000-02-24 | bd8051a5 | 2026-12-06 | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | SUCCESS | PASS | 2179 | 1994-04-27 | 4d4225ea | 2026-12-06 | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS | 2363 | 1999-02-01 | 93c7230e | 2026-12-06 | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | ? | FAIL | 2750 | 1999-02-22 | f144fd40 | 2026-12-06 | Unterminated (prompt). Syntax: InstallScion line 1220: unexpected HELP. |
