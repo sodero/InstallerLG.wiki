@@ -43,7 +43,7 @@
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | ? | PASS (2026-12-06) | 2313 | 1997-12-06 | 3.02c (30-Nov-1997) | bf44bae2 | |
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2490 | 1997-12-06 | 3.02c (30-Nov-1997) | f069069d | |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | ? | PASS (2026-12-06) | 2398 | 1997-12-06 | 3.02c (30-Nov-1997) | b7dde8e6 | |
-| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS (2026-12-06) | 8250 | 2000-06-04 | | 5daf94d1 | |
+| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | ? | PASS (2026-12-06) | 8250 | 2000-06-04 | Unknown | 5daf94d1 | |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | ? | PASS (2026-12-06) | 5778 | 1999-07-18 | | 531eb2af | |
 | [PPAGE4-41UPDT](http://aminet.net/text/dtp/PPAGE4-41UPDT.lha) | ? | PASS (2026-12-06) | 2103 | 2020-09-23 | | b9c4bcd4 | |
 | [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 2447 | 2016-01-17 | | 930bf52a | |
