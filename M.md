@@ -240,7 +240,7 @@
 | [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | ? | PASS | 124 | 2026-12-04 | 1109140a | 2026-12-06 | |
 | [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | ? | PASS | 138 | 2026-12-04 | c28304cf | 2026-12-06 | |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | SUCCESS | PASS | 2204 | 1996-03-17 | 8468fc95 | 2026-12-06 | |
-| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | 2950 | 1995-01-18 | ab0c4476 | 2026-12-05 | |
+| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? | 2951 | 1995-01-18 | ab0c4476 | 2026-12-06 | |
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS | 2170 | 1996-01-05 | 41d0ec78 | 2026-12-05 | |
 | [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? | 1964 | 1998-08-09 | 38edca77 | 2026-12-05 | |
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | PASS | 2620 | 1999-02-20 | b7c3806b | 2026-12-05 | |
