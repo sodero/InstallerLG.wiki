@@ -67,7 +67,7 @@
 | [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | ? | PASS (2026-12-06) | 2611 | 2000-02-29 | 4.1 | 157f4ae7 | |
 | [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | ? | PASS (2026-12-06) | 2620 | 2012-03-31 | 4.5 | fd9c5324 | |
 | [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | ? | PASS (2026-12-06) | 2471 | 1999-10-26 | 4.0 | 1d99f01f | |
-| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS (2026-12-06) | 4007 | 2003-10-25 | | 2bb4e740 | |
+| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS (2026-12-06) | 4007 | 2003-10-25 | 4.0 | 2bb4e740 | |
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS (2026-12-06) | 5957 | 1999-01-10 | V1.01 | 9b5095b2 | |
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS (2026-12-06) | 6010 | 1999-01-10 | | 1e68ce2b | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS (2026-12-06) | 1951 | 2000-01-27 | | 70dbbafe | |
