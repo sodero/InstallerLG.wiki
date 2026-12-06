@@ -124,7 +124,7 @@
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | ? | PASS | 1845 | 1997-06-06 | 33a2839d | 2026-12-06 | |
 | [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | ? | PASS | 556 | 2026-11-02 | af6e0a50 | 2026-12-06 | |
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | ? | PASS | 431 | 2026-11-02 | 763a93e8 | 2026-12-06 | |
-| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | 2352 | 1997-02-13 | 06cf7166 | 2026-12-05 | |
+| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | ? | PASS | 2353 | 1997-02-13 | 06cf7166 | 2026-12-06 | |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | ? | PASS | 1877 | 1996-08-14 | 45afc78d | 2026-12-05 | |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | ? | FAIL | 2101 | 1999-09-20 | 59edc1d4 | 2026-12-05 | Syntax: Install_PPW line 15: unexpected SYM at 'force'. |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | SUCCESS | PASS | 1936 | 1997-12-21 | 4884b193 | 2026-12-05 | |
