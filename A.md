@@ -261,7 +261,7 @@
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | ? | PASS (2026-12-06) | 9561 | 2001-03-10 | Unknown | cc62c156 | |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 7235 | 2003-03-08 | 0.64 | 40059913 | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | ? | PASS (2026-12-06) | 2711 | 2003-01-25 | Unknown | 669e8d93 | |
-| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 6987 | 2001-12-17 | | 26d193eb | |
+| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | SUCCESS (2020-08-19) | PASS (2026-12-06) | 6987 | 2001-12-17 | 0.94 | 26d193eb | |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS (2026-12-06) | 2441 | 1995-06-10 | | 862845f4 | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | PASS (2026-12-06) | 4664 | 1993-11-22 | | 651e25b2 | |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | PASS (2026-12-06) | 16119 | 2012-08-01 | | add9452c | |
