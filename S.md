@@ -107,7 +107,7 @@
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2100 | 1994-02-03 | Unknown | 5cd9675c | |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | ? | PASS (2026-12-06) | 2045 | 1998-11-19 | Unknown | 54abe9d7 | |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | ? | PASS (2026-12-06) | 2118 | 1998-03-29 | Unknown | c772da06 | |
-| [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS (2026-12-06) | 2981 | 1997-04-11 | | c9c4ae4e | |
+| [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | ? | PASS (2026-12-06) | 2981 | 1997-04-11 | 3.2 | c9c4ae4e | |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2345 | 1997-01-06 | | e7267f07 | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | ? | PASS (2026-12-06) | 2001 | 1997-12-24 | | 7fbb2735 | |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2207 | 1995-06-28 | | 6ec06ced | |
