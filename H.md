@@ -121,7 +121,7 @@
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | ? | PASS (2026-12-06) | 1831 | 1996-04-16 | Unknown | 6621d73e | |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | ? | PASS (2026-12-06) | 1728 | 1996-10-14 | Unknown | dba841c5 | |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | ? | PASS (2026-12-06) | 2438 | 1994-10-13 | Unknown | 9d61547b | |
-| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? (2026-12-06) | 1848 | 1998-11-19 | | 6d96227d | |
+| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | ? | ? (2026-12-06) | 1848 | 1998-11-19 | Unknown | 6d96227d | |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | ? | PASS (2026-12-06) | 1852 | 1998-09-24 | | 34d65d1d | |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | ? | PASS (2026-12-06) | 2116 | 1998-09-24 | | 9df9be75 | |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | ? | PASS (2026-12-06) | 2174 | 1995-04-16 | | d259fa47 | |
