@@ -307,7 +307,7 @@
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | ? | PASS (2026-12-06) | 2325 | 2001-01-24 | 40.18 | 0d397a1f | |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2559 | 2020-04-08 | 1.1.0 | a52edd44 | |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | ? | PASS (2026-12-06) | 3778 | 2007-08-23 | 0.14c | d12ce953 | |
-| [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | PASS (2026-12-06) | 2063 | 1998-01-22 | | aa767090 | |
+| [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | ? | PASS (2026-12-06) | 2063 | 1998-01-22 | 1.0 | aa767090 | |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS (2026-12-06) | 1880 | 1996-11-24 | | f5a171a0 | |
 | [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | ? | PASS (2026-12-06) | 2868 | 2000-02-26 | | 2af492cf | |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2479 | 1995-06-28 | | 2496d391 | |
