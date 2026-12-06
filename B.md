@@ -31,7 +31,7 @@
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2629 | 1997-06-14 | 1.3 | 485461c6 | |
 | [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | ? | PASS (2026-12-06) | 9533 | 2016-09-13 | 2.00 | 6a828a2b | |
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | ? | PASS (2026-12-06) | 8826 | 2006-08-21 | Unknown | 816f4dfb | |
-| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS (2026-12-06) | 7504 | 2001-03-20 | | d6b889da | |
+| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS (2026-12-06) | 7504 | 2001-03-20 | 1.2 | d6b889da | |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | PASS (2026-12-06) | 8559 | 2001-03-03 | | 039f0505 | |
 | [Beam68](http://aminet.net/util/wb/Beam68.lha) | ? | PASS (2026-12-06) | 328 | 2026-12-01 | | ee621724 | |
 | [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | ? | PASS (2026-12-06) | 268 | 2026-11-15 | | 1dd60028 | |
