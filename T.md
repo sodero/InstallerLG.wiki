@@ -6,7 +6,7 @@
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | ? | PASS (2026-12-06) | 2148 | 1995-12-07 | TAFileTagger 1.1.6 | 5f3e64a0 | |
 | [TB-303](http://aminet.net/mus/misc/TB-303.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2431 | 1997-12-12 | Unknown | f91906a1 | |
 | [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | ? | ? | | | Unknown | | |
-| [TB4.0](http://aminet.net/util/misc/TB4.0.lha) | PASS (2020-08-16) | ? | | | Unknown | | |
+| [TB4.0](http://aminet.net/biz/dbase/TB4.0.lha) | PASS (2020-08-16) | ? | | | Unknown | | |
 | [TBSource](http://aminet.net/dev/asm/TBSource.lha) | ? | PASS (2026-12-06) | 2496 | 1993-11-18 | Unknown | 04620937 | |
 | [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 1873 | 1996-09-11 | Unknown | bbfce74b | |
 | [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 1882 | 1996-09-11 | Unknown | 38e49f47 | |
