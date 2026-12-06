@@ -26,7 +26,7 @@
 | [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | ? | PASS (2026-12-06) | 183 | 2026-11-30 | 1.4 | e81c57c8 | |
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | ? | PASS (2026-12-06) | 2190 | 2021-01-25 | 1.0 | 50a33869 | |
 | [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | ? | PASS (2026-12-06) | 359 | 2026-12-02 | 1.3 | c47ff30c | |
-| [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | PASS (2022-03-28) | ? | | | Unknown | | Syntax: not tested, the link is a download page on another site, not an archive. |
+| [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | PASS (2022-03-28) | ? | | | Unknown | | |
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | ? | PASS (2026-12-06) | 6709 | 2001-04-19 | 0.9 | 2d858fa0 | |
 | [DITO41](http://aminet.net/misc/edu/DITO41.lha) | ? | PASS (2026-12-06) | 6849 | 1997-01-24 | 4.1.0 | 91aa6a44 | |
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | ? | PASS (2026-12-06) | 7197 | 1997-02-08 | 4.1.2 | 2d784b00 | |
