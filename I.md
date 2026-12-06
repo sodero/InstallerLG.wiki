@@ -94,7 +94,7 @@
 | [InstallerLG.m68kamigaos](http://aminet.net/util/sys/InstallerLG.m68kamigaos.lha) | ? | PASS (2026-12-06) | 84 | 2026-12-02 | 1.0.6 | 97c0d0b4 | |
 | [InstallerLG.ppc-amigaos](http://aminet.net/util/sys/InstallerLG.ppc-amigaos.lha) | ? | PASS (2026-12-06) | 2397 | 2026-12-02 | 1.0.6 | 801e094b | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | PASS (2018-09-19) | PASS (2026-12-06) | 5797 | 2026-12-02 | 1.0.6 | bc562d14 | |
-| [InstallerLG.src](http://aminet.net/util/sys/InstallerLG.src.lha) | ? | FAIL (2026-12-06) | 7116 | 2023-11-11 | 1.0.3 | 03eac79d | Syntax: test.askbool line 27: unexpected ')'. (+21 more) |
+| [InstallerLG.src](http://aminet.net/util/sys/InstallerLG.src.lha) | ? | PASS (2026-12-06) | 7116 | 2023-11-11 | 1.0.3 | 03eac79d | |
 | [InstallerLG.x86_64-aros](http://aminet.net/util/sys/InstallerLG.x86_64-aros.lha) | ? | PASS (2026-12-06) | 1080 | 2026-12-02 | 1.0.6 | 483305e9 | |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | FAIL (2026-12-06) | 12420 | 2001-02-22 | 1.5 pre, Feb 20, 2001 | a0357266 | Syntax: Install line 2: unexpected '/', expecting '('. |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS (2026-12-06) | 2955 | 1999-12-02 | 37.2 | e2debe79 | |
