@@ -204,7 +204,7 @@
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | ? | PASS (2026-12-06) | 10306 | 2008-09-26 | 1.75b | d2433ba3 | |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 11111 | 1996-08-10 | 4.1 | f6cc3ab0 | |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | SUCCESS (2020-03-20) | PASS (2026-12-06) | 12159 | 1998-03-21 | 1.0 | 0cce19ac | |
-| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 10418 | 1998-09-08 | | 76464464 | |
+| [Adom_020](http://aminet.net/game/role/Adom_020.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 10418 | 1998-09-08 | 0.9.9 Gamma 10 68020 | 76464464 | |
 | [Adom_040](http://aminet.net/game/role/Adom_040.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 10348 | 1998-09-08 | | fd7d90b6 | |
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 9539 | 2002-11-24 | | 2848ef12 | |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | ? | PASS (2026-12-06) | 8132 | 1997-08-18 | | 09d70e3a | |
