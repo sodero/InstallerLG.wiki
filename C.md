@@ -3,7 +3,7 @@
 | [CA36](http://aminet.net/util/wb/CA36.lha) | ? | PASS | 5234 | 1998-04-06 | 266d5469 | 2026-12-06 | |
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | ? | PASS | 8824 | 1999-04-02 | fe8b4f18 | 2026-12-06 | |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | ? | PASS | 2715 | 1998-05-15 | 7b190e90 | 2026-12-06 | |
-| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | 2587 | 1999-01-03 | e9137517 | 2026-12-05 | |
+| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS | 2588 | 1999-01-03 | e9137517 | 2026-12-06 | |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS | 2516 | 1997-11-16 | eabab6dc | 2026-12-05 | |
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS | 2392 | 1997-12-22 | eae063e8 | 2026-12-05 | |
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS | PASS | 2340 | 1999-03-24 | e06588cb | 2026-12-05 | |
