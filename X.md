@@ -7,7 +7,7 @@
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | ? | PASS | 4747 | 2001-05-15 | c61f5c56 | 2026-12-06 | |
 | [XES](http://aminet.net/text/edit/XES.lha) | ? | PASS | 2476 | 1995-08-26 | 36cfb0f2 | 2026-12-06 | |
 | [XIT](http://aminet.net/util/pack/XIT.lha) | SUCCESS | PASS | 2158 | 1997-02-05 | 86031874 | 2026-12-05 | |
-| [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | 2364 | 1997-04-25 | 71166429 | 2026-12-05 | |
+| [XLToolKitGUI](http://aminet.net/gfx/misc/XLToolKitGUI.lha) | ? | PASS | 2365 | 1997-04-25 | 71166429 | 2026-12-06 | |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | ? | PASS | 2115 | 1997-12-01 | baa75309 | 2026-12-06 | |
 | [XModule34](http://aminet.net/mus/edit/XModule34.lha) | SUCCESS | PASS | 2925 | 1995-06-21 | 193ebd63 | 2026-12-05 | |
 | [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | ? | FAIL | 692 | 2026-07-21 | d5b75f4f | 2026-12-06 | Syntax: Install line 33: unexpected PROTECT. |
@@ -41,7 +41,7 @@
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS | 20913 | 2003-10-18 | 4147a2b2 | 2026-12-05 | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | SUCCESS | PASS | 3059 | 2014-09-12 | 05d5774e | 2026-12-05 | |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | ? | PASS | 1986 | 1995-04-17 | 2e0fd6bc | 2026-12-05 | |
-| [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | 2364 | 1997-04-25 | 71166429 | 2026-12-05 | |
+| [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | SUCCESS | PASS | 2365 | 1997-04-25 | 71166429 | 2026-12-06 | |
 | [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | ? | PASS | 3582 | 2024-12-23 | aaa154b5 | 2026-12-06 | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | SUCCESS | PASS | 4018 | 2013-03-13 | c101a748 | 2026-12-05 | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | ? | PASS | 3556 | 2005-03-06 | 8fea74e1 | 2026-12-05 | |
