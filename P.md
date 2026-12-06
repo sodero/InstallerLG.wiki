@@ -104,7 +104,7 @@
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | 2112 | 1995-04-06 | b1f54756 | 2026-12-06 | |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | 5312 | 2004-01-04 | 2b9030b9 | 2026-12-06 | |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | PASS | 2158 | 1995-10-31 | e90aacba | 2026-12-06 | |
-| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | FAIL | 8277 | 1997-12-24 | 2c540144 | 2026-12-06 | Syntax: Install_PowerCache line 910: unexpected PROMPT. |
+| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | PASS | 8277 | 1997-12-24 | 2c540144 | 2026-12-06 | |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | PASS | 2113 | 1999-02-02 | 80c2db82 | 2026-12-06 | |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | ? | PASS | 2679 | 1993-09-24 | ae92d04e | 2026-12-06 | |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | ? | FAIL | 2041 | 1996-11-17 | edafff2f | 2026-12-06 | Syntax: AMINET14 line 33: unexpected SET. (+2 more) |
