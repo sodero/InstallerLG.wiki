@@ -32,7 +32,7 @@
 | [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | SUCCESS (2020-03-03) | PASS (2026-12-06) | 1894 | 1996-01-10 | Unknown | 1598a2dc | |
 | [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1865 | 1995-10-24 | Unknown | 9feea3ac | |
 | [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1898 | 1995-10-24 | Unknown | 3bb6a3e8 | |
-| [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1827 | 1995-10-24 | | ee2233eb | |
+| [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1827 | 1995-10-24 | Unknown | ee2233eb | |
 | [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | SUCCESS (2020-03-03) | PASS (2026-12-06) | 1854 | 1996-01-10 | | a589f38f | |
 | [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1832 | 1995-12-20 | | b9e7b2f6 | |
 | [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 1897 | 1995-12-20 | | f1d8d696 | |
