@@ -3,7 +3,7 @@
 | [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | ? | PASS | 3236 | 2001-05-28 | 65cb5972 | 2026-12-06 | |
 | [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | ? | PASS | 7634 | 1999-01-10 | c12f13fc | 2026-12-06 | |
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | ? | FAIL | 8115 | 1999-07-12 | 192a9f0b | 2026-12-06 | Syntax: Install_YAM line 133: unexpected '(', expecting ')'. |
-| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | ? | FAIL | 6955 | 2014-04-19 | 051827fa | 2026-12-05 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
+| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | ? | FAIL | 6956 | 2014-04-19 | 051827fa | 2026-12-06 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | ? | FAIL | 6777 | 2014-04-19 | 7961b088 | 2026-12-05 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | ? | FAIL | 6799 | 2014-04-19 | 5b494268 | 2026-12-05 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | ? | FAIL | 8434 | 2014-04-19 | 2df01172 | 2026-12-05 | Syntax: Install-YAM line 124: unexpected '(', expecting SYM or ')'. |
