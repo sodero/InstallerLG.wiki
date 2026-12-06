@@ -384,7 +384,7 @@
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | ? | PASS | 10764 | 2012-09-17 | c2e3ec79 | 2026-12-06 | |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | ? | PASS | 7579 | 1996-07-10 | f7048fb7 | 2026-12-06 | |
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | ? | PASS | 9582 | 2000-05-11 | 33a56856 | 2026-12-06 | |
-| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | 9568 | 1999-11-28 | 80828b3d | 2026-12-06 | |
+| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | ? | PASS | 9571 | 1999-11-28 | 80828b3d | 2026-12-06 | |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | ? | PASS | 9922 | 2000-07-05 | 2acbd3fc | 2026-12-06 | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | ? | PASS | 9719 | 2000-10-04 | b1dbdff1 | 2026-12-06 | |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | SUCCESS | PASS | 10461 | 1998-01-26 | bd254c46 | 2026-12-06 | |
