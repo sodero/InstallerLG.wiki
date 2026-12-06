@@ -209,7 +209,7 @@
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | PASS (2026-12-06) | 2263 | 1999-10-20 | Unknown | 88186645 | |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 3079 | 1996-06-13 | Unknown | e98d04db | |
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS (2026-12-06) | 2812 | 2002-05-05 | 1.20 | 31c3bddf | |
-| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2220 | 1999-03-08 | | 1c9d83f2 | |
+| [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2220 | 1999-03-08 | 1.8 | 1c9d83f2 | |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2120 | 1996-03-29 | | a0739ccd | |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | ? | PASS (2026-12-06) | 2216 | 1998-09-19 | | 5b2dd2b2 | |
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | ? | PASS (2026-12-06) | 2190 | 1995-02-07 | | d718adb7 | |
