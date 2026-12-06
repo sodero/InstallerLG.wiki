@@ -407,7 +407,7 @@
 | [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | ? | FAIL | 16998 | 2009-04-01 | d8d5499e | 2026-12-06 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [als_lib](http://aminet.net/util/libs/als_lib.lha) | ? | PASS | 12458 | 2000-01-16 | 6616c8c6 | 2026-12-06 | |
 | [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | ? | PASS | 8262 | 2004-01-04 | 87717390 | 2026-12-06 | |
-| [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS | 8395 | 1994-09-29 | 95022277 | 2026-12-05 | |
+| [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS | 8396 | 1994-09-29 | 95022277 | 2026-12-06 | |
 | [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS | 7856 | 1998-03-10 | 0b67309a | 2026-12-05 | |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS | 7903 | 1998-03-10 | 830f6cd5 | 2026-12-05 | |
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | 9496 | 1998-06-24 | e05aa7d1 | 2026-12-05 | |
