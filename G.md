@@ -81,7 +81,7 @@
 | [GloomReforged](http://aminet.net/game/shoot/GloomReforged.lha) | ? | PASS | 2262 | 2026-10-19 | b4b378ec | 2026-12-06 | |
 | [GloomTrainer](http://aminet.net/game/patch/GloomTrainer.lha) | ? | PASS | 2726 | 2020-05-18 | fa745e1c | 2026-12-06 | |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS | PASS | 1718 | 1997-01-17 | 318f222e | 2026-12-06 | |
-| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | 2297 | 1997-11-10 | c2d7088a | 2026-12-05 | |
+| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS | PASS | 2299 | 1997-11-10 | c2d7088a | 2026-12-06 | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS | PASS | 2698 | 1995-08-15 | 5278cc98 | 2026-12-05 | |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS | 2619 | 1995-08-15 | 89cb0378 | 2026-12-05 | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS | 2279 | 1999-11-05 | 6bc94250 | 2026-12-05 | |
