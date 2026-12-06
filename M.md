@@ -112,7 +112,7 @@
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 2854 | 1997-11-13 | 1.62 (28.10.97) | 18e649aa | |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | ? | PASS (2026-12-06) | 2080 | 2001-02-23 | 1.0 | 0262d185 | |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | ? | PASS (2026-12-06) | 2004 | 1994-04-17 | Unknown | dbacfcc8 | |
-| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2163 | 2001-05-28 | | 9486ae77 | |
+| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2163 | 2001-05-28 | 3.04 (26.05.2001) | 9486ae77 | |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2130 | 2001-05-28 | | 17b91557 | |
 | [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | ? | PASS (2026-12-06) | 2039 | 2020-12-11 | | 3d803fe8 | |
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | ? | PASS (2026-12-06) | 2142 | 2000-05-19 | | 8a95d443 | |
