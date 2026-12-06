@@ -118,7 +118,7 @@
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | ? | PASS | 1383 | 2001-10-21 | 7d1aa77e | 2026-12-06 | |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | ? | FAIL | 1352 | 1997-01-06 | e4c8e6d7 | 2026-12-06 | Binary garbage in script. Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | ? | PASS | 2336 | 2000-02-26 | cefd0f0a | 2026-12-06 | |
-| [Sensei](http://aminet.net/driver/other/Sensei.lha) | ? | PASS | 3749 | 2022-12-15 | 247ee42c | 2026-12-06 | |
+| [Sensei](http://aminet.net/driver/other/Sensei.lha) | ? | PASS | 3750 | 2022-12-15 | 247ee42c | 2026-12-06 | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | SUCCESS | PASS | 1880 | 1997-01-24 | 0ac1cf4c | 2026-12-06 | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | ? | PASS | 2252 | 1999-01-03 | 09aae34f | 2026-12-06 | |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | SUCCESS | PASS | 4350 | 1999-02-07 | 47daab92 | 2026-12-06 | |
