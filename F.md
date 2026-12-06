@@ -117,7 +117,7 @@
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | ? | PASS (2026-12-06) | 2340 | 1996-12-04 | 1.0 german | d2ab9ac7 | |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | ? | PASS (2026-12-06) | 2250 | 1998-09-26 | 1.02 | 85f3fe18 | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | SUCCESS (2020-03-10) | PASS (2026-12-06) | 2567 | 2020-03-10 | 1.0 | 009c7850 | |
-| [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | PASS (2026-12-06) | 3429 | 2001-12-15 | | 97df94a1 | |
+| [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | PASS (2026-12-06) | 3429 | 2001-12-15 | Unknown | 97df94a1 | |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | ? | PASS (2026-12-06) | 2262 | 2000-11-08 | Unknown | 361b9407 | |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS (2026-12-06) | 2769 | 1998-07-18 | | 0cc501b3 | |
 | [French](http://aminet.net/text/misc/French.lha) | ? | PASS (2026-12-06) | 2144 | 1996-05-03 | | a90e2851 | |
