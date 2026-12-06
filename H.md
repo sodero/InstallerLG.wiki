@@ -35,7 +35,7 @@
 | [HWP_Iconic](http://aminet.net/dev/hwood/HWP_Iconic.lha) | ? | PASS | 4754 | 2026-05-25 | 6aa93537 | 2026-12-06 | |
 | [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS | PASS | 9432 | 2023-05-22 | be27e142 | 2026-12-06 | |
 | [HWP_MP3Enc](http://aminet.net/dev/hwood/HWP_MP3Enc.lha) | ? | PASS | 1343 | 2026-03-10 | 412397ee | 2026-12-06 | |
-| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | PASS | 11776 | 2017-10-02 | 11dcb09a | 2026-12-05 | |
+| [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | PASS | 11777 | 2017-10-02 | 11dcb09a | 2026-12-06 | |
 | [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | ? | 8876 | 2024-10-09 | 20a9863d | 2026-12-05 | |
 | [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | PASS | 9263 | 2015-07-31 | 0c4a8a9e | 2026-12-05 | |
 | [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | PASS | 9005 | 2026-05-25 | 94c7dbbc | 2026-12-05 | |
