@@ -104,7 +104,7 @@
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? (2026-12-06) | 2255 | 1998-03-16 | 3.0.2 | d53b9456 | |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | ? | PASS (2026-12-06) | 8307 | 2006-03-19 | 1.1a | e8b23d30 | |
 | [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | ? | PASS (2026-12-06) | 8997 | 1995-09-02 | Unknown | 5d882289 | |
-| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? (2026-12-06) | 8460 | 1993-03-19 | | 195aa166 | |
+| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | ? | ? (2026-12-06) | 8460 | 1993-03-19 | Unknown | 195aa166 | |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 6644 | 2017-05-12 | | 5d06723d | |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | ? | ? (2026-12-06) | 3149 | 1998-03-16 | | 7e29d70b | |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | ? | PASS (2026-12-06) | 8255 | 1999-02-15 | | 48a06df3 | |
