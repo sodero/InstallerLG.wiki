@@ -217,7 +217,7 @@
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | ? | PASS | 2214 | 2020-11-19 | 0fb7f622 | 2026-12-06 | |
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | ? | PASS | 2115 | 1996-09-03 | d81b06d6 | 2026-12-06 | |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | ? | ? | 7204 | 2007-04-29 | 919af333 | 2026-12-06 | |
-| [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | PASS | 2844 | 1997-12-24 | 8c8d1d8c | 2026-12-06 | |
+| [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | SUCCESS | PASS | 2845 | 1997-12-24 | 8c8d1d8c | 2026-12-06 | |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | ? | PASS | 3212 | 1997-10-01 | 00b014bd | 2026-12-06 | |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | ? | PASS | 2062 | 1998-06-10 | 04c40596 | 2026-12-06 | |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | SUCCESS | PASS | 3163 | 2022-11-03 | 72ea41cc | 2026-12-06 | |
