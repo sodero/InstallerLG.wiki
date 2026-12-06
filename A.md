@@ -273,7 +273,7 @@
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | SUCCESS | PASS | 7507 | 2010-04-23 | eb8fae05 | 2026-12-06 | |
 | [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | SUCCESS | PASS | 9864 | 1996-04-30 | ae48c63d | 2026-12-06 | |
 | [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | ? | PASS | 7434 | 1995-12-07 | 402d30af | 2026-12-06 | |
-| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | PASS | 7973 | 1995-12-07 | 57143d68 | 2026-12-05 | |
+| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | SUCCESS | PASS | 7974 | 1995-12-07 | 57143d68 | 2026-12-06 | |
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | ? | PASS | 7688 | 1995-12-07 | a3b52e02 | 2026-12-05 | |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | ? | PASS | 7497 | 1995-09-12 | 2240a2b7 | 2026-12-05 | |
 | [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | ? | PASS | 7543 | 2010-11-13 | b5b1699a | 2026-12-05 | |
