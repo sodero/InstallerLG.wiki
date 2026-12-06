@@ -38,7 +38,7 @@
 | [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS | PASS | 11777 | 2017-10-02 | 11dcb09a | 2026-12-06 | |
 | [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS | PASS | 8877 | 2024-10-09 | 2b9ef64c | 2026-12-06 | |
 | [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS | PASS | 9264 | 2015-07-31 | 0c4a8a9e | 2026-12-06 | |
-| [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | PASS | 9005 | 2026-05-25 | 94c7dbbc | 2026-12-05 | |
+| [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS | PASS | 9006 | 2026-05-25 | 94c7dbbc | 2026-12-06 | |
 | [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS | PASS | 9484 | 2026-05-03 | d35b13ca | 2026-12-06 | |
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | SUCCESS | PASS | 8578 | 2023-05-22 | 37f6d790 | 2026-12-05 | |
 | [HWP_PDF](http://aminet.net/dev/hwood/HWP_PDF.lha) | ? | PASS | 1734 | 2026-03-22 | 6f20d2a1 | 2026-12-06 | |
