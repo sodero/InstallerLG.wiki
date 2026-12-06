@@ -15,7 +15,7 @@
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | ? | PASS (2026-12-06) | 2709 | 1996-01-21 | Unknown | 44cb64e6 | |
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | ? | PASS (2026-12-06) | 2045 | 1999-09-01 | 2c (Almost ready for Release) | 6b79fdf7 | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | ? | PASS (2026-12-06) | 4204 | 1998-05-11 | 1.0 | bc7fb9fa | |
-| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | PASS (2026-12-06) | 2601 | 1996-08-21 | | d89db7bd | |
+| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | ? | PASS (2026-12-06) | 2601 | 1996-08-21 | 2.12 | d89db7bd | |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | ? | PASS (2026-12-06) | 2308 | 1997-09-16 | | 293a1050 | |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 2474 | 2007-01-01 | | dd44ecc2 | |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | PASS (2026-12-06) | 3961 | 1997-07-04 | | 30baebf4 | |
