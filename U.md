@@ -54,6 +54,6 @@
 | [urltext](http://aminet.net/dev/mui/urltext.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2330 | 2002-02-08 | 15.4 | 2dba2b7e | |
 | [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | ? | PASS (2026-12-06) | 2600 | 1996-04-09 | Unknown | 24fd0f98 | |
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | ? | PASS (2026-12-06) | 2125 | 1998-07-29 | V1.30 | 5eefe136 | |
-| [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | PASS (2026-12-06) | 1735 | 1995-06-20 | | 8f349ec5 | |
+| [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | PASS (2026-12-06) | 1735 | 1995-06-20 | Unknown | 8f349ec5 | |
 | [utgv1](http://aminet.net/game/role/utgv1.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 2193 | 1993-08-04 | | 67ded9de | |
 | [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | ? | PASS (2026-12-06) | 2222 | 1999-01-14 | | 7b00f185 | |
