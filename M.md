@@ -66,7 +66,7 @@
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | ? | PASS (2026-12-06) | 2183 | 1995-10-20 | Unknown | 8c0d72b6 | |
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | ? | PASS (2026-12-06) | 7010 | 1996-12-10 | 1.01 beta FIXED ARCHIVE | af19407e | |
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | ? | PASS (2026-12-06) | 2101 | 1996-02-07 | release 1.231 including MEDPlay | 7f0a0ce7 | |
-| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2155 | 1997-02-20 | | 8c80a987 | |
+| [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2155 | 1997-02-20 | release 1.3 including MEDPlay 2. | 8c80a987 | |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2322 | 1996-05-19 | | 4012b873 | |
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | ? | PASS (2026-12-06) | 1951 | 1999-05-03 | | d37b819e | |
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | ? | PASS (2026-12-06) | 2119 | 1995-05-16 | | 7a3be9c2 | |
