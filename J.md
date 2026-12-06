@@ -3,7 +3,7 @@
 | [JFIFdt44](http://aminet.net/util/dtype/JFIFdt44.lha) | ? | PASS | 7132 | 2026-11-05 | e1b3791d | 2026-12-06 | |
 | [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | ? | FAIL | 2458 | 2016-01-24 | 74a64767 | 2026-12-06 | Unterminated (tackon). Syntax: JKFFDisp-Install line 161: unexpected '(', expecting ')'. |
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS | PASS | 2155 | 1996-05-29 | 321d24d7 | 2026-12-06 | |
-| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | FAIL | 2200 | 2001-12-30 | ddc96948 | 2026-12-05 | Syntax: Install_JPEG-Box line 32: unexpected SET. |
+| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | FAIL | 2201 | 2001-12-30 | ddc96948 | 2026-12-06 | Syntax: Install_JPEG-Box line 32: unexpected SET. |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | ? | PASS | 3770 | 2001-07-27 | d3379816 | 2026-12-05 | |
 | [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | SUCCESS | PASS | 4764 | 2002-03-31 | 5d88426c | 2026-12-05 | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | ? | PASS | 3726 | 2009-11-29 | b3548dbc | 2026-12-05 | |
