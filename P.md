@@ -151,7 +151,7 @@
 | [parent](http://aminet.net/util/dopus/parent.lha) | ? | PASS (2026-12-06) | 2366 | 2002-11-06 | 1.1 | 21168087 | |
 | [parserutils](http://aminet.net/util/libs/parserutils.lha) | ? | PASS (2026-12-06) | 2605 | 2012-04-08 | 1.5 (0.1.1) | da73fe15 | |
 | [pasmo](http://aminet.net/dev/cross/pasmo.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 3094 | 2010-10-17 | 0.6.0.20070113.0 | de6be270 | |
-| [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS (2026-12-06) | 1856 | 1995-06-20 | | a04e33b4 | |
+| [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | ? | PASS (2026-12-06) | 1856 | 1995-06-20 | Unknown | a04e33b4 | |
 | [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | ? | PASS (2026-12-06) | 2156 | 1997-05-12 | | 234ef5a8 | |
 | [pbill36](http://aminet.net/comm/misc/pbill36.lha) | ? | PASS (2026-12-06) | 2153 | 1997-12-30 | | b058ae73 | |
 | [pccard](http://aminet.net/util/libs/pccard.lha) | ? | PASS (2026-12-06) | 5733 | 2024-12-24 | | 34d25edb | |
