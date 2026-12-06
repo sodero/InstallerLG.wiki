@@ -147,7 +147,7 @@
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | ? | PASS (2026-12-06) | 340 | 2026-11-20 | 0.11 | 0130f8cd | |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | ? | PASS (2026-12-06) | 424 | 2026-10-15 | 3.5 | a93814a7 | |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | ? | PASS (2026-12-06) | 292 | 2026-10-25 | 1.0 | 776b7e9b | |
-| [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | ? | PASS (2026-12-06) | 16728 | 2026-10-07 | | 1b4ae4d7 | |
+| [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | ? | PASS (2026-12-06) | 16728 | 2026-10-07 | 3.4.0 | 1b4ae4d7 | |
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | ? | PASS (2026-12-06) | 971 | 2026-03-30 | 0.8.3 | e4448027 | |
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | ? | PASS (2026-12-06) | 290 | 2026-10-13 | | ac795575 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | PASS (2026-12-06) | 3094 | 2024-01-03 | | c2c3f5c9 | |
