@@ -178,7 +178,7 @@
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | PASS | 3719 | 2001-11-01 | 2e1fdc07 | 2026-12-06 | |
 | [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | ? | PASS | 4448 | 2025-04-21 | 81d32b08 | 2026-12-06 | |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | ? | ? | | | | | |
-| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | 2535 | 2000-01-22 | e61a4324 | 2026-12-05 | |
+| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | SUCCESS | PASS | 2536 | 2000-01-22 | e61a4324 | 2026-12-06 | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | SUCCESS | PASS | 2139 | 1997-04-26 | a05b8ba0 | 2026-12-05 | |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | SUCCESS | PASS | 2796 | 2020-03-18 | 353f21eb | 2026-12-06 | |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | SUCCESS | PASS | 3756 | 1997-07-09 | 470b65eb | 2026-12-05 | |
