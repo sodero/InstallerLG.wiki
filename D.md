@@ -114,7 +114,7 @@
 | Deluxe Music 2 | SUCCESS (2019-11-11) | ? | | | | | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS (2026-12-06) | 3379 | 2006-05-22 | 2.43 | 3b619865 | |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | ? | PASS (2026-12-06) | 7860 | 2002-05-25 | Unknown | 6cd60bc7 | |
-| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2908 | 2002-06-02 | | 8c7ed083 | |
+| [Detris](http://aminet.net/game/wb/Detris.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2908 | 2002-06-02 | 3.2beta3 | 8c7ed083 | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | SUCCESS (2020-03-10) | PASS (2026-12-06) | 2914 | 2021-01-25 | | 03720dea | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | ? | PASS (2026-12-06) | 2148 | 1995-11-05 | | b1e3090c | |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | ? | PASS (2026-12-06) | 2376 | 1995-02-13 | | 1be4e732 | |
