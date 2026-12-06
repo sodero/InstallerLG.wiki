@@ -102,7 +102,7 @@
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | ? | FAIL (2026-12-06) | 7829 | 1996-05-12 | Unknown | 0fb6d974 | (set a "a" "b" "c") Syntax: Register line 7: unexpected STR, expecting SYM or ')' at '"Installer program to create a regist...'. |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2295 | 1998-03-08 | 4.1 | 8c4cd66c | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | ? | PASS (2026-12-06) | 6896 | 2001-12-17 | 0.94 | 6dcc8b1a | |
-| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | ? | PASS (2026-12-06) | 7500 | 1994-02-06 | | 5930d0ae | |
+| [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | ? | PASS (2026-12-06) | 7500 | 1994-02-06 | Unknown | 5930d0ae | |
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | ? | PASS (2026-12-06) | 2527 | 2000-05-07 | 0.9 (07.05.00) | f80b2006 | |
 | [AT](http://aminet.net/util/time/AT.lha) | ? | PASS (2026-12-06) | 8674 | 2000-01-03 | 1.1b | ec8ab03f | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | ? | PASS (2026-12-06) | 8447 | 1994-11-01 | | d06b9fbd | |
