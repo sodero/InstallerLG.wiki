@@ -27,7 +27,7 @@
 | [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS | 1930 | 1998-05-26 | 7391e607 | 2026-12-06 | |
 | [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS | 1918 | 1998-05-28 | 8a8a5fd5 | 2026-12-06 | |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS | 1937 | 1998-05-28 | 39656e39 | 2026-12-06 | |
-| [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | PASS | 1970 | 1998-05-28 | 43367503 | 2026-12-05 | |
+| [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | ? | PASS | 1971 | 1998-05-28 | 43367503 | 2026-12-06 | |
 | [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | ? | PASS | 1927 | 1998-05-28 | 20b7a5ef | 2026-12-06 | |
 | [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | PASS | 1945 | 1998-05-28 | f9b884a9 | 2026-12-06 | |
 | [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS | PASS | 8631 | 1997-12-24 | bb941e9d | 2026-12-06 | |
