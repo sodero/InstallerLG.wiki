@@ -79,7 +79,7 @@
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | PASS (2026-12-06) | 2154 | 1995-11-12 | Unknown | ce1cccc6 | |
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2920 | 1997-05-26 | Unknown | 6bb8062b | |
 | [PicShow](http://aminet.net/gfx/show/PicShow.lha) | SUCCESS (2020-07-19) | PASS (2026-12-06) | 4882 | 2003-07-20 | 1.29 | 8fc82482 | |
-| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | ? | PASS (2026-12-06) | 61520 | 1999-11-17 | | 0146d4a2 | |
+| [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | ? | PASS (2026-12-06) | 61521 | 1999-11-17 | 2.0 | 0146d4a2 | |
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS (2026-12-06) | 5880 | 1997-08-31 | | d9672c5e | |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | PASS (2026-12-06) | 2015 | 1996-09-07 | | 3ffd167a | |
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | PASS (2026-12-06) | 3573 | 1997-12-01 | | f69a57ac | |
