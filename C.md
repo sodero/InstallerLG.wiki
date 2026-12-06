@@ -126,7 +126,7 @@
 | [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | ? | PASS | 7973 | 1996-12-06 | 9dadc3b5 | 2026-12-06 | |
 | [CubicIDE_HW100](http://aminet.net/dev/hwood/CubicIDE_HW100.lha) | ? | PASS | 3964 | 2023-03-13 | 33389424 | 2026-12-06 | |
 | [CubicIDE_HW110](http://aminet.net/dev/hwood/CubicIDE_HW110.lha) | ? | PASS | 1525 | 2026-01-26 | 80dff678 | 2026-12-06 | |
-| [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | SUCCESS | PASS | 8201 | 2019-03-19 | 5231e45e | 2026-12-05 | |
+| [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | SUCCESS | PASS | 8202 | 2019-03-19 | 5231e45e | 2026-12-06 | |
 | [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | ? | PASS | 5953 | 2021-04-14 | 39d5f00e | 2026-12-06 | |
 | [CubicIDE_HW91](http://aminet.net/dev/hwood/CubicIDE_HW91.lha) | ? | PASS | 4516 | 2022-05-09 | 5319520c | 2026-12-06 | |
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | ? | FAIL | 8199 | 1999-09-10 | 7560d9d8 | 2026-12-05 | Syntax: Install Cut'n'Paste line 284: unexpected QUIET. |
