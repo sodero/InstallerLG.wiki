@@ -175,7 +175,7 @@
 | [amisync](http://aminet.net/comm/net/amisync.lha) | ? | PASS | 1031 | 2026-10-23 | 4b6fbf8a | 2026-12-06 | |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | ? | PASS | 323 | 2026-09-07 | b0c5c190 | 2026-12-06 | |
 | [arbor](http://aminet.net/util/dir/arbor.lha) | ? | PASS | 790 | 2026-08-30 | 714feca7 | 2026-12-06 | |
-| [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | ? | PASS | 4972 | 2021-01-21 | f5fe5406 | 2026-12-06 | |
+| [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | ? | PASS | 4974 | 2021-01-21 | f5fe5406 | 2026-12-06 | |
 | [atop](http://aminet.net/util/moni/atop.lha) | ? | PASS | 732 | 2026-10-09 | c78ee47d | 2026-12-06 | |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | SUCCESS | PASS | 11631 | 2026-07-30 | 87371036 | 2026-12-06 | |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | SUCCESS | PASS | 7639 | 1999-08-18 | 28744fec | 2026-12-06 | |
