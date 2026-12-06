@@ -100,7 +100,7 @@
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | SUCCESS | PASS | 2251 | 1999-05-20 | f79c573b | 2026-12-06 | |
 | [rebound](http://aminet.net/game/actio/rebound.lha) | ? | PASS | 2712 | 1997-04-24 | 762eb47a | 2026-12-06 | |
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS | 2027 | 1996-03-07 | c871d82f | 2026-12-06 | |
-| [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | 2487 | 1997-10-11 | 86f37033 | 2026-12-06 | |
+| [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS | 2488 | 1997-10-11 | 86f37033 | 2026-12-06 | |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS | 2799 | 2012-09-25 | eba06203 | 2026-12-06 | |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS | 6605 | 1996-03-08 | 3aabe589 | 2026-12-06 | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS | 2421 | 1997-01-17 | e00cee6c | 2026-12-06 | |
