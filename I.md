@@ -115,7 +115,7 @@
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | ? | PASS (2026-12-06) | 3566 | 1996-05-21 | 2.0 | fb3c8ba2 | |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | ? | PASS (2026-12-06) | 7816 | 2006-06-26 | 6.0 | b0328f30 | |
 | [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | ? | ? (2026-12-06) | 7689 | 2006-06-26 | 6.0 | 7ef55fdb | |
-| [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | PASS (2026-12-06) | 7670 | 2006-06-26 | | cefb4874 | |
+| [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | ? | PASS (2026-12-06) | 7670 | 2006-06-26 | 6.0 | cefb4874 | |
 | [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | ? | ? (2026-12-06) | 8217 | 2006-06-26 | | 38c87a26 | |
 | [iGame](http://aminet.net/util/misc/iGame.lha) | ? | PASS (2026-12-06) | 10972 | 2026-05-03 | | 964462bf | |
 | [iGame-v2.1](http://aminet.net/util/misc/iGame-v2.1.lha) | ? | PASS (2026-12-06) | 4489 | 2022-06-05 | | 9fe1012a | |
