@@ -69,7 +69,7 @@
 | [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | ? | PASS (2026-12-06) | 2471 | 1999-10-26 | 4.0 | 1d99f01f | |
 | [STFax4](http://aminet.net/comm/misc/STFax4.lha) | ? | PASS (2026-12-06) | 4007 | 2003-10-25 | 4.0 | 2bb4e740 | |
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | ? | PASS (2026-12-06) | 5957 | 1999-01-10 | V1.01 | 9b5095b2 | |
-| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS (2026-12-06) | 6010 | 1999-01-10 | | 1e68ce2b | |
+| [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | ? | PASS (2026-12-06) | 6010 | 1999-01-10 | 1.04 | 1e68ce2b | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | ? | PASS (2026-12-06) | 1951 | 2000-01-27 | Unknown | 70dbbafe | |
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | PASS (2026-12-06) | 5690 | 2009-04-08 | | 193fb7eb | |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2896 | 1999-04-23 | | bdf73af9 | |
