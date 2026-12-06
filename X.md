@@ -18,7 +18,7 @@
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | ? | PASS | 3592 | 2000-04-13 | a693a729 | 2026-12-06 | |
 | [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | ? | PASS | 1871 | 1996-03-25 | 67d708a4 | 2026-12-06 | |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | ? | PASS | 2125 | 1998-03-25 | e60f594c | 2026-12-06 | |
-| [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | PASS | 2024 | 1996-05-14 | 6c6ad4cb | 2026-12-05 | |
+| [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | ? | PASS | 2026 | 1996-05-14 | 6c6ad4cb | 2026-12-06 | |
 | [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | SUCCESS | PASS | 2101 | 1997-08-31 | 63cc352e | 2026-12-05 | |
 | [xFX](http://aminet.net/util/arc/xFX.lha) | SUCCESS | PASS | 3633 | 1998-04-30 | 0e346683 | 2026-12-05 | |
 | [xSysInfo](http://aminet.net/util/moni/xSysInfo.lha) | ? | PASS | 2328 | 2026-10-07 | 68222971 | 2026-12-06 | |
