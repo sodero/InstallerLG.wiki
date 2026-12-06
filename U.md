@@ -23,7 +23,7 @@
 | [UmutTarlalari](http://aminet.net/game/patch/UmutTarlalari.lha) | ? | PASS (2026-12-06) | 151 | 2026-11-24 | 1.0 | 1637ba38 | |
 | [UnRAR_FR](http://aminet.net/util/arc/UnRAR_FR.lha) | ? | PASS (2026-12-06) | 2537 | 2020-12-11 | 5.90 | eb327ee1 | |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS (2026-12-06) | 2608 | 1998-02-17 | 40.4 | bbc2d599 | |
-| [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS (2026-12-06) | 2564 | 1997-06-06 | | c17655ed | |
+| [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS (2026-12-06) | 2564 | 1997-06-06 | 1.8 | c17655ed | |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | ? | PASS (2026-12-06) | 2431 | 1999-09-10 | | 13a3ba6a | |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | ? | PASS (2026-12-06) | 2490 | 2000-07-05 | | 0b1c1b1b | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | ? | PASS (2026-12-06) | 2146 | 1996-09-02 | | 3836f465 | |
