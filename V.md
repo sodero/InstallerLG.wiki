@@ -70,7 +70,7 @@
 | [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 6171 | 2025-09-28 | 0.9h patch2 | 0a75cf9d | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | ? | PASS (2026-12-06) | 4205 | 2025-09-28 | 0.9h patch2 | fa69ea0f | |
 | [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | SUCCESS (2020-03-12) | PASS (2026-12-06) | 4465 | 2025-09-28 | 0.9h patch2 | 7fe779c4 | |
-| [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | ? | PASS (2026-12-06) | 3716 | 2022-04-17 | | 7f3891f1 | |
+| [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | ? | PASS (2026-12-06) | 3716 | 2022-04-17 | 0.9h patch 2 | 7f3891f1 | |
 | [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | ? | PASS (2026-12-06) | 3741 | 2022-04-17 | | ac9b09db | |
 | [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 12475 | 2022-06-19 | | ec734d71 | |
 | [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | ? | PASS (2026-12-06) | 8920 | 2022-06-19 | | 88159486 | |
