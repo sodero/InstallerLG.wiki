@@ -63,7 +63,7 @@
 | [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | ? | PASS | 1707 | 1995-09-02 | b3980fcf | 2026-12-06 | |
 | [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | ? | PASS | 1733 | 1995-09-17 | bf99d773 | 2026-12-06 | |
 | [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | ? | PASS | 1712 | 1995-09-17 | d6ff6b4a | 2026-12-06 | |
-| [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | ? | PASS | 1704 | 1995-09-17 | 8e22445a | 2026-12-05 | |
+| [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | ? | PASS | 1705 | 1995-09-17 | 8e22445a | 2026-12-06 | |
 | [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | ? | PASS | 1737 | 1995-09-17 | 1158fa88 | 2026-12-05 | |
 | [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | ? | FAIL | 1733 | 1995-09-17 | 1415406e | 2026-12-05 | Syntax: HotHelp 3 line 351: unexpected CAT. |
 | [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | ? | PASS | 1719 | 1995-12-11 | 0b0f2bc6 | 2026-12-05 | |
