@@ -40,7 +40,7 @@
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS (2026-12-06) | 2613 | 2003-04-09 | Unknown | a399cfd9 | |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS (2026-12-06) | 3865 | 1993-07-20 | Unknown | 5f025a0d | |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL (2026-12-06) | 3359 | 1998-03-20 | 2.0 | acc6d37a | Syntax: installation line 71: unexpected INFOS. |
-| [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | PASS (2026-12-06) | 2355 | 2002-10-13 | | 5728af64 | |
+| [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | ? | PASS (2026-12-06) | 2355 | 2002-10-13 | 1.4ß | 5728af64 | |
 | [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | ? | PASS (2026-12-06) | 2772 | 2002-10-13 | | bc9a510e | |
 | [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | ? | PASS (2026-12-06) | 2595 | 2002-10-13 | | a64686bc | |
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | ? | PASS (2026-12-06) | 2522 | 2002-12-22 | | 32a4609d | |
