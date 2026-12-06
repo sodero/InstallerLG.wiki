@@ -181,7 +181,7 @@
 | [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | ? | PASS (2026-12-06) | 6181 | 1995-11-06 | Unknown | 6f5d96df | |
 | [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | ? | PASS (2026-12-06) | 6099 | 1995-11-16 | Unknown | f2847cfb | |
 | [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | ? | PASS (2026-12-06) | 5286 | 1996-04-02 | Unknown | 385cbbfe | |
-| [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | ? | PASS (2026-12-06) | 5374 | 1996-07-02 | | eb168789 | |
+| [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | ? | PASS (2026-12-06) | 5374 | 1996-07-02 | Unknown | eb168789 | |
 | [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | ? | PASS (2026-12-06) | 5393 | 1996-08-01 | | 40a6031c | |
 | [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | ? | PASS (2026-12-06) | 5272 | 1996-08-17 | | a34baae5 | |
 | [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | ? | PASS (2026-12-06) | 5291 | 1996-09-03 | | 87037005 | |
