@@ -39,7 +39,7 @@
 | [CP](http://aminet.net/misc/kids/CP.lha) | ? | PASS | 8206 | 1998-04-19 | cb7b5141 | 2026-12-06 | |
 | [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | SUCCESS | PASS | 7756 | 2015-03-27 | 03f3b4dd | 2026-12-06 | |
 | [CV101](http://aminet.net/util/boot/CV101.lha) | SUCCESS | PASS | 2106 | 1995-08-14 | fa2f1950 | 2026-12-06 | |
-| [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | 2255 | 2002-11-06 | 42c22341 | 2026-12-05 | |
+| [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | 2256 | 2002-11-06 | 42c22341 | 2026-12-06 | |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | 2184 | 1996-11-15 | 148875ae | 2026-12-05 | |
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | 2281 | 1998-02-25 | cb423734 | 2026-12-05 | |
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | 2318 | 1998-11-17 | 5ede284e | 2026-12-05 | |
