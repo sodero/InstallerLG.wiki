@@ -82,7 +82,7 @@
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | ? | PASS (2026-12-06) | 2434 | 2003-08-24 | 2.01.10 | 88f7416c | |
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | ? | PASS (2026-12-06) | 2539 | 1999-02-08 | Release II Version 0.5 (beta) | a2e0affc | |
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | ? | PASS (2026-12-06) | 4175 | 2012-09-26 | 1.6 | 127d2d44 | |
-| [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS (2026-12-06) | 6671 | 2012-09-26 | | 547275b8 | |
+| [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | ? | PASS (2026-12-06) | 6671 | 2012-09-26 | 4.1 | 547275b8 | |
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 368 | 2026-11-29 | 45.3 | 6c70f08e | |
 | [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | ? | PASS (2026-12-06) | 268 | 2026-11-29 | | 04fffe70 | |
 | [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | ? | PASS (2026-12-06) | 260 | 2026-11-29 | | 325387da | |
