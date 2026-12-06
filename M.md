@@ -280,7 +280,7 @@
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS (2026-12-06) | 3074 | 1999-08-31 | 0.36.2 | d6cc44a1 | |
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS (2026-12-06) | 3538 | 1999-11-17 | 0.36.8 | e8157618 | |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS (2026-12-06) | 2292 | 1995-05-18 | Unknown | ad608db7 | |
-| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL (2026-12-06) | 2211 | 2000-05-20 | Unknown | 595dd75f | Syntax: Install line 47: unexpected SYM, expecting '(' or ')' at '#datatype'. |
+| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL (2026-12-06) | 2211 | 2000-05-20 | Unknown | 595dd75f | Syntax: Install line 47: three arguments to (tackon), which takes two (the Commodore Installer stops there too, with "Too many arguments", when removing). |
 | [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | PASS (2026-12-06) | 2554 | 2000-05-17 | 1.42 | ceda8d1a | |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | PASS (2026-12-06) | 1992 | 1997-08-22 | Unknown | 3b90c7c3 | |
 | [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | ? | PASS (2026-12-06) | 249 | 2026-11-15 | 1.0 | abfe7c5f | |
