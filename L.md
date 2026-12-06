@@ -80,7 +80,7 @@
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 2343 | 2016-08-18 | 3.2 | e6804d74 | |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | ? | PASS (2026-12-06) | 2072 | 1996-06-06 | Unknown | ba9e3b0c | |
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | ? | PASS (2026-12-06) | 1907 | 2000-06-21 | 1.5 | 3815c8e5 | |
-| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS (2026-12-06) | 2262 | 1997-02-27 | | d1c3ce67 | |
+| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | ? | PASS (2026-12-06) | 2262 | 1997-02-27 | 2.0 | d1c3ce67 | |
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS (2026-12-06) | 2246 | 1998-06-20 | | 60861584 | |
 | [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS (2026-12-06) | 2635 | 2011-12-15 | | 983fffb7 | |
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS (2026-12-06) | 2539 | 2010-09-17 | | 4f0197e6 | |
