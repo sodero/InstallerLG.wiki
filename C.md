@@ -28,7 +28,7 @@
 | [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 6686 | 2000-03-04 | 1.25 | f7bfd6a6 | |
 | [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | ? | PASS (2026-12-06) | 9694 | 1997-03-09 | Unknown | e7c50394 | |
 | [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | ? | PASS (2026-12-06) | 10414 | 1999-04-10 | Unknown | 2896a8d8 | |
-| [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | ? | FAIL (2026-12-06) | 10033 | 1999-04-10 | Unknown | b65a42ba | Syntax: CyberGraphX_Update line 508: unexpected BACK, expecting SYM or DEFAULT. |
+| [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | ? | PASS (2026-12-06) | 10033 | 1999-04-10 | Unknown | b65a42ba | |
 | [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | ? | PASS (2026-12-06) | 2020 | 1996-02-27 | Unknown | c4c92d11 | |
 | [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | ? | PASS (2026-12-06) | 2187 | 1998-01-07 | Unknown | 50a1290f | |
 | [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | PASS (2019-09-16) | PASS (2026-12-06) | 3313 | 2006-02-03 | 34.3 | e414354c | |
