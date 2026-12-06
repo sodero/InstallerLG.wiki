@@ -323,7 +323,7 @@
 | [silver_1](http://aminet.net/game/role/silver_1.lha) | ? | PASS (2026-12-06) | 2422 | 1997-10-29 | 0.29 (23.10.97) | 2c73edfc | |
 | [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 4460 | 2000-02-23 | 1.2 | 45b53b52 | |
 | [size10](http://aminet.net/util/sys/size10.lha) | ? | PASS (2026-12-06) | 2249 | 1994-11-18 | Unknown | d4f98978 | |
-| [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS (2026-12-06) | 2410 | 1996-01-23 | | ec15b5c4 | |
+| [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | ? | PASS (2026-12-06) | 2410 | 1996-01-23 | 37.51 | ec15b5c4 | |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS (2026-12-06) | 1981 | 1993-12-02 | | 113610a2 | |
 | [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS (2026-12-06) | 1979 | 1993-12-02 | | b4f59c4e | |
 | [smb2fs.i386-aros](http://aminet.net/disk/misc/smb2fs.i386-aros.lha) | ? | PASS (2026-12-06) | 2492 | 2025-06-27 | | 302535fb | |
