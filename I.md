@@ -150,7 +150,7 @@
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 6396 | 1995-06-20 | Unknown | 58c89f57 | |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | ? | PASS (2026-12-06) | 2087 | 1995-12-01 | Unknown | 20a3fd42 | |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | ? | PASS (2026-12-06) | 7101 | 2013-04-21 | 1.1 | c96a2cb1 | |
-| [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS (2026-12-06) | 3145 | 2007-03-14 | | 373808cb | |
+| [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS (2026-12-06) | 3145 | 2007-03-14 | 2.11 | 373808cb | |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS (2026-12-06) | 3148 | 2009-03-24 | | 359de026 | |
 | [iris](http://aminet.net/comm/mail/iris.lha) | ? | PASS (2026-12-06) | 2814 | 2000-12-03 | | a6a9969a | |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | PASS (2026-12-06) | 2201 | 1995-09-22 | | 1ed03a26 | |
