@@ -12,7 +12,7 @@
 | [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | ? | PASS | 2637 | 2026-10-05 | 3bc1bdf8 | 2026-12-06 | |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | SUCCESS | ? | | | | | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | ? | PASS | 2258 | 1995-04-11 | 725335fd | 2026-12-06 | |
-| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS | 2059 | 1995-01-29 | 291d4e78 | 2026-12-05 | |
+| [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | ? | PASS | 2062 | 1995-01-29 | 291d4e78 | 2026-12-06 | |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | ? | PASS | 2487 | 2004-02-22 | 21bedd63 | 2026-12-05 | |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | ? | PASS | 651 | 2026-10-07 | f6fc96ef | 2026-12-06 | |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | ? | PASS | 411 | 2026-11-30 | 222bc192 | 2026-12-06 | |
