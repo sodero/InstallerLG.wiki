@@ -23,7 +23,7 @@
 | [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | SUCCESS (2020-08-03) | PASS (2026-12-06) | 2600 | 1997-05-21 | 2.4 | 1947a08b | |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | SUCCESS (2018-10-25) | PASS (2026-12-06) | 5406 | 2018-01-18 | 7.18 | 0aa62aa3 | |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | ? | PASS (2026-12-06) | 2106 | 1995-08-15 | Unknown | 159c71b9 | |
-| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2430 | 1998-07-08 | | 8791df7f | |
+| [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2430 | 1998-07-08 | 3.12 | 8791df7f | |
 | [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | ? | PASS (2026-12-06) | 1931 | 1998-05-26 | | 7391e607 | |
 | [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | ? | PASS (2026-12-06) | 1921 | 1998-05-28 | | 8a8a5fd5 | |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | ? | PASS (2026-12-06) | 1940 | 1998-05-28 | | 39656e39 | |
