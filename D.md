@@ -137,7 +137,7 @@
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | SUCCESS | PASS | 5980 | 1995-10-13 | 987688da | 2026-12-06 | |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | 2420 | 2002-09-01 | 032f679f | 2026-12-06 | |
 | [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | 6242 | 2020-03-21 | 9f9bee25 | 2026-12-06 | |
-| [DiskMimic](http://aminet.net/disk/misc/DiskMimic.lha) | ? | PASS | 3542 | 2021-06-30 | 6fcc3d4f | 2026-12-06 | |
+| [DiskMimic](http://aminet.net/disk/misc/DiskMimic.lha) | ? | PASS | 3543 | 2021-06-30 | 6fcc3d4f | 2026-12-06 | |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS | 6711 | 1996-05-27 | 06247dfa | 2026-12-05 | |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | PASS | 7074 | 2020-03-23 | 9ddd36cc | 2026-12-05 | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | ? | FAIL | 18106 | 2014-02-08 | a1cb9aa3 | 2026-12-05 | Syntax: MakeBoot line 206: unexpected SYM, expecting ')' at 'localecode'. |
