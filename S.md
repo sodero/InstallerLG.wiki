@@ -311,7 +311,7 @@
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | ? | PASS | 1880 | 1996-11-24 | f5a171a0 | 2026-12-06 | |
 | [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | ? | PASS | 2868 | 2000-02-26 | 2af492cf | 2026-12-06 | |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | SUCCESS | PASS | 2479 | 1995-06-28 | 2496d391 | 2026-12-06 | |
-| [sguard](http://aminet.net/util/time/sguard.lha) | ? | PASS | 2261 | 1999-03-19 | ad0d4b88 | 2026-12-06 | |
+| [sguard](http://aminet.net/util/time/sguard.lha) | ? | PASS | 2262 | 1999-03-19 | ad0d4b88 | 2026-12-06 | |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | ? | PASS | 1756 | 1995-06-20 | 6c99e149 | 2026-12-06 | |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | ? | PASS | 1960 | 1996-10-15 | c03820ec | 2026-12-06 | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | ? | PASS | 1969 | 1996-08-16 | c9d64bdf | 2026-12-06 | |
