@@ -8,7 +8,7 @@
 | [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | ? | PASS (2026-12-06) | 2216 | 2025-06-24 | 1.30 | b4dc4c87 | |
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 3405 | 1998-11-07 | 3.20 | 01b2e904 | |
 | [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | ? | PASS (2026-12-06) | 2702 | 2026-03-22 | 1.15 | f407cdbc | |
-| [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | ? | PASS (2026-12-06) | 3545 | 2026-03-22 | | 9c139142 | |
+| [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | ? | PASS (2026-12-06) | 3545 | 2026-03-22 | 1.15 | 9c139142 | |
 | [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | ? | PASS (2026-12-06) | 790 | 2026-03-22 | | 082f172f | |
 | [LHArchiver_OS4](http://aminet.net/util/arc/LHArchiver_OS4.lha) | ? | PASS (2026-12-06) | 2679 | 2026-03-22 | | 978d421e | |
 | [LHArchiver_WOS](http://aminet.net/util/arc/LHArchiver_WOS.lha) | ? | PASS (2026-12-06) | 2544 | 2026-03-22 | | 4d24fdda | |
