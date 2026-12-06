@@ -201,7 +201,7 @@
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | ? | FAIL (2026-12-06) | 1984 | 1996-06-03 | Unknown | 077eace4 | (startup) second argument. Syntax: Install_Pine line 148: unexpected SYM, expecting '(' or ')' at 'pine-install'. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS (2026-12-06) | 2048 | 1998-06-02 | 40.4 | 454e3ea5 | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | PASS (2026-12-06) | 8739 | 2004-06-27 | 5.17 (15.11.03) | bc646c82 | |
-| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2947 | 2018-12-21 | | c18cea4f | |
+| [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2947 | 2018-12-21 | 53.4 | c18cea4f | |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | PASS (2026-12-06) | 1970 | 1996-12-18 | | 45012f69 | |
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | PASS (2026-12-06) | 2701 | 1996-12-18 | | 16b62a96 | |
 | [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS (2026-12-06) | 2230 | 1999-04-09 | | 62b852fe | |
