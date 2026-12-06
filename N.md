@@ -11,7 +11,7 @@
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | ? | PASS (2026-12-06) | 2104 | 1995-02-07 | 1.0 | ec002b53 | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1877 | 1995-07-05 | Unknown | 04e64ec5 | |
 | [NetFS](http://aminet.net/package/comm/net/NetFS-revised) | SUCCESS (2022-06-13) | ? | | | | | |
-| [NetFS-revised](http://aminet.net/comm/net/NetFS-revised.lha) | ? | PASS (2026-12-06) | 6280 | 2026-09-10 | | 1f558c2a | |
+| [NetFS-revised](http://aminet.net/comm/net/NetFS-revised.lha) | ? | PASS (2026-12-06) | 6280 | 2026-09-10 | 3.5 | 1f558c2a | |
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | ? | PASS (2026-12-06) | 2300 | 1996-10-10 | | 5ee10974 | |
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | ? | PASS (2026-12-06) | 2224 | 1996-12-24 | | f377f680 | |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 2852 | 2026-11-09 | | 3ca48855 | |
