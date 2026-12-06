@@ -261,7 +261,7 @@
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | PASS (2026-12-06) | 2438 | 1994-08-17 | Unknown | fd07d4cb | |
 | [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS (2026-12-06) | 1904 | 1999-06-27 | SuperToto_New Demo Version 1.8 | b97560fc | |
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | PASS (2026-12-06) | 2544 | 2001-01-31 | SuperToto_New Demo Version 1.9.3 | 350bbc9d | |
-| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | PASS (2026-12-06) | 1764 | 1999-07-02 | | c3e287b1 | |
+| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | PASS (2026-12-06) | 1764 | 1999-07-02 | Unknown | c3e287b1 | |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS (2026-12-06) | 1696 | 1999-07-02 | Unknown | c6b7b9e1 | |
 | [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | ? | PASS (2026-12-06) | 1671 | 1998-08-24 | | 8814759b | |
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | ? | PASS (2026-12-06) | 2075 | 2002-07-25 | | 33e32bd9 | |
