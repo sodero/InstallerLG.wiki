@@ -98,7 +98,7 @@
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | ? | PASS | 1985 | 1998-05-08 | 2685aa65 | 2026-12-06 | |
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | ? | PASS | 2601 | 1995-07-08 | d9c8660c | 2026-12-06 | |
 | [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | ? | PASS | 2151 | 1996-03-29 | 8772846f | 2026-12-06 | |
-| [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | PASS | 2208 | 1997-09-08 | 020c5a56 | 2026-12-06 | |
+| [wkutils](http://aminet.net/util/cli/wkutils.lha) | SUCCESS | PASS | 2209 | 1997-09-08 | 020c5a56 | 2026-12-06 | |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | ? | FAIL | 1942 | 1995-08-08 | 6ecbd4de | 2026-12-06 | Syntax: WOF_Install line 411: unexpected STR, expecting '(' or ')' at '"Install"'. |
 | [wordcount.i386-aros](http://aminet.net/util/cli/wordcount.i386-aros.lha) | ? | PASS | 2162 | 2021-01-25 | 67769d1c | 2026-12-06 | |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | ? | PASS | 2284 | 1996-11-24 | 68ced324 | 2026-12-06 | |
