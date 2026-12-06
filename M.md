@@ -347,7 +347,7 @@
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS | 2487 | 1994-10-01 | 5c1a1d2f | 2026-12-06 | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS | 2291 | 2002-04-23 | c5492bf6 | 2026-12-06 | |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL | 2509 | 1998-09-30 | e43b8d0f | 2026-12-06 | Syntax: Configure CD-ROM line 116: unexpected '(', expecting SYM or ')'. |
-| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | 2787 | 2002-06-16 | 1cd428eb | 2026-12-05 | |
+| [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | 2788 | 2002-06-16 | 1cd428eb | 2026-12-06 | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | 2237 | 2002-06-16 | d160a416 | 2026-12-05 | |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | 2596 | 2006-02-03 | f0e33129 | 2026-12-05 | |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | 2789 | 2006-02-03 | f7fb3d4e | 2026-12-05 | |
