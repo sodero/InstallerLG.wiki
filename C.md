@@ -182,7 +182,7 @@
 | [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | ? | PASS (2026-12-06) | 2501 | 1997-04-25 | 2.1 | 94f3df8c | |
 | [cdp505](http://aminet.net/disk/misc/cdp505.lzh) | ? | PASS (2026-12-06) | 2061 | 2023-05-17 | Unknown | 11831c21 | |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | ? | PASS (2026-12-06) | 3103 | 1993-06-13 | Unknown | 2935ffb9 | |
-| [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | PASS (2026-12-06) | 9732 | 2012-07-24 | | 0d8d0b88 | |
+| [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | ? | PASS (2026-12-06) | 9732 | 2012-07-24 | 52.7 | 0d8d0b88 | |
 | [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 10472 | 2014-01-07 | | 9d09395c | |
 | [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | ? | PASS (2026-12-06) | 8323 | 1995-11-29 | | a6c00788 | |
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | ? | FAIL (2026-12-06) | 2541 | 1996-08-15 | | 367e3cac | Syntax: Install line 415: unexpected NOREQ. |
