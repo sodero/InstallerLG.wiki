@@ -120,7 +120,7 @@
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | ? | PASS (2026-12-06) | 3429 | 2001-12-15 | Unknown | 97df94a1 | |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | ? | PASS (2026-12-06) | 2262 | 2000-11-08 | Unknown | 361b9407 | |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | ? | PASS (2026-12-06) | 2769 | 1998-07-18 | 0.8 | 0cc501b3 | |
-| [French](http://aminet.net/text/misc/French.lha) | ? | PASS (2026-12-06) | 2144 | 1996-05-03 | | a90e2851 | |
+| [French](http://aminet.net/text/misc/French.lha) | ? | PASS (2026-12-06) | 2144 | 1996-05-03 | 1.1 | a90e2851 | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | ? | PASS (2026-12-06) | 3105 | 1996-11-20 | | 44510ebe | |
 | [FriendSh3ep1.0.1](http://aminet.net/comm/net/FriendSh3ep1.0.1.lha) | ? | PASS (2026-12-06) | 407 | 2026-08-24 | | 458a3aa6 | |
 | [FriendSh3ep1.1.337](http://aminet.net/comm/net/FriendSh3ep1.1.337.lha) | ? | PASS (2026-12-06) | 352 | 2026-09-30 | | fdb88d22 | |
