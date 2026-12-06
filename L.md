@@ -91,7 +91,7 @@
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | ? | PASS | 2577 | 2012-10-13 | fe76d647 | 2026-12-06 | |
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | ? | ? | 2745 | 2013-05-13 | e1fca0bf | 2026-12-06 | |
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS | 2420 | 2009-11-29 | 86d84ccf | 2026-12-06 | |
-| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | 1996 | 1996-01-02 | efd8c485 | 2026-12-05 | |
+| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS | 1997 | 1996-01-02 | efd8c485 | 2026-12-06 | |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS | PASS | 6150 | 2025-08-19 | ba4c246b | 2026-12-05 | |
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS | 6430 | 1995-06-20 | 1b94b9fb | 2026-12-05 | |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS | PASS | 7186 | 2008-01-03 | 8beb4913 | 2026-12-05 | |
