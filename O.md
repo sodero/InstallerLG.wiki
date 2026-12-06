@@ -32,7 +32,7 @@
 | [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | ? | PASS (2026-12-06) | 1949 | 1998-05-28 | 3.9 | f9b884a9 | |
 | [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 8633 | 1997-12-24 | Unknown | bb941e9d | |
 | [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | PASS (2026-12-06) | 3034 | 2001-10-03 | Unknown | 325389ac | |
-| [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS (2026-12-06) | 2153 | 1994-04-27 | | 5cf412e1 | |
+| [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS (2026-12-06) | 2153 | 1994-04-27 | Unknown | 5cf412e1 | |
 | [obvious](http://aminet.net/game/data/obvious.lha) | ? | PASS (2026-12-06) | 2237 | 2001-07-23 | | 6607d939 | |
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL (2026-12-06) | 2181 | 1997-11-21 | | 9538d598 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
 | [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | ? | PASS (2026-12-06) | 574 | 2026-08-18 | | e21a3e1e | |
