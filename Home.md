@@ -1,7 +1,6 @@
 Welcome to the InstallerLG wiki!
 # Test status
-Installers from Aminet, tested with InstallerLG. Each page has one row per
-archive:
+Installers tested with InstallerLG. Each page has one row per package:
 
 * **Execution**: full run of the installer. PASS means that it ran to the
   end and the installed result was checked and found OK. FAIL otherwise,
@@ -13,17 +12,17 @@ archive:
   script found, archive not available). The first syntax error is noted last
   in the Comment column, after `Syntax:`. The date of the last syntax test
   follows in parentheses.
-* **Downloads**: download count on Aminet, when the row was last tested.
-* **Released**: the package's date on Aminet, i.e. how old it is.
-* **Version**: the package's version as Aminet lists it (the `Version:` field
-  of its readme); Unknown when it can't be found, as for many older packages.
+* **Downloads**: download count, when the row was last tested.
+* **Released**: the package's release date, i.e. how old it is.
+* **Version**: the package's version (the `Version:` field of its readme);
+  Unknown when it can't be found, as for many older packages.
 * **Checksum**: the first 8 hex digits of the SHA-256 of the archive that was
-  tested (`sha256sum Name.lha | cut -c1-8`). A new value means the archive on
-  Aminet has been replaced.
+  tested (`sha256sum Name.lha | cut -c1-8`). A new value means the archive
+  has been replaced.
 
 Execution is reset to ? when the archive is replaced, or when the syntax test
 starts failing, since the old result no longer applies. Comments are kept.
-New Aminet uploads with installers are added as they appear.
+New packages with installers are added as they appear.
 
 [0-9](https://github.com/sodero/InstallerLG/wiki/0)
 [A](https://github.com/sodero/InstallerLG/wiki/A)
