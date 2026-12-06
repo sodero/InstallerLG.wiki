@@ -265,7 +265,7 @@
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | ? | PASS | 2441 | 1995-06-10 | 862845f4 | 2026-12-06 | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | ? | FAIL | 4661 | 1993-11-22 | 651e25b2 | 2026-12-06 | Syntax: Install_AmiTCP line 140: unexpected '(', expecting ')'. |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | ? | FAIL | 16116 | 2012-08-01 | add9452c | 2026-12-06 | Syntax: Install_AmiTCP line 144: unexpected '(', expecting ')'. |
-| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | FAIL | 9185 | 1994-10-29 | 18e7a06b | 2026-12-05 | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
+| [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | ? | FAIL | 9187 | 1994-10-29 | 18e7a06b | 2026-12-06 | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
 | [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | ? | FAIL | 2731 | 1995-03-11 | ff51357e | 2026-12-05 | Syntax: Patch_AmiTCP_4.1 line 70: unexpected INT, expecting '(' or ')' at '0'. |
 | [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | ? | PASS | 3362 | 1995-07-19 | 7d5304af | 2026-12-05 | |
 | [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | SUCCESS | PASS | 8265 | 1997-09-17 | 9ee62a0f | 2026-12-05 | |
