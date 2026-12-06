@@ -34,7 +34,7 @@
 | [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | ? | PASS | 7504 | 2001-03-20 | d6b889da | 2026-12-06 | |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | ? | PASS | 8559 | 2001-03-03 | 039f0505 | 2026-12-06 | |
 | [Beam68](http://aminet.net/util/wb/Beam68.lha) | ? | PASS | 328 | 2026-12-01 | ee621724 | 2026-12-06 | |
-| [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | ? | PASS | 266 | 2026-11-15 | 1dd60028 | 2026-12-06 | |
+| [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | ? | PASS | 268 | 2026-11-15 | 1dd60028 | 2026-12-06 | |
 | [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | ? | PASS | 9700 | 1999-02-08 | 52500221 | 2026-12-06 | |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | ? | PASS | 9073 | 1999-02-08 | 985b1be1 | 2026-12-06 | |
 | [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | SUCCESS | PASS | 7806 | 1999-05-24 | 49af822e | 2026-12-06 | |
