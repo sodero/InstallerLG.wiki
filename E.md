@@ -59,7 +59,7 @@
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | PASS (2026-12-06) | 2230 | 1997-08-30 | Unknown | 2720970c | |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS (2026-12-06) | 2802 | 1995-04-01 | Unknown | ab74ebd3 | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | PASS (2026-12-06) | 2164 | 1996-10-05 | Unknown | 0110d973 | |
-| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS (2026-12-06) | 2166 | 1996-07-30 | | 86c65257 | |
+| [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS (2026-12-06) | 2166 | 1996-07-30 | 1.0 | 86c65257 | |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 2189 | 2020-04-24 | | f1f02163 | |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2555 | 2007-10-17 | | 9d0506d9 | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS (2026-12-06) | 3095 | 1998-03-27 | | f22fefb1 | |
