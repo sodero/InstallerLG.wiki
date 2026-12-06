@@ -138,7 +138,7 @@
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | ? | PASS | 2420 | 2002-09-01 | 032f679f | 2026-12-06 | |
 | [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS | PASS | 6247 | 2020-03-21 | 9f9bee25 | 2026-12-06 | |
 | [DiskMimic](http://aminet.net/disk/misc/DiskMimic.lha) | ? | PASS | 3543 | 2021-06-30 | 6fcc3d4f | 2026-12-06 | |
-| [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS | 6712 | 1996-05-27 | 06247dfa | 2026-12-06 | |
+| [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS | 6713 | 1996-05-27 | 06247dfa | 2026-12-06 | |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS | PASS | 7075 | 2020-03-23 | 9ddd36cc | 2026-12-06 | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS | PASS | 18107 | 2014-02-08 | a1cb9aa3 | 2026-12-06 | |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS | PASS | 4284 | 1997-04-09 | 4d2c739d | 2026-12-06 | |
