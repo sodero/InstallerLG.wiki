@@ -144,7 +144,7 @@
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 4284 | 1997-04-09 | Unknown | 4d2c739d | |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS (2026-12-06) | 4721 | 1999-02-04 | Unknown | 9d161bb5 | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2299 | 1999-01-22 | 0.2 | 3e7ad678 | |
-| [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | ? | PASS (2026-12-06) | 2548 | 2020-11-12 | | 7037d5aa | |
+| [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | ? | PASS (2026-12-06) | 2548 | 2020-11-12 | 0.3 | 7037d5aa | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | ? | PASS (2026-12-06) | 2283 | 1997-02-26 | | f886dfd0 | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | ? | PASS (2026-12-06) | 2279 | 1997-02-27 | | a8f577e5 | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | ? | PASS (2026-12-06) | 2182 | 1997-03-21 | | b093ad84 | |
