@@ -27,7 +27,7 @@
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | ? | PASS (2026-12-06) | 3964 | 1999-11-20 | Unknown | ccf155ed | |
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 28340 | 2011-04-22 | 5.3 | 171f03ad | |
 | [PFSSalv2_FR](http://aminet.net/disk/salv/PFSSalv2_FR.lha) | ? | PASS (2026-12-06) | 5796 | 2020-12-18 | 1.0 | be9161c2 | |
-| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | FAIL (2026-12-06) | 3015 | 1994-11-05 | Unknown | 3d8cdc73 | Syntax: PGP-Installer-Script line 473: unexpected SYM, expecting ')' at 'advancedcpu'. |
+| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | ? | PASS (2026-12-06) | 3015 | 1994-11-05 | Unknown | 3d8cdc73 | |
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | ? | PASS (2026-12-06) | 2516 | 1997-02-05 | Unknown | 1acd1d36 | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2491 | 1997-12-06 | Unknown | 0e3fc377 | |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | ? | PASS (2026-12-06) | 2169 | 1996-05-30 | Unknown | 6630cc6f | |
