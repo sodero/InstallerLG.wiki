@@ -8,7 +8,7 @@
 | [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | ? | PASS | 10708 | 2010-11-04 | e22e324d | 2026-12-06 | |
 | [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | ? | PASS | 8824 | 1998-12-08 | dd5c7651 | 2026-12-06 | |
 | [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | ? | PASS | 8849 | 1998-12-08 | 63d18366 | 2026-12-06 | |
-| [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS | 8923 | 1999-04-19 | 674a3af2 | 2026-12-05 | |
+| [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | ? | PASS | 8924 | 1999-04-19 | 674a3af2 | 2026-12-06 | |
 | [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | ? | PASS | 8846 | 1999-04-19 | d012ed29 | 2026-12-05 | |
 | [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | ? | PASS | 8990 | 1997-10-23 | 1404d562 | 2026-12-05 | |
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | SUCCESS | PASS | 2481 | 2001-10-03 | e5ee8aed | 2026-12-05 | |
