@@ -109,7 +109,7 @@
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | ? | PASS (2026-12-06) | 2985 | 2000-08-03 | 2.1 | 0295aa2d | |
 | [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | ? | PASS (2026-12-06) | 8839 | 2002-03-03 | 1.0 | d8f19c85 | |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | ? | PASS (2026-12-06) | 7638 | 1997-02-02 | Unknown | 0aeee076 | |
-| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS (2026-12-06) | 2698 | 1999-06-29 | | 275e1b21 | |
+| [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | ? | PASS (2026-12-06) | 2698 | 1999-06-29 | Unknown | 275e1b21 | |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | ? | PASS (2026-12-06) | 12149 | 2000-08-07 | | b5410eba | |
 | Deluxe Music 2 | SUCCESS (2019-11-11) | ? | | | | | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | ? | PASS (2026-12-06) | 3379 | 2006-05-22 | | 3b619865 | |
