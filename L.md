@@ -84,7 +84,7 @@
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | ? | PASS (2026-12-06) | 2246 | 1998-06-20 | 2.1 | 60861584 | |
 | [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | ? | PASS (2026-12-06) | 2635 | 2011-12-15 | 3.0.10 | 983fffb7 | |
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | ? | PASS (2026-12-06) | 2539 | 2010-09-17 | 1.13.1 | 4f0197e6 | |
-| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS (2026-12-06) | 2538 | 2010-09-17 | | c61eccae | |
+| [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | ? | PASS (2026-12-06) | 2538 | 2010-09-17 | 8b | c61eccae | |
 | [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | ? | PASS (2026-12-06) | 2486 | 2004-01-25 | | 1235a201 | |
 | [libsps](http://aminet.net/dev/lib/libsps.lha) | ? | PASS (2026-12-06) | 2726 | 2006-09-12 | | 05e014a2 | |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | ? | PASS (2026-12-06) | 3107 | 2010-03-22 | | 5c13176b | |
