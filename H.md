@@ -80,7 +80,7 @@
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS | 2192 | 1998-05-18 | d23a570e | 2026-12-06 | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS | 2321 | 2000-04-20 | 09b1e644 | 2026-12-06 | |
 | [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | ? | PASS | 2184 | 1996-12-23 | 41108224 | 2026-12-06 | |
-| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS | 2141 | 2000-04-20 | 503ec17c | 2026-12-05 | |
+| [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | ? | PASS | 2142 | 2000-04-20 | 503ec17c | 2026-12-06 | |
 | [HollywoodPlayer](http://aminet.net/dev/hwood/HollywoodPlayer.lha) | ? | PASS | 8199 | 2026-01-26 | 3b4a8e98 | 2026-12-06 | |
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | SUCCESS | PASS | 3966 | 2005-04-26 | c713acb9 | 2026-12-05 | |
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | ? | FAIL | 2382 | 2002-01-05 | 3f564e46 | 2026-12-05 | Syntax: HB.install line 22: unexpected '('. |
