@@ -36,7 +36,7 @@
 | [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | SUCCESS (2018-10-21) | PASS (2026-12-06) | 9432 | 2023-05-22 | 1.2 | be27e142 | |
 | [HWP_MP3Enc](http://aminet.net/dev/hwood/HWP_MP3Enc.lha) | ? | PASS (2026-12-06) | 1344 | 2026-03-10 | 1.0 | 412397ee | |
 | [HWP_MUIRoyale](http://aminet.net/dev/hwood/HWP_MUIRoyale.lha) | SUCCESS (2020-05-22) | PASS (2026-12-06) | 11777 | 2017-10-02 | 1.7 | 11dcb09a | |
-| [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 8877 | 2024-10-09 | | 2b9ef64c | |
+| [HWP_Malibu](http://aminet.net/dev/hwood/HWP_Malibu.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 8877 | 2024-10-09 | 1.5 | 2b9ef64c | |
 | [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | SUCCESS (2018-10-18) | PASS (2026-12-06) | 9264 | 2015-07-31 | | 0c4a8a9e | |
 | [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 9006 | 2026-05-25 | | 94c7dbbc | |
 | [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | SUCCESS (2018-10-19) | PASS (2026-12-06) | 9485 | 2026-05-03 | | d35b13ca | |
