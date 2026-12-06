@@ -213,7 +213,7 @@
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 9337 | 1995-07-10 | Unknown | 902ddd78 | |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | ? | PASS (2026-12-06) | 8275 | 1997-03-01 | Unknown | a9ebafc3 | |
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 13850 | 2001-05-22 | 1.1 | eb1c8016 | |
-| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS (2026-12-06) | 8298 | 1994-03-09 | | b68b0ecf | |
+| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | ? | PASS (2026-12-06) | 8298 | 1994-03-09 | Unknown | b68b0ecf | |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | ? | PASS (2026-12-06) | 9712 | 1998-08-21 | | 9c54a861 | |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | ? | PASS (2026-12-06) | 8869 | 1998-08-21 | | cb02cea5 | |
 | [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 11091 | 2003-02-02 | | 405c3b1e | |
