@@ -460,7 +460,7 @@
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | ? | PASS (2026-12-06) | 4228 | 2006-12-06 | 0.1 | 2917a485 | |
 | [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | ? | PASS (2026-12-06) | 5552 | 2020-07-25 | 3.5.09 | 33f19cd8 | |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | ? | PASS (2026-12-06) | 3484 | 2005-02-23 | 3.5.05 | 9e5b9f67 | |
-| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS (2018-10-30) | PASS (2026-12-06) | 2602 | 2002-02-17 | | 1f3a18c6 | |
+| [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | SUCCESS (2018-10-30) | PASS (2026-12-06) | 2602 | 2002-02-17 | 1.10 | 1f3a18c6 | |
 | [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | ? | PASS (2026-12-06) | 2607 | 2002-02-17 | | fe9904d7 | |
 | [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | ? | PASS (2026-12-06) | 2567 | 2002-02-17 | | 2978fee9 | |
 | [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | ? | PASS (2026-12-06) | 2613 | 2002-02-17 | | 2eb8840e | |
