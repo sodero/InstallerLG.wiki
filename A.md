@@ -81,7 +81,7 @@
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | SUCCESS | PASS | 7546 | 1998-02-27 | 7b8d3e45 | 2026-12-06 | |
 | [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | ? | PASS | 7722 | 1997-05-05 | b32d2575 | 2026-12-05 | |
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | SUCCESS | PASS | 7354 | 1997-12-01 | e4ada2bb | 2026-12-06 | |
-| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | 7401 | 1997-11-25 | b4df6184 | 2026-12-05 | |
+| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | SUCCESS | PASS | 7402 | 1997-11-25 | b4df6184 | 2026-12-06 | |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | ? | FAIL | 2375 | 1996-05-18 | bafaddf9 | 2026-12-05 | (default) in (choices). Syntax: Install line 110: unexpected DEFAULT. |
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | SUCCESS | PASS | 8733 | 1996-10-04 | 2a2ecb81 | 2026-12-05 | |
 | [ARC32](http://aminet.net/util/misc/ARC32.lha) | SUCCESS | PASS | 2924 | 1999-04-02 | 0333c373 | 2026-12-05 | |
