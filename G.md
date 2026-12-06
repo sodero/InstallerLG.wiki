@@ -132,7 +132,7 @@
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | ? | PASS (2026-12-06) | 2271 | 2005-02-18 | 2.3 | 2cebe22e | |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2871 | 2000-02-21 | Unknown | 9804515f | |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | ? | PASS (2026-12-06) | 2150 | 1996-06-13 | Unknown | 14b44d52 | |
-| [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | PASS (2026-12-06) | 2156 | 1997-01-18 | | 68ec6a4d | |
+| [guideformat](http://aminet.net/text/edit/guideformat.lha) | ? | PASS (2026-12-06) | 2156 | 1997-01-18 | Unknown | 68ec6a4d | |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | ? | PASS (2026-12-06) | 2132 | 1994-07-14 | | 3eb7d59d | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | ? | PASS (2026-12-06) | 2669 | 1997-10-07 | | 01b80dcb | |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | ? | PASS (2026-12-06) | 2068 | 1997-10-07 | | 428c25af | |
