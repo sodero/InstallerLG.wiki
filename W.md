@@ -55,7 +55,7 @@
 | [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | ? | PASS (2026-12-06) | 197 | 2026-11-21 | 3.0 | 5ed855f6 | |
 | [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2475 | 2002-03-03 | 1.3 | eaee6bf3 | |
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | ? | PASS (2026-12-06) | 2292 | 1997-10-21 | Unknown | 806ff684 | |
-| [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS (2026-12-06) | 3881 | 2001-07-22 | | e185306f | |
+| [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | ? | PASS (2026-12-06) | 3881 | 2001-07-22 | 1.9 | e185306f | |
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 4144 | 2014-05-28 | 1.0 | 16497bfc | |
 | [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2189 | 1994-05-12 | | 0a1a7564 | |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | PASS (2026-12-06) | 2975 | 1998-04-27 | | fda450d8 | |
