@@ -92,7 +92,7 @@
 | [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | ? | PASS (2026-12-06) | 2023 | 1997-03-24 | 4.8 | 3e4816f8 | |
 | [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | ? | PASS (2026-12-06) | 2043 | 1997-03-24 | 4.8 | 84e14eee | |
 | [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2309 | 2000-12-17 | V1.01 | 6b45d5da | |
-| [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | PASS (2026-12-06) | 2183 | 1996-08-07 | | 558766f1 | |
+| [MPhone](http://aminet.net/comm/misc/MPhone.lha) | ? | PASS (2026-12-06) | 2183 | 1996-08-07 | Unknown | 558766f1 | |
 | [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | SUCCESS (2020-05-16) | PASS (2026-12-06) | 7314 | 1995-09-12 | Unknown | 93ab7cd5 | |
 | [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | ? | PASS (2026-12-06) | 7873 | 1995-06-29 | Unknown | 04c17305 | |
 | [MRQ](http://aminet.net/util/cdity/MRQ.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2637 | 2000-10-18 | | 66d47bba | |
