@@ -138,7 +138,7 @@
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS (2026-12-06) | 2330 | 1997-11-10 | Unknown | ea2de734 | |
 | [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | PASS (2026-12-06) | 2434 | 1996-06-26 | 1.4 | b6fd99b0 | |
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS (2026-12-06) | 2508 | 1994-12-09 | Unknown | ccc9d1a5 | |
-| [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS (2026-12-06) | 2113 | 2001-09-09 | | e299d8b1 | |
+| [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS (2026-12-06) | 2113 | 2001-09-09 | 1.0 | e299d8b1 | |
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | PASS (2026-12-06) | 2992 | 2000-02-26 | | c6586958 | |
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS (2026-12-06) | 2230 | 2000-02-27 | | cbca2615 | |
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | PASS (2026-12-06) | 2317 | 1996-04-17 | | b663e7bc | |
