@@ -34,7 +34,7 @@
 | [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | ? | PASS | 2279 | 2003-02-07 | a6cfba1d | 2026-12-06 | |
 | [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | ? | PASS | 2239 | 2003-02-07 | 1325d009 | 2026-12-06 | |
 | [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | ? | PASS | 2231 | 2003-02-07 | 04f26ad5 | 2026-12-06 | |
-| [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | ? | PASS | 2242 | 2003-02-07 | 97cb7afb | 2026-12-06 | |
+| [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | ? | PASS | 2243 | 2003-02-07 | 97cb7afb | 2026-12-06 | |
 | [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | ? | PASS | 2223 | 2003-02-07 | 547a44bc | 2026-12-06 | |
 | [FS_MultiPack02](http://aminet.net/game/data/FS_MultiPack02.lha) | ? | PASS | 2212 | 2003-08-15 | f4f0f307 | 2026-12-06 | |
 | [FS_MultiPack03](http://aminet.net/game/data/FS_MultiPack03.lha) | ? | PASS | 2213 | 2003-08-15 | 27384f4c | 2026-12-06 | |
