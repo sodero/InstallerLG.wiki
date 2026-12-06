@@ -78,7 +78,7 @@
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | SUCCESS | PASS | 7948 | 1998-12-13 | 84c2a52a | 2026-12-06 | |
 | [Bush](http://aminet.net/util/cli/Bush.lha) | ? | PASS | 2493 | 1994-12-09 | 45d01460 | 2026-12-06 | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | ? | PASS | 3475 | 1995-01-16 | 5a1b63ac | 2026-12-06 | |
-| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | PASS | 2746 | 1997-02-07 | c80ddd18 | 2026-12-05 | |
+| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | SUCCESS | PASS | 2747 | 1997-02-07 | c80ddd18 | 2026-12-06 | |
 | [backclock](http://aminet.net/util/time/backclock.lha) | ? | PASS | 8623 | 2003-04-27 | e0b166e0 | 2026-12-05 | |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | SUCCESS | PASS | 8566 | 1994-11-01 | b23a234e | 2026-12-05 | |
 | [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | ? | PASS | 2442 | 2021-10-29 | ab99b6bf | 2026-12-06 | |
