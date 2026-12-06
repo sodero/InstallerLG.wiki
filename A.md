@@ -241,7 +241,7 @@
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | SUCCESS | PASS | 8499 | 1998-02-02 | 25af2c1f | 2026-12-06 | |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | SUCCESS | PASS | 3561 | 2006-07-21 | 82dc9eff | 2026-12-06 | |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | SUCCESS | ? | 5476 | 2020-12-20 | 44737fe7 | 2026-12-06 | |
-| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | PASS | 11038 | 2001-04-29 | f58a1c7a | 2026-12-06 | |
+| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | SUCCESS | PASS | 11045 | 2001-04-29 | f58a1c7a | 2026-12-06 | |
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | SUCCESS | ? | 5720 | 2020-12-20 | fe6b69d3 | 2026-12-06 | |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | SUCCESS | PASS | 4170 | 2006-07-24 | 994f364a | 2026-12-06 | |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | SUCCESS | PASS | 6825 | 2020-04-05 | 235e7157 | 2026-12-06 | |
