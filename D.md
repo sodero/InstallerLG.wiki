@@ -166,7 +166,7 @@
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | ? | PASS (2026-12-06) | 2536 | 1994-01-08 | Unknown | a048ad49 | |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | ? | PASS (2026-12-06) | 2540 | 2002-01-20 | 1.7 | 7e514b72 | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | ? | PASS (2026-12-06) | 2532 | 2001-01-29 | 2.4 | 3bba1772 | |
-| [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | ? | PASS (2026-12-06) | 3552 | 2024-10-01 | | 70821ed7 | |
+| [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | ? | PASS (2026-12-06) | 3552 | 2024-10-01 | 0.8 | 70821ed7 | |
 | [DropBox-Handler](http://aminet.net/comm/net/DropBox-Handler.lha) | ? | PASS (2026-12-06) | 878 | 2026-10-12 | | 13ef562d | |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | ? | PASS (2026-12-06) | 2362 | 1994-12-01 | | 40996e73 | |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2135 | 1998-10-19 | | bce2f1d1 | |
