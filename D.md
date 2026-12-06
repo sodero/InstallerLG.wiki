@@ -197,7 +197,7 @@
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | Unknown | PASS (2026-12-06) | 2456 | 1997-12-24 | Unknown | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | PASS (2020-10-13) | PASS (2026-12-06) | 2539 | 1997-03-25 | 37.3 | |
 | [devedie](http://aminet.net/gfx/show/devedie.lha) | Unknown | PASS (2026-12-06) | 2476 | 2006-12-13 | 1.1.3 | |
-| [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | Unknown | FAIL (2026-12-06) | 8125 | 1995-05-02 | Unknown | Syntax: Install-DFADT line 47: three arguments to (tackon), which takes two (the Commodore Installer stops there too, with "Too many arguments", when removing). |
+| [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | Unknown | PASS (2026-12-06) | 8125 | 1995-05-02 | Unknown | |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | Unknown | PASS (2026-12-06) | 6406 | 1997-03-21 | Unknown | |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | PASS (2020-04-24) | PASS (2026-12-06) | 7580 | 1995-06-27 | Unknown | |
 | [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | Unknown | PASS (2026-12-06) | 3878 | 1997-09-18 | 3.15 | |
