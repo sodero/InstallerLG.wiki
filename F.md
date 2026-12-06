@@ -165,7 +165,7 @@
 | [fpc-3.2.2-m68k-amiga](http://aminet.net/dev/lang/fpc-3.2.2-m68k-amiga.lha) | ? | PASS (2026-12-06) | 3359 | 2021-05-23 | 3.2.2 | 3ebe3d12 | |
 | [fpc-3.2.2-ppc-amiga](http://aminet.net/dev/lang/fpc-3.2.2-ppc-amiga.lha) | ? | PASS (2026-12-06) | 2859 | 2021-05-23 | 3.2.2 | a8059eb2 | |
 | [fpc-3.2.2-ppc-morphos](http://aminet.net/dev/lang/fpc-3.2.2-ppc-morphos.lha) | ? | PASS (2026-12-06) | 2837 | 2021-05-23 | 3.2.2 | f7ef21ef | |
-| [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS (2020-06-29) | ? | | | | | |
+| [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | SUCCESS (2020-06-29) | ? | | | Unknown | | |
 | [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | SUCCESS (2020-06-29) | ? | | | | | |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | SUCCESS (2019-12-27) | ? | | | | | |
 | [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2562 | 2006-02-03 | 13.2 | 1947ea6b | |
