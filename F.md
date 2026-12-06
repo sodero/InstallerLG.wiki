@@ -153,7 +153,7 @@
 | [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | ? | PASS (2026-12-06) | 2766 | 2014-04-06 | 0.19 | 03f4b1dd | |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | ? | PASS (2026-12-06) | 2169 | 1999-02-02 | Unknown | 0097970f | |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | ? | PASS (2026-12-06) | 3252 | 2009-03-27 | 1.8 | b6f98d0f | |
-| [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3611 | 2013-01-26 | | a844e364 | |
+| [flite_device](http://aminet.net/mus/misc/flite_device.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3611 | 2013-01-26 | 53.1 | a844e364 | |
 | [flm232](http://aminet.net/misc/misc/flm232.lha) | ? | PASS (2026-12-06) | 1934 | 2000-07-22 | 2.32 | 935340c2 | |
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | ? | PASS (2026-12-06) | 1986 | 1993-10-14 | Unknown | 48029630 | |
 | [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | ? | PASS (2026-12-06) | 1878 | 1999-02-15 | V1.2 | 9a5fa3d4 | |
