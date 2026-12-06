@@ -82,7 +82,7 @@
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | SUCCESS | PASS | 2386 | 2006-04-20 | 8e6e1ff5 | 2026-12-06 | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | ? | PASS | 2604 | 1997-08-16 | 2c13b6d3 | 2026-12-06 | |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | ? | PASS | 2078 | 1996-10-03 | c1ca3726 | 2026-12-06 | |
-| [Install-SCSI-v43.45](http://aminet.net/util/boot/Install-SCSI-v43.45.lha) | ? | PASS | 3294 | 2021-12-02 | be923403 | 2026-12-06 | |
+| [Install-SCSI-v43.45](http://aminet.net/util/boot/Install-SCSI-v43.45.lha) | ? | PASS | 3295 | 2021-12-02 | be923403 | 2026-12-06 | |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | ? | FAIL | 2196 | 1995-09-04 | 0fd3c1fe | 2026-12-06 | Syntax: Install_AmiTCP line 57: unexpected DEFAULT. |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | SUCCESS | PASS | 69962 | 1996-05-13 | 25da2a3e | 2026-12-06 | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | ? | ? | 3228 | 1996-12-07 | 97cf7ddb | 2026-12-06 | |
