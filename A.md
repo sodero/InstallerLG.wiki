@@ -45,7 +45,7 @@
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | SUCCESS | PASS | 9112 | 2000-01-04 | 8335675a | 2026-12-06 | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | ? | PASS | 8913 | 2002-07-13 | a847349d | 2026-12-06 | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | ? | PASS | 13179 | 2003-09-14 | c77b2dc2 | 2026-12-06 | |
-| [AKCC](http://aminet.net/util/cli/AKCC.lha) | ? | FAIL | 11072 | 2008-09-15 | 63431e74 | 2026-12-06 | (set) among (copyfiles) options. Syntax: Install_AKCC.script line 17: unexpected SET. |
+| [AKCC](http://aminet.net/util/cli/AKCC.lha) | ? | PASS | 11077 | 2008-09-15 | 63431e74 | 2026-12-06 | (set) among (copyfiles) options. |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | SUCCESS | PASS | 4208 | 1996-09-18 | a356c6e7 | 2026-12-06 | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | ? | PASS | 6816 | 1992-12-03 | dfe75069 | 2026-12-06 | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | ? | PASS | 1867 | 1994-10-31 | 8fbf197e | 2026-12-06 | |
