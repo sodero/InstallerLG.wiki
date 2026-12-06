@@ -136,7 +136,7 @@
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | ? | PASS (2026-12-06) | 1753 | 2002-02-25 | 1.1 | 1c10be37 | |
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 1978 | 1996-08-17 | Unknown | f010f3e1 | |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | ? | PASS (2026-12-06) | 2330 | 1997-11-10 | Unknown | ea2de734 | |
-| [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | PASS (2026-12-06) | 2434 | 1996-06-26 | | b6fd99b0 | |
+| [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | ? | PASS (2026-12-06) | 2434 | 1996-06-26 | 1.4 | b6fd99b0 | |
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | ? | PASS (2026-12-06) | 2508 | 1994-12-09 | | ccc9d1a5 | |
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS (2026-12-06) | 2113 | 2001-09-09 | | e299d8b1 | |
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | PASS (2026-12-06) | 2992 | 2000-02-26 | | c6586958 | |
