@@ -449,7 +449,7 @@
 | [assmas](http://aminet.net/util/wb/assmas.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2806 | 2000-05-19 | 2.1a | a21ad63d | |
 | [astart](http://aminet.net/util/boot/astart.lha) | ? | PASS (2026-12-06) | 2518 | 1997-09-14 | 1.21 | 23813496 | |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | ? | PASS (2026-12-06) | 2390 | 1996-06-02 | Unknown | 154506fa | |
-| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS (2026-12-06) | 10542 | 2020-06-24 | | 7686ff2d | |
+| [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | ? | PASS (2026-12-06) | 10542 | 2020-06-24 | 1.6 | 7686ff2d | |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | ? | PASS (2026-12-06) | 7629 | 1998-02-17 | | 3d634599 | |
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 9917 | 1998-10-21 | | 090d35a2 | |
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 10046 | 1997-10-07 | | a15c7b7a | |
