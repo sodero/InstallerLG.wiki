@@ -36,7 +36,7 @@
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | ? | PASS (2026-12-06) | 1948 | 1999-04-09 | Unknown | a9bed977 | |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | ? | PASS (2026-12-06) | 2569 | 2010-10-15 | Unknown | 329aa541 | |
 | [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | ? | PASS (2026-12-06) | 2509 | 1995-04-25 | Unknown | 79f625a5 | |
-| [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 3149 | 2020-04-12 | | 4150f199 | |
+| [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 3149 | 2020-04-12 | 1.2 | 4150f199 | |
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | ? | PASS (2026-12-06) | 2613 | 2003-04-09 | Unknown | a399cfd9 | |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | ? | PASS (2026-12-06) | 3865 | 1993-07-20 | | 5f025a0d | |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | ? | FAIL (2026-12-06) | 3359 | 1998-03-20 | | acc6d37a | Syntax: installation line 71: unexpected INFOS. |
