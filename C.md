@@ -136,7 +136,7 @@
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | ? | PASS (2026-12-06) | 2740 | 1999-04-02 | Unknown | 219b45ef | |
 | [CyberClock](http://aminet.net/util/time/CyberClock.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2318 | 2000-04-07 | 1.20 | 7443b045 | |
 | [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | ? | PASS (2026-12-06) | 2080 | 2000-02-03 | Unknown | d77c20b3 | |
-| [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | ? | PASS (2026-12-06) | 2126 | 2000-04-07 | | 2c02b887 | |
+| [CyberClock_cze](http://aminet.net/util/time/CyberClock_cze.lha) | ? | PASS (2026-12-06) | 2126 | 2000-04-07 | Unknown | 2c02b887 | |
 | [CyberClock_deu](http://aminet.net/util/time/CyberClock_deu.lha) | ? | PASS (2026-12-06) | 2120 | 2000-04-07 | | 06d70aaf | |
 | [CyberClock_fra](http://aminet.net/util/time/CyberClock_fra.lha) | ? | PASS (2026-12-06) | 2110 | 2000-04-07 | | 452e7701 | |
 | [CyberClock_ita](http://aminet.net/util/time/CyberClock_ita.lha) | ? | PASS (2026-12-06) | 2055 | 2000-04-07 | | 7c240050 | |
