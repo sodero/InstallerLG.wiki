@@ -202,7 +202,7 @@
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | ? | PASS | 2048 | 1998-06-02 | 454e3ea5 | 2026-12-06 | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | ? | PASS | 8739 | 2004-06-27 | bc646c82 | 2026-12-06 | |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | SUCCESS | PASS | 2947 | 2018-12-21 | c18cea4f | 2026-12-06 | |
-| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | PASS | 1969 | 1996-12-18 | 45012f69 | 2026-12-06 | |
+| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | ? | PASS | 1970 | 1996-12-18 | 45012f69 | 2026-12-06 | |
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | ? | PASS | 2699 | 1996-12-18 | 16b62a96 | 2026-12-06 | |
 | [play16start](http://aminet.net/mus/play/play16start.lha) | ? | PASS | 2229 | 1999-04-09 | 62b852fe | 2026-12-06 | |
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | ? | PASS | 1916 | 1995-11-12 | 42476a12 | 2026-12-06 | |
