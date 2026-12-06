@@ -105,7 +105,7 @@
 | [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS | PASS | | | 45992c8f | 2026-12-06 | |
 | [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS | PASS | 2290 | 1997-01-25 | 562f4849 | 2026-12-06 | |
 | [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | ? | PASS | 106 | 2026-12-06 | c6842ce0 | 2026-12-06 | |
-| [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | ? | PASS | 234 | 2026-12-02 | 520b6919 | 2026-12-06 | |
+| [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | ? | PASS | 238 | 2026-12-06 | 520b6919 | 2026-12-06 | |
 | [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | ? | PASS | 125 | 2026-12-02 | 3968e831 | 2026-12-06 | |
 | [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | ? | PASS | 116 | 2026-12-02 | 13133fdf | 2026-12-06 | |
 | [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | ? | PASS | 78 | 2026-12-02 | 2b71aadb | 2026-12-06 | |
