@@ -58,7 +58,7 @@
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | ? | PASS | 2222 | 1996-05-29 | 44521e1e | 2026-12-06 | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | ? | PASS | 2230 | 1997-08-30 | 2720970c | 2026-12-06 | Unterminated (prompt). |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | ? | PASS | 2802 | 1995-04-01 | ab74ebd3 | 2026-12-06 | |
-| [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | FAIL | 2163 | 1996-10-05 | 0110d973 | 2026-12-06 | Syntax: Install line 266: unexpected DEFAULT. |
+| [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | ? | PASS | 2164 | 1996-10-05 | 0110d973 | 2026-12-06 | |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | ? | PASS | 2166 | 1996-07-30 | 86c65257 | 2026-12-06 | |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS | PASS | 2187 | 2020-04-24 | f1f02163 | 2026-12-06 | |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS | PASS | 2555 | 2007-10-17 | 9d0506d9 | 2026-12-06 | |
