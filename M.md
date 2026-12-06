@@ -184,7 +184,7 @@
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2497 | 1996-12-18 | Unknown | ed4a7936 | |
 | [Medication](http://aminet.net/driver/other/Medication.lha) | ? | PASS (2026-12-06) | 2957 | 2001-07-02 | 1.01 | 82da0d13 | |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | ? | PASS (2026-12-06) | 1911 | 1995-02-07 | Unknown | 01f35932 | |
-| [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | Unknown | | Syntax: not tested, no longer on Aminet (checked 2026-12-06). |
+| [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | ? | ? | | | Unknown | | |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2287 | 1997-03-30 | 1.2 | 5450b1d4 | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | ? | PASS (2026-12-06) | 1468 | 1997-12-24 | Unknown | cd8006fa | |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | ? | PASS (2026-12-06) | 2107 | 1997-06-20 | Unknown | f6aa44b8 | |
