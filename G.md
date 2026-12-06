@@ -25,7 +25,7 @@
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | ? | PASS | 495 | 2026-11-27 | 399f6e88 | 2026-12-06 | |
 | [GLTron](http://aminet.net/game/actio/GLTron.lha) | ? | PASS | 248 | 2026-11-29 | f33caf1f | 2026-12-06 | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | SUCCESS | PASS | 2179 | 1997-04-29 | b09701ef | 2026-12-06 | |
-| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | 1922 | 1997-08-09 | e85f7f69 | 2026-12-06 | |
+| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | ? | PASS | 1923 | 1997-08-09 | e85f7f69 | 2026-12-06 | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | SUCCESS | PASS | 4527 | 1997-05-29 | b26ce962 | 2026-12-06 | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | SUCCESS | PASS | 2213 | 1996-12-18 | 09b3b206 | 2026-12-06 | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | ? | PASS | 2450 | 2001-03-24 | fabc3056 | 2026-12-06 | |
