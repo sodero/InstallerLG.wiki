@@ -70,7 +70,7 @@
 | [Image2PDF_MOS](http://aminet.net/util/conv/Image2PDF_MOS.lha) | ? | PASS (2026-12-06) | 2822 | 2026-12-04 | 2.12 | c2a2860e | |
 | [Image2PDF_OS3](http://aminet.net/util/conv/Image2PDF_OS3.lha) | ? | PASS (2026-12-06) | 3174 | 2026-12-04 | 2.12 | 1d25c9b4 | |
 | [Image2PDF_OS3_FPU](http://aminet.net/util/conv/Image2PDF_OS3_FPU.lha) | ? | PASS (2026-12-06) | 1557 | 2026-12-04 | 2.12 | fef7429a | |
-| [Image2PDF_OS4](http://aminet.net/util/conv/Image2PDF_OS4.lha) | ? | PASS (2026-12-06) | 2877 | 2026-12-04 | | f2d79a77 | |
+| [Image2PDF_OS4](http://aminet.net/util/conv/Image2PDF_OS4.lha) | ? | PASS (2026-12-06) | 2878 | 2026-12-04 | 2.12 | f2d79a77 | |
 | [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2375 | 1996-06-17 | Unknown | 5785e27b | |
 | [ImageFX](http://apps.amistore.net/imagefx/) | SUCCESS (2024-01-12) | ? | | | | | https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1 |
 | [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | ? | PASS (2026-12-06) | 2154 | 1995-05-26 | | 385d48f4 | |
