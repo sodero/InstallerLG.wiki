@@ -59,7 +59,7 @@
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | SUCCESS | PASS | 1868 | 1997-12-30 | 39175ab4 | 2026-12-06 | |
 | [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | ? | PASS | 1853 | 1998-11-07 | aada46a4 | 2026-12-06 | |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | ? | PASS | 1833 | 1998-03-29 | 73193407 | 2026-12-06 | |
-| [German](http://aminet.net/text/misc/German.lha) | SUCCESS | PASS | 2273 | 1996-05-03 | 0d63b5d8 | 2026-12-05 | |
+| [German](http://aminet.net/text/misc/German.lha) | SUCCESS | PASS | 2274 | 1996-05-03 | 0d63b5d8 | 2026-12-06 | |
 | [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | ? | PASS | 2163 | 1998-05-11 | 40b7bba5 | 2026-12-05 | |
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | PASS | 2199 | 1998-05-11 | 570a699f | 2026-12-05 | |
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS | 2140 | 1998-05-11 | 64f142ff | 2026-12-05 | |
