@@ -99,7 +99,7 @@
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | ? | PASS (2026-12-06) | 2364 | 1999-02-01 | 2 | 93c7230e | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | ? | PASS (2026-12-06) | 2750 | 1999-02-22 | 5.08 | f144fd40 | |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | ? | FAIL (2026-12-06) | 2083 | 1998-02-14 | 39.2 | ceeea7cd | Syntax: InstallDT line 38: unexpected SYM, expecting '(' or ')' at '#datatype'. |
-| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS (2026-12-06) | 2550 | 1997-02-14 | | fb3a0bb8 | |
+| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | ? | PASS (2026-12-06) | 2550 | 1997-02-14 | Unknown | fb3a0bb8 | |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 3519 | 2026-03-20 | 1.2 | 311dc7a7 | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | ? | PASS (2026-12-06) | 2157 | 1994-10-25 | Unknown | f856bbc8 | |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2051 | 1995-12-13 | | 253e1df9 | |
