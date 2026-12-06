@@ -376,7 +376,7 @@
 | [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | ? | PASS (2026-12-06) | 11116 | 2012-09-09 | 1.3 | 15b07c4e | |
 | [actors](http://aminet.net/misc/imdb/actors.lha) | ? | ? (2026-12-06) | 11543 | 2004-01-11 | | b404dafb | |
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | ? | PASS (2026-12-06) | 13409 | 1995-08-22 | Unknown | f8baf9fd | |
-| [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS (2026-12-06) | 10646 | 1994-12-10 | | 152e807c | |
+| [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | ? | PASS (2026-12-06) | 10646 | 1994-12-10 | Unknown | 152e807c | |
 | [addressbook](http://aminet.net/util/misc/addressbook.lha) | SUCCESS (2020-08-28) | ? | | | | | |
 | [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | ? | PASS (2026-12-06) | 8833 | 1995-11-08 | | 3a772cd5 | |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | ? | PASS (2026-12-06) | 9377 | 1998-01-26 | | 856d77b0 | |
