@@ -48,7 +48,7 @@
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | PASS | 8626 | 2020-07-13 | 20e11a13 | 2026-12-06 | |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | PASS | 3393 | 2011-10-25 | 2c86cb0a | 2026-12-06 | |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | PASS | 7678 | 1996-10-14 | 344e9a69 | 2026-12-06 | |
-| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | 2187 | 1998-05-26 | acee3c85 | 2026-12-05 | |
+| [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | 2188 | 1998-05-26 | acee3c85 | 2026-12-06 | |
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | ? | PASS | 2282 | 1998-09-08 | 55bbc381 | 2026-12-05 | |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | SUCCESS | PASS | 2106 | 1997-05-20 | 20e1b6e3 | 2026-12-05 | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | ? | FAIL | 1975 | 1997-05-20 | 58a91b1c | 2026-12-05 | Syntax: jfif_dtc/Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
