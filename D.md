@@ -183,7 +183,7 @@
 | [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | ? | PASS | 2057 | 1996-09-11 | ed872cb0 | 2026-12-06 | |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | ? | PASS | 2097 | 1996-09-17 | 09dfa712 | 2026-12-06 | |
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | ? | PASS | 2023 | 1996-09-14 | 66b9edb1 | 2026-12-06 | |
-| [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | PASS | 6706 | 1994-08-31 | 8d85699b | 2026-12-05 | |
+| [dad_pub](http://aminet.net/util/app/dad_pub.lha) | ? | PASS | 6707 | 1994-08-31 | 8d85699b | 2026-12-06 | |
 | [dada](http://aminet.net/game/board/dada.lha) | SUCCESS | PASS | 2792 | 1998-04-06 | bcbe707a | 2026-12-05 | |
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | ? | PASS | 2130 | 1998-02-26 | 1aa37c62 | 2026-12-05 | |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | SUCCESS | PASS | 2485 | 1999-07-22 | a903b8fd | 2026-12-05 | |
