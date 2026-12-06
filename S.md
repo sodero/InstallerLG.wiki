@@ -172,7 +172,7 @@
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | ? | PASS (2026-12-06) | 2423 | 1996-12-05 | 2.0.2 (01.12.96) | ce7c3671 | |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | ? | PASS (2026-12-06) | 2058 | 1997-12-16 | 37.6 beta | 4e7977c5 | |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | ? | PASS (2026-12-06) | 2020 | 1996-05-12 | 2.2 | 9d02f674 | |
-| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2535 | 2002-01-05 | | 054db74f | |
+| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2535 | 2002-01-05 | Unknown | 054db74f | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | SUCCESS (2020-10-25) | PASS (2026-12-06) | 2891 | 2000-12-17 | | e53aebeb | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | ? | PASS (2026-12-06) | 4278 | 2000-04-19 | | 276f7144 | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | ? | PASS (2026-12-06) | 3720 | 2001-11-01 | | 2e1fdc07 | |
