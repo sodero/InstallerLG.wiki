@@ -14,7 +14,7 @@
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS (2020-05-17) | PASS (2026-12-06) | 8218 | 1997-12-24 | 1.5 | 167852d7 | |
 | [BOGL](http://aminet.net/util/blank/BOGL.lha) | ? | PASS (2026-12-06) | 6889 | 1999-01-10 | BOGL blanker v1.0, Blank output | 16293434 | |
 | [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | ? | PASS (2026-12-06) | 2595 | 1996-04-28 | v1.21 (Unregistered) | 32ddb854 | |
-| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | PASS (2026-12-06) | 2653 | 2001-09-14 | | 9b0503a8 | |
+| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | ? | PASS (2026-12-06) | 2653 | 2001-09-14 | 1.0 | 9b0503a8 | |
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | PASS (2026-12-06) | 2668 | 2001-09-14 | | 0c11a981 | |
 | [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | PASS (2026-12-06) | 2667 | 2002-05-25 | | d2665508 | |
 | [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | PASS (2026-12-06) | 7538 | 1994-07-14 | | 61845a12 | |
