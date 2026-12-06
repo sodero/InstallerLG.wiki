@@ -16,7 +16,7 @@
 | [HQMM](http://aminet.net/game/edit/HQMM.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2413 | 1994-06-02 | 1.14 | 9b42aac8 | |
 | [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | ? | PASS (2026-12-06) | 4068 | 2012-02-17 | 46.00 demo (24.09.11) | e4b30d37 | |
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | ? | PASS (2026-12-06) | 3865 | 2012-02-17 | 46.00 demo (24.09.11) | 7e7b2164 | |
-| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | PASS (2026-12-06) | 3680 | 2012-02-17 | | 744612c0 | |
+| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | ? | PASS (2026-12-06) | 3680 | 2012-02-17 | 46.00 demo (24.09.11) | 744612c0 | |
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | ? | PASS (2026-12-06) | 1903 | 1996-01-16 | | 8aeb5ef6 | |
 | [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | ? | PASS (2026-12-06) | 2164 | 1998-08-01 | | 13d01711 | |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | ? | PASS (2026-12-06) | 1834 | 1997-08-09 | | 9c00de58 | |
