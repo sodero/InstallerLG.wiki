@@ -241,7 +241,7 @@
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | SUCCESS | PASS | 25173 | 2025-03-05 | 25b400ef | 2026-12-06 | |
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | ? | PASS | 2725 | 1996-05-02 | d7a9cd11 | 2026-12-06 | |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | SUCCESS | PASS | 2781 | 1997-01-17 | b9505816 | 2026-12-05 | |
-| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS | 2529 | 1995-04-12 | fb1e75cd | 2026-12-05 | |
+| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | ? | PASS | 2530 | 1995-04-12 | fb1e75cd | 2026-12-06 | |
 | [proged24](http://aminet.net/text/edit/proged24.lha) | ? | PASS | 2249 | 1997-05-12 | 4b46d28d | 2026-12-05 | |
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | ? | PASS | 1955 | 1997-07-05 | 6d4d980d | 2026-12-05 | |
 | [protris](http://aminet.net/game/wb/protris.lha) | SUCCESS | PASS | 2516 | 1994-06-23 | e6022413 | 2026-12-05 | |
