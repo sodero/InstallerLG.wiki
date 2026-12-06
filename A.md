@@ -281,7 +281,7 @@
 | [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | ? | FAIL | 7175 | 1999-03-24 | 62403fc8 | 2026-12-06 | Syntax: Install_SearchGuide line 112: unexpected '(', expecting ')'. |
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | ? | PASS | 8718 | 1995-12-03 | e90ad457 | 2026-12-06 | |
 | [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | ? | PASS | 6444 | 1994-12-09 | a492d5cc | 2026-12-06 | |
-| [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | PASS | 9892 | 2004-04-18 | 427cd0b7 | 2026-12-05 | |
+| [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | ? | PASS | 9893 | 2004-04-18 | 427cd0b7 | 2026-12-06 | |
 | [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS | PASS | 2502 | 2020-04-19 | af0112ea | 2026-12-05 | |
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | FAIL | 7868 | 1997-05-06 | 77d5e937 | 2026-12-05 | Syntax: install-smail line 73: unexpected DEFAULT. |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS | 10959 | 1997-09-28 | cb9f6b5a | 2026-12-05 | |
