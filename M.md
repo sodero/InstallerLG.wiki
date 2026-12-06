@@ -316,7 +316,7 @@
 | [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | ? | PASS (2026-12-06) | 1946 | 2000-02-02 | 0.9a | 7788803d | |
 | [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | ? | PASS (2026-12-06) | 7791 | 1996-08-10 | 1.21 | 78a44fa6 | |
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | ? | PASS (2026-12-06) | 7555 | 1996-08-10 | 1.21 | cd1e28d7 | |
-| [modlist.i386-aros](http://aminet.net/util/shell/modlist.i386-aros.lha) | ? | PASS (2026-12-06) | 2171 | 2020-12-26 | | 93d5bfca | |
+| [modlist.i386-aros](http://aminet.net/util/shell/modlist.i386-aros.lha) | ? | PASS (2026-12-06) | 2171 | 2020-12-26 | 50.4 | 93d5bfca | |
 | [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | ? | PASS (2026-12-06) | 1953 | 1998-04-13 | | 563bd1b6 | |
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | ? | PASS (2026-12-06) | 2206 | 1998-02-25 | | e27cd301 | |
 | [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | ? | PASS (2026-12-06) | 2342 | 1998-02-17 | | 34134376 | |
