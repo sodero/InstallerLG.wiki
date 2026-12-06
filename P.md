@@ -88,7 +88,7 @@
 | [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | ? | PASS (2026-12-06) | 297 | 2026-11-30 | 2.0 | d2f1bc5c | |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | ? | PASS (2026-12-06) | 1977 | 1995-12-06 | Unknown | b1900193 | |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | ? | PASS (2026-12-06) | 2049 | 1997-12-24 | Unknown | 273ee546 | |
-| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2860 | 2001-08-05 | | 29773eb7 | |
+| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2861 | 2001-08-05 | 3.2 | 29773eb7 | |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | ? | PASS (2026-12-06) | 2184 | 1998-09-15 | | f02aff20 | |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | ? | PASS (2026-12-06) | 2271 | 1998-11-11 | | 056e68b9 | |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2230 | 1998-04-06 | | 34de7003 | |
