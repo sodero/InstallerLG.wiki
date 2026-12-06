@@ -335,7 +335,7 @@
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | PASS (2023-01-28) | PASS (2026-12-06) | 1822 | 1995-10-24 | Unknown | |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | PASS (2023-01-28) | PASS (2026-12-06) | 1862 | 1995-10-24 | Unknown | |
 | [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | Unknown | PASS (2026-12-06) | 1846 | 1995-10-24 | Unknown | |
-| [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | Unknown | FAIL (2026-12-06) | 2413 | 1995-09-02 | Unknown | Syntax: socklink_install line 78: (makedir) has no directory name; (dest) is not one of its options. |
+| [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | Unknown | PASS (2026-12-06) | 2413 | 1995-09-02 | Unknown | |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | Unknown | PASS (2026-12-06) | 2469 | 1998-10-20 | 2.0 | |
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | Unknown | PASS (2026-12-06) | 3895 | 2000-11-17 | 1.2 | |
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | Unknown | PASS (2026-12-06) | 2334 | 1995-01-05 | Unknown | |
