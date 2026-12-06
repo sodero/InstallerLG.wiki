@@ -88,7 +88,7 @@
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | ? | PASS (2026-12-06) | 2148 | 1996-12-21 | Unknown | 3ec384b9 | |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2244 | 1997-01-05 | Unknown | c0de9316 | |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2239 | 1999-12-10 | Unknown | 8febd0e9 | |
-| [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | ? | PASS (2026-12-06) | 5426 | 2021-11-13 | | 603be21f | |
+| [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | ? | PASS (2026-12-06) | 5426 | 2021-11-13 | Unknown | 603be21f | |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | ? | PASS (2026-12-06) | 2069 | 1998-12-13 | | 7dddd423 | |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | ? | PASS (2026-12-06) | 2251 | 1998-12-09 | | 0a8955ba | |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | ? | FAIL (2026-12-06) | 6270 | 1999-04-04 | | 6db2cc62 | Syntax: Install_EvilsDOOM_DEMO line 65: unexpected INCLUDE. |
