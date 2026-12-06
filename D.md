@@ -141,7 +141,7 @@
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS (2026-12-06) | 6713 | 1996-05-27 | Unknown | 06247dfa | |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS (2020-05-04) | PASS (2026-12-06) | 7077 | 2020-03-23 | 1.0 | 9ddd36cc | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS (2020-05-04) | PASS (2026-12-06) | 18112 | 2014-02-08 | 4 (13.6) | a1cb9aa3 | |
-| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 4284 | 1997-04-09 | | 4d2c739d | |
+| [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 4284 | 1997-04-09 | Unknown | 4d2c739d | |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS (2026-12-06) | 4720 | 1999-02-04 | | 9d161bb5 | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2299 | 1999-01-22 | | 3e7ad678 | |
 | [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | ? | PASS (2026-12-06) | 2548 | 2020-11-12 | | 7037d5aa | |
