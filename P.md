@@ -217,7 +217,7 @@
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS (2026-12-06) | 2198 | 1999-01-09 | 1.19 | d51406c4 | |
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2153 | 1995-06-08 | Unknown | 3f33fdf6 | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS (2026-12-06) | 1952 | 1995-09-21 | 1.29 | 712a3717 | |
-| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS (2026-12-06) | 2115 | 1998-03-26 | | 5cd755e3 | |
+| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS (2026-12-06) | 2115 | 1998-03-26 | 1.25 (07.01.98) | 5cd755e3 | |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS (2026-12-06) | 2042 | 1998-11-03 | | b7701359 | |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | PASS (2026-12-06) | 2163 | 1999-10-27 | | e6ab6d1d | |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? (2026-12-06) | 2078 | 1994-05-19 | | a96f9412 | |
