@@ -78,7 +78,7 @@
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | SUCCESS | PASS | 2030 | 1995-01-29 | 0583d992 | 2026-12-06 | |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | SUCCESS | PASS | 2260 | 1999-04-13 | f2115207 | 2026-12-06 | |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | SUCCESS | PASS | 2187 | 1999-05-15 | 9fabddae | 2026-12-06 | |
-| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | PASS | 2040 | 1996-11-26 | f4779039 | 2026-12-06 | (default) in (choices). |
+| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | ? | PASS | 2040 | 1996-11-26 | f4779039 | 2026-12-06 | |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | ? | PASS | 2064 | 1998-12-21 | 7ef060dd | 2026-12-06 | |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | ? | PASS | 1882 | 1994-01-25 | d5a6f2d1 | 2026-12-06 | |
 | [r](http://aminet.net/util/cli/r.lha) | SUCCESS | PASS | 4550 | 2009-03-29 | b5cc64a4 | 2026-12-06 | |
