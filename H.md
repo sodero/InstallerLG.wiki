@@ -75,7 +75,7 @@
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | ? | PASS (2026-12-06) | 2569 | 2022-12-05 | 1.0.2 | b40b78d0 | |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | ? | PASS (2026-12-06) | 2320 | 2024-02-21 | 1.1 | 40381cc2 | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2529 | 1997-06-15 | V1R0 | 2578a6f7 | |
-| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS (2026-12-06) | 2244 | 2000-04-20 | | bd11b918 | |
+| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | ? | PASS (2026-12-06) | 2244 | 2000-04-20 | 1.6r | bd11b918 | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2363 | 1998-05-18 | | 0d236c2e | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | ? | PASS (2026-12-06) | 2193 | 1998-05-18 | | d23a570e | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | ? | PASS (2026-12-06) | 2323 | 2000-04-20 | | 09b1e644 | |
