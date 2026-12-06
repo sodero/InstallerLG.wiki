@@ -62,7 +62,7 @@
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | ? | PASS (2026-12-06) | 2183 | 1995-05-08 | Unknown | f6d04442 | |
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | ? | PASS (2026-12-06) | 2322 | 1999-04-02 | 2.10 | ab37317f | |
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2358 | 1998-03-01 | 1.00 | 692d1e88 | |
-| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | PASS (2026-12-06) | 2147 | 1997-01-05 | | 3392aba3 | |
+| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | ? | PASS (2026-12-06) | 2147 | 1997-01-05 | 2.4/2 | 3392aba3 | |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | SUCCESS (2020-03-16) | PASS (2026-12-06) | 1930 | 1996-01-15 | | c416e48b | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | ? | PASS (2026-12-06) | 2314 | 1998-02-25 | | fdb1ba77 | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | SUCCESS (2020-10-13) | PASS (2026-12-06) | 2359 | 1998-02-25 | | 0cbaaf72 | |
