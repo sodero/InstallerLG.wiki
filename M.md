@@ -350,7 +350,7 @@
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | ? | PASS | 2788 | 2002-06-16 | 1cd428eb | 2026-12-06 | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | ? | PASS | 2238 | 2002-06-16 | d160a416 | 2026-12-06 | |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | ? | PASS | 2597 | 2006-02-03 | f0e33129 | 2026-12-06 | |
-| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | 2789 | 2006-02-03 | f7fb3d4e | 2026-12-05 | |
+| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | SUCCESS | PASS | 2791 | 2006-02-03 | f7fb3d4e | 2026-12-06 | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | ? | PASS | 2987 | 2006-02-03 | f6396a9a | 2026-12-05 | |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | ? | PASS | 2356 | 2005-07-10 | 12237771 | 2026-12-05 | |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | ? | PASS | 1835 | 1993-09-16 | 337886f9 | 2026-12-05 | |
