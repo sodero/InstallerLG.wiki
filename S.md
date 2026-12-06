@@ -298,7 +298,7 @@
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | ? | PASS | 1951 | 1999-07-10 | e94f1179 | 2026-12-06 | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | ? | PASS | 2254 | 1993-11-22 | 1cfb333c | 2026-12-06 | |
 | [scr2gif.i386-aros](http://aminet.net/gfx/conv/scr2gif.i386-aros.lha) | ? | PASS | 2160 | 2020-11-04 | ad4e01f8 | 2026-12-06 | |
-| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | 3454 | 2008-07-03 | 2d4c68fd | 2026-12-05 | |
+| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | ? | PASS | 3455 | 2008-07-03 | 2d4c68fd | 2026-12-06 | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | SUCCESS | PASS | 2144 | 1998-12-16 | b73d1044 | 2026-12-05 | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | SUCCESS | PASS | 2231 | 1995-04-05 | 5f4fcd08 | 2026-12-05 | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | ? | PASS | 2120 | 1999-03-21 | 764ef246 | 2026-12-05 | |
