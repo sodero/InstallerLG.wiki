@@ -67,7 +67,7 @@
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | ? | PASS (2026-12-06) | 2829 | 1996-06-23 | Unknown | fb4c201d | |
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | ? | PASS (2026-12-06) | 7244 | 1996-06-05 | Unknown | c1f87689 | |
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | ? | PASS (2026-12-06) | 2587 | 1996-09-03 | Unknown | b60a4158 | |
-| [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | PASS (2026-12-06) | 2515 | 2000-03-27 | | 2a424bf8 | |
+| [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | ? | PASS (2026-12-06) | 2515 | 2000-03-27 | 1.7 | 2a424bf8 | |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | ? | PASS (2026-12-06) | 2115 | 2000-11-24 | | 9cfc4e7a | |
 | [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | ? | PASS (2026-12-06) | 2098 | 2000-11-21 | | a2f905f3 | |
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 7246 | 2001-01-29 | | 1c97464d | |
