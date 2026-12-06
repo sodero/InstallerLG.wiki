@@ -33,7 +33,7 @@
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | SUCCESS (2020-02-07) | PASS (2026-12-06) | 9944 | 2003-12-07 | 12.1a | bcc89f1d | |
 | [xaf](http://aminet.net/comm/xeno/xaf.lha) | ? | PASS (2026-12-06) | 6410 | 1995-07-06 | Unknown | 77162547 | |
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | ? | PASS (2026-12-06) | 1789 | 1995-02-25 | Unknown | 6e264c70 | |
-| [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS (2021-09-15) | PASS (2026-12-06) | 4748 | 2001-05-15 | | c61f5c56 | |
+| [XDM20](http://aminet.net/util/arc/XDM20.lha) | SUCCESS (2021-09-15) | PASS (2026-12-06) | 4748 | 2001-05-15 | Unknown | c61f5c56 | |
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | ? | PASS (2026-12-06) | 2619 | 1994-11-30 | | 2aea7fe3 | |
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | ? | PASS (2026-12-06) | 4007 | 2014-08-26 | | 6ab754f9 | |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | ? | PASS (2026-12-06) | 20921 | 2003-10-18 | | 4147a2b2 | |
