@@ -18,7 +18,7 @@
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | ? | PASS | 2667 | 2001-09-14 | 0c11a981 | 2026-12-06 | |
 | [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | ? | PASS | 2667 | 2002-05-25 | d2665508 | 2026-12-06 | |
 | [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | ? | PASS | 7537 | 1994-07-14 | 61845a12 | 2026-12-06 | |
-| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | PASS | 9766 | 2004-03-23 | 333022eb | 2026-12-05 | |
+| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | SUCCESS | PASS | 9767 | 2004-03-23 | 333022eb | 2026-12-06 | |
 | [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | ? | PASS | 2706 | 1998-05-28 | 6e69ac6d | 2026-12-05 | |
 | [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | ? | PASS | 6091 | 1998-08-01 | 9c36b195 | 2026-12-05 | |
 | [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | ? | PASS | 2843 | 1998-08-01 | b97c04ad | 2026-12-05 | |
