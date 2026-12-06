@@ -253,7 +253,7 @@
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | PASS (2026-12-06) | 9592 | 2001-01-31 | 1.0 | d843612b | |
 | [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 8734 | 2000-05-29 | 2.1 | 2e2846ab | |
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS (2020-04-06) | ? | | | | | |
-| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS (2026-12-06) | 2069 | 1996-07-07 | | b7e5eaa7 | |
+| [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS (2026-12-06) | 2069 | 1996-07-07 | 1.1 | b7e5eaa7 | |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS (2026-12-06) | 2055 | 1997-11-10 | | 348906d8 | |
 | [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 2149 | 1998-01-07 | | 98d775c4 | |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | ? | PASS (2026-12-06) | 2593 | 1996-01-28 | | 1c0edf07 | |
