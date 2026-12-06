@@ -47,7 +47,7 @@
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | ? | PASS (2026-12-06) | 2743 | 1995-02-08 | Unknown | 095b606b | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2542 | 1997-06-06 | 1.1 | cab0ead8 | |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | PASS (2026-12-06) | 2408 | 1996-10-23 | 40.2 | 9d8d7d8d | |
-| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2417 | 2000-01-07 | | 71442bff | |
+| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 2417 | 2000-01-07 | Unknown | 71442bff | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS (2019-06-12) | PASS (2026-12-06) | 3996 | 1996-07-25 | | 3934f387 | |
 | [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2871 | 2003-03-09 | | 1d264eca | |
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS (2026-12-06) | 2375 | 1994-05-28 | | daaca50a | |
