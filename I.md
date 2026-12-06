@@ -67,7 +67,7 @@
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | ? | FAIL (2026-12-06) | 2040 | 2000-05-17 | Unknown | 36919f0c | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unexpected IN. |
 | [Image2PDF_AK](http://aminet.net/util/conv/Image2PDF_AK.lha) | ? | PASS (2026-12-06) | 2451 | 2026-12-04 | 2.12 | 2b66fa49 | |
 | [Image2PDF_AROS](http://aminet.net/util/conv/Image2PDF_AROS.lha) | ? | PASS (2026-12-06) | 2578 | 2026-12-04 | 2.12 | 48a54fe4 | |
-| [Image2PDF_MOS](http://aminet.net/util/conv/Image2PDF_MOS.lha) | ? | PASS (2026-12-06) | 2821 | 2026-12-04 | | c2a2860e | |
+| [Image2PDF_MOS](http://aminet.net/util/conv/Image2PDF_MOS.lha) | ? | PASS (2026-12-06) | 2822 | 2026-12-04 | 2.12 | c2a2860e | |
 | [Image2PDF_OS3](http://aminet.net/util/conv/Image2PDF_OS3.lha) | ? | PASS (2026-12-06) | 3173 | 2026-12-04 | | 1d25c9b4 | |
 | [Image2PDF_OS3_FPU](http://aminet.net/util/conv/Image2PDF_OS3_FPU.lha) | ? | PASS (2026-12-06) | 1553 | 2026-12-04 | | fef7429a | |
 | [Image2PDF_OS4](http://aminet.net/util/conv/Image2PDF_OS4.lha) | ? | PASS (2026-12-06) | 2877 | 2026-12-04 | | f2d79a77 | |
