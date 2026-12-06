@@ -56,4 +56,4 @@
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | ? | PASS (2026-12-06) | 2125 | 1998-07-29 | V1.30 | 5eefe136 | |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | ? | PASS (2026-12-06) | 1735 | 1995-06-20 | Unknown | 8f349ec5 | |
 | [utgv1](http://aminet.net/game/role/utgv1.lha) | SUCCESS (2020-07-28) | PASS (2026-12-06) | 2193 | 1993-08-04 | Unknown | 67ded9de | |
-| [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | ? | PASS (2026-12-06) | 2222 | 1999-01-14 | | 7b00f185 | |
+| [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | ? | PASS (2026-12-06) | 2222 | 1999-01-14 | Unknown | 7b00f185 | |
