@@ -34,7 +34,7 @@
 | [uade](http://aminet.net/mus/play/uade.lha) | SUCCESS | PASS | 3509 | 2012-08-26 | 64a276e0 | 2026-12-06 | |
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | ? | PASS | 3917 | 1999-04-26 | f1c8a633 | 2026-12-06 | |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | ? | PASS | 3014 | 1999-04-29 | 287af5da | 2026-12-06 | |
-| [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | PASS | 2696 | 1999-06-02 | aa0fec83 | 2026-12-05 | |
+| [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | ? | PASS | 2697 | 1999-06-02 | aa0fec83 | 2026-12-06 | |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | ? | PASS | 2514 | 1995-09-03 | b72ceba8 | 2026-12-05 | |
 | [ui125](http://aminet.net/util/misc/ui125.lha) | ? | PASS | 2752 | 1997-01-09 | ae65e929 | 2026-12-05 | |
 | [ukacd](http://aminet.net/text/misc/ukacd.lha) | ? | PASS | 2330 | 1996-05-03 | ff809f1d | 2026-12-05 | |
