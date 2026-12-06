@@ -4,7 +4,7 @@
 | [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | ? | PASS (2026-12-06) | 2106 | 1998-11-23 | 1.12 | 28de39b9 | |
 | [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | ? | PASS (2026-12-06) | 2322 | 1996-04-11 | Unknown | 0288b69a | |
 | [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | ? | PASS (2026-12-06) | 2132 | 1995-06-25 | Unknown | 4b444aa5 | |
-| [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS (2026-12-06) | 3208 | 2020-09-07 | | 434b003e | |
+| [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | ? | PASS (2026-12-06) | 3208 | 2020-09-07 | 0.10 beta | 434b003e | |
 | [HF1](http://aminet.net/game/2play/HF1.lha) | ? | PASS (2026-12-06) | 2200 | 1995-09-03 | | 9627e99b | |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | ? | PASS (2026-12-06) | 2782 | 1996-10-04 | | 8076873c | |
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | ? | PASS (2026-12-06) | 2350 | 1997-09-23 | | 85995bcb | |
