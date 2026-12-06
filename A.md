@@ -173,7 +173,7 @@
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | ? | PASS (2026-12-06) | 2671 | 2020-11-24 | 0.9.1 | 669037d9 | |
 | [amilisp](http://aminet.net/dev/lang/amilisp.lha) | ? | FAIL (2026-12-06) | 867 | 2026-10-30 | 0.12.0 | f0503ffc | Syntax: gadtools.lisp line 74: unexpected '*'. (+8 more) |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | ? | PASS (2026-12-06) | 1031 | 2026-10-23 | 0.10.5 | 4b6fbf8a | |
-| [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | ? | PASS (2026-12-06) | 323 | 2026-09-07 | | b0c5c190 | |
+| [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | ? | PASS (2026-12-06) | 323 | 2026-09-07 | 0.8.1 | b0c5c190 | |
 | [arbor](http://aminet.net/util/dir/arbor.lha) | ? | PASS (2026-12-06) | 790 | 2026-08-30 | | 714feca7 | |
 | [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | ? | PASS (2026-12-06) | 4974 | 2021-01-21 | | f5fe5406 | |
 | [atop](http://aminet.net/util/moni/atop.lha) | ? | PASS (2026-12-06) | 734 | 2026-10-09 | | c78ee47d | |
