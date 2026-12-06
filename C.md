@@ -6,7 +6,7 @@
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | ? | PASS (2026-12-06) | 2589 | 1999-01-03 | 3.61 | e9137517 | |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | ? | PASS (2026-12-06) | 2517 | 1997-11-16 | Unknown | eabab6dc | |
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | ? | PASS (2026-12-06) | 2393 | 1997-12-22 | Unknown | eae063e8 | |
-| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2342 | 1999-03-24 | | e06588cb | |
+| [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2342 | 1999-03-24 | 2.00E | e06588cb | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2792 | 1999-03-24 | | 677600bc | |
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS (2020-04-11) | PASS (2026-12-06) | 8027 | 1995-08-19 | | 9563aa27 | |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS (2026-12-06) | 2676 | 1996-05-28 | | 16036b94 | |
