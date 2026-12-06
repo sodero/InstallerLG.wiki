@@ -141,7 +141,7 @@
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | ? | PASS (2026-12-06) | 2113 | 2001-09-09 | 1.0 | e299d8b1 | |
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | ? | PASS (2026-12-06) | 2992 | 2000-02-26 | 2.3c (25.02.2000) | c6586958 | |
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | ? | PASS (2026-12-06) | 2230 | 2000-02-27 | 2.3c (25.02.2000) | cbca2615 | |
-| [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | PASS (2026-12-06) | 2317 | 1996-04-17 | | b663e7bc | |
+| [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | ? | PASS (2026-12-06) | 2317 | 1996-04-17 | 2.0 | b663e7bc | |
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | ? | PASS (2026-12-06) | 1843 | 1996-08-31 | | 18d8b94f | |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2134 | 1996-11-04 | | b100a901 | |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | SUCCESS (2020-07-12) | PASS (2026-12-06) | 3924 | 2001-01-08 | | 8c8d3f10 | |
