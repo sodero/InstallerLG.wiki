@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
-| [JFIFdt44](http://aminet.net/util/dtype/JFIFdt44.lha) | ? | PASS (2026-12-06) | 7135 | 2026-11-05 | | e1b3791d | |
+| [JFIFdt44](http://aminet.net/util/dtype/JFIFdt44.lha) | ? | PASS (2026-12-06) | 7135 | 2026-11-05 | 44.19 | e1b3791d | |
 | [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | ? | PASS (2026-12-06) | 2459 | 2016-01-24 | | 74a64767 | |
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2156 | 1996-05-29 | | 321d24d7 | |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | ? | PASS (2026-12-06) | 2201 | 2001-12-30 | | ddc96948 | |
