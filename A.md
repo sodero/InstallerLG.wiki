@@ -436,7 +436,7 @@
 | [anes](http://aminet.net/misc/emu/anes.lha) | ? | PASS | 6051 | 2026-07-11 | 19117ae3 | 2026-12-06 | |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | ? | PASS | 3426 | 2003-06-22 | 4c767335 | 2026-12-06 | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | ? | PASS | 7686 | 1998-04-18 | 7be87757 | 2026-12-06 | |
-| [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | FAIL | 3221 | 1998-07-09 | f0af3927 | 2026-12-06 | Syntax: HDInstall line 384: unexpected DEFAULT. |
+| [aplay222](http://aminet.net/mus/play/aplay222.lha) | ? | PASS | 3221 | 1998-07-09 | f0af3927 | 2026-12-06 | |
 | [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | ? | PASS | 8870 | 1996-12-18 | 0e315f0e | 2026-12-06 | |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | ? | PASS | 9029 | 1997-04-07 | 455de4d8 | 2026-12-06 | |
 | [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | ? | PASS | 8938 | 1997-04-09 | 73684951 | 2026-12-06 | |
