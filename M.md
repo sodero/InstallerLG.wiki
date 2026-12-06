@@ -104,7 +104,7 @@
 | [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | ? | PASS (2026-12-06) | 2392 | 1996-02-07 | Unknown | 240ee4d5 | |
 | [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | SUCCESS (2019-09-20) | PASS (2026-12-06) | | | Unknown | 45992c8f | |
 | [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2290 | 1997-01-25 | MUI-IControl 1.6 680xx | 562f4849 | |
-| [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | ? | PASS (2026-12-06) | 116 | 2026-12-06 | | c6842ce0 | |
+| [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | ? | PASS (2026-12-06) | 117 | 2026-12-06 | 9.2.1470 | c6842ce0 | |
 | [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | ? | PASS (2026-12-06) | 268 | 2026-12-06 | | 520b6919 | |
 | [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | ? | PASS (2026-12-06) | 143 | 2026-12-06 | | 3968e831 | |
 | [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | ? | PASS (2026-12-06) | 137 | 2026-12-06 | | 13133fdf | |
