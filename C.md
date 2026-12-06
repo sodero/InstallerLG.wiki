@@ -194,7 +194,7 @@
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | ? | FAIL | 8523 | 1999-03-17 | 276cd4ed | 2026-12-06 | Syntax: CGXV4_Update line 200: unexpected PROMPT. |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | ? | PASS | 7351 | 1997-08-12 | ea121d99 | 2026-12-06 | |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | ? | PASS | 6931 | 1996-10-04 | f4ae1768 | 2026-12-06 | |
-| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | 2564 | 2001-09-09 | a54cbd7c | 2026-12-05 | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
+| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | ? | FAIL | 2567 | 2001-09-09 | a54cbd7c | 2026-12-06 | Syntax: updatemanual.iscript line 111: unexpected ICONINFO. |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | ? | PASS | 9559 | 1999-04-12 | 1743c587 | 2026-12-05 | |
 | [civman](http://aminet.net/game/patch/civman.lha) | SUCCESS | PASS | 2059 | 1994-06-03 | 9a8d7424 | 2026-12-05 | |
 | [clamiga](http://aminet.net/dev/basic/clamiga.lha) | ? | FAIL | 887 | 2026-08-12 | 41051cb7 | 2026-12-06 | Syntax: gadtools.lisp line 69: unexpected '*'. |
