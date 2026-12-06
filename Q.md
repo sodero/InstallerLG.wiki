@@ -11,7 +11,7 @@
 | [Q2_Modpack5](http://aminet.net/game/shoot/Q2_Modpack5.lha) | ? | PASS | 4943 | 2024-04-12 | fbb48d2c | 2026-12-06 | |
 | [Q2_Modpack5_68k](http://aminet.net/game/shoot/Q2_Modpack5_68k.lha) | ? | PASS | 5090 | 2024-04-30 | 3d317219 | 2026-12-06 | |
 | [Q2_Modpack6](http://aminet.net/game/shoot/Q2_Modpack6.lha) | ? | PASS | 2462 | 2024-04-12 | db9a3803 | 2026-12-06 | |
-| [Q2_Modpack6_68k](http://aminet.net/game/shoot/Q2_Modpack6_68k.lha) | ? | PASS | 2666 | 2024-04-30 | 6246b624 | 2026-12-06 | |
+| [Q2_Modpack6_68k](http://aminet.net/game/shoot/Q2_Modpack6_68k.lha) | ? | PASS | 2667 | 2024-04-30 | 6246b624 | 2026-12-06 | |
 | [Q2_Modpack7](http://aminet.net/game/shoot/Q2_Modpack7.lha) | ? | PASS | 4900 | 2024-04-12 | 03c29b30 | 2026-12-06 | |
 | [Q2_Modpack7_68k](http://aminet.net/game/shoot/Q2_Modpack7_68k.lha) | ? | PASS | 2322 | 2024-04-30 | b3b197c2 | 2026-12-06 | |
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | 2065 | 1996-01-17 | 7d3099f8 | 2026-12-06 | |
