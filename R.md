@@ -102,7 +102,7 @@
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | ? | PASS (2026-12-06) | 2027 | 1996-03-07 | Unknown | c871d82f | |
 | [remote](http://aminet.net/dev/c/remote.lha) | ? | PASS (2026-12-06) | 2488 | 1997-10-11 | RA 1.0 (BETA) | 86f37033 | |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | ? | PASS (2026-12-06) | 2800 | 2012-09-25 | | eba06203 | |
-| [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS (2026-12-06) | 6607 | 1996-03-08 | | 3aabe589 | |
+| [resident260296](http://aminet.net/util/virus/resident260296.lha) | ? | PASS (2026-12-06) | 6607 | 1996-03-08 | Unknown | 3aabe589 | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | ? | PASS (2026-12-06) | 2423 | 1997-01-17 | | e00cee6c | |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 3188 | 2019-02-14 | | 8a47891c | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | ? | PASS (2026-12-06) | 2096 | 1999-01-01 | | f79cab9d | |
