@@ -42,7 +42,7 @@
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | ? | ? (2026-12-06) | 1976 | 1994-05-19 | Unknown | 8f03972c | |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | ? | PASS (2026-12-06) | 1815 | 1999-02-22 | 1.0 | bdd2f804 | |
 | [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | ? | PASS (2026-12-06) | 1863 | 1996-03-25 | 0.12 | 4850b529 | |
-| [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | PASS (2026-12-06) | 1801 | 1998-04-12 | | 13b487c2 | |
+| [umszco](http://aminet.net/comm/ums/umszco.lha) | ? | PASS (2026-12-06) | 1801 | 1998-04-12 | 1.4 | 13b487c2 | |
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | ? | PASS (2026-12-06) | 2427 | 1999-07-20 | | 73f1ec1d | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | ? | ? (2026-12-06) | 2192 | 1994-12-08 | | 72bcc731 | |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | ? | PASS (2026-12-06) | 1708 | 1998-12-10 | | a223655b | |
