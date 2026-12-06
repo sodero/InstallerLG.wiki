@@ -184,7 +184,7 @@
 | [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | ? | PASS | 7116 | 2001-01-15 | 46779231 | 2026-12-06 | |
 | [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | ? | PASS | 6790 | 2001-11-24 | 95017c83 | 2026-12-06 | |
 | [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | ? | PASS | 2394 | 1996-10-04 | b3a9af29 | 2026-12-06 | |
-| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | 2507 | 1996-11-24 | 0536a31b | 2026-12-05 | |
+| [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | ? | PASS | 2508 | 1996-11-24 | 0536a31b | 2026-12-06 | |
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | ? | ? | | | | | |
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | ? | PASS | 3225 | 2010-06-02 | a964b078 | 2026-12-05 | |
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | SUCCESS | PASS | 4511 | 2014-03-13 | 4820d8de | 2026-12-05 | |
