@@ -98,7 +98,7 @@
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | SUCCESS (2020-09-29) | PASS (2026-12-06) | 2084 | 2000-07-05 | Unknown | 0f87db60 | |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | ? | PASS (2026-12-06) | 2358 | 2001-09-14 | 1.0 | ab9be208 | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | SUCCESS (2020-10-01) | PASS (2026-12-06) | 1906 | 1998-12-13 | 1.0 | 4522c86b | |
-| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 1894 | 1998-10-31 | | 1e4937aa | |
+| [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 1894 | 1998-10-31 | 1.01 | 1e4937aa | |
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | ? | PASS (2026-12-06) | 2740 | 1997-11-10 | | 03d3d167 | |
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | ? | PASS (2026-12-06) | 2610 | 1994-09-22 | | 3d213d73 | |
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | ? | ? (2026-12-06) | 2255 | 1998-03-16 | | d53b9456 | |
