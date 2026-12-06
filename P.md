@@ -73,7 +73,7 @@
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | SUCCESS | PASS | 2154 | 1996-01-29 | d46bbb24 | 2026-12-06 | |
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | SUCCESS | PASS | 2352 | 1993-06-03 | ef9b6c72 | 2026-12-06 | |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | ? | PASS | 2420 | 1997-04-14 | 158f6e8b | 2026-12-06 | Broken beyond the scope of this table. |
-| [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | ? | PASS | 411 | 2026-05-01 | 07559095 | 2026-12-06 | |
+| [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | ? | PASS | 412 | 2026-05-01 | 07559095 | 2026-12-06 | |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | ? | PASS | 2251 | 1999-10-14 | 35d82410 | 2026-12-06 | |
 | [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | ? | PASS | 672 | 2026-11-02 | d0a4a921 | 2026-12-06 | |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | ? | PASS | 2154 | 1995-11-12 | ce1cccc6 | 2026-12-06 | |
