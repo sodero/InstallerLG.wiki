@@ -278,7 +278,7 @@
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | ? | PASS | 3385 | 1998-09-23 | 3c1153ee | 2026-12-06 | |
 | [mame060](http://aminet.net/misc/emu/mame060.lha) | ? | PASS | 4201 | 1999-05-15 | 509eed62 | 2026-12-06 | |
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | ? | PASS | 3074 | 1999-08-31 | d6cc44a1 | 2026-12-06 | |
-| [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS | 3534 | 1999-11-17 | e8157618 | 2026-12-06 | |
+| [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | ? | PASS | 3538 | 1999-11-17 | e8157618 | 2026-12-06 | |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | ? | PASS | 2290 | 1995-05-18 | ad608db7 | 2026-12-06 | |
 | [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL | 2211 | 2000-05-20 | 595dd75f | 2026-12-06 | Syntax: Install line 47: unexpected SYM, expecting ')' at '#datatype'. |
 | [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | PASS | 2553 | 2000-05-17 | ceda8d1a | 2026-12-06 | |
