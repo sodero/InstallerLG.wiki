@@ -36,7 +36,7 @@
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS (2020-10-02) | PASS (2026-12-06) | 2121 | 1997-10-13 | 1.49 | 9c3033c3 | |
 | [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | PASS (2026-12-06) | 2395 | 1997-12-14 | 43.0 | 40f93432 | |
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS (2026-12-06) | 2655 | 2006-04-13 | April 2006 | a6166751 | |
-| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | PASS (2026-12-06) | 2218 | 2003-02-01 | | 09e79564 | |
+| [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | ? | PASS (2026-12-06) | 2219 | 2003-02-01 | 31-01-2003 | 09e79564 | |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | ? | PASS (2026-12-06) | 2209 | 2004-02-29 | | 9146a1ce | |
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | ? | FAIL (2026-12-06) | 2145 | 1997-01-04 | | 89eaf66e | Syntax: Install-Client line 125: C-style '&&' instead of (AND) in (if). |
 | [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2327 | 2000-03-22 | | 0ee441c3 | |
