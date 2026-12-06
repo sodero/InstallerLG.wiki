@@ -63,7 +63,7 @@
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 2189 | 2020-04-24 | 2.0 | f1f02163 | |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 2555 | 2007-10-17 | 1.1 | 9d0506d9 | |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | ? | PASS (2026-12-06) | 3095 | 1998-03-27 | Unknown | f22fefb1 | |
-| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS (2026-12-06) | 3073 | 1998-03-27 | | b91bebd3 | |
+| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | ? | PASS (2026-12-06) | 3073 | 1998-03-27 | Unknown | b91bebd3 | |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | ? | PASS (2026-12-06) | 2194 | 1997-05-06 | | bc181637 | |
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | ? | PASS (2026-12-06) | 3125 | 2001-09-23 | | ee12eaeb | |
 | [EmojiGear6.1](http://aminet.net/text/edit/EmojiGear6.1.lha) | ? | PASS (2026-12-06) | 539 | 2026-09-30 | | 7da9d32e | |
