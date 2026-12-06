@@ -173,7 +173,7 @@
 | [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | ? | PASS (2026-12-06) | 2008 | 1996-11-11 | Unknown | b2161ea5 | |
 | [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | ? | PASS (2026-12-06) | 1944 | 1996-07-22 | Unknown | 4bcef653 | |
 | [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | ? | PASS (2026-12-06) | 2013 | 1996-07-22 | Unknown | ad2d35de | |
-| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | ? | PASS (2026-12-06) | 2013 | 1996-07-22 | | cbe89518 | |
+| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | ? | PASS (2026-12-06) | 2013 | 1996-07-22 | Unknown | cbe89518 | |
 | [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | ? | PASS (2026-12-06) | 2081 | 1996-08-07 | | 5e931f1f | |
 | [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | ? | PASS (2026-12-06) | 1989 | 1996-08-17 | | e55d5508 | |
 | [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | ? | PASS (2026-12-06) | 1998 | 1996-08-17 | | fdc2c8bf | |
