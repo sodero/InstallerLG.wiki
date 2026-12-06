@@ -207,7 +207,7 @@
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | ? | PASS (2026-12-06) | 2091 | 1997-10-05 | Unknown | eef41f72 | |
 | [cnet5demo](http://aminet.net/comm/bbs/cnet5demo.lha) | ? | ? | | | | | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 1895 | 1995-09-07 | Unknown | dc180506 | |
-| [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS (2018-10-25) | ? | | | | | |
+| [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | SUCCESS (2018-10-25) | ? | | | Unknown | | |
 | [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | ? | PASS (2026-12-06) | 5649 | 2024-02-28 | 6.22 | 029d3bf9 | |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | SUCCESS (2020-04-24) | PASS (2026-12-06) | 2630 | 1997-09-27 | 2.1 | 7aaa946f | |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | ? | PASS (2026-12-06) | 7657 | 1996-10-18 | Unknown | cc05c319 | |
