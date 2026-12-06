@@ -146,7 +146,7 @@
 | [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | ? | PASS (2026-12-06) | 2152 | 1995-12-16 | Unknown | 8cb648de | |
 | [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2278 | 1997-02-06 | Unknown | 07b68db3 | |
 | [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | ? | PASS (2026-12-06) | 2182 | 1998-12-04 | 3.1a | f3c45194 | |
-| [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | PASS (2026-12-06) | 2672 | 1996-06-14 | | 80f2d873 | |
+| [Magyar](http://aminet.net/util/sys/Magyar.lha) | ? | PASS (2026-12-06) | 2672 | 1996-06-14 | 1.2 | 80f2d873 | |
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | ? | PASS (2026-12-06) | 2780 | 2001-10-27 | | 361d56a7 | |
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | ? | PASS (2026-12-06) | 2150 | 1995-03-19 | | 7a443701 | |
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | ? | PASS (2026-12-06) | 2175 | 1996-10-29 | | 3cd85e00 | |
