@@ -42,7 +42,7 @@
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | ? | PASS | 2256 | 2002-11-06 | 42c22341 | 2026-12-06 | |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | SUCCESS | PASS | 2185 | 1996-11-15 | 148875ae | 2026-12-06 | |
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | ? | PASS | 2283 | 1998-02-25 | cb423734 | 2026-12-06 | |
-| [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | 2318 | 1998-11-17 | 5ede284e | 2026-12-05 | |
+| [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | ? | PASS | 2320 | 1998-11-17 | 5ede284e | 2026-12-06 | |
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | ? | PASS | 1915 | 1999-05-24 | 13c449f4 | 2026-12-05 | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | ? | PASS | 7748 | 2000-09-11 | 746ab30f | 2026-12-05 | |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | FAILURE | PASS | 8598 | 1998-12-03 | d24b903d | 2026-12-05 | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
