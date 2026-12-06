@@ -59,7 +59,7 @@
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 4144 | 2014-05-28 | 1.0 | 16497bfc | |
 | [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2189 | 1994-05-12 | Unknown | 0a1a7564 | |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | ? | PASS (2026-12-06) | 2975 | 1998-04-27 | | fda450d8 | |
-| [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | PASS (2026-12-06) | 2137 | 1997-08-15 | | cf6324c8 | |
+| [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | ? | PASS (2026-12-06) | 2137 | 1997-08-15 | Unknown | cf6324c8 | |
 | [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 3939 | 2009-01-31 | | a16d933e | |
 | [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | SUCCESS (2020-07-08) | PASS (2026-12-06) | 4847 | 2009-01-31 | | c8e863fd | |
 | [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | ? | PASS (2026-12-06) | 3279 | 2009-01-31 | | 2a806c5b | |
