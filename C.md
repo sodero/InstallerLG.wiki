@@ -9,7 +9,7 @@
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2342 | 1999-03-24 | 2.00E | e06588cb | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 2792 | 1999-03-24 | 2.00 | 677600bc | |
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | SUCCESS (2020-04-11) | PASS (2026-12-06) | 8027 | 1995-08-19 | Unknown | 9563aa27 | |
-| [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS (2026-12-06) | 2676 | 1996-05-28 | | 16036b94 | |
+| [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | ? | PASS (2026-12-06) | 2676 | 1996-05-28 | Unknown | 16036b94 | |
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | ? | PASS (2026-12-06) | 7266 | 1997-12-10 | | 48c1e42e | |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | ? | PASS (2026-12-06) | 7859 | 1998-06-04 | | c16e652b | |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | ? | PASS (2026-12-06) | 7564 | 2002-03-24 | | 9ef0ef42 | |
