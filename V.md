@@ -32,7 +32,7 @@
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | SUCCESS | PASS | 2430 | 1995-05-29 | 0adc966d | 2026-12-06 | |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | ? | PASS | 2955 | 1998-06-01 | b1ca12dc | 2026-12-06 | |
 | [VieIII](http://aminet.net/game/misc/VieIII.lha) | ? | PASS | 2865 | 2020-12-12 | b34b9553 | 2026-12-06 | |
-| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | ? | PASS | 3445 | 2014-03-09 | e0695f77 | 2026-12-06 | Unterminated (help). |
+| [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | ? | PASS | 3445 | 2014-03-09 | e0695f77 | 2026-12-06 | |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | ? | PASS | 2337 | 1998-10-25 | ddfdcf62 | 2026-12-06 | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | SUCCESS | PASS | 2349 | 2000-02-03 | 9682ebe1 | 2026-12-06 | |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | ? | PASS | 2333 | 1998-04-06 | d5535222 | 2026-12-06 | |
