@@ -20,7 +20,7 @@
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | ? | FAIL | 2314 | 1996-10-10 | 0aba2808 | 2026-12-06 | Syntax: Install_AmiTCP line 155: unexpected '(', expecting ')'. |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | ? | PASS | 1927 | 1998-08-07 | 21c398b1 | 2026-12-06 | |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | ? | PASS | 2179 | 1996-09-12 | 659679c9 | 2026-12-06 | |
-| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | 2805 | 2007-04-01 | e5ba55dc | 2026-12-05 | |
+| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | SUCCESS | PASS | 2806 | 2007-04-01 | e5ba55dc | 2026-12-06 | |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | ? | PASS | 2621 | 2001-04-08 | 022d4dff | 2026-12-06 | |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | ? | PASS | 3260 | 2001-04-08 | b14cdf54 | 2026-12-05 | |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | ? | PASS | 1891 | 1996-12-07 | 921173cb | 2026-12-05 | |
