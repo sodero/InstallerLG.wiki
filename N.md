@@ -22,7 +22,7 @@
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | ? | PASS (2026-12-06) | 2169 | 1997-07-21 | Unknown | 7daa2f35 | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | SUCCESS (2020-03-31) | PASS (2026-12-06) | 2542 | 2020-03-29 | 1.0 | 1e7a693b | |
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2127 | 1998-04-03 | 0.99ß | 2804bcfc | |
-| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2240 | 1997-05-05 | | db7e12d3 | |
+| [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 2240 | 1997-05-05 | Unknown | db7e12d3 | |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | ? | PASS (2026-12-06) | 2523 | 1999-06-13 | | 105598ff | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2125 | 1994-12-21 | | 6d65108e | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | ? | PASS (2026-12-06) | 2408 | 1995-10-10 | | cd5a3c6c | |
