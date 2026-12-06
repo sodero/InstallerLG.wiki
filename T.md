@@ -19,7 +19,7 @@
 | [TGM](http://aminet.net/util/wb/TGM.lha) | ? | PASS (2026-12-06) | 2308 | 1997-09-16 | Unknown | 293a1050 | |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | SUCCESS (2020-03-18) | PASS (2026-12-06) | 2474 | 2007-01-01 | 2.3 | dd44ecc2 | |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | ? | PASS (2026-12-06) | 3961 | 1997-07-04 | Unknown | 30baebf4 | |
-| [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3956 | 2013-01-05 | | 11ff0db0 | |
+| [THE2](http://aminet.net/util/wb/THE2.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 3956 | 2013-01-05 | 2.2 | 11ff0db0 | |
 | [THE](http://aminet.net/util/wb/THE.lha) | ? | PASS (2026-12-06) | 3177 | 2000-04-10 | | bf00ffae | |
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | ? | PASS (2026-12-06) | 3035 | 1996-05-21 | | 4795231a | |
 | [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | ? | PASS (2026-12-06) | 2195 | 1995-08-20 | | 4cfb1cfd | |
