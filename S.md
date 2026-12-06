@@ -247,7 +247,7 @@
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | ? | PASS (2026-12-06) | 1863 | 1997-06-01 | Unknown | 31e9e8bc | |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | ? | PASS (2026-12-06) | 5987 | 1997-05-30 | Unknown | 6904dea6 | |
 | [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | ? | FAIL (2026-12-06) | 6134 | 1997-05-30 | Unknown | 73d707a4 | Syntax: Install-StudioUpdate line 622: unexpected INT, expecting '(' or ')' at '1'. |
-| [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | ? | PASS (2026-12-06) | 5920 | 1997-05-30 | | 6f8a275d | |
+| [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | ? | PASS (2026-12-06) | 5921 | 1997-05-30 | Unknown | 6f8a275d | |
 | [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | ? | PASS (2026-12-06) | 5878 | 1997-05-30 | | b9e44c41 | |
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | ? | PASS (2026-12-06) | 6485 | 1998-12-10 | | 5dc068d1 | |
 | [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | ? | PASS (2026-12-06) | 6132 | 1998-12-12 | | caaa3ddf | |
