@@ -45,7 +45,7 @@
 | [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | ? | FAIL | 3229 | 1998-06-09 | e984f625 | 2026-12-06 | Syntax: Install_Rtgmaster line 56: unexpected SET. |
 | [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | ? | PASS | 1853 | 2002-02-17 | 30c2f9ad | 2026-12-06 | |
 | [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | ? | PASS | 1848 | 1997-12-30 | 0cc540b1 | 2026-12-06 | |
-| [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | ? | PASS | 1787 | 1997-12-30 | 5ce0efdf | 2026-12-05 | |
+| [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | ? | PASS | 1788 | 1997-12-30 | 5ce0efdf | 2026-12-06 | |
 | [GeoWorld-Upd04](http://aminet.net/misc/edu/GeoWorld-Upd04.lha) | ? | PASS | 1763 | 1998-05-28 | 9ba6c3b1 | 2026-12-05 | |
 | [GeoWorld-Upd05](http://aminet.net/misc/edu/GeoWorld-Upd05.lha) | ? | PASS | 1928 | 1998-09-26 | 9c518fc3 | 2026-12-05 | |
 | [GeoWorld-Upd06](http://aminet.net/misc/edu/GeoWorld-Upd06.lha) | ? | PASS | 1914 | 1998-12-30 | ae3b351b | 2026-12-05 | |
