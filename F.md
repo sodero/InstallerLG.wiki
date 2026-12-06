@@ -68,7 +68,7 @@
 | [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 3344 | 2006-12-03 | 1.5 | 15a5e54b | |
 | [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | ? | PASS (2026-12-06) | 2203 | 1995-10-11 | Unknown | c4515aa7 | |
 | [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | ? | PASS (2026-12-06) | 6003 | 1996-02-13 | Unknown | 58d5c9d7 | |
-| [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | ? | PASS (2026-12-06) | 6020 | 1995-03-20 | | b7cbe67e | |
+| [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | ? | PASS (2026-12-06) | 6020 | 1995-03-20 | Unknown | b7cbe67e | |
 | [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | ? | PASS (2026-12-06) | 6000 | 1995-01-06 | | 6c67e59c | |
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | ? | PASS (2026-12-06) | 6008 | 1995-01-17 | | 2307705a | |
 | [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | ? | PASS (2026-12-06) | 2779 | 2002-07-25 | | 09098bce | |
