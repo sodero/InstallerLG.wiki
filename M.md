@@ -281,6 +281,7 @@
 | [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | ? | FAIL | 2209 | 2000-05-20 | 595dd75f | 2026-12-05 | Syntax: Install line 47: unexpected SYM, expecting ')' at '#datatype'. |
 | [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | ? | PASS | 2552 | 2000-05-17 | ceda8d1a | 2026-12-05 | |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | PASS | 1991 | 1997-08-22 | 3b90c7c3 | 2026-12-05 | |
+| [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | ? | PASS | 244 | 2026-11-15 | abfe7c5f | 2026-12-06 | |
 | [mathx132](http://aminet.net/misc/math/mathx132.lha) | ? | PASS | 2245 | 1998-12-01 | ab60c3f9 | 2026-12-05 | |
 | [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS | 2137 | 2009-05-03 | 2f95e68d | 2026-12-05 | |
 | [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | PASS | 2916 | 2000-02-23 | 643f2350 | 2026-12-05 | |
