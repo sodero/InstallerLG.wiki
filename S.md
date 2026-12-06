@@ -345,7 +345,7 @@
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | ? | FAIL | 2020 | 1998-12-04 | fc4a9da0 | 2026-12-06 | Syntax: Installiere_Sort line 91: unexpected '(', expecting ')'. (+1 more) |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | ? | PASS | 2125 | 1997-03-16 | 694949b6 | 2026-12-06 | |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | ? | PASS | 2524 | 1999-01-11 | 38ddeb0a | 2026-12-06 | |
-| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | 3153 | 2005-05-22 | 156c2e76 | 2026-12-05 | |
+| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | ? | PASS | 3154 | 2005-05-22 | 156c2e76 | 2026-12-06 | |
 | [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | ? | PASS | 2321 | 2021-02-09 | 3010727a | 2026-12-06 | |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | ? | FAIL | 2180 | 1996-09-14 | 112d2ab6 | 2026-12-05 | Syntax: INSTALL_spheres line 35: unexpected SET. |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | ? | PASS | 2675 | 2005-07-20 | 5d8611fa | 2026-12-05 | |
