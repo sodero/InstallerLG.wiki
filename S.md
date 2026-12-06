@@ -369,7 +369,7 @@
 | [streamer](http://aminet.net/comm/www/streamer.lha) | ? | PASS (2026-12-06) | 5622 | 2020-12-21 | 2.13 | 7d4e5b49 | |
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | ? | PASS (2026-12-06) | 2572 | 2009-08-11 | 52.2 | 05d881f9 | |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | ? | PASS (2026-12-06) | 2770 | 1997-03-02 | Unknown | d101b609 | |
-| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS (2026-12-06) | 2122 | 2005-02-18 | | 261b25f4 | |
+| [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | ? | PASS (2026-12-06) | 2122 | 2005-02-18 | 2.0 | 261b25f4 | |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | ? | PASS (2026-12-06) | 2409 | 1997-05-17 | | 16a4559d | |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | ? | PASS (2026-12-06) | 2500 | 2008-11-24 | | 66c111f3 | |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | ? | PASS (2026-12-06) | 2191 | 1997-10-07 | | 2bee7f50 | |
