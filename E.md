@@ -18,7 +18,7 @@
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS (2026-12-06) | 2142 | 1995-10-29 | Unknown | a5076483 | |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS (2020-05-10) | PASS (2026-12-06) | 2408 | 1997-04-02 | 2.30 | 4d9f7283 | |
 | [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | ? | PASS (2026-12-06) | 2426 | 1997-06-25 | 1.3 | 28c4bd84 | |
-| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2326 | 1998-04-21 | | 5fee7d43 | |
+| [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2326 | 1998-04-21 | Unknown | 5fee7d43 | |
 | [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2429 | 1998-04-21 | | 2f562dc3 | |
 | [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2371 | 1998-04-23 | | 04b3da2d | |
 | [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | SUCCESS (2020-08-07) | PASS (2026-12-06) | 2360 | 1998-04-23 | | 9cc771a1 | |
