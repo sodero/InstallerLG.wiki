@@ -4,7 +4,7 @@
 | [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS (2026-12-06) | 2517 | 2001-03-13 | Unknown | 70f71814 | |
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS (2026-12-06) | 1774 | 1998-04-03 | Unknown | 6b424b74 | |
 | [VDTerminal](http://aminet.net/comm/tcp/VDTerminal.lha) | ? | PASS (2026-12-06) | 94 | 2026-12-01 | 0.4 | 55fd7cd3 | |
-| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | PASS (2026-12-06) | 2974 | 1997-07-01 | | a6f56c74 | |
+| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | PASS (2026-12-06) | 2974 | 1997-07-01 | Unknown | a6f56c74 | |
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2009 | 1997-05-21 | | 8380a1be | |
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2280 | 1995-09-09 | | 3da8b992 | |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | ? | PASS (2026-12-06) | 7459 | 2016-04-29 | | 5e7cd0cd | |
