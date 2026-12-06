@@ -327,7 +327,7 @@
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | ? | PASS (2026-12-06) | 1981 | 1993-12-02 | Unknown | 113610a2 | |
 | [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | ? | PASS (2026-12-06) | 1979 | 1993-12-02 | Unknown | b4f59c4e | |
 | [smb2fs.i386-aros](http://aminet.net/disk/misc/smb2fs.i386-aros.lha) | ? | PASS (2026-12-06) | 2492 | 2025-06-27 | 53.10 | 302535fb | |
-| [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 9455 | 2025-06-27 | | 375a5ecf | |
+| [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | ? | PASS (2026-12-06) | 9456 | 2025-06-27 | 53.10 | 375a5ecf | |
 | [smb2fs.x86_64-aros](http://aminet.net/disk/misc/smb2fs.x86_64-aros.lha) | ? | PASS (2026-12-06) | 729 | 2026-02-18 | | ef8873f3 | |
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | ? | PASS (2026-12-06) | 3225 | 2006-05-20 | | f86de08e | |
 | [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | ? | PASS (2026-12-06) | 99 | 2026-12-01 | | 36489f32 | |
