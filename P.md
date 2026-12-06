@@ -82,7 +82,7 @@
 | [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | ? | PASS | 61520 | 1999-11-17 | 0146d4a2 | 2026-12-06 | (safe) in (cat). |
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | ? | PASS | 5880 | 1997-08-31 | d9672c5e | 2026-12-06 | |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | ? | PASS | 2015 | 1996-09-07 | 3ffd167a | 2026-12-06 | |
-| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | FAIL | 3571 | 1997-12-01 | f69a57ac | 2026-12-06 | Syntax: PictureDT-V43/Install line 202: unexpected DEST, expecting ALL. |
+| [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | ? | PASS | 3573 | 1997-12-01 | f69a57ac | 2026-12-06 | |
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | ? | PASS | 1897 | 1997-08-20 | 0a1e482e | 2026-12-06 | |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | SUCCESS | PASS | 2540 | 2004-04-12 | e3d9dd0c | 2026-12-06 | |
 | [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | ? | PASS | 297 | 2026-11-30 | d2f1bc5c | 2026-12-06 | |
