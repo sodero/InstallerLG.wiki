@@ -203,7 +203,7 @@
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | ? | FAIL | 3462 | 2021-11-08 | a486ae33 | 2026-12-06 | Syntax: Install line 2: unexpected end of file, expecting '('. |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | ? | PASS | 7920 | 2006-12-13 | d342d2b2 | 2026-12-06 | |
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | | | | | |
-| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | 2404 | 2000-12-09 | 3faf5945 | 2026-12-05 | |
+| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | 2405 | 2000-12-09 | 3faf5945 | 2026-12-06 | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | PASS | 2966 | 2007-04-01 | 55875a85 | 2026-12-05 | |
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | | | 2f0dcca5 | 2026-12-06 | |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | PASS | 2261 | 1999-10-20 | 88186645 | 2026-12-05 | |
