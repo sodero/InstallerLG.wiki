@@ -194,7 +194,7 @@
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | ? | PASS | 2133 | 1998-10-25 | d8616ccc | 2026-12-06 | |
 | [Messie](http://aminet.net/driver/other/Messie.lha) | ? | PASS | 2575 | 1997-01-26 | 84ab440f | 2026-12-06 | |
 | [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | ? | PASS | 1926 | 1996-06-16 | 835993ce | 2026-12-06 | |
-| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | PASS | 2342 | 2020-03-09 | 5f6d2a6b | 2026-12-05 | |
+| [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | SUCCESS | PASS | 2343 | 2020-03-09 | 5f6d2a6b | 2026-12-06 | |
 | [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | SUCCESS | PASS | 2538 | 2000-06-10 | 700ceab4 | 2026-12-05 | |
 | [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAILURE | PASS | 3778 | 2000-04-22 | 9737f955 | 2026-12-05 | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
 | [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | ? | PASS | 2356 | 2000-04-22 | 171d7802 | 2026-12-05 | |
