@@ -140,7 +140,7 @@
 | [AmiSSL-v5-OS4](http://aminet.net/util/libs/AmiSSL-v5-OS4.lha) | ? | PASS (2026-12-06) | 8505 | 2026-04-09 | 5.27 | c9f3d80b | |
 | [AmiSSL-v6-OS3](http://aminet.net/util/libs/AmiSSL-v6-OS3.lha) | ? | PASS (2026-12-06) | 1454 | 2026-12-02 | 6.2 | fc233211 | |
 | [AmiSSL-v6-OS4](http://aminet.net/util/libs/AmiSSL-v6-OS4.lha) | ? | PASS (2026-12-06) | 530 | 2026-12-02 | 6.2 | 814d96d3 | |
-| [AmiSnip](http://aminet.net/util/cdity/AmiSnip.lha) | ? | PASS (2026-12-06) | 243 | 2026-11-24 | | 65e4f813 | |
+| [AmiSnip](http://aminet.net/util/cdity/AmiSnip.lha) | ? | PASS (2026-12-06) | 243 | 2026-11-24 | 1.3 | 65e4f813 | |
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | ? | PASS (2026-12-06) | 6015 | 2018-08-10 | | bac6b3de | |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | ? | PASS (2026-12-06) | 2416 | 2020-12-11 | | a231f70d | |
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | ? | PASS (2026-12-06) | 3280 | 2026-03-21 | | e40237b3 | |
