@@ -139,7 +139,7 @@
 | [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | SUCCESS (2020-03-21) | PASS (2026-12-06) | 6248 | 2020-03-21 | 2.4 | 9f9bee25 | |
 | [DiskMimic](http://aminet.net/disk/misc/DiskMimic.lha) | ? | PASS (2026-12-06) | 3543 | 2021-06-30 | 1.0 | 6fcc3d4f | |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | ? | PASS (2026-12-06) | 6713 | 1996-05-27 | | 06247dfa | |
-| [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS (2020-05-04) | PASS (2026-12-06) | 7077 | 2020-03-23 | | 9ddd36cc | |
+| [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | SUCCESS (2020-05-04) | PASS (2026-12-06) | 7077 | 2020-03-23 | 1.0 | 9ddd36cc | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | SUCCESS (2020-05-04) | PASS (2026-12-06) | 18111 | 2014-02-08 | | a1cb9aa3 | |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 4284 | 1997-04-09 | | 4d2c739d | |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | ? | PASS (2026-12-06) | 4720 | 1999-02-04 | | 9d161bb5 | |
