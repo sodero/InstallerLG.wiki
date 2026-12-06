@@ -74,7 +74,7 @@
 | [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | ? | PASS (2026-12-06) | 5690 | 2009-04-08 | 2.70 (7.4.2009) | 193fb7eb | |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | SUCCESS (2020-07-20) | PASS (2026-12-06) | 2896 | 1999-04-23 | Unknown | bdf73af9 | |
 | [SWSyncTool_FR](http://aminet.net/disk/bakup/SWSyncTool_FR.lha) | ? | PASS (2026-12-06) | 2394 | 2020-12-11 | 1.8 | 99decfa7 | |
-| [SWitch_new](http://aminet.net/util/cdity/SWitch_new.lha) | ? | PASS (2026-12-06) | 2424 | 2020-11-16 | | 8a5fa6e2 | |
+| [SWitch_new](http://aminet.net/util/cdity/SWitch_new.lha) | ? | PASS (2026-12-06) | 2424 | 2020-11-16 | 1.3 | 8a5fa6e2 | |
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 6698 | 2001-01-07 | | bb334e41 | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | ? | PASS (2026-12-06) | 7305 | 2002-06-23 | | b8edeb6e | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | SUCCESS (2020-10-03) | PASS (2026-12-06) | 2026 | 1997-01-16 | | 72586047 | |
