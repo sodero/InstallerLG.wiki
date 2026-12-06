@@ -165,6 +165,7 @@
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | ? | PASS | 2111 | 1998-05-10 | 1da8cdfe | 2026-12-05 | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | ? | PASS | 2698 | 1999-04-14 | 83d621a5 | 2026-12-05 | |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | SUCCESS | PASS | 2800 | 1997-03-30 | ac77d2fa | 2026-12-05 | |
+| [d64.i386-aros](http://aminet.net/util/conv/d64.i386-aros.lha) | ? | PASS | 3440 | 2022-02-21 | cafebff8 | 2026-12-06 | |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | ? | PASS | 2006 | 1996-10-10 | a1ceb9b9 | 2026-12-05 | |
 | [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | ? | FAIL | 1996 | 1996-10-14 | 749e17ef | 2026-12-05 | Syntax: Install dCN!mULTiTOP line 94: unexpected '(', expecting ')'. |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | ? | PASS | 1999 | 1997-03-12 | 3afa1df7 | 2026-12-05 | |
