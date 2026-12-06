@@ -55,7 +55,7 @@
 | [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | ? | PASS (2026-12-06) | 2302 | 2003-02-07 | Unknown | ae755f1a | |
 | [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | ? | PASS (2026-12-06) | 2252 | 2003-02-07 | Unknown | 3c76df6a | |
 | [FS_competition](http://aminet.net/game/data/FS_competition.lha) | ? | PASS (2026-12-06) | 2240 | 2003-02-07 | Unknown | 241afc4e | |
-| [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | PASS (2026-12-06) | 2212 | 2003-02-07 | | 35029a00 | |
+| [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | ? | PASS (2026-12-06) | 2212 | 2003-02-07 | Unknown | 35029a00 | |
 | [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | ? | PASS (2026-12-06) | 2220 | 2003-02-07 | | d43203e3 | |
 | [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | ? | PASS (2026-12-06) | 2230 | 2003-02-07 | | 87e8bbbd | |
 | [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | ? | PASS (2026-12-06) | 2259 | 2003-02-07 | | 1806b36f | |
