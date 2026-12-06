@@ -164,7 +164,7 @@
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS | 1969 | 1996-09-03 | 9ed84ecb | 2026-12-06 | |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | PASS | 1944 | 1996-09-04 | 204f7b7d | 2026-12-06 | |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | ? | 2237 | 2003-05-30 | 0d8bd41d | 2026-12-06 | |
-| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | PASS | 2353 | 1998-12-24 | 641bbc0b | 2026-12-05 | |
+| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | PASS | 2355 | 1998-12-24 | 641bbc0b | 2026-12-06 | |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | PASS | 2017 | 2003-05-18 | 60766dba | 2026-12-05 | |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | PASS | 4016 | 1998-06-02 | 3546e639 | 2026-12-05 | |
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | ? | PASS | 2691 | 1998-03-26 | 96486803 | 2026-12-05 | |
