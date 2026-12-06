@@ -153,7 +153,7 @@
 | [ircom](http://aminet.net/driver/other/ircom.lha) | ? | PASS (2026-12-06) | 3145 | 2007-03-14 | 2.11 | 373808cb | |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | ? | PASS (2026-12-06) | 3148 | 2009-03-24 | 3.11 | 359de026 | |
 | [iris](http://aminet.net/comm/mail/iris.lha) | ? | PASS (2026-12-06) | 2814 | 2000-12-03 | 2.3 | a6a9969a | |
-| [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | PASS (2026-12-06) | 2201 | 1995-09-22 | | 1ed03a26 | |
+| [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | ? | PASS (2026-12-06) | 2201 | 1995-09-22 | Unknown | 1ed03a26 | |
 | [irslave](http://aminet.net/util/misc/irslave.lha) | ? | PASS (2026-12-06) | 2252 | 1997-04-04 | | 450f6697 | |
 | [isomount](http://aminet.net/util/rexx/isomount.lha) | ? | PASS (2026-12-06) | 8234 | 2026-07-26 | | 6f3e200c | |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | ? | ? (2026-12-06) | 1964 | 1992-11-20 | | 6477664d | |
