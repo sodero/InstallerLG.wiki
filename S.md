@@ -192,7 +192,7 @@
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | ? | PASS (2026-12-06) | 2530 | 2013-09-09 | 6.21 | 5f827e4f | |
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | ? | PASS (2026-12-06) | 2446 | 2013-09-09 | 6.21 | 0e226b9d | |
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | ? | PASS (2026-12-06) | 2614 | 2013-09-09 | 6.21 | f9c048cc | |
-| [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | PASS (2026-12-06) | 2551 | 1995-11-03 | | b474025c | |
+| [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | ? | PASS (2026-12-06) | 2551 | 1995-11-03 | Unknown | b474025c | |
 | [Spanish](http://aminet.net/text/misc/Spanish.lha) | ? | PASS (2026-12-06) | 1974 | 1996-05-03 | | b7a18fce | |
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2077 | 1997-01-06 | | e5123def | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 2516 | 2000-02-03 | | 23d05184 | |
