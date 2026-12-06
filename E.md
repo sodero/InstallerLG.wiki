@@ -45,7 +45,7 @@
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | ? | PASS | 2889 | 1997-11-11 | 5f5b4688 | 2026-12-06 | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | ? | FAIL | 2120 | 1997-01-09 | 01121739 | 2026-12-06 | Syntax: Install line 42: unexpected '(', expecting ')'. |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | ? | PASS | 2316 | 2000-07-23 | 60e68ab6 | 2026-12-06 | |
-| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | PASS | 8625 | 2020-07-13 | 20e11a13 | 2026-12-05 | |
+| [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | SUCCESS | PASS | 8626 | 2020-07-13 | 20e11a13 | 2026-12-06 | |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | SUCCESS | PASS | 3393 | 2011-10-25 | 2c86cb0a | 2026-12-06 | |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | SUCCESS | PASS | 7677 | 1996-10-14 | 344e9a69 | 2026-12-05 | |
 | [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | ? | PASS | 2187 | 1998-05-26 | acee3c85 | 2026-12-05 | |
