@@ -173,7 +173,7 @@
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | PASS (2026-12-06) | 2156 | 1999-03-05 | Unknown | ffce1e3c | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | PASS (2026-12-06) | 2139 | 1997-02-01 | Unknown | 0657ba90 | |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | PASS (2026-12-06) | 2194 | 1994-12-20 | Unknown | 4c197057 | |
-| [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | ? | PASS (2026-12-06) | 144 | 2026-12-03 | | d7c6ff4f | |
+| [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | ? | PASS (2026-12-06) | 144 | 2026-12-03 | 0.11.2 | d7c6ff4f | |
 | [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | ? | PASS (2026-12-06) | 73 | 2026-12-03 | | 6d7c924d | |
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | ? | PASS (2026-12-06) | 3230 | 2010-09-18 | | 2f4db45e | |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | ? | PASS (2026-12-06) | 2629 | 2002-10-13 | | 458916be | |
