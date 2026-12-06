@@ -9,7 +9,7 @@
 | [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | ? | PASS | 625 | 2026-10-27 | be9eda6c | 2026-12-06 | |
 | [KVICEr4](http://aminet.net/misc/emu/KVICEr4.lha) | ? | PASS | 616 | 2026-10-31 | 8e7f3db5 | 2026-12-06 | |
 | [KViceItaCat](http://aminet.net/misc/emu/KViceItaCat.lha) | ? | PASS | 156 | 2026-11-24 | f911a6de | 2026-12-06 | |
-| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | 2377 | 2002-06-10 | a978e361 | 2026-12-05 | |
+| [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS | PASS | 2378 | 2002-06-10 | a978e361 | 2026-12-06 | |
 | [Kens-Labyrinth](http://aminet.net/game/shoot/Kens-Labyrinth.lha) | ? | PASS | 764 | 2026-10-01 | 8854f8f7 | 2026-12-06 | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | SUCCESS | PASS | 2026 | 1998-02-05 | 048c79c8 | 2026-12-05 | |
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | ? | PASS | 2394 | 1999-10-14 | 4331f738 | 2026-12-05 | |
