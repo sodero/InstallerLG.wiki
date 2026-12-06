@@ -10,7 +10,7 @@
 | [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | ? | PASS (2026-12-06) | 2694 | 1995-03-27 | Unknown | 3fc1243f | |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | ? | PASS (2026-12-06) | 2701 | 1997-02-22 | Unknown | 706bf866 | |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | ? | PASS (2026-12-06) | 2688 | 1997-05-13 | Unknown | bfef2483 | |
-| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS (2026-12-06) | 2716 | 1997-10-19 | | 311c3304 | |
+| [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | ? | PASS (2026-12-06) | 2716 | 1997-10-19 | Unknown | 311c3304 | |
 | [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | ? | PASS (2026-12-06) | 2874 | 1998-03-20 | | 0b0d0aae | |
 | [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | ? | FAIL (2026-12-06) | 8049 | 1996-05-29 | | 833897d7 | Syntax: ConfigPC2Amiga line 319: unexpected RESIDENT. (+1 more) |
 | [PCCardInfo](http://aminet.net/util/misc/PCCardInfo.lha) | ? | PASS (2026-12-06) | 2573 | 2024-12-24 | | 6753a319 | |
