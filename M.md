@@ -119,7 +119,7 @@
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | SUCCESS | PASS | 4423 | 1997-08-09 | 259a3ed5 | 2026-12-06 | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | ? | PASS | 3078 | 1995-06-21 | 51a90d56 | 2026-12-06 | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | ? | PASS | 1454 | 2001-10-21 | 342f6dc0 | 2026-12-06 | |
-| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | FAIL | 2758 | 1998-11-24 | 8f833ff3 | 2026-12-06 | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
+| [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | ? | FAIL | 2759 | 1998-11-24 | 8f833ff3 | 2026-12-06 | Unterminated (<> ). Syntax: MUIVideo.install line 562: unexpected INFOS. |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | ? | PASS | 2075 | 1996-06-27 | 786f9c83 | 2026-12-06 | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | SUCCESS | PASS | 2268 | 1996-07-20 | 7a9f7982 | 2026-12-06 | |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | ? | PASS | 2186 | 1996-01-22 | 17eca995 | 2026-12-06 | |
