@@ -3,8 +3,8 @@ Welcome to the InstallerLG wiki!
 Installers from Aminet, tested with InstallerLG. Each page has one row per
 archive:
 
-* **Execution**: full run of the installer. SUCCESS means that it ran to the
-  end and the installed result was checked and found OK. FAILURE otherwise,
+* **Execution**: full run of the installer. PASS means that it ran to the
+  end and the installed result was checked and found OK. FAIL otherwise,
   ? if not tested yet. The date of that run (when the result was entered)
   follows in parentheses; older dates come from the history of this wiki.
 * **Syntax**: `Installer <script> SYNTAX`, the script is parsed but nothing is
