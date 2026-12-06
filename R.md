@@ -1,6 +1,6 @@
 | Installer | Execution        | Syntax | Downloads | Released   | Checksum | Tested     | Comment |
 | :-------  | :--------------- | :----- | --------: | :--------- | :------- | :--------- | :------ |
-| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | 2487 | 2020-04-13 | 382617e3 | 2026-12-05 | |
+| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | SUCCESS | PASS | 2488 | 2020-04-13 | 382617e3 | 2026-12-06 | |
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | SUCCESS | PASS | 2787 | 2000-09-05 | 4c773638 | 2026-12-05 | |
 | [RCON](http://aminet.net/util/shell/RCON.lha) | ? | PASS | 2196 | 1994-04-03 | aadc6580 | 2026-12-05 | |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | ? | PASS | 8824 | 1997-12-24 | ef76c82c | 2026-12-05 | |
