@@ -34,7 +34,7 @@
 | [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | ? | PASS (2026-12-06) | 3034 | 2001-10-03 | Unknown | 325389ac | |
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | ? | PASS (2026-12-06) | 2153 | 1994-04-27 | Unknown | 5cf412e1 | |
 | [obvious](http://aminet.net/game/data/obvious.lha) | ? | PASS (2026-12-06) | 2237 | 2001-07-23 | 1.6 | 6607d939 | |
-| [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | FAIL (2026-12-06) | 2181 | 1997-11-21 | 4.10 pro 17.11.1997 | 9538d598 | Syntax: Install line 22: unexpected STR, expecting ')' at '"installieren."'. |
+| [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | ? | PASS (2026-12-06) | 2182 | 1997-11-21 | 4.10 pro 17.11.1997 | 9538d598 | |
 | [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | ? | PASS (2026-12-06) | 574 | 2026-08-18 | 1.0 | e21a3e1e | |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | ? | PASS (2026-12-06) | 2193 | 1995-02-17 | Unknown | 75906e54 | |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | ? | PASS (2026-12-06) | 3028 | 1998-02-08 | 1.06 | a27d0913 | |
