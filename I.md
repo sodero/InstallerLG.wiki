@@ -49,7 +49,7 @@
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | ? | PASS | 2408 | 1996-10-23 | 9d8d7d8d | 2026-12-06 | |
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | SUCCESS | PASS | 2417 | 2000-01-07 | 71442bff | 2026-12-06 | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | SUCCESS | PASS | 3996 | 1996-07-25 | 3934f387 | 2026-12-06 | |
-| [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | PASS | 2870 | 2003-03-09 | 1d264eca | 2026-12-06 | |
+| [IconLink](http://aminet.net/util/wb/IconLink.lha) | SUCCESS | PASS | 2871 | 2003-03-09 | 1d264eca | 2026-12-06 | |
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | ? | PASS | 2375 | 1994-05-28 | daaca50a | 2026-12-06 | |
 | [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | SUCCESS | PASS | 3272 | 2001-04-04 | e54faf20 | 2026-12-06 | |
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | SUCCESS | PASS | 2109 | 1999-06-30 | f443360f | 2026-12-06 | |
