@@ -161,7 +161,7 @@
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | ? | PASS | 1988 | 1996-07-13 | 7cad52c8 | 2026-12-06 | |
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | ? | PASS | 1969 | 1996-09-03 | 9ed84ecb | 2026-12-06 | |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | ? | PASS | 1944 | 1996-09-04 | 204f7b7d | 2026-12-06 | |
-| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | ? | 2237 | 2003-05-30 | 0d8bd41d | 2026-12-06 | |
+| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | ? | ? | 2240 | 2003-05-30 | 0d8bd41d | 2026-12-06 | |
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | ? | PASS | 2355 | 1998-12-24 | 641bbc0b | 2026-12-06 | |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | ? | PASS | 2018 | 2003-05-18 | 60766dba | 2026-12-06 | |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | ? | PASS | 4017 | 1998-06-02 | 3546e639 | 2026-12-06 | |
