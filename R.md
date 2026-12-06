@@ -45,7 +45,7 @@
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | 2075 | 1996-06-21 | f3ec7dcc | 2026-12-06 | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | 1834 | 2002-08-04 | f555283e | 2026-12-06 | |
 | [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | ? | PASS | 2424 | 2021-01-19 | e921c811 | 2026-12-06 | |
-| [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | 2436 | 1996-12-06 | 7d0e145d | 2026-12-05 | |
+| [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | ? | PASS | 2437 | 1996-12-06 | 7d0e145d | 2026-12-06 | |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | SUCCESS | PASS | 1876 | 1996-11-20 | 851202d1 | 2026-12-05 | |
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | SUCCESS | PASS | 2195 | 1996-06-24 | bb234dec | 2026-12-05 | |
 | [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | ? | PASS | 2111 | 1993-04-19 | e5a7d52a | 2026-12-05 | |
