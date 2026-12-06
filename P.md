@@ -103,7 +103,7 @@
 | [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | ? | PASS | 2083 | 1996-01-27 | c116bf92 | 2026-12-06 | |
 | [PolarClock](http://aminet.net/util/time/PolarClock.lha) | ? | PASS | 247 | 2026-11-11 | 056188cd | 2026-12-06 | |
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | SUCCESS | PASS | 2111 | 1995-04-06 | b1f54756 | 2026-12-06 | |
-| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | 5311 | 2004-01-04 | 2b9030b9 | 2026-12-05 | |
+| [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | ? | PASS | 5312 | 2004-01-04 | 2b9030b9 | 2026-12-06 | |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | SUCCESS | PASS | 2156 | 1995-10-31 | e90aacba | 2026-12-05 | |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | ? | FAIL | 8276 | 1997-12-24 | 2c540144 | 2026-12-05 | Syntax: Install_PowerCache line 910: unexpected PROMPT. |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | SUCCESS | PASS | 2112 | 1999-02-02 | 80c2db82 | 2026-12-05 | |
