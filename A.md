@@ -155,7 +155,7 @@
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | ? | PASS | 5029 | 2021-01-21 | 34c0b8d0 | 2026-12-06 | |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | ? | PASS | 3713 | 2023-08-08 | 9ee08e00 | 2026-12-06 | |
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | ? | PASS | 510 | 2026-08-30 | 3a977ed3 | 2026-12-06 | |
-| [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | ? | PASS | 6189 | 2026-07-31 | b16acf73 | 2026-12-06 | |
+| [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | ? | PASS | 6191 | 2026-07-31 | b16acf73 | 2026-12-06 | |
 | [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | ? | PASS | 1841 | 2026-02-10 | 7d7df8e8 | 2026-12-06 | |
 | [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | ? | PASS | 7357 | 2020-11-24 | e7eb7cea | 2026-12-06 | |
 | [aamp](http://aminet.net/comm/www/aamp.lha) | ? | PASS | 5351 | 2023-12-21 | 3e53278d | 2026-12-06 | |
