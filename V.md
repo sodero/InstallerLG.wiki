@@ -77,7 +77,7 @@
 | [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | ? | PASS (2026-12-06) | 3760 | 2020-12-02 | 0.9g | 2d371fda | |
 | [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | SUCCESS (2020-03-14) | PASS (2026-12-06) | 4258 | 2022-06-19 | 0.9h patch3 | e7ac701b | |
 | [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | ? | PASS (2026-12-06) | 3739 | 2020-12-02 | 0.9g | c0211c7b | |
-| [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS (2026-12-06) | 3771 | 2020-12-02 | | 3c51b7b8 | |
+| [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | ? | PASS (2026-12-06) | 3771 | 2020-12-02 | 0.9g | 3c51b7b8 | |
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | ? | PASS (2026-12-06) | 2939 | 1994-11-04 | | 26235847 | |
 | [version](http://aminet.net/util/dopus/version.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2291 | 2002-11-05 | | 4e9731ad | |
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | ? | PASS (2026-12-06) | 2541 | 2012-10-03 | | b71fc087 | |
