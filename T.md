@@ -105,7 +105,7 @@
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | ? | PASS | 4077 | 1997-04-23 | e51e4466 | 2026-12-06 | |
 | [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | ? | PASS | 3448 | 1997-08-07 | 0967094b | 2026-12-06 | |
 | [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | ? | PASS | 2750 | 1997-12-14 | c4c35a20 | 2026-12-06 | |
-| [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | ? | PASS | 3337 | 1998-01-29 | 472a5adc | 2026-12-06 | |
+| [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | ? | PASS | 3339 | 1998-01-29 | 472a5adc | 2026-12-06 | |
 | [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | SUCCESS | PASS | 3687 | 2006-12-14 | 4f6d733f | 2026-12-06 | |
 | [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | ? | PASS | 1925 | 1996-05-18 | 17300c8f | 2026-12-06 | |
 | [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | SUCCESS | PASS | 8087 | 2002-02-08 | eeab13a7 | 2026-12-06 | |
