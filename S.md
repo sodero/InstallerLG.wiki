@@ -205,7 +205,7 @@
 | [StarAm_Plan](http://aminet.net/biz/misc/StarAm_Plan.lha) | ? | ? | | | | | |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | SUCCESS | PASS | 2404 | 2000-12-09 | 3faf5945 | 2026-12-05 | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | ? | PASS | 2966 | 2007-04-01 | 55875a85 | 2026-12-05 | |
-| [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | | | 2f0dcca5 | 2026-12-05 | |
+| [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | SUCCESS | PASS | | | 2f0dcca5 | 2026-12-06 | |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | ? | PASS | 2261 | 1999-10-20 | 88186645 | 2026-12-05 | |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | SUCCESS | PASS | 3077 | 1996-06-13 | e98d04db | 2026-12-05 | |
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | ? | PASS | 2811 | 2002-05-05 | 31c3bddf | 2026-12-05 | |
