@@ -71,7 +71,7 @@
 | [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | ? | FAIL | 323 | 2026-10-30 | b39d5d6e | 2026-12-06 | Syntax: Install line 142: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | ? | PASS | 691 | 2026-10-12 | 47c590a4 | 2026-12-06 | |
 | [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | ? | FAIL | 479 | 2026-10-18 | bf6e6142 | 2026-12-06 | Syntax: Install line 176: unexpected SYM, expecting '(' or ')' at '#pk_ja'. |
-| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | 2119 | 1996-10-18 | 564ecc68 | 2026-12-05 | |
+| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | SUCCESS | PASS | 2120 | 1996-10-18 | 564ecc68 | 2026-12-06 | |
 | [Lupa](http://aminet.net/util/cdity/Lupa.lha) | ? | PASS | 580 | 2026-11-27 | b6f372f0 | 2026-12-06 | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | SUCCESS | PASS | 2106 | 2002-08-06 | 5ae201ad | 2026-12-05 | |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | SUCCESS | PASS | 7779 | 2022-05-01 | f865cba1 | 2026-12-05 | |
