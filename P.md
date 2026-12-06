@@ -50,7 +50,7 @@
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | ? | PASS (2026-12-06) | 1978 | 1993-05-14 | Unknown | d2a7c776 | |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | ? | PASS (2026-12-06) | 2409 | 1996-04-04 | Unknown | 91bfb673 | |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2124 | 2000-09-11 | 3.0 | 75950d4d | |
-| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 4142 | 1994-02-21 | | 66383bf5 | |
+| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 4142 | 1994-02-21 | Unknown | 66383bf5 | |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | SUCCESS (2020-07-04) | PASS (2026-12-06) | 2958 | 2017-08-31 | | 58db7b3e | |
 | [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | ? | PASS (2026-12-06) | 7615 | 1999-06-15 | | ec0be993 | |
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | PASS (2026-12-06) | 2037 | 1996-10-28 | | ebff3b8f | |
