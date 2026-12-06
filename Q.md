@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Checksum | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [Q2_Modpack1](http://aminet.net/game/shoot/Q2_Modpack1.lha) | ? | PASS (2026-12-06) | 2466 | 2024-04-12 | 1.0.0 | 0aba47af | |
-| [Q2_Modpack1_68k](http://aminet.net/game/shoot/Q2_Modpack1_68k.lha) | ? | PASS (2026-12-06) | 2583 | 2024-04-30 | | c4907be1 | |
+| [Q2_Modpack1_68k](http://aminet.net/game/shoot/Q2_Modpack1_68k.lha) | ? | PASS (2026-12-06) | 2583 | 2024-04-30 | 1.0.0 | c4907be1 | |
 | [Q2_Modpack2](http://aminet.net/game/shoot/Q2_Modpack2.lha) | ? | PASS (2026-12-06) | 2619 | 2024-04-12 | | 5b5c2663 | |
 | [Q2_Modpack2_68k](http://aminet.net/game/shoot/Q2_Modpack2_68k.lha) | ? | PASS (2026-12-06) | 5129 | 2024-04-30 | | 2c6aa9ba | |
 | [Q2_Modpack3](http://aminet.net/game/shoot/Q2_Modpack3.lha) | ? | PASS (2026-12-06) | 2527 | 2024-04-12 | | 1bd64f9e | |
