@@ -18,7 +18,7 @@
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 11073 | 1998-07-29 | Unknown | bd80973b | |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ? | PASS (2026-12-06) | 11752 | 2003-06-02 | 1.2 | 45792f84 | |
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | ? | PASS (2026-12-06) | 9556 | 1995-11-16 | 1.2 | 00042b43 | |
-| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | PASS (2026-12-06) | 8263 | 1998-12-01 | Version 1.2 | 76ee05a7 | Binary junk in script. |
+| [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ? | PASS (2026-12-06) | 8263 | 1998-12-01 | Version 1.2 | 76ee05a7 | |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ? | PASS (2026-12-06) | 9869 | 1994-06-16 | Unknown | f0d5856b | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS (2020-03-20) | PASS (2026-12-06) | 10675 | 1998-10-13 | Unknown | 50650ef3 | |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | ? | FAIL (2026-12-06) | 9411 | 1995-12-24 | Unknown | d824d36f | Invalid option (dest) in (delete). Syntax: Install_ADMail line 361: unexpected ')'. |
