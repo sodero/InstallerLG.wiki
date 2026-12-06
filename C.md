@@ -19,7 +19,7 @@
 | [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | ? | PASS | 2654 | 1996-05-28 | 2f13bf2b | 2026-12-06 | |
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | ? | PASS | 2187 | 1997-12-24 | 220b4659 | 2026-12-06 | |
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | ? | PASS | 6076 | 2008-06-17 | 470a42f7 | 2026-12-06 | |
-| [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | ? | PASS | 2257 | 2025-01-01 | dfa130b2 | 2026-12-06 | |
+| [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | ? | PASS | 2258 | 2025-01-01 | dfa130b2 | 2026-12-06 | |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | ? | PASS | 7669 | 1996-04-15 | 2369d08e | 2026-12-05 | |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | SUCCESS | PASS | 2282 | 1996-10-29 | 13e4632c | 2026-12-05 | |
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | ? | PASS | 3804 | 1999-03-24 | 273c4e11 | 2026-12-05 | |
