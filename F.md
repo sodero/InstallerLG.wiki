@@ -28,7 +28,7 @@
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | ? | PASS (2026-12-06) | 2315 | 2003-02-07 | Unknown | 5660d6a2 | |
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | ? | PASS (2026-12-06) | 2261 | 2003-02-07 | Unknown | 76974f4e | |
 | [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | ? | PASS (2026-12-06) | 2244 | 2003-02-07 | Unknown | 63f0f27f | |
-| [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | PASS (2026-12-06) | 2250 | 2003-02-07 | | f4436118 | |
+| [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | ? | PASS (2026-12-06) | 2250 | 2003-02-07 | Unknown | f4436118 | |
 | [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | ? | PASS (2026-12-06) | 2266 | 2003-02-07 | | 004ec161 | |
 | [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | ? | PASS (2026-12-06) | 2264 | 2003-02-07 | | 6ba617e0 | |
 | [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | ? | PASS (2026-12-06) | 2279 | 2003-02-07 | | a6cfba1d | |
