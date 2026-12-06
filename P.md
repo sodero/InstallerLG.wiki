@@ -59,7 +59,7 @@
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS | PASS | 1924 | 1997-03-17 | 200e9799 | 2026-12-06 | |
 | [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | PASS | 2154 | 1997-08-20 | cf6c7e2c | 2026-12-06 | |
 | [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | PASS | 2104 | 1995-05-06 | 5c0b6e00 | 2026-12-06 | |
-| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | PASS | 2480 | 2000-07-03 | 75b953af | 2026-12-05 | |
+| [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS | PASS | 2481 | 2000-07-03 | 75b953af | 2026-12-06 | |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | SUCCESS | PASS | 2175 | 1999-04-13 | 24856965 | 2026-12-05 | |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | ? | PASS | 2126 | 1998-09-22 | e036e32b | 2026-12-05 | |
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | ? | PASS | 2079 | 1998-10-21 | cc80b0d5 | 2026-12-05 | |
