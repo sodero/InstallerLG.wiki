@@ -102,7 +102,7 @@
 | [TuneFinderMUI](http://aminet.net/comm/misc/TuneFinderMUI.lha) | ? | PASS | 3911 | 2026-10-31 | 88a6cd03 | 2026-12-06 | |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | ? | PASS | 2752 | 1994-04-09 | 08774367 | 2026-12-06 | |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | ? | PASS | 4435 | 1997-01-29 | 19fcf3f6 | 2026-12-06 | |
-| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | PASS | 3911 | 1997-03-12 | 1cd9c051 | 2026-12-05 | |
+| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | ? | PASS | 3913 | 1997-03-12 | 1cd9c051 | 2026-12-06 | |
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | ? | PASS | 4075 | 1997-04-23 | e51e4466 | 2026-12-05 | |
 | [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | ? | PASS | 3446 | 1997-08-07 | 0967094b | 2026-12-05 | |
 | [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | ? | PASS | 2745 | 1997-12-14 | c4c35a20 | 2026-12-05 | |
