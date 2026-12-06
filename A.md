@@ -153,7 +153,7 @@
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | ? | PASS (2026-12-06) | 3094 | 2024-01-03 | 5.6.0 | c2c3f5c9 | |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | ? | PASS (2026-12-06) | 3060 | 2024-03-02 | | f49d0512 | |
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | ? | PASS (2026-12-06) | 5029 | 2021-01-21 | 2.03 | 34c0b8d0 | |
-| [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | ? | PASS (2026-12-06) | 3713 | 2023-08-08 | | 9ee08e00 | |
+| [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | ? | PASS (2026-12-06) | 3714 | 2023-08-08 | 3.20 | 9ee08e00 | |
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | ? | PASS (2026-12-06) | 510 | 2026-08-30 | 1.0 | 3a977ed3 | |
 | [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | ? | PASS (2026-12-06) | 6191 | 2026-07-31 | | b16acf73 | |
 | [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | ? | PASS (2026-12-06) | 1841 | 2026-02-10 | | 7d7df8e8 | |
