@@ -71,7 +71,7 @@
 | [ntfs3g.x86_64-aros](http://aminet.net/disk/misc/ntfs3g.x86_64-aros.lha) | ? | PASS (2026-12-06) | 733 | 2026-03-04 | 53.5 | 5f3a0503 | |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | ? | PASS (2026-12-06) | 2280 | 1994-10-17 | Unknown | 02ed2b6f | |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | ? | PASS (2026-12-06) | 2537 | 1996-07-14 | 1.1a | be0e2c18 | |
-| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS (2026-12-06) | 2459 | 2005-02-22 | | e6744014 | |
+| [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | ? | PASS (2026-12-06) | 2459 | 2005-02-22 | 1.0 | e6744014 | |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | ? | PASS (2026-12-06) | 2167 | 2001-09-14 | | 8b1bca01 | |
 | [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | ? | PASS (2026-12-06) | 5103 | 2008-03-12 | | 8b117285 | |
 | [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 4279 | 2008-03-12 | | 65153ce1 | |
