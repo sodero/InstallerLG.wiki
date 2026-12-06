@@ -17,7 +17,7 @@
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | SUCCESS | PASS | 2065 | 1996-01-17 | 7d3099f8 | 2026-12-06 | |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | SUCCESS | PASS | 2086 | 1995-05-18 | 80725c0a | 2026-12-06 | |
 | [QFormat](http://aminet.net/disk/misc/QFormat.lha) | SUCCESS | PASS | 2384 | 1994-07-07 | 31a54664 | 2026-12-06 | |
-| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | 2462 | 1999-02-06 | 8c2edfd2 | 2026-12-05 | |
+| [QMaster](http://aminet.net/mus/misc/QMaster.lha) | SUCCESS | PASS | 2463 | 1999-02-06 | 8c2edfd2 | 2026-12-06 | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | ? | PASS | 2261 | 1997-06-17 | 91f56352 | 2026-12-05 | |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | SUCCESS | PASS | 3244 | 1994-11-16 | 4c2cbea8 | 2026-12-05 | |
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | ? | PASS | 2266 | 2000-06-04 | 5e71a046 | 2026-12-05 | |
