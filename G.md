@@ -72,7 +72,7 @@
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | SUCCESS (2020-04-14) | PASS (2026-12-06) | 2258 | 1998-05-30 | 1.1 | 41dceaec | |
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | ? | PASS (2026-12-06) | 2130 | 1996-11-26 | 40.4 | 4214592d | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | ? | PASS (2026-12-06) | 2134 | 1996-05-03 | 4.00 | 6750eae6 | |
-| [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS (2026-12-06) | 2160 | 2002-01-27 | | 0ba82f50 | |
+| [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | ? | PASS (2026-12-06) | 2160 | 2002-01-27 | 1.0 | 0ba82f50 | |
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | ? | PASS (2026-12-06) | 1817 | 2023-09-21 | | a5cbbca2 | |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | ? | PASS (2026-12-06) | 574 | 2026-10-13 | | f2a6174e | |
 | [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | ? | PASS (2026-12-06) | 436 | 2026-10-15 | | ccc6b0a7 | |
