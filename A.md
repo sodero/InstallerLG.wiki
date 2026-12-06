@@ -396,7 +396,7 @@
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | ? | PASS (2026-12-06) | 13166 | 2008-12-31 | 4.6 | ab14f157 | |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | ? | PASS (2026-12-06) | 12781 | 2007-08-06 | 45.65 | 97d1168c | |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | PASS (2026-12-06) | 17836 | 2008-12-31 | 45.95 | 1688c891 | |
-| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | PASS (2026-12-06) | 18861 | 2008-12-31 | | 6981badf | |
+| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | PASS (2026-12-06) | 18861 | 2008-12-31 | 45.95 | 6981badf | |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | PASS (2026-12-06) | 13353 | 2007-08-06 | | 45c5a35c | |
 | [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS (2026-12-06) | 9793 | 1998-03-04 | | 31c22df6 | |
 | [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | PASS (2026-12-06) | 11856 | 2007-08-06 | | 79fa34f0 | |
