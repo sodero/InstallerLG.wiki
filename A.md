@@ -29,7 +29,7 @@
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | ? | PASS (2026-12-06) | 6665 | 1998-06-10 | 1.0 | 50e1f7d3 | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | ? | PASS (2026-12-06) | 9734 | 2000-04-10 | 2.30 | b83a4420 | |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | ? | FAIL (2026-12-06) | 10571 | 1997-09-17 | 1.0 | 5de7232f | Syntax: InstallAEP line 197: unexpected '+', expecting '(' or ')'. |
-| [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 9466 | 2022-11-24 | | 07dfce9c | |
+| [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 9466 | 2022-11-24 | 10.0.0.0 | 07dfce9c | |
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | ? | PASS (2026-12-06) | 10630 | 2007-04-13 | | 6bed5c7a | |
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | ? | PASS (2026-12-06) | 9240 | 1999-04-05 | | eb339a2f | |
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | SUCCESS (2020-05-09) | PASS (2026-12-06) | 9885 | 1997-06-24 | | 8134d67c | |
