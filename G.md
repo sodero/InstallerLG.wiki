@@ -139,4 +139,4 @@
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | ? | PASS | 2458 | 1997-10-07 | 8d609482 | 2026-12-06 | |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | ? | PASS | 2482 | 1997-09-29 | d0d41c87 | 2026-12-06 | |
 | [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | ? | ? | 5628 | 1998-03-16 | fc70cd43 | 2026-12-06 | |
-| [gzrt.i386-aros](http://aminet.net/util/arc/gzrt.i386-aros.lha) | ? | PASS | 2377 | 2021-01-29 | 7972abae | 2026-12-06 | |
+| [gzrt.i386-aros](http://aminet.net/util/arc/gzrt.i386-aros.lha) | ? | PASS | 2378 | 2021-01-29 | 7972abae | 2026-12-06 | |
