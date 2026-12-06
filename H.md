@@ -98,7 +98,7 @@
 | [HydraBBSu3](http://aminet.net/comm/bbs/HydraBBSu3.lha) | ? | PASS | 2116 | 1999-07-05 | ded0c338 | 2026-12-06 | |
 | [HydraBBSu4](http://aminet.net/comm/bbs/HydraBBSu4.lha) | ? | PASS | 1867 | 1999-07-12 | 4b7a2e6a | 2026-12-06 | |
 | [HydraBBSu5](http://aminet.net/comm/bbs/HydraBBSu5.lha) | ? | PASS | 1877 | 1999-07-17 | 600ec8b0 | 2026-12-06 | |
-| [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | PASS | 1862 | 1999-07-31 | 6a4df97b | 2026-12-05 | |
+| [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | ? | PASS | 1863 | 1999-07-31 | 6a4df97b | 2026-12-06 | |
 | [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | ? | PASS | 1840 | 1999-08-06 | a47046bc | 2026-12-05 | |
 | [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | ? | PASS | 1840 | 1999-08-09 | 85b631f2 | 2026-12-05 | |
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | ? | PASS | 2469 | 1996-01-18 | 25c59f4e | 2026-12-05 | |
