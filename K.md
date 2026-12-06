@@ -32,7 +32,7 @@
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | ? | PASS (2026-12-06) | 1810 | 1999-02-09 | freeware,demo only, but you can | 6ac13944 | |
 | [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | ? | PASS (2026-12-06) | 1895 | 1999-02-09 | freeware,demo only, but you can | 0f2e5cea | |
 | [kesc](http://aminet.net/util/boot/kesc.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2258 | 1996-09-13 | 1.273 | 9ac40bf7 | |
-| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | PASS (2026-12-06) | 1989 | 1997-12-24 | | c70f7e23 | |
+| [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | ? | PASS (2026-12-06) | 1989 | 1997-12-24 | Unknown | c70f7e23 | |
 | [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | ? | PASS (2026-12-06) | 2144 | 1997-09-04 | | 7633ec1b | |
 | [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | ? | PASS (2026-12-06) | 2174 | 1997-09-05 | | dcf2cabc | |
 | [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | ? | PASS (2026-12-06) | 2317 | 2012-08-04 | | 35140b61 | |
