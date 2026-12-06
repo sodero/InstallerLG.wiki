@@ -169,7 +169,7 @@
 | [trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha) | ? | PASS | 2688 | 2021-02-01 | 97656d75 | 2026-12-06 | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | ? | PASS | 1934 | 1994-12-02 | f0314bb6 | 2026-12-06 | |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | ? | PASS | 1962 | 1995-10-17 | d0774e18 | 2026-12-06 | |
-| [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS | 3176 | 1999-01-01 | f28243e6 | 2026-12-06 | |
+| [ttflib](http://aminet.net/util/libs/ttflib.lha) | ? | PASS | 3177 | 1999-01-01 | f28243e6 | 2026-12-06 | |
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | ? | PASS | 2155 | 1999-03-05 | ffce1e3c | 2026-12-06 | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | ? | PASS | 2138 | 1997-02-01 | 0657ba90 | 2026-12-06 | |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | ? | PASS | 2193 | 1994-12-20 | 4c197057 | 2026-12-06 | |
