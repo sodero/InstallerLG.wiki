@@ -13,7 +13,7 @@
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | ? | PASS | 2035 | 1995-11-03 | 27aa60c8 | 2026-12-06 | |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | ? | PASS | 2505 | 1997-11-10 | 3158d0a8 | 2026-12-06 | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | SUCCESS | PASS | 2036 | 1996-02-10 | efa49835 | 2026-12-06 | |
-| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS | 2800 | 2002-12-15 | 67a043df | 2026-12-05 | |
+| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | ? | PASS | 2801 | 2002-12-15 | 67a043df | 2026-12-06 | |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | ? | FAIL | 2510 | 1996-08-30 | 7d2ffa72 | 2026-12-05 | Syntax: install-script line 98: unexpected '(', expecting ')'. |
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | ? | PASS | 1936 | 1995-05-12 | 8db94704 | 2026-12-05 | |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | ? | PASS | 2013 | 1996-03-27 | 8ad9a787 | 2026-12-05 | |
