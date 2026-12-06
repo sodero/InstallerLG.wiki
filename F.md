@@ -174,7 +174,7 @@
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | ? | PASS (2026-12-06) | 4436 | 2007-03-24 | 1.3 | 66a4a52d | |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | ? | PASS (2026-12-06) | 2137 | 1996-11-25 | 1.1 | 6694c36b | |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | ? | PASS (2026-12-06) | 2354 | 1995-06-16 | Unknown | 914ec5ec | |
-| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL (2026-12-06) | 6198 | 1994-11-16 | Unknown | 6f8d1ccc | Syntax: install-ftree line 153: unexpected '(', expecting SYM or ')'. |
+| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | ? | FAIL (2026-12-06) | 6198 | 1994-11-16 | Unknown | 6f8d1ccc | Syntax: install-ftree line 153: unexpected '(', expecting SYM or REBOOT or BACK or ')'. |
 | [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | ? | PASS (2026-12-06) | 5999 | 1995-06-08 | Unknown | 20f101a5 | |
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | ? | PASS (2026-12-06) | 5987 | 1995-06-16 | Unknown | 9dcad6aa | |
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | ? | PASS (2026-12-06) | 6314 | 1995-07-06 | Unknown | 4276c341 | |
