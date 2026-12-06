@@ -45,7 +45,7 @@
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2123 | 1998-07-25 | Unknown | 333dcbf2 | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | ? | PASS (2026-12-06) | 2155 | 1997-07-09 | | 34c6cb6f | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | ? | PASS (2026-12-06) | 2351 | 2003-01-01 | Unknown | bf9f3a4c | |
-| [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS (2026-12-06) | 2319 | 2003-01-01 | | 0553531a | |
+| [nc22](http://aminet.net/comm/tcp/nc22.lha) | ? | PASS (2026-12-06) | 2320 | 2003-01-01 | Unknown | 0553531a | |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | ? | PASS (2026-12-06) | 2213 | 2002-12-22 | | dd336b3e | |
 | [neon](http://aminet.net/dev/lib/neon.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2881 | 2012-04-07 | | 1435df86 | |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | SUCCESS (2020-07-01) | PASS (2026-12-06) | 3656 | 2016-07-22 | | ff568740 | |
