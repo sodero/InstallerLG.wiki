@@ -155,7 +155,7 @@
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2684 | 1998-01-23 | 1.4 | 0915f976 | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS (2026-12-06) | 2268 | 1996-04-20 | Unknown | ae6bdec6 | |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS (2026-12-06) | 2398 | 1996-07-26 | Unknown | 725b7997 | |
-| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | ? | FAIL (2026-12-06) | 9265 | 1998-02-26 | Unknown | b5dc9e2e | Reserved keyword (reboot) as variable name. Syntax: Install_CV64-3D line 952: unexpected REBOOT, expecting SYM or DEFAULT. |
+| [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | ? | PASS (2026-12-06) | 9266 | 1998-02-26 | Unknown | b5dc9e2e | Reserved keyword (reboot) as variable name. |
 | [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | ? | PASS (2026-12-06) | 8294 | 2008-12-05 | 41.19/r70a | 51b0d9dc | |
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | PASS (2020-10-22) | PASS (2026-12-06) | 2429 | 1996-06-23 | Unknown | 5e18b2a3 | |
 | [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | ? | PASS (2026-12-06) | 8080 | 2008-12-05 | 42.7/r3 | 34bd9fdb | |
