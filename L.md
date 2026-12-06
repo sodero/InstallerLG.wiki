@@ -93,7 +93,7 @@
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | ? | PASS (2026-12-06) | 2420 | 2009-11-29 | 1.2 | 86d84ccf | |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | ? | PASS (2026-12-06) | 1998 | 1996-01-02 | Unknown | efd8c485 | |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | SUCCESS (2020-07-18) | PASS (2026-12-06) | 6153 | 2025-08-19 | 1.17 | ba4c246b | |
-| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS (2026-12-06) | 6431 | 1995-06-20 | | 1b94b9fb | |
+| [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | ? | PASS (2026-12-06) | 6431 | 1995-06-20 | Unknown | 1b94b9fb | |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 7189 | 2008-01-03 | | 8beb4913 | |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | ? | PASS (2026-12-06) | 1905 | 1999-02-09 | | aa7e395a | |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | SUCCESS (2020-04-24) | PASS (2026-12-06) | 2240 | 1997-11-17 | | cc02542a | |
