@@ -32,7 +32,7 @@
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | SUCCESS | PASS | 2399 | 1999-09-06 | 729e9b61 | 2026-12-06 | |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | ? | ? | 7561 | 1995-01-18 | c1afba0d | 2026-12-06 | |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | ? | PASS | 2628 | 1998-10-28 | 3218cb8f | 2026-12-06 | |
-| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | PASS | 2269 | 1997-01-05 | f8bcb86d | 2026-12-06 | |
+| [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | SUCCESS | PASS | 2270 | 1997-01-05 | f8bcb86d | 2026-12-06 | |
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | SUCCESS | PASS | 2120 | 1997-10-13 | 9c3033c3 | 2026-12-06 | |
 | [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | ? | PASS | 2393 | 1997-12-14 | 40f93432 | 2026-12-06 | |
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | ? | PASS | 2653 | 2006-04-13 | a6166751 | 2026-12-06 | |
