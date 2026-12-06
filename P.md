@@ -222,7 +222,7 @@
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | ? | PASS (2026-12-06) | 2163 | 1999-10-27 | .5 Beta Release | e6ab6d1d | |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | ? | ? (2026-12-06) | 2078 | 1994-05-19 | Unknown | a96f9412 | |
 | [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | ? | PASS (2026-12-06) | 2229 | 2020-12-25 | 50.2 | 6bf680a6 | |
-| [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS (2026-12-06) | 7600 | 1997-09-02 | | 88450dda | |
+| [posinstall](http://aminet.net/misc/os/posinstall.lha) | ? | PASS (2026-12-06) | 7602 | 1997-09-02 | Unknown | 88450dda | |
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | SUCCESS (2020-07-14) | PASS (2026-12-06) | 18684 | 2013-12-23 | | 6b26474a | |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | ? | PASS (2026-12-06) | 7538 | 2006-06-26 | | 3887e213 | |
 | [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | ? | ? (2026-12-06) | 7731 | 2006-06-26 | | 123fcd3a | |
