@@ -259,7 +259,7 @@
 | [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | ? | ? | 3583 | 1993-08-03 | 8c1498eb | 2026-12-06 | |
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | ? | PASS | 2015 | 1995-07-14 | 314ae3a3 | 2026-12-06 | |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | ? | PASS | 2438 | 1994-08-17 | fd07d4cb | 2026-12-06 | |
-| [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS | 1903 | 1999-06-27 | b97560fc | 2026-12-05 | |
+| [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | ? | PASS | 1904 | 1999-06-27 | b97560fc | 2026-12-06 | |
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | ? | PASS | 2542 | 2001-01-31 | 350bbc9d | 2026-12-05 | |
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | ? | FAIL | 1762 | 1999-07-02 | c3e287b1 | 2026-12-05 | Syntax: Install_SViewII line 157: unexpected SET. (+1 more) |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | ? | PASS | 1691 | 1999-07-02 | c6b7b9e1 | 2026-12-05 | |
