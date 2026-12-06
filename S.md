@@ -289,7 +289,7 @@
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | ? | PASS | 2277 | 1996-09-04 | ba811f97 | 2026-12-06 | |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | ? | PASS | 2131 | 1997-04-27 | a05b8ba0 | 2026-12-06 | |
 | [s3host](http://aminet.net/comm/misc/s3host.lha) | ? | PASS | 2430 | 1994-03-11 | 608c1c00 | 2026-12-06 | |
-| [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS | 2033 | 1997-08-26 | 465c1226 | 2026-12-05 | |
+| [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | ? | PASS | 2034 | 1997-08-26 | 465c1226 | 2026-12-06 | |
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | ? | ? | 2272 | 2001-12-18 | d3a8958f | 2026-12-05 | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | ? | ? | 2236 | 2001-12-18 | 07a0bf08 | 2026-12-05 | |
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | ? | PASS | 2879 | 2005-09-25 | 47076972 | 2026-12-05 | |
