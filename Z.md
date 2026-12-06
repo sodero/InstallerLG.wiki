@@ -18,7 +18,7 @@
 | [zbar](http://aminet.net/util/libs/zbar.lha) | ? | PASS (2026-12-06) | 3122 | 2012-04-10 | 1.1 (0.10) | 3cd20b09 | |
 | [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | SUCCESS (2020-06-23) | PASS (2026-12-06) | 3284 | 2017-08-28 | 53.3 | a10b9d10 | |
 | [zlib125](http://aminet.net/dev/lib/zlib125.lha) | ? | PASS (2026-12-06) | 2765 | 2010-04-27 | 1.2.5 | a34d446c | |
-| [zmakebas.i386-aros](http://aminet.net/util/conv/zmakebas.i386-aros.lha) | ? | PASS (2026-12-06) | 2183 | 2022-02-13 | | cb53a861 | |
+| [zmakebas.i386-aros](http://aminet.net/util/conv/zmakebas.i386-aros.lha) | ? | PASS (2026-12-06) | 2183 | 2022-02-13 | 1.6.1 | cb53a861 | |
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | ? | PASS (2026-12-06) | 2316 | 1997-02-11 | | 1ee666f5 | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | ? | PASS (2026-12-06) | 2918 | 1997-04-02 | | 77d5baf5 | |
 | [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 4088 | 2008-06-28 | | 3433f6a1 | |
