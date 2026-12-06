@@ -334,8 +334,8 @@
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | SUCCESS | PASS | 1855 | 1995-10-24 | aafeef5f | 2026-12-06 | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | ? | PASS | 1822 | 1995-10-24 | cab1b210 | 2026-12-06 | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | SUCCESS | PASS | 1822 | 1995-10-24 | cab1b210 | 2026-12-06 | |
-| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | ? | PASS | 1861 | 1995-10-24 | 43e97b21 | 2026-12-05 | |
-| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | PASS | 1861 | 1995-10-24 | 43e97b21 | 2026-12-05 | |
+| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | ? | PASS | 1862 | 1995-10-24 | 43e97b21 | 2026-12-06 | |
+| [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | SUCCESS | PASS | 1862 | 1995-10-24 | 43e97b21 | 2026-12-06 | |
 | [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | ? | PASS | 1845 | 1995-10-24 | 2543df57 | 2026-12-05 | |
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | ? | FAIL | 2409 | 1995-09-02 | 485bd6a6 | 2026-12-05 | Syntax: socklink_install line 78: unexpected ')'. |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | ? | PASS | 2466 | 1998-10-20 | 0d242038 | 2026-12-05 | |
