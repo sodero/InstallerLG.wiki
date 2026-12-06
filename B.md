@@ -8,7 +8,7 @@
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | ? | PASS | 7974 | 1998-02-09 | 61a519e6 | 2026-12-06 | |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | SUCCESS | PASS | 7905 | 1996-01-27 | ffcdb0d5 | 2026-12-06 | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | ? | PASS | 2617 | 2000-05-10 | 6160f50b | 2026-12-06 | |
-| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | PASS | 9246 | 1995-09-24 | e04320b8 | 2026-12-05 | |
+| [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | SUCCESS | PASS | 9247 | 1995-09-24 | e04320b8 | 2026-12-06 | |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | ? | PASS | 7519 | 1995-09-07 | 1080a097 | 2026-12-05 | |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | ? | PASS | 8054 | 1996-08-21 | e1292997 | 2026-12-05 | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | SUCCESS | PASS | 8213 | 1997-12-24 | 167852d7 | 2026-12-05 | |
