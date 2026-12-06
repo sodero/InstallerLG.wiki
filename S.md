@@ -156,7 +156,7 @@
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | ? | PASS (2026-12-06) | 2070 | 1995-05-02 | 1.16 | eff9d67c | |
 | [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | ? | PASS (2026-12-06) | 2052 | 1997-02-24 | 3.1 | d6ae249f | |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | ? | PASS (2026-12-06) | 2037 | 1997-02-24 | 1.3 | 739df7c6 | |
-| [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | PASS (2026-12-06) | 1975 | 1997-02-24 | | c6455276 | |
+| [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | ? | PASS (2026-12-06) | 1975 | 1997-02-24 | 1.3 | c6455276 | |
 | [SkyLogOffKom](http://aminet.net/comm/bbs/SkyLogOffKom.lha) | ? | PASS (2026-12-06) | 2022 | 1997-04-08 | | 5a2bd62c | |
 | [SkyMLGate](http://aminet.net/comm/bbs/SkyMLGate.lha) | ? | PASS (2026-12-06) | 1980 | 1996-07-14 | | 375d10fb | |
 | [SkyMoveBin](http://aminet.net/comm/bbs/SkyMoveBin.lha) | ? | PASS (2026-12-06) | 2085 | 1997-05-12 | | 67223a6c | |
