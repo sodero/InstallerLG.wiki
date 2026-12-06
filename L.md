@@ -102,7 +102,7 @@
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | ? | PASS | 1905 | 2001-07-02 | 49a9e413 | 2026-12-06 | |
 | [ltris](http://aminet.net/game/think/ltris.lha) | SUCCESS | PASS | 746 | 2006-05-07 | 5d28441e | 2026-12-06 | |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | ? | PASS | 2819 | 2010-06-03 | edf846d9 | 2026-12-06 | |
-| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | PASS | 3069 | 2001-02-10 | 642fab94 | 2026-12-05 | |
+| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | ? | PASS | 3070 | 2001-02-10 | 642fab94 | 2026-12-06 | |
 | [Lupe](http://aminet.net/util/wb/Lupe.lha) | SUCCESS | PASS | 3485 | 2022-10-16 | bfa86618 | 2026-12-05 | |
 | [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | ? | PASS | 2437 | 2021-01-31 | b97978d3 | 2026-12-06 | |
 | [lzd-1.2.i386-aros](http://aminet.net/util/arc/lzd-1.2.i386-aros.lha) | ? | PASS | 2400 | 2021-02-01 | ac77be3e | 2026-12-06 | |
