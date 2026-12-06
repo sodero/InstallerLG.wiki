@@ -63,7 +63,7 @@
 | [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | ? | PASS (2026-12-06) | 2164 | 1998-05-11 | V2.X | 40b7bba5 | |
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | ? | PASS (2026-12-06) | 2200 | 1998-05-11 | V2.X | 570a699f | |
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | ? | PASS (2026-12-06) | 2142 | 1998-05-11 | V2.X | 64f142ff | |
-| [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS (2026-12-06) | 2285 | 1997-03-28 | | 27bdc2ad | |
+| [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | ? | PASS (2026-12-06) | 2285 | 1997-03-28 | 1.5 | 27bdc2ad | |
 | [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2176 | 1997-06-24 | | 53264add | |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | ? | PASS (2026-12-06) | 2477 | 1996-03-21 | | 3cb8e7f3 | |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | ? | PASS (2026-12-06) | 2204 | 1996-07-17 | | b66aad98 | |
