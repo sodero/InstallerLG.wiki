@@ -85,7 +85,7 @@
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | ? | PASS (2026-12-06) | 2044 | 1998-02-02 | 1.0 | 7df8ef3e | |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2171 | 1995-11-07 | Unknown | ea41ce92 | |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | ? | PASS (2026-12-06) | 2317 | 1994-07-10 | | 2b14e154 | |
-| [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS (2026-12-06) | 2656 | 1995-03-29 | | 36fb8db7 | |
+| [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | ? | PASS (2026-12-06) | 2656 | 1995-03-29 | Unknown | 36fb8db7 | |
 | [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | ? | PASS (2026-12-06) | 658 | 2026-04-21 | | 520d3e3a | |
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | ? | PASS (2026-12-06) | 1964 | 2001-06-01 | | 6cbe9e11 | |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | ? | PASS (2026-12-06) | 1991 | 1998-03-14 | | 09c5979d | |
