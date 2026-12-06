@@ -13,7 +13,7 @@
 | [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | ? | PASS (2026-12-06) | 2185 | 1994-02-25 | Unknown | e7821e96 | |
 | [EDm_game](http://aminet.net/game/role/EDm_game.lha) | ? | ? | | | | | |
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | ? | PASS (2026-12-06) | 7927 | 1996-01-28 | Unknown | f180a773 | |
-| [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | ? | PASS (2026-12-06) | 4849 | 1996-12-19 | | 50e4150e | |
+| [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | ? | PASS (2026-12-06) | 4849 | 1996-12-19 | Release 9 | 50e4150e | |
 | [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | ? | ? (2026-12-06) | 3749 | 1995-07-04 | | f6daaaf5 | |
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | ? | PASS (2026-12-06) | 2142 | 1995-10-29 | | a5076483 | |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | SUCCESS (2020-05-10) | PASS (2026-12-06) | 2408 | 1997-04-02 | | 4d9f7283 | |
