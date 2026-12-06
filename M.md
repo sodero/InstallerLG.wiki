@@ -25,7 +25,7 @@
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | SUCCESS (2018-10-31) | PASS (2026-12-06) | 4614 | 1997-09-14 | 14.8 | bfbc4b15 | |
 | [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | SUCCESS (2019-04-13) | ? | | | | | |
 | [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | ? | PASS (2026-12-06) | 2376 | 1997-07-15 | 11.2 | 4e9fbe00 | |
-| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS (2026-12-06) | 3942 | 1998-08-20 | | 3261495f | |
+| [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | ? | PASS (2026-12-06) | 3942 | 1998-08-20 | 11.4 | 3261495f | |
 | [MCC_Lamp](http://aminet.net/dev/mui/MCC_Lamp.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4338 | 1997-03-21 | | a8d35c85 | |
 | [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | SUCCESS (2020-05-23) | PASS (2026-12-06) | 4131 | 1998-07-29 | | bfd42c08 | |
 | [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | SUCCESS (2020-08-08) | PASS (2026-12-06) | 2659 | 1996-09-11 | | 63372504 | |
