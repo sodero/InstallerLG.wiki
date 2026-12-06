@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------- | :------ |
 | [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 2311 | 1997-12-01 | Unknown | 9f3c5621 | |
 | [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | ? | PASS (2026-12-06) | 2517 | 2001-03-13 | Unknown | 70f71814 | |
-| [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS (2026-12-06) | 1774 | 1998-04-03 | | 6b424b74 | |
+| [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | ? | PASS (2026-12-06) | 1774 | 1998-04-03 | Unknown | 6b424b74 | |
 | [VDTerminal](http://aminet.net/comm/tcp/VDTerminal.lha) | ? | PASS (2026-12-06) | 94 | 2026-12-01 | | 55fd7cd3 | |
 | [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | ? | PASS (2026-12-06) | 2974 | 1997-07-01 | | a6f56c74 | |
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | SUCCESS (2020-08-16) | PASS (2026-12-06) | 2009 | 1997-05-21 | | 8380a1be | |
