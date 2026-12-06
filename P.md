@@ -56,7 +56,7 @@
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | ? | PASS (2026-12-06) | 2037 | 1996-10-28 | 1.2 | ebff3b8f | |
 | [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | ? | PASS (2026-12-06) | 1886 | 1997-12-12 | 1.11 | 71b4d290 | |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2129 | 1997-07-02 | 1.45 | ee423273 | |
-| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 1924 | 1997-03-17 | | 200e9799 | |
+| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 1925 | 1997-03-17 | Unknown | 200e9799 | |
 | [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | ? | PASS (2026-12-06) | 2155 | 1997-08-20 | | cf6c7e2c | |
 | [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | ? | PASS (2026-12-06) | 2104 | 1995-05-06 | | 5c0b6e00 | |
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | SUCCESS (2020-08-15) | PASS (2026-12-06) | 2481 | 2000-07-03 | | 75b953af | |
