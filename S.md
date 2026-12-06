@@ -24,7 +24,7 @@
 | [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | SUCCESS | PASS | 2532 | 1998-06-12 | a0901fb7 | 2026-12-06 | |
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | ? | PASS | 2812 | 1998-06-12 | 694756c6 | 2026-12-06 | |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | ? | PASS | 2385 | 1998-06-12 | 6dbe0bc4 | 2026-12-06 | |
-| [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | PASS | 2738 | 1998-06-12 | 6c9063eb | 2026-12-05 | |
+| [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | ? | PASS | 2739 | 1998-06-12 | 6c9063eb | 2026-12-06 | |
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | ? | PASS | 2393 | 1998-06-12 | b5af2f92 | 2026-12-05 | |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | ? | PASS | 2779 | 1998-06-12 | 80a66e20 | 2026-12-05 | |
 | [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | SUCCESS | PASS | 2062 | 1995-06-07 | 6f81d299 | 2026-12-05 | |
