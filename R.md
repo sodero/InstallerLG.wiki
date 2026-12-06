@@ -41,7 +41,7 @@
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | ? | FAIL | 2052 | 1997-12-24 | 13c94f16 | 2026-12-06 | Syntax: Install_ReadCDDA line 242: unexpected SYM, expecting '(' or ')' at 'step'. |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | SUCCESS | PASS | 2667 | 1999-11-21 | 887dcd45 | 2026-12-06 | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | ? | FAIL | 2235 | 1996-10-14 | 047b8c83 | 2026-12-06 | Syntax: Install line 891: unexpected DEFAULT. |
-| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | FAIL | 2123 | 1995-05-16 | 26234390 | 2026-12-05 | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
+| [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | ? | FAIL | 2125 | 1995-05-16 | 26234390 | 2026-12-06 | Embedded options in (choices). Syntax: Install line 891: unexpected DEFAULT. |
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | ? | PASS | 2074 | 1996-06-21 | 9edd5c78 | 2026-12-05 | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | ? | PASS | 1833 | 2002-08-04 | f555283e | 2026-12-05 | |
 | [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | ? | PASS | 2423 | 2021-01-19 | e921c811 | 2026-12-06 | |
