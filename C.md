@@ -152,7 +152,7 @@
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | ? | PASS (2026-12-06) | 8465 | 2008-12-05 | 42.7/r4 | ffc54bb3 | |
 | [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | ? | PASS (2026-12-06) | 9038 | 2008-12-05 | 42.7/r5 | 266ae530 | |
 | [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | ? | PASS (2026-12-06) | 9456 | 2008-12-05 | 42.7/r6 | 935cab39 | |
-| [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2684 | 1998-01-23 | | 0915f976 | |
+| [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2684 | 1998-01-23 | 1.4 | 0915f976 | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | ? | PASS (2026-12-06) | 2268 | 1996-04-20 | | ae6bdec6 | |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | ? | PASS (2026-12-06) | 2398 | 1996-07-26 | | 725b7997 | |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | ? | FAIL (2026-12-06) | 9265 | 1998-02-26 | | b5dc9e2e | Reserved keyword (reboot) as variable name. Syntax: Install_CV64-3D line 952: unexpected REBOOT, expecting SYM or DEFAULT. |
