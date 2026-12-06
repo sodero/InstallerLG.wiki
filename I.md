@@ -131,7 +131,7 @@
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | ? | PASS (2026-12-06) | 5973 | 1995-10-28 | Unknown | b72df60e | |
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | ? | PASS (2026-12-06) | 3975 | 2024-09-28 | 0.12 | 5237195b | |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-addon-ods.lha) | PASS (2018-09-29) | ? | | | Unknown | | |
-| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | ? | PASS (2026-12-06) | 7552 | 2017-03-05 | Beta 1 | 865832ad | Malformed if statement. Malformed procedure call. |
+| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | ? | PASS (2026-12-06) | 7552 | 2017-03-05 | Beta 1 | 865832ad | |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 8466 | 2026-10-31 | 1.31 | dc7cdc59 | |
 | [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | ? | PASS (2026-12-06) | 1942 | 1995-09-24 | Unknown | be0ef3a2 | |
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2025 | 2001-10-11 | 2.4 | 311fcaee | |
