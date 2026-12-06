@@ -107,7 +107,7 @@
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | ? | PASS (2026-12-06) | 2725 | 1997-02-19 | Unknown | 734b11df | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | ? | PASS (2026-12-06) | 1844 | 1999-10-28 | Unknown | b8101c17 | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | ? | PASS (2026-12-06) | 1841 | 1999-11-18 | Unknown | ebe7d233 | |
-| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS (2026-12-06) | 1986 | 1996-06-08 | | 1c00e25a | |
+| [hboot201](http://aminet.net/util/boot/hboot201.lha) | ? | PASS (2026-12-06) | 1986 | 1996-06-08 | 2.01 | 1c00e25a | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | SUCCESS (2020-10-24) | PASS (2026-12-06) | 2143 | 1994-05-06 | | 44ffd6eb | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | ? | FAIL (2026-12-06) | 2136 | 2000-08-29 | | 6326b958 | Syntax: UnInstall_HDPP line 27: unexpected ')', expecting end of file. |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | ? | PASS (2026-12-06) | 2394 | 2003-03-23 | | f107c2b3 | |
