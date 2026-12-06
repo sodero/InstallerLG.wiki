@@ -52,7 +52,7 @@
 | [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | ? | PASS | 228 | 2026-11-09 | 375ba0b6 | 2026-12-06 | |
 | [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | ? | PASS | 911 | 2026-03-21 | 49549d82 | 2026-12-06 | |
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | ? | PASS | 3529 | 2023-04-29 | c7eb7992 | 2026-12-06 | |
-| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | ? | FAIL | 11263 | 2026-10-31 | 3753ea16 | 2026-12-05 | Syntax: Install line 36: unexpected '/'. |
+| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | ? | FAIL | 11264 | 2026-10-31 | 3753ea16 | 2026-12-06 | Syntax: Install line 36: unexpected '/'. |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | ? | FAIL | 13980 | 2026-11-03 | f55d93d5 | 2026-12-05 | Syntax: Install line 36: unexpected '/'. |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | ? | FAIL | 22845 | 2026-10-31 | 41cd4fc2 | 2026-12-05 | Syntax: Install line 36: unexpected '/'. |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | SUCCESS | PASS | 4347 | 2003-10-12 | 58d660ba | 2026-12-05 | |
