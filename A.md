@@ -285,7 +285,7 @@
 | [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | SUCCESS (2020-06-22) | PASS (2026-12-06) | 2504 | 2020-04-19 | 0.9 | af0112ea | |
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | ? | PASS (2026-12-06) | 7870 | 1997-05-06 | Unknown | 77d5e937 | |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | ? | PASS (2026-12-06) | 10962 | 1997-09-28 | Unknown | cb9f6b5a | |
-| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 10206 | 1997-10-13 | | 89669644 | |
+| [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 10207 | 1997-10-13 | 1.3 | 89669644 | |
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | ? | PASS (2026-12-06) | 9874 | 1999-10-17 | | 6bde904c | |
 | [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 10432 | 2005-02-14 | | 0e58bb09 | |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | ? | PASS (2026-12-06) | 7984 | 1997-07-02 | | de724176 | |
