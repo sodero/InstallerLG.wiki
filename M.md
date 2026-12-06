@@ -285,7 +285,7 @@
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | ? | PASS (2026-12-06) | 1992 | 1997-08-22 | Unknown | 3b90c7c3 | |
 | [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | ? | PASS (2026-12-06) | 249 | 2026-11-15 | 1.0 | abfe7c5f | |
 | [mathx132](http://aminet.net/misc/math/mathx132.lha) | ? | PASS (2026-12-06) | 2246 | 1998-12-01 | Unknown | ab60c3f9 | |
-| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS (2026-12-06) | 2139 | 2009-05-03 | | 2f95e68d | |
+| [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | ? | PASS (2026-12-06) | 2139 | 2009-05-03 | 52.1 | 2f95e68d | |
 | [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | ? | PASS (2026-12-06) | 2917 | 2000-02-23 | | 643f2350 | |
 | [mbench](http://aminet.net/util/wb/mbench.lha) | ? | PASS (2026-12-06) | 2566 | 1997-07-05 | | bf028531 | |
 | [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | ? | FAIL (2026-12-06) | 2619 | 1999-02-26 | | e8ae145d | Naked 'nofail' and 'force'. Syntax: MCDP_Install line 52: unexpected SYM, expecting '(' or ')' at 'nofail'. |
