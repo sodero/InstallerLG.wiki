@@ -231,7 +231,7 @@
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | ? | PASS (2026-12-06) | 10774 | 2008-11-29 | 2.27 | 86eb1ec7 | |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | ? | PASS (2026-12-06) | 10774 | 2008-11-29 | 2.27 | 9cd43cb9 | |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | ? | PASS (2026-12-06) | 16725 | 1997-12-24 | Unknown | 01f0ce48 | |
-| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 10685 | 2005-09-13 | | 203166a2 | |
+| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | SUCCESS (2020-08-06) | PASS (2026-12-06) | 10685 | 2005-09-13 | Unknown | 203166a2 | |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | ? | PASS (2026-12-06) | 11856 | 2003-06-02 | | fe8c21e8 | |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | FAILURE (2020-07-14) | PASS (2026-12-06) | 10987 | 2008-12-22 | | 662614a0 | Source dir is the same as choice file. |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | SUCCESS (2020-08-05) | PASS (2026-12-06) | 11554 | 1997-02-20 | | fa916a42 | |
