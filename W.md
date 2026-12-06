@@ -41,7 +41,7 @@
 | [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | ? | PASS | 2398 | 1997-08-09 | b9a3d731 | 2026-12-06 | |
 | [WebChat](http://aminet.net/util/rexx/WebChat.lha) | SUCCESS | PASS | 2143 | 1997-11-10 | 1679a49b | 2026-12-06 | |
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | ? | PASS | 2500 | 1998-07-19 | 5325211d | 2026-12-06 | |
-| [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | SUCCESS | PASS | 1973 | 1996-03-31 | f967dd28 | 2026-12-05 | |
+| [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | SUCCESS | PASS | 1974 | 1996-03-31 | f967dd28 | 2026-12-06 | |
 | [WebPDatatype](http://aminet.net/util/dtype/WebPDatatype.lha) | ? | PASS | 343 | 2026-10-01 | 641daf0a | 2026-12-06 | |
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | ? | PASS | 2592 | 1997-02-17 | 44b4b577 | 2026-12-05 | |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | ? | PASS | 2703 | 1999-10-17 | 930a7e01 | 2026-12-05 | |
