@@ -13,7 +13,7 @@
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | SUCCESS | PASS | 1914 | 1995-04-28 | e120572a | 2026-12-06 | |
 | [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | SUCCESS | PASS | 2818 | 2001-07-27 | 064634ab | 2026-12-06 | |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | ? | PASS | 2908 | 2002-03-31 | dd036a21 | 2026-12-06 | |
-| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | PASS | 6724 | 1994-10-17 | edaa9fe1 | 2026-12-05 | |
+| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | ? | PASS | 6725 | 1994-10-17 | edaa9fe1 | 2026-12-06 | |
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | ? | PASS | 1958 | 1995-04-27 | 3636d75c | 2026-12-05 | |
 | [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | SUCCESS | PASS | 1914 | 1996-01-20 | 62f7e4e6 | 2026-12-05 | |
 | [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | SUCCESS | PASS | 3161 | 2011-11-30 | 1d440f1c | 2026-12-05 | |
