@@ -42,7 +42,7 @@
 | [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | SUCCESS | PASS | 2445 | 1999-03-24 | 0ea1784a | 2026-12-06 | |
 | [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | SUCCESS | PASS | 3256 | 1999-12-06 | 3d14857a | 2026-12-06 | |
 | [MCC_TabGroup](http://aminet.net/dev/mui/MCC_TabGroup.lha) | ? | PASS | 2303 | 2026-08-05 | 64a6ad21 | 2026-12-06 | |
-| [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | PASS | 2873 | 1999-01-17 | 9ab48a3b | 2026-12-05 | |
+| [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | SUCCESS | PASS | 2874 | 1999-01-17 | 9ab48a3b | 2026-12-06 | |
 | [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | SUCCESS | ? | | | | | |
 | [MCC_TextEditor-15.56](http://aminet.net/dev/mui/MCC_TextEditor-15.56.lha) | ? | PASS | 8466 | 2021-09-01 | d239a832 | 2026-12-06 | |
 | [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | SUCCESS | PASS | 3200 | 2019-03-07 | 610cd400 | 2026-12-05 | |
