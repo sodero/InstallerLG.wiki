@@ -98,7 +98,7 @@
 | [InstallerLG.x86_64-aros](http://aminet.net/util/sys/InstallerLG.x86_64-aros.lha) | ? | PASS (2026-12-06) | 1080 | 2026-12-02 | 1.0.6 | 483305e9 | |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | ? | FAIL (2026-12-06) | 12419 | 2001-02-22 | 1.5 pre, Feb 20, 2001 | a0357266 | Syntax: Install line 2: unexpected '/', expecting '('. |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | ? | PASS (2026-12-06) | 2955 | 1999-12-02 | 37.2 | e2debe79 | |
-| [Installer](http://aminet.net/util/misc/Installer.lha) | ? | PASS (2026-12-06) | 12990 | 2007-03-24 | | 17a74b1a | |
+| [Installer](http://aminet.net/util/misc/Installer.lha) | ? | PASS (2026-12-06) | 12990 | 2007-03-24 | 43.3 | 17a74b1a | |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | ? | PASS (2026-12-06) | 13115 | 2011-06-03 | | 818a4b9d | |
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS (2026-12-06) | 6102 | 1995-04-13 | | deeca866 | |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS (2026-12-06) | 2218 | 1997-12-24 | | 97470f64 | |
