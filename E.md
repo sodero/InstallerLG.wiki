@@ -124,7 +124,7 @@
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | ? | PASS | 9204 | 2011-08-05 | 255d40ad | 2026-12-06 | |
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | ? | PASS | 8726 | 1995-06-03 | c1e8488c | 2026-12-06 | |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | ? | PASS | 2436 | 1998-02-26 | d581e1f6 | 2026-12-06 | |
-| [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS | 7804 | 2005-12-25 | 3ab0adb2 | 2026-12-05 | |
+| [emperor](http://aminet.net/dev/gui/emperor.lha) | ? | PASS | 7805 | 2005-12-25 | 3ab0adb2 | 2026-12-06 | |
 | [emutools.i386-aros](http://aminet.net/misc/emu/emutools.i386-aros.lha) | ? | PASS | 2472 | 2020-11-27 | bca8b4c9 | 2026-12-06 | |
 | [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | ? | PASS | 1917 | 1998-05-13 | 83ce6f29 | 2026-12-05 | |
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | ? | PASS | 2188 | 2000-01-11 | b2b18fb2 | 2026-12-05 | |
