@@ -343,7 +343,7 @@
 | [mui20usr](http://aminet.net/dev/mui/mui20usr.lha) | ? | PASS (2026-12-06) | 3050 | 2020-07-25 | 2.0 | ae43d85d | |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | ? | PASS (2026-12-06) | 2330 | 1996-10-16 | Unknown | f2a8c2be | |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | ? | PASS (2026-12-06) | 2634 | 1996-12-10 | Unknown | 3c00ec5a | |
-| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS (2026-12-06) | 73525 | 1997-02-15 | | f3acb2fe | |
+| [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | ? | PASS (2026-12-06) | 73525 | 1997-02-15 | 3.8 | f3acb2fe | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | ? | PASS (2026-12-06) | 2487 | 1994-10-01 | Unknown | 5c1a1d2f | |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | ? | PASS (2026-12-06) | 2293 | 2002-04-23 | | c5492bf6 | |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | ? | FAIL (2026-12-06) | 2509 | 1998-09-30 | | e43b8d0f | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
