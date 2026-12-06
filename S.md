@@ -222,7 +222,7 @@
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | ? | PASS (2026-12-06) | 3397 | 2007-03-27 | 1.03 | 74803681 | |
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | ? | PASS (2026-12-06) | 2489 | 1997-04-27 | Unknown | f056f454 | |
 | [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | ? | PASS (2026-12-06) | 2713 | 1997-03-20 | 2.0 | 4ad4da07 | |
-| [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | PASS (2026-12-06) | 2933 | 1996-08-17 | | c090f9da | |
+| [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | ? | PASS (2026-12-06) | 2933 | 1996-08-17 | 1.1 | c090f9da | |
 | [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | ? | PASS (2026-12-06) | 2763 | 1997-04-06 | 42.10 beta (20.03.1997) | 5200c3fd | |
 | [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | ? | PASS (2026-12-06) | 2568 | 1997-03-19 | | 46bcee1c | |
 | [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | ? | PASS (2026-12-06) | 3003 | 2006-01-23 | | 65bd8250 | |
