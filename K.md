@@ -6,7 +6,7 @@
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | ? | PASS (2026-12-06) | 2117 | 1996-08-27 | Unknown | cbfc344b | |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | SUCCESS (2020-07-29) | PASS (2026-12-06) | 2471 | 1996-03-08 | Unknown | 4888b8ad | |
 | [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | ? | PASS (2026-12-06) | 663 | 2026-10-10 | 1.0 | ac41b52b | |
-| [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | ? | PASS (2026-12-06) | 627 | 2026-10-27 | | be9eda6c | |
+| [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | ? | PASS (2026-12-06) | 627 | 2026-10-27 | 2.0 | be9eda6c | |
 | [KVICEr4](http://aminet.net/misc/emu/KVICEr4.lha) | ? | PASS (2026-12-06) | 616 | 2026-10-31 | | 8e7f3db5 | |
 | [KViceItaCat](http://aminet.net/misc/emu/KViceItaCat.lha) | ? | PASS (2026-12-06) | 161 | 2026-11-24 | | f911a6de | |
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | SUCCESS (2020-08-21) | PASS (2026-12-06) | 2379 | 2002-06-10 | | a978e361 | |
