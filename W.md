@@ -105,4 +105,4 @@
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | SUCCESS (2020-10-04) | PASS (2026-12-06) | 3035 | 2000-08-16 | Unknown | aaddc8a0 | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | ? | PASS (2026-12-06) | 2281 | 1996-02-12 | Unknown | e50632c5 | |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | ? | PASS (2026-12-06) | 2588 | 2012-10-02 | 1.1 | efc9681e | |
-| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | PASS (2026-12-06) | 2815 | 1995-03-01 | | f8d7fe64 | |
+| [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | ? | PASS (2026-12-06) | 2815 | 1995-03-01 | Unknown | f8d7fe64 | |
