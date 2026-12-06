@@ -42,7 +42,7 @@
 | [FS_MultiPack05](http://aminet.net/game/data/FS_MultiPack05.lha) | ? | PASS | 2219 | 2003-08-15 | 57cde195 | 2026-12-06 | |
 | [FS_MultiPack06](http://aminet.net/game/data/FS_MultiPack06.lha) | ? | PASS | 2208 | 2003-08-15 | 6b83e3d2 | 2026-12-06 | |
 | [FS_MultiPack07](http://aminet.net/game/data/FS_MultiPack07.lha) | ? | PASS | 2229 | 2003-08-15 | a4036c5b | 2026-12-06 | |
-| [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | ? | PASS | 2219 | 2003-08-15 | 679219e1 | 2026-12-05 | |
+| [FS_MultiPack08](http://aminet.net/game/data/FS_MultiPack08.lha) | ? | PASS | 2220 | 2003-08-15 | 679219e1 | 2026-12-06 | |
 | [FS_Nightfall](http://aminet.net/game/data/FS_Nightfall.lha) | ? | PASS | 2216 | 2003-02-07 | 41895cee | 2026-12-05 | |
 | [FS_Prelude2](http://aminet.net/game/data/FS_Prelude2.lha) | ? | PASS | 2224 | 2003-02-07 | d9351052 | 2026-12-05 | |
 | [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | ? | PASS | 2207 | 2003-02-07 | 078da24a | 2026-12-05 | |
