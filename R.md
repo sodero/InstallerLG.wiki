@@ -59,7 +59,7 @@
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | ? | PASS (2026-12-06) | 18948 | 1997-02-25 | Unknown | 0a70c72f | |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 1853 | 1995-02-06 | Unknown | c73f8a5e | |
 | [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | ? | PASS (2026-12-06) | 2715 | 2025-09-25 | V1.20 Release 1 | f1fc5e9a | |
-| [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | ? | PASS (2026-12-06) | 2779 | 2025-08-06 | | 0de49de1 | |
+| [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | ? | PASS (2026-12-06) | 2779 | 2025-08-06 | V1.21 Beta 12 | 0de49de1 | |
 | [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | ? | PASS (2026-12-06) | 2726 | 2025-09-27 | V1.20 Release 1.1 | 5823e1b5 | |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | ? | PASS (2026-12-06) | 2260 | 1994-04-04 | Unknown | 9f23c594 | |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | SUCCESS (2020-08-11) | PASS (2026-12-06) | 2247 | 2003-11-09 | 1.1 | a0c8da45 | |
