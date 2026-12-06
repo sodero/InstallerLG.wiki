@@ -56,7 +56,7 @@
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | ? | PASS (2026-12-06) | 7743 | 1996-05-24 | Unknown | b977821b | |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | ? | PASS (2026-12-06) | 3140 | 1997-01-04 | 1.0 | 86a94509 | |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | SUCCESS (2020-06-29) | PASS (2026-12-06) | 20889 | 2025-06-09 | 3.122 | d693e4ae | |
-| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2411 | 1997-07-29 | | 9021bebd | |
+| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 2411 | 1997-07-29 | 1.34 | 9021bebd | |
 | [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | ? | PASS (2026-12-06) | 68 | 2026-12-02 | | 85856e2e | |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | ? | PASS (2026-12-06) | 2401 | 2001-04-02 | | 390d72cd | |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2652 | 1998-12-09 | | bb4d804c | |
