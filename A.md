@@ -410,7 +410,7 @@
 | [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | ? | PASS | 8396 | 1994-09-29 | 95022277 | 2026-12-06 | |
 | [amiag13](http://aminet.net/misc/kids/amiag13.lha) | ? | PASS | 7857 | 1998-03-10 | 0b67309a | 2026-12-06 | |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | ? | PASS | 7904 | 1998-03-10 | 830f6cd5 | 2026-12-06 | |
-| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | 9496 | 1998-06-24 | e05aa7d1 | 2026-12-05 | |
+| [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | SUCCESS | PASS | 9498 | 1998-06-24 | e05aa7d1 | 2026-12-06 | |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | ? | PASS | 10147 | 2000-01-02 | 3efa73c8 | 2026-12-05 | |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | ? | PASS | 11891 | 1995-12-17 | a8f23e3a | 2026-12-05 | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | ? | FAIL | 10082 | 2001-12-30 | bea45d12 | 2026-12-05 | Syntax: AmigaNCP-22/AmigaNCP-22/Install-AmigaNCP line 141: unexpected EXECUTE. |
