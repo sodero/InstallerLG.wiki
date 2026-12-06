@@ -83,7 +83,7 @@
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 1719 | 1997-01-17 | Unknown | 318f222e | |
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2299 | 1997-11-10 | 1.6 | c2d7088a | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | SUCCESS (2020-10-23) | PASS (2026-12-06) | 2700 | 1995-08-15 | Unknown | 5278cc98 | |
-| [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS (2026-12-06) | 2620 | 1995-08-15 | | 89cb0378 | |
+| [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | ? | PASS (2026-12-06) | 2620 | 1995-08-15 | Unknown | 89cb0378 | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | ? | PASS (2026-12-06) | 2282 | 1999-11-05 | | 6bc94250 | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2542 | 2000-03-22 | | c38e4d11 | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | SUCCESS (2020-08-28) | PASS (2026-12-06) | 2632 | 2003-09-21 | | 1038892f | |
