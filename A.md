@@ -9,7 +9,7 @@
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | ? | PASS (2026-12-06) | 10532 | 1997-12-24 | | 823154b5 | |
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 12256 | 1998-12-27 | 4.2 Release | b812a402 | |
 | [AAText](http://aminet.net/util/wb/AAText.lha) | ? | PASS (2026-12-06) | 1800 | 2026-11-15 | 0.47 | 5089ca37 | |
-| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 12109 | 1997-02-07 | | 7f124904 | |
+| [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | SUCCESS (2020-03-19) | PASS (2026-12-06) | 12109 | 1997-02-07 | 3.0 (29.1.1997) | 7f124904 | |
 | [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | ? | PASS (2026-12-06) | 9195 | 2020-05-17 | | 3dea991b | |
 | [ABBS340_999](http://aminet.net/comm/bbs/ABBS340_999.lha) | ? | PASS (2026-12-06) | 299 | 2026-11-03 | | f6550a9c | |
 | [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | ? | PASS (2026-12-06) | 298 | 2026-11-08 | | 21c56bf9 | |
