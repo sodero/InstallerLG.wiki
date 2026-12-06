@@ -58,7 +58,7 @@
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | ? | PASS (2026-12-06) | 1793 | 2001-03-10 | 1.0 | 54b59952 | |
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | SUCCESS (2020-08-18) | PASS (2026-12-06) | 8220 | 1998-11-03 | 39.22 | e8089d1a | |
 | [VisageItaCat](http://aminet.net/gfx/show/VisageItaCat.lha) | ? | PASS (2026-12-06) | 458 | 2026-10-13 | 39.20 | e90237fd | |
-| [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS (2026-12-06) | 2116 | 1999-08-23 | | c450c1c5 | |
+| [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | ? | PASS (2026-12-06) | 2116 | 1999-08-23 | Unknown | c450c1c5 | |
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | ? | PASS (2026-12-06) | 13245 | 2001-10-21 | | bb120276 | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | ? | PASS (2026-12-06) | 2283 | 2000-12-26 | | c2006f5d | |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | ? | PASS (2026-12-06) | 2286 | 1998-11-18 | | 02fde135 | |
