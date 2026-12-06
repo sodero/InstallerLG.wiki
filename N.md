@@ -39,7 +39,7 @@
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | ? | PASS (2026-12-06) | 7456 | 1999-06-30 | 1.7b | 719c42eb | |
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | SUCCESS (2020-08-03) | PASS (2026-12-06) | 1924 | 1998-04-12 | Unknown | 614b6fc0 | |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2309 | 2020-04-15 | 1.0 | 3b41c2b2 | |
-| [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS (2026-12-06) | 2094 | 1996-12-04 | | 9da08724 | |
+| [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | ? | PASS (2026-12-06) | 2094 | 1996-12-04 | 0.815 german | 9da08724 | |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | ? | PASS (2026-12-06) | 2031 | 1996-05-03 | | 8af60c8e | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 3538 | 2005-03-23 | | 7055751f | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | SUCCESS (2020-08-22) | PASS (2026-12-06) | 2123 | 1998-07-25 | | 333dcbf2 | |
