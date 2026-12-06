@@ -146,6 +146,7 @@
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | ? | FAIL | 2649 | 1999-03-03 | fc43dac6 | 2026-12-05 | Syntax: InstallThor line 1053: unexpected DEFAULT. (+1 more) |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | SUCCESS | PASS | 2262 | 2010-05-17 | 859c0f25 | 2026-12-05 | |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | ? | ? | 5836 | 2012-07-22 | 79f759f0 | 2026-12-05 | |
+| [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | ? | PASS | 2007 | 2021-01-16 | 4269f679 | 2026-12-06 | |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | ? | PASS | 2284 | 1996-05-16 | 290750a2 | 2026-12-05 | |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | ? | PASS | 5658 | 2021-05-19 | 4916d84b | 2026-12-05 | |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | ? | PASS | 4680 | 2001-10-24 | 2daf2885 | 2026-12-05 | |
