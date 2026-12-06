@@ -101,7 +101,7 @@
 | [Installer](http://aminet.net/util/misc/Installer.lha) | ? | PASS (2026-12-06) | 12990 | 2007-03-24 | 43.3 | 17a74b1a | |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | ? | PASS (2026-12-06) | 13115 | 2011-06-03 | 1.37 | 818a4b9d | |
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | ? | PASS (2026-12-06) | 6103 | 1995-04-13 | Unknown | deeca866 | |
-| [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS (2026-12-06) | 2218 | 1997-12-24 | | 97470f64 | |
+| [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | ? | PASS (2026-12-06) | 2218 | 1997-12-24 | Unknown | 97470f64 | |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2472 | 1996-06-03 | | 4d708b67 | |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | ? | PASS (2026-12-06) | 2457 | 1995-07-27 | | 60fb5d8e | |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | SUCCESS (2020-05-08) | PASS (2026-12-06) | 2175 | 2020-04-12 | | 25aae012 | |
