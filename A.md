@@ -399,7 +399,7 @@
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | ? | FAIL | 17832 | 2008-12-31 | 1688c891 | 2026-12-06 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | ? | FAIL | 18857 | 2008-12-31 | 6981badf | 2026-12-06 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | ? | FAIL | 13350 | 2007-08-06 | 45c5a35c | 2026-12-06 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
-| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS | 9788 | 1998-03-04 | 31c22df6 | 2026-12-05 | |
+| [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | ? | PASS | 9789 | 1998-03-04 | 31c22df6 | 2026-12-06 | |
 | [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | ? | FAIL | 11852 | 2007-08-06 | 79fa34f0 | 2026-12-05 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | ? | FAIL | 19555 | 2008-12-31 | 0fa61eac | 2026-12-05 | Unterminated (source). Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
 | [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | ? | FAIL | 9121 | 2009-04-07 | 81d3f70e | 2026-12-05 | Syntax: akDT_Install line 485: unexpected DEST, expecting ALL. |
