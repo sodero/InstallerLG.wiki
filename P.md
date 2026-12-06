@@ -215,7 +215,7 @@
 | [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | ? | PASS (2026-12-06) | 2152 | 2022-12-05 | 53.2 | c201676f | |
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | ? | PASS (2026-12-06) | 2730 | 2007-04-07 | 1.2 | 4381316c | |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | ? | PASS (2026-12-06) | 2198 | 1999-01-09 | 1.19 | d51406c4 | |
-| [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2153 | 1995-06-08 | | 3f33fdf6 | |
+| [polyed2](http://aminet.net/text/edit/polyed2.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2153 | 1995-06-08 | Unknown | 3f33fdf6 | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | ? | PASS (2026-12-06) | 1952 | 1995-09-21 | | 712a3717 | |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | ? | PASS (2026-12-06) | 2115 | 1998-03-26 | | 5cd755e3 | |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | ? | PASS (2026-12-06) | 2042 | 1998-11-03 | | b7701359 | |
