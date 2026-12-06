@@ -20,7 +20,7 @@
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | ? | PASS (2026-12-06) | 1983 | 2002-04-24 | Unknown | c91fa9c2 | |
 | [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 2471 | 2011-10-06 | 0.01 (02-Oct-2011) | 7d7658d4 | |
 | [Ucode](http://aminet.net/text/show/Ucode.lha) | SUCCESS (2022-05-16) | PASS (2026-12-06) | 2727 | 2002-03-24 | | 06a2b76d | |
-| [UmutTarlalari](http://aminet.net/game/patch/UmutTarlalari.lha) | ? | PASS (2026-12-06) | 150 | 2026-11-24 | | 1637ba38 | |
+| [UmutTarlalari](http://aminet.net/game/patch/UmutTarlalari.lha) | ? | PASS (2026-12-06) | 151 | 2026-11-24 | 1.0 | 1637ba38 | |
 | [UnRAR_FR](http://aminet.net/util/arc/UnRAR_FR.lha) | ? | PASS (2026-12-06) | 2537 | 2020-12-11 | | eb327ee1 | |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | ? | PASS (2026-12-06) | 2608 | 1998-02-17 | | bbc2d599 | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | ? | PASS (2026-12-06) | 2564 | 1997-06-06 | | c17655ed | |
