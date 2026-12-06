@@ -62,7 +62,7 @@
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | SUCCESS (2020-04-10) | PASS (2026-12-06) | 6064 | 2026-05-11 | 1.1 | 2c50a3bf | |
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | SUCCESS (2018-10-17) | PASS (2026-12-06) | 7069 | 2023-05-22 | 1.2 | 32eb56e8 | |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | SUCCESS (2018-10-13) | PASS (2026-12-06) | 7678 | 2026-03-02 | 2.1 | 4e31192c | |
-| [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | ? | PASS (2026-12-06) | 3753 | 2024-06-03 | | b0a710ac | |
+| [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | ? | PASS (2026-12-06) | 3753 | 2024-06-03 | 1.0 | b0a710ac | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | SUCCESS (2019-04-07) | PASS (2026-12-06) | 9354 | 2026-09-21 | | f9add4e7 | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | ? | PASS (2026-12-06) | 2275 | 1997-12-18 | | db0db21b | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | ? | PASS (2026-12-06) | 2487 | 1999-02-02 | | 5b128285 | |
