@@ -251,7 +251,7 @@
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | ? | PASS (2026-12-06) | 5964 | 1998-03-14 | 1.93 | 89dee61c | |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | ? | PASS (2026-12-06) | 3682 | 2007-07-10 | 1.6 | 5503b859 | |
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | ? | PASS (2026-12-06) | 9592 | 2001-01-31 | | d843612b | |
-| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 8734 | 2000-05-29 | | 2e2846ab | |
+| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | SUCCESS (2020-08-09) | PASS (2026-12-06) | 8734 | 2000-05-29 | 2.1 | 2e2846ab | |
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | SUCCESS (2020-04-06) | ? | | | | | |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | ? | PASS (2026-12-06) | 2069 | 1996-07-07 | | b7e5eaa7 | |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | ? | PASS (2026-12-06) | 2055 | 1997-11-10 | | 348906d8 | |
