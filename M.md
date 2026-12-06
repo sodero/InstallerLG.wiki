@@ -299,7 +299,7 @@
 | [memake](http://aminet.net/dev/misc/memake.lha) | ? | PASS (2026-12-06) | 2337 | 1997-02-01 | 2.0 | 0153b6f3 | |
 | [mereset](http://aminet.net/util/cdity/mereset.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2245 | 1999-06-20 | 3.2 | d7aaf142 | |
 | [meridian](http://aminet.net/util/cdity/meridian.lha) | SUCCESS (2020-07-15) | PASS (2026-12-06) | 3779 | 2009-03-24 | 3.11 | fc8a861b | |
-| [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS (2026-12-06) | 2549 | 1998-08-08 | | cf779961 | |
+| [messplus](http://aminet.net/comm/misc/messplus.lha) | ? | PASS (2026-12-06) | 2549 | 1998-08-08 | 1.0 : voice messaging only (FAX | cf779961 | |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | ? | PASS (2026-12-06) | 3180 | 1999-04-30 | | 0c1b9c34 | |
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | SUCCESS (2020-07-30) | PASS (2026-12-06) | 2138 | 1999-06-21 | | f4e9f7b2 | |
 | [mexch127](http://aminet.net/util/cdity/mexch127.lha) | ? | PASS (2026-12-06) | 2287 | 1997-10-08 | | 15b1f249 | |
