@@ -243,7 +243,7 @@
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | ? | ? (2026-12-06) | 2953 | 1995-01-18 | Unknown | ab0c4476 | |
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | ? | PASS (2026-12-06) | 2171 | 1996-01-05 | Unknown | 41d0ec78 | |
 | [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | ? | ? (2026-12-06) | 1967 | 1998-08-09 | Unknown | 38edca77 | |
-| [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | PASS (2026-12-06) | 2621 | 1999-02-20 | | b7c3806b | |
+| [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | ? | PASS (2026-12-06) | 2621 | 1999-02-20 | 5.3 | b7c3806b | |
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | ? | PASS (2026-12-06) | 17219 | 2022-08-20 | | 884a2b0e | |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | ? | PASS (2026-12-06) | 2468 | 1994-02-01 | | f8a4d7f2 | |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | SUCCESS (2020-08-26) | PASS (2026-12-06) | 2303 | 1996-04-03 | | 63f7765d | |
