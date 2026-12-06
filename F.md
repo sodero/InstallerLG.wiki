@@ -135,7 +135,7 @@
 | [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | ? | PASS (2026-12-06) | 2140 | 1999-03-24 | 1.3 | 0c371549 | |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | ? | PASS (2026-12-06) | 2415 | 1999-11-12 | 36.10 | 9659066f | |
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | ? | PASS (2026-12-06) | 2548 | 1999-11-12 | 36.10 | 67a880fe | |
-| [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | PASS (2026-12-06) | 9584 | 2006-01-13 | | 339d12df | |
+| [f2c](http://aminet.net/dev/gcc/f2c.lha) | ? | PASS (2026-12-06) | 9585 | 2006-01-13 | 20050501 | 339d12df | |
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | ? | PASS (2026-12-06) | 2345 | 1997-11-10 | | 1a8ea5dd | |
 | [facts](http://aminet.net/comm/tcp/facts.lha) | SUCCESS (2020-07-07) | PASS (2026-12-06) | 7695 | 2022-01-24 | | 7b2fc091 | |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | ? | PASS (2026-12-06) | 1913 | 1996-07-08 | | 36ca2f1d | |
