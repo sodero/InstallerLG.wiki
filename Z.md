@@ -9,7 +9,7 @@
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | ? | PASS | 3373 | 2022-12-23 | 4c87343e | 2026-12-06 | |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | ? | FAIL | 2118 | 1999-01-02 | 42f7914e | 2026-12-06 | Syntax: Install line 1007: unexpected DEFAULT. |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | SUCCESS | PASS | 2799 | 2001-01-22 | 04812aaf | 2026-12-06 | |
-| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | 2458 | 2018-06-10 | b357303e | 2026-12-05 | |
+| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | SUCCESS | PASS | 2459 | 2018-06-10 | b357303e | 2026-12-06 | |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | ? | PASS | 1566 | 2026-11-27 | 0b54aad2 | 2026-12-06 | |
 | [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | ? | PASS | 1929 | 2021-10-27 | becbfd7f | 2026-12-06 | |
 | [z_lib.i386-aros](http://aminet.net/util/libs/z_lib.i386-aros.lha) | ? | PASS | 2147 | 2023-06-30 | 319f1f1c | 2026-12-06 | |
