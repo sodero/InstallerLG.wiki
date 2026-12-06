@@ -22,7 +22,7 @@
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | ? | FAIL (2026-12-06) | 3287 | 1994-12-13 | Unknown | 3f6ea0b3 | Syntax: Install line 121: unexpected REBOOT, expecting SYM or DEFAULT. |
 | [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | ? | PASS (2026-12-06) | 2242 | 1996-10-15 | Unknown | 3a664f6c | |
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | ? | PASS (2026-12-06) | 4059 | 2009-03-13 | 1.3 | 9e311145 | |
-| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS (2020-07-01) | PASS (2026-12-06) | 2360 | 2017-12-23 | | b65776cf | |
+| [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | SUCCESS (2020-07-01) | PASS (2026-12-06) | 2360 | 2017-12-23 | 53.2 | b65776cf | |
 | [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | ? | PASS (2026-12-06) | 7494 | 2001-07-06 | | f98f3575 | |
 | [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | ? | PASS (2026-12-06) | 2169 | 1995-03-03 | | 3f18194b | |
 | [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | ? | FAIL (2026-12-06) | 2267 | 2000-04-14 | | 07160bda | Syntax: InstallWizard line 62: unexpected INT, expecting '(' or ')' at '1'. |
