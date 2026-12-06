@@ -90,7 +90,7 @@
 | [webworld](http://aminet.net/comm/www/webworld.lha) | ? | PASS | 2786 | 2000-05-28 | 0e51f09e | 2026-12-06 | |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | SUCCESS | PASS | 2019 | 1997-08-26 | 5bf9b398 | 2026-12-06 | |
 | [wet](http://aminet.net/util/wb/wet.lha) | SUCCESS | PASS | 11142 | 2019-03-04 | ce4ddd04 | 2026-12-06 | |
-| [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | 6421 | 2022-07-14 | 56e554d0 | 2026-12-05 | |
+| [wet_update](http://aminet.net/util/wb/wet_update.lha) | SUCCESS | PASS | 6423 | 2022-07-14 | 56e554d0 | 2026-12-06 | |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | ? | FAIL | 2169 | 1997-05-03 | 47bf93ae | 2026-12-05 | Syntax: Install line 163: unexpected NOREQ. |
 | [whool](http://aminet.net/game/shoot/whool.lha) | ? | PASS | 2466 | 1998-02-05 | 0e700a5b | 2026-12-05 | |
 | [widelands](http://aminet.net/game/strat/widelands.lha) | SUCCESS | ? | 4000 | 2013-03-16 | 468c51d0 | 2026-12-05 | |
