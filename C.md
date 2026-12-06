@@ -220,5 +220,5 @@
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | SUCCESS (2020-10-19) | PASS (2026-12-06) | 2309 | 1994-10-27 | Unknown | 9ce917c5 | |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | ? | ? (2026-12-06) | 2287 | 1998-03-16 | 1.9.16 | ceee1d0e | |
 | [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | ? | PASS (2026-12-06) | 4983 | 1995-11-16 | Unknown | e69b93a7 | |
-| [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | ? | PASS (2026-12-06) | 8061 | 1998-02-26 | | 2bc2779c | |
+| [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | ? | PASS (2026-12-06) | 8061 | 1998-02-26 | 39.12 | 2bc2779c | |
 | [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | SUCCESS (2020-02-22) | PASS (2026-12-06) | 7521 | 1997-07-21 | | da223c06 | |
