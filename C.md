@@ -120,7 +120,7 @@
 | [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | ? | PASS (2026-12-06) | 3018 | 1998-04-02 | Unknown | 779eacc1 | |
 | [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | ? | PASS (2026-12-06) | 3479 | 1999-05-30 | Unknown | ad58cf03 | |
 | [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | ? | PASS (2026-12-06) | 3136 | 1998-01-22 | Unknown | f35c41cc | |
-| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | PASS (2026-12-06) | 3420 | 1995-02-15 | | 3d20f9ed | |
+| [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | ? | PASS (2026-12-06) | 3420 | 1995-02-15 | Unknown | 3d20f9ed | |
 | [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | ? | PASS (2026-12-06) | 3412 | 1995-10-23 | | 41957b22 | |
 | [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | ? | PASS (2026-12-06) | 3609 | 1995-11-23 | | bccfa4a1 | |
 | [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | ? | PASS (2026-12-06) | 7976 | 1996-12-06 | | 9dadc3b5 | |
