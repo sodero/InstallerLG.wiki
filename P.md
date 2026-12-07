@@ -131,7 +131,7 @@
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | Unknown | PASS (2026-12-06) | 2229 | 1999-06-29 | 0.26 | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | Unknown | PASS (2026-12-06) | 2147 | 1994-03-09 | 1.14 beta | |
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | Unknown | PASS (2026-12-06) | 13080 | 1996-08-24 | V3.61 | |
-| [Publican](http://aminet.net/util/misc/Publican.lha) | Unknown | PASS (2026-12-06) | 2206 | 1995-03-23 | 1.6 | |
+| [Publican](http://aminet.net/util/misc/Publican.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2206 | 1995-03-23 | 1.6 | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | Unknown | PASS (2026-12-06) | 2433 | 1996-07-13 | Unknown | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | Unknown | PASS (2026-12-06) | 2362 | 2001-01-17 | 2.00 | |
 | [PureBasicItaCat](http://aminet.net/dev/basic/PureBasicItaCat.lha) | Unknown | PASS (2026-12-06) | 2062 | 2023-05-14 | 1.0 | |
