@@ -101,7 +101,7 @@
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2209 | 1997-09-08 | Unknown | |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | Unknown | PASS (2026-12-06) | 1943 | 1995-08-08 | Unknown | |
 | [wordcount.i386-aros](http://aminet.net/util/cli/wordcount.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2163 | 2021-01-25 | 37.10 | |
-| [wordmania](http://aminet.net/text/misc/wordmania.lha) | Unknown | PASS (2026-12-06) | 2285 | 1996-11-24 | Unknown | |
+| [wordmania](http://aminet.net/text/misc/wordmania.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2285 | 1996-11-24 | Unknown | |
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 3035 | 2000-08-16 | Unknown | |
 | [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | Unknown | PASS (2026-12-06) | 2281 | 1996-02-12 | Unknown | |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | Unknown | PASS (2026-12-06) | 2588 | 2012-10-02 | 1.1 | |
