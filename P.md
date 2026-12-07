@@ -212,7 +212,7 @@
 | [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2461 | 2012-08-29 | 1.1 | Execution: TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins and Plugins/data in the package's drawer and copy the plugin there; same results (the rig compares the package drawer too). |
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | Unknown | PASS (2026-12-06) | 2546 | 2001-01-29 | 10.8.6 | |
 | [pmuser](http://aminet.net/util/libs/pmuser.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6894 | 2001-01-29 | 10.8.6 | |
-| [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | Unknown | PASS (2026-12-06) | 2152 | 2022-12-05 | 53.2 | |
+| [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2152 | 2022-12-05 | 53.2 | |
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | Unknown | PASS (2026-12-06) | 2730 | 2007-04-07 | 1.2 | |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | Unknown | PASS (2026-12-06) | 2198 | 1999-01-09 | 1.19 | |
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2153 | 1995-06-08 | Unknown | |
