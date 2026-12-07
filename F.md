@@ -51,7 +51,7 @@
 | [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | Unknown | PASS (2026-12-06) | 2214 | 2003-02-07 | Unknown | |
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | Unknown | PASS (2026-12-06) | 2236 | 2003-02-07 | Unknown | |
 | [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2276 | 2003-02-07 | Unknown | |
-| [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | Unknown | PASS (2026-12-06) | 2248 | 2003-02-07 | Unknown | |
+| [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2248 | 2003-02-07 | Unknown | Execution: attack-1/Mod.install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). The same mod installer as FS_starwarsmod and FS_Nightfall, and the same crash at line 60, (effect "center" "radial" $000000 $000000): InstallerLG fails with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)" (the requester is pixel for pixel the same) and installs nothing. Commodore's Installer 43.3 does not know (effect) and stops with "Interpreter: Executing non-function in line 60", rc 0, installing nothing either. |
 | [FS_babylon5mod](http://aminet.net/game/data/FS_babylon5mod.lha) | Unknown | PASS (2026-12-06) | 2302 | 2003-02-07 | Unknown | |
 | [FS_cap-node](http://aminet.net/game/data/FS_cap-node.lha) | Unknown | PASS (2026-12-06) | 2252 | 2003-02-07 | Unknown | |
 | [FS_competition](http://aminet.net/game/data/FS_competition.lha) | Unknown | PASS (2026-12-06) | 2240 | 2003-02-07 | Unknown | |
