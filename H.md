@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [H2_Big_Data](http://aminet.net/game/shoot/H2_Big_Data.lha) | Unknown | PASS (2026-12-06) | 6394 | 2024-04-29 | 1.2.0 | |
-| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | Unknown | PASS (2026-12-06) | 2106 | 1998-11-23 | 1.12 | |
+| [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2106 | 1998-11-23 | 1.12 | |
 | [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | Unknown | PASS (2026-12-06) | 2322 | 1996-04-11 | Unknown | |
 | [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | Unknown | PASS (2026-12-06) | 2132 | 1995-06-25 | Unknown | |
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | Unknown | PASS (2026-12-06) | 3208 | 2020-09-07 | 0.10 beta | |
