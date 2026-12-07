@@ -132,7 +132,7 @@
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | Unknown | PASS (2026-12-06) | 2123 | 2002-09-10 | Unknown | |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | Unknown | PASS (2026-12-06) | 2285 | 1997-06-19 | 2.3 | |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | Unknown | PASS (2026-12-06) | 8883 | 1998-10-06 | Unknown | |
-| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2140 | 1999-03-24 | 1.3 | Execution: f1gp_bkg_dt/Install_F1GP_BKG_Datatype, InstallerLG 2e47acd. Both finish (rc 0) and install the same files. The difference is the protection bits of DEVS:DataTypes/F1GP Backdrop.info, copied by (copyfiles (source "Devs/DataTypes/F1GP Backdrop") (dest "DEVS:DataTypes") (infos) (confirm)): the package's icon is ----rw-d and Commodore's Installer 43.3 keeps that; InstallerLG makes it ----rwed (see Flexy). |
+| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2140 | 1999-03-24 | 1.3 | |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | Unknown | PASS (2026-12-06) | 2415 | 1999-11-12 | 36.10 | |
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2548 | 1999-11-12 | 36.10 | |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | Unknown | PASS (2026-12-06) | 9585 | 2006-01-13 | 20050501 | |
