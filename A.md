@@ -346,7 +346,7 @@
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 3453 | 2000-05-30 | Unknown | |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | Unknown | PASS (2026-12-06) | 9865 | 1999-09-11 | 00.99 | |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | Unknown | PASS (2026-12-06) | 2539 | 1996-04-16 | 1.51 | |
-| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2395 | 1993-08-04 | Unknown | Execution: assignprefs/install assignprefs, InstallerLG 2e47acd. Both finish (rc 0) and install AssignPrefs, its guide and its source code into SYS:Prefs alike (@default-dest "sys:prefs/", with a trailing slash). Two icon differences: 1) (copyfiles (source "source") (dest pdir) (infos) (all)) with pdir "sys:prefs/": InstallerLG also copies the source drawer's own icon, Source.info, as the destination's icon, and so replaces the system's System:Prefs.info (724 bytes, ----rw-d) with it (628 bytes, ----rwed); Commodore's Installer 43.3 copies only the drawer's contents (see DM_dynAMIte). 2) With the trailing slash and (infos), Commodore's leaves a stray default drawer icon System:Prefs/.info (564 bytes); InstallerLG does not (see adoc). |
+| [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2395 | 1993-08-04 | Unknown | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | PASS (2020-03-03) | PASS (2026-12-06) | 5781 | 2026-11-11 | 1.2 | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 8138 | 1997-01-10 | Unknown | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | Unknown | PASS (2026-12-06) | 2761 | 1997-05-17 | 0.5 | |
