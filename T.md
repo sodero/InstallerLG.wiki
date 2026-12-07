@@ -52,7 +52,7 @@
 | [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2041 | 1994-08-30 | Unknown | |
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | Unknown | PASS (2026-12-06) | 2327 | 2003-11-09 | 1.0 | |
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | Unknown | PASS (2026-12-06) | 2262 | 2001-09-14 | 1.0 | |
-| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | Unknown | PASS (2026-12-06) | 2276 | 2001-09-14 | 1.0 | |
+| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2276 | 2001-09-14 | 1.0 | Execution: testhd1.5pl/Install, InstallerLG 2e47acd, A1200 with a 68030, no FPU (FS-UAE). The TranceLetters script of Dir2HTML1.1PL, here with (IF (>= (/ @installer-version 65536) 44) (EFFECT "lower_right" "radial" $000000 $0000FF)). Commodore's Installer 43.3 skips the effect, then stops with "COPYFILES: Couldn't copy file TestHD.catalog in line 21" (its Polish catalog drawer is missing on the rig), rc 0, installing nothing. InstallerLG reports version 44 or later and fails at once with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)" (the requester is pixel for pixel the one from FS_starwarsmod; the rig ran it again after a stall) and installs nothing. The crash is still there after the (database) fix. |
 | [Text](http://aminet.net/comm/irc/Text.lha) | Unknown | PASS (2026-12-06) | 2446 | 2003-11-09 | 3.6 | |
 | [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2062 | 1997-09-17 | 4.03 (10.09.97) | |
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | PASS (2020-09-29) | PASS (2026-12-06) | 2451 | 2001-10-07 | 2.22b | |
