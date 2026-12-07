@@ -82,7 +82,7 @@
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2279 | 1995-04-15 | Unknown | |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2373 | 1997-01-28 | 1.01 | Execution: InstallClipper, InstallerLG 0812e2e. Both finish (rc 0) and install the same files with the same protection bits. The difference is the drawer icon for copyfiles with (infos) into the volume root SYS:: Commodore's Installer 43.3 writes System:.info (564 bytes, ----rw-d); InstallerLG leaves that default drawer icon as .info in the script's drawer instead (the package's top drawer), because h_suffix("SYS:", "info") is "" and PutDiskObject("") writes to the current directory (src/file.c h_makedir_create_icon; see ARTM2_04). |
 | [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | Unknown | PASS (2026-12-06) | 2573 | 2000-04-07 | 4.4 (05/02/00) | |
-| [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | Unknown | PASS (2026-12-06) | 2044 | 1998-02-02 | 1.0 | |
+| [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2044 | 1998-02-02 | 1.0 | |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2171 | 1995-11-07 | Unknown | |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | Unknown | PASS (2026-12-06) | 2317 | 1994-07-10 | Unknown | |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | Unknown | PASS (2026-12-06) | 2656 | 1995-03-29 | Unknown | |
