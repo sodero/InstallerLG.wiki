@@ -173,7 +173,7 @@
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | Unknown | PASS (2026-12-06) | 2470 | 2001-12-17 | 3.1 | |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | Unknown | PASS (2026-12-06) | 4436 | 2007-03-24 | 1.3 | |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | Unknown | PASS (2026-12-06) | 2137 | 1996-11-25 | 1.1 | |
-| [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2354 | 1995-06-16 | Unknown | Execution: FServ/Install-FServ, InstallerLG 0812e2e. Both finish (rc 0) and install the same files in SYS:FServ with the same protection bits. Only InstallerLG leaves a default drawer icon (564 bytes, ----rw-d) as .info in the script's drawer (FServ/.info in the package). It comes from (makedir dest2 (safe) (infos)) with dest2 the askdir default SYS:, a volume root that already exists: Commodore's Installer 43.3 does nothing there, InstallerLG asks h_makedir_create_icon for an icon, h_suffix("SYS:", "info") gives "" and PutDiskObject("") writes .info into the current directory (src/file.c; see ARTM2_04). |
+| [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2354 | 1995-06-16 | Unknown | |
 | [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | Unknown | FAIL (2026-12-06) | 6198 | 1994-11-16 | Unknown | Syntax: install-ftree line 153: missing ')' at the end of line 151, (set execrel ...). |
 | [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | Unknown | PASS (2026-12-06) | 5999 | 1995-06-08 | Unknown | |
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | Unknown | PASS (2026-12-06) | 5987 | 1995-06-16 | Unknown | |
