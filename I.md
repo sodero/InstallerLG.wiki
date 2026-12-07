@@ -29,7 +29,7 @@
 | [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | Unknown | PASS (2026-12-06) | 2259 | 1997-06-25 | Unknown | |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | Unknown | PASS (2026-12-06) | 2123 | 1997-06-25 | Unknown | |
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | Unknown | PASS (2026-12-06) | 2068 | 2002-08-06 | 1.1 | |
-| [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | Unknown | PASS (2026-12-06) | 2370 | 1996-08-22 | 0.99c (beta) | |
+| [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2370 | 1996-08-22 | 0.99c (beta) | |
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | Unknown | PASS (2026-12-06) | 2734 | 2002-12-15 | 37.20 | |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | Unknown | PASS (2026-12-06) | 2031 | 1996-04-24 | Unknown | |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | PASS (2020-07-28) | PASS (2026-12-06) | 2509 | 2008-01-16 | 1.0 | |
