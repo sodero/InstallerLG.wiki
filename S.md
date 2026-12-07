@@ -94,7 +94,7 @@
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | Unknown | PASS (2026-12-06) | 2627 | 1999-04-01 | 2.2 | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | Unknown | PASS (2026-12-06) | 2443 | 1997-03-03 | V1.4 | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 2317 | 1994-08-27 | Unknown | |
-| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | Unknown | PASS (2026-12-06) | 2225 | 2000-02-24 | 1.0.0 | |
+| [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2225 | 2000-02-24 | 1.0.0 | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 2179 | 1994-04-27 | Unknown | |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | Unknown | PASS (2026-12-06) | 2364 | 1999-02-01 | 2 | |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | Unknown | PASS (2026-12-06) | 2750 | 1999-02-22 | 5.08 | |
