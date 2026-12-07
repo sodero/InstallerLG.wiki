@@ -6,7 +6,7 @@
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | FAIL (2020-11-04) | PASS (2026-12-06) | 8830 | 1997-12-24 | 1.1 | Uncommented naked 'else'. |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | PASS (2020-02-09) | PASS (2026-12-06) | 2295 | 2001-12-26 | Unknown | |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | Unknown | PASS (2026-12-06) | 1982 | 1999-12-24 | 1.5 (21.12.99) | |
-| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | Unknown | PASS (2026-12-06) | 2083 | 1995-01-25 | Unknown | |
+| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2083 | 1995-01-25 | Unknown | |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2007 | 1996-06-18 | 2.22 | |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2066 | 1996-08-31 | 1.0 | |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 1915 | 1995-04-28 | Unknown | |
