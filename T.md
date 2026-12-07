@@ -145,7 +145,7 @@
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2264 | 2010-05-17 | 1.0 | |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | Unknown | Unknown (2026-12-06) | 5841 | 2012-07-22 | 4.0.1.0182 | |
 | [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2008 | 2021-01-16 | 40.4 | |
-| [timepiece](http://aminet.net/util/wb/timepiece.lha) | Unknown | PASS (2026-12-06) | 2286 | 1996-05-16 | 1.4 | |
+| [timepiece](http://aminet.net/util/wb/timepiece.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2286 | 1996-05-16 | 1.4 | Execution: timepiece/Install, InstallerLG 0812e2e. Both finish (rc 0) and copy TimePiece to SYS:WBStartup, its prefs to SYS:Prefs, the guide to SYS:, the menu to S: and the handler to L: alike. Two icon differences, both seen before: 1) (copyfiles (source ...) (dest MainDir) (infos)) with MainDir "SYS:WBStartup/" (trailing slash): Commodore's Installer 43.3 leaves a default drawer icon System:WBStartup/.info, InstallerLG does not (see adoc). 2) The guide goes to GuideDir "SYS:", a volume root, with (infos): Commodore's writes System:.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:timepiece/.info (see ARTM2_04). |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | Unknown | PASS (2026-12-06) | 5660 | 2021-05-19 | 40.18 | |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | Unknown | PASS (2026-12-06) | 4684 | 2001-10-24 | Unknown | |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | PASS (2020-07-18) | PASS (2026-12-06) | 2108 | 2002-06-09 | 0.04 | |
