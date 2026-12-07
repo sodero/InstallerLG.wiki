@@ -45,7 +45,7 @@
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | Unknown | PASS (2026-12-06) | 2361 | 1997-12-08 | 6 | |
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | Unknown | PASS (2026-12-06) | 2508 | 1996-01-31 | 2.0 | |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | Unknown | PASS (2026-12-06) | 2978 | 2001-06-16 | 1.8 | |
-| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | Unknown | PASS (2026-12-06) | 2383 | 1998-03-17 | Unknown | |
+| [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2383 | 1998-03-17 | Unknown | |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2531 | 2002-11-09 | 1.41 | |
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2056 | 2003-01-26 | 1.0 | |
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2221 | 1997-04-27 | 4.3 | |
