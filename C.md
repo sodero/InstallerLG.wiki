@@ -86,7 +86,7 @@
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2171 | 1995-11-07 | Unknown | |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | Unknown | PASS (2026-12-06) | 2317 | 1994-07-10 | Unknown | |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | Unknown | PASS (2026-12-06) | 2656 | 1995-03-29 | Unknown | |
-| [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | Unknown | PASS (2026-12-06) | 658 | 2026-04-21 | 1.3 | |
+| [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 658 | 2026-04-21 | 1.3 | Execution: run with APPNAME Codesets, from the script icon's tool type (the script builds file names from @app-name). With @default-dest empty (no AmIRC) both copy the plugin into the package's own Plugins drawer and run their ARexx update script; same results. Commodore's Installer also writes RAM:install.log there, not counted: its own log. |
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | Unknown | PASS (2026-12-06) | 1964 | 2001-06-01 | 1.0 | |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | Unknown | PASS (2026-12-06) | 1991 | 1998-03-14 | 3.3 | |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | Unknown | PASS (2026-12-06) | 2517 | 1998-10-22 | 3.5 | |
