@@ -302,7 +302,7 @@
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | Unknown | PASS (2026-12-06) | 2549 | 1998-08-08 | 1.0 : voice messaging only (FAX | |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | Unknown | PASS (2026-12-06) | 3181 | 1999-04-30 | 3.0 | |
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2138 | 1999-06-21 | 2.4 | |
-| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | Unknown | PASS (2026-12-06) | 2287 | 1997-10-08 | V1.27 | |
+| [mexch127](http://aminet.net/util/cdity/mexch127.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2287 | 1997-10-08 | V1.27 | Execution: magic-exchange/Install-Exchange, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:S/MagicCx.rexx (2183 bytes ----rwed); only in B System:S/MagicEx.rexx (1735 bytes ----rwed); only in B System:WBStartup/Exchange (16904 bytes ----rwed); only in B Work:Documentation (dir ----rwed); only in B Work:Documentation/Exchange.guide (6559 bytes ----rwed); only in B Work:Documentation/Exchange.guide.info (1857 bytes ----rwed); only in B Work:WbStartup (dir ----rwed); only in B Work:WbStartup/Exchange (16904 bytes ----rwed); only in B Work:WbStartup/Exchange.info (1716 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't create directory "Work:Documentation/" in line 62.". |
 | [mfs21](http://aminet.net/disk/misc/mfs21.lha) | Unknown | PASS (2026-12-06) | 2760 | 1995-06-25 | Unknown | |
 | [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | Unknown | PASS (2026-12-06) | 2744 | 1996-04-02 | 1.34 | |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | PASS (2020-05-09) | Unknown | | | Unknown | |
