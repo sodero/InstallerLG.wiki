@@ -43,7 +43,7 @@
 | [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | Unknown | PASS (2026-12-06) | 3589 | 2024-12-23 | 1.1 | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 4019 | 2013-03-13 | 4.1 (XMP 3.9.0) | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3558 | 2005-03-06 | 1.7 | Execution: xpkBZP2/Install_xpkBZP2, InstallerLG 0812e2e. The script maps (database "cpu") with (if (= #cpustr "68030") (set #cpu 1)) and so on, and aborts when nothing matches. Commodore's Installer 43.3 gets "68030", builds the 68030 library in RAM:T (xpkBZP2.library.030, 34876 bytes) and installs it as LIBS:Compressors/xpkBZP2.library, making the Compressors drawer (rc 0). InstallerLG gets "M68030", matches nothing, and aborts with the script's "You must have at least a 68020 processor to use this compression library." on the rig's 68030, installing nothing (see acuseeme2_02). |
-| [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | Unknown | PASS (2026-12-06) | 2054 | 1995-04-12 | Unknown | |
+| [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2054 | 1995-04-12 | Unknown | |
 | [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | Unknown | PASS (2026-12-06) | 2212 | 2014-09-29 | 1.1 | |
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2167 | 2014-10-14 | 1.1 | |
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | Unknown | PASS (2026-12-06) | 11240 | 2014-09-14 | 2.1 | |
