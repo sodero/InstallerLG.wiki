@@ -60,7 +60,7 @@
 | [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | Unknown | PASS (2026-12-06) | 68 | 2026-12-02 | 1.0.0 | |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | Unknown | PASS (2026-12-06) | 2401 | 2001-04-02 | 1.0 | |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2652 | 1998-12-09 | 1.4b | |
-| [BootController](http://aminet.net/util/boot/BootController.lha) | Unknown | PASS (2026-12-06) | 2181 | 1995-11-04 | 2.0 | |
+| [BootController](http://aminet.net/util/boot/BootController.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2181 | 1995-11-04 | 2.0 | Execution: the guide's askdir default is Guides:, which the rig does not have; the rig answers the "Please insert volume Guides" requester with Cancel. Both Installers install C:BootController (68020 version) and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's Installer 43.3 says "COPYFILES: Couldn't copy file BootController.guide in line 40" (where the call starts), InstallerLG "Line 43: Could not create directory 'Guides:'" (where it ends), and InstallerLG raised the volume requester 6 times to Commodore's 2. |
 | [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | Unknown | PASS (2026-12-06) | 2144 | 1998-05-08 | 2.06 (German only) | |
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | Unknown | PASS (2026-12-06) | 2054 | 1997-09-08 | 2.0 | |
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2166 | 1996-06-15 | Unknown | |
