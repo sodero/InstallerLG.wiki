@@ -74,7 +74,7 @@
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | Unknown | PASS (2026-12-06) | 2134 | 1996-05-03 | 4.00 | |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | Unknown | PASS (2026-12-06) | 2160 | 2002-01-27 | 1.0 | |
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | Unknown | PASS (2026-12-06) | 1817 | 2023-09-21 | 54.0 | |
-| [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | Unknown | PASS (2026-12-06) | 574 | 2026-10-13 | 0.2 | |
+| [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 574 | 2026-10-13 | 0.2 | Execution: GitFetch/Install, InstallerLG 0812e2e. Both finish (rc 0) and copy the package drawer into Work:GitFetch alike with (copyfiles (source "") (dest (tackon #dest "GitFetch")) (all) (infos)). The difference: InstallerLG gives the drawers without icons default drawer icons, Work:GitFetch/Catalogs.info, Catalogs/deutsch.info, Catalogs/nederlands.info and server.info (564 bytes each, ----rw-d); Commodore's Installer 43.3 does not (see OLGA_v1-23). |
 | [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | Unknown | PASS (2026-12-06) | 436 | 2026-10-15 | 0.2 | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | Unknown | PASS (2026-12-06) | 3037 | 1999-06-07 | 1.4 | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | Unknown | PASS (2026-12-06) | 3107 | 1997-09-28 | Unknown | |
