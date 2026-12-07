@@ -37,7 +37,7 @@
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2556 | 2020-04-01 | 1.0 | |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | Unknown | PASS (2026-12-06) | 2891 | 2002-01-05 | 3.19 | |
 | [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2015 | 2000-10-02 | 1.4 | |
-| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | Unknown | PASS (2026-12-06) | 2495 | 2001-10-25 | 1.0 | |
+| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2495 | 2001-10-25 | 1.0 | Execution: tview1.3.10pl/Install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). The same TranceLetters script as Dir2HTML1.1PL: (IF (>= (/ @installer-version 65536) 44) (EFFECT "lower_right" "radial" $000000 $0000FF)), then a showmedia. Commodore's Installer 43.3 skips both, then stops with "COPYFILES: Couldn't copy file TView.catalog in line 21" (dest "Sys:Locale/Catalogs/Polski/", which the rig does not have), rc 0, installing nothing. InstallerLG reports version 44 or later and fails at once with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)", twice (the rig ran it again after the first stall; both requesters are pixel for pixel the one from FS_starwarsmod), and installs nothing. |
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | Unknown | PASS (2026-12-06) | 2381 | 2003-11-09 | 1.1 | |
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2426 | 1997-06-07 | 1.2 | |
 | [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | Unknown | PASS (2026-12-06) | 2159 | 1996-11-20 | 1.10 | |
