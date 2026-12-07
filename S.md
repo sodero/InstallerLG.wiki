@@ -288,7 +288,7 @@
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2375 | 2001-12-30 | 2.21 | |
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | Unknown | PASS (2026-12-06) | 2277 | 1996-09-04 | Unknown | |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | Unknown | PASS (2026-12-06) | 2132 | 1997-04-27 | Unknown | |
-| [s3host](http://aminet.net/comm/misc/s3host.lha) | Unknown | PASS (2026-12-06) | 2432 | 1994-03-11 | Unknown | |
+| [s3host](http://aminet.net/comm/misc/s3host.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2432 | 1994-03-11 | Unknown | |
 | [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | Unknown | PASS (2026-12-06) | 2034 | 1997-08-26 | Unknown | |
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | Unknown | Unknown (2026-12-06) | 2274 | 2001-12-18 | Unknown | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | Unknown | Unknown (2026-12-06) | 2239 | 2001-12-18 | Unknown | |
