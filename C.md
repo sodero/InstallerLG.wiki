@@ -154,7 +154,7 @@
 | [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | Unknown | PASS (2026-12-06) | 9456 | 2008-12-05 | 42.7/r6 | |
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2684 | 1998-01-23 | 1.4 | |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | Unknown | PASS (2026-12-06) | 2268 | 1996-04-20 | Unknown | |
-| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | Unknown | PASS (2026-12-06) | 2398 | 1996-07-26 | Unknown | |
+| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2398 | 1996-07-26 | Unknown | |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | Unknown | PASS (2026-12-06) | 9266 | 1998-02-26 | Unknown | |
 | [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | Unknown | PASS (2026-12-06) | 8294 | 2008-12-05 | 41.19/r70a | |
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | PASS (2020-10-22) | PASS (2026-12-06) | 2429 | 1996-06-23 | Unknown | |
