@@ -137,7 +137,7 @@
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1978 | 1996-08-17 | Unknown | |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | Unknown | PASS (2026-12-06) | 2330 | 1997-11-10 | Unknown | |
 | [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | Unknown | PASS (2026-12-06) | 2434 | 1996-06-26 | 1.4 | |
-| [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | Unknown | PASS (2026-12-06) | 2508 | 1994-12-09 | Unknown | |
+| [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2508 | 1994-12-09 | Unknown | |
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | Unknown | PASS (2026-12-06) | 2113 | 2001-09-09 | 1.0 | |
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | Unknown | PASS (2026-12-06) | 2992 | 2000-02-26 | 2.3c (25.02.2000) | |
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | Unknown | PASS (2026-12-06) | 2230 | 2000-02-27 | 2.3c (25.02.2000) | |
