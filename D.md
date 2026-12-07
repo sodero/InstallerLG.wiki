@@ -127,7 +127,7 @@
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | Unknown | PASS (2026-12-06) | 2286 | 1995-06-06 | Unknown | |
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | Unknown | PASS (2026-12-06) | 3004 | 1998-04-14 | Unknown | |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | Unknown | PASS (2026-12-06) | 2737 | 1995-10-19 | Unknown | |
-| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | Unknown | PASS (2026-12-06) | 7735 | 2001-06-05 | 1.0 | |
+| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 7735 | 2001-06-05 | 1.0 | Execution: dir2html1.1pl/Install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). The script starts with (IF (>= (/ @installer-version 65536) 44) (EFFECT "center" "radial" $000000 $0000FF)). Commodore's Installer 43.3 skips the effect, then stops with "COPYFILES: Couldn't copy file dir2html.catalog in line 20" (dest "Sys:Locale/Catalogs/Polski/", which the rig does not have), rc 0, installing nothing. InstallerLG reports version 44 or later, runs the effect and fails at once with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)", twice (the rig ran it again after the first stall; both requesters are pixel for pixel the one from FS_starwarsmod), and installs nothing. |
 | [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | Unknown | PASS (2026-12-06) | 898 | 2026-03-20 | 1.2 | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | Unknown | PASS (2026-12-06) | 2407 | 2001-11-01 | 1.0 | |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2511 | 1997-02-07 | 1.7 | |
