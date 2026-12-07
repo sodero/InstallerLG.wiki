@@ -18,7 +18,7 @@
 | [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | Unknown | PASS (2026-12-06) | 2546 | 1996-10-21 | 1 | |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | Unknown | PASS (2026-12-06) | 2304 | 1998-06-10 | Unknown | |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | Unknown | PASS (2026-12-06) | 2315 | 1996-10-10 | Unknown | |
-| [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | Unknown | PASS (2026-12-06) | 1927 | 1998-08-07 | 2.3 | |
+| [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 1927 | 1998-08-07 | 2.3 | Execution: firdesigner/FIRDesigner.install, InstallerLG 2e47acd. Both finish (rc 0) and install FIRDesigner into Work:FIRDesigner alike. At NOVICE the script does (makedir firdir) and (copyfiles (source "/FIRDesigner") (dest firdir) (infos) (all)), a drawer copy. Commodore's Installer 43.3 copies the drawer's contents and gives Work:FIRDesigner a default drawer icon (564 bytes, ----rw-d); InstallerLG also copies the source drawer's own icon, the package's FIRDesigner.info (673 bytes, ----rwed) (see DM_dynAMIte). |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | Unknown | PASS (2026-12-06) | 2179 | 1996-09-12 | Unknown | |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2807 | 2007-04-01 | Unknown | |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | Unknown | PASS (2026-12-06) | 2622 | 2001-04-08 | 1.25 | |
