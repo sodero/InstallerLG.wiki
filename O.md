@@ -6,7 +6,7 @@
 | [ON](http://aminet.net/comm/irc/ON.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2339 | 2001-01-01 | Unknown | |
 | [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | Unknown | PASS (2026-12-06) | 2531 | 2020-04-10 | 2.0 | |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | PASS (2018-10-31) | Unknown | | | Unknown | |
-| [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2618 | 1995-02-11 | Unknown | Execution: ObjectArchive/Install-ObjectArchive, InstallerLG 0812e2e. Both finish (rc 0) and install the libraries, archive classes, DEVS:Archives descriptors and docs alike. The difference: the docs go to DocsDir "SYS:", a volume root (the askdir default at NOVICE), with (infos). Commodore's Installer 43.3 writes a default drawer icon System:.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:ObjectArchive/.info (see ARTM2_04). |
+| [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2618 | 1995-02-11 | Unknown | |
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2632 | 1995-01-18 | Unknown | |
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | Unknown | PASS (2026-12-06) | 2606 | 1996-11-20 | Unknown | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2278 | 1998-04-12 | Unknown | |
