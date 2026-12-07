@@ -109,7 +109,7 @@
 | [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 7811 | 2004-03-01 | 2.5 (15.02.2004) | Sound isn't supported. |
 | [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | Unknown | PASS (2026-12-06) | 1073 | 2026-09-07 | 1.4 (2026-09-06) | |
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | PASS (2018-10-25) | PASS (2026-12-06) | 3581 | 2016-04-28 | 2.18 | |
-| [Flexy](http://aminet.net/dev/misc/Flexy.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2847 | 2004-06-06 | 1.4 | |
+| [Flexy](http://aminet.net/dev/misc/Flexy.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2847 | 2004-06-06 | 1.4 | Execution: flexy_1.4/Flexy.install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 13: (SET @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | Unknown | PASS (2026-12-06) | 7692 | 2008-09-26 | 1.00 | |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | Unknown | PASS (2026-12-06) | 2651 | 2005-07-30 | Unknown | |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | Unknown | PASS (2026-12-06) | 3260 | 1996-06-10 | 1.3 | |
