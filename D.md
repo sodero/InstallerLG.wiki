@@ -142,7 +142,7 @@
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | PASS (2020-05-04) | PASS (2026-12-06) | 7077 | 2020-03-23 | 1.0 | |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | PASS (2020-05-04) | PASS (2026-12-06) | 18112 | 2014-02-08 | 4 (13.6) | |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 4284 | 1997-04-09 | Unknown | |
-| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | Unknown | PASS (2026-12-06) | 4721 | 1999-02-04 | Unknown | |
+| [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 4721 | 1999-02-04 | Unknown | Execution: diskspare3.3/crunchdisk/Install, InstallerLG 2e47acd. Both finish (rc 0) and install CrunchDisk into Work: alike. Differences: 1) (foreach "Libs" "#?.library" (copylib (source (tackon "Libs" @each-name)) (dest "LIBS:"))) without (confirm): the package's reqtools.library is 38.1092 (21.9.93), the rig's 38.1436 (20.2.97); neither has a $VER string. Commodore's Installer 43.3 keeps the newer; InstallerLG replaces it with the older (46148 -> 39588 bytes) (see HTMLGrad1_0). 2) The copy with (infos) into default-dest Work:, a volume root: Commodore's writes a default drawer icon Work:.info (564 bytes); InstallerLG writes it into the script's drawer, pkg:diskspare3.3/crunchdisk/.info (see ARTM2_04). |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2299 | 1999-01-22 | 0.2 | |
 | [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | Unknown | PASS (2026-12-06) | 2548 | 2020-11-12 | 0.3 | |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2283 | 1997-02-26 | 3.0 | |
