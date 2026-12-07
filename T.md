@@ -162,7 +162,7 @@
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | Unknown | PASS (2026-12-06) | 1970 | 1996-09-03 | Unknown | |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | Unknown | PASS (2026-12-06) | 1944 | 1996-09-04 | Unknown | |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Unknown | Unknown (2026-12-06) | 2240 | 2003-05-30 | 1.2 | |
-| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | Unknown | PASS (2026-12-06) | 2357 | 1998-12-24 | 3.4 | |
+| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2357 | 1998-12-24 | 3.4 | Execution: mEGA-vIEW/INSTALL, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | Unknown | PASS (2026-12-06) | 2018 | 2003-05-18 | Unknown | |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | Unknown | PASS (2026-12-06) | 4017 | 1998-06-02 | Unknown | |
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | Unknown | PASS (2026-12-06) | 2692 | 1998-03-26 | 6.9 (24.03.1998) | |
