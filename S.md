@@ -8,7 +8,7 @@
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | Unknown | PASS (2026-12-06) | 2316 | 1997-12-24 | 0.1 | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | Unknown | Unknown (2026-12-06) | 3981 | 1995-01-18 | Unknown | |
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 3135 | 1999-12-13 | 2.2 (27/11/99) | |
-| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | Unknown | PASS (2026-12-06) | 1985 | 2001-05-24 | 1.0 | |
+| [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 1985 | 2001-05-24 | 1.0 | Execution: sgrab1.14pl/Install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). InstallerLG crashes before installing anything: the script runs (effect "center" "radial" $000000 $0000FF) when (/ @installer-version 65536) >= 44, which is true for InstallerLG (44.10), and that call fails with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)", the same crash as FS_starwarsmod. Commodore's Installer 43.3 skips the effect (version 43), then stops with "COPYFILES: Couldn't copy file sgrab.catalog" for (dest "Sys:Locale/Catalogs/Polski/"), a drawer the rig does not have, and installs nothing either. |
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | Unknown | PASS (2026-12-06) | 2004 | 2001-10-11 | 1.0 | |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | Unknown | PASS (2026-12-06) | 2056 | 2001-10-11 | 1.0 | |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | Unknown | Unknown (2026-12-06) | 1867 | 1995-04-28 | Unknown | |
