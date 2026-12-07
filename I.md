@@ -21,7 +21,7 @@
 | [ICS](http://aminet.net/driver/other/ICS.lha) | Unknown | PASS (2026-12-06) | 4097 | 2002-07-31 | 2.03 LE | |
 | [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | Unknown | PASS (2026-12-06) | 2139 | 1996-03-24 | 1.0 (20.02.96) | |
 | [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | Unknown | PASS (2026-12-06) | 2168 | 1996-01-02 | 2.96 (01.01.96) | |
-| [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | Unknown | PASS (2026-12-06) | 2101 | 1996-02-10 | 1.1 (08.02.95) | |
+| [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2101 | 1996-02-10 | 1.1 (08.02.95) | |
 | [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 40997 | 1999-10-31 | 3.5 | |
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | Unknown | PASS (2026-12-06) | 3625 | 1997-12-29 | 1.02 | |
 | [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | Unknown | PASS (2026-12-06) | 2193 | 1998-05-12 | 2.0a | |
