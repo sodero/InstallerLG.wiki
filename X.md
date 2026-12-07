@@ -21,7 +21,7 @@
 | [xFX](http://aminet.net/util/arc/xFX.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 3635 | 1998-04-30 | 1.2 | |
 | [xSysInfo](http://aminet.net/util/moni/xSysInfo.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2334 | 2026-10-07 | 0.12.0 | |
 | [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | PASS (2020-07-01) | PASS (2026-12-06) | 14431 | 2017-10-29 | 2.8 | |
-| [xad_PackDir](http://aminet.net/dev/src/xad_PackDir.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 1858 | 2025-09-12 | 1.0 | Execution: Install, InstallerLG 0812e2e. Both finish (rc 0) and install LIBS:xad/PackDir, but different builds: Commodore's Installer 43.3 the 68020 one (PackDir.020, 6164 bytes), InstallerLG the 68000 one (PackDir.000, 6468 bytes). The script picks it with (patmatch "(68020\|68030)" (database "cpu")): on the rig's 68030 (database "cpu") is "68030" with Commodore's and "M68030" with InstallerLG (src/probe.c h_cpu_name), which the pattern does not match (see acuseeme2_02). |
+| [xad_PackDir](http://aminet.net/dev/src/xad_PackDir.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1858 | 2025-09-12 | 1.0 | |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 3496 | 2014-04-07 | 53.1 | |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | Unknown | PASS (2026-12-06) | 10420 | 2011-02-08 | 1.16 | |
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | PASS (2019-06-12) | PASS (2026-12-06) | 3218 | 2019-06-21 | 3.3 | |
