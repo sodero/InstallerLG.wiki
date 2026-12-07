@@ -52,7 +52,7 @@
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | Unknown | PASS (2026-12-06) | 8437 | 1998-12-09 | 3.98d | |
 | [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | Unknown | PASS (2026-12-06) | 8462 | 1998-03-14 | Unknown | |
 | [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | Unknown | PASS (2026-12-06) | 7953 | 1998-12-08 | Unknown | |
-| [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3406 | 1995-03-28 | Unknown | Execution: CatEdit/Install, InstallerLG 0812e2e. Both finish (rc 0) and install SYS:Tools/CatEdit and its icon alike. The difference is LIBS:reqtools.library: the rig has reqtools 38.1436 (20.2.97, 46148 bytes), the package 38.1266 (7.8.94, 43628 bytes); with (copylib (source "Libs/reqtools.library") (dest "LIBS:") (confirm)) Commodore's Installer 43.3 keeps the newer library and InstallerLG replaces it with the older one. Reading src/file.c: with (confirm) and both versions known, h_copylib_known_known only asks h_confirm (yes by itself at NOVICE) and never compares versions (see qc20). |
+| [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3406 | 1995-03-28 | Unknown | |
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 4618 | 1997-12-24 | Unknown | |
 | [Catapults](http://aminet.net/game/2play/Catapults.lha) | Unknown | PASS (2026-12-06) | 2179 | 1995-03-31 | 1.00 | |
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | Unknown | PASS (2026-12-06) | 3203 | 1994-05-13 | Unknown | |
