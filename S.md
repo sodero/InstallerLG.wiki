@@ -359,7 +359,7 @@
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | Unknown | PASS (2026-12-06) | 2809 | 2002-04-15 | Unknown | |
 | [st2iff.i386-aros](http://aminet.net/gfx/conv/st2iff.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2133 | 2020-11-03 | 1.1 | |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | Unknown | PASS (2026-12-06) | 2074 | 1996-10-10 | Unknown | |
-| [starter](http://aminet.net/util/boot/starter.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2546 | 1996-12-18 | Unknown | Execution: Starter/Installation, InstallerLG 0812e2e. Both finish (rc 0) and copy system-configuration to DEVS:, Starter.iff and starter.prefs to S: and S:startup-sequence to S:starter-sequence alike. The difference is (copylib (source "c/Starter") (dest "C:")), without (confirm), where the rig has no C:Starter: Commodore's Installer 43.3 copies nothing and logs nothing for it (its log goes from the askchoice to the Starter.iff copy); InstallerLG installs System:C/Starter (8348 bytes, ----rwed). The file has no version string and no RomTag. Why Commodore's skips it was not found; it is the same as in RSND-DT, where the skipped file has a version. |
+| [starter](http://aminet.net/util/boot/starter.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2546 | 1996-12-18 | Unknown | |
 | [startmem](http://aminet.net/util/boot/startmem.lha) | PASS (2020-10-13) | PASS (2026-12-06) | 2353 | 1996-08-24 | Unknown | |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | Unknown | PASS (2026-12-06) | 2394 | 2005-02-18 | 3.0 | |
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | Unknown | PASS (2026-12-06) | 2982 | 2001-02-19 | 1.26-full | |
