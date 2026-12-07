@@ -28,7 +28,7 @@
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | Unknown | PASS (2026-12-06) | 1923 | 1997-08-09 | 2.62 | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 4529 | 1997-05-29 | Unknown | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2213 | 1996-12-18 | 1.1.85 | |
-| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | Unknown | PASS (2026-12-06) | 2452 | 2001-03-24 | 1.0 | |
+| [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2452 | 2001-03-24 | 1.0 | Execution: gngrabber1.0pl/Install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). The same TranceLetters script as Dir2HTML1.1PL: (IF (>= (/ @installer-version 65536) 44) (EFFECT "center" "radial" $000000 $0000FF)). Commodore's Installer 43.3 skips the effect, then stops with "COPYFILES: Couldn't copy file GiambyNetGrabber.catalog in line 19" (its Polish catalog drawer is missing on the rig), rc 0, installing nothing. InstallerLG reports version 44 or later and fails at once with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)" (the requester is pixel for pixel the one from FS_starwarsmod; the rig ran it again after a stall) and installs nothing. |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | Unknown | PASS (2026-12-06) | 2561 | 1999-01-10 | 0.42 | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2405 | 1996-01-21 | Unknown | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | Unknown | PASS (2026-12-06) | 8728 | 2001-06-23 | Unknown | |
