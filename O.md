@@ -3,7 +3,7 @@
 | [OBWorkbench](http://aminet.net/util/wb/OBWorkbench.lha) | Unknown | PASS (2026-12-06) | 4224 | 2026-09-30 | 1.3.2 | |
 | [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | Unknown | PASS (2026-12-06) | 2192 | 1998-03-08 | 4.13 pro 3.3.1998 | |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2165 | 1999-09-25 | Olga v1.23 | Execution: olga/Install-Olga, InstallerLG 0812e2e. Both finish (rc 0) and install the same files; the drawer icons differ. The script copies each drawer with (copyfiles (infos) (all) (source dirname) (dest (tackon destination dirname))) for Msg, Acc, RNG and Doc. 1) SYS:Olga/Doc.info: Commodore's Installer 43.3 gives the new drawer a default drawer icon (564 bytes, ----rw-d), InstallerLG copies the package's own doc.info (1233 bytes, ----rwed); for Acc and Msg, which have no icon in the package, both make the default one. 2) Only InstallerLG makes default drawer icons (564 bytes, ----rw-d) for the empty subdrawers it creates, SYS:Olga/Acc/notes.info and SYS:Olga/Msg/notes.info; both create the drawers themselves. |
-| [ON](http://aminet.net/comm/irc/ON.lha) | Unknown | PASS (2026-12-06) | 2339 | 2001-01-01 | Unknown | |
+| [ON](http://aminet.net/comm/irc/ON.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2339 | 2001-01-01 | Unknown | |
 | [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | Unknown | PASS (2026-12-06) | 2531 | 2020-04-10 | 2.0 | |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | PASS (2018-10-31) | Unknown | | | Unknown | |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | Unknown | PASS (2026-12-06) | 2618 | 1995-02-11 | Unknown | |
