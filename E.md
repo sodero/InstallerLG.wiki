@@ -56,7 +56,7 @@
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | Unknown | PASS (2026-12-06) | 2552 | 1995-12-04 | Unknown | |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | Unknown | PASS (2026-12-06) | 2842 | 1995-12-09 | Unknown | |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | Unknown | PASS (2026-12-06) | 2222 | 1996-05-29 | 1.1 | |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | Unknown | PASS (2026-12-06) | 2230 | 1997-08-30 | Unknown | |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2230 | 1997-08-30 | Unknown | Execution: EasyVideo/Install-EasyVideo, InstallerLG 0812e2e. Both finish (rc 0) and install the same files. Only InstallerLG writes System:EasyVideo/Catalogs/english.info (564 bytes, ----rw-d): (copyfiles (source "VideoInstallDisk:Catalogs") (dest (tackon EVideo_dest "Catalogs")) (all) (infos)) copies the drawer english, which has no icon in the package, and InstallerLG gives such a drawer a default drawer icon while Commodore's Installer 43.3 does not (see OLGA_v1-23). |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | Unknown | PASS (2026-12-06) | 2802 | 1995-04-01 | Unknown | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | Unknown | PASS (2026-12-06) | 2164 | 1996-10-05 | Unknown | |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | Unknown | PASS (2026-12-06) | 2166 | 1996-07-30 | 1.0 | |
