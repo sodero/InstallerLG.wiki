@@ -258,7 +258,7 @@
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | Unknown | PASS (2026-12-06) | 2573 | 1998-03-08 | V1.0 | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2833 | 2003-01-01 | 0.5 | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | PASS (2020-07-30) | Unknown (2026-12-06) | 4979 | 2021-10-27 | v1.07 | |
-| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | Unknown | PASS (2026-12-06) | 2054 | 1997-10-14 | Unknown | |
+| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2054 | 1997-10-14 | Unknown | Execution: Install/Installerscript, InstallerLG 2e47acd. Line 295 is (askchoice (prompt (#mainprog cpu)) ...), a format call through a variable that holds the format string (#mainprog is set to a string with %s). Commodore's Installer 43.3 stops there with "Interpreter: Executing non-function in line 295" (rc 0) and installs nothing; it formats only with a literal string, ("...%s" cpu). InstallerLG takes the variable as the format, finishes (rc 0, "m2s_v12 can be found in ram:") and installs RAM:Mod2Sample with Mod2Sample, its icon and the drawers Help and Icons, each with a default drawer icon. |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | Unknown | PASS (2026-12-06) | 17891 | 2006-06-26 | 6.0 | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown | Unknown (2026-12-06) | 15102 | 2006-06-26 | 6.0 | |
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | Unknown | PASS (2026-12-06) | 1809 | 1997-12-08 | Unknown | |
