@@ -155,7 +155,7 @@
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | Unknown | PASS (2026-12-06) | 2355 | 2003-11-30 | 1.0 | |
 | [Doom64](http://aminet.net/game/shoot/Doom64.lha) | Unknown | PASS (2026-12-06) | 280 | 2026-11-29 | 1.0 | |
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | Unknown | PASS (2026-12-06) | 2259 | 1998-04-06 | 0.8r3 | |
-| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | Unknown | PASS (2026-12-06) | 2224 | 1998-04-08 | Unknown | |
+| [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2224 | 1998-04-08 | Unknown | Execution: Install_DoomGATE, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | PASS (2020-09-30) | PASS (2026-12-06) | 8784 | 1996-07-10 | 1.20 | |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | Unknown | PASS (2026-12-06) | 2237 | 1995-07-09 | Unknown | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | Unknown | PASS (2026-12-06) | 2677 | 1995-06-24 | Unknown | |
