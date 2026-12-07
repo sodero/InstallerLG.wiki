@@ -30,7 +30,7 @@
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | Unknown | PASS (2026-12-06) | 2310 | 1998-07-17 | 1.0 | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2531 | 1999-02-09 | 1.1 | Execution: UpdateNewIcon_V1.2/Install, InstallerLG 0812e2e. Same files, protection bits and comments. Only the name case differs, which does not count: the script copies UpdateNewIcon.Guide (and .info), Commodore's Installer 43.3 names the files as the script spells them, InstallerLG keeps the archive's UpdateNewIcon.guide. |
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2505 | 1997-09-13 | UrlTools Version 1.00 | |
-| [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | Unknown | PASS (2026-12-06) | 2253 | 2026-10-31 | 0.5.0 | |
+| [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2253 | 2026-10-31 | 0.5.0 | |
 | [uade](http://aminet.net/mus/play/uade.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 3509 | 2012-08-26 | 2.13r8 | |
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | Unknown | PASS (2026-12-06) | 3917 | 1999-04-26 | Unknown | |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | Unknown | PASS (2026-12-06) | 3014 | 1999-04-29 | Unknown | |
