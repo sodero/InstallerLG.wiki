@@ -100,7 +100,7 @@
 | [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | Unknown | PASS (2026-12-06) | 7801 | 1996-06-29 | 1.0 | |
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | Unknown | PASS (2026-12-06) | 8402 | 1996-10-26 | Unknown | |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 8604 | 1997-05-30 | 43.1 | |
-| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | Unknown | PASS (2026-12-06) | 7322 | 1998-06-15 | Unknown | |
+| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7322 | 1998-06-15 | Unknown | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | Unknown | PASS (2026-12-06) | 4248 | 2000-09-15 | Unknown | |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | Unknown | PASS (2026-12-06) | 2619 | 1997-05-27 | Unknown | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | Unknown | PASS (2026-12-06) | 2115 | 1998-03-08 | Unknown | |
