@@ -170,7 +170,7 @@
 | [Czech](http://aminet.net/text/misc/Czech.lha) | Unknown | PASS (2026-12-06) | 2101 | 1997-10-27 | 1.0 | |
 | [calculus](http://aminet.net/misc/math/calculus.lha) | Unknown | PASS (2026-12-06) | 7880 | 2003-11-02 | Unknown | |
 | [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | Unknown | PASS (2026-12-06) | 7333 | 1996-02-03 | Unknown | |
-| [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | Unknown | PASS (2026-12-06) | 3177 | 2005-07-20 | 0.2 | |
+| [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3177 | 2005-07-20 | 0.2 | Execution: CannonFodder_NM/InstallScript, InstallerLG 0812e2e. Both finish (rc 0) and install the same files with the same protection bits. The difference is the drawer icon for copyfiles with (infos) into the volume root SYS:: Commodore's Installer 43.3 writes System:.info (564 bytes, ----rw-d); InstallerLG leaves that default drawer icon as .info in the script's drawer instead (CannonFodder_NM/.info in the package), because h_suffix("SYS:", "info") is "" and PutDiskObject("") writes to the current directory (src/file.c h_makedir_create_icon; see ARTM2_04). |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | Unknown | PASS (2026-12-06) | 3369 | 1993-09-03 | Unknown | |
 | [capus2](http://aminet.net/dev/e/capus2.lha) | Unknown | PASS (2026-12-06) | 2450 | 1995-04-12 | Unknown | |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | Unknown | PASS (2026-12-06) | 2375 | 1996-01-16 | Unknown | |
