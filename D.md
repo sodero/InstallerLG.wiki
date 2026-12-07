@@ -208,7 +208,7 @@
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2267 | 1997-10-08 | 1.3 | |
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2436 | 2005-07-10 | 1.1 | |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | PASS (2020-07-09) | PASS (2026-12-06) | 4548 | 2015-01-15 | 53.4 | |
-| [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | Unknown | PASS (2026-12-06) | 2598 | 2010-03-11 | 52.1 | |
+| [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2598 | 2010-03-11 | 52.1 | |
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2112 | 2021-01-15 | 40.8 | |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | Unknown | PASS (2026-12-06) | 2161 | 1993-07-27 | Unknown | |
 | [dma043](http://aminet.net/game/role/dma043.lha) | Unknown | PASS (2026-12-06) | 2281 | 1995-06-30 | Unknown | |
