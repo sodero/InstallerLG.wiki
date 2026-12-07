@@ -383,7 +383,7 @@
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 10442 | 2003-04-01 | 1.031 | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | Unknown | PASS (2026-12-06) | 10765 | 2012-09-17 | 1.8 | |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | Unknown | PASS (2026-12-06) | 7580 | 1996-07-10 | Unknown | |
-| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | Unknown | PASS (2026-12-06) | 9583 | 2000-05-11 | 2.0 | |
+| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 9583 | 2000-05-11 | 2.0 | Execution: AutodocViewerLite/Install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). The script's first statement is (effect "upper_right" "radial" $FFFFFF $0000FF). Commodore's Installer 43.3 does not know (effect) and stops with "Interpreter: Executing non-function in line 3" (rc 0, installing nothing). InstallerLG fails at once with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)", twice (the rig ran it again after the first stall; both requesters are pixel for pixel the one from FS_starwarsmod), and installs nothing. The (effect) crash is the same as in FS_starwarsmod and Dir2HTML1.1PL, here with other colours and the upper_right position. |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | Unknown | PASS (2026-12-06) | 9572 | 1999-11-28 | 2.0 | |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | Unknown | PASS (2026-12-06) | 9924 | 2000-07-05 | 2.0 | |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | Unknown | PASS (2026-12-06) | 9722 | 2000-10-04 | 2.0 | |
