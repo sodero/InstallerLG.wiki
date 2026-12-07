@@ -69,7 +69,7 @@
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 3504 | 2004-01-13 | 0.33 | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | Unknown | PASS (2026-12-06) | 1938 | 2001-03-24 | Unknown | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | Unknown | PASS (2026-12-06) | 2399 | 1997-05-04 | 2.057 | |
-| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | Unknown | PASS (2026-12-06) | 2125 | 1994-09-27 | Unknown | |
+| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2125 | 1994-09-27 | Unknown | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | Unknown | PASS (2026-12-06) | 2196 | 1998-12-04 | Unknown | |
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | Unknown | PASS (2026-12-06) | 682 | 2026-11-22 | 1.6 | |
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | Unknown | PASS (2026-12-06) | 2569 | 2022-12-05 | 1.0.2 | |
