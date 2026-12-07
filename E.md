@@ -78,7 +78,7 @@
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2423 | 1996-10-03 | 1.1 | Execution: EnvoyARexx/Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files with the same protection bits. The difference is the drawer icon for copyfiles with (infos) into the volume root SYS:: Commodore's Installer 43.3 writes System:.info (564 bytes, ----rw-d); InstallerLG leaves that default drawer icon as .info in the script's drawer instead (EnvoyARexx/.info in the package), because h_suffix("SYS:", "info") is "" and PutDiskObject("") writes to the current directory (src/file.c h_makedir_create_icon; see ARTM2_04). |
 | [Envoy_FR](http://aminet.net/comm/net/Envoy_FR.lha) | Unknown | PASS (2026-12-06) | 2544 | 2023-04-29 | 40.33 | |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | Unknown | PASS (2026-12-06) | 1933 | 1997-12-14 | Unknown | |
-| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | Unknown | PASS (2026-12-06) | 1989 | 1994-11-18 | Unknown | |
+| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1989 | 1994-11-18 | Unknown | |
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2128 | 1996-06-27 | Unknown | |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | Unknown | PASS (2026-12-06) | 2136 | 1995-08-21 | 1.0 | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | Unknown | Unknown (2026-12-06) | 8641 | 1989-10-20 | Unknown | |
