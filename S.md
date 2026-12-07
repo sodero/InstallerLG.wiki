@@ -277,7 +277,7 @@
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2627 | 2005-12-14 | 0.94 | |
 | [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 3890 | 1998-02-14 | Unknown | |
 | [SysLog](http://aminet.net/util/moni/SysLog.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2532 | 1996-10-29 | 1.20 | |
-| [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | Unknown | PASS (2026-12-06) | 2288 | 1996-10-05 | Unknown | |
+| [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2288 | 1996-10-05 | Unknown | |
 | [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | Unknown | PASS (2026-12-06) | 3113 | 2001-05-05 | Unknown | |
 | [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | PASS (2020-06-27) | PASS (2026-12-06) | 2549 | 2019-02-22 | 1.1 | |
 | [SysSpeed_FR](http://aminet.net/util/moni/SysSpeed_FR.lha) | Unknown | PASS (2026-12-06) | 2653 | 2020-12-20 | 1.5.2 | |
