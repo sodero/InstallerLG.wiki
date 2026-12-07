@@ -50,7 +50,7 @@
 | [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2536 | 2001-12-30 | 2.59 | |
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | Unknown | Unknown (2026-12-06) | 2735 | 2005-12-13 | Unknown | |
 | [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2041 | 1994-08-30 | Unknown | |
-| [Tellme](http://aminet.net/comm/irc/Tellme.lha) | Unknown | PASS (2026-12-06) | 2327 | 2003-11-09 | 1.0 | |
+| [Tellme](http://aminet.net/comm/irc/Tellme.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2327 | 2003-11-09 | 1.0 | |
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | Unknown | PASS (2026-12-06) | 2262 | 2001-09-14 | 1.0 | |
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2276 | 2001-09-14 | 1.0 | Execution: testhd1.5pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TestHD.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TestHD.catalog (2176 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [Text](http://aminet.net/comm/irc/Text.lha) | Unknown | PASS (2026-12-06) | 2446 | 2003-11-09 | 3.6 | |
