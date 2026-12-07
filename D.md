@@ -231,7 +231,7 @@
 | [ds11](http://aminet.net/biz/dbase/ds11.lha) | Unknown | PASS (2026-12-06) | 2404 | 1996-01-03 | Unknown | |
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | Unknown | PASS (2026-12-06) | 2398 | 1995-01-25 | Unknown | |
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | Unknown | PASS (2026-12-06) | 2402 | 1995-03-13 | Unknown | |
-| [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | Unknown | PASS (2026-12-06) | 2913 | 1997-02-15 | Unknown | |
+| [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2913 | 1997-02-15 | Unknown | |
 | [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | Unknown | PASS (2026-12-06) | 6011 | 2021-12-13 | 4.15 | |
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | Unknown | PASS (2026-12-06) | 2530 | 1994-11-18 | Unknown | |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | Unknown | PASS (2026-12-06) | 1994 | 1998-05-07 | Unknown | |
