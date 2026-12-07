@@ -3,7 +3,7 @@
 | [JFIFdt44](http://aminet.net/util/dtype/JFIFdt44.lha) | Unknown | PASS (2026-12-06) | 7135 | 2026-11-05 | 44.19 | |
 | [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | Unknown | PASS (2026-12-06) | 2459 | 2016-01-24 | 1.13 | |
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2156 | 1996-05-29 | Unknown | |
-| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | Unknown | PASS (2026-12-06) | 2201 | 2001-12-30 | Unknown | |
+| [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2201 | 2001-12-30 | Unknown | |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | Unknown | PASS (2026-12-06) | 3771 | 2001-07-27 | 46.4 | |
 | [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 4765 | 2002-03-31 | 43.6a | |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | Unknown | PASS (2026-12-06) | 3727 | 2009-11-29 | 1.7a | |
