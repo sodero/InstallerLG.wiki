@@ -78,7 +78,7 @@
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | Unknown | PASS (2026-12-06) | 12048 | 1994-01-31 | Unknown | |
 | [ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha) | Unknown | PASS (2026-12-06) | 2779 | 2021-07-26 | 1.11 | |
 | [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 1821 | 1996-11-10 | 1.0 | |
-| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2704 | 1998-03-05 | V1.1 | Execution: topazpatch/Install, InstallerLG 2e47acd. Both finish (rc 0) and install C:TopazPatch, SYS:Prefs/TopazPrefs and the user-startup lines alike. The difference: (copyfiles ... (dest @targetpch-dir) (infos)) with @targetpch-dir C:, an assign root. Commodore's Installer 43.3 writes a default drawer icon C:.info, that is System:C/.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:topazpatch/.info (see ARTM2_04). |
+| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2704 | 1998-03-05 | V1.1 | |
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2158 | 1997-06-23 | 1.19 | |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | Unknown | PASS (2026-12-06) | 1906 | 2001-12-17 | 2.94 | |
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2040 | 2001-12-17 | 2.94 | |
