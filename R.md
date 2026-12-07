@@ -61,7 +61,7 @@
 | [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | Unknown | PASS (2026-12-06) | 2715 | 2025-09-25 | V1.20 Release 1 | |
 | [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | Unknown | PASS (2026-12-06) | 2779 | 2025-08-06 | V1.21 Beta 12 | |
 | [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | Unknown | PASS (2026-12-06) | 2726 | 2025-09-27 | V1.20 Release 1.1 | |
-| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | Unknown | PASS (2026-12-06) | 2260 | 1994-04-04 | Unknown | |
+| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2260 | 1994-04-04 | Unknown | Execution: the documentation's askdir default is Docs:, which the rig does not have; the "Please insert volume Docs" requester is answered with Cancel (2 times with Commodore's Installer 43.3, 4 with InstallerLG). Both install C:RevCo and ENVARC:RevCo.prefs and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's says "COPYFILES: Couldn't copy file RevCo.guide in line 83" (where the call starts) and writes its log to RAM:install.log, InstallerLG "Line 93: Could not create directory 'Docs:'" (where it ends). |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2247 | 2003-11-09 | 1.1 | |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | Unknown | PASS (2026-12-06) | 2092 | 1997-10-25 | 2.14 | |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | Unknown | PASS (2026-12-06) | 2418 | 1996-07-24 | 1.3 | |
