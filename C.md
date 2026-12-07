@@ -68,7 +68,7 @@
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | Unknown | PASS (2026-12-06) | 7244 | 1996-06-05 | Unknown | |
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | Unknown | PASS (2026-12-06) | 2587 | 1996-09-03 | Unknown | |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | Unknown | PASS (2026-12-06) | 2515 | 2000-03-27 | 1.7 | |
-| [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2115 | 2000-11-24 | 0.53 (21-11-2000) | Execution: Checker0v53Upgrade/Install, InstallerLG 0812e2e. Both Installers finish (rc 0). The only difference is SYS:Checker/Install.info, copied by (copyfiles (source "") (choices "checker0v53.s" "Install") (noposition) (infos) (confirm)): InstallerLG copies the icon unchanged (the same bytes as in the archive, ----rwed), Commodore's Installer 43.3 rewrites it (same size, different contents; presumably the position, 19,130 in the archive, dropped as (noposition) asks) and saves it ----rw-d. |
+| [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2115 | 2000-11-24 | 0.53 (21-11-2000) | |
 | [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | Unknown | PASS (2026-12-06) | 2098 | 2000-11-21 | 0.5 | |
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7246 | 2001-01-29 | 1.0a | |
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | Unknown | PASS (2026-12-06) | 3215 | 1995-01-19 | Unknown | |
