@@ -262,7 +262,7 @@
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | Unknown | PASS (2026-12-06) | 17891 | 2006-06-26 | 6.0 | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown | Unknown (2026-12-06) | 15102 | 2006-06-26 | 6.0 | |
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | Unknown | PASS (2026-12-06) | 1809 | 1997-12-08 | Unknown | |
-| [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | Unknown | PASS (2026-12-06) | 2183 | 1997-05-06 | Unknown | |
+| [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2183 | 1997-05-06 | Unknown | |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | Unknown | PASS (2026-12-06) | 7321 | 1998-06-15 | Unknown | |
 | [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 2853 | 1999-06-10 | 2.0.10.1 | |
 | [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | Unknown | PASS (2026-12-06) | 2371 | 1999-06-10 | 2.0.10.1 | |
