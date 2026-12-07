@@ -241,7 +241,7 @@
 | [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | Unknown | PASS (2026-12-06) | 146 | 2026-12-04 | 0.4 | |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2204 | 1996-03-17 | Unknown | |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | Unknown | Unknown (2026-12-06) | 2953 | 1995-01-18 | Unknown | |
-| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | Unknown | PASS (2026-12-06) | 2171 | 1996-01-05 | Unknown | |
+| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2171 | 1996-01-05 | Unknown | |
 | [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | Unknown | Unknown (2026-12-06) | 1967 | 1998-08-09 | Unknown | |
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | Unknown | PASS (2026-12-06) | 2621 | 1999-02-20 | 5.3 | |
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | Unknown | PASS (2026-12-06) | 17219 | 2022-08-20 | 47.2 | |
