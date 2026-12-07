@@ -28,7 +28,7 @@
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | Unknown | PASS (2026-12-06) | 2490 | 2000-07-05 | Unknown | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | Unknown | PASS (2026-12-06) | 2146 | 1996-09-02 | V2.0 DEMO | |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | Unknown | PASS (2026-12-06) | 2310 | 1998-07-17 | 1.0 | |
-| [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | Unknown | PASS (2026-12-06) | 2531 | 1999-02-09 | 1.1 | |
+| [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2531 | 1999-02-09 | 1.1 | Execution: UpdateNewIcon_V1.2/Install, InstallerLG 0812e2e. The only difference is the case of one file name: the script says (copyfiles (source "UpdateNewIcon.Guide") (dest destpath) (infos)) and the archive holds UpdateNewIcon.guide; Commodore's Installer 43.3 names the copy as the script spells it (System:Utilities/UpdateNewIcon.Guide and .Guide.info), InstallerLG keeps the name the file has (UpdateNewIcon.guide and .guide.info). Contents, sizes and protection bits are the same; both finish with rc 0. |
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2505 | 1997-09-13 | UrlTools Version 1.00 | |
 | [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | Unknown | PASS (2026-12-06) | 2253 | 2026-10-31 | 0.5.0 | |
 | [uade](http://aminet.net/mus/play/uade.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 3509 | 2012-08-26 | 2.13r8 | |
