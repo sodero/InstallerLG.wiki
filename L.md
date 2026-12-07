@@ -27,7 +27,7 @@
 | [Latin](http://aminet.net/text/misc/Latin.lha) | Unknown | PASS (2026-12-06) | 2065 | 1996-05-03 | 1.1 | |
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2364 | 1996-03-29 | Unknown | |
 | [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1922 | 2023-02-11 | 3.0 | |
-| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | Unknown | PASS (2026-12-06) | 2345 | 1996-03-24 | 1.0 | |
+| [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2345 | 1996-03-24 | 1.0 | Execution: Leagues/Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same Leagues files. The difference is LIBS:reqtools.library: the rig has reqtools 38.1436 (20.2.97, 46148 bytes), the package 38.1296 (20.12.95, 51064 bytes); with (copylib (source "Libs/reqtools.library") (dest "LIBS:") (confirm)) Commodore's Installer 43.3 keeps the newer library and InstallerLG replaces it with the older one. Reading src/file.c: with (confirm) and both versions known, h_copylib_known_known only asks h_confirm (yes by itself at NOVICE) and never compares versions (see qc20). |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | Unknown | PASS (2026-12-06) | 2132 | 1999-09-06 | 1.5 | |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2400 | 1999-09-06 | 1.5 | |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown | Unknown (2026-12-06) | 7561 | 1995-01-18 | 2.0 | |
