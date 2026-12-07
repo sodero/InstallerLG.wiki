@@ -146,7 +146,7 @@
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | Unknown | PASS (2026-12-06) | 2020 | 2010-05-17 | 1.5 | |
 | [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | Unknown | PASS (2026-12-06) | 2988 | 1994-12-23 | Unknown | |
 | [info](http://aminet.net/util/sys/info.lha) | Unknown | PASS (2026-12-06) | 3314 | 2000-04-22 | Unknown | |
-| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | Unknown | PASS (2026-12-06) | 2604 | 2008-08-27 | 52.2 | |
+| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2604 | 2008-08-27 | 52.2 | |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 6396 | 1995-06-20 | Unknown | |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | Unknown | PASS (2026-12-06) | 2087 | 1995-12-01 | Unknown | |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | Unknown | PASS (2026-12-06) | 7101 | 2013-04-21 | 1.1 | |
