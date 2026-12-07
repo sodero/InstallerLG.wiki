@@ -42,7 +42,7 @@
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | Unknown | PASS (2026-12-06) | 2031 | 1996-05-03 | 1.1 | |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 3538 | 2005-03-23 | 2.3a | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2123 | 1998-07-25 | Unknown | |
-| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | Unknown | PASS (2026-12-06) | 2155 | 1997-07-09 | 0.5 | |
+| [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2155 | 1997-07-09 | 0.5 | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | Unknown | PASS (2026-12-06) | 2351 | 2003-01-01 | Unknown | |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | Unknown | PASS (2026-12-06) | 2320 | 2003-01-01 | Unknown | |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | Unknown | PASS (2026-12-06) | 2214 | 2002-12-22 | Unknown | |
