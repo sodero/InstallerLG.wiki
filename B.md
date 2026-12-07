@@ -101,7 +101,7 @@
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | Unknown | PASS (2026-12-06) | 2022 | 1997-05-16 | 1.0ß | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | Unknown | PASS (2026-12-06) | 7928 | 1996-10-10 | Unknown | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | Unknown | PASS (2026-12-06) | 7885 | 2008-12-18 | 0.2 | |
-| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3265 | 1995-12-19 | Unknown | Execution: BootUte_2/Install, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/TLS (dir ----rwed); only in B Work:BootUte/BootUte_2.info (1558 bytes ----rwed); only in B Work:BootUte/Docs.info (628 bytes ----rwed); only in B Work:BootUte/Docs/BootUte_2.doc.info (867 bytes ----rwed); only in B Work:BootUte/Docs/BootUte_2.guide.info (872 bytes ----rwed); only in B Work:BootUte/README.info (877 bytes ----rwed); Only in /home/stix/kod/uae_test_rig/runs/20261207-210820-pkg-installerlg/Rig/after/ENV: TLS. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Register_BU.doc" in line 99.". |
+| [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3265 | 1995-12-19 | Unknown | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | Unknown | PASS (2026-12-06) | 7361 | 1997-11-10 | Unknown | |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | Unknown | PASS (2026-12-06) | 2266 | 1996-04-01 | Unknown | |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 9575 | 1995-09-07 | Unknown | |
