@@ -455,7 +455,7 @@
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 10046 | 1997-10-07 | 2.0 | |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | Unknown | PASS (2026-12-06) | 7836 | 1997-08-22 | Unknown | |
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | Unknown | PASS (2026-12-06) | 6783 | 2026-08-01 | 4.1 | |
-| [aview](http://aminet.net/util/misc/aview.lha) | Unknown | PASS (2026-12-06) | 3238 | 2001-11-11 | Unknown | |
+| [aview](http://aminet.net/util/misc/aview.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3238 | 2001-11-11 | Unknown | Execution: AView/Install/AView.install, InstallerLG 2e47acd. Both finish (rc 0) and install AView into SYS:Tools/AView alike. The difference is one drawer icon: (makedir (tackon #DestinationRoot "english")) then (copyfiles (source (tackon #SourceRoot "english")) (dest (tackon #DestinationRoot "english")) (infos) (all)). Commodore's Installer 43.3 copies the drawer's contents and gives Help/english a default drawer icon (564 bytes, ----rw-d); InstallerLG also copies the source drawer's own icon, the package's Help/english.info (1416 bytes, ----rwed) (see DM_dynAMIte). |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | Unknown | PASS (2026-12-06) | 2326 | 1997-04-09 | Unknown | |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | Unknown | PASS (2026-12-06) | 4228 | 2006-12-06 | 0.1 | |
 | [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | Unknown | PASS (2026-12-06) | 5552 | 2020-07-25 | 3.5.09 | |
