@@ -62,7 +62,7 @@
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 3107 | 2025-05-19 | 2.0 | |
 | [IdentifyMOS](http://aminet.net/util/libs/IdentifyMOS.lha) | Unknown | PASS (2026-12-06) | 399 | 2026-06-30 | 37.1 | |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | Unknown | PASS (2026-12-06) | 13573 | 2026-11-26 | 45.2.1 | |
-| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2216 | 1997-04-25 | 1.3 | Execution: Ilona/Install_Ilona, InstallerLG 0812e2e. Both finish (rc 0) and install the same files with the same protection bits. The difference is the drawer icon for copyfiles with (infos) into the volume root Work:: Commodore's Installer 43.3 writes Work:.info (564 bytes, ----rw-d); InstallerLG leaves that default drawer icon as .info in the script's drawer instead (Ilona/.info in the package), because h_suffix("Work:", "info") is "" and PutDiskObject("") writes to the current directory (src/file.c h_makedir_create_icon; see ARTM2_04). |
+| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2216 | 1997-04-25 | 1.3 | |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | Unknown | PASS (2026-12-06) | 2050 | 2000-05-17 | Unknown | |
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | Unknown | FAIL (2026-12-06) | 2040 | 2000-05-17 | Unknown | Syntax: ImEngV3.41p2/Extra/ARexx/Install line 10: unterminated string "directory. |
 | [Image2PDF_AK](http://aminet.net/util/conv/Image2PDF_AK.lha) | Unknown | PASS (2026-12-06) | 2451 | 2026-12-04 | 2.12 | |
