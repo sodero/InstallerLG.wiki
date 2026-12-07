@@ -47,7 +47,7 @@
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | Unknown | PASS (2026-12-06) | 2437 | 1996-12-06 | v4 | |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1877 | 1996-11-20 | Unknown | |
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2198 | 1996-06-24 | Unknown | |
-| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | Unknown | PASS (2026-12-06) | 2114 | 1993-04-19 | Unknown | |
+| [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2114 | 1993-04-19 | Unknown | Execution: Reminder/Install-Reminder, InstallerLG 0812e2e. Both finish (rc 0) and install the same Reminder files. The difference is LIBS:reqtools.library: the rig has reqtools 38.1436 (20.2.97, 46148 bytes), the package 38.1022 (10.2.93, 38104 bytes); with (copylib (source "ReqTools.library") (dest "LIBS:") (confirm)) Commodore's Installer 43.3 keeps the newer library and InstallerLG replaces it with the older one. Reading src/file.c: with (confirm) and both versions known, h_copylib_known_known only asks h_confirm (yes by itself at NOVICE) and never compares versions (see qc20). |
 | [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | Unknown | PASS (2026-12-06) | 229 | 2026-11-09 | 1.1 | |
 | [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | Unknown | PASS (2026-12-06) | 913 | 2026-03-21 | 1.0 | |
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | Unknown | PASS (2026-12-06) | 3531 | 2023-04-29 | 1.81 | |
