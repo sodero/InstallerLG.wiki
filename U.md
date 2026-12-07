@@ -25,7 +25,7 @@
 | [UniView](http://aminet.net/util/sys/UniView.lha) | Unknown | PASS (2026-12-06) | 2608 | 1998-02-17 | 40.4 | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | Unknown | PASS (2026-12-06) | 2564 | 1997-06-06 | 1.8 | |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | Unknown | PASS (2026-12-06) | 2431 | 1999-09-10 | 1.6 | |
-| [UpRate](http://aminet.net/mus/play/UpRate.lha) | Unknown | PASS (2026-12-06) | 2490 | 2000-07-05 | Unknown | |
+| [UpRate](http://aminet.net/mus/play/UpRate.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2490 | 2000-07-05 | Unknown | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | Unknown | PASS (2026-12-06) | 2146 | 1996-09-02 | V2.0 DEMO | |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | Unknown | PASS (2026-12-06) | 2310 | 1998-07-17 | 1.0 | |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2531 | 1999-02-09 | 1.1 | Execution: UpdateNewIcon_V1.2/Install, InstallerLG 0812e2e. Same files, protection bits and comments. Only the name case differs, which does not count: the script copies UpdateNewIcon.Guide (and .info), Commodore's Installer 43.3 names the files as the script spells them, InstallerLG keeps the archive's UpdateNewIcon.guide. |
