@@ -86,7 +86,7 @@
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | Unknown | PASS (2026-12-06) | 368 | 2026-11-29 | 45.3 | |
 | [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | Unknown | PASS (2026-12-06) | 268 | 2026-11-29 | 45.3 | |
 | [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | Unknown | PASS (2026-12-06) | 260 | 2026-11-29 | 45.3 | |
-| [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | Unknown | PASS (2026-12-06) | 2553 | 1997-06-25 | Unknown | |
+| [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2553 | 1997-06-25 | Unknown | Execution: WebView/WebView21i_Install, InstallerLG 2e47acd. Both finish (rc 0) and install WebView into Work:WebView and ENVARC:webview.prefs alike. The difference is the icon from (copyfiles (source "/WebView.info") (dest @default-dest) (infos)) with @default-dest Work:, a volume root: Commodore's Installer 43.3 also writes a default drawer icon Work:.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:WebView/.info (see ARTM2_04). |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | Unknown | PASS (2026-12-06) | 2786 | 2000-05-28 | 5.2 | |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2019 | 1997-08-26 | Unknown | |
 | [wet](http://aminet.net/util/wb/wet.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 11142 | 2019-03-04 | 6.7 | |
