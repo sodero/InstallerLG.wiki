@@ -253,7 +253,7 @@
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | PASS (2020-08-22) | Unknown | | | Unknown | |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | Unknown | PASS (2026-12-06) | 2385 | 1996-03-14 | Unknown | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2262 | 1999-06-17 | Unknown | |
-| [MyFont](http://aminet.net/util/cli/MyFont.lha) | Unknown | PASS (2026-12-06) | 2031 | 1994-02-21 | Unknown | |
+| [MyFont](http://aminet.net/util/cli/MyFont.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2031 | 1994-02-21 | Unknown | Execution: MyFont/MyFont.install, InstallerLG 2e47acd. Both finish (rc 0) and copy MyFont into C:, the askdir default. The difference is the icon from (copyfiles ... (dest @target-dir) (infos)) with @target-dir C:, an assign root: Commodore's Installer 43.3 writes C:.info, a default drawer icon inside the assign's directory, System:C/.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:MyFont/.info (see ARTM2_04). |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2158 | 1999-10-13 | Unknown | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | Unknown | PASS (2026-12-06) | 2573 | 1998-03-08 | V1.0 | |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2833 | 2003-01-01 | 0.5 | |
