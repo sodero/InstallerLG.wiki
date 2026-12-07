@@ -40,7 +40,7 @@
 | [SOpt](http://aminet.net/dev/basic/SOpt.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2478 | 1997-09-17 | 2.28 | |
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | Unknown | PASS (2026-12-06) | 2378 | 1998-02-21 | 1.01 | |
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2410 | 1997-08-16 | Unknown | |
-| [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2357 | 1994-12-02 | Unknown | Execution: superplay-lib/Install_Libs.script, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Libs/spobjects (dir ----rwed). Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.". |
+| [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2357 | 1994-12-02 | Unknown | Execution: superplay-lib/Install_Libs.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.". |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | Unknown | PASS (2026-12-06) | 2344 | 2000-03-02 | Unknown | |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | PASS (2019-07-28) | PASS (2026-12-06) | 5580 | 2025-02-16 | 0.6 | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2045 | 1998-04-14 | Unknown | |
