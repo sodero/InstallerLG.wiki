@@ -144,7 +144,7 @@
 | [CyberClock_pol](http://aminet.net/util/time/CyberClock_pol.lha) | Unknown | PASS (2026-12-06) | 2141 | 2000-04-07 | Unknown | |
 | [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | Unknown | PASS (2026-12-06) | 2095 | 2000-04-07 | Unknown | |
 | [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2135 | 2000-04-07 | Unknown | |
-| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | Unknown | PASS (2026-12-06) | 2127 | 2000-10-09 | Unknown | |
+| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2127 | 2000-10-09 | Unknown | |
 | [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | Unknown | PASS (2026-12-06) | 2086 | 2000-04-07 | Unknown | |
 | [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2069 | 2000-04-07 | Unknown | |
 | [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | Unknown | PASS (2026-12-06) | 2011 | 1998-02-23 | Unknown | |
