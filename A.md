@@ -173,7 +173,7 @@
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | Unknown | PASS (2026-12-06) | 2671 | 2020-11-24 | 0.9.1 | |
 | [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown | Unknown (2026-12-06) | 869 | 2026-10-30 | 0.12.0 | |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | Unknown | PASS (2026-12-06) | 1031 | 2026-10-23 | 0.10.5 | |
-| [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | Unknown | PASS (2026-12-06) | 323 | 2026-09-07 | 0.8.1 | |
+| [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 323 | 2026-09-07 | 0.8.1 | |
 | [arbor](http://aminet.net/util/dir/arbor.lha) | Unknown | PASS (2026-12-06) | 792 | 2026-08-30 | 4.4 | |
 | [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | Unknown | PASS (2026-12-06) | 4974 | 2021-01-21 | 2.03 | |
 | [atop](http://aminet.net/util/moni/atop.lha) | Unknown | PASS (2026-12-06) | 734 | 2026-10-09 | 1.0.1 | |
