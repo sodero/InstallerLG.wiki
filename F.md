@@ -32,7 +32,7 @@
 | [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | Unknown | PASS (2026-12-06) | 2266 | 2003-02-07 | Unknown | |
 | [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | Unknown | PASS (2026-12-06) | 2264 | 2003-02-07 | Unknown | |
 | [FS_DukeSquad](http://aminet.net/game/data/FS_DukeSquad.lha) | Unknown | PASS (2026-12-06) | 2279 | 2003-02-07 | Unknown | |
-| [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | Unknown | PASS (2026-12-06) | 2239 | 2003-02-07 | Unknown | |
+| [FS_FAway-Multi](http://aminet.net/game/data/FS_FAway-Multi.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2239 | 2003-02-07 | Unknown | Execution: FarAway-Multi/Mod.install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). The same mod installer as FS_starwarsmod, and the same crash at line 60, (effect "center" "radial" $000000 $000000): InstallerLG fails with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)" (the requester is pixel for pixel the one from FS_starwarsmod) and installs nothing. Commodore's Installer 43.3 does not know (effect) and stops with "Interpreter: Executing non-function in line 60", rc 0, installing nothing either. (Commodore's first run stalled the rig; its rerun counts.) |
 | [FS_LPrototype](http://aminet.net/game/data/FS_LPrototype.lha) | Unknown | PASS (2026-12-06) | 2233 | 2003-02-07 | Unknown | |
 | [FS_Lilith2](http://aminet.net/game/data/FS_Lilith2.lha) | Unknown | PASS (2026-12-06) | 2243 | 2003-02-07 | Unknown | |
 | [FS_MultiPack01](http://aminet.net/game/data/FS_MultiPack01.lha) | Unknown | PASS (2026-12-06) | 2224 | 2003-02-07 | Unknown | |
