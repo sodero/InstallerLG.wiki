@@ -115,7 +115,7 @@
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | PASS (2020-07-08) | PASS (2026-12-06) | 4840 | 2007-12-01 | 1.3 | |
 | [hivelyreplay.i386-aros](http://aminet.net/mus/play/hivelyreplay.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2169 | 2021-01-27 | 0.2 | |
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | Unknown | PASS (2026-12-06) | 2266 | 1996-01-25 | Unknown | |
-| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | Unknown | PASS (2026-12-06) | 2182 | 1997-02-20 | Homer v1.5P (Patched) | |
+| [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2182 | 1997-02-20 | Homer v1.5P (Patched) | Execution: Homer v1.5P/Install, InstallerLG 0812e2e. Both make Work:Homer with its icon, assign Homer: to it, copy the same files, and stop alike at the missing Samples drawer ("Problem with source file/drawer Samples", rc 0). The difference: (copyfiles ... (dest "Homer:") (infos)), into an assign root. Commodore's Installer 43.3 writes a default drawer icon Homer:.info, that is Work:Homer/.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:Homer v1.5P/.info (see ARTM2_04). |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | Unknown | PASS (2026-12-06) | 2717 | 1996-04-09 | Unknown | |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | Unknown | PASS (2026-12-06) | 1972 | 1996-10-18 | Unknown | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | Unknown | PASS (2026-12-06) | 1831 | 1996-04-16 | Unknown | |
