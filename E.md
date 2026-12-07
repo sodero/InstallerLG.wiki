@@ -89,7 +89,7 @@
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2244 | 1997-01-05 | Unknown | |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2239 | 1999-12-10 | Unknown | |
 | [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | Unknown | PASS (2026-12-06) | 5426 | 2021-11-13 | Unknown | |
-| [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | Unknown | PASS (2026-12-06) | 2069 | 1998-12-13 | 1.20 | |
+| [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2069 | 1998-12-13 | 1.20 | |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | Unknown | PASS (2026-12-06) | 2251 | 1998-12-09 | Unknown | |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | Unknown | PASS (2026-12-06) | 6271 | 1999-04-04 | 1.1 | |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | Unknown | PASS (2026-12-06) | 2214 | 1995-02-07 | Unknown | |
