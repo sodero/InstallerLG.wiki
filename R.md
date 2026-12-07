@@ -19,7 +19,7 @@
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | Unknown | PASS (2026-12-06) | 2025 | 1997-02-20 | 1.25 | |
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | Unknown | PASS (2026-12-06) | 2023 | 1996-11-14 | 2.7 final | |
 | [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | Unknown | PASS (2026-12-06) | 471 | 2026-10-31 | 1.2 | |
-| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | Unknown | PASS (2026-12-06) | 2739 | 1999-01-14 | Unknown | |
+| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2739 | 1999-01-14 | Unknown | Execution: RSND-DT/Install, InstallerLG 0812e2e. Both finish (rc 0) and copy the descriptor DEVS:DataTypes/RSND, ENV(ARC):DataTypes/rsnd.prefs, SYS:Prefs/DataTypes/RSNDPrefs with its icon and C:DT2RSND alike. The difference is the datatype itself: (copylib (source "Classes/DataTypes/rsnd.datatype") (dest #dt-dir) (confirm)) with #dt-dir the askdir default SYS:Classes/DataTypes, where the rig has no rsnd.datatype. Commodore's Installer 43.3 copies nothing there and logs nothing for that copylib (its log goes from the askchoice straight to the RSND copy); InstallerLG installs SYS:Classes/DataTypes/rsnd.datatype (6300 bytes). Why Commodore's skips it was not found; the file's version string is "$VER:rsnd.datatype 41.0 (15.12.98)", without the usual space after the colon. |
 | [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | Unknown | PASS (2026-12-06) | 2353 | 2020-05-18 | Unknown | |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 1877 | 1999-02-15 | 2.0 | |
 | [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | Unknown | PASS (2026-12-06) | 683 | 2026-11-27 | 0.20 | |
