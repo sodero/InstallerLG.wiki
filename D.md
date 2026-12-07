@@ -46,7 +46,7 @@
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | Unknown | PASS (2026-12-06) | 2522 | 2002-12-22 | 2.00 | |
 | [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | Unknown | PASS (2026-12-06) | 2334 | 2002-10-13 | 1.4 | |
 | [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | Unknown | PASS (2026-12-06) | 2481 | 2002-10-13 | 1.4 | |
-| [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | Unknown | PASS (2026-12-06) | 2330 | 2002-10-13 | 1.4 | |
+| [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2330 | 2002-10-13 | 1.4 | Execution: DM_dynAMIte/Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files. The difference is the drawer icon Work:Docs.info for (copyfiles (source "Docs") (dest (tackon #_instdir "Docs")) (infos) (all)): Commodore's Installer 43.3 copies the drawer's contents and gives the new drawer a default icon (564 bytes, ----rw-d); InstallerLG also copies the source drawer's own icon, the package's Docs.info (2334 bytes, ----rwed). In src/file.c h_filetree, a source drawer with (infos) gets an extra node from h_suffix_append(node, "info") that copies SRC.info to DEST.info (see akSVG-dt, where it replaces an icon the system already had). |
 | [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | Unknown | PASS (2026-12-06) | 2139 | 1997-12-11 | 0.50 | |
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | Unknown | PASS (2026-12-06) | 4303 | 1997-04-20 | Unknown | |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | Unknown | PASS (2026-12-06) | 22600 | 2001-07-01 | 4.16 | |
