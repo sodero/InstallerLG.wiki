@@ -25,7 +25,7 @@
 | [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | Unknown | PASS (2026-12-06) | 381 | 2026-12-06 | 5.106 | |
 | [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | Unknown | PASS (2026-12-06) | 183 | 2026-11-30 | 1.4 | |
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | Unknown | PASS (2026-12-06) | 2190 | 2021-01-25 | 1.0 | |
-| [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | Unknown | PASS (2026-12-06) | 359 | 2026-12-02 | 1.3 | |
+| [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 359 | 2026-12-02 | 1.3 | Execution: DiffMaster/Install, InstallerLG 0812e2e. Both finish (rc 0) and install SYS:Utilities/DiffMaster, but different builds: Commodore's Installer 43.3 the 68030 one (DiffMaster.030, 72100 bytes), InstallerLG the 68000 one (DiffMaster.000, 73364 bytes). The script does (set #cpu (database "cpu")) and (if (patmatch "68030" #cpu) (set #binary "DiffMaster.030")): on the rig's 68030 (database "cpu") is "68030" with Commodore's and "M68030" with InstallerLG (src/probe.c h_cpu_name), which does not match (see acuseeme2_02). |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | PASS (2022-03-28) | Unknown | | | Unknown | |
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | Unknown | PASS (2026-12-06) | 6709 | 2001-04-19 | 0.9 | |
 | [DITO41](http://aminet.net/misc/edu/DITO41.lha) | Unknown | PASS (2026-12-06) | 6849 | 1997-01-24 | 4.1.0 | |
