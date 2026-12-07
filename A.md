@@ -300,7 +300,7 @@
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | Unknown | PASS (2026-12-06) | 10632 | 1999-08-31 | Unknown | |
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | Unknown | PASS (2026-12-06) | 2195 | 1994-03-22 | Unknown | |
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | Unknown | PASS (2026-12-06) | 3916 | 2001-03-30 | 1.0 | |
-| [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | Unknown | PASS (2026-12-06) | 3871 | 2001-11-11 | 1.0 | |
+| [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3871 | 2001-11-11 | 1.0 | Execution: amplifier2.33pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Amplifier.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Amplifier.catalog (2028 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 3005 | 2001-04-02 | 0.8a | |
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2522 | 2000-08-01 | 0.7a | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | Unknown | PASS (2026-12-06) | 8932 | 1995-08-15 | 330.5 | |
