@@ -55,7 +55,7 @@
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 3254 | 2003-11-24 | 2.31 | |
 | [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 11673 | 2021-09-20 | 1.04ß | |
 | [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | Unknown | PASS (2026-12-06) | 1815 | 2001-03-24 | 1.1 | |
-| [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | Unknown | PASS (2026-12-06) | 1793 | 2001-03-10 | 1.0 | |
+| [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 1793 | 2001-03-10 | 1.0 | Execution: virus_checkeriipl/Install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). The same TranceLetters script as Dir2HTML1.1PL: (IF (>= (/ @installer-version 65536) 44) (EFFECT "center" "radial" $000000 $0000FF)). Commodore's Installer 43.3 skips the effect, then stops with "COPYFILES: Couldn't copy file Virus_CheckerII.catalog in line 19" (dest "Sys:Locale/Catalogs/Polski/", which the rig does not have), rc 0, installing nothing. InstallerLG reports version 44 or later and fails at once with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)" (the requester is pixel for pixel the one from FS_starwarsmod; the rig ran it again after a stall) and installs nothing. |
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 8220 | 1998-11-03 | 39.22 | |
 | [VisageItaCat](http://aminet.net/gfx/show/VisageItaCat.lha) | Unknown | PASS (2026-12-06) | 458 | 2026-10-13 | 39.20 | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | Unknown | PASS (2026-12-06) | 2116 | 1999-08-23 | Unknown | |
