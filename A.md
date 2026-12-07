@@ -441,7 +441,7 @@
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | Unknown | PASS (2026-12-06) | 9033 | 1997-04-07 | 2.6 | |
 | [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | Unknown | PASS (2026-12-06) | 8943 | 1997-04-09 | 2.8 | |
 | [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | Unknown | PASS (2026-12-06) | 9019 | 1997-05-15 | 2.9 | |
-| [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | Unknown | PASS (2026-12-06) | 10049 | 1998-08-09 | 2.9a | |
+| [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 10049 | 1998-08-09 | 2.9a | |
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | Unknown | PASS (2026-12-06) | 2198 | 1997-05-21 | Unknown | |
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | Unknown | PASS (2026-12-06) | 8195 | 1998-02-17 | 40.6 | |
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | Unknown | PASS (2026-12-06) | 2999 | 1998-03-04 | 2.0 | |
