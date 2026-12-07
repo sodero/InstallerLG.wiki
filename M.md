@@ -235,7 +235,7 @@
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | Unknown | PASS (2026-12-06) | 2752 | 1997-06-06 | 1.7 | |
 | [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2342 | 1996-11-10 | 1.4 | |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | Unknown | PASS (2026-12-06) | 1937 | 1998-04-28 | Unknown | |
-| [Moods10](http://aminet.net/util/wb/Moods10.lha) | Unknown | PASS (2026-12-06) | 2061 | 1995-11-10 | Unknown | |
+| [Moods10](http://aminet.net/util/wb/Moods10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2061 | 1995-11-10 | Unknown | |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | Unknown | PASS (2026-12-06) | 2331 | 2015-06-26 | 1.0 | |
 | [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | Unknown | PASS (2026-12-06) | 131 | 2026-12-04 | 0.4 | |
 | [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | Unknown | PASS (2026-12-06) | 146 | 2026-12-04 | 0.4 | |
