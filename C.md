@@ -10,7 +10,7 @@
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2792 | 1999-03-24 | 2.00 | |
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | PASS (2020-04-11) | PASS (2026-12-06) | 8027 | 1995-08-19 | Unknown | |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | Unknown | PASS (2026-12-06) | 2676 | 1996-05-28 | Unknown | |
-| [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | Unknown | PASS (2026-12-06) | 7266 | 1997-12-10 | 1.06 | |
+| [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7266 | 1997-12-10 | 1.06 | |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | Unknown | PASS (2026-12-06) | 7860 | 1998-06-04 | Unknown | |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | Unknown | PASS (2026-12-06) | 7564 | 2002-03-24 | Unknown | |
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | Unknown | PASS (2026-12-06) | 7499 | 2003-01-09 | 1.0 | |
