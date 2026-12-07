@@ -36,7 +36,7 @@
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | Unknown | PASS (2026-12-06) | 2337 | 1998-10-25 | 1.0 | |
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | PASS (2020-05-03) | PASS (2026-12-06) | 2349 | 2000-02-03 | 1.00 | |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | Unknown | PASS (2026-12-06) | 2333 | 1998-04-06 | 0.97 | |
-| [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | Unknown | PASS (2026-12-06) | 2348 | 1998-03-17 | 1.3a | |
+| [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2348 | 1998-03-17 | 1.3a | |
 | [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | PASS (2020-05-23) | Unknown | | | Unknown | |
 | [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | PASS (2020-05-23) | Unknown | | | Unknown | |
 | [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | PASS (2018-09-19) | Unknown | | | Unknown | |
