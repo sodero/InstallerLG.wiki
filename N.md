@@ -17,7 +17,7 @@
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2234 | 2002-11-05 | 3.3 | |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | Unknown | PASS (2026-12-06) | 2069 | 1995-10-21 | 1.3 | |
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | PASS (2020-03-10) | PASS (2026-12-06) | 2989 | 2026-11-13 | 1.2 | |
-| [NetPrinter_FR](http://aminet.net/comm/tcp/NetPrinter_FR.lha) | Unknown | PASS (2026-12-06) | 2446 | 2020-12-11 | 1.15.1 | |
+| [NetPrinter_FR](http://aminet.net/comm/tcp/NetPrinter_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2446 | 2020-12-11 | 1.15.1 | |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | Unknown | PASS (2026-12-06) | 2169 | 1997-07-21 | Unknown | |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | PASS (2020-03-31) | PASS (2026-12-06) | 2542 | 2020-03-29 | 1.0 | |
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2127 | 1998-04-03 | 0.99ß | |
