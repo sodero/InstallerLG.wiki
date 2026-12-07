@@ -187,7 +187,7 @@
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | Unknown | Unknown | | | Unknown | |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2287 | 1997-03-30 | 1.2 | |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | Unknown | PASS (2026-12-06) | 1468 | 1997-12-24 | Unknown | |
-| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | Unknown | PASS (2026-12-06) | 2107 | 1997-06-20 | Unknown | |
+| [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2107 | 1997-06-20 | Unknown | |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | Unknown | PASS (2026-12-06) | 3813 | 2000-02-21 | Menu-Lzx&Lha 5.0 | |
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2403 | 1995-11-26 | Unknown | |
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | Unknown | PASS (2026-12-06) | 2337 | 1995-10-13 | Unknown | |
