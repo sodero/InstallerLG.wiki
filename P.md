@@ -83,7 +83,7 @@
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | Unknown | PASS (2026-12-06) | 5880 | 1997-08-31 | 1.25 | |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | Unknown | PASS (2026-12-06) | 2015 | 1996-09-07 | Unknown | |
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | Unknown | PASS (2026-12-06) | 3573 | 1997-12-01 | Unknown | |
-| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | Unknown | PASS (2026-12-06) | 1897 | 1997-08-20 | 1.2 | |
+| [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1897 | 1997-08-20 | 1.2 | |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2540 | 2004-04-12 | 4.3 - freeware | |
 | [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | Unknown | PASS (2026-12-06) | 297 | 2026-11-30 | 2.0 | |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | Unknown | PASS (2026-12-06) | 1977 | 1995-12-06 | Unknown | |
