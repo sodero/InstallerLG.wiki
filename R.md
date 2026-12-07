@@ -12,7 +12,7 @@
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 1915 | 1995-04-28 | Unknown | |
 | [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2818 | 2001-07-27 | 44.3 | |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2908 | 2002-03-31 | 43.16a | |
-| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | Unknown | PASS (2026-12-06) | 6726 | 1994-10-17 | Unknown | |
+| [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6726 | 1994-10-17 | Unknown | |
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | Unknown | PASS (2026-12-06) | 1960 | 1995-04-27 | Unknown | |
 | [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | PASS (2020-03-15) | PASS (2026-12-06) | 1915 | 1996-01-20 | 2.1 | |
 | [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 3164 | 2011-11-30 | 1.27 | |
