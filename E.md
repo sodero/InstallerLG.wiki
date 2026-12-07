@@ -109,7 +109,7 @@
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | Unknown | PASS (2026-12-06) | 2213 | 1997-01-18 | 1.0 | |
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | Unknown | PASS (2026-12-06) | 2256 | 1995-08-17 | Unknown | |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | Unknown | PASS (2026-12-06) | 2910 | 2005-09-10 | 2.1 | |
-| [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | Unknown | PASS (2026-12-06) | 1962 | 2001-05-28 | 1.0 | |
+| [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 1962 | 2001-05-28 | 1.0 | Execution: enote1.4pl/Install, InstallerLG 0812e2e, A1200 with a 68030, no FPU (FS-UAE). The same TranceLetters script as Dir2HTML1.1PL: (IF (>= (/ @installer-version 65536) 44) (EFFECT "center" "radial" $000000 $0000FF)). Commodore's Installer 43.3 skips the effect, then stops with "COPYFILES: Couldn't copy file eNote.catalog in line 20" (its Polish catalog drawer is missing on the rig), rc 0, installing nothing. InstallerLG's first run failed at once with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)" (pixel for pixel the requester from FS_starwarsmod; run 20261207-162504) and installed nothing; the rig's rerun did not boot, so the result rests on the first run, as for FS_SlaserCamp. |
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | Unknown | PASS (2026-12-06) | 1791 | 1999-02-16 | Release 2 | |
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | Unknown | PASS (2026-12-06) | 1703 | 1999-07-30 | 5.50 | |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | PASS (2020-03-21) | PASS (2026-12-06) | 2342 | 2003-05-18 | 1.10 | |
