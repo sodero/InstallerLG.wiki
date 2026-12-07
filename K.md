@@ -35,7 +35,7 @@
 | [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | Unknown | PASS (2026-12-06) | 1989 | 1997-12-24 | Unknown | |
 | [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | Unknown | PASS (2026-12-06) | 2144 | 1997-09-04 | 2.5 | |
 | [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | Unknown | PASS (2026-12-06) | 2174 | 1997-09-05 | 1.0 | |
-| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | Unknown | PASS (2026-12-06) | 2318 | 2012-08-04 | 1.2 | |
+| [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2318 | 2012-08-04 | 1.2 | Execution: TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_Klystrack.tnplug there; same results (the rig compares the package drawer too). |
 | [kms20](http://aminet.net/comm/ums/kms20.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 6856 | 1995-10-26 | Unknown | |
 | [ksmED](http://aminet.net/comm/irc/ksmED.lha) | Unknown | PASS (2026-12-06) | 2137 | 2000-12-25 | 2.2 (18.06.00) Final | |
 | [kulthd](http://aminet.net/game/patch/kulthd.lha) | Unknown | PASS (2026-12-06) | 2104 | 1998-06-03 | Unknown | |
