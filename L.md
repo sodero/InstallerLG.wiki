@@ -99,7 +99,7 @@
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | PASS (2020-04-24) | PASS (2026-12-06) | 2240 | 1997-11-17 | 1.0 | |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | Unknown | PASS (2026-12-06) | 1999 | 1996-12-07 | Unknown | |
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown | Unknown (2026-12-06) | 2241 | 2001-04-26 | Unknown | |
-| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | Unknown | PASS (2026-12-06) | 1905 | 2001-07-02 | 2.3 | |
+| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1905 | 2001-07-02 | 2.3 | |
 | [ltris](http://aminet.net/game/think/ltris.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 747 | 2006-05-07 | 1.0.11 | |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | Unknown | PASS (2026-12-06) | 2819 | 2010-06-03 | 5.0 | |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | Unknown | PASS (2026-12-06) | 3070 | 2001-02-10 | 4.0 | |
