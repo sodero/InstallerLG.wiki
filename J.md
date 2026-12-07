@@ -19,7 +19,7 @@
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | Unknown | PASS (2026-12-06) | 2060 | 2002-08-06 | 1.1 | |
 | [jasspa-memacs](http://aminet.net/text/edit/jasspa-memacs.lha) | Unknown | PASS (2026-12-06) | 2221 | 2022-07-05 | 1.5 | |
 | [jdl](http://aminet.net/game/role/jdl.lha) | Unknown | PASS (2026-12-06) | 2484 | 1996-10-10 | 2.20 | |
-| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | Unknown | PASS (2026-12-06) | 3287 | 1994-12-13 | Unknown | |
+| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3287 | 1994-12-13 | Unknown | Execution: jfif_dtc/Install, InstallerLG 2e47acd. The same install script as DataChrome (byte for byte), with the same three differences: 1) the German jpeg.catalog to LOCALE:Catalogs/deutsch/Classes/Codecs with (optional nofail): Commodore's Installer 43.3 writes it into System:System/MUI/Locale/Catalogs/deutsch/Classes/Codecs (5190 bytes), InstallerLG writes nothing and nofail hides it (see man3801); 2) the guide to "HELP:english/" (trailing slash) with (infos): Commodore's leaves System:Locale/Help/english/.info, InstallerLG does not (see adoc); 3) DEVS:DataTypes/JFIF.info is ----rw-d with Commodore's, ----rwed with InstallerLG (see Flexy). Both finish (rc 0) and install the rest alike. |
 | [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2242 | 1996-10-15 | Unknown | |
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | Unknown | PASS (2026-12-06) | 4059 | 2009-03-13 | 1.3 | |
 | [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | PASS (2020-07-01) | PASS (2026-12-06) | 2360 | 2017-12-23 | 53.2 | |
