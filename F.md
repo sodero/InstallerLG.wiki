@@ -102,7 +102,7 @@
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2410 | 1997-08-10 | Unknown | |
 | [Fitz](http://aminet.net/comm/tcp/Fitz.lha) | Unknown | PASS (2026-12-06) | 1502 | 2026-11-03 | 2.3 | |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | Unknown | PASS (2026-12-06) | 2291 | 2002-05-25 | 2.0 (30.08.2001) | |
-| [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | Unknown | PASS (2026-12-06) | 2230 | 1997-08-09 | Unknown | |
+| [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2230 | 1997-08-09 | Unknown | |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | Unknown | PASS (2026-12-06) | 2927 | 2011-12-24 | 0.15 | |
 | [FlashMandelNG_OS4](http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha) | Unknown | PASS (2026-12-06) | 10537 | 2026-10-19 | 5.5 (19/10/2026) | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | Unknown | PASS (2026-12-06) | 7073 | 2002-01-27 | 1.0 | |
