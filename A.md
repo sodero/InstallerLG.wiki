@@ -357,7 +357,7 @@
 | [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 2449 | 1997-05-03 | 1.1 | |
 | [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2698 | 2000-07-08 | 2.0 | |
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | Unknown | PASS (2026-12-06) | 7603 | 1995-12-29 | Unknown | |
-| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | Unknown | PASS (2026-12-06) | 9054 | 1995-05-08 | Unknown | |
+| [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 9054 | 1995-05-08 | Unknown | |
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 9227 | 1995-10-10 | Unknown | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | PASS (2023-03-12) | PASS (2026-12-06) | 7963 | 1997-02-24 | 1.55 | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | Unknown | PASS (2026-12-06) | 2540 | 1995-09-18 | Unknown | |
