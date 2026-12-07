@@ -4,7 +4,7 @@
 | [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | Unknown | PASS (2026-12-06) | 2818 | 2006-08-16 | Unknown | |
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | Unknown | PASS (2026-12-06) | 2162 | 2003-08-03 | Unknown | |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | Unknown | PASS (2026-12-06) | 2352 | 1998-04-14 | 1.2 | |
-| [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | Unknown | PASS (2026-12-06) | 2327 | 2000-01-09 | 1.3beta6 | |
+| [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2327 | 2000-01-09 | 1.3beta6 | Execution: UFT-Istec/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A Work:UFT-Istec.info (2054 bytes ----rwed). |
 | [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | Unknown | PASS (2026-12-06) | 1886 | 1994-08-03 | Unknown | |
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | Unknown | PASS (2026-12-06) | 1887 | 1995-08-04 | Unknown | |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | Unknown | PASS (2026-12-06) | 2178 | 1999-06-13 | 11.9 | |
