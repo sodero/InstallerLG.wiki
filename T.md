@@ -138,7 +138,7 @@
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | Unknown | FAIL (2026-12-06) | 2013 | 1996-11-17 | Unknown | Syntax: Update-term4.7 line 67: one ')' too many. |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | Unknown | PASS (2026-12-06) | 1983 | 1997-01-05 | Unknown | |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | Unknown | PASS (2026-12-06) | 2027 | 1997-02-25 | Unknown | |
-| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | Unknown | PASS (2026-12-06) | 2373 | 1995-03-21 | Unknown | |
+| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2373 | 1995-03-21 | Unknown | |
 | [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2351 | 2021-01-20 | 1.0 | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | Unknown | PASS (2026-12-06) | 2151 | 1996-09-01 | Unknown | |
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | Unknown | PASS (2026-12-06) | 2650 | 1999-03-03 | Unknown | |
