@@ -179,7 +179,7 @@
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | Unknown | PASS (2026-12-06) | 2697 | 1996-12-21 | cd2guide V0.3 | |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | Unknown | PASS (2026-12-06) | 8024 | 1996-01-03 | Unknown | |
 | [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | Unknown | PASS (2026-12-06) | 7607 | 1997-12-24 | Unknown | |
-| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | Unknown | PASS (2026-12-06) | 2501 | 1997-04-25 | 2.1 | |
+| [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2501 | 1997-04-25 | 2.1 | |
 | [cdp505](http://aminet.net/disk/misc/cdp505.lzh) | Unknown | PASS (2026-12-06) | 2061 | 2023-05-17 | Unknown | |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | Unknown | PASS (2026-12-06) | 3103 | 1993-06-13 | Unknown | |
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | Unknown | PASS (2026-12-06) | 9732 | 2012-07-24 | 52.7 | |
