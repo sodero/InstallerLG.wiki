@@ -111,7 +111,7 @@
 | [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | Unknown | PASS (2026-12-06) | 95 | 2026-12-06 | 9.2.1470 | |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 2854 | 1997-11-13 | 1.62 (28.10.97) | |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | Unknown | PASS (2026-12-06) | 2080 | 2001-02-23 | 1.0 | |
-| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | Unknown | PASS (2026-12-06) | 2004 | 1994-04-17 | Unknown | |
+| [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2004 | 1994-04-17 | Unknown | Execution: MUIFFR/Install/Install_MUIFFR, InstallerLG 0812e2e. Both finish (rc 0) and install the same files. Only InstallerLG writes Work:MUIFFR/List.info (564 bytes, ----rw-d): (copyfiles (source "/") (dest @default-dest) (pattern "(MUIFidoFileRequest\|ReadMe.mui\|List)#?") (infos)) copies the drawer List, which has no icon in the package, and InstallerLG gives such a drawer a default drawer icon while Commodore's Installer 43.3 does not (see OLGA_v1-23). |
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2163 | 2001-05-28 | 3.04 (26.05.2001) | |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2130 | 2001-05-28 | 1.04 (26.05.2001) | |
 | [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | Unknown | PASS (2026-12-06) | 2039 | 2020-12-11 | 0.8 | |
