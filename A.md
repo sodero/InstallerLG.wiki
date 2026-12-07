@@ -225,7 +225,7 @@
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 9182 | 1999-06-27 | 1.75 | |
 | [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 2474 | 1997-09-17 | Unknown | |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 9187 | 1997-02-06 | Unknown | |
-| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | Unknown | PASS (2026-12-06) | 8882 | 1995-01-26 | Unknown | |
+| [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8882 | 1995-01-26 | Unknown | Execution: ab_install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 105: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back:Libs2.0/AmigaGuide.library" in line 62.". |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | Unknown | PASS (2026-12-06) | 9480 | 1994-03-29 | Unknown | |
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | PASS (2020-05-03) | PASS (2026-12-06) | 11116 | 2000-01-19 | 3.20 | |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | Unknown | PASS (2026-12-06) | 10774 | 2008-11-29 | 2.27 | |
