@@ -65,7 +65,7 @@
 | [MCXPrefs](http://aminet.net/util/cdity/MCXPrefs.lha) | Unknown | PASS (2026-12-06) | 3266 | 2000-06-10 | 2.1 | |
 | [MComms-1.4](http://aminet.net/util/cli/MComms-1.4.lha) | Unknown | PASS (2026-12-06) | 2183 | 1995-10-20 | Unknown | |
 | [MEAGORComm](http://aminet.net/comm/term/MEAGORComm.lha) | Unknown | PASS (2026-12-06) | 7010 | 1996-12-10 | 1.01 beta FIXED ARCHIVE | |
-| [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | Unknown | PASS (2026-12-06) | 2101 | 1996-02-07 | release 1.231 including MEDPlay | |
+| [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2101 | 1996-02-07 | release 1.231 including MEDPlay | Execution: Install MEDUtils, InstallerLG 0812e2e. Both finish (rc 0) and install the same MEDUtils files. The difference is LIBS:reqtools.library, copied by (copylib (source "reqtools.library") (dest "LIBS:")) without (confirm): the package's is reqtools 38.382 (15.11.92, 38868 bytes, no "$VER: " string), the rig's 38.1436 (20.2.97, 46148 bytes). Commodore's Installer 43.3 keeps the newer library (its log says nothing of it); InstallerLG replaces it with the 1992 one, and gives it the package file's comment "(c) Nico Francois 1992". The same as HTMLGrad1_0 (copylib without (confirm), versions read with OpenLibrary()). |
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2155 | 1997-02-20 | release 1.3 including MEDPlay 2. | |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2322 | 1996-05-19 | Unknown | |
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | Unknown | PASS (2026-12-06) | 1951 | 1999-05-03 | 1.0 | |
