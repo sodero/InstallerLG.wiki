@@ -309,7 +309,7 @@
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | Unknown | PASS (2026-12-06) | 3778 | 2007-08-23 | 0.14c | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | Unknown | PASS (2026-12-06) | 2063 | 1998-01-22 | 1.0 | |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | Unknown | PASS (2026-12-06) | 1880 | 1996-11-24 | Unknown | |
-| [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | Unknown | PASS (2026-12-06) | 2868 | 2000-02-26 | 2.2 (24/02/00) | |
+| [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2868 | 2000-02-26 | 2.2 (24/02/00) | Execution: SFSMui/Install-SFSMui, InstallerLG 0812e2e. Both finish (rc 0) and install the same files. Only Commodore's Installer 43.3 writes System:Locale/Help/english/.info (564 bytes, ----rw-d): the guide goes to (dest "help:english/") with (infos), and with the trailing slash Commodore's writes DEST.info inside the drawer. InstallerLG strips the slash (src/file.c h_suffix), finds the existing HELP:english.info and writes nothing (see mcdplay, ARTM2_04). |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2479 | 1995-06-28 | Unknown | |
 | [sguard](http://aminet.net/util/time/sguard.lha) | Unknown | PASS (2026-12-06) | 2262 | 1999-03-19 | 1.04 | |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | Unknown | PASS (2026-12-06) | 1756 | 1995-06-20 | Unknown | |
