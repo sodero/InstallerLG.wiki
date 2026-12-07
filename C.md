@@ -193,7 +193,7 @@
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | Unknown | PASS (2026-12-06) | 9382 | 1998-03-13 | 8.0 | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | Unknown | PASS (2026-12-06) | 8524 | 1999-03-17 | Unknown | |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | Unknown | PASS (2026-12-06) | 7352 | 1997-08-12 | 1.24 (revised and bugs free) | |
-| [chktex](http://aminet.net/text/tex/chktex.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 6934 | 1996-10-04 | 1.5 | Execution: chktex/amiga/ChkTeX.install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files; only the drawer icons copyfiles with (infos) makes for its destination differ (564 bytes, ----rw-d). Commodore's Installer 43.3 writes System:C/.info for the program's destination C: (askdir default) and System:Locale/Help/.info for the documentation's (HELP:). InstallerLG writes neither, but leaves the default drawer icon as .info in the script's drawer (chktex/amiga/.info in the package): h_suffix("C:", "info") is "" for a device or assign and PutDiskObject("") writes to the current directory (src/file.c h_makedir_create_icon; see ARTM2_04). |
+| [chktex](http://aminet.net/text/tex/chktex.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6934 | 1996-10-04 | 1.5 | |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | Unknown | PASS (2026-12-06) | 2570 | 2001-09-09 | 3.741 | |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | Unknown | PASS (2026-12-06) | 9561 | 1999-04-12 | Unknown | |
 | [civman](http://aminet.net/game/patch/civman.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2060 | 1994-06-03 | Unknown | |
