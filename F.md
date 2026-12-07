@@ -62,7 +62,7 @@
 | [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | Unknown | PASS (2026-12-06) | 2202 | 2003-02-07 | Unknown | |
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | Unknown | PASS (2026-12-06) | 2222 | 2003-02-07 | Unknown | |
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | Unknown | PASS (2026-12-06) | 2133 | 1996-07-20 | Unknown | |
-| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | Unknown | PASS (2026-12-06) | 3027 | 1996-04-13 | 1.0 | |
+| [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3027 | 1996-04-13 | 1.0 | Execution: FTPMount-1.0/Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files in Work:FTPMountDir (assigned as FTPMountDir:) with the same protection bits. The difference is the drawer icon for copyfiles with (infos) into the assign FTPMountDir:: Commodore's Installer 43.3 writes FTPMountDir:.info, that is Work:FTPMountDir/.info (564 bytes, ----rw-d); InstallerLG leaves that default drawer icon as .info in the script's drawer instead (FTPMount-1.0/.info in the package), because h_suffix("FTPMountDir:", "info") is "" and PutDiskObject("") writes to the current directory (src/file.c h_makedir_create_icon; see ARTM2_04). |
 | [FTPMount](http://aminet.net/comm/tcp/FTPMount.lha) | PASS (2020-10-13) | PASS (2026-12-06) | 6642 | 2003-03-23 | 1.4 | |
 | [FTPMount1.4_Fixed](http://aminet.net/comm/tcp/FTPMount1.4_Fixed.lha) | Unknown | PASS (2026-12-06) | 2491 | 2021-10-18 | 1.4 | |
 | [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 3344 | 2006-12-03 | 1.5 | |
