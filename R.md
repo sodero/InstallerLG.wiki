@@ -111,7 +111,7 @@
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | Unknown | PASS (2026-12-06) | 2471 | 2005-02-18 | 3.0 | |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | Unknown | PASS (2026-12-06) | 2116 | 1999-07-28 | 1.347 | |
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | Unknown | PASS (2026-12-06) | 2133 | 1999-07-28 | 1.85 | |
-| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | Unknown | PASS (2026-12-06) | 2261 | 1997-04-06 | 39.1 | |
+| [root-handler](http://aminet.net/disk/misc/root-handler.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2261 | 1997-04-06 | 39.1 | |
 | [rsGUIItaCat](http://aminet.net/comm/net/rsGUIItaCat.lha) | Unknown | PASS (2026-12-06) | 344 | 2026-09-26 | 1.0 | |
 | [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | Unknown | PASS (2026-12-06) | 1905 | 2021-02-06 | 3.97 | |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | Unknown | PASS (2026-12-06) | 4749 | 1997-03-03 | Unknown | |
