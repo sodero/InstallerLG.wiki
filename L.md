@@ -102,7 +102,7 @@
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1905 | 2001-07-02 | 2.3 | |
 | [ltris](http://aminet.net/game/think/ltris.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 747 | 2006-05-07 | 1.0.11 | |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | Unknown | PASS (2026-12-06) | 2819 | 2010-06-03 | 5.0 | |
-| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | Unknown | PASS (2026-12-06) | 3070 | 2001-02-10 | 4.0 | |
+| [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3070 | 2001-02-10 | 4.0 | Execution: lucyplay/Install, InstallerLG 0812e2e, A1200 with a 68030 (FS-UAE). Both finish (rc 0) and install LIBS:lucyplay.library, but different builds: Commodore's Installer 43.3 the 68020 one (lucyplay.library020, 3388 bytes), InstallerLG the 68000 one (lucyplay.library, 3376 bytes). The script does (set #cpu (database "cpu")) and (if (OR (= #cpu "68020") (= #cpu "68030")) (set #cpu_suffix "020")): Commodore's (database "cpu") is "68030", InstallerLG's "M68030" (src/probe.c), which matches no CPU (see acuseeme2_02). |
 | [Lupe](http://aminet.net/util/wb/Lupe.lha) | PASS (2022-07-02) | PASS (2026-12-06) | 3487 | 2022-10-16 | 2.1 | |
 | [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2440 | 2021-01-31 | 1.12 | |
 | [lzd-1.2.i386-aros](http://aminet.net/util/arc/lzd-1.2.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2404 | 2021-02-01 | 1.2 | |
