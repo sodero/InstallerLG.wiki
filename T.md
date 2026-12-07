@@ -53,7 +53,7 @@
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2327 | 2003-11-09 | 1.0 | |
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | Unknown | PASS (2026-12-06) | 2262 | 2001-09-14 | 1.0 | |
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2276 | 2001-09-14 | 1.0 | Execution: testhd1.5pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TestHD.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TestHD.catalog (2176 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
-| [Text](http://aminet.net/comm/irc/Text.lha) | Unknown | PASS (2026-12-06) | 2446 | 2003-11-09 | 3.6 | |
+| [Text](http://aminet.net/comm/irc/Text.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2446 | 2003-11-09 | 3.6 | |
 | [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2062 | 1997-09-17 | 4.03 (10.09.97) | |
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | PASS (2020-09-29) | PASS (2026-12-06) | 2451 | 2001-10-07 | 2.22b | |
 | [Textloader](http://aminet.net/text/edit/Textloader.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 2598 | 2005-02-14 | Unknown | |
