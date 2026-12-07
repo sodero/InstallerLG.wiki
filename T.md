@@ -16,7 +16,7 @@
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | Unknown | PASS (2026-12-06) | 2045 | 1999-09-01 | 2c (Almost ready for Release) | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | Unknown | PASS (2026-12-06) | 4204 | 1998-05-11 | 1.0 | |
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | Unknown | PASS (2026-12-06) | 2601 | 1996-08-21 | 2.12 | |
-| [TGM](http://aminet.net/util/wb/TGM.lha) | Unknown | PASS (2026-12-06) | 2308 | 1997-09-16 | Unknown | |
+| [TGM](http://aminet.net/util/wb/TGM.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2308 | 1997-09-16 | Unknown | Execution: tgm-demo/Install-TGM_DEMO, InstallerLG 0812e2e. Both finish (rc 0) and install the same files with the same protection bits. The difference is the drawer icon for copyfiles with (infos) into the volume root SYS:: Commodore's Installer 43.3 writes System:.info (564 bytes, ----rw-d); InstallerLG leaves that default drawer icon as .info in the script's drawer instead (tgm-demo/.info in the package), because h_suffix("SYS:", "info") is "" and PutDiskObject("") writes to the current directory (src/file.c h_makedir_create_icon; see ARTM2_04, InfoBoot1_24). |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 2474 | 2007-01-01 | 2.3 | |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | Unknown | PASS (2026-12-06) | 3961 | 1997-07-04 | Unknown | |
 | [THE2](http://aminet.net/util/wb/THE2.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3956 | 2013-01-05 | 2.2 | |
