@@ -97,7 +97,7 @@
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | Unknown | PASS (2026-12-06) | 2340 | 2000-08-31 | Unknown | Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK. |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | Unknown | PASS (2026-12-06) | 2286 | 2002-11-06 | 1.25 | |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | Unknown | PASS (2026-12-06) | 2714 | 1995-09-24 | Unknown | |
-| [TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha) | Unknown | PASS (2026-12-06) | 4175 | 2026-10-31 | 1.5 | |
+| [TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 4175 | 2026-10-31 | 1.5 | |
 | [TuneFinderMUI](http://aminet.net/comm/misc/TuneFinderMUI.lha) | Unknown | PASS (2026-12-06) | 3915 | 2026-10-31 | 1.0-beta | |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | Unknown | PASS (2026-12-06) | 2754 | 1994-04-09 | Unknown | |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | Unknown | PASS (2026-12-06) | 4436 | 1997-01-29 | Unknown | |
