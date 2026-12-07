@@ -33,7 +33,7 @@
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | Unknown | PASS (2026-12-06) | 2177 | 1994-06-09 | 2.92 (1994.3.12) | |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2618 | 1995-07-06 | Unknown | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2149 | 1998-09-24 | 1.2 | |
-| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2019 | 1996-12-23 | 1.01 | Execution: RawStartup/Install_RawStartup, InstallerLG 2e47acd. Both finish (rc 0) and install RawStartup into C: and S:RS alike (both rename S:Startup-Sequence to S:Startup-Sequence.orig and install the package's). The difference is the icon from (copyfiles ... (dest doc-dir) (infos)) with doc-dir Work:, a volume root: Commodore's Installer 43.3 writes a default drawer icon Work:.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:RawStartup/.info (see ARTM2_04). |
+| [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2019 | 1996-12-23 | 1.01 | |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | Unknown | PASS (2026-12-06) | 2349 | 2001-05-24 | 1.0 | |
 | [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2225 | 1995-05-23 | Unknown | |
 | [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | PASS (2020-06-27) | PASS (2026-12-06) | 10733 | 1997-12-24 | Unknown | |
