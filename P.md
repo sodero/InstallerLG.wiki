@@ -132,7 +132,7 @@
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | Unknown | PASS (2026-12-06) | 2147 | 1994-03-09 | 1.14 beta | |
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | Unknown | PASS (2026-12-06) | 13080 | 1996-08-24 | V3.61 | |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2206 | 1995-03-23 | 1.6 | |
-| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2433 | 1996-07-13 | Unknown | Execution: Pumpkin/Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same Pumpkin files. The difference is LIBS:reqtools.library: the rig has reqtools 38.1436 (20.2.97, 46148 bytes), the package 38.1413 (12.6.96, 45384 bytes); with (copylib (source "Libs/reqtools.library") (dest "LIBS:") (confirm)) Commodore's Installer 43.3 keeps the newer library and InstallerLG replaces it with the older one. Reading src/file.c: with (confirm) and both versions known, h_copylib_known_known only asks h_confirm (yes by itself at NOVICE) and never compares versions (see qc20). |
+| [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2433 | 1996-07-13 | Unknown | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | Unknown | PASS (2026-12-06) | 2362 | 2001-01-17 | 2.00 | |
 | [PureBasicItaCat](http://aminet.net/dev/basic/PureBasicItaCat.lha) | Unknown | PASS (2026-12-06) | 2062 | 2023-05-14 | 1.0 | |
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | Unknown | PASS (2026-12-06) | 2610 | 2000-03-29 | 1.40 | |
