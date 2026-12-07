@@ -86,7 +86,7 @@
 | [DataSATPro-r](http://aminet.net/biz/dbase/DataSATPro-r.lha) | Unknown | PASS (2026-12-06) | 2452 | 1998-01-23 | 1.3 | |
 | [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | Unknown | PASS (2026-12-06) | 2480 | 1997-09-09 | 1.3 | |
 | [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | Unknown | PASS (2026-12-06) | 2443 | 1997-06-08 | 1.0 | |
-| [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | Unknown | PASS (2026-12-06) | 1987 | 1996-04-03 | V37.30 | |
+| [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1987 | 1996-04-03 | V37.30 | |
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | Unknown | PASS (2026-12-06) | 11633 | 2000-04-20 | 33.324 | |
 | [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | Unknown | PASS (2026-12-06) | 2320 | 2000-06-26 | 1.0 | |
 | [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | Unknown | PASS (2026-12-06) | 2478 | 1997-02-28 | 1.28 | |
