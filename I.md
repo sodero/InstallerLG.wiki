@@ -140,7 +140,7 @@
 | [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | Unknown | PASS (2026-12-06) | 1892 | 1998-03-15 | Unknown | |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8208 | 2010-05-17 | 1.4 | |
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2079 | 2010-05-17 | 1.6 | |
-| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | Unknown | PASS (2026-12-06) | 7857 | 2010-05-17 | 1.2 | |
+| [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7857 | 2010-05-17 | 1.2 | |
 | [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | Unknown | PASS (2026-12-06) | 2044 | 2010-05-17 | 1.5 | |
 | [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | Unknown | PASS (2026-12-06) | 7878 | 2010-05-17 | 1.2 | |
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | Unknown | PASS (2026-12-06) | 2020 | 2010-05-17 | 1.5 | |
