@@ -13,7 +13,7 @@
 | [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | Unknown | PASS (2026-12-06) | 2331 | 1997-06-24 | 1.12a | |
 | [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | Unknown | PASS (2026-12-06) | 2432 | 2002-01-27 | 1.8 | |
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | PASS (2019-04-22) | PASS (2026-12-06) | | | Unknown | |
-| [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | Unknown | PASS (2026-12-06) | 2321 | 1998-04-07 | Unknown | |
+| [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2321 | 1998-04-07 | Unknown | |
 | [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | Unknown | PASS (2026-12-06) | 2507 | 2018-07-04 | 1.0 | |
 | [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | Unknown | PASS (2026-12-06) | 2955 | 2018-09-02 | 1.3 | |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | Unknown | PASS (2026-12-06) | 2997 | 1999-04-20 | 1.01 | |
