@@ -329,7 +329,7 @@
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | Unknown | PASS (2026-12-06) | 2016 | 1997-09-19 | 2.3 | |
 | [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | Unknown | PASS (2026-12-06) | 2164 | 1996-05-12 | Unknown | |
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | Unknown | FAIL (2026-12-06) | 2220 | 1996-10-04 | Unknown | Syntax: Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on. |
-| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | Unknown | PASS (2026-12-06) | 2054 | 1996-07-02 | 1.00 | |
+| [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2054 | 1996-07-02 | 1.00 | Execution: MUIPrefsBS/install, InstallerLG 0812e2e. Both finish (rc 0) and install BootSelector, MUIPrefsBS, its guide and catalog alike. The difference: the guide goes to #doc-dest "help:", an assign root, with (infos). Commodore's Installer 43.3 writes a default drawer icon help:.info, that is System:Locale/Help/.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:MUIPrefsBS/.info (see ARTM2_04). |
 | [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | Unknown | PASS (2026-12-06) | 1800 | 1995-06-20 | Unknown | |
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | Unknown | PASS (2026-12-06) | 2336 | 1997-02-18 | 1.2 | |
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | Unknown | PASS (2026-12-06) | 2039 | 1996-12-02 | 1.1 | |
