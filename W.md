@@ -75,7 +75,7 @@
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 2770 | 2018-09-17 | 53.1 | |
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | Unknown | PASS (2026-12-06) | 2004 | 1995-02-23 | Unknown | |
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | Unknown | PASS (2026-12-06) | 2526 | 2007-11-03 | 1.1 | |
-| [wbprint](http://aminet.net/text/print/wbprint.lha) | Unknown | PASS (2026-12-06) | 1759 | 1998-05-06 | Unknown | |
+| [wbprint](http://aminet.net/text/print/wbprint.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1759 | 1998-05-06 | Unknown | |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | Unknown | PASS (2026-12-06) | 2480 | 1998-09-24 | Unknown | |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | Unknown | PASS (2026-12-06) | 2840 | 2000-05-25 | 1.45 freeware | |
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | Unknown | PASS (2026-12-06) | 2458 | 2003-08-24 | 2.01.10 | |
