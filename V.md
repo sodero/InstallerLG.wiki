@@ -47,7 +47,7 @@
 | [Vinci26](http://aminet.net/text/show/Vinci26.lha) | Unknown | PASS (2026-12-06) | 2204 | 1997-05-05 | Unknown | |
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | Unknown | PASS (2026-12-06) | 2398 | 1999-09-23 | 1.0 | |
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2278 | 1999-12-13 | 1.1 | |
-| [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | Unknown | PASS (2026-12-06) | 2745 | 1997-08-20 | 1.1 | |
+| [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2745 | 1997-08-20 | 1.1 | |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | Unknown | PASS (2026-12-06) | 2507 | 1997-08-20 | 1.1 | |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | Unknown | PASS (2026-12-06) | 5895 | 1997-12-24 | Unknown | |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | Unknown | PASS (2026-12-06) | 2573 | 1995-02-14 | Unknown | |
