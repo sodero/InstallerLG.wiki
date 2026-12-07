@@ -263,7 +263,7 @@
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | Unknown | PASS (2026-12-06) | 2544 | 2001-01-31 | SuperToto_New Demo Version 1.9.3 | |
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | Unknown | PASS (2026-12-06) | 1764 | 1999-07-02 | Unknown | |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | Unknown | PASS (2026-12-06) | 1696 | 1999-07-02 | Unknown | |
-| [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | Unknown | PASS (2026-12-06) | 1671 | 1998-08-24 | Unknown | |
+| [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1671 | 1998-08-24 | Unknown | |
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | Unknown | PASS (2026-12-06) | 2075 | 2002-07-25 | Unknown | |
 | [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | Unknown | PASS (2026-12-06) | 1915 | 2002-07-25 | Unknown | |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | Unknown | PASS (2026-12-06) | 2147 | 2007-12-17 | Unknown | |
