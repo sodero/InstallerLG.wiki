@@ -56,7 +56,7 @@
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | Unknown | PASS (2026-12-06) | 22850 | 2026-10-31 | 8.72 | |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 4348 | 2003-10-12 | Unknown | |
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 2810 | 1997-04-03 | 3.13 | |
-| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 18948 | 1997-02-25 | Unknown | Execution: ReqTools/RexxReqTools/Install, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:S/user-startup (content 1276 -> 1353 bytes). |
+| [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 18948 | 1997-02-25 | Unknown | Execution: ReqTools/RexxReqTools/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 1853 | 1995-02-06 | Unknown | |
 | [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | Unknown | PASS (2026-12-06) | 2715 | 2025-09-25 | V1.20 Release 1 | |
 | [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | Unknown | PASS (2026-12-06) | 2779 | 2025-08-06 | V1.21 Beta 12 | |
