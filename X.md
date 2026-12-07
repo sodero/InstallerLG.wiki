@@ -38,7 +38,7 @@
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | Unknown | PASS (2026-12-06) | 4007 | 2014-08-26 | 1.2a | |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | Unknown | PASS (2026-12-06) | 20921 | 2003-10-18 | 1.38 / 39.15 | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3062 | 2014-09-12 | 53.7 | |
-| [xfile](http://aminet.net/comm/xeno/xfile.lha) | Unknown | PASS (2026-12-06) | 1987 | 1995-04-17 | Unknown | |
+| [xfile](http://aminet.net/comm/xeno/xfile.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 1987 | 1995-04-17 | Unknown | Execution: xfile/Install-XFile, InstallerLG 0812e2e. Both finish (rc 0) and install the same files. The difference: (copyfiles (source "Libs/reqtools.library") (dest "LIBS:") (infos) (confirm)), into an assign root. Commodore's Installer 43.3 writes a default drawer icon System:Libs/.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:xfile/.info (see ARTM2_04). |
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | PASS (2021-09-15) | PASS (2026-12-06) | 2366 | 1997-04-25 | 1.1 | |
 | [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | Unknown | PASS (2026-12-06) | 3589 | 2024-12-23 | 1.1 | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 4019 | 2013-03-13 | 4.1 (XMP 3.9.0) | |
