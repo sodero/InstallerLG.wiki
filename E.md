@@ -104,7 +104,7 @@
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | Unknown | PASS (2026-12-06) | 2402 | 2001-12-09 | 1.0 internal 0.90 BETA | |
 | [Explorer](http://aminet.net/util/wb/Explorer.lha) | Unknown | PASS (2026-12-06) | 2672 | 2000-04-24 | 5.01 | |
 | [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | Unknown | PASS (2026-12-06) | 2279 | 1997-09-20 | 1.20 | |
-| [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | Unknown | PASS (2026-12-06) | 2174 | 1997-04-05 | 1.1 | |
+| [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2174 | 1997-04-05 | 1.1 | |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | Unknown | PASS (2026-12-06) | 2298 | 1997-10-24 | 2.0 | |
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | Unknown | PASS (2026-12-06) | 2213 | 1997-01-18 | 1.0 | |
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | Unknown | PASS (2026-12-06) | 2256 | 1995-08-17 | Unknown | |
