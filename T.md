@@ -126,7 +126,7 @@
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | Unknown | PASS (2026-12-06) | 1952 | 1998-05-28 | Unknown | |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | Unknown | PASS (2026-12-06) | 2978 | 1997-03-02 | Unknown | |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | Unknown | PASS (2026-12-06) | 2896 | 1996-11-17 | Unknown | |
-| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | Unknown | PASS (2026-12-06) | 1950 | 1995-08-24 | Unknown | |
+| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1950 | 1995-08-24 | Unknown | |
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | Unknown | PASS (2026-12-06) | 3518 | 2007-12-25 | 0.11 | |
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | Unknown | PASS (2026-12-06) | 1951 | 1997-06-24 | Unknown | |
 | [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | Unknown | Unknown (2026-12-06) | 2395 | 2001-06-10 | 0.32 | |
