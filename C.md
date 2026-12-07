@@ -107,7 +107,7 @@
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | Unknown | PASS (2026-12-06) | 2848 | 2000-04-07 | 44.6a | |
 | [Convert](http://aminet.net/util/app/Convert.lha) | Unknown | PASS (2026-12-06) | 7004 | 1995-09-11 | Unknown | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2671 | 2001-09-14 | 1.0 | Execution: CookieControl/Install-CookieControl, InstallerLG 0812e2e. Both finish (rc 0) and install the same files into Work:CookieControl. The difference: the script does (makedir @default-dest (infos)) with @default-dest Work:, the askdir default at NOVICE. Commodore's Installer 43.3 makes no icon for it; InstallerLG writes a default drawer icon into the script's own drawer, pkg:CookieControl/.info (564 bytes), as for copyfiles into a volume root (see ARTM2_04: the icon name of "Work:" comes out as ".info" in the current directory). |
-| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | Unknown | PASS (2026-12-06) | 4902 | 1999-04-23 | 0.76 | |
+| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 4902 | 1999-04-23 | 0.76 | |
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 7528 | 1997-07-09 | Unknown | |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 7688 | 1998-05-03 | 1.32 | |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | Unknown | PASS (2026-12-06) | 7444 | 1997-11-21 | 1.2 | |
