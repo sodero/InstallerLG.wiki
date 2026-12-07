@@ -33,7 +33,7 @@
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 3016 | 2023-05-14 | 2.0 | |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | Unknown | PASS (2026-12-06) | 2099 | 1995-03-13 | Unknown | |
 | [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | Unknown | PASS (2026-12-06) | 2039 | 1995-03-13 | Unknown | |
-| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | Unknown | PASS (2026-12-06) | 8062 | 1997-12-24 | Unknown | |
+| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8062 | 1997-12-24 | Unknown | |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2556 | 2020-04-01 | 1.0 | |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | Unknown | PASS (2026-12-06) | 2891 | 2002-01-05 | 3.19 | |
 | [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2015 | 2000-10-02 | 1.4 | |
