@@ -374,6 +374,6 @@
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | Unknown | PASS (2026-12-06) | 2500 | 2008-11-24 | 52.1 | |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | Unknown | PASS (2026-12-06) | 2192 | 1997-10-07 | Unknown | |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | Unknown | PASS (2026-12-06) | 2250 | 1998-02-23 | Unknown | |
-| [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2292 | 1998-07-09 | Unknown | Execution: SWOSTED_3.2/Install_3.2, InstallerLG 0812e2e. Both finish (rc 0) and install SWOS Editor into Work:SWOSTED3.2 and rncdepack with its doc into Work: alike. The difference: (copyfiles (source "rncdepack") (dest #pippo) (infos)) with #pippo Work:, a volume root (the askdir default at NOVICE). Commodore's Installer 43.3 writes a default drawer icon Work:.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:SWOSTED_3.2/.info (see ARTM2_04). |
+| [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2292 | 1998-07-09 | Unknown | |
 | [sylpheed](http://aminet.net/comm/mail/sylpheed.lha) | Unknown | PASS (2026-12-06) | 2309 | 2023-08-13 | 3.7.0 | |
 | [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | Unknown | PASS (2026-12-06) | 2011 | 1999-10-28 | Unknown | |
