@@ -92,7 +92,7 @@
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | Unknown | PASS (2026-12-06) | 2185 | 1998-09-15 | 1.0907 | |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | Unknown | PASS (2026-12-06) | 2271 | 1998-11-11 | 1.1029 | |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2230 | 1998-04-06 | 3.35 | |
-| [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | Unknown | PASS (2026-12-06) | 2084 | 1998-04-06 | 3.35 | |
+| [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2084 | 1998-04-06 | 3.35 | |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2051 | 1997-12-24 | 1.0 | |
 | [Plumage](http://aminet.net/util/wb/Plumage.lha) | Unknown | PASS (2026-12-06) | 91 | 2026-12-04 | 0.49 (preview) | |
 | [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2579 | 1995-05-23 | Unknown | |
