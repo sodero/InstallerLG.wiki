@@ -118,7 +118,7 @@
 | [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | Unknown | PASS (2026-12-06) | 2409 | 1995-07-13 | Unknown | |
 | [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | Unknown | PASS (2026-12-06) | 2450 | 1995-07-13 | Unknown | |
 | [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | Unknown | PASS (2026-12-06) | 2439 | 1995-07-13 | Unknown | |
-| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | Unknown | PASS (2026-12-06) | 1892 | 2003-04-20 | 1.8 | |
+| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1892 | 2003-04-20 | 1.8 | |
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | Unknown | PASS (2026-12-06) | 3222 | 2001-03-24 | 3.1 | |
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | Unknown | PASS (2026-12-06) | 2280 | 2003-11-09 | 2.5 | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | Unknown | PASS (2026-12-06) | 2000 | 1998-01-07 | 1.1 | |
