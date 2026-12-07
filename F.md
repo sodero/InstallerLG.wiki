@@ -189,4 +189,4 @@
 | [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | Unknown | PASS (2026-12-06) | 5449 | 1997-02-13 | Unknown | |
 | [fw9730r1](http://aminet.net/text/fwrit/fw9730r1.lha) | Unknown | PASS (2026-12-06) | 5838 | 1997-05-16 | Unknown | |
 | [fxPAINT10Demo](http://aminet.net/gfx/edit/fxPAINT10Demo.lha) | Unknown | PASS (2026-12-06) | 2468 | 2002-06-23 | Unknown | |
-| [fxPAINT_FR](http://aminet.net/gfx/edit/fxPAINT_FR.lha) | Unknown | PASS (2026-12-06) | 1988 | 2023-02-02 | 0.1 | |
+| [fxPAINT_FR](http://aminet.net/gfx/edit/fxPAINT_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1988 | 2023-02-02 | 0.1 | |
