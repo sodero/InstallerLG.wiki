@@ -291,7 +291,7 @@
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | Unknown | PASS (2026-12-06) | 7984 | 1997-07-02 | Unknown | |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | Unknown | PASS (2026-12-06) | 7457 | 1998-06-09 | 5.20 | |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | Unknown | Unknown (2026-12-06) | 10327 | 1994-01-29 | Unknown | |
-| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 14087 | 2001-12-03 | 4.00 (02.12.2001) | Execution: Aminet.awnp/Install-Aminet.awnp, InstallerLG 0812e2e. Both finish (rc 0) and install the same files (the AWNPipe: handler, its descriptor DEVS:DOSDrivers/AWNPIPE with its icon, Aminet.awnp). The difference: (copyfiles (dest "Devs:dosdrivers/") (source "files/AWNPIPE") (infos)) leaves a default drawer icon System:Devs/DOSDrivers/.info (564 bytes, ----rw-d) with Commodore's Installer 43.3 only, probably because of the trailing slash: the destination's icon name becomes Devs:dosdrivers/.info, which does not exist, so Commodore's writes it; InstallerLG writes no such icon (see MIOHandler, adoc). |
+| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 14087 | 2001-12-03 | 4.00 (02.12.2001) | |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7901 | 1997-10-03 | Unknown | |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | Unknown | PASS (2026-12-06) | 2742 | 1996-04-09 | 1.0 | |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | Unknown | PASS (2026-12-06) | 7730 | 1998-07-18 | Unknown | |
