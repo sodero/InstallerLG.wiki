@@ -69,7 +69,7 @@
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2155 | 1997-02-20 | release 1.3 including MEDPlay 2. | |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2322 | 1996-05-19 | Unknown | |
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | Unknown | PASS (2026-12-06) | 1951 | 1999-05-03 | 1.0 | |
-| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | Unknown | PASS (2026-12-06) | 2119 | 1995-05-16 | Unknown | |
+| [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2119 | 1995-05-16 | Unknown | Execution: mio-handler-1.0/Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files (the handler and DEVS:DOSDrivers/MIO with its icon). The difference: (copyfiles (source "MIO") (dest "DEVS:DOSDrivers/") (infos) (confirm)) leaves a default drawer icon System:Devs/DOSDrivers/.info (564 bytes, ----rw-d) with Commodore's Installer 43.3 only, probably because of the trailing slash: the destination's icon name becomes DEVS:DOSDrivers/.info, which does not exist, so Commodore's writes it; InstallerLG writes no such icon (see adoc, where the same happens with "SYS:Utilities/"). |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | Unknown | PASS (2026-12-06) | 2148 | 2000-09-06 | Unknown | |
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2256 | 2000-11-22 | 0.70beta | |
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | Unknown | PASS (2026-12-06) | 2189 | 2000-11-22 | 0.70beta | |
