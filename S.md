@@ -342,7 +342,7 @@
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | Unknown | Unknown | | | Unknown | |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | Unknown | PASS (2026-12-06) | 2020 | 1998-12-04 | Unknown | |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | Unknown | PASS (2026-12-06) | 2126 | 1997-03-16 | 3.35 | |
-| [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | Unknown | PASS (2026-12-06) | 2524 | 1999-01-11 | Unknown | |
+| [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2524 | 1999-01-11 | Unknown | |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | Unknown | PASS (2026-12-06) | 3156 | 2005-05-22 | 3.0 | |
 | [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2322 | 2021-02-09 | 6.51 rel 4 | |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | Unknown | PASS (2026-12-06) | 2181 | 1996-09-14 | 3.2 DEMO | |
