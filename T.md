@@ -64,7 +64,7 @@
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2358 | 1998-03-01 | 1.00 | |
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | Unknown | PASS (2026-12-06) | 2147 | 1997-01-05 | 2.4/2 | |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 1930 | 1996-01-15 | Unknown | |
-| [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | Unknown | PASS (2026-12-06) | 2314 | 1998-02-25 | 1.0 | |
+| [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2314 | 1998-02-25 | 1.0 | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | PASS (2020-10-13) | PASS (2026-12-06) | 2359 | 1998-02-25 | 1.0 | |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2297 | 1996-06-20 | Unknown | |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | Unknown | PASS (2026-12-06) | 1949 | 1994-09-17 | Unknown | |
