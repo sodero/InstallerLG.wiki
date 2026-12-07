@@ -58,7 +58,7 @@
 | [FS_pilotspic](http://aminet.net/game/data/FS_pilotspic.lha) | Unknown | PASS (2026-12-06) | 2212 | 2003-02-07 | Unknown | |
 | [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | Unknown | PASS (2026-12-06) | 2220 | 2003-02-07 | Unknown | |
 | [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | Unknown | PASS (2026-12-06) | 2230 | 2003-02-07 | Unknown | |
-| [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | Unknown | PASS (2026-12-06) | 2259 | 2003-02-07 | Unknown | |
+| [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2259 | 2003-02-07 | Unknown | Execution: Star_Wars_Mod/Mod.install, InstallerLG 0812e2e, on an A1200 with a 68030 and no FPU (FS-UAE). InstallerLG crashes: it opens its own Installer screen for line 60, (effect "center" "radial" $000000 $000000), and then fails with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)"; nothing is installed. A three-line probe script with only that (effect ...) call crashes the same way. Doesn't work with the CBM installer (43.3) either: it does not know effect (Installer 44) and stops at line 60 with "Interpreter: Executing non-function in line 60.", installing nothing. |
 | [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | Unknown | PASS (2026-12-06) | 2202 | 2003-02-07 | Unknown | |
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | Unknown | PASS (2026-12-06) | 2222 | 2003-02-07 | Unknown | |
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | Unknown | PASS (2026-12-06) | 2133 | 1996-07-20 | Unknown | |
