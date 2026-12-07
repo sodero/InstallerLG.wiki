@@ -86,7 +86,7 @@
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | Unknown | PASS (2026-12-06) | 7395 | 1998-10-07 | Unknown | |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | Unknown | PASS (2026-12-06) | 106 | 2026-11-30 | 1.0 | |
 | [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | Unknown | PASS (2026-12-06) | 3732 | 2022-02-13 | 0.2.2 | |
-| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | Unknown | PASS (2026-12-06) | 6781 | 1997-03-29 | Unknown | |
+| [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6781 | 1997-03-29 | Unknown | |
 | [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2418 | 2021-11-04 | 1.2 | |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | Unknown | PASS (2026-12-06) | 2506 | 2021-11-05 | 1.2 | |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | Unknown | PASS (2026-12-06) | 8472 | 1995-04-13 | Unknown | |
