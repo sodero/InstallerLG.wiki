@@ -78,7 +78,7 @@
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | Unknown | PASS (2026-12-06) | 2195 | 1996-01-16 | Unknown | |
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2326 | 2020-04-12 | 1.0 | |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | Unknown | PASS (2026-12-06) | 6508 | 1996-03-09 | Unknown | |
-| [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | Unknown | PASS (2026-12-06) | 2102 | 1997-02-23 | v1.24 | |
+| [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2102 | 1997-02-23 | v1.24 | Execution: InfoBoot/Install, InstallerLG 0812e2e. Both Installers finish and install the same files (InfoBoot, S:InfoBoot/DATA, the guide and doc with their icons) with the same protection bits. Commodore's Installer 43.3 also writes System:.info (564 bytes, ----rw-d), a drawer icon for the root of SYS:; InstallerLG does not. Cause, checked with a probe script: (copyfiles ... (infos)) gives a destination drawer without an icon a new one in both Installers, but when the destination is a volume root (here the documentation directory, askdir default "SYS:") only Commodore's Installer writes VOLUME:.info. |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2386 | 2006-04-20 | 1.0 | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | Unknown | PASS (2026-12-06) | 2604 | 1997-08-16 | 1.8c | |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | Unknown | PASS (2026-12-06) | 2078 | 1996-10-03 | Unknown | |
