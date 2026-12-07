@@ -112,7 +112,7 @@
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2698 | 1999-06-29 | Unknown | |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | Unknown | PASS (2026-12-06) | 12150 | 2000-08-07 | V2.32 (06-Aug-00) | |
 | Deluxe Music 2 | PASS (2019-11-11) | Unknown | | | Unknown | Full version. The Aminet archive lacks an installer |
-| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | Unknown | PASS (2026-12-06) | 3379 | 2006-05-22 | 2.43 | |
+| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 3379 | 2006-05-22 | 2.43 | Execution: DepthMenu/Install, InstallerLG 2e47acd. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B Work:DepthMenu/Catalogs/deutsch.info (564 bytes ----rw-d); only in B Work:DepthMenu/Catalogs/español.info (564 bytes ----rw-d); only in B Work:DepthMenu/Catalogs/français.info (564 bytes ----rw-d); only in B Work:DepthMenu/Catalogs/italiano.info (564 bytes ----rw-d); only in B Work:DepthMenu/Catalogs/magyar.info (564 bytes ----rw-d); only in B Work:DepthMenu/Catalogs/polski.info (564 bytes ----rw-d); only in B Work:DepthMenu/Catalogs/português.info (564 bytes ----rw-d); only in B Work:DepthMenu/Catalogs/slovak.info (564 bytes ----rw-d). |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | Unknown | PASS (2026-12-06) | 7860 | 2002-05-25 | Unknown | |
 | [Detris](http://aminet.net/game/wb/Detris.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2908 | 2002-06-02 | 3.2beta3 | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | PASS (2020-03-10) | PASS (2026-12-06) | 2914 | 2021-01-25 | 1.3 | |
