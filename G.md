@@ -108,7 +108,7 @@
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 6644 | 2017-05-12 | 1.4 | |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown | Unknown (2026-12-06) | 3149 | 1998-03-16 | 4.16 | |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | Unknown | PASS (2026-12-06) | 8256 | 1999-02-15 | Unknown | |
-| [getit](http://aminet.net/comm/tcp/getit.lha) | Unknown | PASS (2026-12-06) | 2527 | 2006-02-03 | 4.9 | |
+| [getit](http://aminet.net/comm/tcp/getit.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2527 | 2006-02-03 | 4.9 | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | Unknown | PASS (2026-12-06) | 2081 | 1994-11-10 | Unknown | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | Unknown | PASS (2026-12-06) | 2592 | 1995-10-13 | 1.2 | |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | Unknown | PASS (2026-12-06) | 2337 | 2019-12-23 | 1.13 | |
