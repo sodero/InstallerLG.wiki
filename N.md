@@ -7,7 +7,7 @@
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | Unknown | PASS (2026-12-06) | 2516 | 1997-07-05 | 1.90 | |
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2245 | 1999-08-09 | 0.3b | |
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | Unknown | PASS (2026-12-06) | 2135 | 2001-03-10 | 1.11 | |
-| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | Unknown | PASS (2026-12-06) | 2261 | 2003-12-18 | 1.1 | |
+| [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2261 | 2003-12-18 | 1.1 | Execution: NeochromeDT/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Classes/DataTypes/neochrome.datatype (3100 bytes ----rwed); only in A System:Devs/DataTypes/Neochrome (214 bytes ----rwed); only in A System:Devs/DataTypes/Neochrome.info (2519 bytes ----rwed). |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | Unknown | PASS (2026-12-06) | 2104 | 1995-02-07 | 1.0 | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1877 | 1995-07-05 | Unknown | |
 | [NetFS](http://aminet.net/comm/net/NetFS-revised.lha) | PASS (2022-06-13) | PASS (2026-12-06) | 6280 | 2026-09-10 | 3.5 | |
