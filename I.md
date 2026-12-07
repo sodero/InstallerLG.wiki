@@ -126,7 +126,7 @@
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | Unknown | PASS (2026-12-06) | 2441 | 1998-07-09 | 4.00 | |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | Unknown | Unknown (2026-12-06) | 2543 | 1997-09-01 | Second version | |
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | Unknown | PASS (2026-12-06) | 2340 | 1997-09-27 | 40.2 | |
-| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | Unknown | PASS (2026-12-06) | 2270 | 1995-03-21 | Unknown | |
+| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2270 | 1995-03-21 | Unknown | |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | Unknown | PASS (2026-12-06) | 5943 | 1995-10-28 | Unknown | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | Unknown | PASS (2026-12-06) | 5973 | 1995-10-28 | Unknown | |
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | Unknown | PASS (2026-12-06) | 3975 | 2024-09-28 | 0.12 | |
