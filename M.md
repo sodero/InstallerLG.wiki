@@ -166,7 +166,7 @@
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 1775 | 1997-07-24 | 1.5 | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | Unknown | PASS (2026-12-06) | 2135 | 1997-04-09 | Unknown | |
 | [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | Unknown | PASS (2026-12-06) | 1983 | 2020-12-11 | 0.5 | |
-| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | Unknown | PASS (2026-12-06) | 1878 | 1997-06-25 | 1.1 | |
+| [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 1878 | 1997-06-25 | 1.1 | Execution: MathInstall/Install_Mathador, InstallerLG 0812e2e. Both finish (rc 0) and install the same Mathador files. The difference is LIBS:reqtools.library: the rig has reqtools 38.1436 (20.2.97, 46148 bytes), the package 38.1266 (7.8.94, 43628 bytes); with (copylib (source "/mathinstall/libs/reqtools.library") (dest "LIBS:") (confirm)) Commodore's Installer 43.3 keeps the newer library and InstallerLG replaces it with the older one. Reading src/file.c: with (confirm) and both versions known, h_copylib_known_known only asks h_confirm (yes by itself at NOVICE) and never compares versions (see qc20). |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | Unknown | PASS (2026-12-06) | 374 | 2026-10-10 | 0.1 | |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 2226 | 1997-12-24 | Unknown | |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | Unknown | PASS (2026-12-06) | 1858 | 1996-04-25 | Unknown | |
