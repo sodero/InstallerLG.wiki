@@ -339,7 +339,7 @@
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | Unknown | PASS (2026-12-06) | 1919 | 1995-04-28 | Unknown | |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | Unknown | PASS (2026-12-06) | 2258 | 1999-11-17 | Unknown | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2055 | 1995-05-03 | Unknown | |
-| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | Unknown | PASS (2026-12-06) | 5681 | 1995-03-13 | Unknown | |
+| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 5681 | 1995-03-13 | Unknown | Execution: muchmore46/Install_MuchMore, InstallerLG 0812e2e. Both finish (rc 0) and install the same files with the same protection bits. The difference is the drawer icon for copyfiles with (infos) into C:: Commodore's Installer 43.3 writes System:C/.info (564 bytes, ----rw-d); InstallerLG leaves that default drawer icon as .info in the script's drawer instead (muchmore46/.info in the package), because h_suffix("C:", "info") is "" and PutDiskObject("") writes to the current directory (src/file.c h_makedir_create_icon; see ARTM2_04). |
 | [mui20usr](http://aminet.net/dev/mui/mui20usr.lha) | Unknown | PASS (2026-12-06) | 3050 | 2020-07-25 | 2.0 | |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | Unknown | PASS (2026-12-06) | 2330 | 1996-10-16 | Unknown | |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | Unknown | PASS (2026-12-06) | 2634 | 1996-12-10 | Unknown | |
