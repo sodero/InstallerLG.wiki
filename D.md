@@ -210,7 +210,7 @@
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | PASS (2020-07-09) | PASS (2026-12-06) | 4548 | 2015-01-15 | 53.4 | |
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2598 | 2010-03-11 | 52.1 | |
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2112 | 2021-01-15 | 40.8 | |
-| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2161 | 1993-07-27 | Unknown | Execution: djpegGUI/Install-djpegGUI, InstallerLG 0812e2e. Both finish (rc 0) and install the same files into Work: (the askdir default at NOVICE). The difference: (copylib (source "djpegGUI") (dest guidir) (infos) (confirm)) with guidir Work:, a volume root. Commodore's Installer 43.3 writes a default drawer icon Work:.info (564 bytes); InstallerLG writes it into the script's drawer instead, pkg:djpegGUI/.info (see ARTM2_04). |
+| [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2161 | 1993-07-27 | Unknown | |
 | [dma043](http://aminet.net/game/role/dma043.lha) | Unknown | PASS (2026-12-06) | 2281 | 1995-06-30 | Unknown | |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown | Unknown (2026-12-06) | 2600 | 2026-09-25 | 1.0.7b (beta-test version) | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | Unknown | PASS (2026-12-06) | 2118 | 1999-07-15 | Unknown | |
