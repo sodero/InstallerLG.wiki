@@ -378,7 +378,7 @@
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 13409 | 1995-08-22 | Unknown | |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10646 | 1994-12-10 | Unknown | |
 | [addressbook](http://aminet.net/biz/dbase/addressbook.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 11458 | 1994-05-24 | Unknown | |
-| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 8833 | 1995-11-08 | Unknown | Execution: adm-fw-fax/Install_ADM-FW-FAX, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Prefs/Presets/Gfx-Fax.pre.info (510 bytes ----rwed). Cause: (copyfiles (source "Pre") (dest "SYS:Prefs/Presets") (pattern "#?.pre#?") (files)), without (infos). The pattern matches Gfx-Fax.pre and Gfx-Fax.pre.info. Commodore's Installer 43.3 copies Gfx-Fax.pre and leaves out its icon; InstallerLG copies the icon too. As in EngClock86 and FW2MFAX_V02 (the same script). |
+| [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8833 | 1995-11-08 | Unknown | |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9377 | 1998-01-26 | Unknown | Execution: ADoc/InstallADoc, InstallerLG d6bb9f9. Both end alike and leave the same results. |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 10442 | 2003-04-01 | 1.031 | |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | Unknown | PASS (2026-12-06) | 10765 | 2012-09-17 | 1.8 | |
