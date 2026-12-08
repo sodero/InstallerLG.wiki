@@ -434,7 +434,7 @@
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | Unknown | PASS (2026-12-06) | 2613 | 2011-07-07 | 2.3 | |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 6152 | 2011-07-07 | 2.4 | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6051 | 2026-07-11 | 1.25 | |
-| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | Unknown | PASS (2026-12-06) | 3426 | 2003-06-22 | Unknown | |
+| [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3426 | 2003-06-22 | Unknown | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7686 | 1998-04-18 | 1.0 | |
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | Unknown | PASS (2026-12-06) | 3221 | 1998-07-09 | Unknown | |
 | [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | Unknown | PASS (2026-12-06) | 8871 | 1996-12-18 | Unknown | |
