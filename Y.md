@@ -19,6 +19,6 @@
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2805 | 1999-05-30 | Unknown | |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2364 | 1998-07-25 | 2.4 | |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2535 | 2016-08-18 | 2.4 | |
-| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7037 | 1999-12-14 | Unknown | Execution: YamExpansion/InstallEng, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.". |
+| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7037 | 1999-12-14 | Unknown | Execution: YamExpansion/InstallEng, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.". |
 | [yp](http://aminet.net/gfx/show/yp.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2993 | 1998-08-27 | Unknown | |
 | [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | Unknown | PASS (2026-12-06) | 2211 | 1996-09-11 | v1.0 | |
