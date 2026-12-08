@@ -176,7 +176,7 @@
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2891 | 2000-12-17 | V1.0 | |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4278 | 2000-04-19 | 1.1 | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | Unknown | PASS (2026-12-06) | 3720 | 2001-11-01 | Unknown | |
-| [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 4449 | 2025-04-21 | 40.7.1 | Execution: SoftIEEE/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B assign ..FPU..: Rig:pkg/SoftIEEE. Cause: The script's (onerror) and its end remove its assign with (makeassign "..FPU..") (line 20). Commodore's Installer 43.3 removes it; InstallerLG removes an assign only if h_exists(name) (src/file.c, n_makeassign), and with the name as given, without a colon, that looks for a file of that name in the current drawer, finds none and leaves the assign in place. As in NewHomer, EV30F, CDG001 and isomount. |
+| [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4449 | 2025-04-21 | 40.7.1 | |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | Unknown | Unknown | | | Unknown | |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2536 | 2000-01-22 | 1.1 | |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2140 | 1997-04-26 | Unknown | |
