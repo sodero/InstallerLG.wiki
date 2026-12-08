@@ -213,7 +213,7 @@
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | Unknown | PASS (2026-12-06) | 2546 | 2001-01-29 | 10.8.6 | |
 | [pmuser](http://aminet.net/util/libs/pmuser.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6894 | 2001-01-29 | 10.8.6 | |
 | [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2152 | 2022-12-05 | 53.2 | |
-| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2730 | 2007-04-07 | 1.2 | Execution: pnm_dt/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Devs/DataTypes/PNM ASCII.info (content 4555 -> 4551 bytes); changed System:Devs/DataTypes/PNM Binary.info (content 4555 -> 4551 bytes). |
+| [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2730 | 2007-04-07 | 1.2 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/PNM ASCII.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/PNM Binary.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | Unknown | PASS (2026-12-06) | 2198 | 1999-01-09 | 1.19 | |
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2153 | 1995-06-08 | Unknown | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1952 | 1995-09-21 | 1.29 | |
