@@ -106,7 +106,7 @@
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | Unknown | PASS (2026-12-06) | 2217 | 1997-06-06 | 1.1 | |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2100 | 1994-02-03 | Unknown | |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | Unknown | PASS (2026-12-06) | 2045 | 1998-11-19 | Unknown | |
-| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | Unknown | PASS (2026-12-06) | 2118 | 1998-03-29 | Unknown | |
+| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2118 | 1998-03-29 | Unknown | |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | Unknown | PASS (2026-12-06) | 2981 | 1997-04-11 | 3.2 | |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2345 | 1997-01-06 | 1.2 | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | Unknown | PASS (2026-12-06) | 2001 | 1997-12-24 | Unknown | |
