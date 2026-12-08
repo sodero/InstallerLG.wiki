@@ -137,7 +137,7 @@
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2548 | 1999-11-12 | 36.10 | |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | Unknown | PASS (2026-12-06) | 9585 | 2006-01-13 | 20050501 | |
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | Unknown | PASS (2026-12-06) | 2345 | 1997-11-10 | Unknown | |
-| [facts](http://aminet.net/comm/tcp/facts.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 7696 | 2022-01-24 | 5.10 | |
+| [facts](http://aminet.net/comm/tcp/facts.lha) | Unknown | PASS (2026-12-06) | 7696 | 2022-01-24 | 5.10 | |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | Unknown | PASS (2026-12-06) | 1913 | 1996-07-08 | Unknown | |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | Unknown | PASS (2026-12-06) | 2002 | 1996-07-08 | Unknown | |
 | [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | Unknown | PASS (2026-12-06) | 93 | 2026-12-02 | 20261201 | |
