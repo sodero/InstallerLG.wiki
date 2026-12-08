@@ -269,7 +269,7 @@
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | Unknown | PASS (2026-12-06) | 2147 | 2007-12-17 | Unknown | |
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | PASS (2020-07-18) | PASS (2026-12-06) | 2447 | 2002-03-11 | 1.0 | |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | Unknown | PASS (2026-12-06) | 2006 | 1996-01-02 | Unknown | |
-| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | Unknown | PASS (2026-12-06) | 4152 | 1995-06-18 | Unknown | |
+| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 4152 | 1995-06-18 | Unknown | Execution: SwazInfo/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/matrix (dir ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo (dir ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoApp.info (3613 bytes ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoX.info (3613 bytes ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoY.info (3613 bytes ----rwed); only in B ENV/matrix. Commodore's log ends with "COPYFILES: Couldn't copy file "SwazInfoApp.info" in line 197.". |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 1955 | 1996-05-03 | 1.1 | |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2207 | 1999-02-08 | 1.02 | |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | Unknown | PASS (2026-12-06) | 2281 | 1999-05-22 | Unknown | |
