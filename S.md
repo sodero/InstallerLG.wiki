@@ -258,7 +258,7 @@
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2854 | 2002-06-16 | Unknown | |
 | [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | Unknown | Unknown (2026-12-06) | 3585 | 1993-08-03 | 3.0 | |
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2016 | 1995-07-14 | Unknown | |
-| [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2438 | 1994-08-17 | Unknown | Execution: superplay-lib/Install_Libs.script, InstallerLG d6bb9f9. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.". |
+| [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2438 | 1994-08-17 | Unknown | Execution: superplay-lib/Install_Libs.script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.". |
 | [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | Unknown | PASS (2026-12-06) | 1904 | 1999-06-27 | SuperToto_New Demo Version 1.8 | |
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | Unknown | PASS (2026-12-06) | 2544 | 2001-01-31 | SuperToto_New Demo Version 1.9.3 | |
 | [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | Unknown | PASS (2026-12-06) | 1764 | 1999-07-02 | Unknown | |
