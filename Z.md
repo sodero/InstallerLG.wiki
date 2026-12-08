@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [Z100](http://aminet.net/disk/misc/Z100.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 3209 | 1998-07-18 | 1.5 | |
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | Unknown | PASS (2026-12-06) | 2824 | 1997-02-14 | Unknown | |
-| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | Unknown | PASS (2026-12-06) | 2096 | 1995-10-20 | Unknown | |
+| [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2096 | 1995-10-20 | Unknown | |
 | [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | Unknown | PASS (2026-12-06) | 2149 | 2024-04-30 | 1.0.0 | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2481 | 1994-12-01 | 1.0c | |
 | [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | Unknown | PASS (2026-12-06) | 2373 | 2025-04-21 | 1.71 | |
