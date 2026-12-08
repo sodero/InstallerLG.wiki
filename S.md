@@ -5,7 +5,7 @@
 | [SCANdalItaCat](http://aminet.net/driver/other/SCANdalItaCat.lha) | Unknown | PASS (2026-12-06) | 2107 | 2025-05-17 | 1.0 | |
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | PASS (2020-03-31) | PASS (2026-12-06) | 3032 | 2026-11-11 | 1.1 | |
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2863 | 1996-10-17 | Unknown | |
-| [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | Unknown | PASS (2026-12-06) | 2316 | 1997-12-24 | 0.1 | |
+| [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2316 | 1997-12-24 | 0.1 | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | Unknown | Unknown (2026-12-06) | 3981 | 1995-01-18 | Unknown | |
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 3135 | 1999-12-13 | 2.2 (27/11/99) | |
 | [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1985 | 2001-05-24 | 1.0 | Execution: sgrab1.14pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "sgrab.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/sgrab.catalog (1494 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
