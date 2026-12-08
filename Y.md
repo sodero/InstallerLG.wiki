@@ -17,7 +17,7 @@
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2407 | 2001-03-01 | 1.0 | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2359 | 1995-06-17 | 1.4 | |
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2805 | 1999-05-30 | Unknown | |
-| [yahzee](http://aminet.net/game/think/yahzee.lha) | Unknown | PASS (2026-12-06) | 2364 | 1998-07-25 | 2.4 | |
+| [yahzee](http://aminet.net/game/think/yahzee.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2364 | 1998-07-25 | 2.4 | Execution: yahzee/install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A Work:catalogs/dansk/yahzee.catalog (1154 bytes ----rwed); only in A Work:catalogs/nederlands/yahzee.catalog (1176 bytes ----rwed); only in A Work:catalogs/suomi/yahzee.catalog (1234 bytes ----rwed). |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2535 | 2016-08-18 | 2.4 | |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7037 | 1999-12-14 | Unknown | Execution: YamExpansion/InstallEng, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.". |
 | [yp](http://aminet.net/gfx/show/yp.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2993 | 1998-08-27 | Unknown | |
