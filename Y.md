@@ -11,7 +11,7 @@
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | Unknown | PASS (2026-12-06) | 7043 | 2014-04-19 | 2.9p1 | |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | Unknown | PASS (2026-12-06) | 2410 | 2001-04-18 | 1.0 | |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | Unknown | PASS (2026-12-06) | 2509 | 2002-07-13 | 1.0 | |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | Unknown | PASS (2026-12-06) | 2807 | 2002-05-11 | 2.7 | |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2807 | 2002-05-11 | 2.7 | |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2873 | 1999-03-19 | Unknown | |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2978 | 1996-04-30 | Unknown | |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2407 | 2001-03-01 | 1.0 | |
