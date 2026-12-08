@@ -150,6 +150,7 @@
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4684 | 2001-10-24 | Unknown | Execution: TitleShadow/InstallData/TitleShadow.Install, InstallerLG d4ad6bc. Line 123 is (showmedia 'iconpic' #iconpic 'upper_left' 'none' 1): (showmedia) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 123." and installs nothing. InstallerLG runs it and the rest of the script and installs (changed System:S/user-startup (content 1276 -> 1341 bytes)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions). |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | PASS (2020-07-18) | PASS (2026-12-06) | 2108 | 2002-06-09 | 0.04 | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | Unknown | PASS (2026-12-06) | 2421 | 2005-02-18 | 2.1 | |
+| [tp5-emb1.dms](http://aminet.net/demo/tp95/tp5-emb1.dms) | Unknown | PASS (2026-12-09) | 1856 | 1996-01-11 | Unknown | |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2180 | 1995-09-30 | Unknown | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | Unknown | Unknown | | | Unknown | |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | Unknown | PASS (2026-12-06) | 2276 | 1997-08-24 | Unknown | |
