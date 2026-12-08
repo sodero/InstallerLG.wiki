@@ -125,7 +125,7 @@
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | Unknown | PASS (2026-12-06) | 2353 | 2002-02-17 | Unknown | |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | Unknown | PASS (2026-12-06) | 5867 | 2002-09-22 | 3.0 | |
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | Unknown | PASS (2026-12-06) | 2857 | 1998-12-08 | Unknown | |
-| [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | Unknown | PASS (2026-12-06) | 2210 | 1995-12-03 | Unknown | |
+| [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2210 | 1995-12-03 | Unknown | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Graph2D/Graph2D.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Graph2D/Graph2DHistory.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | Unknown | PASS (2026-12-06) | 1881 | 1994-03-21 | Unknown | |
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | Unknown | PASS (2026-12-06) | 2156 | 2005-03-28 | 3.0 | |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | Unknown | PASS (2026-12-06) | 2474 | 2018-04-17 | 1.0 | |
