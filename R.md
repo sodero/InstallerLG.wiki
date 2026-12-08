@@ -65,7 +65,7 @@
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2247 | 2003-11-09 | 1.1 | |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | Unknown | PASS (2026-12-06) | 2092 | 1997-10-25 | 2.14 | |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | Unknown | PASS (2026-12-06) | 2418 | 1996-07-24 | 1.3 | |
-| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | Unknown | PASS (2026-12-06) | 3251 | 1994-08-31 | Unknown | |
+| [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3251 | 1994-08-31 | Unknown | |
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | PASS (2020-04-10) | PASS (2026-12-06) | 2708 | 2026-11-11 | 1.1 | |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | Unknown | PASS (2026-12-06) | 6179 | 1996-05-08 | 38.6 | |
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | Unknown | PASS (2026-12-06) | 1907 | 1998-05-03 | Unknown | |
