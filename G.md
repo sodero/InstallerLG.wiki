@@ -112,7 +112,7 @@
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | Unknown | PASS (2026-12-06) | 2081 | 1994-11-10 | Unknown | |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | Unknown | PASS (2026-12-06) | 2592 | 1995-10-13 | 1.2 | |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | Unknown | PASS (2026-12-06) | 2337 | 2019-12-23 | 1.13 | |
-| [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | Unknown | PASS (2026-12-06) | 2220 | 1997-10-21 | 0.10 | |
+| [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2220 | 1997-10-21 | 0.10 | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | Unknown | PASS (2026-12-06) | 2311 | 2000-02-02 | 6.1.3 | |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | PASS (2020-05-04) | PASS (2026-12-06) | 2428 | 2001-07-30 | 6.4 | |
 | [glUAE](http://aminet.net/misc/emu/glUAE.lha) | PASS (2020-07-01) | Unknown | | | Unknown | |
