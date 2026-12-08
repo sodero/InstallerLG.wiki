@@ -153,6 +153,7 @@
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | Unknown | PASS (2026-12-06) | 290 | 2026-10-13 | 1.0 | |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | Unknown | PASS (2026-12-06) | 3094 | 2024-01-03 | 5.6.0 | |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | Unknown | PASS (2026-12-06) | 3060 | 2024-03-02 | Unknown | |
+| [ApAssist.adf](http://aminet.net/text/hyper/ApAssist.adf) | Unknown | PASS (2026-12-09) | 6910 | 2008-06-10 | Unknown | |
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | Unknown | PASS (2026-12-06) | 5029 | 2021-01-21 | 2.03 | |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | Unknown | PASS (2026-12-06) | 3714 | 2023-08-08 | 3.20 | |
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | Unknown | PASS (2026-12-06) | 510 | 2026-08-30 | 1.0 | |
