@@ -67,7 +67,7 @@
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2275 | 1997-12-18 | 1.04 | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | Unknown | PASS (2026-12-06) | 2487 | 1999-02-02 | 3.2 | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 3504 | 2004-01-13 | 0.33 | |
-| [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1938 | 2001-03-24 | Unknown | Execution: LionKingAGA/Lion King Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "hf1:" in line 63.". |
+| [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1938 | 2001-03-24 | Unknown | Execution: LionKingAGA/Lion King Install, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "hf1:" in line 63.". |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | Unknown | PASS (2026-12-06) | 2399 | 1997-05-04 | 2.057 | |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2125 | 1994-09-27 | Unknown | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2196 | 1998-12-04 | Unknown | |
