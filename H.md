@@ -59,7 +59,7 @@
 | [HWP_XLSX](http://aminet.net/dev/hwood/HWP_XLSX.lha) | Unknown | PASS (2026-12-06) | 3256 | 2026-09-15 | 1.1 | |
 | [HWP_XML](http://aminet.net/dev/hwood/HWP_XML.lha) | Unknown | PASS (2026-12-06) | 3457 | 2026-06-08 | 2.1 | |
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | PASS (2018-10-17) | Unknown | | | Unknown | |
-| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | PASS (2020-04-10) | PASS (2026-12-06) | 6064 | 2026-05-11 | 1.1 | |
+| [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | Unknown | PASS (2026-12-06) | 6064 | 2026-05-11 | 1.1 | |
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | PASS (2018-10-17) | PASS (2026-12-06) | 7069 | 2023-05-22 | 1.2 | |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 7678 | 2026-03-02 | 2.1 | |
 | [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | Unknown | PASS (2026-12-06) | 3753 | 2024-06-03 | 1.0 | |
