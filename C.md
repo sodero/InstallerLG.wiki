@@ -212,7 +212,7 @@
 | [comic](http://aminet.net/biz/dbase/comic.lha) | PASS (2020-04-24) | PASS (2026-12-06) | 2630 | 1997-09-27 | 2.1 | |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | Unknown | PASS (2026-12-06) | 7657 | 1996-10-18 | Unknown | |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | Unknown | PASS (2026-12-06) | 8039 | 1995-02-06 | Unknown | |
-| [convertor](http://aminet.net/misc/math/convertor.lha) | Unknown | PASS (2026-12-06) | 5791 | 2000-01-07 | 2.80 | |
+| [convertor](http://aminet.net/misc/math/convertor.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 5791 | 2000-01-07 | 2.80 | Execution: Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:System/MUI/Locale/Catalogs/deutsch/convertor.catalog (9212 bytes ----rwed); only in A System:System/MUI/Locale/Catalogs/français/convertor.catalog (8930 bytes ----rwed); only in A System:System/MUI/Locale/Catalogs/italiano/convertor.catalog (8830 bytes ----rwed); only in A System:System/MUI/Locale/Catalogs/polski/convertor.catalog (8174 bytes ----rwed). |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | Unknown | PASS (2026-12-06) | 2850 | 2000-02-26 | V0.79 | |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | Unknown | PASS (2026-12-06) | 2549 | 1996-05-14 | Unknown | |
 | [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | Unknown | PASS (2026-12-06) | 2402 | 2005-02-18 | 2.0 | |
