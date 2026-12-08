@@ -91,7 +91,7 @@
 | [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | Unknown | PASS (2026-12-06) | 2503 | 1998-01-27 | Unknown | |
 | [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2609 | 1999-10-15 | Unknown | |
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1929 | 1997-07-11 | 2.50 | |
-| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | Unknown | PASS (2026-12-06) | 6403 | 1997-03-12 | Unknown | |
+| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6403 | 1997-03-12 | Unknown | |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | PASS (2020-04-10) | Unknown | | | Unknown | |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 2666 | 2020-04-17 | 1.1 | |
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | Unknown | PASS (2026-12-06) | 2488 | 1996-03-29 | Unknown | |
