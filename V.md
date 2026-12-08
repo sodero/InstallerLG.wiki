@@ -69,7 +69,7 @@
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | Unknown | PASS (2026-12-06) | 2531 | 2001-04-26 | Unknown | |
 | [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | Unknown | PASS (2026-12-06) | 6171 | 2025-09-28 | 0.9h patch2 | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | Unknown | PASS (2026-12-06) | 4205 | 2025-09-28 | 0.9h patch2 | |
-| [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | PASS (2020-03-12) | PASS (2026-12-06) | 4465 | 2025-09-28 | 0.9h patch2 | |
+| [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | Unknown | PASS (2026-12-06) | 4465 | 2025-09-28 | 0.9h patch2 | |
 | [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | Unknown | PASS (2026-12-06) | 3716 | 2022-04-17 | 0.9h patch 2 | |
 | [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | Unknown | PASS (2026-12-06) | 3741 | 2022-04-17 | 0.9h patch 2 | |
 | [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 12475 | 2022-06-19 | 0.9h patch3 | |
