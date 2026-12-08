@@ -350,7 +350,7 @@
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | PASS (2020-03-03) | PASS (2026-12-06) | 5781 | 2026-11-11 | 1.2 | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 8138 | 1997-01-10 | Unknown | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | Unknown | PASS (2026-12-06) | 2761 | 1997-05-17 | 0.5 | |
-| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | Unknown | PASS (2026-12-06) | 2827 | 1997-08-18 | 1.0 | |
+| [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2827 | 1997-08-18 | 1.0 | |
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 7671 | 1993-08-27 | Unknown | |
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | Unknown | PASS (2026-12-06) | 3870 | 2005-09-25 | 1.4 | |
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | Unknown | PASS (2026-12-06) | 11194 | 1997-12-24 | 3.00 | |
