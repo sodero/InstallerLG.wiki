@@ -198,7 +198,7 @@
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 11635 | 1994-06-03 | Unknown | |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 7783 | 2001-10-03 | 1.20 | |
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | Unknown | PASS (2026-12-06) | 11386 | 1997-09-17 | Unknown | |
-| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | Unknown | PASS (2026-12-06) | 9656 | 1993-07-29 | Unknown | |
+| [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9656 | 1993-07-29 | Unknown | |
 | [Action](http://aminet.net/util/misc/Action.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 12472 | 1998-12-09 | 1.0 | Execution: Action/Install Action, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Libs/Gui.Library (46948 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "Action.guide" in line 57.". Cause: line 57 copies Action.guide to (askdir ... (default "")), which at NOVICE is the script's own drawer, so the file onto itself. Commodore's Installer 43.3 stops there ("Couldn't copy file"); InstallerLG goes on and copies Gui.Library and FileID.library, the steps after it. |
 | [Activity](http://aminet.net/util/cdity/Activity.lha) | Unknown | PASS (2026-12-06) | 9213 | 1997-04-21 | Unknown | |
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | Unknown | PASS (2026-12-06) | 10306 | 2008-09-26 | 1.75b | |
