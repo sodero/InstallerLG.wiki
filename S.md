@@ -113,7 +113,7 @@
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2207 | 1995-06-28 | 2.0 | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2442 | 1997-03-28 | Unknown | |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | Unknown | PASS (2026-12-06) | 2508 | 1996-11-18 | 1.5 | |
-| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | PASS (2020-07-07) | Unknown (2026-12-06) | 7696 | 2026-09-04 | 1.6.0.06 | |
+| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | Unknown | Unknown (2026-12-06) | 7696 | 2026-09-04 | 1.6.0.06 | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | PASS (2023-01-28) | Unknown | | | Unknown | Fixed failure (getversion). |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1383 | 2001-10-21 | 1.0 | Execution: search1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Search.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Search.catalog (648 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1353 | 1997-01-06 | 0.8.2.3 | |
