@@ -3,7 +3,7 @@
 | [SAGADriver](http://aminet.net/driver/other/SAGADriver.lha) | Unknown | PASS (2026-12-06) | 1116 | 2026-03-12 | 3.4 | |
 | [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | Unknown | PASS (2026-12-06) | 2635 | 1996-06-05 | 37.11 | |
 | [SCANdalItaCat](http://aminet.net/driver/other/SCANdalItaCat.lha) | Unknown | PASS (2026-12-06) | 2107 | 2025-05-17 | 1.0 | |
-| [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | PASS (2020-03-31) | PASS (2026-12-06) | 3032 | 2026-11-11 | 1.1 | |
+| [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | Unknown | PASS (2026-12-06) | 3032 | 2026-11-11 | 1.1 | |
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2863 | 1996-10-17 | Unknown | |
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2316 | 1997-12-24 | 0.1 | |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | Unknown | Unknown (2026-12-06) | 3981 | 1995-01-18 | Unknown | |
