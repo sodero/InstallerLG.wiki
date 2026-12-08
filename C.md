@@ -200,7 +200,7 @@
 | [clamiga](http://aminet.net/dev/basic/clamiga.lha) | Unknown | Unknown (2026-12-06) | 892 | 2026-08-12 | 0.6 | |
 | [clamiga](http://aminet.net/dev/lang/clamiga.lha) | Unknown | Unknown (2026-12-06) | 1762 | 2026-10-07 | 0.11.0 | |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | Unknown | PASS (2026-12-06) | 4073 | 2002-05-05 | 4.40 | |
-| [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 8144 | 1997-04-06 | 39.4 | Execution: clidt/Install, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Classes/DataTypes/cli.datatype (2648 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.". |
+| [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8144 | 1997-04-06 | 39.4 | Execution: clidt/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.". |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | Unknown | PASS (2026-12-06) | 7971 | 2002-11-06 | Unknown | |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2794 | 2000-04-10 | 5.6 (09/04/2000) | |
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2319 | 1994-11-11 | Unknown | |
