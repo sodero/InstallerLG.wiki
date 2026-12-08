@@ -92,7 +92,7 @@
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown | Unknown (2026-12-06) | 2747 | 2013-05-13 | 0.1.6 | |
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | Unknown | PASS (2026-12-06) | 2420 | 2009-11-29 | 1.2 | |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1998 | 1996-01-02 | Unknown | |
-| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | PASS (2020-07-18) | PASS (2026-12-06) | 6153 | 2025-08-19 | 1.17 | |
+| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | Unknown | PASS (2026-12-06) | 6153 | 2025-08-19 | 1.17 | |
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | Unknown | PASS (2026-12-06) | 6431 | 1995-06-20 | Unknown | |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 7190 | 2008-01-03 | 1.6 | |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | Unknown | PASS (2026-12-06) | 1905 | 1999-02-09 | freeware,demo only, but you can | |
