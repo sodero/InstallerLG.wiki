@@ -10,7 +10,7 @@
 | [XModule34](http://aminet.net/mus/edit/XModule34.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2928 | 1995-06-21 | Unknown | |
 | [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | Unknown | PASS (2026-12-06) | 695 | 2026-07-21 | 1.0 | |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2457 | 1998-10-20 | Unknown | Execution: xopa/XOpa-Installation, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
-| [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | Unknown | PASS (2026-12-06) | 3312 | 2000-01-28 | Unknown | |
+| [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3312 | 2000-01-28 | Unknown | Execution: xopa/XOpa-Installation, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 15: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | Unknown | PASS (2026-12-06) | 2468 | 1995-11-25 | Unknown | |
 | [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2409 | 1995-05-19 | Unknown | |
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | Unknown | PASS (2026-12-06) | 3592 | 2000-04-13 | 1.8 | |
