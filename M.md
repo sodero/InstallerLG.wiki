@@ -122,7 +122,7 @@
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2759 | 1998-11-24 | 2.36 | |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | Unknown | PASS (2026-12-06) | 2076 | 1996-06-27 | Unknown | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2268 | 1996-07-20 | Unknown | |
-| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | Unknown | PASS (2026-12-06) | 2187 | 1996-01-22 | Unknown | |
+| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2187 | 1996-01-22 | Unknown | |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | PASS (2019-03-29) | Unknown | | | Unknown | |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | Unknown | PASS (2026-12-06) | 2175 | 1998-04-12 | Unknown | |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | Unknown | PASS (2026-12-06) | 2350 | 1998-02-09 | 1.0A | |
