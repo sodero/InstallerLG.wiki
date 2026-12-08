@@ -101,7 +101,7 @@
 | [FindPlus](http://aminet.net/util/dir/FindPlus.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 546 | 2026-11-15 | 1.1.2 | Execution: FindPlus/Install, InstallerLG 2e47acd. The script raises NOVICE with (user 1), which both Installers honour, and asks which catalogs to install (all by default). InstallerLG stops at line 227 with "Could not write to file 'LOCALE:Catalogs/deutsch/Find+.catalog'": on the rig LOCALE:'s deutsch drawer is only in its second directory, System:System/MUI/Locale (see man3801), leaving System:Find+ with Find and its icons. Commodore's Installer 43.3 gets past the catalogs without an error and goes on to the next question, (askbool "Install the XCourier font in FONTS:?"), where the rig has no Yes/No button, so its run timed out and its full result is not known. |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2410 | 1997-08-10 | Unknown | |
 | [Fitz](http://aminet.net/comm/tcp/Fitz.lha) | Unknown | PASS (2026-12-06) | 1502 | 2026-11-03 | 2.3 | |
-| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | Unknown | PASS (2026-12-06) | 2291 | 2002-05-25 | 2.0 (30.08.2001) | |
+| [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2291 | 2002-05-25 | 2.0 (30.08.2001) | |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2230 | 1997-08-09 | Unknown | |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | Unknown | PASS (2026-12-06) | 2927 | 2011-12-24 | 0.15 | |
 | [FlashMandelNG_OS4](http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha) | Unknown | PASS (2026-12-06) | 10537 | 2026-10-19 | 5.5 (19/10/2026) | |
