@@ -28,7 +28,7 @@
 | [IFX](http://aminet.net/util/cdity/IFX.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2556 | 1998-02-27 | 2.38 | |
 | [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | Unknown | PASS (2026-12-06) | 2259 | 1997-06-25 | Unknown | |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | Unknown | PASS (2026-12-06) | 2123 | 1997-06-25 | Unknown | |
-| [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | Unknown | PASS (2026-12-06) | 2068 | 2002-08-06 | 1.1 | |
+| [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2068 | 2002-08-06 | 1.1 | Execution: iicopier2.0pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "IconImageCopier.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/IconImageCopier.catalog (2152 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2370 | 1996-08-22 | 0.99c (beta) | |
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | Unknown | PASS (2026-12-06) | 2734 | 2002-12-15 | 37.20 | |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | Unknown | PASS (2026-12-06) | 2031 | 1996-04-24 | Unknown | |
