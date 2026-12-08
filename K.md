@@ -8,7 +8,7 @@
 | [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | Unknown | PASS (2026-12-06) | 663 | 2026-10-10 | 1.0 | |
 | [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | Unknown | PASS (2026-12-06) | 627 | 2026-10-27 | 2.0 | |
 | [KVICEr4](http://aminet.net/misc/emu/KVICEr4.lha) | Unknown | PASS (2026-12-06) | 616 | 2026-10-31 | 4.0 | |
-| [KViceItaCat](http://aminet.net/misc/emu/KViceItaCat.lha) | Unknown | PASS (2026-12-06) | 161 | 2026-11-24 | 1.0 | |
+| [KViceItaCat](http://aminet.net/misc/emu/KViceItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 161 | 2026-11-24 | 1.0 | |
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2379 | 2002-06-10 | Unknown | |
 | [Kens-Labyrinth](http://aminet.net/game/shoot/Kens-Labyrinth.lha) | Unknown | PASS (2026-12-06) | 765 | 2026-10-01 | 4.4.0 | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2029 | 1998-02-05 | 0.6 | |
