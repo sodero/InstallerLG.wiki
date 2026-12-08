@@ -174,7 +174,7 @@
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2020 | 1996-05-12 | 2.2 | |
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2535 | 2002-01-05 | Unknown | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2891 | 2000-12-17 | V1.0 | |
-| [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | Unknown | PASS (2026-12-06) | 4278 | 2000-04-19 | 1.1 | |
+| [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4278 | 2000-04-19 | 1.1 | |
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | Unknown | PASS (2026-12-06) | 3720 | 2001-11-01 | Unknown | |
 | [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | Unknown | PASS (2026-12-06) | 4449 | 2025-04-21 | 40.7.1 | |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | Unknown | Unknown | | | Unknown | |
