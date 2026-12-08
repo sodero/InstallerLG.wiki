@@ -129,7 +129,7 @@
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | Unknown | PASS (2026-12-06) | 2055 | 1998-07-09 | 1.1 | |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | Unknown | PASS (2026-12-06) | 1997 | 1998-07-09 | 1.1 | |
 | [Shania](http://aminet.net/util/wb/Shania.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2175 | 1999-05-02 | Unknown | |
-| [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | Unknown | PASS (2026-12-06) | 2053 | 2021-04-11 | 1.0 | |
+| [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2053 | 2021-04-11 | 1.0 | |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2004 | 1996-04-09 | 1.3 | |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2599 | 2000-02-08 | Unknown | |
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | Unknown | PASS (2026-12-06) | 2273 | 2002-02-08 | Unknown | |
