@@ -170,7 +170,7 @@
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | PASS (2019-12-27) | Unknown | | | Unknown | |
 | [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2562 | 2006-02-03 | 13.2 | |
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | Unknown | PASS (2026-12-06) | 2818 | 2006-02-03 | 13.2 | |
-| [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | Unknown | PASS (2026-12-06) | 2470 | 2001-12-17 | 3.1 | |
+| [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2470 | 2001-12-17 | 3.1 | |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | Unknown | PASS (2026-12-06) | 4436 | 2007-03-24 | 1.3 | |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | Unknown | PASS (2026-12-06) | 2137 | 1996-11-25 | 1.1 | |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2354 | 1995-06-16 | Unknown | |
