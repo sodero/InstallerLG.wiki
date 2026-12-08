@@ -41,7 +41,7 @@
 | [CV101](http://aminet.net/util/boot/CV101.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2106 | 1995-08-14 | 1.01 | |
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2256 | 2002-11-06 | 2.2 (03.11.02) | |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | PASS (2020-04-22) | PASS (2026-12-06) | 2187 | 1996-11-15 | 1.3 | |
-| [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2283 | 1998-02-25 | Unknown | |
+| [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2283 | 1998-02-25 | Unknown | |
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2320 | 1998-11-17 | Unknown | |
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1917 | 1999-05-24 | 3.12 | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | Unknown | PASS (2026-12-06) | 7752 | 2000-09-11 | Unknown | |
