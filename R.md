@@ -69,7 +69,7 @@
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | PASS (2020-04-10) | PASS (2026-12-06) | 2708 | 2026-11-11 | 1.1 | |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | Unknown | PASS (2026-12-06) | 6179 | 1996-05-08 | 38.6 | |
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | Unknown | PASS (2026-12-06) | 1907 | 1998-05-03 | Unknown | |
-| [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | Unknown | PASS (2026-12-06) | 274 | 2026-11-09 | 1.0 | |
+| [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 274 | 2026-11-09 | 1.0 | Execution: RoadShowItaCat/Install_RoadShowItaCat, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:System/MUI/Locale/Catalogs/italiano/bsdsocket.catalog (11572 bytes ----rw-d); only in A System:System/MUI/Locale/Catalogs/italiano/ppp-ethernet.catalog (14988 bytes ----rw-d); only in A System:System/MUI/Locale/Catalogs/italiano/ppp-serial.catalog (14074 bytes ----rw-d); only in A System:System/MUI/Locale/Catalogs/italiano/roadshow.catalog (30484 bytes ----rw-d); only in A System:System/MUI/Locale/Catalogs/italiano/usergroup.catalog (3060 bytes ----rw-d). |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | PASS (2019-11-11) | Unknown | | | Unknown | |
 | [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2970 | 2023-04-29 | 1.18 | |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | Unknown | PASS (2026-12-06) | 2415 | 2000-02-26 | 1.0 | |
