@@ -84,7 +84,7 @@
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2040 | 2001-12-17 | 2.94 | |
 | [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | PASS (2020-10-22) | PASS (2026-12-06) | 2039 | 1998-03-29 | Unknown | |
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | Unknown | PASS (2026-12-06) | 1980 | 1997-08-09 | 1.2 | |
-| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | Unknown | PASS (2026-12-06) | 2240 | 1997-08-18 | 1.3 | Double application name in (startup). |
+| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2240 | 1997-08-18 | 1.3 | Double application name in (startup). Execution: Install_TragicWB, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/TragicWB (1764 bytes ----rwed); only in B System:Locale/Help/english/.info (564 bytes ----rw-d); only in B System:Locale/Help/english/TragicWB.guide (8992 bytes ----rwed); only in B System:Locale/Help/english/TragicWB.guide.info (1658 bytes ----rwed). Commodore's log ends with "Interpreter: Executing non-function in line 10.". |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | Unknown | PASS (2026-12-06) | 2293 | 1997-05-15 | 3.107 | |
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | Unknown | PASS (2026-12-06) | 1836 | 1999-10-15 | Unknown | |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 2305 | 2020-03-13 | 1.0 | |
