@@ -64,7 +64,7 @@
 | [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | PASS (2020-07-08) | PASS (2026-12-06) | 4847 | 2009-01-31 | 2.11 | |
 | [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | Unknown | PASS (2026-12-06) | 3279 | 2009-01-31 | 2.11 | |
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2308 | 1999-09-16 | Unknown | |
-| [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 8613 | 2026-09-07 | 9.37 | |
+| [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | Unknown | PASS (2026-12-06) | 8613 | 2026-09-07 | 9.37 | |
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 9612 | 2026-09-08 | 9.37 | |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | PASS (2019-02-17) | PASS (2026-12-06) | 12627 | 2026-09-07 | 9.37 | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | Unknown | PASS (2026-12-06) | 2051 | 1996-11-26 | 0.4 (beta) | |
