@@ -288,7 +288,7 @@
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 10207 | 1997-10-13 | 1.3 | |
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9874 | 1999-10-17 | 1.4 | |
 | [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 10433 | 2005-02-14 | V2.7 | |
-| [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | Unknown | PASS (2026-12-06) | 7984 | 1997-07-02 | Unknown | |
+| [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 7984 | 1997-07-02 | Unknown | Execution: AmigaTrainer_v23/Installer-Skript, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Locale/Catalogs/english/AT.catalog (6170 bytes ----rwed); only in A System:System/MUI/Locale/Catalogs/deutsch/AT.catalog (6830 bytes ----rwed). |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | Unknown | PASS (2026-12-06) | 7457 | 1998-06-09 | 5.20 | |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | Unknown | Unknown (2026-12-06) | 10327 | 1994-01-29 | Unknown | |
 | [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 14087 | 2001-12-03 | 4.00 (02.12.2001) | |
