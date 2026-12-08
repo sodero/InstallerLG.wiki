@@ -78,7 +78,7 @@
 | [Bush](http://aminet.net/util/cli/Bush.lha) | Unknown | PASS (2026-12-06) | 2493 | 1994-12-09 | Unknown | |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | Unknown | PASS (2026-12-06) | 3475 | 1995-01-16 | Unknown | |
 | [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2747 | 1997-02-07 | 1.0 | |
-| [backclock](http://aminet.net/util/time/backclock.lha) | Unknown | PASS (2026-12-06) | 8627 | 2003-04-27 | Unknown | |
+| [backclock](http://aminet.net/util/time/backclock.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8627 | 2003-04-27 | Unknown | |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 8568 | 1994-11-01 | Unknown | |
 | [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2443 | 2021-10-29 | 2.4 | |
 | [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | Unknown | PASS (2026-12-06) | 3872 | 2022-02-12 | 1.5 | |
