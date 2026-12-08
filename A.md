@@ -414,7 +414,7 @@
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | Unknown | PASS (2026-12-06) | 11894 | 1995-12-17 | Unknown | |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | Unknown | PASS (2026-12-06) | 10085 | 2001-12-30 | 2.2 | |
 | [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | Unknown | PASS (2026-12-06) | 8367 | 2000-07-06 | 1.71 | |
-| [amimus21](http://aminet.net/misc/misc/amimus21.lha) | Unknown | PASS (2026-12-06) | 6889 | 1995-04-01 | Unknown | |
+| [amimus21](http://aminet.net/misc/misc/amimus21.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6889 | 1995-04-01 | Unknown | |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | Unknown | PASS (2026-12-06) | 3057 | 1998-10-21 | Unknown | |
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | Unknown | PASS (2026-12-06) | 10170 | 1998-10-20 | 1.24 | |
 | [amirc](http://aminet.net/comm/irc/amirc.lha) | Unknown | PASS (2026-12-06) | 13869 | 2000-06-26 | 3.5 | |
