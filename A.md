@@ -45,7 +45,7 @@
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 9112 | 2000-01-04 | Unknown | |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | Unknown | PASS (2026-12-06) | 8914 | 2002-07-13 | Unknown | |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | Unknown | PASS (2026-12-06) | 13179 | 2003-09-14 | 0.24 | |
-| [AKCC](http://aminet.net/util/cli/AKCC.lha) | Unknown | PASS (2026-12-06) | 11077 | 2008-09-15 | 6.8 (13.9.2008) | |
+| [AKCC](http://aminet.net/util/cli/AKCC.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 11077 | 2008-09-15 | 6.8 (13.9.2008) | Execution: Install_AKCC.script, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Libs/akccplus.library (9352 bytes ----rwed). |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 4210 | 1996-09-18 | 1.1 | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | Unknown | PASS (2026-12-06) | 6816 | 1992-12-03 | Unknown | |
 | [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | Unknown | PASS (2026-12-06) | 1867 | 1994-10-31 | Unknown | |
