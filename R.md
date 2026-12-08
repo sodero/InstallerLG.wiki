@@ -43,7 +43,7 @@
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | Unknown | PASS (2026-12-06) | 2126 | 1995-05-16 | Unknown | |
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | Unknown | PASS (2026-12-06) | 2079 | 1996-06-21 | 0.67 | |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | Unknown | PASS (2026-12-06) | 1835 | 2002-08-04 | 1.0 | |
-| [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | Unknown | PASS (2026-12-06) | 2425 | 2021-01-19 | 1.5 | |
+| [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2425 | 2021-01-19 | 1.5 | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | Unknown | PASS (2026-12-06) | 2437 | 1996-12-06 | v4 | |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1877 | 1996-11-20 | Unknown | |
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2198 | 1996-06-24 | Unknown | |
