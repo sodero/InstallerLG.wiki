@@ -118,7 +118,7 @@
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | Unknown | PASS (2026-12-06) | 2142 | 2000-05-19 | 0.4 | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 4423 | 1997-08-09 | Unknown | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | Unknown | PASS (2026-12-06) | 3078 | 1995-06-21 | Unknown | |
-| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | Unknown | PASS (2026-12-06) | 1454 | 2001-10-21 | 1.0 | |
+| [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1454 | 2001-10-21 | 1.0 | Execution: muisearch1.3pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "MUISearch.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/MUISearch.catalog (1128 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | Unknown | PASS (2026-12-06) | 2759 | 1998-11-24 | 2.36 | |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | Unknown | PASS (2026-12-06) | 2076 | 1996-06-27 | Unknown | |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2268 | 1996-07-20 | Unknown | |
