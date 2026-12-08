@@ -22,7 +22,7 @@
 | [Ucode](http://aminet.net/text/show/Ucode.lha) | PASS (2022-05-16) | PASS (2026-12-06) | 2727 | 2002-03-24 | Unknown | |
 | [UmutTarlalari](http://aminet.net/game/patch/UmutTarlalari.lha) | Unknown | PASS (2026-12-06) | 151 | 2026-11-24 | 1.0 | |
 | [UnRAR_FR](http://aminet.net/util/arc/UnRAR_FR.lha) | Unknown | PASS (2026-12-06) | 2537 | 2020-12-11 | 5.90 | |
-| [UniView](http://aminet.net/util/sys/UniView.lha) | Unknown | PASS (2026-12-06) | 2608 | 1998-02-17 | 40.4 | |
+| [UniView](http://aminet.net/util/sys/UniView.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2608 | 1998-02-17 | 40.4 | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2564 | 1997-06-06 | 1.8 | |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | Unknown | PASS (2026-12-06) | 2431 | 1999-09-10 | 1.6 | |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2490 | 2000-07-05 | Unknown | |
