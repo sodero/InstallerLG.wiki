@@ -48,7 +48,7 @@
 | [PPAGE4-41UPDT](http://aminet.net/text/dtp/PPAGE4-41UPDT.lha) | Unknown | PASS (2026-12-06) | 2103 | 2020-09-23 | Unknown | |
 | [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 2447 | 2016-01-17 | 2.0 Beta | |
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | Unknown | PASS (2026-12-06) | 1978 | 1993-05-14 | Unknown | |
-| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | Unknown | PASS (2026-12-06) | 2409 | 1996-04-04 | Unknown | |
+| [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2409 | 1996-04-04 | Unknown | |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2124 | 2000-09-11 | 3.0 | |
 | [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 4142 | 1994-02-21 | Unknown | |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2958 | 2017-08-31 | 6.18 | |
