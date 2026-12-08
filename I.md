@@ -155,7 +155,7 @@
 | [iris](http://aminet.net/comm/mail/iris.lha) | Unknown | PASS (2026-12-06) | 2814 | 2000-12-03 | 2.3 | |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | Unknown | PASS (2026-12-06) | 2201 | 1995-09-22 | Unknown | |
 | [irslave](http://aminet.net/util/misc/irslave.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2253 | 1997-04-04 | 2.00 | |
-| [isomount](http://aminet.net/util/rexx/isomount.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 8234 | 2026-07-26 | 3.3.9 | Execution: Isomount33/Installsoftware, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B assign isomountinst: System:C; only in B assign isoinst: Rig:pkg/Isomount33. Cause: The script makes isoinst: and isomountinst: and removes both at the end with (makeassign "isoinst" (safe)) and (makeassign "isomountinst" (safe)). Commodore's Installer 43.3 removes them; InstallerLG removes an assign only if h_exists(name) (src/file.c, n_makeassign), and with the name as given, without a colon, that looks for a file of that name in the current drawer, finds none and leaves the assigns in place. As in NewHomer, EV30F and CDG001. |
+| [isomount](http://aminet.net/util/rexx/isomount.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8234 | 2026-07-26 | 3.3.9 | |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | Unknown | Unknown (2026-12-06) | 1964 | 1992-11-20 | Unknown | |
 | [itacats](http://aminet.net/util/misc/itacats.lha) | Unknown | PASS (2026-12-06) | 2294 | 1997-04-09 | 1.5 | |
 | [ivdemo](http://aminet.net/gfx/misc/ivdemo.lha) | Unknown | PASS (2026-12-06) | 2067 | 2020-08-15 | Unknown | |
