@@ -73,7 +73,7 @@
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | Unknown | PASS (2026-12-06) | 2001 | 1999-10-28 | Unknown | |
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3433 | 2001-03-24 | Unknown | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 2770 | 2018-09-17 | 53.1 | |
-| [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | Unknown | PASS (2026-12-06) | 2004 | 1995-02-23 | Unknown | |
+| [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2004 | 1995-02-23 | Unknown | |
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2526 | 2007-11-03 | 1.1 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WBMP.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1759 | 1998-05-06 | Unknown | |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | Unknown | PASS (2026-12-06) | 2480 | 1998-09-24 | Unknown | |
