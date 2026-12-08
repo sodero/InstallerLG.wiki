@@ -49,7 +49,7 @@
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2373 | 2001-04-17 | 1.0 | Execution: blackirc1.1pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BlackIRC.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BlackIRC.catalog (6424 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 2456 | 1997-12-05 | Unknown | |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | Unknown | PASS (2026-12-06) | 10721 | 1997-12-04 | 1.1a | |
-| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | Unknown | PASS (2026-12-06) | 7551 | 1993-08-17 | Unknown | |
+| [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7551 | 1993-08-17 | Unknown | |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | PASS (2020-11-04) | PASS (2026-12-06) | 9217 | 1997-05-28 | 2.30 | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 9165 | 1997-03-15 | 1.12 | |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | Unknown | PASS (2026-12-06) | 10127 | 2008-12-05 | 41.19/r70a | |
