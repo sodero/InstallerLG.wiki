@@ -255,7 +255,7 @@
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2262 | 1999-06-17 | Unknown | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2031 | 1994-02-21 | Unknown | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2158 | 1999-10-13 | Unknown | |
-| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | Unknown | PASS (2026-12-06) | 2573 | 1998-03-08 | V1.0 | |
+| [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2573 | 1998-03-08 | V1.0 | Execution: MyMenu.Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2833 | 2003-01-01 | 0.5 | |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | PASS (2020-07-30) | Unknown (2026-12-06) | 4979 | 2021-10-27 | v1.07 | |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2054 | 1997-10-14 | Unknown | Execution: Install/Installerscript, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B RAM:Mod2Sample (dir ----rwed); only in B RAM:Mod2Sample.info (564 bytes ----rw-d); only in B RAM:Mod2Sample/Help (dir ----rwed); only in B RAM:Mod2Sample/Help.info (564 bytes ----rw-d); only in B RAM:Mod2Sample/Icons (dir ----rwed); only in B RAM:Mod2Sample/Icons.info (564 bytes ----rw-d); only in B RAM:Mod2Sample/Mod2Sample (82988 bytes ----rwed); only in B RAM:Mod2Sample/Mod2Sample.info (788 bytes ----rwed). |
