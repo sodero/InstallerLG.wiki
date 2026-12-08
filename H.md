@@ -70,7 +70,7 @@
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | Unknown | PASS (2026-12-06) | 1938 | 2001-03-24 | Unknown | |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | Unknown | PASS (2026-12-06) | 2399 | 1997-05-04 | 2.057 | |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2125 | 1994-09-27 | Unknown | |
-| [Henry](http://aminet.net/comm/irc/Henry.lha) | Unknown | PASS (2026-12-06) | 2196 | 1998-12-04 | Unknown | |
+| [Henry](http://aminet.net/comm/irc/Henry.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2196 | 1998-12-04 | Unknown | |
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | Unknown | PASS (2026-12-06) | 682 | 2026-11-22 | 1.6 | |
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2569 | 2022-12-05 | 1.0.2 | Execution: HexSee/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes). |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | Unknown | PASS (2026-12-06) | 2320 | 2024-02-21 | 1.1 | |
