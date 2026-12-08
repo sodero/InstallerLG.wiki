@@ -159,7 +159,7 @@
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | PASS (2020-09-30) | PASS (2026-12-06) | 8784 | 1996-07-10 | 1.20 | |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | Unknown | PASS (2026-12-06) | 2237 | 1995-07-09 | Unknown | |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | Unknown | PASS (2026-12-06) | 2677 | 1995-06-24 | Unknown | |
-| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | Unknown | PASS (2026-12-06) | 2412 | 2002-03-11 | 0.91 | |
+| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2412 | 2002-03-11 | 0.91 | |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | Unknown | PASS (2026-12-06) | 4673 | 2001-06-03 | 6.0m | |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | Unknown | PASS (2026-12-06) | 2145 | 1995-03-20 | Unknown | |
 | [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | Unknown | PASS (2026-12-06) | 2051 | 2022-11-17 | 1.5 (06 Nov 2022) | |
