@@ -301,7 +301,7 @@
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3455 | 2008-07-03 | 1.5 | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | PASS (2020-10-22) | PASS (2026-12-06) | 2146 | 1998-12-16 | Unknown | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2233 | 1995-04-05 | Unknown | |
-| [sdate10](http://aminet.net/util/boot/sdate10.lha) | Unknown | PASS (2026-12-06) | 2123 | 1999-03-21 | 1.0 | |
+| [sdate10](http://aminet.net/util/boot/sdate10.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2123 | 1999-03-21 | 1.0 | |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | Unknown | PASS (2026-12-06) | 2622 | 2002-05-24 | 2.18 beta | |
 | [select18](http://aminet.net/util/cli/select18.lha) | Unknown | PASS (2026-12-06) | 2186 | 1997-07-29 | 1.8 | |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2325 | 2001-01-24 | 40.18 | |
