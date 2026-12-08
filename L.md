@@ -74,7 +74,7 @@
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2120 | 1996-10-18 | 1.0 | |
 | [Lupa](http://aminet.net/util/cdity/Lupa.lha) | Unknown | PASS (2026-12-06) | 588 | 2026-11-27 | 1.1.12 | |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2107 | 2002-08-06 | 1.1 | |
-| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 7781 | 2022-05-01 | 1.01 | |
+| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | Unknown | PASS (2026-12-06) | 7781 | 2022-05-01 | 1.01 | |
 | [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2321 | 1994-09-16 | Unknown | |
 | [lazymines](http://aminet.net/game/think/lazymines.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2458 | 1998-12-19 | 3.2 | |
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2343 | 2016-08-18 | 3.2 | |
