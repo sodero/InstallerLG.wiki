@@ -31,7 +31,7 @@
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 2564 | 1996-09-01 | Unknown | |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | Unknown | PASS (2026-12-06) | 1995 | 1999-04-20 | 2.01 | |
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | Unknown | PASS (2026-12-06) | 2160 | 1999-04-19 | 2.0 | |
-| [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | Unknown | PASS (2026-12-06) | 2337 | 1995-06-28 | Unknown | |
+| [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2337 | 1995-06-28 | Unknown | Execution: EasyVideo/Install-EasyVideo, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B assign VideoInstallDisk: Rig:pkg/EasyVideo. |
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | Unknown | PASS (2026-12-06) | 2516 | 2007-09-23 | 1.0 | |
 | [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | Unknown | PASS (2026-12-06) | 2902 | 2007-05-03 | Berruguete | |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2547 | 2007-04-04 | 1.00 | |
