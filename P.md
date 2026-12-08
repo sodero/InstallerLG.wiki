@@ -231,7 +231,7 @@
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | Unknown | PASS (2026-12-06) | 5912 | 2007-02-19 | 0.9d | |
 | [ppcrack.i386-aros](http://aminet.net/util/crypt/ppcrack.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2082 | 2021-01-28 | 1.0a | |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2197 | 1996-02-13 | Unknown | |
-| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | Unknown | PASS (2026-12-06) | 2112 | 1998-08-12 | 2.1 | |
+| [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2112 | 1998-08-12 | 2.1 | |
 | [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6499 | 2008-06-29 | 3.5 | |
 | [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | Unknown | PASS (2026-12-06) | 1863 | 1997-04-16 | Unknown | |
 | [preferences](http://aminet.net/util/libs/preferences.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2620 | 2000-08-24 | 39.7 | |
