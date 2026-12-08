@@ -9,7 +9,7 @@
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 9125 | 2003-04-19 | Unknown | README isn't shown. Only images are supported by (showmedia) |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | Unknown | PASS (2026-12-06) | 2108 | 1996-10-10 | v1.0 | |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | Unknown | PASS (2026-12-06) | 2118 | 1997-06-11 | 1.00 | |
-| [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | Unknown | PASS (2026-12-06) | 2640 | 2026-10-05 | 1.10 | |
+| [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2640 | 2026-10-05 | 1.10 | |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | PASS (2020-02-05) | Unknown | | | Unknown | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | Unknown | PASS (2026-12-06) | 2258 | 1995-04-11 | Unknown | |
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | Unknown | PASS (2026-12-06) | 2065 | 1995-01-29 | Unknown | |
