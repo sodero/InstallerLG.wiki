@@ -45,7 +45,7 @@
 | [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | Unknown | PASS (2026-12-06) | 4016 | 2024-10-01 | 2.1 | |
 | [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | Unknown | PASS (2026-12-06) | 8497 | 2023-12-11 | 2.2 | |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | PASS (2018-10-21) | Unknown | | | Unknown | |
-| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | PASS (2018-10-20) | PASS (2026-12-06) | 8706 | 2020-12-08 | 1.3 | |
+| [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | Unknown | PASS (2026-12-06) | 8706 | 2020-12-08 | 1.3 | |
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | PASS (2018-10-20) | PASS (2026-12-06) | 10815 | 2024-09-11 | 2.2a | |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 8447 | 2020-09-28 | 1.1 | |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | PASS (2018-10-18) | PASS (2026-12-06) | 7919 | 2024-09-21 | 2.0 | |
