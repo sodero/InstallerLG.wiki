@@ -50,7 +50,7 @@
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2056 | 2003-01-26 | 1.0 | |
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2221 | 1997-04-27 | 4.3 | |
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2293 | 1996-06-06 | Unknown | |
-| [Login](http://aminet.net/comm/irc/Login.lha) | Unknown | PASS (2026-12-06) | 1904 | 2002-11-06 | Unknown | |
+| [Login](http://aminet.net/comm/irc/Login.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1904 | 2002-11-06 | Unknown | |
 | [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | Unknown | PASS (2026-12-06) | 419 | 2026-11-21 | 1.5 (14.11.2026) | |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | Unknown | PASS (2026-12-06) | 2563 | 2000-06-10 | Unknown | |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2012 | 1997-05-21 | v1.04 | |
