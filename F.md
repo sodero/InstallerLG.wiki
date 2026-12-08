@@ -152,7 +152,7 @@
 | [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2057 | 1997-12-24 | Unknown | |
 | [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | Unknown | PASS (2026-12-06) | 2766 | 2014-04-06 | 0.19 | |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | Unknown | PASS (2026-12-06) | 2169 | 1999-02-02 | Unknown | |
-| [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | Unknown | PASS (2026-12-06) | 3252 | 2009-03-27 | 1.8 | |
+| [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3252 | 2009-03-27 | 1.8 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/FLIC.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [flite_device](http://aminet.net/mus/misc/flite_device.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3611 | 2013-01-26 | 53.1 | |
 | [flm232](http://aminet.net/misc/misc/flm232.lha) | Unknown | PASS (2026-12-06) | 1934 | 2000-07-22 | 2.32 | |
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | Unknown | PASS (2026-12-06) | 1986 | 1993-10-14 | Unknown | |
