@@ -211,7 +211,7 @@
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | Unknown | PASS (2026-12-06) | 2812 | 2002-05-05 | 1.20 | |
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2220 | 1999-03-08 | 1.8 | |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2120 | 1996-03-29 | 1.45 | |
-| [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | Unknown | PASS (2026-12-06) | 2216 | 1998-09-19 | V2.33 | |
+| [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2216 | 1998-09-19 | V2.33 | Execution: StartupControl_V2.33/Install english, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "StartupControl_eng.guide" in line 59.". |
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | Unknown | PASS (2026-12-06) | 2190 | 1995-02-07 | Unknown | |
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2205 | 1997-10-23 | 2.1a (minor update) | |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | Unknown | PASS (2026-12-06) | 2488 | 1997-11-18 | 40.1 | |
