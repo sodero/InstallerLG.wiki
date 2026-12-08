@@ -217,7 +217,7 @@
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 2431 | 2003-08-17 | Unknown | |
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | Unknown | PASS (2026-12-06) | 2928 | 1997-11-10 | 1.2 | |
 | [MimePrefsItaCat](http://aminet.net/comm/misc/MimePrefsItaCat.lha) | Unknown | PASS (2026-12-06) | 245 | 2026-11-23 | 1.0 | |
-| [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | Unknown | PASS (2026-12-06) | 2150 | 1996-08-05 | $VERS:1.21 Compiled 04-Aug-1996 | |
+| [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2150 | 1996-08-05 | $VERS:1.21 Compiled 04-Aug-1996 | |
 | [Mine](http://aminet.net/game/think/Mine.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2289 | 1994-01-25 | Unknown | |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | Unknown | PASS (2026-12-06) | 2016 | 1998-03-02 | Unknown | |
 | [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | Unknown | PASS (2026-12-06) | 843 | 2026-09-06 | 1.3.3 | |
