@@ -72,7 +72,7 @@
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2125 | 1994-09-27 | Unknown | |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2196 | 1998-12-04 | Unknown | |
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | Unknown | PASS (2026-12-06) | 682 | 2026-11-22 | 1.6 | |
-| [HexSee](http://aminet.net/util/misc/HexSee.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2569 | 2022-12-05 | 1.0.2 | Execution: HexSee/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes). Cause: the icon is copied with (infos) (noposition). Both Installers rewrite it with no position; Commodore's Installer 43.3 also gives it an empty tool-type list (4 bytes, the list's terminator) where the source has none, and InstallerLG keeps none. The icons mean the same to Workbench (probe state/probe-icons, 2026-12-08). |
+| [HexSee](http://aminet.net/util/misc/HexSee.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2569 | 2022-12-05 | 1.0.2 | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | Unknown | PASS (2026-12-06) | 2320 | 2024-02-21 | 1.1 | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2529 | 1997-06-15 | V1R0 | |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | Unknown | PASS (2026-12-06) | 2244 | 2000-04-20 | 1.6r | |
