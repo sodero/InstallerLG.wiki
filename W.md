@@ -97,7 +97,7 @@
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | Unknown | PASS (2026-12-06) | 2844 | 2002-10-13 | Unknown | |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | Unknown | PASS (2026-12-06) | 1985 | 1998-05-08 | Unknown | |
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | Unknown | PASS (2026-12-06) | 2601 | 1995-07-08 | Unknown | |
-| [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | Unknown | PASS (2026-12-06) | 2151 | 1996-03-29 | Unknown | |
+| [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2151 | 1996-03-29 | Unknown | |
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2209 | 1997-09-08 | Unknown | |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | Unknown | PASS (2026-12-06) | 1943 | 1995-08-08 | Unknown | |
 | [wordcount.i386-aros](http://aminet.net/util/cli/wordcount.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2163 | 2021-01-25 | 37.10 | |
