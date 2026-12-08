@@ -322,7 +322,7 @@
 | [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | Unknown | PASS (2026-12-06) | 3100 | 2006-01-19 | 1.3.34 | |
 | [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 12611 | 2000-04-10 | 2.2 | |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8150 | 1996-01-30 | Unknown | |
-| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 7345 | 1997-03-11 | 0.78a | Execution: AppISizer_0.78a/Install/Install_AppISizer, InstallerLG 2e47acd. Both finish (rc 0) and install AppISizer alike, except its catalogs: (copyfiles (source "/Catalogs/dansk/appisizer.catalog") (dest "LOCALE:Catalogs/dansk") (optional "nofail")), and the same for deutsch and français. These drawers exist only in LOCALE:'s second directory, System:System/MUI/Locale. Commodore's Installer 43.3 writes all three there (874, 1112 and 1062 bytes); InstallerLG writes none and nofail hides it (see man3801). |
+| [AppISizer](http://aminet.net/util/app/AppISizer.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7345 | 1997-03-11 | 0.78a | |
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 6589 | 1995-12-27 | 1.1 | |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | Unknown | PASS (2026-12-06) | 7706 | 1995-05-19 | Unknown | |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 14327 | 2007-01-04 | 1.23 | |
