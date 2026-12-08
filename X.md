@@ -36,7 +36,7 @@
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | PASS (2021-09-15) | PASS (2026-12-06) | 4748 | 2001-05-15 | Unknown | |
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | Unknown | PASS (2026-12-06) | 2619 | 1994-11-30 | Unknown | |
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 4007 | 2014-08-26 | 1.2a | |
-| [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 20921 | 2003-10-18 | 1.38 / 39.15 | |
+| [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 20921 | 2003-10-18 | 1.38 / 39.15 | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3062 | 2014-09-12 | 53.7 | |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1987 | 1995-04-17 | Unknown | Execution: xfile/Install-XFile, InstallerLG b1d5aa3. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "XFile" in line 78.". |
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | PASS (2021-09-15) | PASS (2026-12-06) | 2366 | 1997-04-25 | 1.1 | |
