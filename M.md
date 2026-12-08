@@ -325,7 +325,7 @@
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | Unknown | PASS (2026-12-06) | 2044 | 2002-04-21 | Unknown | |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Unknown | Unknown (2026-12-06) | 2298 | 2000-05-17 | Unknown | |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | Unknown | PASS (2026-12-06) | 2028 | 1997-08-22 | 2.1 | |
-| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | Unknown | PASS (2026-12-06) | 3401 | 2007-08-06 | 20.5 | |
+| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3401 | 2007-08-06 | 20.5 | |
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | Unknown | PASS (2026-12-06) | 2016 | 1997-09-19 | 2.3 | |
 | [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | Unknown | PASS (2026-12-06) | 2164 | 1996-05-12 | Unknown | |
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | Unknown | FAIL (2026-12-06) | 2220 | 1996-10-04 | Unknown | Syntax: Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on. |
