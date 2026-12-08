@@ -18,7 +18,7 @@
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | Unknown | PASS (2026-12-06) | 3865 | 2012-02-17 | 46.00 demo (24.09.11) | |
 | [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | Unknown | PASS (2026-12-06) | 3680 | 2012-02-17 | 46.00 demo (24.09.11) | |
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | Unknown | PASS (2026-12-06) | 1903 | 1996-01-16 | Unknown | |
-| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | Unknown | PASS (2026-12-06) | 2164 | 1998-08-01 | Unknown | |
+| [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2164 | 1998-08-01 | Unknown | |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1834 | 1997-08-09 | Unknown | |
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | Unknown | PASS (2026-12-06) | 2358 | 2001-03-13 | 1.1 | |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2491 | 2001-05-10 | 1.0 | Execution: httpresume1.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "HTTPResume.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/HTTPResume.catalog (4598 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
