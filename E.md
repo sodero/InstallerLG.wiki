@@ -37,7 +37,7 @@
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | Unknown | PASS (2026-12-06) | 2547 | 2007-04-04 | 1.00 | |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | Unknown | PASS (2026-12-06) | 2830 | 2007-02-16 | GoyaSE | |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | Unknown | PASS (2026-12-06) | 2415 | 2006-11-12 | Goya | |
-| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | Unknown | PASS (2026-12-06) | 2476 | 2007-04-06 | 1.00 | |
+| [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2476 | 2007-04-06 | 1.00 | |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | Unknown | PASS (2026-12-06) | 2651 | 2007-03-12 | 3.04 | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | Unknown | PASS (2026-12-06) | 2414 | 2006-06-10 | Unknown | |
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | Unknown | PASS (2026-12-06) | 2226 | 1998-01-30 | Release 3 v3.046 | |
