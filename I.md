@@ -77,7 +77,7 @@
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | Unknown | PASS (2026-12-06) | 4792 | 1995-11-21 | Unknown | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | Unknown | PASS (2026-12-06) | 2195 | 1996-01-16 | Unknown | |
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2326 | 2020-04-12 | 1.0 | |
-| [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | Unknown | PASS (2026-12-06) | 6508 | 1996-03-09 | Unknown | |
+| [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6508 | 1996-03-09 | Unknown | |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2102 | 1997-02-23 | v1.24 | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2386 | 2006-04-20 | 1.0 | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | Unknown | PASS (2026-12-06) | 2604 | 1997-08-16 | 1.8c | |
