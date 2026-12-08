@@ -8,7 +8,7 @@
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | PASS (2018-10-31) | Unknown | | | Unknown | |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2618 | 1995-02-11 | Unknown | |
 | [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2632 | 1995-01-18 | Unknown | |
-| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | Unknown | PASS (2026-12-06) | 2606 | 1996-11-20 | Unknown | |
+| [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2606 | 1996-11-20 | Unknown | |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2278 | 1998-04-12 | Unknown | |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2471 | 1996-11-26 | 1.0 | |
 | [OctoControlSpeak](http://aminet.net/comm/misc/OctoControlSpeak.lha) | Unknown | PASS (2026-12-06) | 891 | 2026-07-21 | 0.4 | |
