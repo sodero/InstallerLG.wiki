@@ -150,7 +150,7 @@
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | Unknown | PASS (2026-12-06) | 2182 | 1997-03-21 | 3.0b | |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2969 | 1995-10-31 | 1.7 | |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | Unknown | PASS (2026-12-06) | 2023 | 1997-06-30 | 1.6 | |
-| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | Unknown | PASS (2026-12-06) | 1892 | 1997-06-30 | 1.7 | |
+| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1892 | 1997-06-30 | 1.7 | |
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | PASS (2019-07-07) | PASS (2026-12-06) | 6672 | 2020-10-11 | 1.11 | |
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | Unknown | PASS (2026-12-06) | 2355 | 2003-11-30 | 1.0 | |
 | [Doom64](http://aminet.net/game/shoot/Doom64.lha) | Unknown | PASS (2026-12-06) | 280 | 2026-11-29 | 1.0 | |
