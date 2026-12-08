@@ -281,7 +281,7 @@
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | Unknown | PASS (2026-12-06) | 3538 | 1999-11-17 | 0.36.8 | |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2292 | 1995-05-18 | Unknown | Execution: Man3.801/Install, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:System/MUI/Locale/Catalogs/deutsch/Man.catalog (1544 bytes ----rwed); only in A Work:Dir.man (2867 bytes ----rwed); only in A Work:DT2IFF.man (2006 bytes ----rwed); only in A Work:List.man (5373 bytes ----rwed); only in A Work:Man.man (1964 bytes ----rwed); only in A Work:Size.man (1244 bytes ----rwed); only in A Work:Wait.man (1002 bytes ----rwed); only in A Work:Which.man (1355 bytes ----rwed); only in A Work:Why.man (1097 bytes ----rwed). |
 | [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | Unknown | PASS (2026-12-06) | 2211 | 2000-05-20 | Unknown | |
-| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | Unknown | PASS (2026-12-06) | 2554 | 2000-05-17 | 1.42 | |
+| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2554 | 2000-05-17 | 1.42 | |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | Unknown | PASS (2026-12-06) | 1992 | 1997-08-22 | Unknown | |
 | [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 249 | 2026-11-15 | 1.0 | |
 | [mathx132](http://aminet.net/misc/math/mathx132.lha) | Unknown | PASS (2026-12-06) | 2246 | 1998-12-01 | Unknown | |
