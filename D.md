@@ -93,7 +93,7 @@
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2362 | 2002-11-06 | Unknown | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | PASS (2020-04-11) | PASS (2026-12-06) | 7276 | 1997-05-12 | Unknown | |
 | [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2915 | 1998-06-04 | 1.3 | |
-| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | Unknown | PASS (2026-12-06) | 4031 | 1999-10-19 | 1.4 | |
+| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4031 | 1999-10-19 | 1.4 | |
 | [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | Unknown | PASS (2026-12-06) | 7583 | 1997-06-27 | 1.0 | |
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8006 | 1995-03-23 | Unknown | |
 | [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | Unknown | PASS (2026-12-06) | 7782 | 1996-06-07 | Unknown | |
