@@ -58,7 +58,7 @@
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 1949 | 2000-07-05 | 2.01 | |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | Unknown | PASS (2026-12-06) | 2299 | 1996-01-11 | 1.0 | |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | PASS (2020-04-10) | PASS (2026-12-06) | 2495 | 2020-04-04 | 1.0 | |
-| [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | Unknown | PASS (2026-12-06) | 3870 | 2026-07-01 | 2.4 | |
+| [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3870 | 2026-07-01 | 2.4 | |
 | [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | Unknown | PASS (2026-12-06) | 339 | 2026-11-03 | 0.5 | |
 | [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | Unknown | PASS (2026-12-06) | 779 | 2026-11-08 | 1.3 | |
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | Unknown | PASS (2026-12-06) | 1147 | 2026-12-06 | 0.5 | |
