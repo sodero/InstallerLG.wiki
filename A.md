@@ -193,7 +193,7 @@
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | Unknown | PASS (2026-12-06) | 2662 | 1998-03-08 | 1.2 | |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | Unknown | PASS (2026-12-06) | 6635 | 1998-07-16 | 3.2DEMO | |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | Unknown | PASS (2026-12-06) | 8097 | 1996-02-27 | Unknown | |
-| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | Unknown | PASS (2026-12-06) | 9506 | 1997-12-24 | Unknown | |
+| [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 9506 | 1997-12-24 | Unknown | Execution: AZap/InstallAZap, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:System/MUI/Locale/Catalogs/deutsch/AZap.catalog (2802 bytes ----rwed). Commodore's log ends with "COPYLIB: Can't open file "/libs/reqtools.library20" in line 99.". |
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 2591 | 2001-01-09 | 1.05ß | |
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 11635 | 1994-06-03 | Unknown | |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 7783 | 2001-10-03 | 1.20 | |
