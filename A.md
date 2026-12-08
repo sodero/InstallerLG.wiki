@@ -199,7 +199,7 @@
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 7783 | 2001-10-03 | 1.20 | |
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | Unknown | PASS (2026-12-06) | 11386 | 1997-09-17 | Unknown | |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | Unknown | PASS (2026-12-06) | 9656 | 1993-07-29 | Unknown | |
-| [Action](http://aminet.net/util/misc/Action.lha) | Unknown | PASS (2026-12-06) | 12472 | 1998-12-09 | 1.0 | |
+| [Action](http://aminet.net/util/misc/Action.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 12472 | 1998-12-09 | 1.0 | Execution: Action/Install Action, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Libs/Gui.Library (46948 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "Action.guide" in line 57.". |
 | [Activity](http://aminet.net/util/cdity/Activity.lha) | Unknown | PASS (2026-12-06) | 9213 | 1997-04-21 | Unknown | |
 | [Acuario](http://aminet.net/util/blank/Acuario.lha) | Unknown | PASS (2026-12-06) | 10306 | 2008-09-26 | 1.75b | |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 11111 | 1996-08-10 | 4.1 | |
