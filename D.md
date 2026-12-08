@@ -220,7 +220,7 @@
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 2845 | 1997-12-24 | Unknown | |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3212 | 1997-10-01 | 2.403 | |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | Unknown | PASS (2026-12-06) | 2062 | 1998-06-10 | Unknown | |
-| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 3163 | 2022-11-03 | 53.9 | |
+| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | Unknown | PASS (2026-12-06) | 3163 | 2022-11-03 | 53.9 | |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | Unknown | PASS (2026-12-06) | 7535 | 1996-04-28 | 1.50 | |
 | [dring](http://aminet.net/comm/misc/dring.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2571 | 2000-01-24 | 1.12 | |
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | Unknown | PASS (2026-12-06) | 2083 | 1997-01-14 | Unknown | |
