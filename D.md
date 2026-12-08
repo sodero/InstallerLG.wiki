@@ -23,7 +23,7 @@
 | [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | Unknown | PASS (2026-12-06) | 687 | 2026-12-06 | 5.106 | |
 | [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | Unknown | PASS (2026-12-06) | 470 | 2026-12-06 | 5.106 | |
 | [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | Unknown | PASS (2026-12-06) | 381 | 2026-12-06 | 5.106 | |
-| [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 183 | 2026-11-30 | 1.4 | Execution: DefBrowser/Install-DefBrowser, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:System/MUI/Locale/Catalogs/français/DefBrowser.catalog (2636 bytes ----rwed). Cause: InstallerLG stops with "Could not write to file 'LOCALE:Catalogs/français/DefBrowser.catalog'" (on its screen). On the rig the drawer français exists only in the second directory of the LOCALE: multi-assign, System:System/MUI/Locale; the script copies a catalog where (exists "LOCALE:Catalogs/<language>") is true, and Commodore's Installer 43.3 writes it there. As in tpaint and man3801. |
+| [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 183 | 2026-11-30 | 1.4 | |
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2190 | 2021-01-25 | 1.0 | |
 | [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 359 | 2026-12-02 | 1.3 | |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | PASS (2022-03-28) | Unknown | | | Unknown | |
