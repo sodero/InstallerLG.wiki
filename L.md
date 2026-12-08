@@ -101,7 +101,7 @@
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown | Unknown (2026-12-06) | 2241 | 2001-04-26 | Unknown | |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1905 | 2001-07-02 | 2.3 | |
 | [ltris](http://aminet.net/game/think/ltris.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 747 | 2006-05-07 | 1.0.11 | |
-| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | Unknown | PASS (2026-12-06) | 2819 | 2010-06-03 | 5.0 | |
+| [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2819 | 2010-06-03 | 5.0 | |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3070 | 2001-02-10 | 4.0 | |
 | [Lupe](http://aminet.net/util/wb/Lupe.lha) | PASS (2022-07-02) | PASS (2026-12-06) | 3487 | 2022-10-16 | 2.1 | |
 | [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2440 | 2021-01-31 | 1.12 | |
