@@ -329,7 +329,7 @@
 | [smb2fs.i386-aros](http://aminet.net/disk/misc/smb2fs.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2492 | 2025-06-27 | 53.10 | |
 | [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | Unknown | PASS (2026-12-06) | 9456 | 2025-06-27 | 53.10 | |
 | [smb2fs.x86_64-aros](http://aminet.net/disk/misc/smb2fs.x86_64-aros.lha) | Unknown | PASS (2026-12-06) | 729 | 2026-02-18 | 53.10 | |
-| [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 3225 | 2006-05-20 | 1.05 | Execution: SMB-Connect/install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/SMB-Net.info (protection ----rwed -> ----rw-d). Cause: (copyfiles (source "bin") (pattern "SMB-N#?") (dest "sys:WBStartup") (noposition)) matches SMB-Net and SMB-Net.info, so the icon is copied as a file of its own. Commodore's Installer 43.3 copies it byte for byte (----rwed); InstallerLG, for (noposition), writes it again through icon.library, and PutDiskObject leaves it ----rw-d (the content is the same: the icon has no position). As in SerialPrefs292 and infoDT39.1. |
+| [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3225 | 2006-05-20 | 1.05 | |
 | [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | Unknown | PASS (2026-12-06) | 99 | 2026-12-01 | 0.1 | |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | PASS (2020-02-29) | PASS (2026-12-06) | 1855 | 1995-10-24 | Unknown | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | PASS (2023-01-28) | PASS (2026-12-06) | 1822 | 1995-10-24 | Unknown | |
