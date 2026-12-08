@@ -145,7 +145,7 @@
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2416 | 2020-12-11 | 1.4 | |
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | Unknown | PASS (2026-12-06) | 3280 | 2026-03-21 | 1.1 | |
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | Unknown | PASS (2026-12-06) | 340 | 2026-11-20 | 0.11 | |
-| [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | Unknown | PASS (2026-12-06) | 424 | 2026-10-15 | 3.5 | |
+| [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 424 | 2026-10-15 | 3.5 | |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | Unknown | PASS (2026-12-06) | 292 | 2026-10-25 | 1.0 | |
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | Unknown | PASS (2026-12-06) | 16728 | 2026-10-07 | 3.4.0 | |
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 971 | 2026-03-30 | 0.8.3 | |
