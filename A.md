@@ -142,7 +142,7 @@
 | [AmiSSL-v6-OS4](http://aminet.net/util/libs/AmiSSL-v6-OS4.lha) | Unknown | PASS (2026-12-06) | 530 | 2026-12-02 | 6.2 | |
 | [AmiSnip](http://aminet.net/util/cdity/AmiSnip.lha) | Unknown | PASS (2026-12-06) | 243 | 2026-11-24 | 1.3 | |
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | Unknown | PASS (2026-12-06) | 6015 | 2018-08-10 | 1.05 | |
-| [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | Unknown | PASS (2026-12-06) | 2416 | 2020-12-11 | 1.4 | |
+| [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2416 | 2020-12-11 | 1.4 | |
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | Unknown | PASS (2026-12-06) | 3280 | 2026-03-21 | 1.1 | |
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | Unknown | PASS (2026-12-06) | 340 | 2026-11-20 | 0.11 | |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | Unknown | PASS (2026-12-06) | 424 | 2026-10-15 | 3.5 | |
