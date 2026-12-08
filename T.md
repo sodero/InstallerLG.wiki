@@ -75,7 +75,7 @@
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 8543 | 1998-06-02 | 3.1 | |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | Unknown | PASS (2026-12-06) | 2055 | 1996-08-17 | 1.0 | |
 | [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2268 | 1997-06-06 | 1.4 | |
-| [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | Unknown | PASS (2026-12-06) | 12048 | 1994-01-31 | Unknown | |
+| [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 12048 | 1994-01-31 | Unknown | |
 | [ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2779 | 2021-07-26 | 1.11 | |
 | [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 1821 | 1996-11-10 | 1.0 | |
 | [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2704 | 1998-03-05 | V1.1 | |
