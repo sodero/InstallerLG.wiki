@@ -22,7 +22,7 @@
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | Unknown | PASS (2026-12-06) | 9869 | 1994-06-16 | Unknown | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS (2020-03-20) | PASS (2026-12-06) | 10675 | 1998-10-13 | Unknown | |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 9412 | 1995-12-24 | Unknown | Execution: Install_ADMail, InstallerLG 2e47acd. Both install ADMail, its guide, Read_Mail and the icons into SYS:C (with a default icon System:C.info) and an empty ENVARC:ADMail.config, then both stop (rc 0) at the copy of ADMail.config into the mail drawer on USR:, a volume the rig does not have (the rig cancels the volume requester), leaving the same files. |
-| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | Unknown | PASS (2026-12-06) | 8520 | 1997-08-09 | Unknown | |
+| [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8520 | 1997-08-09 | Unknown | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | Unknown | PASS (2026-12-06) | 10732 | 1995-12-15 | Unknown | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 10182 | 1999-07-23 | v1.41 | |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | Unknown | PASS (2026-12-06) | 9827 | 1999-05-23 | v2.0517 | |
