@@ -41,7 +41,7 @@
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | Unknown | PASS (2026-12-06) | 3865 | 1993-07-20 | Unknown | |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | Unknown | PASS (2026-12-06) | 3360 | 1998-03-20 | 2.0 | |
 | [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | Unknown | PASS (2026-12-06) | 2355 | 2002-10-13 | 1.4ß | |
-| [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | Unknown | PASS (2026-12-06) | 2772 | 2002-10-13 | 1.3 | |
+| [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2772 | 2002-10-13 | 1.3 | |
 | [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2595 | 2002-10-13 | 1.6 | |
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | Unknown | PASS (2026-12-06) | 2522 | 2002-12-22 | 2.00 | |
 | [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | Unknown | PASS (2026-12-06) | 2334 | 2002-10-13 | 1.4 | |
