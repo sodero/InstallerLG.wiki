@@ -123,7 +123,7 @@
 | [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | Unknown | PASS (2026-12-06) | 409 | 2026-11-20 | 0.11 | |
 | [AmiDevIDE](http://aminet.net/dev/misc/AmiDevIDE.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 373 | 2026-11-20 | 0.6 | |
 | [AmiDrop](http://aminet.net/comm/net/AmiDrop.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 786 | 2026-09-07 | 1.2 | |
-| [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | Unknown | PASS (2026-12-06) | 645 | 2026-09-02 | 1.1 | |
+| [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 645 | 2026-09-02 | 1.1 | |
 | [AmiGemini](http://aminet.net/comm/net/AmiGemini.lha) | Unknown | PASS (2026-12-06) | 8566 | 2024-02-20 | 0.11 | |
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | Unknown | PASS (2026-12-06) | 786 | 2026-08-31 | 1.12 | |
 | [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | Unknown | PASS (2026-12-06) | 302 | 2026-12-01 | 0.4 | |
