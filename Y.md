@@ -16,7 +16,7 @@
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2978 | 1996-04-30 | Unknown | |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2407 | 2001-03-01 | 1.0 | |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2359 | 1995-06-17 | 1.4 | |
-| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | Unknown | PASS (2026-12-06) | 2805 | 1999-05-30 | Unknown | |
+| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2805 | 1999-05-30 | Unknown | |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | Unknown | PASS (2026-12-06) | 2364 | 1998-07-25 | 2.4 | |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2535 | 2016-08-18 | 2.4 | |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | Unknown | PASS (2026-12-06) | 7037 | 1999-12-14 | Unknown | |
