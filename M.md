@@ -41,7 +41,7 @@
 | [MCC_SpeedBar](http://aminet.net/dev/mui/MCC_SpeedBar.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 4679 | 2006-02-03 | 19.4 | |
 | [MCC_TWFmLED](http://aminet.net/dev/mui/MCC_TWFmLED.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 2445 | 1999-03-24 | 12.5 | |
 | [MCC_TWFmultiLE](http://aminet.net/dev/mui/MCC_TWFmultiLE.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 3257 | 1999-12-06 | 12.6 | |
-| [MCC_TabGroup](http://aminet.net/dev/mui/MCC_TabGroup.lha) | Unknown | PASS (2026-12-06) | 2303 | 2026-08-05 | 19.2 | |
+| [MCC_TabGroup](http://aminet.net/dev/mui/MCC_TabGroup.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2303 | 2026-08-05 | 19.2 | |
 | [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | PASS (2018-10-28) | PASS (2026-12-06) | 2874 | 1999-01-17 | 13.0 | |
 | [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | PASS (2018-10-21) | Unknown | | | Unknown | |
 | [MCC_TextEditor-15.56](http://aminet.net/dev/mui/MCC_TextEditor-15.56.lha) | Unknown | PASS (2026-12-06) | 8471 | 2021-09-01 | 15.56 | |
