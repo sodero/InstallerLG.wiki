@@ -122,7 +122,7 @@
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | PASS (2020-10-22) | PASS (2026-12-06) | 1880 | 1997-01-24 | V1.1 | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | Unknown | PASS (2026-12-06) | 2253 | 1999-01-03 | 42.2 | |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 4350 | 1999-02-07 | Unknown | |
-| [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | Unknown | PASS (2026-12-06) | 2436 | 1998-02-16 | Unknown | |
+| [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2436 | 1998-02-16 | Unknown | Execution: serialprefs_2.9.2/Install_Eng, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Prefs/SerialPrefs.info (content 534 -> 534 bytes; protection ----rwed -> ----rw-d). |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2055 | 1995-07-20 | Unknown | |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | Unknown | PASS (2026-12-06) | 7609 | 2001-03-24 | 1.9 | |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | Unknown | PASS (2026-12-06) | 2023 | 2005-05-28 | 1.0 | |
