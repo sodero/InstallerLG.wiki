@@ -28,7 +28,7 @@
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 28340 | 2011-04-22 | 5.3 | |
 | [PFSSalv2_FR](http://aminet.net/disk/salv/PFSSalv2_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5796 | 2020-12-18 | 1.0 | |
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | Unknown | PASS (2026-12-06) | 3015 | 1994-11-05 | Unknown | |
-| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | Unknown | PASS (2026-12-06) | 2516 | 1997-02-05 | Unknown | |
+| [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2516 | 1997-02-05 | Unknown | Execution: PGPgoesMUI104/Install_PGPgoesMUI, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Locale/Catalogs/español (dir ----rwed); only in A System:Locale/Catalogs/español/pgpgoesmui.catalog (1422 bytes ----rwed); only in A System:System/MUI/Locale/Catalogs/deutsch/pgpgoesmui.catalog (1414 bytes ----rwed). |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2491 | 1997-12-06 | Unknown | |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | Unknown | PASS (2026-12-06) | 2169 | 1996-05-30 | Unknown | |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | Unknown | PASS (2026-12-06) | 2141 | 2001-11-17 | 2.2LE | |
