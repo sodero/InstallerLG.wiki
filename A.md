@@ -247,7 +247,7 @@
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | PASS (2020-04-10) | PASS (2026-12-06) | 6826 | 2020-04-05 | 1.02 | |
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | Unknown | PASS (2026-12-06) | 9348 | 1997-05-01 | 1.26 (DEMO) | |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | Unknown | PASS (2026-12-06) | 10407 | 1996-07-09 | 1.92 | |
-| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 10213 | 1996-12-29 | 1.0 | Execution: Install_AmiPhone, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B Work:.info (564 bytes ----rw-d). |
+| [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10213 | 1996-12-29 | 1.0 | |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5964 | 1998-03-14 | 1.93 | |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | Unknown | PASS (2026-12-06) | 3682 | 2007-07-10 | 1.6 | |
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | Unknown | PASS (2026-12-06) | 9592 | 2001-01-31 | 1.0 | |
