@@ -17,7 +17,7 @@
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | PASS (2020-03-20) | PASS (2026-12-06) | 12111 | 1996-07-30 | Unknown | |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 11073 | 1998-07-29 | Unknown | |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | Unknown | PASS (2026-12-06) | 11752 | 2003-06-02 | 1.2 | |
-| [ACal12](http://aminet.net/util/time/ACal12.lha) | Unknown | PASS (2026-12-06) | 9556 | 1995-11-16 | 1.2 | |
+| [ACal12](http://aminet.net/util/time/ACal12.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9556 | 1995-11-16 | 1.2 | |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | Unknown | PASS (2026-12-06) | 8263 | 1998-12-01 | Version 1.2 | |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | Unknown | PASS (2026-12-06) | 9869 | 1994-06-16 | Unknown | |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS (2020-03-20) | PASS (2026-12-06) | 10675 | 1998-10-13 | Unknown | |
