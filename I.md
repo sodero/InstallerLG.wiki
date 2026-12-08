@@ -50,7 +50,7 @@
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2417 | 2000-01-07 | Unknown | |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | PASS (2019-06-12) | PASS (2026-12-06) | 3996 | 1996-07-25 | Unknown | |
 | [IconLink](http://aminet.net/util/wb/IconLink.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2871 | 2003-03-09 | Unknown | |
-| [IconManager](http://aminet.net/util/wb/IconManager.lha) | Unknown | PASS (2026-12-06) | 2375 | 1994-05-28 | Unknown | |
+| [IconManager](http://aminet.net/util/wb/IconManager.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2375 | 1994-05-28 | Unknown | |
 | [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 3272 | 2001-04-04 | 1.1 | |
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2109 | 1999-06-30 | 1.1 | |
 | [IconV9](http://aminet.net/dev/lang/IconV9.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2543 | 1999-03-20 | 9.1 | |
