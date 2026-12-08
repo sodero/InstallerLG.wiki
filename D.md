@@ -215,7 +215,7 @@
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown | Unknown (2026-12-06) | 2600 | 2026-09-25 | 1.0.7b (beta-test version) | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | Unknown | PASS (2026-12-06) | 2118 | 1999-07-15 | Unknown | |
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | Unknown | PASS (2026-12-06) | 2214 | 2020-11-19 | 40.40 (31.5.2002) | |
-| [dodrp](http://aminet.net/game/role/dodrp.lha) | Unknown | PASS (2026-12-06) | 2115 | 1996-09-03 | 1.0 | |
+| [dodrp](http://aminet.net/game/role/dodrp.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2115 | 1996-09-03 | 1.0 | |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | Unknown | Unknown (2026-12-06) | 7205 | 2007-04-29 | 1.5.12-1 | |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 2845 | 1997-12-24 | Unknown | |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | Unknown | PASS (2026-12-06) | 3212 | 1997-10-01 | 2.403 | |
