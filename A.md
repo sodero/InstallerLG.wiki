@@ -140,7 +140,7 @@
 | [AmiSSL-v5-OS4](http://aminet.net/util/libs/AmiSSL-v5-OS4.lha) | Unknown | PASS (2026-12-06) | 8505 | 2026-04-09 | 5.27 | |
 | [AmiSSL-v6-OS3](http://aminet.net/util/libs/AmiSSL-v6-OS3.lha) | Unknown | PASS (2026-12-06) | 1454 | 2026-12-02 | 6.2 | |
 | [AmiSSL-v6-OS4](http://aminet.net/util/libs/AmiSSL-v6-OS4.lha) | Unknown | PASS (2026-12-06) | 530 | 2026-12-02 | 6.2 | |
-| [AmiSnip](http://aminet.net/util/cdity/AmiSnip.lha) | Unknown | PASS (2026-12-06) | 243 | 2026-11-24 | 1.3 | |
+| [AmiSnip](http://aminet.net/util/cdity/AmiSnip.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 243 | 2026-11-24 | 1.3 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | Unknown | PASS (2026-12-06) | 6015 | 2018-08-10 | 1.05 | |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2416 | 2020-12-11 | 1.4 | |
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | Unknown | PASS (2026-12-06) | 3280 | 2026-03-21 | 1.1 | |
