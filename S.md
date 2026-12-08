@@ -215,7 +215,7 @@
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | Unknown | PASS (2026-12-06) | 2190 | 1995-02-07 | Unknown | |
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2205 | 1997-10-23 | 2.1a (minor update) | |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | Unknown | PASS (2026-12-06) | 2488 | 1997-11-18 | 40.1 | |
-| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | Unknown | PASS (2026-12-06) | 2161 | 1995-04-11 | Unknown | |
+| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2161 | 1995-04-11 | Unknown | |
 | [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2291 | 1999-08-16 | 0.4 | |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | Unknown | PASS (2026-12-06) | 2145 | 2000-07-01 | 1.03 | |
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2351 | 2000-07-01 | 1.03 | |
