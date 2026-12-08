@@ -95,7 +95,7 @@
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 3222 | 1996-02-07 | 1.3 | |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1979 | 1995-02-03 | 1.0 (Initial Release) | |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | Unknown | PASS (2026-12-06) | 2504 | 1996-10-03 | Unknown | |
-| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | Unknown | PASS (2026-12-06) | 2586 | 1997-04-09 | 1.1 | |
+| [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2586 | 1997-04-09 | 1.1 | |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2149 | 1997-12-24 | Unknown | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | Unknown | PASS (2026-12-06) | 2356 | 2001-02-04 | 1.40 | |
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | Unknown | PASS (2026-12-06) | 2483 | 2025-05-17 | 1.1 | |
