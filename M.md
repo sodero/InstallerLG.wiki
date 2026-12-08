@@ -110,7 +110,7 @@
 | [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | Unknown | PASS (2026-12-06) | 137 | 2026-12-06 | 9.2.1470 | |
 | [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | Unknown | PASS (2026-12-06) | 95 | 2026-12-06 | 9.2.1470 | |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 2854 | 1997-11-13 | 1.62 (28.10.97) | |
-| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | Unknown | PASS (2026-12-06) | 2080 | 2001-02-23 | 1.0 | |
+| [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2080 | 2001-02-23 | 1.0 | Execution: muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2004 | 1994-04-17 | Unknown | |
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2163 | 2001-05-28 | 3.04 (26.05.2001) | |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2130 | 2001-05-28 | 1.04 (26.05.2001) | |
