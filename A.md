@@ -394,7 +394,7 @@
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 11901 | 2005-12-30 | 7.2 | |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10395 | 2002-06-16 | Unknown | |
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | Unknown | PASS (2026-12-06) | 13166 | 2008-12-31 | 4.6 | |
-| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | Unknown | PASS (2026-12-06) | 12781 | 2007-08-06 | 45.65 | |
+| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 12781 | 2007-08-06 | 45.65 | Execution: akFAXX-Datatype/akDT_Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | Unknown | PASS (2026-12-06) | 17836 | 2008-12-31 | 45.95 | |
 | [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | Unknown | PASS (2026-12-06) | 18861 | 2008-12-31 | 45.95 | |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | Unknown | PASS (2026-12-06) | 13353 | 2007-08-06 | 45.70 | |
