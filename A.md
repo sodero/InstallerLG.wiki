@@ -242,7 +242,7 @@
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 3561 | 2006-07-21 | 2.52 | |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | Unknown | Unknown (2026-12-06) | 5476 | 2020-12-20 | 3.2 | |
 | [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 11046 | 2001-04-29 | 3.5 | |
-| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | PASS (2020-07-18) | Unknown (2026-12-06) | 5720 | 2020-12-20 | 0.91 | |
+| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | Unknown | Unknown (2026-12-06) | 5720 | 2020-12-20 | 0.91 | |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 4171 | 2006-07-24 | 0.12 | |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | PASS (2020-04-10) | PASS (2026-12-06) | 6826 | 2020-04-05 | 1.02 | |
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | Unknown | PASS (2026-12-06) | 9348 | 1997-05-01 | 1.26 (DEMO) | |
