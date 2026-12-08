@@ -55,7 +55,7 @@
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | Unknown | PASS (2026-12-06) | 10127 | 2008-12-05 | 41.19/r70a | |
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | Unknown | PASS (2026-12-06) | 7743 | 1996-05-24 | Unknown | |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | Unknown | PASS (2026-12-06) | 3140 | 1997-01-04 | 1.0 | |
-| [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | PASS (2020-06-29) | PASS (2026-12-06) | 20889 | 2025-06-09 | 3.122 | |
+| [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | Unknown | PASS (2026-12-06) | 20889 | 2025-06-09 | 3.122 | |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2411 | 1997-07-29 | 1.34 | |
 | [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | Unknown | PASS (2026-12-06) | 68 | 2026-12-02 | 1.0.0 | |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2401 | 2001-04-02 | 1.0 | Execution: bookcon1.4pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BookCon.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BookCon.catalog (3690 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
