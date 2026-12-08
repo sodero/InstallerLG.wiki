@@ -29,7 +29,7 @@
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 21393 | 1999-06-23 | Unknown | |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | Unknown | PASS (2026-12-06) | 4357 | 2001-09-23 | Unknown | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | Unknown | PASS (2026-12-06) | 2464 | 1998-07-17 | 1.10 | |
-| [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | Unknown | PASS (2026-12-06) | 1964 | 2023-05-03 | 1.3 | |
+| [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1964 | 2023-05-03 | 1.3 | |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | Unknown | PASS (2026-12-06) | 5989 | 1995-10-03 | Unknown | |
 | [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 2602 | 2007-09-03 | 1.00 | |
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | Unknown | PASS (2026-12-06) | 2062 | 1994-03-23 | Unknown | |
