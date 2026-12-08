@@ -110,7 +110,7 @@
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 4902 | 1999-04-23 | 0.76 | |
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 7528 | 1997-07-09 | Unknown | |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 7688 | 1998-05-03 | 1.32 | |
-| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | Unknown | PASS (2026-12-06) | 7444 | 1997-11-21 | 1.2 | |
+| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7444 | 1997-11-21 | 1.2 | |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | Unknown | PASS (2026-12-06) | 2184 | 1999-07-12 | 2.93 | |
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | Unknown | PASS (2026-12-06) | 2313 | 1996-05-24 | Unknown | |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | Unknown | PASS (2026-12-06) | 2211 | 1999-05-22 | 2.92 | |
