@@ -9,7 +9,7 @@
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2782 | 1996-10-04 | Unknown | |
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | Unknown | PASS (2026-12-06) | 2350 | 1997-09-23 | Unknown | |
 | [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2200 | 2000-06-15 | 1.0 | |
-| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2547 | 1997-03-31 | HotListHandler 1.10 (30-Mar-97) | Execution: Installer, InstallerLG 0812e2e. Without AWeb on the rig every askdir default is the package's own drawer, so both copy HotListHandler, its guide and icons into it, set its tooltypes and run the hotlist clean-up, to the end (rc 0), with the same result there and nothing else changed. |
+| [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2547 | 1997-03-31 | HotListHandler 1.10 (30-Mar-97) | Execution: Installer, InstallerLG e90b872. Both end alike with nothing installed. |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | Unknown | PASS (2026-12-06) | 1755 | 1996-08-03 | 2.00 | |
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2053 | 1996-08-02 | Unknown | |
 | [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1747 | 1996-06-24 | Unknown | |
