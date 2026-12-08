@@ -225,7 +225,7 @@
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 2291 | 1994-07-01 | Unknown | |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | Unknown | PASS (2026-12-06) | 2372 | 1996-07-17 | 1.11 | |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 1745 | 1995-11-12 | Unknown | |
-| [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | Unknown | PASS (2026-12-06) | 2163 | 1996-02-07 | release 1.27 including ModPlay 2 | |
+| [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2163 | 1996-02-07 | release 1.27 including ModPlay 2 | |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 8336 | 2001-01-16 | Unknown | |
 | [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | Unknown | PASS (2026-12-06) | 2251 | 1994-07-28 | Unknown | |
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | PASS (2020-04-13) | PASS (2026-12-06) | 2132 | 1997-08-24 | Unknown | |
