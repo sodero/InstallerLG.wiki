@@ -87,7 +87,7 @@
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2334 | 1996-05-15 | 1.5 | |
 | [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | Unknown | PASS (2026-12-06) | 2195 | 1998-11-24 | Unknown | |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | Unknown | PASS (2026-12-06) | 2036 | 2000-08-25 | 0.1b | |
-| [HuntnGather](http://aminet.net/util/dir/HuntnGather.lha) | Unknown | PASS (2026-12-06) | 3356 | 2021-12-10 | 1.7.7 | |
+| [HuntnGather](http://aminet.net/util/dir/HuntnGather.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3356 | 2021-12-10 | 1.7.7 | |
 | [Hurl](http://aminet.net/comm/mail/Hurl.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2161 | 1999-06-01 | 2.15 | |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | Unknown | PASS (2026-12-06) | 2833 | 1999-08-18 | 1.10 | |
 | [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | Unknown | PASS (2026-12-06) | 1909 | 1999-08-18 | 1.10 | |
