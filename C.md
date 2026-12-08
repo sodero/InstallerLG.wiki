@@ -57,7 +57,7 @@
 | [Catapults](http://aminet.net/game/2play/Catapults.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2179 | 1995-03-31 | 1.00 | |
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | Unknown | PASS (2026-12-06) | 3203 | 1994-05-13 | Unknown | |
 | [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2697 | 1996-11-10 | cd2guide V0.2 | |
-| [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | Unknown | PASS (2026-12-06) | 2429 | 1997-09-14 | Unknown | |
+| [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2429 | 1997-09-14 | Unknown | |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | Unknown | PASS (2026-12-06) | 2219 | 1997-09-14 | Unknown | |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | Unknown | PASS (2026-12-06) | 2661 | 1995-06-06 | Unknown | |
 | [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | PASS (2020-09-29) | PASS (2026-12-06) | 8921 | 1997-03-06 | Unknown | |
