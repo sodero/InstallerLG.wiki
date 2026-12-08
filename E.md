@@ -136,7 +136,7 @@
 | [evo](http://aminet.net/dev/e/evo.lha) | Unknown | PASS (2026-12-06) | 6729 | 2026-12-01 | 3.10.0 | |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | Unknown | PASS (2026-12-06) | 2107 | 1996-07-05 | Unknown | |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2221 | 1995-07-06 | Unknown | |
-| [execute64](http://aminet.net/misc/emu/execute64.lha) | Unknown | PASS (2026-12-06) | 2477 | 2000-04-16 | Unknown | |
+| [execute64](http://aminet.net/misc/emu/execute64.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2477 | 2000-04-16 | Unknown | |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 2221 | 2015-12-26 | 53.2 | |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown | Unknown (2026-12-06) | 2314 | 2002-04-28 | 0.4.3 | |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 2514 | 2016-03-13 | Release4 | |
