@@ -17,7 +17,7 @@
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2788 | 2001-08-18 | 44.3 | |
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 3050 | 2002-03-31 | 43.14a | |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | Unknown | PASS (2026-12-06) | 2145 | 1995-02-05 | Unknown | |
-| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | Unknown | PASS (2026-12-06) | 2441 | 1996-01-10 | 1.2b | |
+| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2441 | 1996-01-10 | 1.2b | Execution: PDBase/Install/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): differs ENV:.info (binary); differs ENV:PDBase/def_PDBase.info (binary). |
 | [PDFDatatype](http://aminet.net/util/dtype/PDFDatatype.lha) | Unknown | PASS (2026-12-06) | 901 | 2026-11-27 | 1.12 | |
 | [PDFPrinter](http://aminet.net/driver/print/PDFPrinter.lha) | Unknown | PASS (2026-12-06) | 1021 | 2026-09-28 | 1.3 | |
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | Unknown | PASS (2026-12-06) | 2071 | 1995-01-09 | Unknown | |
