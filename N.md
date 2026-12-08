@@ -13,7 +13,7 @@
 | [NetFS](http://aminet.net/comm/net/NetFS-revised.lha) | Unknown | PASS (2026-12-06) | 6280 | 2026-09-10 | 3.5 | |
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | Unknown | PASS (2026-12-06) | 2300 | 1996-10-10 | 1.3 | |
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | Unknown | PASS (2026-12-06) | 2224 | 1996-12-24 | 1.3a | |
-| [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | PASS (2020-03-31) | PASS (2026-12-06) | 2853 | 2026-11-09 | 3.1 | |
+| [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | Unknown | PASS (2026-12-06) | 2853 | 2026-11-09 | 3.1 | |
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2234 | 2002-11-05 | 3.3 | |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2069 | 1995-10-21 | 1.3 | |
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | PASS (2020-03-10) | PASS (2026-12-06) | 2989 | 2026-11-13 | 1.2 | |
