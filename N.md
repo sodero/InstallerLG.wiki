@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
-| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | Unknown | PASS (2026-12-06) | 2125 | 1997-11-24 | 0.0 | |
+| [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2125 | 1997-11-24 | 0.0 | |
 | [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | Unknown | PASS (2026-12-06) | 6248 | 1996-09-04 | 1.0 | |
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | Unknown | PASS (2026-12-06) | 2443 | 1998-09-14 | 1.0 | |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8382 | 1998-07-14 | 43.20 | |
