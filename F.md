@@ -67,7 +67,7 @@
 | [FTPMount1.4_Fixed](http://aminet.net/comm/tcp/FTPMount1.4_Fixed.lha) | Unknown | PASS (2026-12-06) | 2491 | 2021-10-18 | 1.4 | |
 | [FTPMount_os4](http://aminet.net/comm/tcp/FTPMount_os4.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 3344 | 2006-12-03 | 1.5 | |
 | [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | Unknown | PASS (2026-12-06) | 2203 | 1995-10-11 | Unknown | |
-| [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 6003 | 1996-02-13 | Unknown | Execution: fw2mfax/Install_FW2MFAX, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Prefs/Presets/Gfx-Fax.pre.info (510 bytes ----rwed). |
+| [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6003 | 1996-02-13 | Unknown | |
 | [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | Unknown | PASS (2026-12-06) | 6020 | 1995-03-20 | Unknown | |
 | [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | Unknown | PASS (2026-12-06) | 6000 | 1995-01-06 | Unknown | |
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | Unknown | PASS (2026-12-06) | 6009 | 1995-01-17 | Unknown | |
