@@ -343,7 +343,7 @@
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | Unknown | PASS (2026-12-06) | 2020 | 1998-12-04 | Unknown | |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | Unknown | PASS (2026-12-06) | 2126 | 1997-03-16 | 3.35 | |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2524 | 1999-01-11 | Unknown | |
-| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3156 | 2005-05-22 | 3.0 | |
+| [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3156 | 2005-05-22 | 3.0 | Execution: SoundMon/Install, InstallerLG d6bb9f9. The script copies into RAM:players, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "soundmon.player.elf" in line 33.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B RAM:players (dir ----rwed); only in B RAM:players/soundmon.player.elf (7212 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2322 | 2021-02-09 | 6.51 rel 4 | |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | Unknown | PASS (2026-12-06) | 2181 | 1996-09-14 | 3.2 DEMO | |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2676 | 2005-07-20 | 1.9se | |
