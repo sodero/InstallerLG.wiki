@@ -330,7 +330,7 @@
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10144 | 1997-06-11 | Unknown | |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7831 | 1996-02-28 | Unknown | |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | Unknown | PASS (2026-12-06) | 2433 | 1995-07-30 | Unknown | |
-| [Argue](http://aminet.net/util/sys/Argue.lha) | Unknown | PASS (2026-12-06) | 11286 | 2007-02-18 | 1.4 | |
+| [Argue](http://aminet.net/util/sys/Argue.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 11286 | 2007-02-18 | 1.4 | |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | Unknown | PASS (2026-12-06) | 9481 | 1995-06-22 | Unknown | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 6506 | 2001-04-17 | 1.0 | Execution: artconvert1.6pl/Install, InstallerLG 2e47acd. InstallerLG fails with the Software Failure "Rig:bin/InstallerLG Program failed (error #8000000B)" (the requester of the (effect) crash, pixel for pixel) and does not finish; Commodore's Installer 43.3 finishes (rc 0). Commodore's log ends with "COPYFILES: Couldn't copy file "ArtConvert.catalog" in line 20.". |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 6662 | 1998-08-28 | 2.6 | |
