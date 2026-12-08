@@ -365,7 +365,7 @@
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | Unknown | PASS (2026-12-06) | 2982 | 2001-02-19 | 1.26-full | |
 | [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | Unknown | PASS (2026-12-06) | 2039 | 1997-02-25 | 6.00 Patch V1 (intern 6.1 18.02. | |
 | [strange68K](http://aminet.net/comm/www/strange68K.lha) | Unknown | PASS (2026-12-06) | 3475 | 2026-07-01 | 0.23 (8.3.2008) | |
-| [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | PASS (2020-07-08) | PASS (2026-12-06) | 3401 | 2024-02-03 | 0.23 (8.3.2008) | |
+| [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | Unknown | PASS (2026-12-06) | 3401 | 2024-02-03 | 0.23 (8.3.2008) | |
 | [streamer](http://aminet.net/comm/www/streamer.lha) | Unknown | PASS (2026-12-06) | 5622 | 2020-12-21 | 2.13 | |
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2572 | 2009-08-11 | 52.2 | |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2770 | 1997-03-02 | Unknown | |
