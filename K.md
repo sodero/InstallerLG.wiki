@@ -38,4 +38,4 @@
 | [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2318 | 2012-08-04 | 1.2 | Execution: TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_Klystrack.tnplug there; same results (the rig compares the package drawer too). |
 | [kms20](http://aminet.net/comm/ums/kms20.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 6856 | 1995-10-26 | Unknown | |
 | [ksmED](http://aminet.net/comm/irc/ksmED.lha) | Unknown | PASS (2026-12-06) | 2137 | 2000-12-25 | 2.2 (18.06.00) Final | |
-| [kulthd](http://aminet.net/game/patch/kulthd.lha) | Unknown | PASS (2026-12-06) | 2104 | 1998-06-03 | Unknown | |
+| [kulthd](http://aminet.net/game/patch/kulthd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2104 | 1998-06-03 | Unknown | Execution: Kult/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
