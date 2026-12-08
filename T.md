@@ -120,7 +120,7 @@
 | [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | Unknown | PASS (2026-12-06) | 2439 | 1995-07-13 | Unknown | |
 | [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1892 | 2003-04-20 | 1.8 | |
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | Unknown | PASS (2026-12-06) | 3222 | 2001-03-24 | 3.1 | |
-| [Typo](http://aminet.net/comm/irc/Typo.lha) | Unknown | PASS (2026-12-06) | 2280 | 2003-11-09 | 2.5 | |
+| [Typo](http://aminet.net/comm/irc/Typo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2280 | 2003-11-09 | 2.5 | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | Unknown | PASS (2026-12-06) | 2000 | 1998-01-07 | 1.1 | |
 | [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | Unknown | PASS (2026-12-06) | 2469 | 2021-03-16 | 1.0 | |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1952 | 1998-05-28 | Unknown | Execution: Tangram/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.". |
