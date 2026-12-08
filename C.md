@@ -54,7 +54,7 @@
 | [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | Unknown | PASS (2026-12-06) | 7953 | 1998-12-08 | Unknown | |
 | [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3406 | 1995-03-28 | Unknown | |
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 4618 | 1997-12-24 | Unknown | |
-| [Catapults](http://aminet.net/game/2play/Catapults.lha) | Unknown | PASS (2026-12-06) | 2179 | 1995-03-31 | 1.00 | |
+| [Catapults](http://aminet.net/game/2play/Catapults.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2179 | 1995-03-31 | 1.00 | |
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | Unknown | PASS (2026-12-06) | 3203 | 1994-05-13 | Unknown | |
 | [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2697 | 1996-11-10 | cd2guide V0.2 | |
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | Unknown | PASS (2026-12-06) | 2429 | 1997-09-14 | Unknown | |
