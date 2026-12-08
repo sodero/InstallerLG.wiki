@@ -22,7 +22,7 @@
 | [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | Unknown | PASS (2026-12-06) | 2258 | 2025-01-01 | 1.10 (31.12.2024) | |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | Unknown | PASS (2026-12-06) | 7673 | 1996-04-15 | Unknown | |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | PASS (2020-04-24) | PASS (2026-12-06) | 2284 | 1996-10-29 | Unknown | |
-| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | Unknown | PASS (2026-12-06) | 3806 | 1999-03-24 | 2.2 | |
+| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 3806 | 1999-03-24 | 2.2 | Execution: CED_HTML/install.script, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Html/Make_Assign.info (content 2312 -> 2312 bytes; protection ----rwed -> ----rw-d). |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | Unknown | PASS (2026-12-06) | 10260 | 1999-08-09 | Unknown | |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | Unknown | PASS (2026-12-06) | 4977 | 2008-08-30 | 1.0 | |
 | [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 6686 | 2000-03-04 | 1.25 | |
