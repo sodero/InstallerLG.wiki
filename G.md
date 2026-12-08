@@ -90,7 +90,7 @@
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | Unknown | PASS (2026-12-06) | 2169 | 1995-12-05 | Unknown | |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2149 | 1994-05-19 | Unknown | |
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | Unknown | FAIL (2026-12-06) | 1958 | 2023-02-02 | 1.4 | Syntax: Rozpakuj line 215: one ')' too many. |
-| [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | Unknown | PASS (2026-12-06) | 2636 | 1998-01-09 | Unknown | |
+| [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2636 | 1998-01-09 | Unknown | |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | Unknown | PASS (2026-12-06) | 1893 | 1995-12-21 | Unknown | |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | PASS (2020-05-05) | PASS (2026-12-06) | 2616 | 1999-01-23 | 1.12 | |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | PASS (2019-08-10) | PASS (2026-12-06) | 4472 | 2019-06-28 | 2.18 | |
