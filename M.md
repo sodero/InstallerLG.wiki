@@ -271,7 +271,7 @@
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | Unknown | PASS (2026-12-06) | 2652 | 1997-09-13 | Unknown | |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | Unknown | PASS (2026-12-06) | 2045 | 1998-08-19 | Unknown | |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | Unknown | PASS (2026-12-06) | 3553 | 1998-06-02 | 38.1 | |
-| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | Unknown | PASS (2026-12-06) | 2673 | 1996-12-18 | Unknown | |
+| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2673 | 1996-12-18 | Unknown | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | Unknown | PASS (2026-12-06) | 2003 | 1995-02-17 | Unknown | |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | Unknown | PASS (2026-12-06) | 2181 | 1993-08-14 | Unknown | |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | Unknown | PASS (2026-12-06) | 3344 | 1998-09-23 | 0.34.3a | |
