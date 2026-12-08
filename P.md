@@ -38,7 +38,7 @@
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | Unknown | PASS (2026-12-06) | 2134 | 1997-05-25 | Unknown | |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | Unknown | PASS (2026-12-06) | 1852 | 1999-02-15 | freeware ,demo only, but you can | |
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2600 | 1999-06-15 | 2.92 | |
-| [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | Unknown | PASS (2026-12-06) | 2190 | 2002-11-06 | Unknown | |
+| [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2190 | 2002-11-06 | Unknown | |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3658 | 1997-10-27 | Unknown | |
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | Unknown | PASS (2026-12-06) | 2313 | 1997-12-06 | 3.02c (30-Nov-1997) | |
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2490 | 1997-12-06 | 3.02c (30-Nov-1997) | |
