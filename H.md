@@ -131,7 +131,7 @@
 | [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | Unknown | PASS (2026-12-06) | 585 | 2026-10-18 | 1.2 | |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2475 | 1997-12-10 | 40.8 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | Unknown | PASS (2026-12-06) | 1914 | 1997-09-05 | 2.10 | |
-| [httphandler](http://aminet.net/comm/www/httphandler.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 3906 | 2022-06-03 | 1.11 | |
+| [httphandler](http://aminet.net/comm/www/httphandler.lha) | Unknown | PASS (2026-12-06) | 3906 | 2022-06-03 | 1.11 | |
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | Unknown | PASS (2026-12-06) | 2338 | 1996-08-22 | 0.14 public beta | |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2930 | 2012-04-08 | 1.3 (0.1.2) | |
 | [hypass10](http://aminet.net/dev/cross/hypass10.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2715 | 1998-07-08 | Unknown | |
