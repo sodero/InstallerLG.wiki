@@ -161,7 +161,7 @@
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | Unknown | PASS (2026-12-06) | 2352 | 2001-05-15 | 3.0 | |
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | Unknown | PASS (2026-12-06) | 2426 | 2009-10-12 | 3.3 | |
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2695 | 2008-11-13 | 3.2 | |
-| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | Unknown | PASS (2026-12-06) | 2352 | 1997-12-12 | Unknown | |
+| [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2352 | 1997-12-12 | Unknown | Execution: PinballDreams/Install-Pinball, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown | Unknown (2026-12-06) | 3250 | 2002-08-04 | 5.7.1 | |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2643 | 1997-03-14 | Unknown | |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | Unknown | PASS (2026-12-06) | 2074 | 1995-12-29 | Unknown | |
