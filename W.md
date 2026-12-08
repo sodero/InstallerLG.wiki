@@ -76,7 +76,7 @@
 | [wb-makeinfo](http://aminet.net/text/misc/wb-makeinfo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2004 | 1995-02-23 | Unknown | |
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2526 | 2007-11-03 | 1.1 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WBMP.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1759 | 1998-05-06 | Unknown | |
-| [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | Unknown | PASS (2026-12-06) | 2480 | 1998-09-24 | Unknown | |
+| [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2480 | 1998-09-24 | Unknown | Execution: webPlug_1.45/install/Install_webPlug.si, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | Unknown | PASS (2026-12-06) | 2840 | 2000-05-25 | 1.45 freeware | |
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | Unknown | PASS (2026-12-06) | 2458 | 2003-08-24 | 2.01.10 | |
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | Unknown | PASS (2026-12-06) | 2434 | 2003-08-24 | 2.01.10 | |
