@@ -42,7 +42,7 @@
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2410 | 1997-08-16 | Unknown | |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2357 | 1994-12-02 | Unknown | Execution: superplay-lib/Install_Libs.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.". |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2344 | 2000-03-02 | Unknown | |
-| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | PASS (2019-07-28) | PASS (2026-12-06) | 5580 | 2025-02-16 | 0.6 | |
+| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | Unknown | PASS (2026-12-06) | 5580 | 2025-02-16 | 0.6 | |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2045 | 1998-04-14 | Unknown | |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2215 | 1999-03-03 | 6.1c | |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | Unknown | PASS (2026-12-06) | 6380 | 1996-01-15 | 2.10b | |
