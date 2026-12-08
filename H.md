@@ -64,7 +64,7 @@
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 7678 | 2026-03-02 | 2.1 | |
 | [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | Unknown | PASS (2026-12-06) | 3753 | 2024-06-03 | 1.0 | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | PASS (2019-04-07) | PASS (2026-12-06) | 9354 | 2026-09-21 | 2.2 | |
-| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | Unknown | PASS (2026-12-06) | 2275 | 1997-12-18 | 1.04 | |
+| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2275 | 1997-12-18 | 1.04 | |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | Unknown | PASS (2026-12-06) | 2487 | 1999-02-02 | 3.2 | |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 3504 | 2004-01-13 | 0.33 | |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | Unknown | PASS (2026-12-06) | 1938 | 2001-03-24 | Unknown | |
