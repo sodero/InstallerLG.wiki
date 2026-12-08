@@ -23,7 +23,7 @@
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | Unknown | PASS (2026-12-06) | 2358 | 2001-03-13 | 1.1 | |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2491 | 2001-05-10 | 1.0 | Execution: httpresume1.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "HTTPResume.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/HTTPResume.catalog (4598 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | Unknown | PASS (2026-12-06) | 2682 | 2016-05-02 | 2.0b | |
-| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 11141 | 2026-05-11 | 1.4 | |
+| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | Unknown | PASS (2026-12-06) | 11141 | 2026-05-11 | 1.4 | |
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 10306 | 2018-02-20 | 1.2 | |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 10894 | 2026-05-25 | 1.4 | |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 12124 | 2026-10-19 | 1.7 | |
