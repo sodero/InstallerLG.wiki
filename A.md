@@ -280,7 +280,7 @@
 | [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | PASS (2020-05-10) | PASS (2026-12-06) | 10099 | 2004-02-15 | Unknown | |
 | [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | Unknown | PASS (2026-12-06) | 7177 | 1999-03-24 | Version 1.3 | |
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | Unknown | PASS (2026-12-06) | 8719 | 1995-12-03 | Unknown | |
-| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | Unknown | PASS (2026-12-06) | 6445 | 1994-12-09 | Unknown | |
+| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6445 | 1994-12-09 | Unknown | |
 | [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9895 | 2004-04-18 | 1.0 | |
 | [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 2504 | 2020-04-19 | 0.9 | |
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | Unknown | PASS (2026-12-06) | 7870 | 1997-05-06 | Unknown | |
