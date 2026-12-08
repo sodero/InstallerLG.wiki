@@ -102,7 +102,7 @@
 | [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | Unknown | PASS (2026-12-06) | 1843 | 1999-08-06 | 1.07 | |
 | [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1843 | 1999-08-09 | 1.08 | Execution: HBBS_Upgrade/Installer_Script, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | Unknown | PASS (2026-12-06) | 2472 | 1996-01-18 | Unknown | |
-| [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | Unknown | PASS (2026-12-06) | 2502 | 1994-05-19 | Unknown | |
+| [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2502 | 1994-05-19 | Unknown | |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | Unknown | PASS (2026-12-06) | 1715 | 1997-05-25 | 2.22 | |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | Unknown | PASS (2026-12-06) | 2725 | 1997-02-19 | Unknown | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | Unknown | PASS (2026-12-06) | 1844 | 1999-10-28 | Unknown | |
