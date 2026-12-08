@@ -66,7 +66,7 @@
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2308 | 1999-09-16 | Unknown | |
 | [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | Unknown | PASS (2026-12-06) | 8613 | 2026-09-07 | 9.37 | |
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | Unknown | PASS (2026-12-06) | 9612 | 2026-09-08 | 9.37 | |
-| [WormWars](http://aminet.net/game/actio/WormWars.lha) | PASS (2019-02-17) | PASS (2026-12-06) | 12627 | 2026-09-07 | 9.37 | |
+| [WormWars](http://aminet.net/game/actio/WormWars.lha) | Unknown | PASS (2026-12-06) | 12627 | 2026-09-07 | 9.37 | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | Unknown | PASS (2026-12-06) | 2051 | 1996-11-26 | 0.4 (beta) | |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | Unknown | PASS (2026-12-06) | 2533 | 1996-09-17 | Unknown | |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 5226 | 2026-12-02 | 1.20.00 | |
