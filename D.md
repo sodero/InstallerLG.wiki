@@ -73,7 +73,7 @@
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | PASS (2020-03-12) | PASS (2026-12-06) | 2638 | 2026-11-11 | 1.1 | |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | Unknown | PASS (2026-12-06) | 2501 | 1996-11-24 | 4.0 | |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | Unknown | PASS (2026-12-06) | 3855 | 2001-11-06 | 0.94 | |
-| [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | Unknown | PASS (2026-12-06) | 2281 | 1994-04-14 | Unknown | |
+| [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2281 | 1994-04-14 | Unknown | Execution: Install-DirWork, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.". |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | Unknown | PASS (2026-12-06) | 2707 | 1997-01-08 | Unknown | |
 | [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2361 | 1997-01-05 | Unknown | |
 | [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | Unknown | PASS (2026-12-06) | 2515 | 1997-01-06 | 1.11 | |
