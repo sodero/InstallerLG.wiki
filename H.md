@@ -25,7 +25,7 @@
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | Unknown | PASS (2026-12-06) | 2682 | 2016-05-02 | 2.0b | |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | Unknown | PASS (2026-12-06) | 11141 | 2026-05-11 | 1.4 | |
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 10306 | 2018-02-20 | 1.2 | |
-| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 10894 | 2026-05-25 | 1.4 | |
+| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | Unknown | PASS (2026-12-06) | 10894 | 2026-05-25 | 1.4 | |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 12124 | 2026-10-19 | 1.7 | |
 | [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | PASS (2018-10-18) | PASS (2026-12-06) | 9918 | 2026-05-11 | 1.2 | |
 | [HWP_FLIC](http://aminet.net/dev/hwood/HWP_FLIC.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3634 | 2023-05-22 | 1.2 | |
