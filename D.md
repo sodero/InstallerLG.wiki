@@ -102,7 +102,7 @@
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 8604 | 1997-05-30 | 43.1 | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7322 | 1998-06-15 | Unknown | |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | Unknown | PASS (2026-12-06) | 4248 | 2000-09-15 | Unknown | |
-| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | Unknown | PASS (2026-12-06) | 2619 | 1997-05-27 | Unknown | |
+| [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2619 | 1997-05-27 | Unknown | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | Unknown | PASS (2026-12-06) | 2115 | 1998-03-08 | Unknown | |
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2493 | 1994-11-17 | Unknown | |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 8281 | 2003-12-18 | 1.2 | Execution: DegasDT/Install, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Classes/DataTypes/degas.datatype (2996 bytes ----rwed); only in A System:Devs/DataTypes/Degas (92 bytes ----rwed); only in A System:Devs/DataTypes/Degas.info (2519 bytes ----rwed). |
