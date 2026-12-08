@@ -40,7 +40,7 @@
 | [HWP_MovieSetter](http://aminet.net/dev/hwood/HWP_MovieSetter.lha) | PASS (2018-10-18) | PASS (2026-12-06) | 9264 | 2015-07-31 | 1.2 | |
 | [HWP_OggTheora](http://aminet.net/dev/hwood/HWP_OggTheora.lha) | Unknown | PASS (2026-12-06) | 9006 | 2026-05-25 | 1.2 | |
 | [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | Unknown | PASS (2026-12-06) | 9485 | 2026-05-03 | 2.0 | |
-| [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | PASS (2018-10-19) | PASS (2026-12-06) | 8580 | 2023-05-22 | 1.2 | |
+| [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | Unknown | PASS (2026-12-06) | 8580 | 2023-05-22 | 1.2 | |
 | [HWP_PDF](http://aminet.net/dev/hwood/HWP_PDF.lha) | Unknown | PASS (2026-12-06) | 1739 | 2026-03-22 | 2.0 | |
 | [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | Unknown | PASS (2026-12-06) | 4016 | 2024-10-01 | 2.1 | |
 | [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | Unknown | PASS (2026-12-06) | 8497 | 2023-12-11 | 2.2 | |
