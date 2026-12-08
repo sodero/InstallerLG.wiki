@@ -55,7 +55,7 @@
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | Unknown | PASS (2026-12-06) | 2361 | 1996-10-04 | Unknown | |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | Unknown | PASS (2026-12-06) | 2552 | 1995-12-04 | Unknown | |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | Unknown | PASS (2026-12-06) | 2842 | 1995-12-09 | Unknown | |
-| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2222 | 1996-05-29 | 1.1 | Execution: EasyTM/Install-EasyTM, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): Binary files /home/stix/kod/uae_test_rig/runs/20261208-024056-pkg-commodore/Rig/after/ENV/.info and /home/stix/kod/uae_test_rig/runs/20261208-024103-pkg-installerlg/Rig/after/ENV/.info differ. |
+| [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2222 | 1996-05-29 | 1.1 | Execution: EasyTM/Install-EasyTM, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): differs ENV:.info (binary). |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2230 | 1997-08-30 | Unknown | |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | Unknown | PASS (2026-12-06) | 2802 | 1995-04-01 | Unknown | |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | Unknown | PASS (2026-12-06) | 2164 | 1996-10-05 | Unknown | |
