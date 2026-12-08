@@ -104,7 +104,7 @@
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | Unknown | PASS (2026-12-06) | 2870 | 1999-10-15 | 1.1 | |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2585 | 1997-03-31 | 1.2 | |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 8148 | 1997-06-06 | 1.3 | |
-| [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | Unknown | PASS (2026-12-06) | 2848 | 2000-04-07 | 44.6a | |
+| [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2848 | 2000-04-07 | 44.6a | Execution: Convert35Icon/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/Convert35Icon (content 6104 -> 5640 bytes); changed System:C/Convert35Icon.info (content 1565 -> 1551 bytes); only in B RAM:T/Convert35Icon (5640 bytes ----rwed); only in B RAM:T/Convert35Icon.info (1551 bytes ----rw-d); changed pkg:Convert35Icon/Convert35Icon.info (content 1565 -> 1528 bytes; protection ----rw-d -> ----rwed). |
 | [Convert](http://aminet.net/util/app/Convert.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7004 | 1995-09-11 | Unknown | |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2671 | 2001-09-14 | 1.0 | |
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 4902 | 1999-04-23 | 0.76 | |
