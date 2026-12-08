@@ -316,7 +316,7 @@
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | Unknown | PASS (2026-12-06) | 1960 | 1996-10-15 | Unknown | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | Unknown | PASS (2026-12-06) | 1969 | 1996-08-16 | Unknown | |
 | [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3460 | 2013-01-04 | 1.0 | |
-| [showurl](http://aminet.net/comm/www/showurl.lha) | Unknown | PASS (2026-12-06) | 2879 | 2001-03-24 | Unknown | |
+| [showurl](http://aminet.net/comm/www/showurl.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2879 | 2001-03-24 | Unknown | |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | Unknown | PASS (2026-12-06) | 2082 | 1997-04-02 | 1.3 | |
 | [side12](http://aminet.net/game/think/side12.lha) | Unknown | PASS (2026-12-06) | 2315 | 1996-10-10 | Unknown | |
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | Unknown | PASS (2026-12-06) | 1922 | 1998-04-04 | Unknown | |
