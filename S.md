@@ -92,7 +92,7 @@
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | PASS (2020-06-27) | PASS (2026-12-06) | 3244 | 2026-11-23 | 1.2b | |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2633 | 2002-02-08 | 4.6 | |
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | Unknown | PASS (2026-12-06) | 2627 | 1999-04-01 | 2.2 | |
-| [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | Unknown | PASS (2026-12-06) | 2443 | 1997-03-03 | V1.4 | |
+| [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2443 | 1997-03-03 | V1.4 | |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 2317 | 1994-08-27 | Unknown | |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2225 | 2000-02-24 | 1.0.0 | |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 2179 | 1994-04-27 | Unknown | |
