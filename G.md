@@ -132,7 +132,7 @@
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | Unknown | PASS (2026-12-06) | 2271 | 2005-02-18 | 2.3 | |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2871 | 2000-02-21 | Unknown | |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | Unknown | PASS (2026-12-06) | 2150 | 1996-06-13 | Unknown | |
-| [guideformat](http://aminet.net/text/edit/guideformat.lha) | Unknown | PASS (2026-12-06) | 2156 | 1997-01-18 | Unknown | |
+| [guideformat](http://aminet.net/text/edit/guideformat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2156 | 1997-01-18 | Unknown | Execution: GuideFormat/Install/GuideFormat.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.". |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | Unknown | PASS (2026-12-06) | 2132 | 1994-07-14 | Unknown | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | Unknown | PASS (2026-12-06) | 2670 | 1997-10-07 | 37.10 | |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2068 | 1997-10-07 | 37.10 | |
