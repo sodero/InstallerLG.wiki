@@ -305,7 +305,7 @@
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2522 | 2000-08-01 | 0.7a | |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | Unknown | PASS (2026-12-06) | 8932 | 1995-08-15 | 330.5 | |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | Unknown | PASS (2026-12-06) | 8781 | 1995-08-15 | 330.5 | |
-| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | Unknown | PASS (2026-12-06) | 9695 | 2001-03-10 | 1.0 | |
+| [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9695 | 2001-03-10 | 1.0 | Execution: amygate1.1pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "amygate.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/amygate.catalog (6644 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | Unknown | PASS (2026-12-06) | 10004 | 1997-05-26 | Unknown | |
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | Unknown | PASS (2026-12-06) | 8292 | 1997-07-23 | Unknown | |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | Unknown | PASS (2026-12-06) | 8442 | 1998-01-30 | Unknown | |
