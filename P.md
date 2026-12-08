@@ -217,7 +217,7 @@
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | Unknown | PASS (2026-12-06) | 2198 | 1999-01-09 | 1.19 | |
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2153 | 1995-06-08 | Unknown | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1952 | 1995-09-21 | 1.29 | |
-| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2115 | 1998-03-26 | 1.25 (07.01.98) | Execution: Polyglot/Install, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Polyglot.info (content 1647 -> 1674 bytes). |
+| [polyglot](http://aminet.net/misc/edu/polyglot.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2115 | 1998-03-26 | 1.25 (07.01.98) | Execution: Polyglot/Install, InstallerLG 40c3fbf. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Polyglot.info (content 1647 -> 1674 bytes). |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | Unknown | PASS (2026-12-06) | 2042 | 1998-11-03 | Unknown | |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | Unknown | PASS (2026-12-06) | 2163 | 1999-10-27 | .5 Beta Release | |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown | Unknown (2026-12-06) | 2078 | 1994-05-19 | Unknown | |
