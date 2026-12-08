@@ -27,7 +27,7 @@
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | Unknown | PASS (2026-12-06) | 2431 | 1999-09-10 | 1.6 | |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2490 | 2000-07-05 | Unknown | |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | Unknown | PASS (2026-12-06) | 2146 | 1996-09-02 | V2.0 DEMO | |
-| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | Unknown | PASS (2026-12-06) | 2310 | 1998-07-17 | 1.0 | |
+| [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2310 | 1998-07-17 | 1.0 | Execution: UpdateNewIcon_V1.0/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2531 | 1999-02-09 | 1.1 | Execution: UpdateNewIcon_V1.2/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2505 | 1997-09-13 | UrlTools Version 1.00 | |
 | [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2253 | 2026-10-31 | 0.5.0 | |
