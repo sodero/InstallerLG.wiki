@@ -192,7 +192,7 @@
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | Unknown | PASS (2026-12-06) | 2081 | 1997-01-05 | v1.5 | |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | Unknown | PASS (2026-12-06) | 2100 | 1997-06-13 | 1.00 | |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | Unknown | PASS (2026-12-06) | 2240 | 1997-12-10 | 1.30 beta 4 | |
-| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | Unknown | PASS (2026-12-06) | 8358 | 2005-02-18 | 44.2 | |
+| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8358 | 2005-02-18 | 44.2 | |
 | [deu](http://aminet.net/game/shoot/deu.lha) | Unknown | PASS (2026-12-06) | 2807 | 1998-05-13 | 5.20.3 | |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2456 | 1997-12-24 | Unknown | |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | PASS (2020-10-13) | PASS (2026-12-06) | 2539 | 1997-03-25 | 37.3 | |
