@@ -85,7 +85,7 @@
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | Unknown | PASS (2026-12-06) | 2584 | 1998-11-17 | Unknown | |
 | [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | Unknown | PASS (2026-12-06) | 2709 | 1998-12-13 | Unknown | |
 | [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | Unknown | PASS (2026-12-06) | 2009 | 1995-08-28 | Unknown | |
-| [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | Unknown | PASS (2026-12-06) | 2268 | 2000-12-18 | v 1.21 (16-12-00) | |
+| [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2268 | 2000-12-18 | v 1.21 (16-12-00) | |
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | Unknown | PASS (2026-12-06) | 2290 | 2000-10-22 | v 1.1 (19-10-00) | |
 | [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | Unknown | PASS (2026-12-06) | 2378 | 2001-01-29 | Unknown | |
 | [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | Unknown | PASS (2026-12-06) | 2503 | 1998-01-27 | Unknown | |
