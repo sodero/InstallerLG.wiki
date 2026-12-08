@@ -71,7 +71,7 @@
 | [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | Unknown | PASS (2026-12-06) | 1907 | 1998-05-03 | Unknown | |
 | [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | Unknown | PASS (2026-12-06) | 274 | 2026-11-09 | 1.0 | |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | PASS (2019-11-11) | Unknown | | | Unknown | |
-| [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | Unknown | PASS (2026-12-06) | 2970 | 2023-04-29 | 1.18 | |
+| [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2970 | 2023-04-29 | 1.18 | |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | Unknown | PASS (2026-12-06) | 2415 | 2000-02-26 | 1.0 | |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2167 | 1997-06-18 | Unknown | |
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | Unknown | PASS (2026-12-06) | 2679 | 1996-04-28 | Unknown | |
