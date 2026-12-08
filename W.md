@@ -49,7 +49,7 @@
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown | Unknown (2026-12-06) | 2802 | 2000-06-21 | 2.4 | |
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | Unknown | PASS (2026-12-06) | 3525 | 2026-02-01 | Unknown | |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | Unknown | PASS (2026-12-06) | 2481 | 1998-10-28 | Unknown | |
-| [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | Unknown | PASS (2026-12-06) | 2018 | 2001-08-01 | 0.2 | |
+| [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2018 | 2001-08-01 | 0.2 | |
 | [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | Unknown | PASS (2026-12-06) | 2101 | 1998-02-21 | Unknown | |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | Unknown | PASS (2026-12-06) | 2083 | 1996-02-04 | 1.2 | |
 | [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | Unknown | PASS (2026-12-06) | 197 | 2026-11-21 | 3.0 | |
