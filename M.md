@@ -196,7 +196,7 @@
 | [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | Unknown | PASS (2026-12-06) | 1927 | 1996-06-16 | 1.6a | |
 | [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | PASS (2020-03-10) | PASS (2026-12-06) | 2345 | 2020-03-09 | 1.0 | |
 | [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2539 | 2000-06-10 | 2.9 | |
-| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | FAIL (2020-07-19) | PASS (2026-12-06) | 3780 | 2000-04-22 | 4.0 | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
+| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3780 | 2000-04-22 | 4.0 | Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix. |
 | [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | Unknown | PASS (2026-12-06) | 2358 | 2000-04-22 | 3.2b | |
 | [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | Unknown | PASS (2026-12-06) | 4524 | 2000-04-22 | 3.2b | |
 | [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | Unknown | PASS (2026-12-06) | 2376 | 2000-04-22 | 3.2b | |
