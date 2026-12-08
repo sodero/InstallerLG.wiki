@@ -34,7 +34,7 @@
 | [uade](http://aminet.net/mus/play/uade.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 3509 | 2012-08-26 | 2.13r8 | |
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | Unknown | PASS (2026-12-06) | 3917 | 1999-04-26 | Unknown | |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | Unknown | PASS (2026-12-06) | 3014 | 1999-04-29 | Unknown | |
-| [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | Unknown | PASS (2026-12-06) | 2697 | 1999-06-02 | Unknown | |
+| [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2697 | 1999-06-02 | Unknown | Execution: UltimateBB_CD/InstallBlitz2, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BlitzCD:Blitz2/Blitz2" in line 61.". |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | Unknown | PASS (2026-12-06) | 2516 | 1995-09-03 | Unknown | |
 | [ui125](http://aminet.net/util/misc/ui125.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2754 | 1997-01-09 | Unknown | |
 | [ukacd](http://aminet.net/text/misc/ukacd.lha) | Unknown | PASS (2026-12-06) | 2332 | 1996-05-03 | Unknown | |
