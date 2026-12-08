@@ -158,7 +158,7 @@
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | Unknown | PASS (2026-12-06) | 2217 | 1996-10-14 | Unknown | |
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | Unknown | PASS (2026-12-06) | 2528 | 1997-04-15 | Unknown | |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | Unknown | PASS (2026-12-06) | 2431 | 1995-01-30 | Unknown | |
-| [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1989 | 1996-07-13 | Unknown | Execution: DD/INSTALL, InstallerLG d6bb9f9. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
+| [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1989 | 1996-07-13 | Unknown | Execution: DD/INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | Unknown | PASS (2026-12-06) | 1970 | 1996-09-03 | Unknown | |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | Unknown | PASS (2026-12-06) | 1944 | 1996-09-04 | Unknown | |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Unknown | Unknown (2026-12-06) | 2240 | 2003-05-30 | 1.2 | |
