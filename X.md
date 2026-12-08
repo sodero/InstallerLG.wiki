@@ -42,7 +42,7 @@
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | PASS (2021-09-15) | PASS (2026-12-06) | 2366 | 1997-04-25 | 1.1 | |
 | [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | Unknown | PASS (2026-12-06) | 3589 | 2024-12-23 | 1.1 | |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 4019 | 2013-03-13 | 4.1 (XMP 3.9.0) | |
-| [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3558 | 2005-03-06 | 1.7 | |
+| [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3558 | 2005-03-06 | 1.7 | |
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2054 | 1995-04-12 | Unknown | |
 | [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | Unknown | PASS (2026-12-06) | 2212 | 2014-09-29 | 1.1 | |
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2167 | 2014-10-14 | 1.1 | |
