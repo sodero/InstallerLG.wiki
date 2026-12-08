@@ -44,7 +44,7 @@
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | Unknown | PASS (2026-12-06) | 2493 | 1999-06-27 | Unknown | |
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | Unknown | PASS (2026-12-06) | 1868 | 1996-05-03 | 1.1 | |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2372 | 2000-10-17 | Unknown | |
-| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | Unknown | PASS (2026-12-06) | 2743 | 1995-02-08 | Unknown | |
+| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2743 | 1995-02-08 | Unknown | |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2542 | 1997-06-06 | 1.1 | |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2408 | 1996-10-23 | 40.2 | |
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2417 | 2000-01-07 | Unknown | |
