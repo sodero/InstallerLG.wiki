@@ -306,7 +306,7 @@
 | [select18](http://aminet.net/util/cli/select18.lha) | Unknown | PASS (2026-12-06) | 2186 | 1997-07-29 | 1.8 | |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | Unknown | PASS (2026-12-06) | 2325 | 2001-01-24 | 40.18 | |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2559 | 2020-04-08 | 1.1.0 | |
-| [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | Unknown | PASS (2026-12-06) | 3778 | 2007-08-23 | 0.14c | |
+| [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3778 | 2007-08-23 | 0.14c | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | Unknown | PASS (2026-12-06) | 2063 | 1998-01-22 | 1.0 | |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | Unknown | PASS (2026-12-06) | 1880 | 1996-11-24 | Unknown | |
 | [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2868 | 2000-02-26 | 2.2 (24/02/00) | |
