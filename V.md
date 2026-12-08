@@ -10,7 +10,7 @@
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | Unknown | PASS (2026-12-06) | 7459 | 2016-04-29 | V3 B100 | |
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | Unknown | PASS (2026-12-06) | 3905 | 1996-07-26 | Unknown | |
 | [VS122](http://aminet.net/util/misc/VS122.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2645 | 1994-12-16 | Unknown | |
-| [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2035 | 1995-11-03 | Unknown | Execution: VTrainer_v4.2/HD-Install, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A Work:C (dir ----rwed); only in A Work:C/AmigaGuide (6656 bytes ----rwed); only in A Work:Libs (dir ----rwed); only in A Work:Libs/amigaguide.library (63840 bytes ----rwed); only in B Rig:C (dir ----rwed); only in B Rig:C/AmigaGuide (6656 bytes ----rwed); only in B Rig:Libs (dir ----rwed); only in B Rig:Libs/amigaguide.library (63840 bytes ----rwed). |
+| [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2035 | 1995-11-03 | Unknown | |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | Unknown | PASS (2026-12-06) | 2505 | 1997-11-10 | 3.0 | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2036 | 1996-02-10 | Unknown | |
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | Unknown | PASS (2026-12-06) | 2801 | 2002-12-15 | 37.20 | |
