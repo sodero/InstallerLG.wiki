@@ -92,7 +92,7 @@
 | [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | Unknown | PASS (2026-12-06) | 2011 | 1997-03-06 | Unknown | |
 | [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 1851 | 2000-02-02 | 2.3b | |
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | Unknown | PASS (2026-12-06) | 1766 | 1997-06-08 | 1.0 | |
-| [voktd](http://aminet.net/misc/edu/voktd.lha) | Unknown | PASS (2026-12-06) | 1813 | 1998-11-05 | Unknown | |
+| [voktd](http://aminet.net/misc/edu/voktd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1813 | 1998-11-05 | Unknown | |
 | [volchange](http://aminet.net/util/cdity/volchange.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2135 | 1999-08-27 | 1.10 | |
 | [vscan31](http://aminet.net/util/virus/vscan31.lha) | Unknown | PASS (2026-12-06) | 2339 | 1995-11-05 | Unknown | |
 | [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | Unknown | PASS (2026-12-06) | 3696 | 2020-06-29 | 1.6 | |
