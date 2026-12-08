@@ -98,7 +98,7 @@
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2586 | 1997-04-09 | 1.1 | |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2149 | 1997-12-24 | Unknown | |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | Unknown | PASS (2026-12-06) | 2356 | 2001-02-04 | 1.40 | |
-| [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | Unknown | PASS (2026-12-06) | 2483 | 2025-05-17 | 1.1 | |
+| [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2483 | 2025-05-17 | 1.1 | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | Unknown | PASS (2026-12-06) | 2462 | 1995-07-07 | Unknown | |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | Unknown | PASS (2026-12-06) | 2282 | 2000-01-04 | 5.2 beta 4 | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | Unknown | PASS (2026-12-06) | 2870 | 1999-10-15 | 1.1 | |
