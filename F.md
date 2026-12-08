@@ -87,7 +87,7 @@
 | [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | Unknown | PASS (2026-12-06) | 2009 | 1995-08-28 | Unknown | |
 | [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2268 | 2000-12-18 | v 1.21 (16-12-00) | |
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2290 | 2000-10-22 | v 1.1 (19-10-00) | |
-| [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | Unknown | PASS (2026-12-06) | 2378 | 2001-01-29 | Unknown | |
+| [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2378 | 2001-01-29 | Unknown | |
 | [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | Unknown | PASS (2026-12-06) | 2503 | 1998-01-27 | Unknown | |
 | [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2609 | 1999-10-15 | Unknown | |
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1929 | 1997-07-11 | 2.50 | |
