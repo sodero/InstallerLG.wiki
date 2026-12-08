@@ -111,7 +111,7 @@
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2345 | 1997-01-06 | 1.2 | |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | Unknown | PASS (2026-12-06) | 2001 | 1997-12-24 | Unknown | |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2207 | 1995-06-28 | 2.0 | |
-| [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | Unknown | PASS (2026-12-06) | 2442 | 1997-03-28 | Unknown | |
+| [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2442 | 1997-03-28 | Unknown | |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | Unknown | PASS (2026-12-06) | 2508 | 1996-11-18 | 1.5 | |
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | PASS (2020-07-07) | Unknown (2026-12-06) | 7696 | 2026-09-04 | 1.6.0.06 | |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | PASS (2023-01-28) | Unknown | | | Unknown | Fixed failure (getversion). |
