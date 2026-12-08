@@ -361,7 +361,7 @@
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 9227 | 1995-10-10 | Unknown | |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | PASS (2023-03-12) | PASS (2026-12-06) | 7963 | 1997-02-24 | 1.55 | |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2540 | 1995-09-18 | Unknown | |
-| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | Unknown | PASS (2026-12-06) | 2457 | 1999-04-04 | v1.31 | |
+| [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2457 | 1999-04-04 | v1.31 | |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | PASS (2020-04-22) | PASS (2026-12-06) | 2407 | 1997-10-04 | 1.02 | |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | Unknown | PASS (2026-12-06) | 11389 | 1995-05-02 | Unknown | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 12797 | 1999-08-23 | Unknown | |
