@@ -76,7 +76,7 @@
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | Unknown | PASS (2026-12-06) | 2644 | 2004-02-08 | Unknown | |
 | [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2282 | 1995-12-17 | Unknown | |
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2423 | 1996-10-03 | 1.1 | |
-| [Envoy_FR](http://aminet.net/comm/net/Envoy_FR.lha) | Unknown | PASS (2026-12-06) | 2544 | 2023-04-29 | 40.33 | |
+| [Envoy_FR](http://aminet.net/comm/net/Envoy_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2544 | 2023-04-29 | 40.33 | Execution: Envoy_FR/Install_Catalog, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/français, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "envoyprefs.catalog" in line 39.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/français (dir ----rwed); only in B System:Locale/Catalogs/français/sys (dir ----rwed); only in B System:Locale/Catalogs/français/sys/envoyprefs.catalog (9640 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | Unknown | PASS (2026-12-06) | 1933 | 1997-12-14 | Unknown | |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1989 | 1994-11-18 | Unknown | |
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2128 | 1996-06-27 | Unknown | |
