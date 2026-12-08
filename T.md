@@ -123,7 +123,7 @@
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2280 | 2003-11-09 | 2.5 | |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | Unknown | PASS (2026-12-06) | 2000 | 1998-01-07 | 1.1 | |
 | [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | Unknown | PASS (2026-12-06) | 2469 | 2021-03-16 | 1.0 | |
-| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1952 | 1998-05-28 | Unknown | Execution: Tangram/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.". |
+| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1952 | 1998-05-28 | Unknown | Execution: Tangram/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.". |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2978 | 1997-03-02 | Unknown | |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | Unknown | PASS (2026-12-06) | 2896 | 1996-11-17 | Unknown | |
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1950 | 1995-08-24 | Unknown | |
