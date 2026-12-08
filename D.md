@@ -237,4 +237,4 @@
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | Unknown | PASS (2026-12-06) | 1994 | 1998-05-07 | Unknown | |
 | [dudemo](http://aminet.net/misc/sci/dudemo.lha) | Unknown | PASS (2026-12-06) | 3566 | 2009-03-08 | 1.61 | |
 | [dvplayer-demo](http://aminet.net/gfx/show/dvplayer-demo.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2573 | 2006-04-23 | 0.54 | |
-| [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2405 | 1994-05-11 | Unknown | Execution: DW_Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.". |
+| [dw21pch](http://aminet.net/util/dir/dw21pch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2405 | 1994-05-11 | Unknown | Execution: DW_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.". |
