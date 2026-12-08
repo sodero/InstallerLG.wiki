@@ -12,7 +12,7 @@
 | [WHDLoadMenu](http://aminet.net/util/misc/WHDLoadMenu.lha) | Unknown | PASS (2026-12-06) | 7626 | 2024-03-10 | 1.9 | |
 | [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | Unknown | PASS (2026-12-06) | 4919 | 2007-08-19 | 16.8 | |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | Unknown | PASS (2026-12-06) | 9647 | 2007-08-19 | 16.8 | |
-| [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | Unknown | PASS (2026-12-06) | 2097 | 1995-04-23 | Unknown | |
+| [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2097 | 1995-04-23 | Unknown | |
 | [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2393 | 1995-07-24 | Unknown | |
 | [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | Unknown | PASS (2026-12-06) | 2131 | 1995-09-24 | Unknown | |
 | [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | Unknown | PASS (2026-12-06) | 2598 | 1998-10-07 | 2.1 | |
