@@ -19,7 +19,7 @@
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | Unknown | PASS (2026-12-06) | 2014 | 1996-03-27 | Unknown | |
 | [Verbes](http://aminet.net/misc/edu/Verbes.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2374 | 1996-03-09 | 1.7 | |
 | [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2426 | 1997-10-13 | 1.1 | |
-| [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | Unknown | PASS (2026-12-06) | 2162 | 2000-01-12 | 1.7a | |
+| [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2162 | 2000-01-12 | 1.7a | |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 2316 | 2000-03-27 | 2.20.2a | |
 | [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | Unknown | FAIL (2026-12-06) | 2243 | 1999-12-16 | 2.19 | Syntax: VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_release ...). |
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | Unknown | PASS (2026-12-06) | 2124 | 1999-12-19 | 2.19 | |
