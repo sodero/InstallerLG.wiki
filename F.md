@@ -94,7 +94,7 @@
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6403 | 1997-03-12 | Unknown | |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | PASS (2020-04-10) | Unknown | | | Unknown | |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 2666 | 2020-04-17 | 1.1 | |
-| [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | Unknown | PASS (2026-12-06) | 2488 | 1996-03-29 | Unknown | |
+| [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2488 | 1996-03-29 | Unknown | |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | Unknown | PASS (2026-12-06) | 2035 | 1997-07-02 | Unknown | |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | Unknown | PASS (2026-12-06) | 2256 | 1998-02-10 | 1.5 | |
 | [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2225 | 1997-10-02 | Unknown | Execution: FinalExecute/Installation-Script, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FinalExecute.info (content 2022 -> 2022 bytes). |
