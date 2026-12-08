@@ -114,7 +114,7 @@
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | Unknown | PASS (2026-12-06) | 1703 | 1999-07-30 | 5.50 | |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | PASS (2020-03-21) | PASS (2026-12-06) | 2342 | 2003-05-18 | 1.10 | |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | Unknown | PASS (2026-12-06) | 9738 | 1996-10-29 | 1.23 (7.1.93) | |
-| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | Unknown | PASS (2026-12-06) | 2292 | 1994-01-27 | Unknown | |
+| [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2292 | 1994-01-27 | Unknown | |
 | [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | Unknown | PASS (2026-12-06) | 330 | 2026-11-29 | 0.55 | |
 | [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | Unknown | PASS (2026-12-06) | 737 | 2026-11-29 | 0.55 | |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 3228 | 2008-12-06 | 6.0.1 | |
