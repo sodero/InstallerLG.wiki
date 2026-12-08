@@ -145,7 +145,7 @@
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7799 | 2001-09-14 | 3.4 | |
 | [fda](http://aminet.net/disk/cache/fda.lha) | Unknown | PASS (2026-12-06) | 8537 | 2001-09-14 | 3.4 | |
 | [filesysbox.i386-aros](http://aminet.net/util/libs/filesysbox.i386-aros.lha) | Unknown | PASS (2026-12-06) | 3327 | 2026-02-18 | 54.9 | |
-| [filesysbox.m68k-amigaos](http://aminet.net/util/libs/filesysbox.m68k-amigaos.lha) | Unknown | PASS (2026-12-06) | 9645 | 2026-02-18 | 54.9 | |
+| [filesysbox.m68k-amigaos](http://aminet.net/util/libs/filesysbox.m68k-amigaos.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9645 | 2026-02-18 | 54.9 | |
 | [filesysbox.x86_64-aros](http://aminet.net/util/libs/filesysbox.x86_64-aros.lha) | Unknown | PASS (2026-12-06) | 717 | 2026-02-18 | 54.9 | |
 | [filex-2.6-morphos](http://aminet.net/disk/moni/filex-2.6-morphos.lha) | Unknown | PASS (2026-12-06) | 6673 | 2023-01-09 | 2.6 | |
 | [filex-2.7-morphos](http://aminet.net/disk/moni/filex-2.7-morphos.lha) | Unknown | PASS (2026-12-06) | 5239 | 2021-05-16 | 2.7 | |
