@@ -170,7 +170,7 @@
 | [amicygnix-base](http://aminet.net/misc/x11/amicygnix-base.lha) | Unknown | PASS (2026-12-06) | 3676 | 2023-03-13 | 1.7r2 | |
 | [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | Unknown | PASS (2026-12-06) | 4092 | 2023-01-06 | 1.7 | |
 | [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | Unknown | PASS (2026-12-06) | 308 | 2026-11-10 | 0.9.0 | |
-| [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | Unknown | PASS (2026-12-06) | 2671 | 2020-11-24 | 0.9.1 | |
+| [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2671 | 2020-11-24 | 0.9.1 | |
 | [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown | Unknown (2026-12-06) | 869 | 2026-10-30 | 0.12.0 | |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | Unknown | PASS (2026-12-06) | 1031 | 2026-10-23 | 0.10.5 | |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 323 | 2026-09-07 | 0.8.1 | |
