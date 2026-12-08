@@ -286,7 +286,7 @@
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | Unknown | PASS (2026-12-06) | 7870 | 1997-05-06 | Unknown | |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | Unknown | PASS (2026-12-06) | 10962 | 1997-09-28 | Unknown | |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 10207 | 1997-10-13 | 1.3 | |
-| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | Unknown | PASS (2026-12-06) | 9874 | 1999-10-17 | 1.4 | |
+| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9874 | 1999-10-17 | 1.4 | |
 | [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 10433 | 2005-02-14 | V2.7 | |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | Unknown | PASS (2026-12-06) | 7984 | 1997-07-02 | Unknown | |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | Unknown | PASS (2026-12-06) | 7457 | 1998-06-09 | 5.20 | |
