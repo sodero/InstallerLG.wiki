@@ -75,7 +75,7 @@
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2569 | 2022-12-05 | 1.0.2 | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | Unknown | PASS (2026-12-06) | 2320 | 2024-02-21 | 1.1 | |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2529 | 1997-06-15 | V1R0 | |
-| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | Unknown | PASS (2026-12-06) | 2244 | 2000-04-20 | 1.6r | |
+| [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2244 | 2000-04-20 | 1.6r | |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2364 | 1998-05-18 | 1.6 | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | Unknown | PASS (2026-12-06) | 2193 | 1998-05-18 | 1.0 | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | Unknown | PASS (2026-12-06) | 2323 | 2000-04-20 | 1.1r | |
