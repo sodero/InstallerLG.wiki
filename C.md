@@ -184,7 +184,7 @@
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | Unknown | PASS (2026-12-06) | 3103 | 1993-06-13 | Unknown | |
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9732 | 2012-07-24 | 52.7 | |
 | [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 10472 | 2014-01-07 | 52.7 | |
-| [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8323 | 1995-11-29 | Unknown | Execution: cdt/Install, InstallerLG 2e47acd (rerun after the (database) fix). Both now pick MC68030 from (database "cpu") and install the same c.datatype (and the C-Source and C++-Source descriptors), then both stop (rc 0) at (copyfiles (source "doc") (dest "AutoDocs:") (pattern "#?")), a volume the rig does not have (the rig cancels the volume requester), leaving the same files. |
+| [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8323 | 1995-11-29 | Unknown | Execution: cdt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "c.datatype.rev" in line 146.". |
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | Unknown | PASS (2026-12-06) | 2542 | 1996-08-15 | 1.00b9-fix4 | |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | Unknown | PASS (2026-12-06) | 2419 | 1995-12-21 | 3.20b | |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8255 | 1996-05-26 | 1.17 | |
