@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 4318 | 1999-02-04 | Unknown | |
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | Unknown | PASS (2026-12-06) | 2278 | 2001-09-14 | 1.0 | |
-| [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | Unknown | PASS (2026-12-06) | 2206 | 2001-09-14 | 1.0 | |
+| [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2206 | 2001-09-14 | 1.0 | Execution: xadopus1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "XADopus.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/XADopus.catalog (732 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | Unknown | PASS (2026-12-06) | 3180 | 2005-04-29 | 7.3.1 (27.04.2005) | |
 | [XES](http://aminet.net/text/edit/XES.lha) | Unknown | PASS (2026-12-06) | 2478 | 1995-08-26 | Unknown | |
 | [XIT](http://aminet.net/util/pack/XIT.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2159 | 1997-02-05 | 1.0 | |
