@@ -89,7 +89,7 @@
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | Unknown | PASS (2026-12-06) | 2115 | 2003-04-26 | Unknown | |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | Unknown | PASS (2026-12-06) | 2077 | 2001-10-07 | 40.7 (27.09.2001) | |
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 1901 | 1997-04-09 | 1.3 | |
-| [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | PASS (2020-06-27) | PASS (2026-12-06) | 3244 | 2026-11-23 | 1.2b | |
+| [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | Unknown | PASS (2026-12-06) | 3244 | 2026-11-23 | 1.2b | |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2633 | 2002-02-08 | 4.6 | |
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | Unknown | PASS (2026-12-06) | 2627 | 1999-04-01 | 2.2 | |
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2443 | 1997-03-03 | V1.4 | |
