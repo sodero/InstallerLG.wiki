@@ -16,7 +16,7 @@
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | Unknown | PASS (2026-12-06) | 2853 | 2026-11-09 | 3.1 | |
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2234 | 2002-11-05 | 3.3 | |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2069 | 1995-10-21 | 1.3 | |
-| [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | PASS (2020-03-10) | PASS (2026-12-06) | 2989 | 2026-11-13 | 1.2 | |
+| [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | Unknown | PASS (2026-12-06) | 2989 | 2026-11-13 | 1.2 | |
 | [NetPrinter_FR](http://aminet.net/comm/tcp/NetPrinter_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2446 | 2020-12-11 | 1.15.1 | |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2169 | 1997-07-21 | Unknown | Execution: Install-Netface2-5, InstallerLG d4ad6bc. PASS by design. Line 143 is an (askstring) with (default @news-name1), which the script sets with (if @node-name (cat ...)) and no else, so to 0 when there is no node name. Commodore's Installer 43.3 stops there with "DEFAULT: String argument expected in line 143."; InstallerLG takes the number and goes on, so only it installs the rest: C:RX, C:WaitForPort, the drawers in pkg:NetFace and its lines in S:user-startup. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). |
 | [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | PASS (2020-03-31) | PASS (2026-12-06) | 2542 | 2020-03-29 | 1.0 | |
