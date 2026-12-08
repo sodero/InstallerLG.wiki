@@ -111,7 +111,7 @@
 | [AWeb_APL34_full_040](http://aminet.net/comm/www/AWeb_APL34_full_040.lha) | Unknown | PASS (2026-12-06) | 3130 | 2020-07-25 | 3.4APL | |
 | [AWeb_APL34_full_060](http://aminet.net/comm/www/AWeb_APL34_full_060.lha) | Unknown | PASS (2026-12-06) | 2902 | 2020-07-25 | 3.4APL | |
 | [AWeb_APL34_full_MOS](http://aminet.net/comm/www/AWeb_APL34_full_MOS.lha) | Unknown | PASS (2026-12-06) | 2614 | 2020-07-25 | 3.4APL | |
-| [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | Unknown | PASS (2026-12-06) | 4063 | 2023-05-03 | 2.20 | |
+| [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4063 | 2023-05-03 | 2.20 | |
 | [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | Unknown | PASS (2026-12-06) | 530 | 2026-08-30 | 1.0 | |
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5062 | 2020-12-11 | 4.4 | |
 | [AmbianceMC](http://aminet.net/mus/play/AmbianceMC.lha) | Unknown | PASS (2026-12-06) | 875 | 2026-11-26 | 0.9.7 | |
