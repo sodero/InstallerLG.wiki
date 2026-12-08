@@ -69,7 +69,7 @@
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | Unknown | PASS (2026-12-06) | 12627 | 2026-09-07 | 9.37 | |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | Unknown | PASS (2026-12-06) | 2051 | 1996-11-26 | 0.4 (beta) | |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | Unknown | PASS (2026-12-06) | 2533 | 1996-09-17 | Unknown | |
-| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 5226 | 2026-12-02 | 1.20.00 | |
+| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | Unknown | PASS (2026-12-06) | 5226 | 2026-12-02 | 1.20.00 | |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | Unknown | PASS (2026-12-06) | 2001 | 1999-10-28 | Unknown | |
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3433 | 2001-03-24 | Unknown | |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 2770 | 2018-09-17 | 53.1 | |
