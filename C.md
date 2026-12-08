@@ -203,7 +203,7 @@
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8144 | 1997-04-06 | 39.4 | Execution: clidt/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.". |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | Unknown | PASS (2026-12-06) | 7971 | 2002-11-06 | Unknown | |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2794 | 2000-04-10 | 5.6 (09/04/2000) | |
-| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2319 | 1994-11-11 | Unknown | |
+| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2319 | 1994-11-11 | Unknown | |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | Unknown | PASS (2026-12-06) | 2091 | 1997-10-05 | Unknown | |
 | [cnet5demo](http://aminet.net/comm/cnet/cnet5demo.lha) | Unknown | PASS (2026-12-06) | 2342 | 1999-03-24 | Unknown | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 1895 | 1995-09-07 | Unknown | |
