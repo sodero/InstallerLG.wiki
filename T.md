@@ -147,7 +147,7 @@
 | [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2008 | 2021-01-16 | 40.4 | |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2286 | 1996-05-16 | 1.4 | |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5660 | 2021-05-19 | 40.18 | |
-| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | Unknown | PASS (2026-12-06) | 4684 | 2001-10-24 | Unknown | |
+| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 4684 | 2001-10-24 | Unknown | Execution: TitleShadow/InstallData/TitleShadow.Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:S/user-startup (content 1276 -> 1341 bytes). Commodore's log ends with "Interpreter: Executing non-function in line 123.". |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | PASS (2020-07-18) | PASS (2026-12-06) | 2108 | 2002-06-09 | 0.04 | |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | Unknown | PASS (2026-12-06) | 2421 | 2005-02-18 | 2.1 | |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | Unknown | PASS (2026-12-06) | 2180 | 1995-09-30 | Unknown | |
