@@ -91,7 +91,7 @@
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | PASS (2019-02-19) | PASS (2026-12-06) | 4163 | 2018-11-16 | 1.5 | |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2483 | 1996-01-30 | 1.23 | |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | PASS (2018-09-19) | PASS (2026-12-06) | 5568 | 2026-12-02 | 1.0.6 | |
-| [InstallerLG.m68kamigaos](http://aminet.net/util/sys/InstallerLG.m68kamigaos.lha) | Unknown | PASS (2026-12-06) | 84 | 2026-12-02 | 1.0.6 | |
+| [InstallerLG.m68kamigaos](http://aminet.net/util/sys/InstallerLG.m68kamigaos.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 84 | 2026-12-02 | 1.0.6 | Execution: Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/installer (content 109956 -> 211544 bytes). |
 | [InstallerLG.ppc-amigaos](http://aminet.net/util/sys/InstallerLG.ppc-amigaos.lha) | Unknown | PASS (2026-12-06) | 2397 | 2026-12-02 | 1.0.6 | |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | PASS (2018-09-19) | PASS (2026-12-06) | 5797 | 2026-12-02 | 1.0.6 | |
 | [InstallerLG.src](http://aminet.net/util/sys/InstallerLG.src.lha) | Unknown | PASS (2026-12-06) | 7116 | 2023-11-11 | 1.0.3 | |
