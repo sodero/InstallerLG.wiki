@@ -49,7 +49,7 @@
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3394 | 2011-10-25 | 1.9 | |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | PASS (2020-03-22) | PASS (2026-12-06) | 7678 | 1996-10-14 | Unknown | |
 | [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | Unknown | PASS (2026-12-06) | 2189 | 1998-05-26 | Unknown | |
-| [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | Unknown | PASS (2026-12-06) | 2284 | 1998-09-08 | 1.40 | |
+| [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2284 | 1998-09-08 | 1.40 | |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2107 | 1997-05-20 | 2.28 | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | Unknown | PASS (2026-12-06) | 1977 | 1997-05-20 | 2.28 | |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | Unknown | PASS (2026-12-06) | 2361 | 1996-10-04 | Unknown | |
