@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2847 | 2007-03-18 | 1.7 | Execution: lcr-i/Install LCR-I, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes); not counted: changed RAM:afd.info (name case RAM:AFD.info -> RAM:afd.info); not counted: changed RAM:guide.info (name case RAM:GUIDE.info -> RAM:guide.info). |
 | [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | Unknown | PASS (2026-12-06) | 2854 | 2007-03-18 | 1.3 | |
-| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | Unknown | PASS (2026-12-06) | 2671 | 2007-03-18 | 3.8 | |
+| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2671 | 2007-03-18 | 3.8 | Execution: lcr-t/Install LCR-T, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes); not counted: changed RAM:afd.info (name case RAM:AFD.info -> RAM:afd.info); not counted: changed RAM:guide.info (name case RAM:GUIDE.info -> RAM:guide.info). |
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | Unknown | PASS (2026-12-06) | 2877 | 2007-03-18 | Unknown | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | Unknown | PASS (2026-12-06) | 2103 | 1996-07-01 | Unknown | |
 | [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | Unknown | PASS (2026-12-06) | 2216 | 2025-06-24 | 1.30 | |
