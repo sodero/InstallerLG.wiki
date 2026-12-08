@@ -9,7 +9,7 @@
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 7906 | 1996-01-27 | Unknown | |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | Unknown | PASS (2026-12-06) | 2618 | 2000-05-10 | 1.0 | |
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 9249 | 1995-09-24 | Unknown | |
-| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | Unknown | PASS (2026-12-06) | 7524 | 1995-09-07 | Unknown | |
+| [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7524 | 1995-09-07 | Unknown | |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | Unknown | PASS (2026-12-06) | 8058 | 1996-08-21 | Unknown | |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 8218 | 1997-12-24 | 1.5 | |
 | [BOGL](http://aminet.net/util/blank/BOGL.lha) | Unknown | PASS (2026-12-06) | 6889 | 1999-01-10 | BOGL blanker v1.0, Blank output | |
