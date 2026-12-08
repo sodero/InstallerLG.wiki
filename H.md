@@ -61,7 +61,7 @@
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | PASS (2018-10-17) | Unknown | | | Unknown | |
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | Unknown | PASS (2026-12-06) | 6064 | 2026-05-11 | 1.1 | |
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | Unknown | PASS (2026-12-06) | 7069 | 2023-05-22 | 1.2 | |
-| [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | PASS (2018-10-13) | PASS (2026-12-06) | 7678 | 2026-03-02 | 2.1 | |
+| [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | Unknown | PASS (2026-12-06) | 7678 | 2026-03-02 | 2.1 | |
 | [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | Unknown | PASS (2026-12-06) | 3753 | 2024-06-03 | 1.0 | |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | PASS (2019-04-07) | PASS (2026-12-06) | 9354 | 2026-09-21 | 2.2 | |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2275 | 1997-12-18 | 1.04 | |
