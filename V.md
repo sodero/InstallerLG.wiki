@@ -72,7 +72,7 @@
 | [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | Unknown | PASS (2026-12-06) | 4465 | 2025-09-28 | 0.9h patch2 | |
 | [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | Unknown | PASS (2026-12-06) | 3716 | 2022-04-17 | 0.9h patch 2 | |
 | [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | Unknown | PASS (2026-12-06) | 3741 | 2022-04-17 | 0.9h patch 2 | |
-| [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 12475 | 2022-06-19 | 0.9h patch3 | |
+| [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | Unknown | PASS (2026-12-06) | 12475 | 2022-06-19 | 0.9h patch3 | |
 | [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | Unknown | PASS (2026-12-06) | 8920 | 2022-06-19 | 0.9h patch3 | |
 | [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | Unknown | PASS (2026-12-06) | 3760 | 2020-12-02 | 0.9g | |
 | [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 4258 | 2022-06-19 | 0.9h patch3 | |
