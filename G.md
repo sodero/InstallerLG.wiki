@@ -75,7 +75,7 @@
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | Unknown | PASS (2026-12-06) | 2160 | 2002-01-27 | 1.0 | |
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1817 | 2023-09-21 | 54.0 | |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 574 | 2026-10-13 | 0.2 | |
-| [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | Unknown | PASS (2026-12-06) | 436 | 2026-10-15 | 0.2 | |
+| [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 436 | 2026-10-15 | 0.2 | |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | Unknown | PASS (2026-12-06) | 3037 | 1999-06-07 | 1.4 | |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | Unknown | PASS (2026-12-06) | 3107 | 1997-09-28 | Unknown | |
 | [GloomReforged](http://aminet.net/game/shoot/GloomReforged.lha) | Unknown | PASS (2026-12-06) | 2263 | 2026-10-19 | 2.5.0 | |
