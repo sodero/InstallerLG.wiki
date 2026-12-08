@@ -104,7 +104,7 @@
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | Unknown | PASS (2026-12-06) | 6896 | 2001-12-17 | 0.94 | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | Unknown | PASS (2026-12-06) | 7500 | 1994-02-06 | Unknown | |
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | Unknown | PASS (2026-12-06) | 2527 | 2000-05-07 | 0.9 (07.05.00) | |
-| [AT](http://aminet.net/util/time/AT.lha) | Unknown | PASS (2026-12-06) | 8674 | 2000-01-03 | 1.1b | |
+| [AT](http://aminet.net/util/time/AT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8674 | 2000-01-03 | 1.1b | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 8447 | 1994-11-01 | Unknown | Execution: AUSH/InstallAUSH, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:System/MUI/Locale/Catalogs/deutsch/AUSH.catalog (1002 bytes ----rwed). |
 | [AWeb_APL34_full_020](http://aminet.net/comm/www/AWeb_APL34_full_020.lha) | Unknown | PASS (2026-12-06) | 3533 | 2020-07-25 | 3.4APL | |
 | [AWeb_APL34_full_030](http://aminet.net/comm/www/AWeb_APL34_full_030.lha) | Unknown | PASS (2026-12-06) | 2933 | 2020-07-25 | 3.4APL | |
