@@ -29,7 +29,7 @@
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 4529 | 1997-05-29 | Unknown | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2213 | 1996-12-18 | 1.1.85 | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2452 | 2001-03-24 | 1.0 | Execution: gngrabber1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "GiambyNetGrabber.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GiambyNetGrabber.catalog (4772 bytes ----rwed); only in B System:Locale/Catalogs/Polski/HTTP_Downloader.catalog (1372 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
-| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | Unknown | PASS (2026-12-06) | 2561 | 1999-01-10 | 0.42 | |
+| [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2561 | 1999-01-10 | 0.42 | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2405 | 1996-01-21 | Unknown | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | Unknown | PASS (2026-12-06) | 8728 | 2001-06-23 | Unknown | |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | Unknown | PASS (2026-12-06) | 2692 | 1998-11-09 | Unknown | |
