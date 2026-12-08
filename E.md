@@ -94,7 +94,7 @@
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | Unknown | PASS (2026-12-06) | 6271 | 1999-04-04 | 1.1 | |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | Unknown | PASS (2026-12-06) | 2214 | 1995-02-07 | Unknown | |
 | [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3134 | 1997-04-22 | 40.2 | |
-| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | PASS (2020-03-31) | PASS (2026-12-06) | 2937 | 2026-11-13 | 1.2 | |
+| [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | Unknown | PASS (2026-12-06) | 2937 | 2026-11-13 | 1.2 | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | Unknown | PASS (2026-12-06) | 2165 | 1996-06-13 | Unknown | |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2264 | 1996-06-13 | Unknown | |
 | [Executive](http://aminet.net/util/misc/Executive.lha) | Unknown | PASS (2026-12-06) | 6318 | 1997-03-31 | 2.10 | |
