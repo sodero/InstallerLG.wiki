@@ -67,7 +67,7 @@
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 4916 | 1997-05-02 | 2.70 | |
 | [v2eth](http://aminet.net/driver/net/v2eth.lha) | Unknown | PASS (2026-12-06) | 373 | 2026-10-01 | 1.0 | |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | Unknown | PASS (2026-12-06) | 2531 | 2001-04-26 | Unknown | |
-| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 6171 | 2025-09-28 | 0.9h patch2 | |
+| [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | Unknown | PASS (2026-12-06) | 6171 | 2025-09-28 | 0.9h patch2 | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | Unknown | PASS (2026-12-06) | 4205 | 2025-09-28 | 0.9h patch2 | |
 | [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | PASS (2020-03-12) | PASS (2026-12-06) | 4465 | 2025-09-28 | 0.9h patch2 | |
 | [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | Unknown | PASS (2026-12-06) | 3716 | 2022-04-17 | 0.9h patch 2 | |
