@@ -72,7 +72,7 @@
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | Unknown | PASS (2026-12-06) | 8021 | 1996-03-04 | Unknown | |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7570 | 1996-02-10 | Unknown | Execution: Install_English, InstallerLG b1d5aa3. Both end alike and leave the same results. |
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | Unknown | PASS (2026-12-06) | 10259 | 1995-10-06 | V3.09 | |
-| [Bump](http://aminet.net/dev/misc/Bump.lha) | Unknown | PASS (2026-12-06) | 2974 | 1999-08-12 | 3.4 | |
+| [Bump](http://aminet.net/dev/misc/Bump.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2974 | 1999-08-12 | 3.4 | |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | Unknown | PASS (2026-12-06) | 8870 | 1996-12-30 | 1.0 | |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 7952 | 1998-12-13 | 2.20 | |
 | [Bush](http://aminet.net/util/cli/Bush.lha) | Unknown | PASS (2026-12-06) | 2493 | 1994-12-09 | Unknown | |
