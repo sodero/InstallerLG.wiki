@@ -308,7 +308,7 @@
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2559 | 2020-04-08 | 1.1.0 | |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3778 | 2007-08-23 | 0.14c | |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2063 | 1998-01-22 | 1.0 | |
-| [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | Unknown | PASS (2026-12-06) | 1880 | 1996-11-24 | Unknown | |
+| [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 1880 | 1996-11-24 | Unknown | Execution: Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B Work:SFMV.info (564 bytes ----rw-d). Commodore's log ends with "COPYFILES: Problem with source file/drawer "SFMV:" in line 51.". |
 | [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2868 | 2000-02-26 | 2.2 (24/02/00) | |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2479 | 1995-06-28 | Unknown | |
 | [sguard](http://aminet.net/util/time/sguard.lha) | Unknown | PASS (2026-12-06) | 2262 | 1999-03-19 | 1.04 | |
