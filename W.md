@@ -31,7 +31,7 @@
 | [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | Unknown | PASS (2026-12-06) | 5970 | 2021-10-28 | 45.7 | |
 | [WarpSCUMM_0_2_0](http://aminet.net/game/role/WarpSCUMM_0_2_0.lha) | Unknown | PASS (2026-12-06) | 2628 | 2008-11-25 | 0.2 | |
 | [WarpSDL_0_4usr](http://aminet.net/util/libs/WarpSDL_0_4usr.lha) | Unknown | PASS (2026-12-06) | 3064 | 2008-11-25 | 0.4 | |
-| [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 6121 | 2022-10-31 | 45.12 | |
+| [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | Unknown | PASS (2026-12-06) | 6121 | 2022-10-31 | 45.12 | |
 | [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | Unknown | PASS (2026-12-06) | 7278 | 1999-05-25 | 4.0 | |
 | [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | Unknown | PASS (2026-12-06) | 8407 | 1999-05-25 | 4.0 | |
 | [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | Unknown | PASS (2026-12-06) | 8406 | 2001-12-19 | 5.1 | |
