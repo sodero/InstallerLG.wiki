@@ -48,7 +48,7 @@
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | Unknown | PASS (2026-12-06) | 8706 | 2020-12-08 | 1.3 | |
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | Unknown | PASS (2026-12-06) | 10815 | 2024-09-11 | 2.2a | |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | Unknown | PASS (2026-12-06) | 8447 | 2020-09-28 | 1.1 | |
-| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | PASS (2018-10-18) | PASS (2026-12-06) | 7919 | 2024-09-21 | 2.0 | |
+| [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | Unknown | PASS (2026-12-06) | 7919 | 2024-09-21 | 2.0 | |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | PASS (2018-10-21) | PASS (2026-12-06) | 8997 | 2017-04-02 | 1.2 | |
 | [HWP_SVG](http://aminet.net/dev/hwood/HWP_SVG.lha) | Unknown | PASS (2026-12-06) | 988 | 2026-05-25 | 1.4 | |
 | [HWP_SVGImage](http://aminet.net/dev/hwood/HWP_SVGImage.lha) | PASS (2018-10-19) | PASS (2026-12-06) | 8594 | 2018-02-20 | 1.3 | |
