@@ -117,7 +117,7 @@
 | [Detris](http://aminet.net/game/wb/Detris.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2908 | 2002-06-02 | 3.2beta3 | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | PASS (2020-03-10) | PASS (2026-12-06) | 2914 | 2021-01-25 | 1.3 | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2148 | 1995-11-05 | Unknown | Execution: Deverb1.0/InstallDeverb, InstallerLG b1d5aa3. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Deverb10.doc" in line 33.". |
-| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | Unknown | PASS (2026-12-06) | 2376 | 1995-02-13 | Unknown | |
+| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2376 | 1995-02-13 | Unknown | |
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | Unknown | PASS (2026-12-06) | 2842 | 1999-01-30 | 2.9 | |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | Unknown | PASS (2026-12-06) | 3266 | 1997-12-27 | 1.4 | |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | Unknown | PASS (2026-12-06) | 2333 | 1999-01-30 | Unknown | |
