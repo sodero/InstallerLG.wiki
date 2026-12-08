@@ -62,7 +62,7 @@
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2481 | 2000-07-03 | 1.8 | |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2176 | 1999-04-13 | 1.0 | |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2127 | 1998-09-22 | 1.0 | |
-| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2080 | 1998-10-21 | 2.1 | |
+| [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2080 | 1998-10-21 | 2.1 | |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 3472 | 2007-10-10 | 1.1 | |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | Unknown | PASS (2026-12-06) | 3691 | 1993-11-13 | Unknown | |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | Unknown | PASS (2026-12-06) | 2604 | 1995-11-17 | Unknown | |
