@@ -48,7 +48,7 @@
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2167 | 2014-10-14 | 1.1 | |
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | Unknown | PASS (2026-12-06) | 11240 | 2014-09-14 | 2.1 | |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | Unknown | PASS (2026-12-06) | 18167 | 2000-12-11 | 5.2a | |
-| [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | Unknown | PASS (2026-12-06) | 2950 | 2000-03-28 | 43.2 | |
+| [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2950 | 2000-03-28 | 43.2 | Execution: XPM-DT/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes). |
 | [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | Unknown | PASS (2026-12-06) | 2766 | 1995-02-04 | Unknown | |
 | [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | Unknown | PASS (2026-12-06) | 2666 | 1997-03-27 | Unknown | |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2041 | 1999-05-18 | 2.1 | |
