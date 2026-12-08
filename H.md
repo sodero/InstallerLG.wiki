@@ -120,7 +120,7 @@
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | Unknown | PASS (2026-12-06) | 1972 | 1996-10-18 | Unknown | |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | Unknown | PASS (2026-12-06) | 1831 | 1996-04-16 | Unknown | |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | Unknown | PASS (2026-12-06) | 1728 | 1996-10-14 | Unknown | |
-| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | Unknown | PASS (2026-12-06) | 2438 | 1994-10-13 | Unknown | |
+| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2438 | 1994-10-13 | Unknown | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:HPAsm/examples/MagicDemo.cod.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:HPAsm/HPAsm.info (content 1370 -> 1366 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Prefs/Env-Archive/HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown | Unknown (2026-12-06) | 1848 | 1998-11-19 | Unknown | |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | Unknown | PASS (2026-12-06) | 1852 | 1998-09-24 | Unknown | |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | Unknown | PASS (2026-12-06) | 2116 | 1998-09-24 | 0.917 | |
