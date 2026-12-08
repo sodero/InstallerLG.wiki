@@ -82,7 +82,7 @@
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | Unknown | PASS (2026-12-06) | 2064 | 1998-12-21 | Unknown | |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | Unknown | PASS (2026-12-06) | 1882 | 1994-01-25 | Unknown | |
 | [r](http://aminet.net/util/cli/r.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 4550 | 2009-03-29 | 3.11 | |
-| [ra](http://aminet.net/util/libs/ra.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2655 | 2001-03-24 | Unknown | Execution: ra/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Locale/Catalogs/deutsch (dir ----rwed); only in A System:Locale/Catalogs/deutsch/remote.catalog (1344 bytes ----rwed). Cause: (copyfiles (source "locale") (dest "locale:") (all)) copies catalogs/deutsch/remote.catalog. On the rig the drawer deutsch exists only in the second directory of the LOCALE: multi-assign, System:System/MUI/Locale. Commodore's Installer 43.3 creates System:Locale/Catalogs/deutsch in the first directory and writes the catalog there; InstallerLG writes nothing and reports nothing. The LOCALE: multi-assign again (tpaint, man3801), here without an error. |
+| [ra](http://aminet.net/util/libs/ra.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2655 | 2001-03-24 | Unknown | |
 | [racer](http://aminet.net/game/race/racer.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 8315 | 1997-02-21 | Unknown | |
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | Unknown | PASS (2026-12-06) | 6616 | 1997-03-19 | Unknown | |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | Unknown | PASS (2026-12-06) | 1943 | 1998-12-22 | 2.0 | |
