@@ -298,7 +298,7 @@
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | Unknown | PASS (2026-12-06) | 1952 | 1999-07-10 | Unknown | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2255 | 1993-11-22 | Unknown | |
 | [scr2gif.i386-aros](http://aminet.net/gfx/conv/scr2gif.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2161 | 2020-11-04 | 1.1 | |
-| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | Unknown | PASS (2026-12-06) | 3455 | 2008-07-03 | 1.5 | |
+| [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3455 | 2008-07-03 | 1.5 | |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | PASS (2020-10-22) | PASS (2026-12-06) | 2146 | 1998-12-16 | Unknown | |
 | [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2233 | 1995-04-05 | Unknown | |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | Unknown | PASS (2026-12-06) | 2123 | 1999-03-21 | 1.0 | |
