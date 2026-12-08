@@ -295,7 +295,7 @@
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | Unknown | PASS (2026-12-06) | 2881 | 2005-09-25 | 1.7 | |
 | [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | Unknown | PASS (2026-12-06) | 3323 | 1995-03-06 | Unknown | |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | Unknown | PASS (2026-12-06) | 2804 | 1993-06-17 | Unknown | |
-| [scatter](http://aminet.net/misc/sci/scatter.lha) | Unknown | PASS (2026-12-06) | 1952 | 1999-07-10 | Unknown | |
+| [scatter](http://aminet.net/misc/sci/scatter.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1952 | 1999-07-10 | Unknown | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2255 | 1993-11-22 | Unknown | |
 | [scr2gif.i386-aros](http://aminet.net/gfx/conv/scr2gif.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2161 | 2020-11-04 | 1.1 | |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3455 | 2008-07-03 | 1.5 | |
