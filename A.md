@@ -106,6 +106,7 @@
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | Unknown | PASS (2026-12-06) | 2527 | 2000-05-07 | 0.9 (07.05.00) | |
 | [AT](http://aminet.net/util/time/AT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8674 | 2000-01-03 | 1.1b | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8447 | 1994-11-01 | Unknown | |
+| [AVT.adf](http://aminet.net/comm/misc/AVT.adf) | Unknown | PASS (2026-12-09) | 3102 | 2008-06-10 | 5.50 | |
 | [AWeb_APL34_full_020](http://aminet.net/comm/www/AWeb_APL34_full_020.lha) | Unknown | PASS (2026-12-06) | 3533 | 2020-07-25 | 3.4APL | |
 | [AWeb_APL34_full_030](http://aminet.net/comm/www/AWeb_APL34_full_030.lha) | Unknown | PASS (2026-12-06) | 2933 | 2020-07-25 | 3.4APL | |
 | [AWeb_APL34_full_040](http://aminet.net/comm/www/AWeb_APL34_full_040.lha) | Unknown | PASS (2026-12-06) | 3130 | 2020-07-25 | 3.4APL | |
