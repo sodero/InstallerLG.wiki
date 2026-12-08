@@ -121,7 +121,7 @@
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | Unknown | PASS (2026-12-06) | 3083 | 2012-12-29 | 1.9.3r1 | |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | Unknown | PASS (2026-12-06) | 2597 | 2002-01-20 | 3.2 | |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3485 | 2006-02-03 | 17.4 | |
-| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | Unknown | PASS (2026-12-06) | 2395 | 2006-02-03 | 14.3 | |
+| [rxcd](http://aminet.net/util/rexx/rxcd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2395 | 2006-02-03 | 14.3 | |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | Unknown | PASS (2026-12-06) | 2335 | 2006-02-03 | 2.0 | |
 | [rxcmanager](http://aminet.net/util/rexx/rxcmanager.lha) | Unknown | PASS (2026-12-06) | 2170 | 2006-02-03 | 15.1 | |
 | [rxmui](http://aminet.net/util/rexx/rxmui.lha) | PASS (2020-10-31) | PASS (2026-12-06) | 5567 | 2024-05-22 | 42.7 | |
