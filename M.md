@@ -257,7 +257,7 @@
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2158 | 1999-10-13 | Unknown | |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2573 | 1998-03-08 | V1.0 | Execution: MyMenu.Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2833 | 2003-01-01 | 0.5 | |
-| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | PASS (2020-07-30) | Unknown (2026-12-06) | 4979 | 2021-10-27 | v1.07 | |
+| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | Unknown | Unknown (2026-12-06) | 4979 | 2021-10-27 | v1.07 | |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2054 | 1997-10-14 | Unknown | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | Unknown | PASS (2026-12-06) | 17891 | 2006-06-26 | 6.0 | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown | Unknown (2026-12-06) | 15102 | 2006-06-26 | 6.0 | |
