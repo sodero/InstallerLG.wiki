@@ -145,7 +145,7 @@
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 4721 | 1999-02-04 | Unknown | |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2299 | 1999-01-22 | 0.2 | |
 | [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2548 | 2020-11-12 | 0.3 | |
-| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2283 | 1997-02-26 | 3.0 | |
+| [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2283 | 1997-02-26 | 3.0 | |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | Unknown | PASS (2026-12-06) | 2279 | 1997-02-27 | 3.0a | |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | Unknown | PASS (2026-12-06) | 2182 | 1997-03-21 | 3.0b | |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2969 | 1995-10-31 | 1.7 | |
