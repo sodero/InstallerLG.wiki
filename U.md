@@ -43,7 +43,7 @@
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | Unknown | PASS (2026-12-06) | 1815 | 1999-02-22 | 1.0 | |
 | [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | Unknown | PASS (2026-12-06) | 1863 | 1996-03-25 | 0.12 | |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | Unknown | PASS (2026-12-06) | 1801 | 1998-04-12 | 1.4 | |
-| [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | Unknown | PASS (2026-12-06) | 2427 | 1999-07-20 | Unknown | |
+| [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2427 | 1999-07-20 | Unknown | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | Unknown | Unknown (2026-12-06) | 2192 | 1994-12-08 | Unknown | |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | Unknown | PASS (2026-12-06) | 1708 | 1998-12-10 | 1.0 | |
 | [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | Unknown | PASS (2026-12-06) | 1687 | 1998-12-11 | 1.0 | |
