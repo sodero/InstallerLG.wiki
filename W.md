@@ -17,7 +17,7 @@
 | [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | Unknown | PASS (2026-12-06) | 2131 | 1995-09-24 | Unknown | |
 | [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | Unknown | PASS (2026-12-06) | 2598 | 1998-10-07 | 2.1 | |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | PASS (2020-07-19) | PASS (2026-12-06) | 2255 | 2003-11-09 | 3.2 | |
-| [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2528 | 1995-03-14 | 1.16 | Execution: WangiPad/Install_WangiPad, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1051 bytes). |
+| [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2528 | 1995-03-14 | 1.16 | Execution: WangiPad/Install_WangiPad, InstallerLG 40c3fbf. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1065 bytes). |
 | [Warden](http://aminet.net/util/cdity/Warden.lha) | Unknown | PASS (2026-12-06) | 309 | 2026-10-22 | 1.0 | |
 | [Warhammer](http://aminet.net/game/role/Warhammer.lha) | Unknown | PASS (2026-12-06) | 2164 | 1997-01-16 | Unknown | |
 | [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | Unknown | PASS (2026-12-06) | 3753 | 2001-04-07 | Unknown | |
