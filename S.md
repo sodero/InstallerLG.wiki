@@ -368,7 +368,7 @@
 | [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | PASS (2020-07-08) | PASS (2026-12-06) | 3401 | 2024-02-03 | 0.23 (8.3.2008) | |
 | [streamer](http://aminet.net/comm/www/streamer.lha) | Unknown | PASS (2026-12-06) | 5622 | 2020-12-21 | 2.13 | |
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2572 | 2009-08-11 | 52.2 | |
-| [sundtype](http://aminet.net/util/dtype/sundtype.lha) | Unknown | PASS (2026-12-06) | 2770 | 1997-03-02 | Unknown | |
+| [sundtype](http://aminet.net/util/dtype/sundtype.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2770 | 1997-03-02 | Unknown | |
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | Unknown | PASS (2026-12-06) | 2122 | 2005-02-18 | 2.0 | |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | Unknown | PASS (2026-12-06) | 2409 | 1997-05-17 | Unknown | |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | Unknown | PASS (2026-12-06) | 2500 | 2008-11-24 | 52.1 | |
