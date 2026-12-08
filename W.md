@@ -81,7 +81,7 @@
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | Unknown | PASS (2026-12-06) | 2458 | 2003-08-24 | 2.01.10 | |
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | Unknown | PASS (2026-12-06) | 2434 | 2003-08-24 | 2.01.10 | |
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2539 | 1999-02-08 | Release II Version 0.5 (beta) | |
-| [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | Unknown | PASS (2026-12-06) | 4175 | 2012-09-26 | 1.6 | |
+| [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4175 | 2012-09-26 | 1.6 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WebP.info (content 8331 -> 8327 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | Unknown | PASS (2026-12-06) | 6671 | 2012-09-26 | 4.1 | |
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 368 | 2026-11-29 | 45.3 | |
 | [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | Unknown | PASS (2026-12-06) | 268 | 2026-11-29 | 45.3 | |
