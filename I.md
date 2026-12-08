@@ -125,7 +125,7 @@
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1939 | 1999-02-20 | 1.4.3 | Execution: ID/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | Unknown | PASS (2026-12-06) | 2441 | 1998-07-09 | 4.00 | |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | Unknown | Unknown (2026-12-06) | 2543 | 1997-09-01 | Second version | |
-| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | Unknown | PASS (2026-12-06) | 2340 | 1997-09-27 | 40.2 | |
+| [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2340 | 1997-09-27 | 40.2 | Execution: iffDT402/Install, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Classes/DataTypes/iff.datatype (20068 bytes ----rwed); only in B System:Locale/Help/iffDT.guide (6082 bytes ----rwed); only in B System:Locale/Help/iffDT.guide.info (1396 bytes ----rwed). Commodore's log ends with "Can't open file "ENV:Datatypes/iff.prefs" in line 309.". |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2270 | 1995-03-21 | Unknown | |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | Unknown | PASS (2026-12-06) | 5943 | 1995-10-28 | Unknown | |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | Unknown | PASS (2026-12-06) | 5973 | 1995-10-28 | Unknown | |
