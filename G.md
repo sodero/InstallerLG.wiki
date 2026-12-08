@@ -21,7 +21,7 @@
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2856 | 2020-08-22 | 1.3 | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Unknown | Unknown (2026-12-06) | 2156 | 1998-03-16 | 0.5 | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | Unknown | PASS (2026-12-06) | 2422 | 2002-04-14 | 4.2 | |
-| [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | Unknown | PASS (2026-12-06) | 2671 | 1998-02-05 | Unknown | |
+| [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2671 | 1998-02-05 | Unknown | |
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | Unknown | PASS (2026-12-06) | 495 | 2026-11-27 | 1.7.1 | |
 | [GLTron](http://aminet.net/game/actio/GLTron.lha) | Unknown | PASS (2026-12-06) | 249 | 2026-11-29 | 1.0 | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2179 | 1997-04-29 | Unknown | |
