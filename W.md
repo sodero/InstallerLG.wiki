@@ -90,7 +90,7 @@
 | [webworld](http://aminet.net/comm/www/webworld.lha) | Unknown | PASS (2026-12-06) | 2786 | 2000-05-28 | 5.2 | |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2019 | 1997-08-26 | Unknown | |
 | [wet](http://aminet.net/util/wb/wet.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 11142 | 2019-03-04 | 6.7 | |
-| [wet_update](http://aminet.net/util/wb/wet_update.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 6424 | 2022-07-14 | 6.9 | |
+| [wet_update](http://aminet.net/util/wb/wet_update.lha) | Unknown | PASS (2026-12-06) | 6424 | 2022-07-14 | 6.9 | |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | Unknown | PASS (2026-12-06) | 2170 | 1997-05-03 | Unknown | |
 | [whool](http://aminet.net/game/shoot/whool.lha) | Unknown | PASS (2026-12-06) | 2469 | 1998-02-05 | Unknown | |
 | [widelands](http://aminet.net/game/strat/widelands.lha) | PASS (2020-07-04) | Unknown (2026-12-06) | 4003 | 2013-03-16 | build-17 | |
