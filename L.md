@@ -14,7 +14,7 @@
 | [LHArchiver_WOS](http://aminet.net/util/arc/LHArchiver_WOS.lha) | Unknown | PASS (2026-12-06) | 2544 | 2026-03-22 | 1.15 | |
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | Unknown | PASS (2026-12-06) | 2089 | 1996-03-14 | Unknown | |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | Unknown | PASS (2026-12-06) | 2181 | 1994-11-02 | Unknown | |
-| [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | Unknown | PASS (2026-12-06) | 230 | 2026-11-15 | 0.1 | |
+| [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 230 | 2026-11-15 | 0.1 | |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | Unknown | Unknown (2026-12-06) | 2427 | 2006-12-27 | 1.0 | |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 2340 | 2000-12-03 | Unknown | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | Unknown | PASS (2026-12-06) | 2149 | 2001-02-14 | 0.95 beta | |
