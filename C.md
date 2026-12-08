@@ -123,7 +123,7 @@
 | [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | Unknown | PASS (2026-12-06) | 3420 | 1995-02-15 | Unknown | |
 | [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | Unknown | PASS (2026-12-06) | 3412 | 1995-10-23 | Unknown | |
 | [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | Unknown | PASS (2026-12-06) | 3610 | 1995-11-23 | Unknown | |
-| [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | Unknown | PASS (2026-12-06) | 7976 | 1996-12-06 | Unknown | |
+| [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7976 | 1996-12-06 | Unknown | |
 | [CubicIDE_HW100](http://aminet.net/dev/hwood/CubicIDE_HW100.lha) | Unknown | PASS (2026-12-06) | 3965 | 2023-03-13 | 10.0 | |
 | [CubicIDE_HW110](http://aminet.net/dev/hwood/CubicIDE_HW110.lha) | Unknown | PASS (2026-12-06) | 1528 | 2026-01-26 | 11.0 | |
 | [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | PASS (2019-03-29) | PASS (2026-12-06) | 8203 | 2019-03-19 | 8.0 | |
