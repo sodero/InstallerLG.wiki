@@ -64,6 +64,7 @@
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | Unknown | PASS (2026-12-06) | 2593 | 2010-11-22 | 1.3 | |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | Unknown | PASS (2026-12-06) | 2434 | 2021-02-04 | 1.7.8b2 | |
 | [nspark.i386-aros](http://aminet.net/util/arc/nspark.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2434 | 2021-02-04 | 1.7.8b2 | |
+| [nst0002.adf](http://aminet.net/demo/sound/nst0002.adf) | Unknown | PASS (2026-12-09) | 3393 | 2010-04-02 | 2.0 | |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | Unknown | PASS (2026-12-06) | 2044 | 1997-02-12 | 1.89 | |
 | [ntfs3g.i386-aros](http://aminet.net/disk/misc/ntfs3g.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2667 | 2026-03-04 | 53.5 | |
 | [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | Unknown | PASS (2026-12-06) | 1030 | 2026-03-04 | 53.5 | |
