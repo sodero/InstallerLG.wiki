@@ -21,7 +21,7 @@
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | Unknown | PASS (2026-12-06) | 3961 | 1997-07-04 | Unknown | |
 | [THE2](http://aminet.net/util/wb/THE2.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3956 | 2013-01-05 | 2.2 | |
 | [THE](http://aminet.net/util/wb/THE.lha) | Unknown | PASS (2026-12-06) | 3177 | 2000-04-10 | 1.4 | |
-| [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | Unknown | PASS (2026-12-06) | 3035 | 1996-05-21 | Unknown | |
+| [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3035 | 1996-05-21 | Unknown | |
 | [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | Unknown | PASS (2026-12-06) | 2195 | 1995-08-20 | Unknown | |
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 1936 | 1995-06-05 | Unknown | |
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | PASS (2020-02-21) | PASS (2026-12-06) | 1903 | 1995-06-07 | Unknown | |
