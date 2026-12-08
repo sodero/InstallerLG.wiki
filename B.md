@@ -40,7 +40,7 @@
 | [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7807 | 1999-05-24 | Unknown | |
 | [BeeBase-1.2](http://aminet.net/biz/dbase/BeeBase-1.2.lha) | Unknown | PASS (2026-12-06) | 3320 | 2025-09-07 | 1.2 | |
 | [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2830 | 2007-02-27 | 2.1.3 | |
-| [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 5518 | 2026-10-01 | 1.80 | |
+| [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | Unknown | PASS (2026-12-06) | 5518 | 2026-10-01 | 1.80 | |
 | [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8487 | 1998-02-26 | 2.0 | |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | Unknown | PASS (2026-12-06) | 9366 | 2003-03-23 | 1.0 | |
 | [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7540 | 1997-10-16 | Unknown | |
