@@ -453,7 +453,7 @@
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | Unknown | PASS (2026-12-06) | 7629 | 1998-02-17 | 1.0 | |
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 9918 | 1998-10-21 | Unknown | |
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 10046 | 1997-10-07 | 2.0 | |
-| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | Unknown | PASS (2026-12-06) | 7836 | 1997-08-22 | Unknown | |
+| [availmem2](http://aminet.net/util/cdity/availmem2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7836 | 1997-08-22 | Unknown | |
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | Unknown | PASS (2026-12-06) | 6783 | 2026-08-01 | 4.1 | |
 | [aview](http://aminet.net/util/misc/aview.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3238 | 2001-11-11 | Unknown | |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | Unknown | PASS (2026-12-06) | 2326 | 1997-04-09 | Unknown | |
