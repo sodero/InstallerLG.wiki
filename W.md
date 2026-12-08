@@ -54,7 +54,7 @@
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | Unknown | PASS (2026-12-06) | 2083 | 1996-02-04 | 1.2 | |
 | [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | Unknown | PASS (2026-12-06) | 197 | 2026-11-21 | 3.0 | |
 | [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2475 | 2002-03-03 | 1.3 | |
-| [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2292 | 1997-10-21 | Unknown | Execution: Install, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): Binary files /home/stix/kod/uae_test_rig/runs/20261207-224225-pkg-commodore/Rig/after/ENV/.info and /home/stix/kod/uae_test_rig/runs/20261207-224233-pkg-installerlg/Rig/after/ENV/.info differ. |
+| [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | FAIL (2026-12-07) | PASS (2026-12-06) | 2292 | 1997-10-21 | Unknown | Execution: Install, InstallerLG b1d5aa3. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): differs ENV:.info (binary). |
 | [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | Unknown | PASS (2026-12-06) | 3881 | 2001-07-22 | 1.9 | |
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 4144 | 2014-05-28 | 1.0 | |
 | [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2189 | 1994-05-12 | Unknown | |
