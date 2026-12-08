@@ -26,7 +26,7 @@
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | Unknown | PASS (2026-12-06) | 2274 | 2001-05-20 | V3.27 | |
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2986 | 2001-03-15 | 1.4a | |
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | PASS (2020-09-30) | PASS (2026-12-06) | 2295 | 1997-09-04 | 1.0 | |
-| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | FAIL (2026-12-08) | PASS (2026-12-06) | 2165 | 1995-09-03 | Unknown | Execution: Demo/Install_Quill, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B Work:DigitalQuill/Old-Quill/Macros.info (564 bytes ----rw-d); only in B Work:DigitalQuill/Old-Quill/Rexx.info (564 bytes ----rw-d). |
+| [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2165 | 1995-09-03 | Unknown | |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2410 | 1993-12-03 | Unknown | |
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 3028 | 2013-07-06 | 1.4 | |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | Unknown | PASS (2026-12-06) | 2654 | 2002-08-18 | Unknown | |
