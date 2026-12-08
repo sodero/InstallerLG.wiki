@@ -167,7 +167,7 @@
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | Unknown | PASS (2026-12-06) | 2540 | 2002-01-20 | 1.7 | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | Unknown | PASS (2026-12-06) | 2532 | 2001-01-29 | 2.4 | |
 | [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | Unknown | PASS (2026-12-06) | 3552 | 2024-10-01 | 0.8 | |
-| [DropBox-Handler](http://aminet.net/comm/net/DropBox-Handler.lha) | Unknown | PASS (2026-12-06) | 878 | 2026-10-12 | 2.0 | |
+| [DropBox-Handler](http://aminet.net/comm/net/DropBox-Handler.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 878 | 2026-10-12 | 2.0 | |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | Unknown | PASS (2026-12-06) | 2362 | 1994-12-01 | 0.98 | |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 2135 | 1998-10-19 | 1.2 | |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | Unknown | PASS (2026-12-06) | 2234 | 2018-08-02 | 1.0 | |
