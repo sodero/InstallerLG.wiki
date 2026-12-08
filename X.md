@@ -53,4 +53,4 @@
 | [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | Unknown | PASS (2026-12-06) | 2666 | 1997-03-27 | Unknown | |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2041 | 1999-05-18 | 2.1 | |
 | [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | Unknown | PASS (2026-12-06) | 2014 | 1995-02-27 | Unknown | |
-| [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | PASS (2021-09-15) | PASS (2026-12-06) | 14145 | 2025-04-11 | 33.49 | nice background |
+| [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | Unknown | PASS (2026-12-06) | 14145 | 2025-04-11 | 33.49 | nice background |
