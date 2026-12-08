@@ -55,7 +55,7 @@
 | [HWP_SoundFX](http://aminet.net/dev/hwood/HWP_SoundFX.lha) | Unknown | PASS (2026-12-06) | 982 | 2026-06-30 | 1.0 | |
 | [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | Unknown | PASS (2026-12-06) | 7834 | 2026-05-25 | 1.3 | |
 | [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | Unknown | PASS (2026-12-06) | 8470 | 2026-05-25 | 1.3 | |
-| [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | PASS (2018-10-18) | PASS (2026-12-06) | 7298 | 2026-05-31 | 1.1 | |
+| [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | Unknown | PASS (2026-12-06) | 7298 | 2026-05-31 | 1.1 | |
 | [HWP_XLSX](http://aminet.net/dev/hwood/HWP_XLSX.lha) | Unknown | PASS (2026-12-06) | 3256 | 2026-09-15 | 1.1 | |
 | [HWP_XML](http://aminet.net/dev/hwood/HWP_XML.lha) | Unknown | PASS (2026-12-06) | 3457 | 2026-06-08 | 2.1 | |
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | PASS (2018-10-17) | Unknown | | | Unknown | |
