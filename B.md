@@ -14,7 +14,7 @@
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 8218 | 1997-12-24 | 1.5 | |
 | [BOGL](http://aminet.net/util/blank/BOGL.lha) | Unknown | PASS (2026-12-06) | 6889 | 1999-01-10 | BOGL blanker v1.0, Blank output | |
 | [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | Unknown | PASS (2026-12-06) | 2595 | 1996-04-28 | v1.21 (Unregistered) | |
-| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | Unknown | PASS (2026-12-06) | 2653 | 2001-09-14 | 1.0 | |
+| [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2653 | 2001-09-14 | 1.0 | Execution: bprefs1.31iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "bprefs.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/bprefs.catalog (3522 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | Unknown | PASS (2026-12-06) | 2668 | 2001-09-14 | 1.01 | |
 | [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | Unknown | PASS (2026-12-06) | 2667 | 2002-05-25 | Unknown | |
 | [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | Unknown | PASS (2026-12-06) | 7538 | 1994-07-14 | Unknown | |
