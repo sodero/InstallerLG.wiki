@@ -165,7 +165,7 @@
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | Unknown | PASS (2026-12-06) | 2186 | 1997-11-22 | 2.0 (13.11.1997) | |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 1775 | 1997-07-24 | 1.5 | |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | Unknown | PASS (2026-12-06) | 2135 | 1997-04-09 | Unknown | |
-| [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | Unknown | PASS (2026-12-06) | 1983 | 2020-12-11 | 0.5 | |
+| [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1983 | 2020-12-11 | 0.5 | |
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1878 | 1997-06-25 | 1.1 | |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | Unknown | PASS (2026-12-06) | 374 | 2026-10-10 | 0.1 | |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 2226 | 1997-12-24 | Unknown | |
