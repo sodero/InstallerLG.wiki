@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2286 | 1998-11-24 | 2.40 | |
 | [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2168 | 1997-03-04 | 1.0 | |
-| [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | Unknown | PASS (2026-12-06) | 2365 | 1998-07-14 | 2.00 | |
+| [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2365 | 1998-07-14 | 2.00 | |
 | [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | Unknown | PASS (2026-12-06) | 2048 | 1996-12-27 | Unknown | |
 | [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | Unknown | PASS (2026-12-06) | 2004 | 1996-12-27 | Unknown | |
 | [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | Unknown | PASS (2026-12-06) | 10711 | 2010-11-04 | 3.44 | |
