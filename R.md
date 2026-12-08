@@ -107,7 +107,7 @@
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 3188 | 2019-02-14 | 2.3 | |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | Unknown | PASS (2026-12-06) | 2096 | 1999-01-01 | 1.4 | |
 | [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | Unknown | PASS (2026-12-06) | 1978 | 2021-02-07 | 3.3 | |
-| [rmh](http://aminet.net/util/rexx/rmh.lha) | Unknown | PASS (2026-12-06) | 5067 | 2008-01-03 | 23.2 | |
+| [rmh](http://aminet.net/util/rexx/rmh.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5067 | 2008-01-03 | 23.2 | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | Unknown | PASS (2026-12-06) | 2471 | 2005-02-18 | 3.0 | |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | Unknown | PASS (2026-12-06) | 2116 | 1999-07-28 | 1.347 | |
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | Unknown | PASS (2026-12-06) | 2133 | 1999-07-28 | 1.85 | |
