@@ -166,7 +166,7 @@
 | [alac.i386-aros](http://aminet.net/mus/misc/alac.i386-aros.lha) | Unknown | PASS (2026-12-06) | 5544 | 2021-01-19 | 0.1.3 | |
 | [ami2ha-0.3.1](http://aminet.net/comm/tcp/ami2ha-0.3.1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 623 | 2026-08-30 | 0.3.1 | |
 | [ami2ha-0.4](http://aminet.net/comm/tcp/ami2ha-0.4.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 665 | 2026-09-07 | 0.4 | |
-| [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | Unknown | PASS (2026-12-06) | 483 | 2026-10-15 | 0.5 | |
+| [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 483 | 2026-10-15 | 0.5 | |
 | [amicygnix-base](http://aminet.net/misc/x11/amicygnix-base.lha) | Unknown | PASS (2026-12-06) | 3676 | 2023-03-13 | 1.7r2 | |
 | [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | Unknown | PASS (2026-12-06) | 4092 | 2023-01-06 | 1.7 | |
 | [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | Unknown | PASS (2026-12-06) | 308 | 2026-11-10 | 0.9.0 | |
