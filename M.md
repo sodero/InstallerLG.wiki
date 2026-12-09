@@ -345,7 +345,7 @@
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | Unknown | PASS (2026-12-06) | 2634 | 1996-12-10 | Unknown | |
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 73525 | 1997-02-15 | 3.8 | |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2487 | 1994-10-01 | Unknown | |
-| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | Unknown | PASS (2026-12-06) | 2293 | 2002-04-23 | Unknown | |
+| [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2293 | 2002-04-23 | Unknown | Execution: MUI_BW.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI_BW.MiamiPanel" in line 94.". |
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | Unknown | FAIL (2026-12-06) | 2510 | 1998-09-30 | 1.13 | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | Unknown | PASS (2026-12-06) | 2790 | 2002-06-16 | Unknown | |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | Unknown | PASS (2026-12-06) | 2239 | 2002-06-16 | Unknown | |
