@@ -314,7 +314,7 @@
 | [sguard](http://aminet.net/util/time/sguard.lha) | Unknown | PASS (2026-12-06) | 2262 | 1999-03-19 | 1.04 | |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1756 | 1995-06-20 | Unknown | Execution: ShellID/Install_ShellID, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.". |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1960 | 1996-10-15 | Unknown | |
-| [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | Unknown | PASS (2026-12-06) | 1969 | 1996-08-16 | Unknown | |
+| [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1969 | 1996-08-16 | Unknown | Execution: show_opus5/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3460 | 2013-01-04 | 1.0 | |
 | [showurl](http://aminet.net/comm/www/showurl.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2879 | 2001-03-24 | Unknown | |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | Unknown | PASS (2026-12-06) | 2082 | 1997-04-02 | 1.3 | |
