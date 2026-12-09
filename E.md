@@ -99,7 +99,7 @@
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2264 | 1996-06-13 | Unknown | |
 | [Executive](http://aminet.net/util/misc/Executive.lha) | Unknown | PASS (2026-12-06) | 6318 | 1997-03-31 | 2.10 | |
 | [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | Unknown | PASS (2026-12-06) | 2063 | 1994-08-11 | Unknown | |
-| [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | Unknown | PASS (2026-12-06) | 2394 | 1998-12-31 | 4.60 | |
+| [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2394 | 1998-12-31 | 4.60 | |
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | Unknown | PASS (2026-12-06) | 2554 | 2000-03-07 | 5.00 | |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | Unknown | PASS (2026-12-06) | 2402 | 2001-12-09 | 1.0 internal 0.90 BETA | |
 | [Explorer](http://aminet.net/util/wb/Explorer.lha) | Unknown | PASS (2026-12-06) | 2672 | 2000-04-24 | 5.01 | |
