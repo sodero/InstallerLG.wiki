@@ -19,7 +19,7 @@
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2489 | 1997-05-21 | 2.26 | Execution: KingFisher-Distribution/Install-KingFisher, InstallerLG 570290d. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.". |
 | [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2335 | 1997-05-21 | 2.26 | Execution: KingFisher-Distribution/Install-KingFisher, InstallerLG 570290d. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.". |
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2708 | 1996-05-15 | Unknown | |
-| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | Unknown | PASS (2026-12-06) | 3248 | 1995-02-14 | Unknown | |
+| [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3248 | 1995-02-14 | Unknown | Execution: Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REKO01:" in line 47.". |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2356 | 2000-07-22 | 2.10 (18.02.98) | |
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2139 | 1994-12-17 | Unknown | |
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2813 | 1998-03-25 | 1.16 | |
