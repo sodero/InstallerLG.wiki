@@ -35,7 +35,7 @@
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | Unknown | PASS (2026-12-06) | 2062 | 1994-03-23 | Unknown | |
 | [NewsCoaster_FR](http://aminet.net/comm/news/NewsCoaster_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5037 | 2022-09-09 | 2.0 | |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | PASS (2020-07-08) | PASS (2026-12-06) | 8897 | 2011-01-12 | 1.64p1 | |
-| [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | Unknown | PASS (2026-12-06) | 7456 | 1999-06-30 | 1.7b | |
+| [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7456 | 1999-06-30 | 1.7b | |
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | PASS (2020-08-03) | PASS (2026-12-06) | 1924 | 1998-04-12 | Unknown | |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2309 | 2020-04-15 | 1.0 | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2094 | 1996-12-04 | 0.815 german | |
