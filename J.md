@@ -19,7 +19,7 @@
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2060 | 2002-08-06 | 1.1 | Execution: janimator1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "jAnimator.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/jAnimator.catalog (4996 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [jasspa-memacs](http://aminet.net/text/edit/jasspa-memacs.lha) | Unknown | PASS (2026-12-06) | 2221 | 2022-07-05 | 1.5 | |
 | [jdl](http://aminet.net/game/role/jdl.lha) | Unknown | PASS (2026-12-06) | 2484 | 1996-10-10 | 2.20 | |
-| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3287 | 1994-12-13 | Unknown | |
+| [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3287 | 1994-12-13 | Unknown | |
 | [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2242 | 1996-10-15 | Unknown | |
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | Unknown | PASS (2026-12-06) | 4059 | 2009-03-13 | 1.3 | |
 | [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | PASS (2020-07-01) | PASS (2026-12-06) | 2360 | 2017-12-23 | 53.2 | |
