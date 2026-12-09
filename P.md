@@ -139,7 +139,7 @@
 | [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2364 | 2000-05-21 | 1.43 | Execution: PureBasic_Update1.43/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | Unknown | PASS (2026-12-06) | 2441 | 2001-06-14 | 2.32b | |
 | [PureBasic](http://aminet.net/dev/basic/PureBasic.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 4390 | 2007-08-26 | 4.00 | |
-| [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | Unknown | PASS (2026-12-06) | 2422 | 2001-06-12 | 2.32 | |
+| [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2422 | 2001-06-12 | 2.32 | Execution: PureBasic_Update_2.32/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | Unknown | PASS (2026-12-06) | 2436 | 2000-09-11 | 1.60 | |
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | Unknown | PASS (2026-12-06) | 2024 | 2002-01-03 | Unknown | |
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2639 | 1999-10-30 | Unknown | |
