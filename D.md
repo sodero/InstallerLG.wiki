@@ -97,7 +97,7 @@
 | [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7583 | 1997-06-27 | 1.0 | |
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8006 | 1995-03-23 | Unknown | |
 | [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7782 | 1996-06-07 | Unknown | Execution: Install DebugLib, InstallerLG d4ad6bc. Both end alike and leave the same results. |
-| [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | Unknown | PASS (2026-12-06) | 7801 | 1996-06-29 | 1.0 | |
+| [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7801 | 1996-06-29 | 1.0 | Execution: Decode_Intui/InstallerScript, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Decode.intui" in line 74.". |
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | Unknown | PASS (2026-12-06) | 8402 | 1996-10-26 | Unknown | |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 8604 | 1997-05-30 | 43.1 | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7322 | 1998-06-15 | Unknown | |
