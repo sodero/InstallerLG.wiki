@@ -35,7 +35,7 @@
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | Unknown | PASS (2026-12-06) | 8559 | 2001-03-03 | 1.7.105 | |
 | [Beam68](http://aminet.net/util/wb/Beam68.lha) | Unknown | PASS (2026-12-06) | 329 | 2026-12-01 | 0.7 | |
 | [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | Unknown | PASS (2026-12-06) | 268 | 2026-11-15 | 0.2 | |
-| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | Unknown | PASS (2026-12-06) | 9701 | 1999-02-08 | v2.55 | |
+| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9701 | 1999-02-08 | v2.55 | |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | Unknown | PASS (2026-12-06) | 9076 | 1999-02-08 | v2.55 | |
 | [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7807 | 1999-05-24 | Unknown | |
 | [BeeBase-1.2](http://aminet.net/biz/dbase/BeeBase-1.2.lha) | Unknown | PASS (2026-12-06) | 3320 | 2025-09-07 | 1.2 | |
