@@ -142,7 +142,7 @@
 | [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | Unknown | PASS (2026-12-06) | 2992 | 2000-02-26 | 2.3c (25.02.2000) | |
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | Unknown | PASS (2026-12-06) | 2230 | 2000-02-27 | 2.3c (25.02.2000) | |
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2317 | 1996-04-17 | 2.0 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ShowConfigEnh.info (content 826 -> 822 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
-| [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | Unknown | PASS (2026-12-06) | 1843 | 1996-08-31 | Unknown | |
+| [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1843 | 1996-08-31 | Unknown | Execution: TT/ShowDVI1/ShowDVI1.install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2134 | 1996-11-04 | 1.01 | |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | PASS (2020-07-12) | PASS (2026-12-06) | 3924 | 2001-01-08 | 3.32 | |
 | [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | Unknown | PASS (2026-12-06) | 2387 | 1995-03-03 | Unknown | |
