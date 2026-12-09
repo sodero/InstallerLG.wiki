@@ -53,7 +53,7 @@
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | Unknown | PASS (2026-12-06) | 12235 | 2024-01-06 | 3.11 BETA | |
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | Unknown | PASS (2026-12-06) | 2118 | 1997-07-04 | V1.20 (27-Jun-97 17:00) | |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2064 | 2000-11-11 | 1.3 | |
-| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | Unknown | PASS (2026-12-06) | 8857 | 2003-11-09 | Unknown | |
+| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8857 | 2003-11-09 | Unknown | |
 | [nfs-handler_rs](http://aminet.net/comm/net/nfs-handler_rs.lha) | Unknown | PASS (2026-12-06) | 374 | 2026-10-12 | 1.0 | |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2639 | 2013-02-12 | 1.0 | Broken script and archive. It doesn't work with the CBM installer (44.10) either. Execution: ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG 40c3fbf. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Images/#?" in line 45.". |
 | [nlv103](http://aminet.net/comm/fido/nlv103.lha) | PASS (2020-02-29) | PASS (2026-12-06) | 1901 | 1994-10-25 | Unknown | |
