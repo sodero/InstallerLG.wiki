@@ -7,7 +7,7 @@
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | Unknown | PASS (2026-12-06) | 2285 | 2003-08-24 | 1.0 | |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2060 | 1997-12-24 | Unknown | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 9125 | 2003-04-19 | Unknown | README isn't shown. Only images are supported by (showmedia) |
-| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | Unknown | PASS (2026-12-06) | 2108 | 1996-10-10 | v1.0 | |
+| [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2108 | 1996-10-10 | v1.0 | Execution: dcn!msgscan/INSTALL, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | Unknown | PASS (2026-12-06) | 2118 | 1997-06-11 | 1.00 | |
 | [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2640 | 2026-10-05 | 1.10 | |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | PASS (2020-02-05) | Unknown | | | Unknown | |
