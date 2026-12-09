@@ -50,7 +50,7 @@
 | [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | Unknown | PASS (2026-12-06) | 2139 | 1997-12-11 | 0.50 | |
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4303 | 1997-04-20 | Unknown | |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 22600 | 2001-07-01 | 4.16 | |
-| [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | Unknown | PASS (2026-12-06) | 2142 | 1995-09-07 | Unknown | |
+| [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2142 | 1995-09-07 | Unknown | Execution: DOpus511ita/Installer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | Unknown | PASS (2026-12-06) | 2008 | 1995-07-18 | Unknown | |
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | Unknown | PASS (2026-12-06) | 2044 | 1995-07-18 | Unknown | |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | Unknown | PASS (2026-12-06) | 2060 | 1997-02-23 | Unknown | |
