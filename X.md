@@ -31,7 +31,7 @@
 | [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9374 | 2003-10-18 | 12.1 | |
 | [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 19714 | 2003-12-07 | 12.1a | |
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | PASS (2020-02-07) | PASS (2026-12-06) | 9944 | 2003-12-07 | 12.1a | |
-| [xaf](http://aminet.net/comm/xeno/xaf.lha) | Unknown | PASS (2026-12-06) | 6410 | 1995-07-06 | Unknown | |
+| [xaf](http://aminet.net/comm/xeno/xaf.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6410 | 1995-07-06 | Unknown | Execution: XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.". |
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | Unknown | PASS (2026-12-06) | 1789 | 1995-02-25 | Unknown | |
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | PASS (2021-09-15) | PASS (2026-12-06) | 4748 | 2001-05-15 | Unknown | |
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | Unknown | PASS (2026-12-06) | 2619 | 1994-11-30 | Unknown | |
