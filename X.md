@@ -50,7 +50,7 @@
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 18167 | 2000-12-11 | 5.2a | |
 | [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2950 | 2000-03-28 | 43.2 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2766 | 1995-02-04 | Unknown | |
-| [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | Unknown | PASS (2026-12-06) | 2666 | 1997-03-27 | Unknown | |
+| [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2666 | 1997-03-27 | Unknown | Execution: xtr-adf/Install_Tracks, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2041 | 1999-05-18 | 2.1 | |
 | [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | Unknown | PASS (2026-12-06) | 2014 | 1995-02-27 | Unknown | |
 | [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 14145 | 2025-04-11 | 33.49 | nice background |
