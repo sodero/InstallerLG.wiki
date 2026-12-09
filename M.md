@@ -169,7 +169,7 @@
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1878 | 1997-06-25 | 1.1 | |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | Unknown | PASS (2026-12-06) | 374 | 2026-10-10 | 0.1 | |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 2226 | 1997-12-24 | Unknown | |
-| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | Unknown | PASS (2026-12-06) | 1858 | 1996-04-25 | Unknown | |
+| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1858 | 1996-04-25 | Unknown | Execution: MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 1899 | 1997-05-17 | Unknown | |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2566 | 1998-06-02 | Unknown | |
 | [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2793 | 1996-06-14 | Unknown | |
