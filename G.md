@@ -32,7 +32,7 @@
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2561 | 1999-01-10 | 0.42 | |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2405 | 1996-01-21 | Unknown | |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | Unknown | PASS (2026-12-06) | 8728 | 2001-06-23 | Unknown | |
-| [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | Unknown | PASS (2026-12-06) | 2692 | 1998-11-09 | Unknown | |
+| [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2692 | 1998-11-09 | Unknown | Execution: Install_Ghost/Install_GS510, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2479 | 2020-03-04 | 1.1 | |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2100 | 1994-05-17 | Unknown | |
 | [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3036 | 1998-06-25 | Unknown | |
