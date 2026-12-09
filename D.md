@@ -110,7 +110,7 @@
 | [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | Unknown | PASS (2026-12-06) | 8839 | 2002-03-03 | 1.0 | |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7638 | 1997-02-02 | Unknown | Execution: deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.". |
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2698 | 1999-06-29 | Unknown | |
-| [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | Unknown | PASS (2026-12-06) | 12150 | 2000-08-07 | V2.32 (06-Aug-00) | |
+| [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 12150 | 2000-08-07 | V2.32 (06-Aug-00) | Execution: DeliTracker_II/Install-DT_II, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Prefs/Env-Archive/DELICONFIG (30 bytes ----rwed); only in A Work:DeliTracker_II/DELICONFIG (dir ----rwed); only in B RAM:T/UnPack (33528 bytes ----rwed); only in A ENV:DELICONFIG (30 bytes ----rwed); only in B ENV:DELICONFIG.A09424 (30 bytes ----rwed). |
 | Deluxe Music 2 | PASS (2019-11-11) | Unknown | | | Unknown | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3379 | 2006-05-22 | 2.43 | |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | Unknown | PASS (2026-12-06) | 7860 | 2002-05-25 | Unknown | |
