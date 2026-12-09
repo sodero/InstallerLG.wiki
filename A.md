@@ -368,7 +368,7 @@
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | Unknown | PASS (2026-12-06) | 11389 | 1995-05-02 | Unknown | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 12797 | 1999-08-23 | Unknown | |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 15193 | 1997-01-06 | Unknown | |
-| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | Unknown | PASS (2026-12-06) | 11171 | 1996-08-17 | 4.0 | |
+| [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 11171 | 1996-08-17 | 4.0 | Execution: abfdikv4.0/required_pd_progs/dms2.04/Install DMS, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Device Masher International:Libs/reqtools.library" in line 36.". |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | Unknown | PASS (2026-12-06) | 10206 | 1993-04-10 | Unknown | |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | Unknown | PASS (2026-12-06) | 10310 | 1994-06-22 | Unknown | |
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | Unknown | PASS (2026-12-06) | 7942 | 2001-03-30 | 1.11B | |
