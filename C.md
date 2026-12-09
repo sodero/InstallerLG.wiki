@@ -5,7 +5,7 @@
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | Unknown | PASS (2026-12-06) | 2715 | 1998-05-15 | Unknown | |
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | Unknown | PASS (2026-12-06) | 2589 | 1999-01-03 | 3.61 | |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | Unknown | PASS (2026-12-06) | 2517 | 1997-11-16 | Unknown | |
-| [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | Unknown | PASS (2026-12-06) | 2393 | 1997-12-22 | Unknown | |
+| [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2393 | 1997-12-22 | Unknown | Execution: Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 121.". |
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2342 | 1999-03-24 | 2.00E | |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2792 | 1999-03-24 | 2.00 | |
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | PASS (2020-04-11) | PASS (2026-12-06) | 8027 | 1995-08-19 | Unknown | |
