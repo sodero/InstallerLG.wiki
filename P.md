@@ -198,7 +198,7 @@
 | [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | Unknown | PASS (2026-12-06) | 2031 | 1995-10-17 | Unknown | |
 | [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | Unknown | PASS (2026-12-06) | 2134 | 1996-05-24 | Unknown | |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 1886 | 1996-01-16 | Unknown | |
-| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | Unknown | PASS (2026-12-06) | 1984 | 1996-06-03 | Unknown | (startup) second argument. |
+| [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1984 | 1996-06-03 | Unknown | (startup) second argument. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | Unknown | PASS (2026-12-06) | 2048 | 1998-06-02 | 40.4 | |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | Unknown | PASS (2026-12-06) | 8739 | 2004-06-27 | 5.17 (15.11.03) | |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2947 | 2018-12-21 | 53.4 | |
