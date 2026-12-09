@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
-| [BAH](http://aminet.net/text/edit/BAH.lha) | Unknown | PASS (2026-12-06) | 9025 | 1999-09-08 | 3.6 | |
+| [BAH](http://aminet.net/text/edit/BAH.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9025 | 1999-09-08 | 3.6 | Execution: bah3.6/Install.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "BAH" in line 221.". |
 | [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | Unknown | PASS (2026-12-06) | 7779 | 1997-12-28 | 1.3a (1.1) | |
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | Unknown | PASS (2026-12-06) | 8015 | 1998-02-06 | Unknown | |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | Unknown | PASS (2026-12-06) | 7816 | 1998-02-06 | Unknown | |
