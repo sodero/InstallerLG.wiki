@@ -125,7 +125,7 @@
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2187 | 1996-01-22 | Unknown | |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | PASS (2019-03-29) | Unknown | | | Unknown | |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | Unknown | PASS (2026-12-06) | 2175 | 1998-04-12 | Unknown | |
-| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | Unknown | PASS (2026-12-06) | 2350 | 1998-02-09 | 1.0A | |
+| [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2350 | 1998-02-09 | 1.0A | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:MaVi.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2293 | 1998-05-04 | 2.1 | |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2884 | 1999-04-16 | 40.4 | |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | Unknown | PASS (2026-12-06) | 2884 | 1998-12-21 | 2.6 | |
