@@ -152,7 +152,7 @@
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | Unknown | PASS (2026-12-06) | 7101 | 2013-04-21 | 1.1 | |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | Unknown | PASS (2026-12-06) | 3145 | 2007-03-14 | 2.11 | |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | Unknown | PASS (2026-12-06) | 3148 | 2009-03-24 | 3.11 | |
-| [iris](http://aminet.net/comm/mail/iris.lha) | Unknown | PASS (2026-12-06) | 2814 | 2000-12-03 | 2.3 | |
+| [iris](http://aminet.net/comm/mail/iris.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2814 | 2000-12-03 | 2.3 | |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2201 | 1995-09-22 | Unknown | Execution: IR-Master333/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [irslave](http://aminet.net/util/misc/irslave.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2253 | 1997-04-04 | 2.00 | |
 | [isomount](http://aminet.net/util/rexx/isomount.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8234 | 2026-07-26 | 3.3.9 | |
