@@ -70,7 +70,7 @@
 | [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | Unknown | PASS (2026-12-06) | 1030 | 2026-03-04 | 53.5 | |
 | [ntfs3g.x86_64-aros](http://aminet.net/disk/misc/ntfs3g.x86_64-aros.lha) | Unknown | PASS (2026-12-06) | 733 | 2026-03-04 | 53.5 | |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | Unknown | PASS (2026-12-06) | 2280 | 1994-10-17 | Unknown | |
-| [nucleus](http://aminet.net/util/misc/nucleus.lha) | Unknown | PASS (2026-12-06) | 2537 | 1996-07-14 | 1.1a | |
+| [nucleus](http://aminet.net/util/misc/nucleus.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2537 | 1996-07-14 | 1.1a | |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | Unknown | PASS (2026-12-06) | 2459 | 2005-02-22 | 1.0 | |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2167 | 2001-09-14 | Unknown | |
 | [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5103 | 2008-03-12 | 1.00 | |
