@@ -124,7 +124,7 @@
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown | Unknown (2026-12-06) | 1848 | 1998-11-19 | Unknown | |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | Unknown | PASS (2026-12-06) | 1852 | 1998-09-24 | Unknown | |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | Unknown | PASS (2026-12-06) | 2116 | 1998-09-24 | 0.917 | |
-| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | Unknown | PASS (2026-12-06) | 2174 | 1995-04-16 | Unknown | |
+| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2174 | 1995-04-16 | Unknown | Execution: InstallerScript, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.". |
 | [hserv](http://aminet.net/comm/www/hserv.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2853 | 2006-02-03 | 35.0 | |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | Unknown | PASS (2026-12-06) | 2385 | 2002-04-15 | 3.6 | |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | Unknown | PASS (2026-12-06) | 1984 | 1996-10-31 | Unknown | |
