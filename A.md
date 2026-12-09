@@ -13,7 +13,7 @@
 | [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | Unknown | PASS (2026-12-06) | 9195 | 2020-05-17 | Unknown | |
 | [ABBS340_999](http://aminet.net/comm/bbs/ABBS340_999.lha) | Unknown | PASS (2026-12-06) | 299 | 2026-11-03 | 3.4 | |
 | [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | Unknown | PASS (2026-12-06) | 298 | 2026-11-08 | 3.4.2 | |
-| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | Unknown | PASS (2026-12-06) | 11456 | 1995-02-14 | Unknown | |
+| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 11456 | 1995-02-14 | Unknown | |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | PASS (2020-03-20) | PASS (2026-12-06) | 12111 | 1996-07-30 | Unknown | |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 11073 | 1998-07-29 | Unknown | |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | Unknown | PASS (2026-12-06) | 11752 | 2003-06-02 | 1.2 | |
