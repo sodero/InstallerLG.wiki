@@ -101,7 +101,7 @@
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | Unknown | PASS (2026-12-06) | 8402 | 1996-10-26 | Unknown | |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 8604 | 1997-05-30 | 43.1 | |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7322 | 1998-06-15 | Unknown | |
-| [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | Unknown | PASS (2026-12-06) | 4248 | 2000-09-15 | Unknown | |
+| [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4248 | 2000-09-15 | Unknown | Execution: DefIcons44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2619 | 1997-05-27 | Unknown | |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | Unknown | PASS (2026-12-06) | 2115 | 1998-03-08 | Unknown | |
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2493 | 1994-11-17 | Unknown | |
