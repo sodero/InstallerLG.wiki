@@ -67,7 +67,7 @@
 | [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | Unknown | PASS (2026-12-06) | 2440 | 1997-10-20 | Unknown | |
 | [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | Unknown | PASS (2026-12-06) | 3110 | 2008-05-18 | Unknown | |
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | Unknown | PASS (2026-12-06) | 3043 | 2008-05-18 | Unknown | |
-| [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | Unknown | PASS (2026-12-06) | 2287 | 1996-09-11 | Unknown | |
+| [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2287 | 1996-09-11 | Unknown | Execution: DOpusXFD/Install_DOpusXFD, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOpusXFD" in line 11.". |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2071 | 1998-10-14 | Unknown | |
 | [DRemind](http://aminet.net/util/time/DRemind.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 3204 | 2009-02-03 | 1.72 (Prefs Ed v2.72) | |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2638 | 2026-11-11 | 1.1 | |
