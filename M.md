@@ -351,7 +351,7 @@
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2239 | 2002-06-16 | Unknown | Execution: MUINList.MiamiPanel/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.". |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2599 | 2006-02-03 | 12.3 | Execution: MUINList.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.". |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2793 | 2006-02-03 | 12.8 | |
-| [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | Unknown | PASS (2026-12-06) | 2990 | 2006-02-03 | 12.8 | |
+| [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2990 | 2006-02-03 | 12.8 | Execution: MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.". |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | Unknown | PASS (2026-12-06) | 2358 | 2005-07-10 | 4.07 | |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | Unknown | PASS (2026-12-06) | 1837 | 1993-09-16 | Unknown | |
 | [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | Unknown | Unknown (2026-12-06) | 2937 | 2002-04-14 | 2.1 | |
