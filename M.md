@@ -89,7 +89,7 @@
 | [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | Unknown | PASS (2026-12-06) | 2410 | 1997-03-24 | 7.5 | |
 | [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2775 | 2002-11-18 | 8.2 | |
 | [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | Unknown | PASS (2026-12-06) | 2457 | 2002-11-13 | 8.2 | |
-| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | Unknown | PASS (2026-12-06) | 2023 | 1997-03-24 | 4.8 | |
+| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2023 | 1997-03-24 | 4.8 | |
 | [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | Unknown | PASS (2026-12-06) | 2043 | 1997-03-24 | 4.8 | |
 | [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2309 | 2000-12-17 | V1.01 | |
 | [MPhone](http://aminet.net/comm/misc/MPhone.lha) | Unknown | PASS (2026-12-06) | 2183 | 1996-08-07 | Unknown | |
