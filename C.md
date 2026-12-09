@@ -195,7 +195,7 @@
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | Unknown | PASS (2026-12-06) | 9382 | 1998-03-13 | 8.0 | |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | Unknown | PASS (2026-12-06) | 8524 | 1999-03-17 | Unknown | |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7352 | 1997-08-12 | 1.24 (revised and bugs free) | |
-| [chktex](http://aminet.net/text/tex/chktex.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6934 | 1996-10-04 | 1.5 | |
+| [chktex](http://aminet.net/text/tex/chktex.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 6934 | 1996-10-04 | 1.5 | |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2570 | 2001-09-09 | 3.741 | |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9561 | 1999-04-12 | Unknown | Execution: CivHackV4/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CivHack" in line 74.". |
 | [civman](http://aminet.net/game/patch/civman.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2060 | 1994-06-03 | Unknown | |
