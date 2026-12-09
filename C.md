@@ -30,7 +30,7 @@
 | [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | Unknown | PASS (2026-12-06) | 10414 | 1999-04-10 | Unknown | |
 | [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | Unknown | PASS (2026-12-06) | 10033 | 1999-04-10 | Unknown | |
 | [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | Unknown | PASS (2026-12-06) | 2020 | 1996-02-27 | Unknown | |
-| [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | Unknown | PASS (2026-12-06) | 2187 | 1998-01-07 | Unknown | |
+| [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2187 | 1998-01-07 | Unknown | Execution: CL-Install/InstallCL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with ";END Connectline". |
 | [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | PASS (2019-09-16) | PASS (2026-12-06) | 3313 | 2006-02-03 | 34.3 | |
 | [CManager](http://aminet.net/comm/misc/CManager.lha) | Unknown | PASS (2026-12-06) | 4875 | 2006-02-03 | 34.2 | |
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | Unknown | PASS (2026-12-06) | 2640 | 2006-02-03 | 30.0 | |
