@@ -130,7 +130,7 @@
 | [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | PASS (2019-03-29) | PASS (2026-12-06) | 8203 | 2019-03-19 | 8.0 | |
 | [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | Unknown | PASS (2026-12-06) | 5956 | 2021-04-14 | 9.0 | |
 | [CubicIDE_HW91](http://aminet.net/dev/hwood/CubicIDE_HW91.lha) | Unknown | PASS (2026-12-06) | 4517 | 2022-05-09 | 9.1 | |
-| [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | Unknown | PASS (2026-12-06) | 8204 | 1999-09-10 | Unknown | |
+| [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8204 | 1999-09-10 | Unknown | Execution: CutNPaste/Install Cut'n'Paste, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2319 | 1997-06-06 | 1.0 | |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2470 | 1997-03-21 | Unknown | |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | Unknown | PASS (2026-12-06) | 3765 | 1998-01-23 | 1.12 | |
