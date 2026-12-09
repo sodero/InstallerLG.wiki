@@ -129,7 +129,7 @@
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 786 | 2026-08-31 | 1.12 | |
 | [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | Unknown | PASS (2026-12-06) | 302 | 2026-12-01 | 0.4 | |
 | [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1450 | 2026-12-04 | 2.4.0 | |
-| [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | Unknown | PASS (2026-12-06) | 1483 | 2026-11-27 | 2.3 | |
+| [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1483 | 2026-11-27 | 2.3 | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:AmiMatters/Rexx.info (content 880 -> 876 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [AmiNetXDuo-1.0.0-beta8](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-beta8.lha) | Unknown | PASS (2026-12-06) | 882 | 2026-10-09 | 1.0.0-beta8 | |
 | [AmiNetXDuo-1.0.0-rc1](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc1.lha) | Unknown | PASS (2026-12-06) | 969 | 2026-10-15 | 1.0.0-rc1 | |
 | [AmiNetXDuo-1.0.0-rc3](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc3.lha) | Unknown | PASS (2026-12-06) | 849 | 2026-11-03 | 1.0.0-rc3 | |
