@@ -309,7 +309,7 @@
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | Unknown | PASS (2026-12-06) | 8781 | 1995-08-15 | 330.5 | |
 | [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9695 | 2001-03-10 | 1.0 | Execution: amygate1.1pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "amygate.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/amygate.catalog (6644 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | Unknown | PASS (2026-12-06) | 10004 | 1997-05-26 | Unknown | |
-| [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | Unknown | PASS (2026-12-06) | 8292 | 1997-07-23 | Unknown | |
+| [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8292 | 1997-07-23 | Unknown | Execution: AnimGIF_Update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | Unknown | PASS (2026-12-06) | 8442 | 1998-01-30 | Unknown | |
 | [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 8690 | 1999-08-02 | Unknown | |
 | [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 14244 | 2006-05-26 | 1.00 | |
