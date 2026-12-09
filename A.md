@@ -98,7 +98,7 @@
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 17028 | 2003-01-01 | V1.48 | |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | Unknown | PASS (2026-12-06) | 2843 | 1995-07-06 | Unknown | |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3314 | 1996-11-22 | 3.1 | |
-| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | Unknown | PASS (2026-12-06) | 7408 | 1996-03-14 | Unknown | |
+| [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7408 | 1996-03-14 | Unknown | Execution: ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Data:Docs/" in line 16.". |
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | Unknown | FAIL (2026-12-06) | 7831 | 1996-05-12 | Unknown | (set a "a" "b" "c") Syntax: Register line 30: the German texts break off in the middle of a string, (set country-text "Welche, so the quotes pair up wrongly from there on and the file ends two ')' short; the Commodore Installer stops at the end of the file too ("Unexpected end of file"). Line 7, two strings after the name in (set intro-text ...), is only an error when executed. |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2295 | 1998-03-08 | 4.1 | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | Unknown | PASS (2026-12-06) | 6896 | 2001-12-17 | 0.94 | |
