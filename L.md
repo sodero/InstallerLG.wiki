@@ -68,7 +68,7 @@
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 477 | 2026-11-09 | 1.4 | |
 | [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 309 | 2026-11-14 | 1.0 | |
 | [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | Unknown | PASS (2026-12-06) | 140 | 2026-11-27 | 0.5 | |
-| [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | Unknown | PASS (2026-12-06) | 327 | 2026-10-30 | 1.0 | |
+| [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 327 | 2026-10-30 | 1.0 | |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | Unknown | PASS (2026-12-06) | 691 | 2026-10-12 | 1.4 | |
 | [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | Unknown | PASS (2026-12-06) | 480 | 2026-10-18 | 1.0 | |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2120 | 1996-10-18 | 1.0 | |
