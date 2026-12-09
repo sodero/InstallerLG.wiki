@@ -228,7 +228,7 @@
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | Unknown | PASS (2026-12-06) | 2103 | 1997-01-14 | Unknown | |
 | [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | Unknown | PASS (2026-12-06) | 2051 | 1997-05-11 | Unknown | |
 | [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | Unknown | PASS (2026-12-06) | 2084 | 1997-05-11 | Unknown | |
-| [ds11](http://aminet.net/biz/dbase/ds11.lha) | Unknown | PASS (2026-12-06) | 2404 | 1996-01-03 | Unknown | |
+| [ds11](http://aminet.net/biz/dbase/ds11.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2404 | 1996-01-03 | Unknown | Execution: DS1.1Update/Install-Datastore1.1, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | Unknown | PASS (2026-12-06) | 2398 | 1995-01-25 | Unknown | |
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | Unknown | PASS (2026-12-06) | 2402 | 1995-03-13 | Unknown | |
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2913 | 1997-02-15 | Unknown | |
