@@ -8,7 +8,7 @@
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2077 | 2002-06-23 | Unknown | Execution: MAB_Patch104/Install-Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1833 | 1995-10-03 | Unknown | |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 1914 | 1997-03-01 | 1.22 | |
-| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | Unknown | PASS (2026-12-06) | 9438 | 2000-04-02 | 43.36 | |
+| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 9438 | 2000-04-02 | 43.36 | Execution: MCC-Install/MCC-Install, InstallerLG 2e47acd. Both end alike with nothing installed. |
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 9098 | 1996-09-07 | Unknown | |
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | Unknown | PASS (2026-12-06) | 10684 | 1998-06-20 | 11.2 | |
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | PASS (2020-05-22) | PASS (2026-12-06) | 9762 | 2006-02-03 | 22.0 | |
