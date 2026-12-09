@@ -135,7 +135,7 @@
 | [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 506 | 2026-05-16 | 1.0 | Execution: Magic2Morph/Install, InstallerLG d4ad6bc. PASS by design. The script copies with (source @source), and @source is no Installer variable, so it is never set. Commodore's Installer 43.3 stops at once with "SOURCE: String argument expected in line 7" and installs nothing; InstallerLG takes the unset variable as "", the script's own drawer, and installs C:Magic2Morph and ENVARC:Magic2Morph.template from the (choices). InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | Unknown | PASS (2026-12-06) | 2167 | 1994-11-30 | 1.1 | |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 4159 | 1998-12-08 | 40.7 | |
-| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | Unknown | PASS (2026-12-06) | 2092 | 1997-12-24 | Unknown | |
+| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2092 | 1997-12-24 | Unknown | |
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | Unknown | PASS (2026-12-06) | 1942 | 1998-03-25 | Unknown | |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | Unknown | PASS (2026-12-06) | 2877 | 1995-12-24 | Unknown | |
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | Unknown | PASS (2026-12-06) | 2125 | 1995-08-14 | Unknown | |
