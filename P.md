@@ -133,7 +133,7 @@
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13080 | 1996-08-24 | V3.61 | Execution: Install-Protracker/ProtrackerEngl-Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2206 | 1995-03-23 | 1.6 | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2433 | 1996-07-13 | Unknown | |
-| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | Unknown | PASS (2026-12-06) | 2362 | 2001-01-17 | 2.00 | |
+| [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2362 | 2001-01-17 | 2.00 | Execution: PureBasic_Update_2.00/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [PureBasicItaCat](http://aminet.net/dev/basic/PureBasicItaCat.lha) | Unknown | PASS (2026-12-06) | 2062 | 2023-05-14 | 1.0 | |
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | Unknown | PASS (2026-12-06) | 2610 | 2000-03-29 | 1.40 | |
 | [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2364 | 2000-05-21 | 1.43 | Execution: PureBasic_Update1.43/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
