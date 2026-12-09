@@ -11,7 +11,7 @@
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 3679 | 1997-05-21 | 2.1 | |
 | [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1990 | 2002-03-24 | Unknown | Execution: Ucode_GlyphPack1/Install-GlyphPack1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1968 | 2002-04-17 | Unknown | Execution: UcodeGlyphs2/Install-UcodeGlyphs2, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | Unknown | PASS (2026-12-06) | 1958 | 2002-04-24 | Unknown | |
+| [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1958 | 2002-04-24 | Unknown | Execution: UcodeGlyphs3/Install-UcodeGlyphs3, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | Unknown | PASS (2026-12-06) | 1997 | 2002-04-24 | Unknown | |
 | [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | Unknown | PASS (2026-12-06) | 1982 | 2002-04-24 | Unknown | |
 | [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | Unknown | PASS (2026-12-06) | 2032 | 2002-04-24 | Unknown | |
