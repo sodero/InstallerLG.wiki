@@ -17,7 +17,7 @@
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | Unknown | PASS (2026-12-06) | 654 | 2026-10-07 | Unknown | |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | Unknown | PASS (2026-12-06) | 425 | 2026-11-30 | 4.20 | |
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | Unknown | PASS (2026-12-06) | 274 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 | |
-| [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | Unknown | PASS (2026-12-06) | 876 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 | |
+| [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 876 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 | |
 | [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | Unknown | PASS (2026-12-06) | 386 | 2026-12-06 | 5.106 | |
 | [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | Unknown | PASS (2026-12-06) | 451 | 2026-12-06 | 5.106 | |
 | [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | Unknown | PASS (2026-12-06) | 687 | 2026-12-06 | 5.106 | |
