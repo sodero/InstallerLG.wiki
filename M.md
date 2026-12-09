@@ -270,7 +270,7 @@
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | PASS (2020-05-16) | PASS (2026-12-06) | 7756 | 2006-03-25 | 2.0 | |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | Unknown | PASS (2026-12-06) | 2652 | 1997-09-13 | Unknown | |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | Unknown | PASS (2026-12-06) | 2045 | 1998-08-19 | Unknown | |
-| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | Unknown | PASS (2026-12-06) | 3553 | 1998-06-02 | 38.1 | |
+| [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3553 | 1998-06-02 | 38.1 | Execution: magplip/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "magplip.device" in line 119.". |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2673 | 1996-12-18 | Unknown | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | Unknown | PASS (2026-12-06) | 2003 | 1995-02-17 | Unknown | |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | Unknown | PASS (2026-12-06) | 2181 | 1993-08-14 | Unknown | |
