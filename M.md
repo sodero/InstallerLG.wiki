@@ -211,7 +211,7 @@
 | [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | Unknown | PASS (2026-12-06) | 19575 | 2000-04-22 | 3.2b2 | |
 | [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | Unknown | PASS (2026-12-06) | 2834 | 1997-05-31 | 1.1 | |
 | [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 4623 | 2000-04-22 | 2.21 | |
-| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | Unknown | PASS (2026-12-06) | 2296 | 2004-01-13 | Unknown | |
+| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2296 | 2004-01-13 | Unknown | |
 | [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2351 | 2004-01-13 | Unknown | |
 | [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | PASS (2020-02-08) | PASS (2026-12-06) | 2279 | 1997-09-10 | Unknown | |
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 2431 | 2003-08-17 | Unknown | |
