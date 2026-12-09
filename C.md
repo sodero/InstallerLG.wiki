@@ -46,7 +46,7 @@
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1917 | 1999-05-24 | 3.12 | |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7752 | 2000-09-11 | Unknown | Execution: Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results. |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8601 | 1998-12-03 | Unknown | Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options. |
-| [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | Unknown | PASS (2026-12-06) | 7633 | 1998-11-25 | Unknown | |
+| [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7633 | 1998-11-25 | Unknown | Execution: CandyFactoryProDisk/Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results. |
 | [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | Unknown | PASS (2026-12-06) | 6934 | 1997-05-15 | Unknown | |
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | Unknown | PASS (2026-12-06) | 8175 | 1997-03-05 | Unknown | |
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | Unknown | PASS (2026-12-06) | 8437 | 1998-12-09 | 3.98d | |
