@@ -5,7 +5,7 @@
 | [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | Unknown | PASS (2026-12-06) | 2108 | 1998-03-25 | 5.76 (24.03.98) | |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | Unknown | PASS (2026-12-06) | 2092 | 1999-06-20 | 5.78 (25.05.99) | |
 | [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2135 | 2002-07-07 | Unknown | Execution: MAB_Patch103/Install-Patch, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | Unknown | PASS (2026-12-06) | 2077 | 2002-06-23 | Unknown | |
+| [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2077 | 2002-06-23 | Unknown | Execution: MAB_Patch104/Install-Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1833 | 1995-10-03 | Unknown | |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 1914 | 1997-03-01 | 1.22 | |
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | Unknown | PASS (2026-12-06) | 9438 | 2000-04-02 | 43.36 | |
