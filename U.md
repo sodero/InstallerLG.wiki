@@ -9,7 +9,7 @@
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | Unknown | PASS (2026-12-06) | 1887 | 1995-08-04 | Unknown | |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2178 | 1999-06-13 | 11.9 | Execution: UMS/UMS-Install, InstallerLG 994aa38. Both end alike and leave the same results. |
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 3679 | 1997-05-21 | 2.1 | |
-| [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | Unknown | PASS (2026-12-06) | 1990 | 2002-03-24 | Unknown | |
+| [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1990 | 2002-03-24 | Unknown | Execution: Ucode_GlyphPack1/Install-GlyphPack1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | Unknown | PASS (2026-12-06) | 1968 | 2002-04-17 | Unknown | |
 | [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | Unknown | PASS (2026-12-06) | 1958 | 2002-04-24 | Unknown | |
 | [UcodeGlyphs4](http://aminet.net/text/show/UcodeGlyphs4.lha) | Unknown | PASS (2026-12-06) | 1997 | 2002-04-24 | Unknown | |
