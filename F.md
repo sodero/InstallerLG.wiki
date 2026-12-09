@@ -154,7 +154,7 @@
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | Unknown | PASS (2026-12-06) | 2169 | 1999-02-02 | Unknown | |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3252 | 2009-03-27 | 1.8 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/FLIC.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [flite_device](http://aminet.net/mus/misc/flite_device.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3611 | 2013-01-26 | 53.1 | |
-| [flm232](http://aminet.net/misc/misc/flm232.lha) | Unknown | PASS (2026-12-06) | 1934 | 2000-07-22 | 2.32 | |
+| [flm232](http://aminet.net/misc/misc/flm232.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1934 | 2000-07-22 | 2.32 | |
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | Unknown | PASS (2026-12-06) | 1986 | 1993-10-14 | Unknown | |
 | [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | Unknown | PASS (2026-12-06) | 1878 | 1999-02-15 | V1.2 | |
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | Unknown | PASS (2026-12-06) | 1882 | 2000-02-08 | V1.32 | |
