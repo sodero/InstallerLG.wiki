@@ -68,7 +68,7 @@
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2314 | 1998-02-25 | 1.0 | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | PASS (2020-10-13) | PASS (2026-12-06) | 2359 | 1998-02-25 | 1.0 | |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2297 | 1996-06-20 | Unknown | |
-| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | Unknown | PASS (2026-12-06) | 1949 | 1994-09-17 | Unknown | |
+| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1949 | 1994-09-17 | Unknown | Execution: TimeEvent_1.1/Install/Installer.script, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | Unknown | PASS (2026-12-06) | 1966 | 1995-01-25 | Unknown | |
 | [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | Unknown | PASS (2026-12-06) | 473 | 2026-11-16 | 1.0 | |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 4482 | 1996-06-03 | Unknown | |
