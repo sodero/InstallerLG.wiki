@@ -156,7 +156,7 @@
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2180 | 1995-09-30 | Unknown | |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | Unknown | Unknown | | | Unknown | |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | Unknown | PASS (2026-12-06) | 2276 | 1997-08-24 | Unknown | |
-| [translator42](http://aminet.net/util/libs/translator42.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5629 | 1995-06-30 | Unknown | |
+| [translator42](http://aminet.net/util/libs/translator42.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5629 | 1995-06-30 | Unknown | |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | Unknown | PASS (2026-12-06) | 2951 | 1995-08-26 | Unknown | |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | Unknown | PASS (2026-12-06) | 2217 | 1996-10-14 | Unknown | |
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | Unknown | PASS (2026-12-06) | 2528 | 1997-04-15 | Unknown | |
