@@ -120,7 +120,7 @@
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | Unknown | PASS (2026-12-06) | 3429 | 2001-12-15 | Unknown | |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2262 | 2000-11-08 | Unknown | |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | Unknown | PASS (2026-12-06) | 2769 | 1998-07-18 | 0.8 | |
-| [French](http://aminet.net/text/misc/French.lha) | Unknown | PASS (2026-12-06) | 2144 | 1996-05-03 | 1.1 | |
+| [French](http://aminet.net/text/misc/French.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2144 | 1996-05-03 | 1.1 | Execution: Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | Unknown | PASS (2026-12-06) | 3105 | 1996-11-20 | 2.0 | |
 | [FriendSh3ep1.0.1](http://aminet.net/comm/net/FriendSh3ep1.0.1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 407 | 2026-08-24 | 1.0.1 | |
 | [FriendSh3ep1.1.337](http://aminet.net/comm/net/FriendSh3ep1.1.337.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 352 | 2026-09-30 | 1.1.337 | |
