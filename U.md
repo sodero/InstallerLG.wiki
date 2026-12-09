@@ -50,7 +50,7 @@
 | [unlzx-2.16.i386-aros](http://aminet.net/util/arc/unlzx-2.16.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2427 | 2021-02-01 | 2.16 | |
 | [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | Unknown | PASS (2026-12-06) | 496 | 2026-11-20 | Unknown | |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2070 | 1997-03-31 | Unknown | Execution: Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.". |
-| [upl12](http://aminet.net/comm/bbs/upl12.lha) | Unknown | PASS (2026-12-06) | 2113 | 1997-03-25 | Unknown | |
+| [upl12](http://aminet.net/comm/bbs/upl12.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2113 | 1997-03-25 | Unknown | Execution: Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.". |
 | [urltext](http://aminet.net/dev/mui/urltext.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 2330 | 2002-02-08 | 15.4 | |
 | [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2600 | 1996-04-09 | Unknown | |
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | Unknown | PASS (2026-12-06) | 2125 | 1998-07-29 | V1.30 | |
