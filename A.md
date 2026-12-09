@@ -339,7 +339,7 @@
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3121 | 2000-08-22 | 4.0 | |
 | [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | Unknown | PASS (2026-12-06) | 10307 | 1998-09-03 | 1.20 | |
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7499 | 2000-05-31 | 3.2 | Execution: ArtStudioProDisk/Install_ArtStudio, InstallerLG 0092bb1. Both end alike and leave the same results. |
-| [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | Unknown | PASS (2026-12-06) | 7259 | 1997-01-10 | Unknown | |
+| [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7259 | 1997-01-10 | Unknown | Execution: ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | Unknown | PASS (2026-12-06) | 7346 | 1996-10-13 | Unknown | |
 | [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | Unknown | PASS (2026-12-06) | 7385 | 1998-03-12 | Unknown | |
 | [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 8137 | 1998-03-13 | Unknown | |
