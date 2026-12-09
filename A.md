@@ -234,7 +234,7 @@
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 10774 | 2008-11-29 | 2.27 | Execution: AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | Unknown | PASS (2026-12-06) | 16725 | 1997-12-24 | Unknown | |
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 10685 | 2005-09-13 | Unknown | |
-| [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | Unknown | PASS (2026-12-06) | 11857 | 2003-06-02 | 2.4 | |
+| [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 11857 | 2003-06-02 | 2.4 | Execution: AmiComSys/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10987 | 2008-12-22 | 2.02 | Source dir is the same as choice file. Execution: AmiDisk/Install, InstallerLG d6bb9f9. Both end alike with nothing installed. |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 11554 | 1997-02-20 | V3R2 | |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | PASS (2020-03-31) | PASS (2026-12-06) | 6661 | 2020-03-23 | 1.0 | |
