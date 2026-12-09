@@ -237,7 +237,7 @@
 | [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | Unknown | PASS (2026-12-06) | 2742 | 2006-01-23 | Unknown | |
 | [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | Unknown | PASS (2026-12-06) | 2873 | 2006-01-23 | Unknown | |
 | [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | Unknown | PASS (2026-12-06) | 2813 | 2006-01-23 | Unknown | |
-| [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | Unknown | PASS (2026-12-06) | 5018 | 2015-06-03 | 3.1 | |
+| [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5018 | 2015-06-03 | 3.1 | |
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | Unknown | PASS (2026-12-06) | 3901 | 2015-06-03 | 3.1 | |
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2303 | 1998-03-21 | 1.9 | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Stratego/PrefsDocs/StrategoPrefs.guide.info (content 1816 -> 1812 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [Streamer2ItaCat](http://aminet.net/comm/www/Streamer2ItaCat.lha) | Unknown | PASS (2026-12-06) | 2537 | 2020-12-27 | 2.0 | |
