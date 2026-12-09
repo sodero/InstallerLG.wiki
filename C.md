@@ -69,7 +69,7 @@
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | Unknown | PASS (2026-12-06) | 2587 | 1996-09-03 | Unknown | |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2515 | 2000-03-27 | 1.7 | |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2115 | 2000-11-24 | 0.53 (21-11-2000) | |
-| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | Unknown | PASS (2026-12-06) | 2098 | 2000-11-21 | 0.5 | |
+| [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2098 | 2000-11-21 | 0.5 | |
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7246 | 2001-01-29 | 1.0a | |
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3215 | 1995-01-19 | Unknown | |
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9067 | 1996-10-04 | Unknown | Execution: CivPatcher2/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): RAM:T/CivPatcher2/Civil.2.info (content 546 -> 546 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
