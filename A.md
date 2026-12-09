@@ -349,7 +349,7 @@
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | Unknown | PASS (2026-12-06) | 9865 | 1999-09-11 | 00.99 | |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | Unknown | PASS (2026-12-06) | 2539 | 1996-04-16 | 1.51 | |
 | [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2395 | 1993-08-04 | Unknown | |
-| [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | Unknown | PASS (2026-12-06) | 5781 | 2026-11-11 | 1.2 | |
+| [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5781 | 2026-11-11 | 1.2 | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 8138 | 1997-01-10 | Unknown | |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | Unknown | PASS (2026-12-06) | 2761 | 1997-05-17 | 0.5 | |
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2827 | 1997-08-18 | 1.0 | |
