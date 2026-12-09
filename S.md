@@ -338,7 +338,7 @@
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | Unknown | PASS (2026-12-06) | 2413 | 1995-09-02 | Unknown | |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | Unknown | PASS (2026-12-06) | 2469 | 1998-10-20 | 2.0 | |
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3895 | 2000-11-17 | 1.2 | |
-| [sokomond](http://aminet.net/game/think/sokomond.lha) | Unknown | PASS (2026-12-06) | 2334 | 1995-01-05 | Unknown | |
+| [sokomond](http://aminet.net/game/think/sokomond.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2334 | 1995-01-05 | Unknown | |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | Unknown | Unknown | | | Unknown | |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | Unknown | PASS (2026-12-06) | 2020 | 1998-12-04 | Unknown | |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | Unknown | PASS (2026-12-06) | 2126 | 1997-03-16 | 3.35 | |
