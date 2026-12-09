@@ -182,7 +182,7 @@
 | [fw4030r3](http://aminet.net/text/fwrit/fw4030r3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6099 | 1995-11-16 | Unknown | Execution: Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5286 | 1996-04-02 | Unknown | Execution: Install FinalWriter-030, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5374 | 1996-07-02 | Unknown | Execution: Install FinalWriter-030, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | Unknown | PASS (2026-12-06) | 5393 | 1996-08-01 | Unknown | |
+| [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5393 | 1996-08-01 | Unknown | Execution: Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | Unknown | PASS (2026-12-06) | 5272 | 1996-08-17 | Unknown | |
 | [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | Unknown | PASS (2026-12-06) | 5291 | 1996-09-03 | Unknown | |
 | [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | Unknown | PASS (2026-12-06) | 5399 | 1996-10-25 | Unknown | |
