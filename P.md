@@ -218,7 +218,7 @@
 | [polyed2](http://aminet.net/text/edit/polyed2.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2153 | 1995-06-08 | Unknown | |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1952 | 1995-09-21 | 1.29 | |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2115 | 1998-03-26 | 1.25 (07.01.98) | |
-| [populoushd](http://aminet.net/game/patch/populoushd.lha) | Unknown | PASS (2026-12-06) | 2042 | 1998-11-03 | Unknown | |
+| [populoushd](http://aminet.net/game/patch/populoushd.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2042 | 1998-11-03 | Unknown | Execution: Populous/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Populous:" in line 275.". |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | Unknown | PASS (2026-12-06) | 2163 | 1999-10-27 | .5 Beta Release | |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown | Unknown (2026-12-06) | 2078 | 1994-05-19 | Unknown | |
 | [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2229 | 2020-12-25 | 50.2 | |
