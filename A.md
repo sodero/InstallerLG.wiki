@@ -55,7 +55,7 @@
 | [AM9412_4a](http://aminet.net/misc/amag/AM9412_4a.lha) | Unknown | PASS (2026-12-06) | 1694 | 1995-03-05 | Unknown | |
 | [AM9412_6](http://aminet.net/misc/amag/AM9412_6.lha) | Unknown | PASS (2026-12-06) | 1738 | 1995-03-05 | Unknown | |
 | [AM9503_2](http://aminet.net/misc/amag/AM9503_2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1754 | 1995-02-21 | Unknown | Execution: CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "drivers/adpro/CyBERgraphics" in line 777.". |
-| [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 1660 | 1995-02-21 | Unknown | Execution: BrowserII/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Libs/RexxDosSupport.library (8636 bytes ----rwed). |
+| [AM9503_6a](http://aminet.net/misc/amag/AM9503_6a.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1660 | 1995-02-21 | Unknown | |
 | [AM9505_3](http://aminet.net/misc/amag/AM9505_3.lha) | Unknown | PASS (2026-12-06) | 1625 | 1995-05-24 | Unknown | |
 | [AM9505_4b](http://aminet.net/misc/amag/AM9505_4b.lha) | Unknown | PASS (2026-12-06) | 1684 | 1995-05-24 | Unknown | |
 | [AM9506_4a](http://aminet.net/misc/amag/AM9506_4a.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1738 | 1995-06-02 | Unknown | Execution: HD-Installation, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AUTO1:s/Oldtimer.info" in line 27.". |
