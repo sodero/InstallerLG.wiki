@@ -12,7 +12,7 @@
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2379 | 2002-06-10 | Unknown | |
 | [Kens-Labyrinth](http://aminet.net/game/shoot/Kens-Labyrinth.lha) | Unknown | PASS (2026-12-06) | 765 | 2026-10-01 | 4.4.0 | |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2029 | 1998-02-05 | 0.6 | |
-| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | Unknown | PASS (2026-12-06) | 2396 | 1999-10-14 | 1.1 | |
+| [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2396 | 1999-10-14 | 1.1 | |
 | [Kickdown](http://aminet.net/text/edit/Kickdown.lha) | Unknown | PASS (2026-12-06) | 553 | 2026-11-14 | 1.2 | |
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | Unknown | PASS (2026-12-06) | 2402 | 2001-04-23 | v1.26 | |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2380 | 1997-05-21 | 2.26 | Execution: KingFisher-Distribution/Install-KingFisher, InstallerLG 0092bb1. Both end alike and leave the same results. |
