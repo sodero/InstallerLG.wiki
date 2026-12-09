@@ -99,7 +99,7 @@
 | [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 190 | 2026-12-01 | 1.0.0 | |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 7802 | 1999-04-02 | Unknown | |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | Unknown | PASS (2026-12-06) | 2022 | 1997-05-16 | 1.0ß | |
-| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | Unknown | PASS (2026-12-06) | 7928 | 1996-10-10 | Unknown | |
+| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7928 | 1996-10-10 | Unknown | |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7885 | 2008-12-18 | 0.2 | |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3265 | 1995-12-19 | Unknown | |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | Unknown | PASS (2026-12-06) | 7361 | 1997-11-10 | Unknown | |
