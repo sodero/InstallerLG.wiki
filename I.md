@@ -81,7 +81,7 @@
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2102 | 1997-02-23 | v1.24 | |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2386 | 2006-04-20 | 1.0 | |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2604 | 1997-08-16 | 1.8c | |
-| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | Unknown | PASS (2026-12-06) | 2078 | 1996-10-03 | Unknown | |
+| [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2078 | 1996-10-03 | Unknown | Execution: InstallOpus/InstallOpus, InstallerLG 0812e2e. Both end alike with nothing installed. |
 | [Install-SCSI-v43.45](http://aminet.net/util/boot/Install-SCSI-v43.45.lha) | Unknown | PASS (2026-12-06) | 3295 | 2021-12-02 | Unknown | |
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | Unknown | FAIL (2026-12-06) | 2199 | 1995-09-04 | Unknown | Syntax: Install_AmiTCP line 61: (help ...) from line 55 is not closed. |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 69969 | 1996-05-13 | 43.3 | |
