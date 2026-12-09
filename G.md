@@ -53,7 +53,7 @@
 | [GeoWorld-Upd08](http://aminet.net/misc/edu/GeoWorld-Upd08.lha) | Unknown | PASS (2026-12-06) | 1734 | 1999-04-14 | Unknown | |
 | [GeoWorld-Upd09](http://aminet.net/misc/edu/GeoWorld-Upd09.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1760 | 1999-09-02 | Unknown | Execution: geoworld_update9/Install_Update, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [GeoWorld-Upd10](http://aminet.net/misc/edu/GeoWorld-Upd10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1807 | 1999-11-18 | Unknown | Execution: geoworld_update10/Install, InstallerLG 2e47acd. Both end alike with nothing installed. |
-| [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | Unknown | PASS (2026-12-06) | 1776 | 2000-02-20 | Unknown | |
+| [GeoWorld-Upd11](http://aminet.net/misc/edu/GeoWorld-Upd11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1776 | 2000-02-20 | Unknown | Execution: geoworld_update11/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | Unknown | PASS (2026-12-06) | 1761 | 2000-11-14 | Unknown | |
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | Unknown | PASS (2026-12-06) | 1734 | 2002-01-27 | Unknown | |
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 1868 | 1997-12-30 | Unknown | |
