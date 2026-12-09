@@ -109,7 +109,7 @@
 | [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | Unknown | PASS (2026-12-06) | 3339 | 1998-01-29 | Unknown | |
 | [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 3690 | 2006-12-14 | 2.0 | |
 | [TurboTomatoDemo.adf](http://aminet.net/game/demo/TurboTomatoDemo.adf) | Unknown | PASS (2026-12-09) | 2359 | 2024-07-30 | 1.1.0 | |
-| [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | Unknown | PASS (2026-12-06) | 1926 | 1996-05-18 | Unknown | |
+| [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1926 | 1996-05-18 | Unknown | Execution: TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.". |
 | [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | PASS (2020-11-04) | PASS (2026-12-06) | 8088 | 2002-02-08 | 2.5 (27.01.2002) | |
 | [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | Unknown | PASS (2026-12-06) | 2397 | 1998-02-06 | 1.5 | |
 | [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | Unknown | PASS (2026-12-06) | 2304 | 1997-06-03 | Unknown | |
