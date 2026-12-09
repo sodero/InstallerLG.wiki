@@ -25,7 +25,7 @@
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | Unknown | PASS (2026-12-06) | 2106 | 1995-08-15 | Unknown | |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2430 | 1998-07-08 | 3.12 | |
 | [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | Unknown | PASS (2026-12-06) | 1931 | 1998-05-26 | Unknown | |
-| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | Unknown | PASS (2026-12-06) | 1921 | 1998-05-28 | 3.9 | |
+| [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1921 | 1998-05-28 | 3.9 | Execution: opusmpega.commodore/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.commodore" in line 105.". |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | Unknown | PASS (2026-12-06) | 1940 | 1998-05-28 | 3.9 | |
 | [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | Unknown | PASS (2026-12-06) | 1972 | 1998-05-28 | Unknown | |
 | [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | Unknown | PASS (2026-12-06) | 1930 | 1998-05-28 | 3.9 | |
