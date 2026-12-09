@@ -170,7 +170,7 @@
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | Unknown | PASS (2026-12-06) | 7423 | 1997-06-08 | Unknown | |
 | [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | Unknown | PASS (2026-12-06) | 3022 | 1999-03-05 | Unknown | |
 | [Czech](http://aminet.net/text/misc/Czech.lha) | Unknown | PASS (2026-12-06) | 2101 | 1997-10-27 | 1.0 | |
-| [calculus](http://aminet.net/misc/math/calculus.lha) | Unknown | PASS (2026-12-06) | 7880 | 2003-11-02 | Unknown | |
+| [calculus](http://aminet.net/misc/math/calculus.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7880 | 2003-11-02 | Unknown | Execution: Install_Calculus, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Calculus_0:Macro" in line 223.". |
 | [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | Unknown | PASS (2026-12-06) | 7333 | 1996-02-03 | Unknown | |
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3177 | 2005-07-20 | 0.2 | |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | Unknown | PASS (2026-12-06) | 3369 | 1993-09-03 | Unknown | |
