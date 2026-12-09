@@ -104,7 +104,7 @@
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2112 | 1995-04-06 | Unknown | |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | Unknown | PASS (2026-12-06) | 5312 | 2004-01-04 | 2.2 (30-Dec-03) | |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | PASS (2020-03-15) | PASS (2026-12-06) | 2158 | 1995-10-31 | V1.0 | |
-| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | Unknown | PASS (2026-12-06) | 8277 | 1997-12-24 | Unknown | |
+| [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8277 | 1997-12-24 | Unknown | |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2114 | 1999-02-02 | 1.31 | |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2680 | 1993-09-24 | Unknown | |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | Unknown | PASS (2026-12-06) | 2041 | 1996-11-17 | Unknown | |
