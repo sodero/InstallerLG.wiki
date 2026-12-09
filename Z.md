@@ -17,7 +17,7 @@
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2262 | 1999-08-12 | 1.2 | |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3122 | 2012-04-10 | 1.1 (0.10) | |
 | [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 3284 | 2017-08-28 | 53.3 | |
-| [zlib125](http://aminet.net/dev/lib/zlib125.lha) | Unknown | PASS (2026-12-06) | 2765 | 2010-04-27 | 1.2.5 | |
+| [zlib125](http://aminet.net/dev/lib/zlib125.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2765 | 2010-04-27 | 1.2.5 | Execution: zlib125/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". |
 | [zmakebas.i386-aros](http://aminet.net/util/conv/zmakebas.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2183 | 2022-02-13 | 1.6.1 | |
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | Unknown | PASS (2026-12-06) | 2316 | 1997-02-11 | Unknown | |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2918 | 1997-04-02 | Unknown | |
