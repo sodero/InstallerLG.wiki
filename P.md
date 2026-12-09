@@ -116,7 +116,7 @@
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | Unknown | PASS (2026-12-06) | 2229 | 1997-07-24 | 1.1.1 | |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2345 | 1996-08-21 | Unknown | |
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | Unknown | PASS (2026-12-06) | 4268 | 2000-01-22 | 2.1.911 | |
-| [Predator](http://aminet.net/misc/sci/Predator.lha) | Unknown | PASS (2026-12-06) | 1922 | 1996-09-03 | Unknown | |
+| [Predator](http://aminet.net/misc/sci/Predator.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1922 | 1996-09-03 | Unknown | |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | Unknown | PASS (2026-12-06) | 8591 | 2020-10-21 | 6.37 | |
 | [PreludeSoftwareBundleV4](http://aminet.net/driver/audio/PreludeSoftwareBundleV4.lha) | Unknown | PASS (2026-12-06) | 4277 | 2024-05-27 | 4.1 | |
 | [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | Unknown | PASS (2026-12-06) | 523 | 2026-08-13 | 0.1 | |
