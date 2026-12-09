@@ -61,7 +61,7 @@
 | [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2503 | 2002-04-15 | 3.0beta | Execution: NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.". |
 | [nomarch-1.4.i386-aros](http://aminet.net/util/arc/nomarch-1.4.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2340 | 2021-02-03 | 1.4 | |
 | [novadock](http://aminet.net/util/wb/novadock.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 923 | 2026-12-01 | 0.7 | |
-| [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | Unknown | PASS (2026-12-06) | 2593 | 2010-11-22 | 1.3 | |
+| [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2593 | 2010-11-22 | 1.3 | Execution: nsbmp_dt/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.". |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2434 | 2021-02-04 | 1.7.8b2 | |
 | [nspark.i386-aros](http://aminet.net/util/arc/nspark.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2434 | 2021-02-04 | 1.7.8b2 | |
 | [nst0002.adf](http://aminet.net/demo/sound/nst0002.adf) | Unknown | PASS (2026-12-09) | 3393 | 2010-04-02 | 2.0 | |
