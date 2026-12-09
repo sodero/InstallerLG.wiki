@@ -180,7 +180,7 @@
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2008 | 1996-10-10 | v1.0 | Execution: Install dCN!ViewLog v1.o, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | Unknown | PASS (2026-12-06) | 1999 | 1996-10-14 | Unknown | |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2002 | 1997-03-12 | Unknown | Execution: dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 102.". |
-| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | Unknown | PASS (2026-12-06) | 2058 | 1996-09-11 | Unknown | |
+| [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2058 | 1996-09-11 | Unknown | Execution: dRE!NEW_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.". |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | Unknown | PASS (2026-12-06) | 2097 | 1996-09-17 | Unknown | |
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | Unknown | PASS (2026-12-06) | 2025 | 1996-09-14 | Unknown | |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | Unknown | PASS (2026-12-06) | 6708 | 1994-08-31 | Unknown | |
