@@ -49,7 +49,7 @@
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2002 | 1997-09-15 | Unknown | Execution: werbe-maker_Installer, InstallerLG d6bb9f9. Both end alike and leave the same results. |
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown | Unknown (2026-12-06) | 2802 | 2000-06-21 | 2.4 | |
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | Unknown | PASS (2026-12-06) | 3525 | 2026-02-01 | Unknown | |
-| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | Unknown | PASS (2026-12-06) | 2481 | 1998-10-28 | Unknown | |
+| [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2481 | 1998-10-28 | Unknown | Execution: Install-WhatsRelated, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2018 | 2001-08-01 | 0.2 | |
 | [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | Unknown | PASS (2026-12-06) | 2101 | 1998-02-21 | Unknown | |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | Unknown | PASS (2026-12-06) | 2083 | 1996-02-04 | 1.2 | |
