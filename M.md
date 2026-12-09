@@ -202,7 +202,7 @@
 | [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2376 | 2000-04-22 | 3.2b | Execution: MiamiHrvatski_Install/Install_Hrvatski, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2578 | 2000-04-22 | 3.2b | Execution: MiamiItaliano_Install/Install_Italiano, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | Unknown | PASS (2026-12-06) | 2407 | 2000-04-22 | 3.2b | |
-| [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | Unknown | PASS (2026-12-06) | 2156 | 2000-05-28 | 13.1 | |
+| [Miami32b-rus](http://aminet.net/comm/tcp/Miami32b-rus.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2156 | 2000-05-28 | 13.1 | Execution: MiamiRussian_Install/Install_Russian, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Miami32b-slo](http://aminet.net/comm/tcp/Miami32b-slo.lha) | Unknown | PASS (2026-12-06) | 2234 | 2000-04-22 | 3.2b | |
 | [Miami32b-srp](http://aminet.net/comm/tcp/Miami32b-srp.lha) | Unknown | PASS (2026-12-06) | 2272 | 2000-04-22 | 3.2b | |
 | [Miami32b-suo](http://aminet.net/comm/tcp/Miami32b-suo.lha) | Unknown | PASS (2026-12-06) | 2240 | 2000-04-22 | 3.2b | |
