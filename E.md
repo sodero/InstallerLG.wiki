@@ -44,7 +44,7 @@
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | Unknown | PASS (2026-12-06) | 2877 | 2001-04-13 | 1.7 | |
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2891 | 1997-11-11 | 1.11Demo | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | Unknown | PASS (2026-12-06) | 2120 | 1997-01-09 | Unknown | |
-| [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | Unknown | PASS (2026-12-06) | 2317 | 2000-07-23 | 1.1 | |
+| [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2317 | 2000-07-23 | 1.1 | |
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 8631 | 2020-07-13 | Unknown | |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3394 | 2011-10-25 | 1.9 | |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | PASS (2020-03-22) | PASS (2026-12-06) | 7678 | 1996-10-14 | Unknown | |
