@@ -21,7 +21,7 @@
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | Unknown | PASS (2026-12-06) | 2180 | 2001-02-14 | 0.95 beta | |
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 5835 | 1994-10-13 | Unknown | |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1771 | 1996-07-21 | Unknown | |
-| [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | Unknown | PASS (2026-12-06) | 155 | 2026-11-24 | 1.0 | |
+| [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 155 | 2026-11-24 | 1.0 | Execution: LaleSavascilari Install/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 1838 | 1998-10-03 | 0.13 | |
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1852 | 1998-10-31 | 0.13 | Execution: Install_Laplace/Install, InstallerLG e90b872. Commodore's Installer ran the script with line 1403: (set @user-level #defuser-level) -> (user #defuser-level), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [Latin](http://aminet.net/text/misc/Latin.lha) | Unknown | PASS (2026-12-06) | 2065 | 1996-05-03 | 1.1 | |
