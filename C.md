@@ -33,7 +33,7 @@
 | [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2187 | 1998-01-07 | Unknown | Execution: CL-Install/InstallCL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with ";END Connectline". |
 | [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | PASS (2019-09-16) | PASS (2026-12-06) | 3313 | 2006-02-03 | 34.3 | |
 | [CManager](http://aminet.net/comm/misc/CManager.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 4875 | 2006-02-03 | 34.2 | Execution: CManager/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 132.". |
-| [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | Unknown | PASS (2026-12-06) | 2640 | 2006-02-03 | 30.0 | |
+| [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2640 | 2006-02-03 | 30.0 | Execution: CManager/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 117.". |
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2274 | 2001-08-17 | 1.0 | |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2324 | 2000-05-14 | 1.1 (13.05.00) | Execution: CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [CP](http://aminet.net/misc/kids/CP.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8207 | 1998-04-19 | Unknown | |
