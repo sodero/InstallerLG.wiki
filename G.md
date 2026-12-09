@@ -128,7 +128,7 @@
 | [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2210 | 1995-12-03 | Unknown | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Graph2D/Graph2D.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Graph2D/Graph2DHistory.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1881 | 1994-03-21 | Unknown | Execution: GraphDQ/Install GraphDQ, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "APPLICATIONS:GraphDQ" in line 11.". |
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | Unknown | PASS (2026-12-06) | 2156 | 2005-03-28 | 3.0 | |
-| [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | Unknown | PASS (2026-12-06) | 2474 | 2018-04-17 | 1.0 | |
+| [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2474 | 2018-04-17 | 1.0 | Execution: gs2000AGAfix/Install Patch, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | Unknown | PASS (2026-12-06) | 2271 | 2005-02-18 | 2.3 | |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2871 | 2000-02-21 | Unknown | |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | Unknown | PASS (2026-12-06) | 2150 | 1996-06-13 | Unknown | |
