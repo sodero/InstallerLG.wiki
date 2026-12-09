@@ -169,7 +169,7 @@
 | [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2411 | 1995-02-15 | Unknown | Execution: 3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | Unknown | PASS (2026-12-06) | 2147 | 1996-10-23 | Unknown | |
 | [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2032 | 1996-11-11 | Unknown | Execution: 3.1Final/Install-3.1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | Unknown | PASS (2026-12-06) | 2195 | 1996-11-11 | Unknown | |
+| [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2195 | 1996-11-11 | Unknown | Execution: 3.1Final/Install-3.1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | Unknown | PASS (2026-12-06) | 2008 | 1996-11-11 | Unknown | |
 | [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | Unknown | PASS (2026-12-06) | 1944 | 1996-07-22 | Unknown | |
 | [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | Unknown | PASS (2026-12-06) | 2013 | 1996-07-22 | Unknown | |
