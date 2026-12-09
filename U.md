@@ -32,7 +32,7 @@
 | [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2505 | 1997-09-13 | UrlTools Version 1.00 | |
 | [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2253 | 2026-10-31 | 0.5.0 | |
 | [uade](http://aminet.net/mus/play/uade.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 3509 | 2012-08-26 | 2.13r8 | |
-| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | Unknown | PASS (2026-12-06) | 3917 | 1999-04-26 | Unknown | |
+| [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3917 | 1999-04-26 | Unknown | Execution: uae-app/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | Unknown | PASS (2026-12-06) | 3014 | 1999-04-29 | Unknown | |
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2697 | 1999-06-02 | Unknown | Execution: UltimateBB_CD/InstallBlitz2, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BlitzCD:Blitz2/Blitz2" in line 61.". |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2516 | 1995-09-03 | Unknown | |
