@@ -20,7 +20,7 @@
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | Unknown | PASS (2026-12-06) | 2023 | 1996-11-14 | 2.7 final | |
 | [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 471 | 2026-10-31 | 1.2 | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2739 | 1999-01-14 | Unknown | |
-| [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | Unknown | PASS (2026-12-06) | 2353 | 2020-05-18 | Unknown | |
+| [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2353 | 2020-05-18 | Unknown | Execution: RTInstall/RTInstall/Install_R-Type, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 1877 | 1999-02-15 | 2.0 | |
 | [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | Unknown | PASS (2026-12-06) | 683 | 2026-11-27 | 0.20 | |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2057 | 2000-02-05 | Unknown | |
