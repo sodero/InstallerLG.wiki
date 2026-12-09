@@ -82,7 +82,7 @@
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 8568 | 1994-11-01 | Unknown | |
 | [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2443 | 2021-10-29 | 2.4 | |
 | [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | Unknown | PASS (2026-12-06) | 3872 | 2022-02-12 | 1.5 | |
-| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | Unknown | PASS (2026-12-06) | 7470 | 1998-10-07 | Unknown | |
+| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7470 | 1998-10-07 | Unknown | Execution: BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | Unknown | PASS (2026-12-06) | 7395 | 1998-10-07 | Unknown | |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | Unknown | PASS (2026-12-06) | 106 | 2026-11-30 | 1.0 | |
 | [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | Unknown | PASS (2026-12-06) | 3732 | 2022-02-13 | 0.2.2 | |
