@@ -312,7 +312,7 @@
 | [sfsmui](http://aminet.net/disk/misc/sfsmui.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2868 | 2000-02-26 | 2.2 (24/02/00) | |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2479 | 1995-06-28 | Unknown | |
 | [sguard](http://aminet.net/util/time/sguard.lha) | Unknown | PASS (2026-12-06) | 2262 | 1999-03-19 | 1.04 | |
-| [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | Unknown | PASS (2026-12-06) | 1756 | 1995-06-20 | Unknown | |
+| [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1756 | 1995-06-20 | Unknown | Execution: ShellID/Install_ShellID, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.". |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1960 | 1996-10-15 | Unknown | |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | Unknown | PASS (2026-12-06) | 1969 | 1996-08-16 | Unknown | |
 | [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3460 | 2013-01-04 | 1.0 | |
