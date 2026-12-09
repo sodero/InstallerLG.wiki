@@ -211,7 +211,7 @@
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2598 | 2010-03-11 | 52.1 | |
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2112 | 2021-01-15 | 40.8 | |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2161 | 1993-07-27 | Unknown | |
-| [dma043](http://aminet.net/game/role/dma043.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2281 | 1995-06-30 | Unknown | Execution: DMA/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
+| [dma043](http://aminet.net/game/role/dma043.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2281 | 1995-06-30 | Unknown | Execution: DMA/Install, InstallerLG 570290d. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown | Unknown (2026-12-06) | 2600 | 2026-09-25 | 1.0.7b (beta-test version) | |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | Unknown | PASS (2026-12-06) | 2118 | 1999-07-15 | Unknown | |
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2214 | 2020-11-19 | 40.40 (31.5.2002) | |
