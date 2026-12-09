@@ -43,7 +43,7 @@
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | Unknown | PASS (2026-12-06) | 2313 | 1997-12-06 | 3.02c (30-Nov-1997) | |
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2490 | 1997-12-06 | 3.02c (30-Nov-1997) | |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | Unknown | PASS (2026-12-06) | 2398 | 1997-12-06 | 3.02c (30-Nov-1997) | |
-| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | Unknown | PASS (2026-12-06) | 8250 | 2000-06-04 | Unknown | |
+| [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8250 | 2000-06-04 | Unknown | Execution: PP71B_68020/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | Unknown | PASS (2026-12-06) | 5778 | 1999-07-18 | Unknown | |
 | [PPAGE4-41UPDT](http://aminet.net/text/dtp/PPAGE4-41UPDT.lha) | Unknown | PASS (2026-12-06) | 2103 | 2020-09-23 | Unknown | |
 | [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 2447 | 2016-01-17 | 2.0 Beta | |
