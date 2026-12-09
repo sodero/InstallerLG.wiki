@@ -344,7 +344,7 @@
 | [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | Unknown | PASS (2026-12-06) | 7385 | 1998-03-12 | Unknown | |
 | [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 8137 | 1998-03-13 | Unknown | |
 | [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | Unknown | PASS (2026-12-06) | 7527 | 1997-01-09 | Unknown | |
-| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | Unknown | PASS (2026-12-06) | 8171 | 1996-11-01 | Unknown | |
+| [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8171 | 1996-11-01 | Unknown | |
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 3453 | 2000-05-30 | Unknown | |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | Unknown | PASS (2026-12-06) | 9865 | 1999-09-11 | 00.99 | |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | Unknown | PASS (2026-12-06) | 2539 | 1996-04-16 | 1.51 | |
