@@ -296,7 +296,7 @@
 | [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 14087 | 2001-12-03 | 4.00 (02.12.2001) | |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7901 | 1997-10-03 | Unknown | |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | Unknown | PASS (2026-12-06) | 2742 | 1996-04-09 | 1.0 | |
-| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | Unknown | PASS (2026-12-06) | 7730 | 1998-07-18 | Unknown | |
+| [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7730 | 1998-07-18 | Unknown | Execution: AminetRctInstall, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetRct.yam" in line 60.". |
 | [AmisED](http://aminet.net/text/edit/AmisED.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 10866 | 2000-05-03 | 1.30 | |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | Unknown | PASS (2026-12-06) | 6825 | 2004-03-08 | Unknown | |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | Unknown | PASS (2026-12-06) | 10632 | 1999-08-31 | Unknown | |
