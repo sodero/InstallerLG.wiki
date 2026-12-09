@@ -273,7 +273,7 @@
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3553 | 1998-06-02 | 38.1 | Execution: magplip/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "magplip.device" in line 119.". |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2673 | 1996-12-18 | Unknown | |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2003 | 1995-02-17 | Unknown | Execution: MagicScripts/Install-Scripts, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "KillAll.sh" in line 86.". |
-| [makecat](http://aminet.net/dev/c/makecat.lha) | Unknown | PASS (2026-12-06) | 2181 | 1993-08-14 | Unknown | |
+| [makecat](http://aminet.net/dev/c/makecat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2181 | 1993-08-14 | Unknown | Execution: MakeCat/Install/MakeCat_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":MakeCat/MakeCat" in line 179.". |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | Unknown | PASS (2026-12-06) | 3344 | 1998-09-23 | 0.34.3a | |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | Unknown | PASS (2026-12-06) | 3385 | 1998-09-23 | 0.34.3a | |
 | [mame060](http://aminet.net/misc/emu/mame060.lha) | Unknown | PASS (2026-12-06) | 4201 | 1999-05-15 | 0.35.12 | |
