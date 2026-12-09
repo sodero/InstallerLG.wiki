@@ -75,7 +75,7 @@
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | Unknown | PASS (2026-12-06) | 3855 | 2001-11-06 | 0.94 | |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2281 | 1994-04-14 | Unknown | Execution: Install-DirWork, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.". |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2707 | 1997-01-08 | Unknown | |
-| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2361 | 1997-01-05 | Unknown | |
+| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2361 | 1997-01-05 | Unknown | |
 | [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | Unknown | PASS (2026-12-06) | 2515 | 1997-01-06 | 1.11 | |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2403 | 2001-12-06 | Unknown | |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | Unknown | PASS (2026-12-06) | 1977 | 1998-03-30 | 1.1 | |
