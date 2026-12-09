@@ -86,7 +86,7 @@
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | Unknown | PASS (2026-12-06) | 2539 | 2010-09-17 | 1.13.1 | |
 | [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | Unknown | PASS (2026-12-06) | 2538 | 2010-09-17 | 8b | |
 | [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | Unknown | PASS (2026-12-06) | 2487 | 2004-01-25 | 1.0 | |
-| [libsps](http://aminet.net/dev/lib/libsps.lha) | Unknown | PASS (2026-12-06) | 2727 | 2006-09-12 | 1.0 | |
+| [libsps](http://aminet.net/dev/lib/libsps.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 2727 | 2006-09-12 | 1.0 | Execution: sps/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:sps.info (content 564 -> 35249 bytes; protection ----rw-d -> ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "sps_exception.cpp" in line 106.". |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | Unknown | PASS (2026-12-06) | 3107 | 2010-03-22 | 3.8.2 | |
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | Unknown | PASS (2026-12-06) | 2577 | 2012-10-13 | 0.8.0 | |
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown | Unknown (2026-12-06) | 2747 | 2013-05-13 | 0.1.6 | |
