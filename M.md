@@ -155,7 +155,7 @@
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 1902 | 1998-10-25 | Unknown | |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Unknown | Unknown (2026-12-06) | 2260 | 1990-03-05 | 2.01 | |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | PASS (2020-05-06) | PASS (2026-12-06) | 2447 | 1998-06-20 | 1.93 | |
-| [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | Unknown | PASS (2026-12-06) | 2128 | 1997-04-19 | 2.0 | |
+| [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2128 | 1997-04-19 | 2.0 | |
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | PASS (2020-05-03) | PASS (2026-12-06) | 6592 | 1999-03-24 | 3.2b | |
 | [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | Unknown | PASS (2026-12-06) | 2964 | 2021-11-29 | 3.2d | |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 2841 | 2002-07-25 | 0.95 | |
