@@ -89,7 +89,7 @@
 | [visual](http://aminet.net/gfx/misc/visual.lha) | Unknown | Unknown (2026-12-06) | 2226 | 1994-03-15 | Unknown | |
 | [visualed](http://aminet.net/dev/e/visualed.lha) | Unknown | PASS (2026-12-06) | 2455 | 1996-03-27 | Unknown | |
 | [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | Unknown | Unknown (2026-12-06) | 2423 | 1994-05-10 | Unknown | |
-| [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | Unknown | PASS (2026-12-06) | 2011 | 1997-03-06 | Unknown | |
+| [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2011 | 1997-03-06 | Unknown | |
 | [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 1851 | 2000-02-02 | 2.3b | |
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | Unknown | PASS (2026-12-06) | 1766 | 1997-06-08 | 1.0 | |
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1813 | 1998-11-05 | Unknown | |
