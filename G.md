@@ -76,7 +76,7 @@
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1817 | 2023-09-21 | 54.0 | |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 574 | 2026-10-13 | 0.2 | |
 | [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 436 | 2026-10-15 | 0.2 | |
-| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | Unknown | PASS (2026-12-06) | 3037 | 1999-06-07 | 1.4 | |
+| [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 3037 | 1999-06-07 | 1.4 | Execution: GlobalTrash/InstallGlobalTrash, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/GlobalTrash.info (protection ----rw-d -> ----rwed). |
 | [Gloom3demo](http://aminet.net/game/demo/Gloom3demo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3107 | 1997-09-28 | Unknown | |
 | [GloomReforged](http://aminet.net/game/shoot/GloomReforged.lha) | Unknown | PASS (2026-12-06) | 2263 | 2026-10-19 | 2.5.0 | |
 | [GloomTrainer](http://aminet.net/game/patch/GloomTrainer.lha) | Unknown | PASS (2026-12-06) | 2726 | 2020-05-18 | Unknown | |
