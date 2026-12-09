@@ -23,7 +23,7 @@
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | Unknown | PASS (2026-12-06) | 7673 | 1996-04-15 | Unknown | |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | PASS (2020-04-24) | PASS (2026-12-06) | 2284 | 1996-10-29 | Unknown | |
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3806 | 1999-03-24 | 2.2 | |
-| [CFME](http://aminet.net/game/edit/CFME.lha) | Unknown | PASS (2026-12-06) | 10260 | 1999-08-09 | Unknown | |
+| [CFME](http://aminet.net/game/edit/CFME.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 10260 | 1999-08-09 | Unknown | |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | Unknown | PASS (2026-12-06) | 4977 | 2008-08-30 | 1.0 | |
 | [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 6686 | 2000-03-04 | 1.25 | |
 | [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | Unknown | PASS (2026-12-06) | 9694 | 1997-03-09 | Unknown | |
