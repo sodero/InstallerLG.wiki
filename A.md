@@ -326,7 +326,7 @@
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8150 | 1996-01-30 | Unknown | |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7345 | 1997-03-11 | 0.78a | |
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 6589 | 1995-12-27 | 1.1 | |
-| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | Unknown | PASS (2026-12-06) | 7706 | 1995-05-19 | Unknown | |
+| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 7706 | 1995-05-19 | Unknown | Execution: InstallAquaSim/AquaSimInstaller, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 14327 | 2007-01-04 | 1.23 | |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | Unknown | PASS (2026-12-06) | 9350 | 1997-06-05 | Unknown | |
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10144 | 1997-06-11 | Unknown | |
