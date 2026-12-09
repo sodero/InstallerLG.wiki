@@ -34,7 +34,7 @@
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | Unknown | PASS (2026-12-06) | 2628 | 1998-10-28 | V2.1 (04-May-98) | |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | PASS (2020-05-10) | PASS (2026-12-06) | 2270 | 1997-01-05 | 1.0 DEMO | |
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 2121 | 1997-10-13 | 1.49 | |
-| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | Unknown | PASS (2026-12-06) | 2395 | 1997-12-14 | 43.0 | |
+| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2395 | 1997-12-14 | 43.0 | Execution: Lib-Install/Lib-Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | Unknown | PASS (2026-12-06) | 2655 | 2006-04-13 | April 2006 | |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | Unknown | PASS (2026-12-06) | 2219 | 2003-02-01 | 31-01-2003 | |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | Unknown | PASS (2026-12-06) | 2209 | 2004-02-29 | 22-02-2003 | |
