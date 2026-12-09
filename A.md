@@ -421,7 +421,7 @@
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | Unknown | PASS (2026-12-06) | 10170 | 1998-10-20 | 1.24 | |
 | [amirc](http://aminet.net/comm/irc/amirc.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13869 | 2000-06-26 | 3.5 | Execution: AmIRC_35/Install_AmIRC, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 346.". |
 | [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2993 | 1998-01-23 | 2.0 | |
-| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | Unknown | PASS (2026-12-06) | 9132 | 2002-05-25 | 6.0 (11.02.2002) | |
+| [amirsay](http://aminet.net/comm/irc/amirsay.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9132 | 2002-05-25 | 6.0 (11.02.2002) | Execution: AmIRSay/Install_AmIRSay, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | Unknown | PASS (2026-12-06) | 8822 | 1997-04-08 | 1.21 | |
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | Unknown | PASS (2026-12-06) | 13816 | 1997-04-11 | 0.55 | |
 | [amisounded](http://aminet.net/mus/edit/amisounded.lha) | PASS (2020-07-09) | PASS (2026-12-06) | 11047 | 2009-01-31 | 0.12 | |
