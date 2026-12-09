@@ -103,7 +103,7 @@
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2295 | 1998-03-08 | 4.1 | |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | Unknown | PASS (2026-12-06) | 6896 | 2001-12-17 | 0.94 | |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7500 | 1994-02-06 | Unknown | |
-| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2527 | 2000-05-07 | 0.9 (07.05.00) | Execution: Install, InstallerLG d4ad6bc. Both end alike with nothing installed. |
+| [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2527 | 2000-05-07 | 0.9 (07.05.00) | Execution: Install, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [AT](http://aminet.net/util/time/AT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8674 | 2000-01-03 | 1.1b | |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8447 | 1994-11-01 | Unknown | |
 | [AVT.adf](http://aminet.net/comm/misc/AVT.adf) | Unknown | PASS (2026-12-09) | 3102 | 2008-06-10 | 5.50 | |
