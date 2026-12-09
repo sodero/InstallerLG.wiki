@@ -78,7 +78,7 @@
 | [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 6698 | 2001-01-07 | 14.5 (01.01.2001) | |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | Unknown | PASS (2026-12-06) | 7305 | 2002-06-23 | 18.0 (20.06.2002) | |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2026 | 1997-01-16 | Unknown | |
-| [SamX26](http://aminet.net/mus/midi/SamX26.lha) | Unknown | PASS (2026-12-06) | 2488 | 2001-12-06 | 2.6 | |
+| [SamX26](http://aminet.net/mus/midi/SamX26.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2488 | 2001-12-06 | 2.6 | |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 3357 | 2000-04-19 | V4.08 | |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | PASS (2020-05-04) | PASS (2026-12-06) | 1944 | 1995-12-19 | 1.0 | |
 | [SavePage](http://aminet.net/comm/www/SavePage.lha) | Unknown | PASS (2026-12-06) | 2728 | 1999-02-15 | 1.0 | |
