@@ -107,7 +107,7 @@
 | [FlashMandelNG_OS4](http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha) | Unknown | PASS (2026-12-06) | 10537 | 2026-10-19 | 5.5 (19/10/2026) | |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | Unknown | PASS (2026-12-06) | 7073 | 2002-01-27 | 1.0 | |
 | [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 7811 | 2004-03-01 | 2.5 (15.02.2004) | Sound isn't supported. |
-| [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | Unknown | PASS (2026-12-06) | 1073 | 2026-09-07 | 1.4 (2026-09-06) | |
+| [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1073 | 2026-09-07 | 1.4 (2026-09-06) | Execution: FlatPapillon SKIN 1.4/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | PASS (2018-10-25) | PASS (2026-12-06) | 3581 | 2016-04-28 | 2.18 | |
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2847 | 2004-06-06 | 1.4 | Execution: flexy_1.4/Flexy.install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (SET @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | Unknown | PASS (2026-12-06) | 7692 | 2008-09-26 | 1.00 | |
