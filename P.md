@@ -130,7 +130,7 @@
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2003 | 2001-12-30 | 1.0 | |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | Unknown | PASS (2026-12-06) | 2229 | 1999-06-29 | 0.26 | |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | Unknown | PASS (2026-12-06) | 2147 | 1994-03-09 | 1.14 beta | |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | Unknown | PASS (2026-12-06) | 13080 | 1996-08-24 | V3.61 | |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13080 | 1996-08-24 | V3.61 | Execution: Install-Protracker/ProtrackerEngl-Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2206 | 1995-03-23 | 1.6 | |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2433 | 1996-07-13 | Unknown | |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | Unknown | PASS (2026-12-06) | 2362 | 2001-01-17 | 2.00 | |
