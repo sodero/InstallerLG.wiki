@@ -199,7 +199,7 @@
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 2591 | 2001-01-09 | 1.05ß | |
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 11635 | 1994-06-03 | Unknown | |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 7783 | 2001-10-03 | 1.20 | |
-| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | Unknown | PASS (2026-12-06) | 11386 | 1997-09-17 | Unknown | |
+| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 11386 | 1997-09-17 | Unknown | Execution: ACEimage/InstallACEimage, InstallerLG 2e47acd. Both end alike with nothing installed. |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9656 | 1993-07-29 | Unknown | |
 | [Action](http://aminet.net/util/misc/Action.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 12472 | 1998-12-09 | 1.0 | Execution: Action/Install Action, InstallerLG d4ad6bc. PASS by design. At NOVICE line 57 copies Action.guide into (askdir ... (default "")), which is the script's own drawer, so onto itself. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Action.guide""; InstallerLG leaves the file as it is and goes on, so only it installs the next steps, Libs:Gui.Library and Libs:FileID.library. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). |
 | [Activity](http://aminet.net/util/cdity/Activity.lha) | Unknown | PASS (2026-12-06) | 9213 | 1997-04-21 | Unknown | |
