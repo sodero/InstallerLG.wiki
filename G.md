@@ -66,7 +66,7 @@
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2285 | 1997-03-28 | 1.5 | Execution: installe, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Gestion2000:Gestion_2000" in line 34.". |
 | [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2176 | 1997-06-24 | 1.3 | |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2477 | 1996-03-21 | Unknown | |
-| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | Unknown | PASS (2026-12-06) | 2205 | 1996-07-17 | 1.0a | |
+| [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2205 | 1996-07-17 | 1.0a | Execution: GetMail/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.". |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | Unknown | PASS (2026-12-06) | 2418 | 1996-07-17 | 1.0a | |
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | Unknown | PASS (2026-12-06) | 6765 | 1996-11-29 | Unknown | |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | PASS (2020-04-14) | PASS (2026-12-06) | 2258 | 1998-05-30 | 1.1 | |
