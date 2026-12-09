@@ -53,7 +53,7 @@
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3531 | 2023-04-29 | 1.81 | |
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | Unknown | PASS (2026-12-06) | 11266 | 2026-10-31 | 8.72 | |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | Unknown | PASS (2026-12-06) | 13984 | 2026-11-03 | 8.72 | |
-| [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | Unknown | PASS (2026-12-06) | 22850 | 2026-10-31 | 8.72 | |
+| [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 22850 | 2026-10-31 | 8.72 | |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 4348 | 2003-10-12 | Unknown | |
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 2810 | 1997-04-03 | 3.13 | |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 18948 | 1997-02-25 | Unknown | Execution: ReqTools/RexxReqTools/Install, InstallerLG d6bb9f9. Both end alike with nothing installed. |
