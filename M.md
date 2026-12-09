@@ -145,7 +145,7 @@
 | [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 2004 | 1998-09-18 | 0.46 | |
 | [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | Unknown | PASS (2026-12-06) | 2152 | 1995-12-16 | Unknown | |
 | [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2278 | 1997-02-06 | Unknown | |
-| [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | Unknown | PASS (2026-12-06) | 2182 | 1998-12-04 | 3.1a | |
+| [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2182 | 1998-12-04 | 3.1a | Execution: Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Magyar](http://aminet.net/util/sys/Magyar.lha) | Unknown | PASS (2026-12-06) | 2672 | 1996-06-14 | 1.2 | |
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2780 | 2001-10-27 | 1.2 (27.08.01) | |
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2150 | 1995-03-19 | Unknown | |
