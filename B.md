@@ -29,7 +29,7 @@
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 9148 | 1997-10-11 | Unknown | |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2201 | 1997-04-16 | 3.4 (29-Mar-97) | |
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2629 | 1997-06-14 | 1.3 | |
-| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | Unknown | PASS (2026-12-06) | 9533 | 2016-09-13 | 2.00 | |
+| [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9533 | 2016-09-13 | 2.00 | |
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | Unknown | PASS (2026-12-06) | 8826 | 2006-08-21 | Unknown | |
 | [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7504 | 2001-03-20 | 1.2 | Execution: battleduel1.7pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BattleDuel.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BattleDuel.catalog (12936 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | Unknown | PASS (2026-12-06) | 8559 | 2001-03-03 | 1.7.105 | |
