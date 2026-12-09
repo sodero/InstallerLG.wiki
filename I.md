@@ -36,7 +36,7 @@
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2120 | 1998-07-09 | 1.1 | |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | Unknown | PASS (2026-12-06) | 2849 | 1999-08-27 | 2.0 | |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | Unknown | PASS (2026-12-06) | 4065 | 2001-10-13 | Unknown | |
-| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | Unknown | PASS (2026-12-06) | 3421 | 2001-10-13 | Unknown | |
+| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3421 | 2001-10-13 | Unknown | Execution: ST/Install_ST, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | Unknown | PASS (2026-12-06) | 2169 | 1999-07-04 | 1.1 | |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2188 | 1999-02-26 | 1.0 | |
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | Unknown | PASS (2026-12-06) | 2192 | 1999-08-31 | 1.0 | |
