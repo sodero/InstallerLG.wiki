@@ -172,7 +172,7 @@
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 2135 | 1998-10-19 | 1.2 | |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2234 | 2018-08-02 | 1.0 | Execution: Dune_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [Dungeonkeeper](http://aminet.net/game/strat/Dungeonkeeper.lha) | Unknown | PASS (2026-12-06) | 1087 | 2026-09-21 | 1.4.0.0 | |
-| [Dutch](http://aminet.net/text/misc/Dutch.lha) | Unknown | PASS (2026-12-06) | 2129 | 1996-05-03 | Unknown | |
+| [Dutch](http://aminet.net/text/misc/Dutch.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2129 | 1996-05-03 | Unknown | Execution: Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | Unknown | PASS (2026-12-06) | 2113 | 1998-05-10 | 2.5 | |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | Unknown | PASS (2026-12-06) | 2700 | 1999-04-14 | Unknown | |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2801 | 1997-03-30 | 2.0 | |
