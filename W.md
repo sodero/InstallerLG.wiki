@@ -95,7 +95,7 @@
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2170 | 1997-05-03 | Unknown | Execution: wfmhcybergfx_r3d/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.library" in line 184.". |
 | [whool](http://aminet.net/game/shoot/whool.lha) | Unknown | PASS (2026-12-06) | 2469 | 1998-02-05 | Unknown | |
 | [widelands](http://aminet.net/game/strat/widelands.lha) | PASS (2020-07-04) | Unknown (2026-12-06) | 4003 | 2013-03-16 | build-17 | |
-| [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | Unknown | PASS (2026-12-06) | 2844 | 2002-10-13 | Unknown | |
+| [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2844 | 2002-10-13 | Unknown | Execution: WildSMEG12/First_Time_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.". |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | Unknown | PASS (2026-12-06) | 1985 | 1998-05-08 | Unknown | |
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | Unknown | PASS (2026-12-06) | 2601 | 1995-07-08 | Unknown | |
 | [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2151 | 1996-03-29 | Unknown | |
