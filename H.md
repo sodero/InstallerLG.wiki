@@ -103,7 +103,7 @@
 | [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1843 | 1999-08-09 | 1.08 | Execution: HBBS_Upgrade/Installer_Script, InstallerLG e90b872. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | Unknown | PASS (2026-12-06) | 2472 | 1996-01-18 | Unknown | |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2502 | 1994-05-19 | Unknown | |
-| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | Unknown | PASS (2026-12-06) | 1715 | 1997-05-25 | 2.22 | |
+| [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1715 | 1997-05-25 | 2.22 | Execution: hydra/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.". |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | Unknown | PASS (2026-12-06) | 2725 | 1997-02-19 | Unknown | |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | Unknown | PASS (2026-12-06) | 1844 | 1999-10-28 | Unknown | |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | Unknown | PASS (2026-12-06) | 1841 | 1999-11-18 | Unknown | |
