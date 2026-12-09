@@ -97,7 +97,7 @@
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2937 | 2026-11-13 | 1.2 | |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | Unknown | PASS (2026-12-06) | 2165 | 1996-06-13 | Unknown | |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2264 | 1996-06-13 | Unknown | |
-| [Executive](http://aminet.net/util/misc/Executive.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 6318 | 1997-03-31 | 2.10 | Execution: Executive_V2.10/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Executive/DashboardPrefs/Icon (content 612 -> 612 bytes). |
+| [Executive](http://aminet.net/util/misc/Executive.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 6318 | 1997-03-31 | 2.10 | Execution: Executive_V2.10/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Executive/DashboardPrefs/Icon (content 612 -> 612 bytes). Under investigation: DashboardPrefs/Icon is an icon: the script has the archive's RAM:Tool set its default tool (line 1084) and then renames Icon.info to Icon (line 1093). Why the two differ needs both files. |
 | [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | Unknown | PASS (2026-12-06) | 2063 | 1994-08-11 | Unknown | |
 | [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2394 | 1998-12-31 | 4.60 | |
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | Unknown | PASS (2026-12-06) | 2554 | 2000-03-07 | 5.00 | |
