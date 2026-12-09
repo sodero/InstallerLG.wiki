@@ -20,7 +20,7 @@
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | Unknown | PASS (2026-12-06) | 1983 | 2002-04-24 | Unknown | |
 | [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2471 | 2011-10-06 | 0.01 (02-Oct-2011) | |
 | [Ucode](http://aminet.net/text/show/Ucode.lha) | PASS (2022-05-16) | PASS (2026-12-06) | 2727 | 2002-03-24 | Unknown | |
-| [UmutTarlalari](http://aminet.net/game/patch/UmutTarlalari.lha) | Unknown | PASS (2026-12-06) | 151 | 2026-11-24 | 1.0 | |
+| [UmutTarlalari](http://aminet.net/game/patch/UmutTarlalari.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 151 | 2026-11-24 | 1.0 | Execution: UmutTarlalari Install/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [UnRAR_FR](http://aminet.net/util/arc/UnRAR_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2537 | 2020-12-11 | 5.90 | |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2608 | 1998-02-17 | 40.4 | |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2564 | 1997-06-06 | 1.8 | |
