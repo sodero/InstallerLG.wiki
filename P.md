@@ -122,7 +122,7 @@
 | [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 523 | 2026-08-13 | 0.1 | |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | Unknown | PASS (2026-12-06) | 1846 | 1997-06-06 | 1.3 | |
 | [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | Unknown | PASS (2026-12-06) | 561 | 2026-11-02 | 3.2 | |
-| [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | Unknown | PASS (2026-12-06) | 433 | 2026-11-02 | 1.0 | |
+| [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 433 | 2026-11-02 | 1.0 | Execution: PrismaRecSkins/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | Unknown | PASS (2026-12-06) | 2353 | 1997-02-13 | 3.1 | |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | Unknown | PASS (2026-12-06) | 1881 | 1996-08-14 | 1.3 | |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | Unknown | FAIL (2026-12-06) | 2105 | 1999-09-20 | Unknown | Syntax: Install_PPW line 15: invalid option (force) in (delete), meant as (optional "force"); the Commodore Installer stops there too, at run time ("Executing non-function"). |
