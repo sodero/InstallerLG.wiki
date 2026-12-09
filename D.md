@@ -179,7 +179,7 @@
 | [d64.i386-aros](http://aminet.net/util/conv/d64.i386-aros.lha) | Unknown | PASS (2026-12-06) | 3442 | 2022-02-21 | 0.2 | |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2008 | 1996-10-10 | v1.0 | Execution: Install dCN!ViewLog v1.o, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | Unknown | PASS (2026-12-06) | 1999 | 1996-10-14 | Unknown | |
-| [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | Unknown | PASS (2026-12-06) | 2002 | 1997-03-12 | Unknown | |
+| [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2002 | 1997-03-12 | Unknown | Execution: dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 102.". |
 | [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | Unknown | PASS (2026-12-06) | 2058 | 1996-09-11 | Unknown | |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | Unknown | PASS (2026-12-06) | 2097 | 1996-09-17 | Unknown | |
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | Unknown | PASS (2026-12-06) | 2025 | 1996-09-14 | Unknown | |
