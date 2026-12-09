@@ -28,7 +28,7 @@
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2245 | 1998-08-05 | 2.3.1 | |
 | [TPP500](http://aminet.net/text/tex/TPP500.lha) | Unknown | PASS (2026-12-06) | 1918 | 1994-01-10 | Unknown | |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2070 | 1997-04-02 | Unknown | Execution: DComment1.10p/DComment.Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | Unknown | PASS (2026-12-06) | 2036 | 1998-01-26 | 1.0 | |
+| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2036 | 1998-01-26 | 1.0 | Execution: mEGA-DLC/INSTALL, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 19: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | Unknown | PASS (2026-12-06) | 2222 | 1995-11-14 | Unknown | |
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3016 | 2023-05-14 | 2.0 | |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2099 | 1995-03-13 | Unknown | |
