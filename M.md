@@ -94,7 +94,7 @@
 | [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2309 | 2000-12-17 | V1.01 | |
 | [MPhone](http://aminet.net/comm/misc/MPhone.lha) | Unknown | PASS (2026-12-06) | 2183 | 1996-08-07 | Unknown | |
 | [MRBackup114c](http://aminet.net/disk/bakup/MRBackup114c.lha) | PASS (2020-05-16) | PASS (2026-12-06) | 7314 | 1995-09-12 | Unknown | |
-| [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | Unknown | PASS (2026-12-06) | 7873 | 1995-06-29 | Unknown | |
+| [MRBackup221Dis](http://aminet.net/disk/bakup/MRBackup221Dis.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 7873 | 1995-06-29 | Unknown | Execution: Install-MRBackup, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:MRBackup/.info (142 bytes ----rwed). Not counted, known differences (the user, 2026-12-08): System:MRBackup.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [MRQ](http://aminet.net/util/cdity/MRQ.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2637 | 2000-10-18 | 2.1 | |
 | [MRX_045](http://aminet.net/comm/xeno/MRX_045.lha) | Unknown | PASS (2026-12-06) | 6334 | 1996-10-19 | Unknown | |
 | [MSWordView_usr](http://aminet.net/text/misc/MSWordView_usr.lha) | Unknown | PASS (2026-12-06) | 1970 | 1999-02-11 | Unknown | |
