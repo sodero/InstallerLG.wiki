@@ -30,7 +30,7 @@
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3015 | 1994-11-05 | Unknown | |
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2516 | 1997-02-05 | Unknown | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2491 | 1997-12-06 | Unknown | |
-| [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | Unknown | PASS (2026-12-06) | 2169 | 1996-05-30 | Unknown | |
+| [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2169 | 1996-05-30 | Unknown | Execution: 3.0iUpdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | Unknown | PASS (2026-12-06) | 2141 | 2001-11-17 | 2.2LE | |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | Unknown | PASS (2026-12-06) | 2068 | 1998-07-08 | Unknown | |
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | Unknown | PASS (2026-12-06) | 2052 | 1998-06-09 | Unknown | |
