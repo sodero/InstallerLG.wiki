@@ -43,7 +43,7 @@
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9214 | 1995-03-19 | 36.89 | |
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 10003 | 1996-08-27 | Unknown | Execution: ahp_2.2/ahp/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYLIB: Can't open file "AHP_v2.1:Libs/reqtools.library" in line 92.". |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 9112 | 2000-01-04 | Unknown | |
-| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | Unknown | PASS (2026-12-06) | 8914 | 2002-07-13 | Unknown | |
+| [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8914 | 2002-07-13 | Unknown | Execution: Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "WBStartup/AHelp" in line 120.". |
 | [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | Unknown | PASS (2026-12-06) | 13179 | 2003-09-14 | 0.24 | |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 11077 | 2008-09-15 | 6.8 (13.9.2008) | |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 4210 | 1996-09-18 | 1.1 | |
