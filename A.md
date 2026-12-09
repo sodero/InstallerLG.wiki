@@ -23,7 +23,7 @@
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS (2020-03-20) | PASS (2026-12-06) | 10675 | 1998-10-13 | Unknown | |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9412 | 1995-12-24 | Unknown | Execution: Install_ADMail, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "ADMail.config" in line 353.". |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8520 | 1997-08-09 | Unknown | |
-| [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | Unknown | PASS (2026-12-06) | 10732 | 1995-12-15 | Unknown | |
+| [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10732 | 1995-12-15 | Unknown | Execution: ADProRunner/Install ADProRunner, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.". |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 10182 | 1999-07-23 | v1.41 | |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9827 | 1999-05-23 | v2.0517 | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | Unknown | PASS (2026-12-06) | 6665 | 1998-06-10 | 1.0 | |
