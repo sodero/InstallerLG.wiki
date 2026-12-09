@@ -194,7 +194,7 @@
 | [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3826 | 1998-01-24 | 3.1 | Execution: AWeb31/Install-AWeb31, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | Unknown | PASS (2026-12-06) | 2662 | 1998-03-08 | 1.2 | |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6635 | 1998-07-16 | 3.2DEMO | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order). |
-| [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | Unknown | PASS (2026-12-06) | 8097 | 1996-02-27 | Unknown | |
+| [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8097 | 1996-02-27 | Unknown | Execution: Install-AXsh, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9506 | 1997-12-24 | Unknown | |
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 2591 | 2001-01-09 | 1.05ß | |
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 11635 | 1994-06-03 | Unknown | |
