@@ -57,7 +57,7 @@
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | Unknown | PASS (2026-12-06) | 2842 | 1995-12-09 | Unknown | |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2222 | 1996-05-29 | 1.1 | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2230 | 1997-08-30 | Unknown | |
-| [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | Unknown | PASS (2026-12-06) | 2802 | 1995-04-01 | Unknown | |
+| [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2802 | 1995-04-01 | Unknown | Execution: Install-Engish, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.". |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | Unknown | PASS (2026-12-06) | 2164 | 1996-10-05 | Unknown | |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | Unknown | PASS (2026-12-06) | 2166 | 1996-07-30 | 1.0 | |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 2189 | 2020-04-24 | 2.0 | |
