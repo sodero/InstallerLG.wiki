@@ -28,7 +28,7 @@
 | [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1921 | 1998-05-28 | 3.9 | Execution: opusmpega.commodore/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.commodore" in line 105.". |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1940 | 1998-05-28 | 3.9 | Execution: opusmpega.digital/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.digital" in line 106.". |
 | [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | Unknown | PASS (2026-12-06) | 1972 | 1998-05-28 | Unknown | |
-| [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | Unknown | PASS (2026-12-06) | 1930 | 1998-05-28 | 3.9 | |
+| [OpusMPEGA_sket](http://aminet.net/util/dopus/OpusMPEGA_sket.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1930 | 1998-05-28 | 3.9 | Execution: opusmpega.sketch/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_Image.Sketch" in line 132.". |
 | [OpusMPEGA_spor](http://aminet.net/util/dopus/OpusMPEGA_spor.lha) | Unknown | PASS (2026-12-06) | 1949 | 1998-05-28 | 3.9 | |
 | [OrderMaker](http://aminet.net/disk/optim/OrderMaker.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 8633 | 1997-12-24 | Unknown | |
 | [Ordering_v1.18](http://aminet.net/util/dir/Ordering_v1.18.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3034 | 2001-10-03 | Unknown | |
