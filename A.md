@@ -75,7 +75,7 @@
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13221 | 2002-05-05 | 54.0 | |
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 9504 | 2008-02-06 | 1.05 | |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 10472 | 1998-02-16 | V1.60 | |
-| [ANSI-Draw_v097](http://aminet.net/text/edit/ANSI-Draw_v097.lha) | Unknown | PASS (2026-12-06) | 3370 | 2023-07-31 | 0.97 | |
+| [ANSI-Draw_v097](http://aminet.net/text/edit/ANSI-Draw_v097.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3370 | 2023-07-31 | 0.97 | Execution: ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2414 | 1997-04-25 | 1.1 | |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 8060 | 1995-03-08 | Unknown | |
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 7546 | 1998-02-27 | 1.0 | |
