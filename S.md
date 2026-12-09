@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [SAGADriver](http://aminet.net/driver/other/SAGADriver.lha) | Unknown | PASS (2026-12-06) | 1116 | 2026-03-12 | 3.4 | |
-| [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | Unknown | PASS (2026-12-06) | 2635 | 1996-06-05 | 37.11 | |
+| [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2635 | 1996-06-05 | 37.11 | Execution: SANA2Meter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:SANA2Meter" in line 248.". |
 | [SCANdalItaCat](http://aminet.net/driver/other/SCANdalItaCat.lha) | Unknown | PASS (2026-12-06) | 2107 | 2025-05-17 | 1.0 | |
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3032 | 2026-11-11 | 1.1 | |
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2863 | 1996-10-17 | Unknown | |
