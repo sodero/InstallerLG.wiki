@@ -28,4 +28,4 @@
 | [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | Unknown | PASS (2026-12-06) | 2267 | 2000-04-14 | Unknown | |
 | [jst](http://aminet.net/game/patch/jst.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7198 | 2001-03-24 | Unknown | |
 | [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | Unknown | PASS (2026-12-06) | 2548 | 2000-04-18 | Unknown | |
-| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | Unknown | PASS (2026-12-06) | 3387 | 1997-12-10 | Unknown | |
+| [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3387 | 1997-12-10 | Unknown | Execution: installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
