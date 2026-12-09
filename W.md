@@ -51,7 +51,7 @@
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | Unknown | PASS (2026-12-06) | 3525 | 2026-02-01 | Unknown | |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2481 | 1998-10-28 | Unknown | Execution: Install-WhatsRelated, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2018 | 2001-08-01 | 0.2 | |
-| [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | Unknown | PASS (2026-12-06) | 2101 | 1998-02-21 | Unknown | |
+| [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2101 | 1998-02-21 | Unknown | Execution: WhizzHD-Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | Unknown | PASS (2026-12-06) | 2083 | 1996-02-04 | 1.2 | |
 | [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | Unknown | PASS (2026-12-06) | 197 | 2026-11-21 | 3.0 | |
 | [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2475 | 2002-03-03 | 1.3 | |
