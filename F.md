@@ -172,7 +172,7 @@
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2818 | 2006-02-03 | 13.2 | |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2470 | 2001-12-17 | 3.1 | |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 4436 | 2007-03-24 | 1.3 | |
-| [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | Unknown | PASS (2026-12-06) | 2137 | 1996-11-25 | 1.1 | |
+| [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2137 | 1996-11-25 | 1.1 | Execution: frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.". |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2354 | 1995-06-16 | Unknown | |
 | [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | Unknown | FAIL (2026-12-06) | 6198 | 1994-11-16 | Unknown | Syntax: install-ftree line 153: missing ')' at the end of line 151, (set execrel ...). |
 | [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | Unknown | PASS (2026-12-06) | 5999 | 1995-06-08 | Unknown | |
