@@ -186,7 +186,7 @@
 | [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1954 | 1996-10-03 | Unknown | Execution: 3.2Beta8/Install-Beta8, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs32b89](http://aminet.net/text/dtp/pgs32b89.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1987 | 1996-10-13 | Unknown | Execution: 3.2Beta9/Install-Beta9, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs32i](http://aminet.net/text/dtp/pgs32i.lha) | Unknown | PASS (2026-12-06) | 2008 | 1996-03-18 | Unknown | |
-| [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | Unknown | PASS (2026-12-06) | 1953 | 1996-11-26 | Unknown | |
+| [pgs32tu3](http://aminet.net/text/dtp/pgs32tu3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1953 | 1996-11-26 | Unknown | Execution: Install-TuneUp3, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs33a_33](http://aminet.net/text/dtp/pgs33a_33.lha) | Unknown | PASS (2026-12-06) | 2426 | 2016-08-02 | Unknown | |
 | [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | Unknown | PASS (2026-12-06) | 2063 | 1995-02-16 | Unknown | |
 | [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | Unknown | PASS (2026-12-06) | 2094 | 1995-02-16 | Unknown | |
