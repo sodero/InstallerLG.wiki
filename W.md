@@ -15,7 +15,7 @@
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2097 | 1995-04-23 | Unknown | |
 | [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2393 | 1995-07-24 | Unknown | |
 | [WWBBS31_Source](http://aminet.net/comm/bbs/WWBBS31_Source.lha) | Unknown | PASS (2026-12-06) | 2131 | 1995-09-24 | Unknown | |
-| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | Unknown | PASS (2026-12-06) | 2598 | 1998-10-07 | 2.1 | |
+| [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2598 | 1998-10-07 | 2.1 | Execution: WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | PASS (2020-07-19) | PASS (2026-12-06) | 2255 | 2003-11-09 | 3.2 | |
 | [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 2528 | 1995-03-14 | 1.16 | Execution: WangiPad/Install_WangiPad, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1065 bytes). |
 | [Warden](http://aminet.net/util/cdity/Warden.lha) | Unknown | PASS (2026-12-06) | 309 | 2026-10-22 | 1.0 | |
