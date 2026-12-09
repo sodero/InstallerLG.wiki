@@ -96,7 +96,7 @@
 | [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 356 | 2026-12-01 | 0.3 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | Unknown | PASS (2026-12-06) | 12686 | 2005-05-01 | 0.8 | |
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | Unknown | PASS (2026-12-06) | 7735 | 2015-03-27 | 43.1 (05.02.1998) | |
-| [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | Unknown | PASS (2026-12-06) | 190 | 2026-12-01 | 1.0.0 | |
+| [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 190 | 2026-12-01 | 1.0.0 | |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 7802 | 1999-04-02 | Unknown | |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | Unknown | PASS (2026-12-06) | 2022 | 1997-05-16 | 1.0ß | |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | Unknown | PASS (2026-12-06) | 7928 | 1996-10-10 | Unknown | |
