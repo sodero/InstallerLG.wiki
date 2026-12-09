@@ -229,7 +229,7 @@
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 8336 | 2001-01-16 | Unknown | |
 | [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2251 | 1994-07-28 | Unknown | |
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | PASS (2020-04-13) | PASS (2026-12-06) | 2132 | 1997-08-24 | Unknown | |
-| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | Unknown | PASS (2026-12-06) | 2249 | 1997-08-22 | Unknown | |
+| [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2249 | 1997-08-22 | Unknown | |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 2420 | 2000-03-25 | 1.1 Beta 1 | |
 | [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2473 | 1997-06-24 | 1.0 | |
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2752 | 1997-06-06 | 1.7 | |
