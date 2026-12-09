@@ -274,7 +274,7 @@
 | [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 6859 | 1998-10-28 | Unknown | |
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | PASS (2019-12-26) | PASS (2026-12-06) | 7509 | 2010-04-23 | V1.4 | |
 | [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | PASS (2020-02-08) | PASS (2026-12-06) | 9866 | 1996-04-30 | Unknown | |
-| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | Unknown | PASS (2026-12-06) | 7434 | 1995-12-07 | Unknown | |
+| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7434 | 1995-12-07 | Unknown | Execution: Install_AmiWinUpd, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7976 | 1995-12-07 | Unknown | |
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | Unknown | PASS (2026-12-06) | 7691 | 1995-12-07 | Unknown | |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | Unknown | PASS (2026-12-06) | 7498 | 1995-09-12 | Unknown | |
