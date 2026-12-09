@@ -100,7 +100,7 @@
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2750 | 1999-02-22 | 5.08 | Execution: Scion508/InstallScion, InstallerLG 0092bb1. Commodore's Installer ran the script with line 33: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2083 | 1998-02-14 | 39.2 | |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2550 | 1997-02-14 | Unknown | |
-| [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | Unknown | PASS (2026-12-06) | 3519 | 2026-03-20 | 1.2 | |
+| [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3519 | 2026-03-20 | 1.2 | |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2157 | 1994-10-25 | Unknown | |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2051 | 1995-12-13 | 1.0 | |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2217 | 1997-06-06 | 1.1 | |
