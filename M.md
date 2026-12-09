@@ -292,7 +292,7 @@
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2209 | 1997-10-28 | Unknown | |
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2858 | 1998-01-06 | Unknown | |
 | [md2_14](http://aminet.net/comm/news/md2_14.lha) | PASS (2019-09-15) | PASS (2026-12-06) | 6216 | 2019-04-21 | 1.4.4 | |
-| [md2v](http://aminet.net/comm/mail/md2v.lha) | Unknown | PASS (2026-12-06) | 2026 | 2002-09-01 | 1.5 | |
+| [md2v](http://aminet.net/comm/mail/md2v.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2026 | 2002-09-01 | 1.5 | Execution: MD2V/Install_MD2V, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [meautostart](http://aminet.net/util/cdity/meautostart.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2291 | 1999-06-19 | 1.5 | Execution: meautostart/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3272 | 2009-08-05 | 8.7 | |
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2270 | 1999-06-20 | 3.0 | Execution: meexchange/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
