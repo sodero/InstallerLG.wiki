@@ -164,7 +164,7 @@
 | [SkySetData](http://aminet.net/comm/bbs/SkySetData.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2014 | 1996-07-14 | 1.0 | Execution: SkySetData/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.". |
 | [SkySetDupeChk](http://aminet.net/comm/bbs/SkySetDupeChk.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1990 | 1996-12-29 | Unknown | Execution: SkySetDupeCheck1_3/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools/SkySetDupeCheck" in line 18.". |
 | [SkyWall](http://aminet.net/comm/bbs/SkyWall.lha) | Unknown | PASS (2026-12-06) | 2050 | 1996-12-29 | Unknown | |
-| [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | Unknown | PASS (2026-12-06) | 2005 | 1997-09-05 | 1.5 | |
+| [SlotMachine](http://aminet.net/comm/bbs/SlotMachine.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2005 | 1997-09-05 | 1.5 | Execution: SlotMachine1_5/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SkyTools:SlotMachine" in line 26.". |
 | [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2107 | 1996-02-07 | 1.23 | |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | Unknown | PASS (2026-12-06) | 2265 | 1995-05-11 | Unknown | |
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2961 | 2020-03-20 | 1.1 | |
