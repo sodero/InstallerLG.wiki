@@ -136,7 +136,7 @@
 | [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1891 | 1995-03-21 | Unknown | |
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2191 | 1995-05-30 | Unknown | |
 | [telnet](http://aminet.net/comm/tcp/telnet.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3197 | 2005-07-30 | 1.3 | |
-| [telser140](http://aminet.net/comm/tcp/telser140.lha) | Unknown | PASS (2026-12-06) | 5272 | 1996-03-20 | Unknown | |
+| [telser140](http://aminet.net/comm/tcp/telser140.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5272 | 1996-03-20 | Unknown | Execution: telser/telser_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.". |
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | Unknown | FAIL (2026-12-06) | 2013 | 1996-11-17 | Unknown | Syntax: Update-term4.7 line 67: one ')' too many. |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | Unknown | PASS (2026-12-06) | 1983 | 1997-01-05 | Unknown | |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | Unknown | PASS (2026-12-06) | 2027 | 1997-02-25 | Unknown | |
