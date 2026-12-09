@@ -4,7 +4,7 @@
 | [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2168 | 1997-03-04 | 1.0 | |
 | [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2365 | 1998-07-14 | 2.00 | |
 | [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2048 | 1996-12-27 | Unknown | Execution: INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | Unknown | PASS (2026-12-06) | 2004 | 1996-12-27 | Unknown | |
+| [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2004 | 1996-12-27 | Unknown | Execution: INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results. |
 | [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | Unknown | PASS (2026-12-06) | 10711 | 2010-11-04 | 3.44 | |
 | [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | Unknown | PASS (2026-12-06) | 8826 | 1998-12-08 | Unknown | |
 | [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | Unknown | PASS (2026-12-06) | 8850 | 1998-12-08 | Unknown | |
