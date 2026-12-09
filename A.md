@@ -266,7 +266,7 @@
 | [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 6987 | 2001-12-17 | 0.94 | |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | Unknown | PASS (2026-12-06) | 2441 | 1995-06-10 | Unknown | |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 4664 | 1993-11-22 | Release 2.2 | Execution: AmiTCP-2.2/Install_AmiTCP, InstallerLG 33c19ec. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
-| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 16119 | 2012-08-01 | 3.0b2 | Execution: AmiTCP-3.0b2/Install_AmiTCP, InstallerLG 570290d. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
+| [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 16119 | 2012-08-01 | 3.0b2 | Execution: AmiTCP-3.0b2/Install_AmiTCP, InstallerLG 33c19ec. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9188 | 1994-10-29 | Release 4.0 demo version | Execution: AmiTCP-4.0/Install_AmiTCP, InstallerLG 570290d. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | Unknown | PASS (2026-12-06) | 2735 | 1995-03-11 | Unknown | |
 | [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3363 | 1995-07-19 | Unknown | |
