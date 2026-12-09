@@ -70,7 +70,7 @@
 | [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6171 | 2025-09-28 | 0.9h patch2 | |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | Unknown | PASS (2026-12-06) | 4205 | 2025-09-28 | 0.9h patch2 | |
 | [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | Unknown | PASS (2026-12-06) | 4465 | 2025-09-28 | 0.9h patch2 | |
-| [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | Unknown | PASS (2026-12-06) | 3716 | 2022-04-17 | 0.9h patch 2 | |
+| [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3716 | 2022-04-17 | 0.9h patch 2 | Execution: vbcc_bin_powerup/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | Unknown | PASS (2026-12-06) | 3741 | 2022-04-17 | 0.9h patch 2 | |
 | [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | Unknown | PASS (2026-12-06) | 12475 | 2022-06-19 | 0.9h patch3 | |
 | [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | Unknown | PASS (2026-12-06) | 8920 | 2022-06-19 | 0.9h patch3 | |
