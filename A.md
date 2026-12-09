@@ -460,7 +460,7 @@
 | [aview](http://aminet.net/util/misc/aview.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3238 | 2001-11-11 | Unknown | |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2326 | 1997-04-09 | Unknown | |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | Unknown | PASS (2026-12-06) | 4228 | 2006-12-06 | 0.1 | |
-| [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | Unknown | PASS (2026-12-06) | 5552 | 2020-07-25 | 3.5.09 | |
+| [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5552 | 2020-07-25 | 3.5.09 | Execution: AWeb_APL/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "iso-8859-1.charset" in line 276.". |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | Unknown | PASS (2026-12-06) | 3484 | 2005-02-23 | 3.5.05 | |
 | [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | PASS (2018-10-30) | PASS (2026-12-06) | 2602 | 2002-02-17 | 1.10 | |
 | [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | Unknown | PASS (2026-12-06) | 2607 | 2002-02-17 | 1.10 | |
