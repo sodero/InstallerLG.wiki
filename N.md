@@ -25,7 +25,7 @@
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | Unknown | PASS (2026-12-06) | 2523 | 1999-06-13 | 1.90 | |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2125 | 1994-12-21 | Unknown | |
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2408 | 1995-10-10 | Unknown | |
-| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2560 | 2003-10-18 | 1.89c RC7 (16.10.03) | |
+| [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2560 | 2003-10-18 | 1.89c RC7 (16.10.03) | |
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 21393 | 1999-06-23 | Unknown | |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | Unknown | PASS (2026-12-06) | 4357 | 2001-09-23 | Unknown | |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2464 | 1998-07-17 | 1.10 | Execution: NewLibrarySet_V1.10/Install, InstallerLG d4ad6bc. PASS by design. BlitzLibs: and Blitz2: do not exist, so (expandpath) gives "" and both destinations are the script's own drawer: line 47 copies NLibs/#?.obj onto themselves. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Chunky.obj""; InstallerLG leaves the files intact and goes on, so only it copies the next step, the four examples (.bb2 and .bb2.xtra), into the script's drawer. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). As in Action. |
