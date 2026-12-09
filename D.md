@@ -89,7 +89,7 @@
 | [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1987 | 1996-04-03 | V37.30 | |
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 11633 | 2000-04-20 | 33.324 | |
 | [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | Unknown | PASS (2026-12-06) | 2320 | 2000-06-26 | 1.0 | |
-| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | Unknown | PASS (2026-12-06) | 2478 | 1997-02-28 | 1.28 | |
+| [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 2478 | 1997-02-28 | 1.28 | Execution: DayDream/InstallDD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes). |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2362 | 2002-11-06 | Unknown | |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | PASS (2020-04-11) | PASS (2026-12-06) | 7276 | 1997-05-12 | Unknown | |
 | [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2915 | 1998-06-04 | 1.3 | |
