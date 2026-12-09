@@ -99,7 +99,7 @@
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2358 | 2001-09-14 | 1.0 | |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 1906 | 1998-12-13 | 1.0 | |
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 1894 | 1998-10-31 | 1.01 | |
-| [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2740 | 1997-11-10 | 1.77 | |
+| [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2740 | 1997-11-10 | 1.77 | |
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | Unknown | PASS (2026-12-06) | 2610 | 1994-09-22 | Unknown | |
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | Unknown | Unknown (2026-12-06) | 2255 | 1998-03-16 | 3.0.2 | |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | Unknown | PASS (2026-12-06) | 8307 | 2006-03-19 | 1.1a | |
