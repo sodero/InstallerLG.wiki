@@ -18,7 +18,7 @@
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | Unknown | Unknown (2026-12-06) | 2427 | 2006-12-27 | 1.0 | |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 2340 | 2000-12-03 | Unknown | |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2149 | 2001-02-14 | 0.95 beta | Execution: LW4UP060 Install/Install-LW4UP060, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | Unknown | PASS (2026-12-06) | 2180 | 2001-02-14 | 0.95 beta | |
+| [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2180 | 2001-02-14 | 0.95 beta | Execution: LW4UP Install/Install-LW4UP, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 5835 | 1994-10-13 | Unknown | |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1771 | 1996-07-21 | Unknown | |
 | [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 155 | 2026-11-24 | 1.0 | Execution: LaleSavascilari Install/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
