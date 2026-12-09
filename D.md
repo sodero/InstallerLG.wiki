@@ -52,7 +52,7 @@
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 22600 | 2001-07-01 | 4.16 | |
 | [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2142 | 1995-09-07 | Unknown | Execution: DOpus511ita/Installer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | Unknown | PASS (2026-12-06) | 2008 | 1995-07-18 | Unknown | |
-| [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | Unknown | PASS (2026-12-06) | 2044 | 1995-07-18 | Unknown | |
+| [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2044 | 1995-07-18 | Unknown | Execution: dopus511norsk/Installer, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | Unknown | PASS (2026-12-06) | 2060 | 1997-02-23 | Unknown | |
 | [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | Unknown | PASS (2026-12-06) | 2072 | 1996-10-14 | Unknown | |
 | [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | Unknown | PASS (2026-12-06) | 2029 | 1997-09-16 | Unknown | |
