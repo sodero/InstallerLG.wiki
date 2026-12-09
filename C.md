@@ -210,7 +210,7 @@
 | [cnet5demo](http://aminet.net/comm/cnet/cnet5demo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2342 | 1999-03-24 | Unknown | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 1895 | 1995-09-07 | Unknown | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | PASS (2018-10-25) | Unknown | | | Unknown | |
-| [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | Unknown | PASS (2026-12-06) | 5649 | 2024-02-28 | 6.22 | |
+| [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5649 | 2024-02-28 | 6.22 | |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | PASS (2020-04-24) | PASS (2026-12-06) | 2630 | 1997-09-27 | 2.1 | |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | Unknown | PASS (2026-12-06) | 7657 | 1996-10-18 | Unknown | |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | Unknown | PASS (2026-12-06) | 8039 | 1995-02-06 | Unknown | |
