@@ -191,7 +191,7 @@
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3227 | 2010-06-02 | 2.54 (31/01/2001) | |
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | PASS (2020-05-23) | PASS (2026-12-06) | 4515 | 2014-03-13 | 3.5.11 | |
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2620 | 1999-08-28 | 1.03 | Execution: Install-Aweb2Miami, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | Unknown | PASS (2026-12-06) | 3826 | 1998-01-24 | 3.1 | |
+| [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3826 | 1998-01-24 | 3.1 | Execution: AWeb31/Install-AWeb31, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | Unknown | PASS (2026-12-06) | 2662 | 1998-03-08 | 1.2 | |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6635 | 1998-07-16 | 3.2DEMO | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order). |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | Unknown | PASS (2026-12-06) | 8097 | 1996-02-27 | Unknown | |
