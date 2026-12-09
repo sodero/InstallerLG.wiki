@@ -3,7 +3,7 @@
 | [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | Unknown | PASS (2026-12-06) | 2637 | 2000-10-24 | Unknown | |
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8371 | 1999-05-22 | Unknown | |
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | PASS (2020-02-21) | PASS (2026-12-06) | 2581 | 2020-02-10 | 1.0 | |
-| [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | Unknown | PASS (2026-12-06) | 2098 | 2000-05-12 | 1.8.16 | |
+| [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2098 | 2000-05-12 | 1.8.16 | |
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | Unknown | PASS (2026-12-06) | 2285 | 2003-08-24 | 1.0 | |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2060 | 1997-12-24 | Unknown | |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 9125 | 2003-04-19 | Unknown | README isn't shown. Only images are supported by (showmedia) |
