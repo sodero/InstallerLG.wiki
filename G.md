@@ -68,7 +68,7 @@
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2477 | 1996-03-21 | Unknown | |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2205 | 1996-07-17 | 1.0a | Execution: GetMail/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.". |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | Unknown | PASS (2026-12-06) | 2418 | 1996-07-17 | 1.0a | |
-| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | Unknown | PASS (2026-12-06) | 6765 | 1996-11-29 | Unknown | |
+| [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6765 | 1996-11-29 | Unknown | Execution: GetNET/Install GetNET, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | PASS (2020-04-14) | PASS (2026-12-06) | 2258 | 1998-05-30 | 1.1 | |
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2130 | 1996-11-26 | 40.4 | |
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | Unknown | PASS (2026-12-06) | 2134 | 1996-05-03 | 4.00 | |
