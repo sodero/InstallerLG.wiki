@@ -41,7 +41,7 @@
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | PASS (2020-05-16) | PASS (2026-12-06) | 2668 | 1999-11-21 | 0.7 | |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | Unknown | PASS (2026-12-06) | 2235 | 1996-10-14 | Unknown | |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | Unknown | PASS (2026-12-06) | 2126 | 1995-05-16 | Unknown | |
-| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | Unknown | PASS (2026-12-06) | 2079 | 1996-06-21 | 0.67 | |
+| [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2079 | 1996-06-21 | 0.67 | Execution: Install, InstallerLG 0092bb1. Both end alike and leave the same results. |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | Unknown | PASS (2026-12-06) | 1835 | 2002-08-04 | 1.0 | |
 | [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2425 | 2021-01-19 | 1.5 | |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2437 | 1996-12-06 | v4 | Execution: Ref4Demo/Ref4_Demo-Installation, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REF4_Demo:AMIGA/lhex" in line 129.". |
