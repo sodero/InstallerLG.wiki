@@ -31,6 +31,6 @@
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 3028 | 2013-07-06 | 1.4 | |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | Unknown | PASS (2026-12-06) | 2654 | 2002-08-18 | Unknown | |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | Unknown | PASS (2026-12-06) | 2903 | 2011-11-24 | 2.6 | |
-| [quip7e](http://aminet.net/util/cli/quip7e.lha) | Unknown | PASS (2026-12-06) | 1947 | 1993-09-03 | Unknown | |
+| [quip7e](http://aminet.net/util/cli/quip7e.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 1947 | 1993-09-03 | Unknown | Execution: Quip/Install Quip, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:docs (dir ----rwed); only in A System:docs.info (564 bytes ----rw-d); only in A System:docs/Quip.guide (67518 bytes ----rwed); only in A System:docs/Quip.guide.info (841 bytes ----rwed); only in A System:S/Quip.dat (503526 bytes ----rwed); only in A System:S/quip.tab (14676 bytes ----rwed); only in A System:Utilities/Quip (43660 bytes ----rwed); only in A System:Utilities/Quip.info (1729 bytes ----rwed). |
 | [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2001 | 1999-05-24 | Unknown | |
 | [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | Unknown | PASS (2026-12-06) | 1929 | 1996-03-24 | Flut v4.0 (23.03.96) | |
