@@ -340,7 +340,7 @@
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | Unknown | PASS (2026-12-06) | 2258 | 1999-11-17 | Unknown | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2055 | 1995-05-03 | Unknown | |
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5681 | 1995-03-13 | Unknown | |
-| [mui20usr](http://aminet.net/dev/mui/mui20usr.lha) | Unknown | PASS (2026-12-06) | 3050 | 2020-07-25 | 2.0 | |
+| [mui20usr](http://aminet.net/dev/mui/mui20usr.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3050 | 2020-07-25 | 2.0 | |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | Unknown | PASS (2026-12-06) | 2330 | 1996-10-16 | Unknown | |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | Unknown | PASS (2026-12-06) | 2634 | 1996-12-10 | Unknown | |
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | Unknown | PASS (2026-12-06) | 73525 | 1997-02-15 | 3.8 | |
