@@ -16,7 +16,7 @@
 | [UcodeGlyphs5](http://aminet.net/text/show/UcodeGlyphs5.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1982 | 2002-04-24 | Unknown | Execution: UcodeGlyphs5/Install-UcodeGlyphs5, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [UcodeGlyphs6](http://aminet.net/text/show/UcodeGlyphs6.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2032 | 2002-04-24 | Unknown | Execution: UcodeGlyphs6/Install-UcodeGlyphs6, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | Unknown | PASS (2026-12-06) | 1967 | 2002-04-24 | Unknown | |
-| [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | Unknown | PASS (2026-12-06) | 2072 | 2002-04-24 | Unknown | |
+| [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2072 | 2002-04-24 | Unknown | Execution: UcodeGlyphs8/Install-UcodeGlyphs8, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | Unknown | PASS (2026-12-06) | 1983 | 2002-04-24 | Unknown | |
 | [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2471 | 2011-10-06 | 0.01 (02-Oct-2011) | |
 | [Ucode](http://aminet.net/text/show/Ucode.lha) | PASS (2022-05-16) | PASS (2026-12-06) | 2727 | 2002-03-24 | Unknown | |
