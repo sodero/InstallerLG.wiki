@@ -196,7 +196,7 @@
 | [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1968 | 1995-03-26 | Unknown | Execution: 3.0gUpdate/Install-PageStream3.0g, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | Unknown | PASS (2026-12-06) | 2089 | 1995-07-07 | Unknown | |
 | [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | Unknown | PASS (2026-12-06) | 2031 | 1995-10-17 | Unknown | |
-| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | Unknown | PASS (2026-12-06) | 2134 | 1996-05-24 | Unknown | |
+| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2134 | 1996-05-24 | Unknown | Execution: 3.0iupdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 1886 | 1996-01-16 | Unknown | |
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1984 | 1996-06-03 | Unknown | (startup) second argument. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | Unknown | PASS (2026-12-06) | 2048 | 1998-06-02 | 40.4 | |
