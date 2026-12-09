@@ -17,7 +17,7 @@
 | [GDTrainer](http://aminet.net/game/patch/GDTrainer.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2674 | 2020-05-18 | Unknown | Execution: GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2109 | 1996-04-29 | 1.4 | Execution: ged-phrasecomp/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.". |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 2352 | 2018-03-08 | 0.75 | |
-| [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | Unknown | PASS (2026-12-06) | 2154 | 2000-09-04 | Unknown | |
+| [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2154 | 2000-09-04 | Unknown | Execution: envHEX15/install, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2856 | 2020-08-22 | 1.3 | |
 | [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Unknown | Unknown (2026-12-06) | 2156 | 1998-03-16 | 0.5 | |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | Unknown | PASS (2026-12-06) | 2422 | 2002-04-14 | 4.2 | |
