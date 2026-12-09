@@ -10,7 +10,7 @@
 | [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | Unknown | PASS (2026-12-06) | 8850 | 1998-12-08 | Unknown | |
 | [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | Unknown | PASS (2026-12-06) | 8926 | 1999-04-19 | Unknown | |
 | [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | Unknown | PASS (2026-12-06) | 8849 | 1999-04-19 | Unknown | |
-| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | Unknown | PASS (2026-12-06) | 8996 | 1997-10-23 | 1.1 | |
+| [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8996 | 1997-10-23 | 1.1 | Execution: F1GP-SaveEd/HD_Install, InstallerLG b1d5aa3. Both end alike with nothing installed. |
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2483 | 2001-10-03 | 0.3 | |
 | [F9DASM-1.80](http://aminet.net/dev/cross/F9DASM-1.80.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2620 | 2020-11-30 | 1.80 | |
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2531 | 1998-06-09 | Unknown | Execution: FAXX-Datatype/akDT_Install, InstallerLG e90b872. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
