@@ -66,7 +66,7 @@
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | Unknown | PASS (2026-12-06) | 2009 | 1996-08-24 | Unknown | |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | Unknown | PASS (2026-12-06) | 2829 | 1996-06-23 | Unknown | |
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | Unknown | PASS (2026-12-06) | 7244 | 1996-06-05 | Unknown | |
-| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | Unknown | PASS (2026-12-06) | 2587 | 1996-09-03 | Unknown | |
+| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2587 | 1996-09-03 | Unknown | Execution: CheatCodes/.Install/Cruise/Install-English, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cruise1:" in line 41.". |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2515 | 2000-03-27 | 1.7 | |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2115 | 2000-11-24 | 0.53 (21-11-2000) | |
 | [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2098 | 2000-11-21 | 0.5 | |
