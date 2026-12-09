@@ -32,7 +32,7 @@
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7197 | 1997-02-08 | 4.1.2 | |
 | [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown | Unknown (2026-12-06) | 2218 | 1997-12-06 | Unknown | |
 | [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown | Unknown (2026-12-06) | 1955 | 1997-12-06 | Unknown | |
-| [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | Unknown | PASS (2026-12-06) | 6608 | 1997-01-24 | Unknown | |
+| [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6608 | 1997-01-24 | Unknown | Execution: DITOdev/Install_Includes, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Include:" in line 26.". |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | Unknown | PASS (2026-12-06) | 1948 | 1999-04-09 | Unknown | |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | Unknown | PASS (2026-12-06) | 2569 | 2010-10-15 | Unknown | |
 | [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | Unknown | PASS (2026-12-06) | 2509 | 1995-04-25 | Unknown | |
