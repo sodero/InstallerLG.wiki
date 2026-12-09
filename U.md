@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | Unknown | PASS (2026-12-06) | 2208 | 1999-01-10 | 1.02 | |
-| [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | Unknown | PASS (2026-12-06) | 2818 | 2006-08-16 | Unknown | |
+| [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2818 | 2006-08-16 | Unknown | |
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | Unknown | PASS (2026-12-06) | 2162 | 2003-08-03 | Unknown | |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2352 | 1998-04-14 | 1.2 | |
 | [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2327 | 2000-01-09 | 1.3beta6 | |
