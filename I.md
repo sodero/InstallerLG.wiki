@@ -86,7 +86,7 @@
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | Unknown | FAIL (2026-12-06) | 2199 | 1995-09-04 | Unknown | Syntax: Install_AmiTCP line 61: (help ...) from line 55 is not closed. |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 69969 | 1996-05-13 | 43.3 | |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | Unknown | Unknown (2026-12-06) | 3228 | 1996-12-07 | Unknown | |
-| [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | Unknown | PASS (2026-12-06) | 2564 | 1997-10-05 | Unknown | |
+| [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2564 | 1997-10-05 | Unknown | Execution: InstallerFX/Examples/InstallerFX Example, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (set @user-level 0) -> (user 0); line 32: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | PASS (2020-06-27) | PASS (2026-12-06) | 2423 | 2019-02-13 | 1.1 | |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | PASS (2019-02-19) | PASS (2026-12-06) | 4163 | 2018-11-16 | 1.5 | |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2483 | 1996-01-30 | 1.23 | |
