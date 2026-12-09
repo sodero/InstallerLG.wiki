@@ -101,7 +101,7 @@
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2356 | 2001-02-04 | 1.40 | |
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2483 | 2025-05-17 | 1.1 | |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | Unknown | PASS (2026-12-06) | 2462 | 1995-07-07 | Unknown | |
-| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | Unknown | PASS (2026-12-06) | 2282 | 2000-01-04 | 5.2 beta 4 | |
+| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2282 | 2000-01-04 | 5.2 beta 4 | |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2870 | 1999-10-15 | 1.1 | Execution: Connect/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2585 | 1997-03-31 | 1.2 | |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 8148 | 1997-06-06 | 1.3 | |
