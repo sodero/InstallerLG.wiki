@@ -20,7 +20,7 @@
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2187 | 1997-12-24 | 0.771 | |
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | Unknown | PASS (2026-12-06) | 6078 | 2008-06-17 | 1.4 | |
 | [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | Unknown | PASS (2026-12-06) | 2258 | 2025-01-01 | 1.10 (31.12.2024) | |
-| [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | Unknown | PASS (2026-12-06) | 7673 | 1996-04-15 | Unknown | |
+| [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7673 | 1996-04-15 | Unknown | Execution: cd_mm_opus5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | PASS (2020-04-24) | PASS (2026-12-06) | 2284 | 1996-10-29 | Unknown | |
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3806 | 1999-03-24 | 2.2 | |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 10260 | 1999-08-09 | Unknown | |
