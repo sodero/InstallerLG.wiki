@@ -21,4 +21,4 @@
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2535 | 2016-08-18 | 2.4 | |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7037 | 1999-12-14 | Unknown | Execution: YamExpansion/InstallEng, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.". |
 | [yp](http://aminet.net/gfx/show/yp.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2993 | 1998-08-27 | Unknown | |
-| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | Unknown | PASS (2026-12-06) | 2211 | 1996-09-11 | v1.0 | |
+| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2211 | 1996-09-11 | v1.0 | Execution: YUAdmin/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "YUAdmin" in line 46.". |
