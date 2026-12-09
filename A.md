@@ -466,4 +466,4 @@
 | [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | Unknown | PASS (2026-12-06) | 2607 | 2002-02-17 | 1.10 | |
 | [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | Unknown | PASS (2026-12-06) | 2567 | 2002-02-17 | 1.10 | |
 | [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | Unknown | PASS (2026-12-06) | 2613 | 2002-02-17 | 1.10 | |
-| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | Unknown | PASS (2026-12-06) | 2779 | 2000-02-06 | 3.2 (05/Jan/00) | |
+| [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2779 | 2000-02-06 | 3.2 (05/Jan/00) | Execution: AWebLastPages/Install-ALP, InstallerLG 0092bb1. Both end alike with nothing installed. |
