@@ -187,7 +187,7 @@
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9732 | 2012-07-24 | 52.7 | |
 | [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 10472 | 2014-01-07 | 52.7 | |
 | [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8323 | 1995-11-29 | Unknown | Execution: cdt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "c.datatype.rev" in line 146.". |
-| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | Unknown | PASS (2026-12-06) | 2542 | 1996-08-15 | 1.00b9-fix4 | |
+| [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2542 | 1996-08-15 | 1.00b9-fix4 | Execution: cdxNetL_1b9/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | Unknown | PASS (2026-12-06) | 2419 | 1995-12-21 | 3.20b | |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8255 | 1996-05-26 | 1.17 | |
 | [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | Unknown | PASS (2026-12-06) | 167 | 2026-11-27 | 20261127 | |
