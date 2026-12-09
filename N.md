@@ -39,7 +39,7 @@
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | PASS (2020-08-03) | PASS (2026-12-06) | 1924 | 1998-04-12 | Unknown | |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2309 | 2020-04-15 | 1.0 | |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2094 | 1996-12-04 | 0.815 german | |
-| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | Unknown | PASS (2026-12-06) | 2031 | 1996-05-03 | 1.1 | |
+| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2031 | 1996-05-03 | 1.1 | Execution: Install, InstallerLG 2e47acd. Both end alike with nothing installed. |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 3538 | 2005-03-23 | 2.3a | |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2123 | 1998-07-25 | Unknown | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2155 | 1997-07-09 | 0.5 | |
