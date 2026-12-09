@@ -26,7 +26,7 @@
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 10420 | 2011-02-08 | 1.16 | Execution: xad_lha/Install, InstallerLG 0812e2e. Both end alike with nothing installed. |
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3218 | 2019-06-21 | 3.3 | Execution: xad_libarchive/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 20560 | 2012-02-12 | 2.5 | |
-| [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | Unknown | PASS (2026-12-06) | 4033 | 2014-08-26 | 1.2 | |
+| [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4033 | 2014-08-26 | 1.2 | Execution: xad_xfd/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | Unknown | PASS (2026-12-06) | 3941 | 2012-01-27 | 1.2 | |
 | [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9374 | 2003-10-18 | 12.1 | |
 | [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 19714 | 2003-12-07 | 12.1a | |
