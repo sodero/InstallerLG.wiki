@@ -206,7 +206,7 @@
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | Unknown | PASS (2026-12-06) | 2701 | 1996-12-18 | Unknown | |
 | [play16start](http://aminet.net/mus/play/play16start.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2231 | 1999-04-09 | 0.5 | |
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | Unknown | PASS (2026-12-06) | 1917 | 1995-11-12 | Unknown | |
-| [playpac](http://aminet.net/game/misc/playpac.lha) | Unknown | PASS (2026-12-06) | 2250 | 1999-11-12 | 1.43 | |
+| [playpac](http://aminet.net/game/misc/playpac.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2250 | 1999-11-12 | 1.43 | |
 | [plone](http://aminet.net/mus/play/plone.lha) | Unknown | PASS (2026-12-06) | 2678 | 2000-10-22 | Unknown | |
 | [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | Unknown | PASS (2026-12-06) | 2052 | 1998-02-05 | Unknown | |
 | [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2461 | 2012-08-29 | 1.1 | Execution: TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins and Plugins/data in the package's drawer and copy the plugin there; same results (the rig compares the package drawer too). |
