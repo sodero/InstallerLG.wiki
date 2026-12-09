@@ -130,7 +130,7 @@
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | Unknown | PASS (2026-12-06) | 2363 | 1996-09-17 | Unknown | |
 | [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 10006 | 1999-05-12 | 40.22 | |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2123 | 2002-09-10 | Unknown | Execution: FullPalette/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FPPrefs" in line 241.". |
-| [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | Unknown | PASS (2026-12-06) | 2285 | 1997-06-19 | 2.3 | |
+| [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2285 | 1997-06-19 | 2.3 | Execution: funfont2.3/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "Amirc:" in line 33.". |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | Unknown | PASS (2026-12-06) | 8883 | 1998-10-06 | Unknown | |
 | [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2140 | 1999-03-24 | 1.3 | |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2415 | 1999-11-12 | 36.10 | |
