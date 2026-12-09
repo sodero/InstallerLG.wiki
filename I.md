@@ -73,7 +73,7 @@
 | [Image2PDF_OS4](http://aminet.net/util/conv/Image2PDF_OS4.lha) | Unknown | PASS (2026-12-06) | 2878 | 2026-12-04 | 2.12 | |
 | [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2375 | 1996-06-17 | Unknown | |
 | [ImageFX](http://apps.amistore.net/imagefx/) | PASS (2024-01-12) | Unknown | | | Unknown | https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1 |
-| [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | Unknown | PASS (2026-12-06) | 2154 | 1995-05-26 | Unknown | |
+| [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2154 | 1995-05-26 | Unknown | Execution: ImageStudioPch/InstallPatch, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | Unknown | PASS (2026-12-06) | 4792 | 1995-11-21 | Unknown | |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2195 | 1996-01-16 | Unknown | |
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2326 | 2020-04-12 | 1.0 | |
