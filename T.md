@@ -35,7 +35,7 @@
 | [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | Unknown | PASS (2026-12-06) | 2039 | 1995-03-13 | Unknown | |
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8062 | 1997-12-24 | Unknown | |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2556 | 2020-04-01 | 1.0 | |
-| [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | Unknown | PASS (2026-12-06) | 2891 | 2002-01-05 | 3.19 | |
+| [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2891 | 2002-01-05 | 3.19 | |
 | [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2015 | 2000-10-02 | 1.4 | |
 | [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2495 | 2001-10-25 | 1.0 | Execution: tview1.3.10pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TView.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TView.catalog (2406 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2381 | 2003-11-09 | 1.1 | |
