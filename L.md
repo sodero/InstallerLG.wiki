@@ -60,7 +60,7 @@
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | PASS (2020-04-10) | PASS (2026-12-06) | 2495 | 2020-04-04 | 1.0 | |
 | [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3870 | 2026-07-01 | 2.4 | |
 | [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 339 | 2026-11-03 | 0.5 | Execution: LumiAMP/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | Unknown | PASS (2026-12-06) | 779 | 2026-11-08 | 1.3 | |
+| [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 779 | 2026-11-08 | 1.3 | Execution: LumiFTP/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | Unknown | PASS (2026-12-06) | 1147 | 2026-12-06 | 0.5 | |
 | [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | Unknown | PASS (2026-12-06) | 800 | 2026-12-06 | 0.5 | |
 | [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | Unknown | PASS (2026-12-06) | 726 | 2026-12-06 | 0.5 | |
