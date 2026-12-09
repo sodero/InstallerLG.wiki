@@ -465,5 +465,5 @@
 | [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | PASS (2018-10-30) | PASS (2026-12-06) | 2602 | 2002-02-17 | 1.10 | |
 | [awebjfif68030](http://aminet.net/comm/www/awebjfif68030.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2607 | 2002-02-17 | 1.10 | Execution: awebjfif68030/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [awebjfif68040](http://aminet.net/comm/www/awebjfif68040.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2567 | 2002-02-17 | 1.10 | Execution: awebjfif68040/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | Unknown | PASS (2026-12-06) | 2613 | 2002-02-17 | 1.10 | |
+| [awebjfif68060](http://aminet.net/comm/www/awebjfif68060.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2613 | 2002-02-17 | 1.10 | Execution: awebjfif68060/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [aweblastpages](http://aminet.net/comm/www/aweblastpages.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2779 | 2000-02-06 | 3.2 (05/Jan/00) | Execution: AWebLastPages/Install-ALP, InstallerLG 0092bb1. Both end alike with nothing installed. |
