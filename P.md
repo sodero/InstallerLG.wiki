@@ -180,7 +180,7 @@
 | [pgs31b5](http://aminet.net/text/dtp/pgs31b5.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2138 | 1996-10-02 | Unknown | Execution: 3.1Beta5/Install-Beta5, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs32b59](http://aminet.net/text/dtp/pgs32b59.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2020 | 1996-10-09 | Unknown | Execution: 3.2Beta9/Install-Beta9, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs32b69](http://aminet.net/text/dtp/pgs32b69.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2315 | 1996-10-09 | Unknown | Execution: 3.2Beta9/Install-Beta9, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [pgs32b71](http://aminet.net/text/dtp/pgs32b71.lha) | Unknown | PASS (2026-12-06) | 1994 | 1996-10-03 | Unknown | |
+| [pgs32b71](http://aminet.net/text/dtp/pgs32b71.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1994 | 1996-10-03 | Unknown | Execution: 3.2Beta7/Install-Beta7, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs32b72](http://aminet.net/text/dtp/pgs32b72.lha) | Unknown | PASS (2026-12-06) | 2104 | 1996-10-03 | Unknown | |
 | [pgs32b79](http://aminet.net/text/dtp/pgs32b79.lha) | Unknown | PASS (2026-12-06) | 1925 | 1996-10-09 | Unknown | |
 | [pgs32b81](http://aminet.net/text/dtp/pgs32b81.lha) | Unknown | PASS (2026-12-06) | 1954 | 1996-10-03 | Unknown | |
