@@ -201,7 +201,7 @@
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1968 | 1998-04-29 | 1.1 | |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2762 | 2001-09-09 | 1.3 | |
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown | Unknown (2026-12-06) | 3462 | 2021-11-08 | 1.7.5 | |
-| [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | Unknown | PASS (2026-12-06) | 7923 | 2006-12-13 | 2.31 | |
+| [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7923 | 2006-12-13 | 2.31 | Execution: StarAm Plan/Installieren, InstallerLG 994aa38. Both end alike with nothing installed. |
 | [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6176 | 2006-12-13 | 2.31 | |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 2405 | 2000-12-09 | Unknown | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2967 | 2007-04-01 | Unknown | |
