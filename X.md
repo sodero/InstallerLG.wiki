@@ -44,7 +44,7 @@
 | [xmp](http://aminet.net/mus/play/xmp.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 4019 | 2013-03-13 | 4.1 (XMP 3.9.0) | |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3558 | 2005-03-06 | 1.7 | |
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2054 | 1995-04-12 | Unknown | |
-| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | Unknown | PASS (2026-12-06) | 2212 | 2014-09-29 | 1.1 | |
+| [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2212 | 2014-09-29 | 1.1 | Execution: xpkL2XZ/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2167 | 2014-10-14 | 1.1 | |
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | Unknown | PASS (2026-12-06) | 11240 | 2014-09-14 | 2.1 | |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 18167 | 2000-12-11 | 5.2a | |
