@@ -14,7 +14,7 @@
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | Unknown | PASS (2026-12-06) | 2468 | 1995-11-25 | Unknown | |
 | [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2409 | 1995-05-19 | Unknown | |
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | Unknown | PASS (2026-12-06) | 3592 | 2000-04-13 | 1.8 | |
-| [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | Unknown | PASS (2026-12-06) | 1871 | 1996-03-25 | Unknown | |
+| [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1871 | 1996-03-25 | Unknown | |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2125 | 1998-03-25 | 1.0 | |
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2026 | 1996-05-14 | Unknown | Execution: XiPaint-Italiano/Installa traduzione, InstallerLG d4ad6bc. The script copies into Work:XiPaint40, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't create directory "Work:XiPaint40/languages" in line 14.", installing nothing there; InstallerLG creates the drawer and installs (only in B Work:XiPaint40 (dir ----rwed); only in B Work:XiPaint40/languages (dir ----rwed); only in B Work:XiPaint40/languages/Aiuto (46846 bytes ----rwed); only in B Work:XiPaint40/languages/Italiano (9111 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2103 | 1997-08-31 | 3.7 | |
