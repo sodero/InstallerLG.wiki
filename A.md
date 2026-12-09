@@ -231,7 +231,7 @@
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9480 | 1994-03-29 | Unknown | Execution: AmiBoard_V1.0/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | PASS (2020-05-03) | PASS (2026-12-06) | 11116 | 2000-01-19 | 3.20 | |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 10774 | 2008-11-29 | 2.27 | Execution: AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed. |
-| [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | Unknown | PASS (2026-12-06) | 10774 | 2008-11-29 | 2.27 | |
+| [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 10774 | 2008-11-29 | 2.27 | Execution: AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | Unknown | PASS (2026-12-06) | 16725 | 1997-12-24 | Unknown | |
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | PASS (2020-08-06) | PASS (2026-12-06) | 10685 | 2005-09-13 | Unknown | |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | Unknown | PASS (2026-12-06) | 11857 | 2003-06-02 | 2.4 | |
