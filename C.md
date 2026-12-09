@@ -12,7 +12,7 @@
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | Unknown | PASS (2026-12-06) | 2676 | 1996-05-28 | Unknown | |
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7266 | 1997-12-10 | 1.06 | |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | Unknown | PASS (2026-12-06) | 7860 | 1998-06-04 | Unknown | |
-| [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7564 | 2002-03-24 | Unknown | |
+| [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7564 | 2002-03-24 | Unknown | |
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | Unknown | PASS (2026-12-06) | 7499 | 2003-01-09 | 1.0 | |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | Unknown | PASS (2026-12-06) | 8301 | 1999-02-22 | Unknown | |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | PASS (2020-03-03) | PASS (2026-12-06) | 2530 | 2020-03-03 | 1.0 | |
