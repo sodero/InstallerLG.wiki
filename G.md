@@ -13,7 +13,7 @@
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | Unknown | PASS (2026-12-06) | 2028 | 1996-04-03 | Unknown | |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2231 | 1997-05-08 | Unknown | |
 | [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | Unknown | PASS (2026-12-06) | 172 | 2026-12-02 | 6.5.0b-20261202 | |
-| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | Unknown | PASS (2026-12-06) | 2110 | 1995-06-26 | Unknown | |
+| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2110 | 1995-06-26 | Unknown | Execution: gdmail/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.". |
 | [GDTrainer](http://aminet.net/game/patch/GDTrainer.lha) | Unknown | PASS (2026-12-06) | 2674 | 2020-05-18 | Unknown | |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | Unknown | PASS (2026-12-06) | 2109 | 1996-04-29 | 1.4 | |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 2352 | 2018-03-08 | 0.75 | |
