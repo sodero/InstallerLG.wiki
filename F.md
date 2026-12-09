@@ -175,7 +175,7 @@
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2137 | 1996-11-25 | 1.1 | Execution: frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.". |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2354 | 1995-06-16 | Unknown | |
 | [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | Unknown | FAIL (2026-12-06) | 6198 | 1994-11-16 | Unknown | Syntax: install-ftree line 153: missing ')' at the end of line 151, (set execrel ...). |
-| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | Unknown | PASS (2026-12-06) | 5999 | 1995-06-08 | Unknown | |
+| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5999 | 1995-06-08 | Unknown | Execution: Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | Unknown | PASS (2026-12-06) | 5987 | 1995-06-16 | Unknown | |
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | Unknown | PASS (2026-12-06) | 6314 | 1995-07-06 | Unknown | |
 | [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | Unknown | PASS (2026-12-06) | 6181 | 1995-11-06 | Unknown | |
