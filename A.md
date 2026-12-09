@@ -430,7 +430,7 @@
 | [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7922 | 2008-11-06 | 0.1 | |
 | [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | Unknown | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | |
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | Unknown | PASS (2026-12-06) | 13212 | 2008-01-30 | Unknown | |
-| [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | Unknown | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | |
+| [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | |
 | [amrss](http://aminet.net/comm/www/amrss.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 15344 | 2024-08-01 | 5.58 | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9094 | 1994-04-27 | Unknown | |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | Unknown | PASS (2026-12-06) | 2613 | 2011-07-07 | 2.3 | |
