@@ -59,7 +59,7 @@
 | [Visage](http://aminet.net/gfx/show/Visage.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 8220 | 1998-11-03 | 39.22 | |
 | [VisageItaCat](http://aminet.net/gfx/show/VisageItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 458 | 2026-10-13 | 39.20 | |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | Unknown | PASS (2026-12-06) | 2116 | 1999-08-23 | Unknown | |
-| [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | Unknown | PASS (2026-12-06) | 13245 | 2001-10-21 | 1.5k | |
+| [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13245 | 2001-10-21 | 1.5k | |
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | Unknown | PASS (2026-12-06) | 2283 | 2000-12-26 | Unknown | |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | Unknown | PASS (2026-12-06) | 2286 | 1998-11-18 | 2.4 | |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2715 | 1996-05-03 | 1.33 | |
