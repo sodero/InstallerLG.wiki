@@ -212,7 +212,7 @@
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | PASS (2018-10-25) | Unknown | | | Unknown | |
 | [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5649 | 2024-02-28 | 6.22 | |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | PASS (2020-04-24) | PASS (2026-12-06) | 2630 | 1997-09-27 | 2.1 | |
-| [compare_module](http://aminet.net/util/dopus/compare_module.lha) | Unknown | PASS (2026-12-06) | 7657 | 1996-10-18 | Unknown | |
+| [compare_module](http://aminet.net/util/dopus/compare_module.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7657 | 1996-10-18 | Unknown | Execution: compare_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | Unknown | PASS (2026-12-06) | 8039 | 1995-02-06 | Unknown | |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5791 | 2000-01-07 | 2.80 | |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | Unknown | PASS (2026-12-06) | 2850 | 2000-02-26 | V0.79 | |
