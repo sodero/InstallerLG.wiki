@@ -284,7 +284,7 @@
 | [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2554 | 2000-05-17 | 1.42 | |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | Unknown | PASS (2026-12-06) | 1992 | 1997-08-22 | Unknown | |
 | [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 249 | 2026-11-15 | 1.0 | |
-| [mathx132](http://aminet.net/misc/math/mathx132.lha) | Unknown | PASS (2026-12-06) | 2246 | 1998-12-01 | Unknown | |
+| [mathx132](http://aminet.net/misc/math/mathx132.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2246 | 1998-12-01 | Unknown | |
 | [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2139 | 2009-05-03 | 52.1 | |
 | [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2917 | 2000-02-23 | Unknown | |
 | [mbench](http://aminet.net/util/wb/mbench.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2566 | 1997-07-05 | 1.0 | |
