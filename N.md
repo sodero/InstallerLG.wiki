@@ -44,7 +44,7 @@
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 2123 | 1998-07-25 | Unknown | |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2155 | 1997-07-09 | 0.5 | |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | Unknown | PASS (2026-12-06) | 2351 | 2003-01-01 | Unknown | |
-| [nc22](http://aminet.net/comm/tcp/nc22.lha) | Unknown | PASS (2026-12-06) | 2320 | 2003-01-01 | Unknown | |
+| [nc22](http://aminet.net/comm/tcp/nc22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2320 | 2003-01-01 | Unknown | Execution: Install, InstallerLG 0092bb1. The script copies into System:Devs/networks, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "appp.device" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/networks (dir ----rwed); only in B System:Devs/networks/appp.device (124364 bytes ----rwed); only in B System:System/MUI/Libs/mui/NList.mcc (133224 bytes ----rwed); only in B System:System/MUI/Libs/mui/Textinput.mcc (31620 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | Unknown | PASS (2026-12-06) | 2214 | 2002-12-22 | Unknown | |
 | [neon](http://aminet.net/dev/lib/neon.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 2881 | 2012-04-07 | 0.29.6 | |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | PASS (2020-07-01) | PASS (2026-12-06) | 3656 | 2016-07-22 | 2.11 | |
