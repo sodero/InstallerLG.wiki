@@ -26,7 +26,7 @@
 | [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2612 | 1997-06-06 | 1.1 | |
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2153 | 1993-07-10 | Unknown | |
 | [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | Unknown | PASS (2026-12-06) | 14619 | 2026-11-08 | 3.110 | |
-| [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | Unknown | PASS (2026-12-06) | 2475 | 1999-07-06 | 3.69.1 | |
+| [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2475 | 1999-07-06 | 3.69.1 | |
 | [Viaduct_FR](http://aminet.net/misc/emu/Viaduct_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 871 | 2026-03-30 | 1.5 | |
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2351 | 1996-05-09 | 2.0 | |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 2430 | 1995-05-29 | Unknown | |
