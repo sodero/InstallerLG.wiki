@@ -28,7 +28,7 @@
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2364 | 1996-03-29 | Unknown | |
 | [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1922 | 2023-02-11 | 3.0 | |
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2345 | 1996-03-24 | 1.0 | |
-| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | Unknown | PASS (2026-12-06) | 2132 | 1999-09-06 | 1.5 | |
+| [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2132 | 1999-09-06 | 1.5 | Execution: EricUpdate1.5/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2400 | 1999-09-06 | 1.5 | |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown | Unknown (2026-12-06) | 7561 | 1995-01-18 | 2.0 | |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | Unknown | PASS (2026-12-06) | 2628 | 1998-10-28 | V2.1 (04-May-98) | |
