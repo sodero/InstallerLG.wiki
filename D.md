@@ -13,7 +13,7 @@
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | PASS (2020-02-05) | Unknown | | | Unknown | |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | Unknown | PASS (2026-12-06) | 2258 | 1995-04-11 | Unknown | |
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2065 | 1995-01-29 | Unknown | |
-| [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | Unknown | PASS (2026-12-06) | 2490 | 2004-02-22 | Unknown | |
+| [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2490 | 2004-02-22 | Unknown | Execution: DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | Unknown | PASS (2026-12-06) | 654 | 2026-10-07 | Unknown | |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 425 | 2026-11-30 | 4.20 | |
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 274 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 | |
