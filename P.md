@@ -6,7 +6,7 @@
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3023 | 1997-07-29 | Unknown | |
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2051 | 2002-03-24 | Unknown | Execution: PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 0812e2e. Both end alike with nothing installed. |
 | [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2016 | 2002-03-24 | Unknown | Execution: PBDemoUpdate02/PuzzleBOBS_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. |
-| [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | Unknown | PASS (2026-12-06) | 2291 | 2002-06-30 | Unknown | |
+| [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2291 | 2002-06-30 | Unknown | Execution: PuzzleBOBS_TIME.lev/Install_level, InstallerLG 0812e2e. Both end alike with nothing installed. |
 | [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | Unknown | PASS (2026-12-06) | 2694 | 1995-03-27 | Unknown | |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | Unknown | PASS (2026-12-06) | 2701 | 1997-02-22 | Unknown | |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | Unknown | PASS (2026-12-06) | 2688 | 1997-05-13 | Unknown | |
