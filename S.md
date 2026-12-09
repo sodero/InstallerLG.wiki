@@ -170,7 +170,7 @@
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2961 | 2020-03-20 | 1.1 | |
 | [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2890 | 2000-01-03 | 1.04 | Sound isn't supported. |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | Unknown | PASS (2026-12-06) | 2423 | 1996-12-05 | 2.0.2 (01.12.96) | |
-| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | Unknown | PASS (2026-12-06) | 2058 | 1997-12-16 | 37.6 beta | |
+| [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2058 | 1997-12-16 | 37.6 beta | Execution: Smartindent/Install, InstallerLG 0812e2e. Both end alike with nothing installed. |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2020 | 1996-05-12 | 2.2 | |
 | [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2535 | 2002-01-05 | Unknown | |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2891 | 2000-12-17 | V1.0 | |
