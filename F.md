@@ -123,7 +123,7 @@
 | [French](http://aminet.net/text/misc/French.lha) | Unknown | PASS (2026-12-06) | 2144 | 1996-05-03 | 1.1 | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | Unknown | PASS (2026-12-06) | 3105 | 1996-11-20 | 2.0 | |
 | [FriendSh3ep1.0.1](http://aminet.net/comm/net/FriendSh3ep1.0.1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 407 | 2026-08-24 | 1.0.1 | |
-| [FriendSh3ep1.1.337](http://aminet.net/comm/net/FriendSh3ep1.1.337.lha) | Unknown | PASS (2026-12-06) | 352 | 2026-09-30 | 1.1.337 | |
+| [FriendSh3ep1.1.337](http://aminet.net/comm/net/FriendSh3ep1.1.337.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 352 | 2026-09-30 | 1.1.337 | |
 | [FriendSh3ep1.1.338](http://aminet.net/comm/net/FriendSh3ep1.1.338.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 320 | 2026-10-27 | 1.1.338 | |
 | [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2386 | 2023-01-24 | 2.4 | |
 | [Frogger-GUIItaCat](http://aminet.net/util/misc/Frogger-GUIItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 326 | 2026-11-09 | 1.0 | |
