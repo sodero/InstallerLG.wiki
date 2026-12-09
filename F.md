@@ -83,7 +83,7 @@
 | [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | Unknown | PASS (2026-12-06) | 2882 | 1998-12-12 | Unknown | |
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2652 | 1998-11-17 | Unknown | Execution: FantasticDreamsDisk/Install_FantasticDreams, InstallerLG d6bb9f9. Both end alike and leave the same results. |
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2584 | 1998-11-17 | Unknown | Execution: FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e90b872. Both end alike and leave the same results. |
-| [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | Unknown | PASS (2026-12-06) | 2709 | 1998-12-13 | Unknown | |
+| [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2709 | 1998-12-13 | Unknown | Execution: FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike and leave the same results. |
 | [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2009 | 1995-08-28 | Unknown | |
 | [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2268 | 2000-12-18 | v 1.21 (16-12-00) | |
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2290 | 2000-10-22 | v 1.1 (19-10-00) | |
