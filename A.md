@@ -252,7 +252,7 @@
 | [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10213 | 1996-12-29 | 1.0 | |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5964 | 1998-03-14 | 1.93 | |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | Unknown | PASS (2026-12-06) | 3682 | 2007-07-10 | 1.6 | |
-| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | Unknown | PASS (2026-12-06) | 9592 | 2001-01-31 | 1.0 | |
+| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9592 | 2001-01-31 | 1.0 | |
 | [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 8734 | 2000-05-29 | 2.1 | |
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | PASS (2020-04-06) | Unknown | | | Unknown | |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2069 | 1996-07-07 | 1.1 | |
