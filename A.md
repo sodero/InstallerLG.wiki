@@ -8,7 +8,7 @@
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | Unknown | PASS (2026-12-06) | 10442 | 1997-12-24 | Unknown | |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | Unknown | PASS (2026-12-06) | 10532 | 1997-12-24 | Unknown | |
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 12256 | 1998-12-27 | 4.2 Release | |
-| [AAText](http://aminet.net/util/wb/AAText.lha) | Unknown | PASS (2026-12-06) | 1800 | 2026-11-15 | 0.47 | |
+| [AAText](http://aminet.net/util/wb/AAText.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1800 | 2026-11-15 | 0.47 | |
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 12109 | 1997-02-07 | 3.0 (29.1.1997) | |
 | [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | Unknown | PASS (2026-12-06) | 9195 | 2020-05-17 | Unknown | |
 | [ABBS340_999](http://aminet.net/comm/bbs/ABBS340_999.lha) | Unknown | PASS (2026-12-06) | 299 | 2026-11-03 | 3.4 | |
