@@ -428,7 +428,7 @@
 | [ampop140](http://aminet.net/comm/misc/ampop140.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2720 | 1999-07-19 | 1.40 | Execution: AMIPopUp/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PrepMail" in line 256.". |
 | [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8310 | 2009-01-22 | 0.2 | |
 | [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7922 | 2008-11-06 | 0.1 | |
-| [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | Unknown | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | |
+| [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | |
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13212 | 2008-01-30 | Unknown | |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | |
 | [amrss](http://aminet.net/comm/www/amrss.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 15344 | 2024-08-01 | 5.58 | |
