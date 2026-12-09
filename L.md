@@ -40,7 +40,7 @@
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | Unknown | PASS (2026-12-06) | 2209 | 2004-02-29 | 22-02-2003 | |
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | Unknown | PASS (2026-12-06) | 2145 | 1997-01-04 | 1.2 | |
 | [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2327 | 2000-03-22 | V1.0 | |
-| [Ling](http://aminet.net/util/misc/Ling.lha) | Unknown | PASS (2026-12-06) | 2642 | 2006-02-03 | 1.5 | |
+| [Ling](http://aminet.net/util/misc/Ling.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2642 | 2006-02-03 | 1.5 | Execution: Ling/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 194.". |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | Unknown | PASS (2026-12-06) | 2691 | 2000-02-04 | 2.0 | |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | Unknown | PASS (2026-12-06) | 2361 | 1997-12-08 | 6 | |
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | Unknown | PASS (2026-12-06) | 2508 | 1996-01-31 | 2.0 | |
