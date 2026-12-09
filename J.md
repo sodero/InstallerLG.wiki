@@ -14,7 +14,7 @@
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | Unknown | PASS (2026-12-06) | 1887 | 1997-01-19 | 4.6 | |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3813 | 1993-08-22 | Unknown | |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 2705 | 2020-03-17 | 1.1 | |
-| [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1991 | 1997-12-24 | Unknown | |
+| [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1991 | 1997-12-24 | Unknown | |
 | [JumpED](http://aminet.net/text/edit/JumpED.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 2405 | 2008-05-18 | 5.0 (30.11.2001) | |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2060 | 2002-08-06 | 1.1 | Execution: janimator1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "jAnimator.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/jAnimator.catalog (4996 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [jasspa-memacs](http://aminet.net/text/edit/jasspa-memacs.lha) | Unknown | PASS (2026-12-06) | 2221 | 2022-07-05 | 1.5 | |
