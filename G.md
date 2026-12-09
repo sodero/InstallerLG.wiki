@@ -135,7 +135,7 @@
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2156 | 1997-01-18 | Unknown | Execution: GuideFormat/Install/GuideFormat.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.". |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | Unknown | PASS (2026-12-06) | 2132 | 1994-07-14 | Unknown | |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | Unknown | PASS (2026-12-06) | 2670 | 1997-10-07 | 37.10 | |
-| [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2068 | 1997-10-07 | 37.10 | |
+| [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2068 | 1997-10-07 | 37.10 | |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2458 | 1997-10-07 | 37.10 | |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2483 | 1997-09-29 | 37.10 | |
 | [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | Unknown | Unknown (2026-12-06) | 5628 | 1998-03-16 | 1.2.4 | |
