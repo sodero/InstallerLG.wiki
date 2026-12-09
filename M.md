@@ -330,7 +330,7 @@
 | [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | Unknown | PASS (2026-12-06) | 2164 | 1996-05-12 | Unknown | |
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | Unknown | FAIL (2026-12-06) | 2220 | 1996-10-04 | Unknown | Syntax: Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on. |
 | [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2054 | 1996-07-02 | 1.00 | |
-| [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | Unknown | PASS (2026-12-06) | 1800 | 1995-06-20 | Unknown | |
+| [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1800 | 1995-06-20 | Unknown | Execution: MQwkID/Install_MQwkID, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:MQwkID" in line 16.". |
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | Unknown | PASS (2026-12-06) | 2336 | 1997-02-18 | 1.2 | |
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | Unknown | PASS (2026-12-06) | 2039 | 1996-12-02 | 1.1 | |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2016 | 1994-09-28 | Unknown | |
