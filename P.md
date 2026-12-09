@@ -52,7 +52,7 @@
 | [PPS](http://aminet.net/util/boot/PPS.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2124 | 2000-09-11 | 3.0 | |
 | [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 4142 | 1994-02-21 | Unknown | |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2958 | 2017-08-31 | 6.18 | |
-| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | Unknown | PASS (2026-12-06) | 7615 | 1999-06-15 | Unknown | |
+| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7615 | 1999-06-15 | Unknown | Execution: PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing installed. |
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2037 | 1996-10-28 | 1.2 | |
 | [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1886 | 1997-12-12 | 1.11 | |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2129 | 1997-07-02 | 1.45 | |
