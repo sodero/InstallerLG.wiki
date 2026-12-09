@@ -200,7 +200,7 @@
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 1886 | 1996-01-16 | Unknown | |
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1984 | 1996-06-03 | Unknown | (startup) second argument. |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | Unknown | PASS (2026-12-06) | 2048 | 1998-06-02 | 40.4 | |
-| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | Unknown | PASS (2026-12-06) | 8739 | 2004-06-27 | 5.17 (15.11.03) | |
+| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8739 | 2004-06-27 | 5.17 (15.11.03) | Execution: pio_icon/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.". |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2947 | 2018-12-21 | 53.4 | |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | Unknown | PASS (2026-12-06) | 1970 | 1996-12-18 | Unknown | |
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | Unknown | PASS (2026-12-06) | 2701 | 1996-12-18 | Unknown | |
