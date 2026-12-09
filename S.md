@@ -293,7 +293,7 @@
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | Unknown | Unknown (2026-12-06) | 2274 | 2001-12-18 | Unknown | |
 | [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | Unknown | Unknown (2026-12-06) | 2239 | 2001-12-18 | Unknown | |
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | Unknown | PASS (2026-12-06) | 2881 | 2005-09-25 | 1.7 | |
-| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | Unknown | PASS (2026-12-06) | 3323 | 1995-03-06 | Unknown | |
+| [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3323 | 1995-03-06 | Unknown | Execution: Install_6.55_Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SASC_6.50_Disk_1:makegst" in line 25.". |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | Unknown | PASS (2026-12-06) | 2804 | 1993-06-17 | Unknown | |
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1952 | 1999-07-10 | Unknown | |
 | [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2255 | 1993-11-22 | Unknown | |
