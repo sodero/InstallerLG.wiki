@@ -80,7 +80,7 @@
 | [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | Unknown | PASS (2026-12-06) | 2261 | 1996-12-28 | 3.5a | |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 2245 | 1996-03-19 | Unknown | |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | Unknown | PASS (2026-12-06) | 2984 | 1998-12-12 | Unknown | |
-| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | Unknown | PASS (2026-12-06) | 2882 | 1998-12-12 | Unknown | |
+| [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2882 | 1998-12-12 | Unknown | |
 | [FantasticDrUpd](http://aminet.net/gfx/edit/FantasticDrUpd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2652 | 1998-11-17 | Unknown | Execution: FantasticDreamsDisk/Install_FantasticDreams, InstallerLG d6bb9f9. Both end alike and leave the same results. |
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2584 | 1998-11-17 | Unknown | Execution: FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e90b872. Both end alike and leave the same results. |
 | [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2709 | 1998-12-13 | Unknown | Execution: FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike and leave the same results. |
