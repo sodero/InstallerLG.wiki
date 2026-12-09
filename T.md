@@ -63,7 +63,7 @@
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | Unknown | PASS (2026-12-06) | 2183 | 1995-05-08 | Unknown | |
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2322 | 1999-04-02 | 2.10 | |
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2358 | 1998-03-01 | 1.00 | |
-| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | Unknown | PASS (2026-12-06) | 2147 | 1997-01-05 | 2.4/2 | |
+| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2147 | 1997-01-05 | 2.4/2 | Execution: THORdeutsch/InstallLocales, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 1930 | 1996-01-15 | Unknown | |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2314 | 1998-02-25 | 1.0 | |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | PASS (2020-10-13) | PASS (2026-12-06) | 2359 | 1998-02-25 | 1.0 | |
