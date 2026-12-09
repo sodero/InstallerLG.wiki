@@ -81,7 +81,7 @@
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | Unknown | PASS (2026-12-06) | 2940 | 1994-11-04 | Unknown | |
 | [version](http://aminet.net/util/dopus/version.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2291 | 2002-11-05 | Unknown | |
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | Unknown | PASS (2026-12-06) | 2541 | 2012-10-03 | 1.1 | |
-| [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | Unknown | PASS (2026-12-06) | 2137 | 1996-02-29 | Unknown | |
+| [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2137 | 1996-02-29 | Unknown | |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2141 | 1998-12-01 | Unknown | |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | Unknown | PASS (2026-12-06) | 3237 | 2006-05-22 | 7.0 | |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1984 | 1995-03-07 | Unknown | |
