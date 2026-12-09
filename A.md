@@ -2,7 +2,7 @@
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | PASS (2020-07-28) | PASS (2026-12-06) | 12052 | 1996-07-07 | Unknown | |
 | [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | PASS (2020-03-15) | PASS (2026-12-06) | 10682 | 1996-01-20 | 1.3 DEMO | |
-| [A09-1.45](http://aminet.net/dev/cross/A09-1.45.lha) | Unknown | PASS (2026-12-06) | 7639 | 2020-11-30 | 1.45 | |
+| [A09-1.45](http://aminet.net/dev/cross/A09-1.45.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7639 | 2020-11-30 | 1.45 | |
 | [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | Unknown | PASS (2026-12-06) | 11771 | 1997-12-24 | 1.72 | |
 | [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | PASS (2020-10-14) | PASS (2026-12-06) | 7190 | 2020-10-13 | 1.0 | |
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | Unknown | PASS (2026-12-06) | 10442 | 1997-12-24 | Unknown | |
