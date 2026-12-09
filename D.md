@@ -125,7 +125,7 @@
 | [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | Unknown | PASS (2026-12-06) | 2303 | 1995-07-09 | Unknown | |
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | Unknown | PASS (2026-12-06) | 2268 | 1996-05-21 | Unknown | |
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | Unknown | PASS (2026-12-06) | 2286 | 1995-06-06 | Unknown | |
-| [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | Unknown | PASS (2026-12-06) | 3004 | 1998-04-14 | Unknown | |
+| [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3004 | 1998-04-14 | Unknown | |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | Unknown | PASS (2026-12-06) | 2737 | 1995-10-19 | Unknown | |
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7735 | 2001-06-05 | 1.0 | Execution: dir2html1.1pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "dir2html.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/dir2html.catalog (2422 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | Unknown | PASS (2026-12-06) | 898 | 2026-03-20 | 1.2 | |
