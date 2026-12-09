@@ -287,7 +287,7 @@
 | [mathx132](http://aminet.net/misc/math/mathx132.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2246 | 1998-12-01 | Unknown | |
 | [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2139 | 2009-05-03 | 52.1 | |
 | [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2917 | 2000-02-23 | Unknown | |
-| [mbench](http://aminet.net/util/wb/mbench.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2566 | 1997-07-05 | 1.0 | |
+| [mbench](http://aminet.net/util/wb/mbench.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2566 | 1997-07-05 | 1.0 | |
 | [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2619 | 1999-02-26 | Unknown | Naked 'nofail' and 'force'. Execution: MCDP/MCDP_Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files (MCDPlay with icon, panels, CDDB list and disk icons in SYS:Utilities, fonts in FONTS:) with the same protection bits. Only Commodore's Installer 43.3 writes System:Utilities/.info (564 bytes, ----rw-d): the destination is the askdir default "SYS:Utilities/" with a trailing slash and (infos), and Commodore's writes DEST.info, which is then Utilities/.info. InstallerLG strips the slash (src/file.c h_suffix), finds the existing SYS:Utilities.info and writes nothing (see ARTM2_04, LOCALE:HELP/). |
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2209 | 1997-10-28 | Unknown | |
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2858 | 1998-01-06 | Unknown | |
