@@ -100,7 +100,7 @@
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | Unknown | PASS (2026-12-06) | 2714 | 1995-09-24 | Unknown | |
 | [TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 4175 | 2026-10-31 | 1.5 | |
 | [TuneFinderMUI](http://aminet.net/comm/misc/TuneFinderMUI.lha) | Unknown | PASS (2026-12-06) | 3915 | 2026-10-31 | 1.0-beta | |
-| [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | Unknown | PASS (2026-12-06) | 2754 | 1994-04-09 | Unknown | |
+| [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2754 | 1994-04-09 | Unknown | Execution: DWFfont_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.". |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | Unknown | PASS (2026-12-06) | 4436 | 1997-01-29 | Unknown | |
 | [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | Unknown | PASS (2026-12-06) | 3914 | 1997-03-12 | Unknown | |
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | Unknown | PASS (2026-12-06) | 4077 | 1997-04-23 | Unknown | |
