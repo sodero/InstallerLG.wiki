@@ -17,7 +17,7 @@
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | Unknown | PASS (2026-12-06) | 2402 | 2001-04-23 | v1.26 | |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | Unknown | PASS (2026-12-06) | 2380 | 1997-05-21 | 2.26 | |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | Unknown | PASS (2026-12-06) | 2489 | 1997-05-21 | 2.26 | |
-| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | Unknown | PASS (2026-12-06) | 2335 | 1997-05-21 | 2.26 | |
+| [KingFisher2ex](http://aminet.net/biz/dbase/KingFisher2ex.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2335 | 1997-05-21 | 2.26 | Execution: KingFisher-Distribution/Install-KingFisher, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.". |
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2708 | 1996-05-15 | Unknown | |
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | Unknown | PASS (2026-12-06) | 3248 | 1995-02-14 | Unknown | |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2356 | 2000-07-22 | 2.10 (18.02.98) | |
