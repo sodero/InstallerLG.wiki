@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
-| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | Unknown | PASS (2026-12-06) | 2500 | 2001-12-30 | 1.3 | |
+| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2500 | 2001-12-30 | 1.3 | |
 | [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | Unknown | PASS (2026-12-06) | 2444 | 2001-03-24 | 1.0 | |
 | [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | Unknown | PASS (2026-12-06) | 3189 | 2012-01-23 | 1.26 | |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | Unknown | PASS (2026-12-06) | 2148 | 1995-12-07 | TAFileTagger 1.1.6 | |
