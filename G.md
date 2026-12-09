@@ -110,7 +110,7 @@
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | Unknown | PASS (2026-12-06) | 8256 | 1999-02-15 | Unknown | |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2527 | 2006-02-03 | 4.9 | |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | Unknown | PASS (2026-12-06) | 2081 | 1994-11-10 | Unknown | |
-| [gfront12](http://aminet.net/dev/gui/gfront12.lha) | Unknown | PASS (2026-12-06) | 2592 | 1995-10-13 | 1.2 | |
+| [gfront12](http://aminet.net/dev/gui/gfront12.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2592 | 1995-10-13 | 1.2 | |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | Unknown | PASS (2026-12-06) | 2337 | 2019-12-23 | 1.13 | |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2220 | 1997-10-21 | 0.10 | |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2311 | 2000-02-02 | 6.1.3 | |
