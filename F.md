@@ -17,7 +17,7 @@
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2163 | 1997-10-01 | Unknown | Execution: faxx-Datatype/akDT_Install, InstallerLG e90b872. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | Unknown | PASS (2026-12-06) | 2546 | 1996-10-21 | 1 | |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2304 | 1998-06-10 | Unknown | |
-| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | Unknown | PASS (2026-12-06) | 2315 | 1996-10-10 | Unknown | |
+| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 2315 | 1996-10-10 | Unknown | Execution: AmiTCP-4.0/Install_AmiTCP, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A RAM:More (12752 bytes ----rwed). Commodore's log ends with "Script aborted in line 0.". |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1927 | 1998-08-07 | 2.3 | |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | Unknown | PASS (2026-12-06) | 2179 | 1996-09-12 | Unknown | |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2807 | 2007-04-01 | Unknown | |
