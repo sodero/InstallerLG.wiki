@@ -33,7 +33,7 @@
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2169 | 1996-05-30 | Unknown | Execution: 3.0iUpdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2141 | 2001-11-17 | 2.2LE | Execution: PageStream_Filter/Install-Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | Unknown | PASS (2026-12-06) | 2068 | 1998-07-08 | Unknown | |
-| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | Unknown | PASS (2026-12-06) | 2052 | 1998-06-09 | Unknown | |
+| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2052 | 1998-06-09 | Unknown | Execution: Companion_Release/InstallMe, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.". |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS (2020-03-15) | PASS (2026-12-06) | 1966 | 1996-04-06 | Unknown | |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | Unknown | PASS (2026-12-06) | 2134 | 1997-05-25 | Unknown | |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | Unknown | PASS (2026-12-06) | 1852 | 1999-02-15 | freeware ,demo only, but you can | |
