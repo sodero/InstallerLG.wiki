@@ -336,7 +336,7 @@
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9481 | 1995-06-22 | Unknown | |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6506 | 2001-04-17 | 1.0 | Execution: artconvert1.6pl/Install, InstallerLG d6bb9f9. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "ArtConvert.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ArtConvert.catalog (922 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 6662 | 1998-08-28 | 2.6 | |
-| [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | Unknown | PASS (2026-12-06) | 3121 | 2000-08-22 | 4.0 | |
+| [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3121 | 2000-08-22 | 4.0 | |
 | [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | Unknown | PASS (2026-12-06) | 10307 | 1998-09-03 | 1.20 | |
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | Unknown | PASS (2026-12-06) | 7499 | 2000-05-31 | 3.2 | |
 | [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | Unknown | PASS (2026-12-06) | 7259 | 1997-01-10 | Unknown | |
