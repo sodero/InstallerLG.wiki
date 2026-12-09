@@ -79,7 +79,7 @@
 | [lazymines](http://aminet.net/game/think/lazymines.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2458 | 1998-12-19 | 3.2 | |
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | PASS (2020-07-04) | PASS (2026-12-06) | 2343 | 2016-08-18 | 3.2 | |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2072 | 1996-06-06 | Unknown | |
-| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | Unknown | PASS (2026-12-06) | 1907 | 2000-06-21 | 1.5 | |
+| [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1907 | 2000-06-21 | 1.5 | Execution: LeXiCoN/Install-Lexicon, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Vent.AMIRX" in line 109.". |
 | [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | Unknown | PASS (2026-12-06) | 2262 | 1997-02-27 | 2.0 | |
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | Unknown | PASS (2026-12-06) | 2246 | 1998-06-20 | 2.1 | |
 | [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | Unknown | PASS (2026-12-06) | 2635 | 2011-12-15 | 3.0.10 | |
