@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [Z100](http://aminet.net/disk/misc/Z100.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 3209 | 1998-07-18 | 1.5 | |
-| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | Unknown | PASS (2026-12-06) | 2824 | 1997-02-14 | Unknown | |
+| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2824 | 1997-02-14 | Unknown | Execution: ZJTools/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2096 | 1995-10-20 | Unknown | |
 | [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2149 | 2024-04-30 | 1.0.0 | |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2481 | 1994-12-01 | 1.0c | |
