@@ -90,7 +90,7 @@
 | [HuntnGather](http://aminet.net/util/dir/HuntnGather.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3356 | 2021-12-10 | 1.7.7 | |
 | [Hurl](http://aminet.net/comm/mail/Hurl.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2161 | 1999-06-01 | 2.15 | |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | Unknown | PASS (2026-12-06) | 2833 | 1999-08-18 | 1.10 | |
-| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | Unknown | PASS (2026-12-06) | 1909 | 1999-08-18 | 1.10 | |
+| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1909 | 1999-08-18 | 1.10 | Execution: HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 41: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | Unknown | PASS (2026-12-06) | 1861 | 1999-09-01 | 1.11 | |
 | [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2041 | 1999-09-23 | 1.12 | Execution: HBBS_Upgrade/Installer_Script, InstallerLG e90b872. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | Unknown | PASS (2026-12-06) | 2116 | 1999-07-05 | 1.01 | |
