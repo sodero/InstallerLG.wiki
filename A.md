@@ -25,7 +25,7 @@
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8520 | 1997-08-09 | Unknown | |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | Unknown | PASS (2026-12-06) | 10732 | 1995-12-15 | Unknown | |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 10182 | 1999-07-23 | v1.41 | |
-| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | Unknown | PASS (2026-12-06) | 9827 | 1999-05-23 | v2.0517 | |
+| [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9827 | 1999-05-23 | v2.0517 | |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | Unknown | PASS (2026-12-06) | 6665 | 1998-06-10 | 1.0 | |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | Unknown | PASS (2026-12-06) | 9734 | 2000-04-10 | 2.30 | |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | Unknown | FAIL (2026-12-06) | 10572 | 1997-09-17 | 1.0 | Syntax: InstallAEP line 197: unterminated string in (tackon). |
