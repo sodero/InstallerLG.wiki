@@ -252,7 +252,7 @@
 | [ps3b3](http://aminet.net/text/dtp/ps3b3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1898 | 2023-05-08 | Unknown | Execution: Install-Help3.0b, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ps3ba1](http://aminet.net/text/dtp/ps3ba1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2012 | 2023-05-08 | Unknown | Execution: 3.0bUpdate/Install-PageStream3.0b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ps3btu](http://aminet.net/text/dtp/ps3btu.lha) | Unknown | PASS (2026-12-06) | 1766 | 2023-05-08 | Unknown | |
-| [ps3c](http://aminet.net/text/dtp/ps3c.lha) | Unknown | PASS (2026-12-06) | 1876 | 2023-05-08 | Unknown | |
+| [ps3c](http://aminet.net/text/dtp/ps3c.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1876 | 2023-05-08 | Unknown | Execution: 3.0cUpdate/Install-PageStream3.0c, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ps3d](http://aminet.net/text/dtp/ps3d.lha) | Unknown | PASS (2026-12-06) | 1863 | 2023-05-08 | Unknown | |
 | [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | Unknown | PASS (2026-12-06) | 2317 | 2021-07-06 | 2.1 | |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | Unknown | PASS (2026-12-06) | 2246 | 1996-02-07 | Unknown | |
