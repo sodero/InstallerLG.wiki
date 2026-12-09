@@ -36,7 +36,7 @@
 | [obvious](http://aminet.net/game/data/obvious.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2237 | 2001-07-23 | 1.6 | |
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | Unknown | PASS (2026-12-06) | 2182 | 1997-11-21 | 4.10 pro 17.11.1997 | |
 | [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | Unknown | PASS (2026-12-06) | 574 | 2026-08-18 | 1.0 | |
-| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | Unknown | PASS (2026-12-06) | 2193 | 1995-02-17 | Unknown | |
+| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2193 | 1995-02-17 | Unknown | |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | Unknown | PASS (2026-12-06) | 3028 | 1998-02-08 | 1.06 | |
 | [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | Unknown | PASS (2026-12-06) | 161 | 2026-11-24 | 2.0 | |
 | [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | Unknown | PASS (2026-12-06) | 6607 | 2026-10-22 | 40.16.1 | |
