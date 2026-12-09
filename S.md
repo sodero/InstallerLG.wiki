@@ -87,7 +87,7 @@
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 5302 | 2000-04-19 | 1.2b | |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2166 | 2001-10-07 | 3.0b (12.09.2001) | Execution: Scalos_Info/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Information.module" in line 57.". |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | Unknown | PASS (2026-12-06) | 2115 | 2003-04-26 | Unknown | |
-| [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | Unknown | PASS (2026-12-06) | 2077 | 2001-10-07 | 40.7 (27.09.2001) | |
+| [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2077 | 2001-10-07 | 40.7 (27.09.2001) | Execution: Scalos_Rename/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Rename.module" in line 54.". |
 | [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 1901 | 1997-04-09 | 1.3 | |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | Unknown | PASS (2026-12-06) | 3244 | 2026-11-23 | 1.2b | |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2633 | 2002-02-08 | 4.6 | |
