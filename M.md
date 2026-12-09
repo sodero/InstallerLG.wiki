@@ -245,7 +245,7 @@
 | [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | Unknown | Unknown (2026-12-06) | 1967 | 1998-08-09 | Unknown | |
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2621 | 1999-02-20 | 5.3 | |
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 17219 | 2022-08-20 | 47.2 | |
-| [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | Unknown | PASS (2026-12-06) | 2468 | 1994-02-01 | Unknown | |
+| [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2468 | 1994-02-01 | Unknown | Execution: MuMu/Install MuMu, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 2303 | 1996-04-03 | Unknown | |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2024 | 1996-10-04 | Unknown | |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | Unknown | PASS (2026-12-06) | 1909 | 1994-11-30 | 1.1 | |
