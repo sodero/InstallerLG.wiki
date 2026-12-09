@@ -131,7 +131,7 @@
 | [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | Unknown | PASS (2026-12-06) | 898 | 2026-03-20 | 1.2 | |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2407 | 2001-11-01 | 1.0 | Execution: dirscanner2.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "DirScanner.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/DirScanner.catalog (3064 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2511 | 1997-02-07 | 1.7 | |
-| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | Unknown | PASS (2026-12-06) | 8109 | 1995-11-13 | Unknown | |
+| [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8109 | 1995-11-13 | Unknown | |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 2324 | 1997-12-24 | Unknown | |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5964 | 1995-01-05 | Unknown | |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 5982 | 1995-10-13 | Unknown | |
