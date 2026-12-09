@@ -24,7 +24,7 @@
 | [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2139 | 1994-12-17 | Unknown | |
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2813 | 1998-03-25 | 1.16 | |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | Unknown | PASS (2026-12-06) | 2191 | 1999-12-04 | 1.12 | |
-| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | Unknown | PASS (2026-12-06) | 2304 | 2000-10-29 | 1.14 | |
+| [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2304 | 2000-10-29 | 1.14 | |
 | [Konto](http://aminet.net/biz/misc/Konto.lha) | PASS (2020-02-18) | PASS (2026-12-06) | 2323 | 2000-06-28 | 3.1 | |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | Unknown | PASS (2026-12-06) | 2503 | 1999-01-06 | 3.0 | |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2280 | 1993-07-03 | Unknown | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Utilities/KCXPrinter.info (content 986 -> 982 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
