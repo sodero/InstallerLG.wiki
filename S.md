@@ -67,7 +67,7 @@
 | [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | Unknown | PASS (2026-12-06) | 2611 | 2000-02-29 | 4.1 | |
 | [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | Unknown | PASS (2026-12-06) | 2620 | 2012-03-31 | 4.5 | |
 | [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | Unknown | PASS (2026-12-06) | 2471 | 1999-10-26 | 4.0 | |
-| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | Unknown | PASS (2026-12-06) | 4007 | 2003-10-25 | 4.0 | |
+| [STFax4](http://aminet.net/comm/misc/STFax4.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 4007 | 2003-10-25 | 4.0 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5957 | 1999-01-10 | V1.01 | Execution: STIMP_geom/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 61.". |
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | Unknown | PASS (2026-12-06) | 6010 | 1999-01-10 | 1.04 | |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | Unknown | PASS (2026-12-06) | 1951 | 2000-01-27 | Unknown | |
