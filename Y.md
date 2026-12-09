@@ -6,7 +6,7 @@
 | [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | Unknown | PASS (2026-12-06) | 6958 | 2014-04-19 | 2.9p1 | |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | Unknown | PASS (2026-12-06) | 6780 | 2014-04-19 | 2.9p1 | |
 | [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | Unknown | PASS (2026-12-06) | 6801 | 2014-04-19 | 2.9p1 | |
-| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | Unknown | PASS (2026-12-06) | 8437 | 2014-04-19 | 2.9p1 | |
+| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8437 | 2014-04-19 | 2.9p1 | |
 | [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | Unknown | PASS (2026-12-06) | 7110 | 2014-04-19 | 2.9p1 | |
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | Unknown | PASS (2026-12-06) | 7043 | 2014-04-19 | 2.9p1 | |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | Unknown | PASS (2026-12-06) | 2410 | 2001-04-18 | 1.0 | |
