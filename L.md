@@ -5,7 +5,7 @@
 | [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2671 | 2007-03-18 | 3.8 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order). |
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | Unknown | PASS (2026-12-06) | 2877 | 2007-03-18 | Unknown | |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2103 | 1996-07-01 | Unknown | |
-| [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | Unknown | PASS (2026-12-06) | 2216 | 2025-06-24 | 1.30 | |
+| [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2216 | 2025-06-24 | 1.30 | Execution: LDBA Install Script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 26.". |
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 3405 | 1998-11-07 | 3.20 | |
 | [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | Unknown | PASS (2026-12-06) | 2702 | 2026-03-22 | 1.15 | |
 | [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3545 | 2026-03-22 | 1.15 | |
