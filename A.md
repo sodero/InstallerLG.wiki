@@ -128,7 +128,7 @@
 | [AmiGemini](http://aminet.net/comm/net/AmiGemini.lha) | Unknown | PASS (2026-12-06) | 8566 | 2024-02-20 | 0.11 | |
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | Unknown | PASS (2026-12-06) | 786 | 2026-08-31 | 1.12 | |
 | [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | Unknown | PASS (2026-12-06) | 302 | 2026-12-01 | 0.4 | |
-| [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | Unknown | PASS (2026-12-06) | 1450 | 2026-12-04 | 2.4.0 | |
+| [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1450 | 2026-12-04 | 2.4.0 | |
 | [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | Unknown | PASS (2026-12-06) | 1483 | 2026-11-27 | 2.3 | |
 | [AmiNetXDuo-1.0.0-beta8](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-beta8.lha) | Unknown | PASS (2026-12-06) | 882 | 2026-10-09 | 1.0.0-beta8 | |
 | [AmiNetXDuo-1.0.0-rc1](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc1.lha) | Unknown | PASS (2026-12-06) | 969 | 2026-10-15 | 1.0.0-rc1 | |
