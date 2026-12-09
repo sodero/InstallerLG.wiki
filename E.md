@@ -53,7 +53,7 @@
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2107 | 1997-05-20 | 2.28 | |
 | [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | Unknown | PASS (2026-12-06) | 1977 | 1997-05-20 | 2.28 | |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | Unknown | PASS (2026-12-06) | 2361 | 1996-10-04 | Unknown | |
-| [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | Unknown | PASS (2026-12-06) | 2552 | 1995-12-04 | Unknown | |
+| [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2552 | 1995-12-04 | Unknown | Execution: EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): Work:EasyRexx/AREXX.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:EasyRexx/Projects.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | Unknown | PASS (2026-12-06) | 2842 | 1995-12-09 | Unknown | |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2222 | 1996-05-29 | 1.1 | |
 | [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2230 | 1997-08-30 | Unknown | |
