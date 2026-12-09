@@ -7,7 +7,7 @@
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 2481 | 1994-12-01 | 1.0c | |
 | [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | Unknown | PASS (2026-12-06) | 2373 | 2025-04-21 | 1.71 | |
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | Unknown | PASS (2026-12-06) | 3375 | 2022-12-23 | 1.36 | |
-| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | Unknown | PASS (2026-12-06) | 2118 | 1999-01-02 | 2.66 | |
+| [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2118 | 1999-01-02 | 2.66 | |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2800 | 2001-01-22 | 2.39 | |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | PASS (2020-06-29) | PASS (2026-12-06) | 2460 | 2018-06-10 | 1.1a | |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | Unknown | PASS (2026-12-06) | 1572 | 2026-11-27 | 2026.11.26 - Beta 6 | |
