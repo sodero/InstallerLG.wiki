@@ -185,7 +185,7 @@
 | [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | Unknown | PASS (2026-12-06) | 8135 | 2000-08-22 | 2.20 | |
 | [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | Unknown | PASS (2026-12-06) | 7116 | 2001-01-15 | 2.2 | |
 | [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | Unknown | PASS (2026-12-06) | 6792 | 2001-11-24 | 2.2 | |
-| [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | Unknown | PASS (2026-12-06) | 2395 | 1996-10-04 | 2 | |
+| [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2395 | 1996-10-04 | 2 | Execution: AWEBmailtoYAM/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | Unknown | PASS (2026-12-06) | 2509 | 1996-11-24 | 2.1 | |
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | Unknown | Unknown | | | Unknown | |
 | [AWNP_2-54](http://aminet.net/dev/misc/AWNP_2-54.lha) | Unknown | PASS (2026-12-06) | 3227 | 2010-06-02 | 2.54 (31/01/2001) | |
