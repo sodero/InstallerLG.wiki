@@ -7,7 +7,7 @@
 | [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | Unknown | PASS (2026-12-06) | 1908 | 1997-04-09 | 1.8 | |
 | [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2382 | 1995-01-04 | Unknown | |
 | [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | Unknown | PASS (2026-12-06) | 2794 | 1995-01-04 | Unknown | |
-| [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | Unknown | PASS (2026-12-06) | 2229 | 1997-05-08 | Unknown | |
+| [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2229 | 1997-05-08 | Unknown | |
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 5957 | 1997-05-08 | Unknown | |
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | Unknown | PASS (2026-12-06) | 2225 | 1996-07-11 | Unknown | |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | Unknown | PASS (2026-12-06) | 2028 | 1996-04-03 | Unknown | |
