@@ -203,7 +203,7 @@
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8739 | 2004-06-27 | 5.17 (15.11.03) | Execution: pio_icon/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.". |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 2947 | 2018-12-21 | 53.4 | |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | Unknown | PASS (2026-12-06) | 1970 | 1996-12-18 | Unknown | |
-| [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | Unknown | PASS (2026-12-06) | 2701 | 1996-12-18 | Unknown | |
+| [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2701 | 1996-12-18 | Unknown | Execution: Install-Plan_pix, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tools/LhA" in line 94.". |
 | [play16start](http://aminet.net/mus/play/play16start.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2231 | 1999-04-09 | 0.5 | |
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | Unknown | PASS (2026-12-06) | 1917 | 1995-11-12 | Unknown | |
 | [playpac](http://aminet.net/game/misc/playpac.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2250 | 1999-11-12 | 1.43 | |
