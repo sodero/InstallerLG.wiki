@@ -92,7 +92,7 @@
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | Unknown | PASS (2026-12-06) | 2203 | 1997-12-03 | Unknown | |
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | Unknown | PASS (2026-12-06) | 2399 | 1999-05-11 | Unknown | |
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | Unknown | PASS (2026-12-06) | 2534 | 1999-05-11 | Unknown | |
-| [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | Unknown | PASS (2026-12-06) | 2360 | 1999-05-11 | Unknown | |
+| [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2360 | 1999-05-11 | Unknown | |
 | [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | Unknown | PASS (2026-12-06) | 2289 | 1999-05-11 | Unknown | |
 | [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | Unknown | PASS (2026-12-06) | 2024 | 1998-10-25 | Unknown | |
 | [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | Unknown | PASS (2026-12-06) | 2388 | 1999-05-11 | Unknown | |
