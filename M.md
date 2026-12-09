@@ -84,7 +84,7 @@
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | PASS (2020-05-03) | PASS (2026-12-06) | 3077 | 2005-02-20 | Unknown | |
 | [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2151 | 2000-03-02 | v2.9 | |
 | [MPGui5x](http://aminet.net/dev/gui/MPGui5x.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2416 | 1997-03-24 | 5.5 | |
-| [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | Unknown | PASS (2026-12-06) | 2280 | 1997-03-24 | 5.5 | |
+| [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2280 | 1997-03-24 | 5.5 | Execution: Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.". |
 | [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2146 | 1997-03-24 | 7.5 | |
 | [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | Unknown | PASS (2026-12-06) | 2410 | 1997-03-24 | 7.5 | |
 | [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2775 | 2002-11-18 | 8.2 | |
