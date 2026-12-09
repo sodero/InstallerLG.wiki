@@ -171,7 +171,7 @@
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | Unknown | PASS (2026-12-06) | 2692 | 1998-03-26 | 6.9 (24.03.1998) | |
 | [trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2688 | 2021-02-01 | 1.2b3 | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1934 | 1994-12-02 | Unknown | Execution: 2.5aUpdate/Install-TypeSmith2.5a, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [ts25b](http://aminet.net/text/font/ts25b.lha) | Unknown | PASS (2026-12-06) | 1962 | 1995-10-17 | Unknown | |
+| [ts25b](http://aminet.net/text/font/ts25b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1962 | 1995-10-17 | Unknown | Execution: 2.5bUpdate/Install-TypeSmith2.5b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3177 | 1999-01-01 | 0.7.8 | |
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | Unknown | PASS (2026-12-06) | 2156 | 1999-03-05 | Unknown | |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | Unknown | PASS (2026-12-06) | 2139 | 1997-02-01 | Unknown | |
