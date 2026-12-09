@@ -69,7 +69,7 @@
 | [FTransD_2.1a](http://aminet.net/util/misc/FTransD_2.1a.lha) | Unknown | PASS (2026-12-06) | 2203 | 1995-10-11 | Unknown | |
 | [FW2MFAX_V02](http://aminet.net/text/fwrit/FW2MFAX_V02.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6003 | 1996-02-13 | Unknown | |
 | [FW30INT3](http://aminet.net/text/fwrit/FW30INT3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6020 | 1995-03-20 | Unknown | Execution: Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | Unknown | PASS (2026-12-06) | 6000 | 1995-01-06 | Unknown | |
+| [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6000 | 1995-01-06 | Unknown | Execution: Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | Unknown | PASS (2026-12-06) | 6009 | 1995-01-17 | Unknown | |
 | [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | Unknown | PASS (2026-12-06) | 2779 | 2002-07-25 | Unknown | |
 | [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | Unknown | PASS (2026-12-06) | 1787 | 1994-05-20 | Unknown | |
