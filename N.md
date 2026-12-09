@@ -4,7 +4,7 @@
 | [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | Unknown | PASS (2026-12-06) | 6248 | 1996-09-04 | 1.0 | |
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | Unknown | PASS (2026-12-06) | 2443 | 1998-09-14 | 1.0 | |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8382 | 1998-07-14 | 43.20 | |
-| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | Unknown | PASS (2026-12-06) | 2516 | 1997-07-05 | 1.90 | |
+| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2516 | 1997-07-05 | 1.90 | |
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2245 | 1999-08-09 | 0.3b | |
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | Unknown | PASS (2026-12-06) | 2135 | 2001-03-10 | 1.11 | |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2261 | 2003-12-18 | 1.1 | |
