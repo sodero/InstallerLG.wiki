@@ -68,7 +68,7 @@
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3251 | 1994-08-31 | Unknown | |
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2708 | 2026-11-11 | 1.1 | |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6179 | 1996-05-08 | 38.6 | |
-| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | Unknown | PASS (2026-12-06) | 1907 | 1998-05-03 | Unknown | |
+| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1907 | 1998-05-03 | Unknown | Execution: rndpic/Module-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:Help/" in line 70.". |
 | [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 274 | 2026-11-09 | 1.0 | |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | PASS (2019-11-11) | Unknown | | | Unknown | |
 | [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2970 | 2023-04-29 | 1.18 | |
