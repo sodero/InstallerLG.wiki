@@ -36,7 +36,7 @@
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | Unknown | PASS (2026-12-06) | 2640 | 2006-02-03 | 30.0 | |
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2274 | 2001-08-17 | 1.0 | |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2324 | 2000-05-14 | 1.1 (13.05.00) | Execution: CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [CP](http://aminet.net/misc/kids/CP.lha) | Unknown | PASS (2026-12-06) | 8207 | 1998-04-19 | Unknown | |
+| [CP](http://aminet.net/misc/kids/CP.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8207 | 1998-04-19 | Unknown | |
 | [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 7758 | 2015-03-27 | 3.1 | |
 | [CV101](http://aminet.net/util/boot/CV101.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2106 | 1995-08-14 | 1.01 | |
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2256 | 2002-11-06 | 2.2 (03.11.02) | |
