@@ -68,7 +68,7 @@
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2101 | 1996-02-07 | release 1.231 including MEDPlay | |
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2155 | 1997-02-20 | release 1.3 including MEDPlay 2. | |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2322 | 1996-05-19 | Unknown | |
-| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | Unknown | PASS (2026-12-06) | 1951 | 1999-05-03 | 1.0 | |
+| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1951 | 1999-05-03 | 1.0 | Execution: MIMEhandlerII/MIMEhandlerII.install, InstallerLG 0812e2e. Both end alike with nothing installed. |
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2119 | 1995-05-16 | Unknown | |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | Unknown | PASS (2026-12-06) | 2148 | 2000-09-06 | Unknown | |
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2256 | 2000-11-22 | 0.70beta | |
