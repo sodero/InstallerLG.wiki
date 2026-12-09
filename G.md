@@ -25,7 +25,7 @@
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | Unknown | PASS (2026-12-06) | 495 | 2026-11-27 | 1.7.1 | |
 | [GLTron](http://aminet.net/game/actio/GLTron.lha) | Unknown | PASS (2026-12-06) | 249 | 2026-11-29 | 1.0 | |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2179 | 1997-04-29 | Unknown | |
-| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | Unknown | PASS (2026-12-06) | 1923 | 1997-08-09 | 2.62 | |
+| [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1923 | 1997-08-09 | 2.62 | |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 4529 | 1997-05-29 | Unknown | |
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2213 | 1996-12-18 | 1.1.85 | |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2452 | 2001-03-24 | 1.0 | Execution: gngrabber1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "GiambyNetGrabber.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GiambyNetGrabber.catalog (4772 bytes ----rwed); only in B System:Locale/Catalogs/Polski/HTTP_Downloader.catalog (1372 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
