@@ -269,7 +269,7 @@
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | Unknown | PASS (2026-12-06) | 16119 | 2012-08-01 | 3.0b2 | |
 | [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | Unknown | PASS (2026-12-06) | 9188 | 1994-10-29 | Release 4.0 demo version | |
 | [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | Unknown | PASS (2026-12-06) | 2735 | 1995-03-11 | Unknown | |
-| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | Unknown | PASS (2026-12-06) | 3363 | 1995-07-19 | Unknown | |
+| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3363 | 1995-07-19 | Unknown | |
 | [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 8267 | 1997-09-17 | Unknown | |
 | [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 6859 | 1998-10-28 | Unknown | |
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | PASS (2019-12-26) | PASS (2026-12-06) | 7509 | 2010-04-23 | V1.4 | |
