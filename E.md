@@ -126,7 +126,7 @@
 | [emutools.i386-aros](http://aminet.net/misc/emu/emutools.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2473 | 2020-11-27 | 1.1 | |
 | [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1918 | 1998-05-13 | Unknown | Execution: Encounter/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | Unknown | PASS (2026-12-06) | 2189 | 2000-01-11 | 2.1 | |
-| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | Unknown | PASS (2026-12-06) | 2043 | 1997-09-15 | 4.4 | |
+| [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2043 | 1997-09-15 | 4.4 | Execution: envWRD44/Install, InstallerLG 0812e2e. Both end alike with nothing installed. |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | Unknown | PASS (2026-12-06) | 2006 | 1997-09-15 | 4.4 | |
 | [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2718 | 2006-08-18 | 50.18 | |
 | [escape](http://aminet.net/game/think/escape.lha) | PASS (2020-07-09) | PASS (2026-12-06) | 3124 | 2005-04-20 | beta2 | |
