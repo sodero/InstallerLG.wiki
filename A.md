@@ -433,7 +433,7 @@
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 13946 | 2008-01-30 | Unknown | |
 | [amrss](http://aminet.net/comm/www/amrss.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 15344 | 2024-08-01 | 5.58 | |
 | [ams](http://aminet.net/util/dtype/ams.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9094 | 1994-04-27 | Unknown | |
-| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | Unknown | PASS (2026-12-06) | 2613 | 2011-07-07 | 2.3 | |
+| [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2613 | 2011-07-07 | 2.3 | Execution: AmTalk-23/Install_AmTalk-2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmTalk-2" in line 249.". |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 6152 | 2011-07-07 | 2.4 | |
 | [anes](http://aminet.net/misc/emu/anes.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6051 | 2026-07-11 | 1.25 | |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3426 | 2003-06-22 | Unknown | |
