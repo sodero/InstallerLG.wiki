@@ -27,7 +27,7 @@
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | Unknown | PASS (2026-12-06) | 3964 | 1999-11-20 | Unknown | |
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 28340 | 2011-04-22 | 5.3 | |
 | [PFSSalv2_FR](http://aminet.net/disk/salv/PFSSalv2_FR.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 5796 | 2020-12-18 | 1.0 | |
-| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | Unknown | PASS (2026-12-06) | 3015 | 1994-11-05 | Unknown | |
+| [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 3015 | 1994-11-05 | Unknown | Execution: PGPAmiga/PGP-Installer-Script, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Prefs/Env-Archive/PGPPATH (8 bytes ----rwed); changed Work:PGP/PGP (content 144588 -> 145936 bytes); only in A ENV:PGPPATH (8 bytes ----rwed); only in B ENV:PGPPATH.A87944 (8 bytes ----rwed). |
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2516 | 1997-02-05 | Unknown | |
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2491 | 1997-12-06 | Unknown | |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | Unknown | PASS (2026-12-06) | 2169 | 1996-05-30 | Unknown | |
