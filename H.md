@@ -79,7 +79,7 @@
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2364 | 1998-05-18 | 1.6 | |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | Unknown | PASS (2026-12-06) | 2193 | 1998-05-18 | 1.0 | |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | Unknown | PASS (2026-12-06) | 2323 | 2000-04-20 | 1.1r | |
-| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | Unknown | PASS (2026-12-06) | 2185 | 1996-12-23 | Unknown | |
+| [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2185 | 1996-12-23 | Unknown | |
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | Unknown | PASS (2026-12-06) | 2142 | 2000-04-20 | 1.0 | |
 | [HollywoodPlayer](http://aminet.net/dev/hwood/HollywoodPlayer.lha) | Unknown | PASS (2026-12-06) | 8201 | 2026-01-26 | 11.0 | |
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 3968 | 2005-04-26 | 3.1 | |
