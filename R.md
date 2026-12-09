@@ -93,7 +93,7 @@
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2399 | 1999-05-11 | Unknown | |
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2534 | 1999-05-11 | Unknown | |
 | [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2360 | 1999-05-11 | Unknown | |
-| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | Unknown | PASS (2026-12-06) | 2289 | 1999-05-11 | Unknown | |
+| [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2289 | 1999-05-11 | Unknown | Execution: Install_Examples, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | Unknown | PASS (2026-12-06) | 2024 | 1998-10-25 | Unknown | |
 | [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | Unknown | PASS (2026-12-06) | 2388 | 1999-05-11 | Unknown | |
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | PASS (2019-09-09) | PASS (2026-12-06) | 6519 | 2002-11-24 | Unknown | |
