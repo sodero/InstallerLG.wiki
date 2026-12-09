@@ -191,7 +191,7 @@
 | [pgs3af](http://aminet.net/text/dtp/pgs3af.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2063 | 1995-02-16 | Unknown | Execution: 3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs3bf](http://aminet.net/text/dtp/pgs3bf.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2094 | 1995-02-16 | Unknown | Execution: 3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs3cf](http://aminet.net/text/dtp/pgs3cf.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2421 | 1995-02-16 | Unknown | Execution: 3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | Unknown | PASS (2026-12-06) | 1973 | 1995-02-10 | Unknown | |
+| [pgs3df](http://aminet.net/text/dtp/pgs3df.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1973 | 1995-02-10 | Unknown | Execution: 3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | Unknown | PASS (2026-12-06) | 2040 | 1995-02-10 | Unknown | |
 | [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | Unknown | PASS (2026-12-06) | 1968 | 1995-03-26 | Unknown | |
 | [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | Unknown | PASS (2026-12-06) | 2089 | 1995-07-07 | Unknown | |
