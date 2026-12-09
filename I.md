@@ -103,7 +103,7 @@
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | Unknown | PASS (2026-12-06) | 6103 | 1995-04-13 | Unknown | |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | Unknown | PASS (2026-12-06) | 2218 | 1997-12-24 | Unknown | |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2472 | 1996-06-03 | Unknown | |
-| [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | Unknown | PASS (2026-12-06) | 2457 | 1995-07-27 | Unknown | |
+| [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2457 | 1995-07-27 | Unknown | Execution: IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2175 | 2020-04-12 | 16.3 | |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | Unknown | PASS (2026-12-06) | 2321 | 1997-06-06 | 1.6 | |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2080 | 1999-08-31 | Unknown | |
