@@ -67,7 +67,7 @@
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | Unknown | PASS (2026-12-06) | 2194 | 1997-05-06 | Unknown | |
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3125 | 2001-09-23 | 2.4 | |
 | [EmojiGear6.1](http://aminet.net/text/edit/EmojiGear6.1.lha) | Unknown | PASS (2026-12-06) | 539 | 2026-09-30 | 6.1 | |
-| [Emperor](http://aminet.net/dev/c/Emperor.lha) | Unknown | PASS (2026-12-06) | 2483 | 2002-10-13 | 4.5 | |
+| [Emperor](http://aminet.net/dev/c/Emperor.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2483 | 2002-10-13 | 4.5 | Execution: Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | Unknown | PASS (2026-12-06) | 7450 | 2002-06-23 | 4.3 | |
 | [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | Unknown | PASS (2026-12-06) | 2167 | 2000-04-10 | Unknown | |
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2303 | 1997-09-10 | Unknown | |
