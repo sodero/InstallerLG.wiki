@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [OBWorkbench](http://aminet.net/util/wb/OBWorkbench.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 4224 | 2026-09-30 | 1.3.2 | |
-| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | Unknown | PASS (2026-12-06) | 2192 | 1998-03-08 | 4.13 pro 3.3.1998 | |
+| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2192 | 1998-03-08 | 4.13 pro 3.3.1998 | Execution: ONline_Check413/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.". |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2165 | 1999-09-25 | Olga v1.23 | |
 | [ON](http://aminet.net/comm/irc/ON.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2339 | 2001-01-01 | Unknown | |
 | [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | Unknown | PASS (2026-12-06) | 2531 | 2020-04-10 | 2.0 | |
