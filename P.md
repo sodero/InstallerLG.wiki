@@ -165,7 +165,7 @@
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown | Unknown (2026-12-06) | 3250 | 2002-08-04 | 5.7.1 | |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2643 | 1997-03-14 | Unknown | |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | Unknown | PASS (2026-12-06) | 2074 | 1995-12-29 | Unknown | |
-| [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | Unknown | PASS (2026-12-06) | 1873 | 2023-05-08 | Unknown | |
+| [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1873 | 2023-05-08 | Unknown | Execution: 3.0aUpdate/Install-PageStream3.0a, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | Unknown | PASS (2026-12-06) | 2411 | 1995-02-15 | Unknown | |
 | [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | Unknown | PASS (2026-12-06) | 2147 | 1996-10-23 | Unknown | |
 | [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | Unknown | PASS (2026-12-06) | 2032 | 1996-11-11 | Unknown | |
