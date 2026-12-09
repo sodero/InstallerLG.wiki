@@ -119,7 +119,7 @@
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1922 | 1996-09-03 | Unknown | |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | Unknown | PASS (2026-12-06) | 8591 | 2020-10-21 | 6.37 | |
 | [PreludeSoftwareBundleV4](http://aminet.net/driver/audio/PreludeSoftwareBundleV4.lha) | Unknown | PASS (2026-12-06) | 4277 | 2024-05-27 | 4.1 | |
-| [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | Unknown | PASS (2026-12-06) | 523 | 2026-08-13 | 0.1 | |
+| [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 523 | 2026-08-13 | 0.1 | |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | Unknown | PASS (2026-12-06) | 1846 | 1997-06-06 | 1.3 | |
 | [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | Unknown | PASS (2026-12-06) | 561 | 2026-11-02 | 3.2 | |
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | Unknown | PASS (2026-12-06) | 433 | 2026-11-02 | 1.0 | |
