@@ -374,7 +374,7 @@
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | Unknown | PASS (2026-12-06) | 7942 | 2001-03-30 | 1.11B | |
 | [acd_e](http://aminet.net/game/think/acd_e.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9510 | 2000-01-16 | Unknown | |
 | [acd_nl](http://aminet.net/game/think/acd_nl.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 9400 | 1999-12-13 | Unknown | |
-| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | Unknown | PASS (2026-12-06) | 10151 | 2001-04-29 | 1.0 (updates acdb to 1.2) | |
+| [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 10151 | 2001-04-29 | 1.0 (updates acdb to 1.2) | Execution: Programming/Projects/acdb_patch/install, InstallerLG 0812e2e. Both end alike with nothing installed. |
 | [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | Unknown | PASS (2026-12-06) | 11116 | 2012-09-09 | 1.3 | |
 | [actors](http://aminet.net/misc/imdb/actors.lha) | Unknown | Unknown (2026-12-06) | 11544 | 2004-01-11 | Unknown | |
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 13409 | 1995-08-22 | Unknown | |
