@@ -138,7 +138,7 @@
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9585 | 2006-01-13 | 20050501 | Execution: f2c/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "f2c" in line 65.". |
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | Unknown | PASS (2026-12-06) | 2345 | 1997-11-10 | Unknown | |
 | [facts](http://aminet.net/comm/tcp/facts.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 7696 | 2022-01-24 | 5.10 | Execution: facts-distrib/Install, InstallerLG 7f58a2b. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261209-224306-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0). |
-| [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | Unknown | PASS (2026-12-06) | 1913 | 1996-07-08 | Unknown | |
+| [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1913 | 1996-07-08 | Unknown | Execution: INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | Unknown | PASS (2026-12-06) | 2002 | 1996-07-08 | Unknown | |
 | [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 93 | 2026-12-02 | 20261201 | |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | Unknown | PASS (2026-12-06) | 7572 | 1998-11-25 | 1.8 | |
