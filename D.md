@@ -122,7 +122,7 @@
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | Unknown | PASS (2026-12-06) | 3266 | 1997-12-27 | 1.4 | |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2333 | 1999-01-30 | Unknown | Execution: Editor1.6/InstallEditor, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2313 | 1996-05-21 | Unknown | Execution: Gfx1.1/InstallGfx, InstallerLG d4ad6bc. Both end alike with nothing installed. |
-| [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | Unknown | PASS (2026-12-06) | 2303 | 1995-07-09 | Unknown | |
+| [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2303 | 1995-07-09 | Unknown | Execution: Prefs1.3/InstallPrefs, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | Unknown | PASS (2026-12-06) | 2268 | 1996-05-21 | Unknown | |
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | Unknown | PASS (2026-12-06) | 2286 | 1995-06-06 | Unknown | |
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3004 | 1998-04-14 | Unknown | |
