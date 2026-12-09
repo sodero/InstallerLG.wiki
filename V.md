@@ -11,7 +11,7 @@
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | Unknown | PASS (2026-12-06) | 3905 | 1996-07-26 | Unknown | |
 | [VS122](http://aminet.net/util/misc/VS122.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2645 | 1994-12-16 | Unknown | |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2035 | 1995-11-03 | Unknown | |
-| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | Unknown | PASS (2026-12-06) | 2505 | 1997-11-10 | 3.0 | |
+| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2505 | 1997-11-10 | 3.0 | |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2036 | 1996-02-10 | Unknown | |
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | Unknown | PASS (2026-12-06) | 2801 | 2002-12-15 | 37.20 | |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | Unknown | PASS (2026-12-06) | 2514 | 1996-08-30 | Unknown | |
