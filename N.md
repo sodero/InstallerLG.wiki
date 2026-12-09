@@ -58,7 +58,7 @@
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2639 | 2013-02-12 | 1.0 | Broken script and archive. It doesn't work with the CBM installer (44.10) either. Execution: ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG 40c3fbf. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Images/#?" in line 45.". |
 | [nlv103](http://aminet.net/comm/fido/nlv103.lha) | PASS (2020-02-29) | PASS (2026-12-06) | 1901 | 1994-10-25 | Unknown | |
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | Unknown | PASS (2026-12-06) | 2475 | 2002-06-26 | 2.81 | |
-| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | Unknown | PASS (2026-12-06) | 2503 | 2002-04-15 | 3.0beta | |
+| [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2503 | 2002-04-15 | 3.0beta | Execution: NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.". |
 | [nomarch-1.4.i386-aros](http://aminet.net/util/arc/nomarch-1.4.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2340 | 2021-02-03 | 1.4 | |
 | [novadock](http://aminet.net/util/wb/novadock.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 923 | 2026-12-01 | 0.7 | |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | Unknown | PASS (2026-12-06) | 2593 | 2010-11-22 | 1.3 | |
