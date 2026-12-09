@@ -40,7 +40,7 @@
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | Unknown | PASS (2026-12-06) | 2169 | 1999-07-04 | 1.1 | |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2188 | 1999-02-26 | 1.0 | |
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | Unknown | PASS (2026-12-06) | 2192 | 1999-08-31 | 1.0 | |
-| [IT_2](http://aminet.net/game/strat/IT_2.lha) | Unknown | PASS (2026-12-06) | 3317 | 1998-07-10 | Unknown | |
+| [IT_2](http://aminet.net/game/strat/IT_2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3317 | 1998-07-10 | Unknown | |
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | Unknown | PASS (2026-12-06) | 2493 | 1999-06-27 | Unknown | |
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | Unknown | PASS (2026-12-06) | 1868 | 1996-05-03 | 1.1 | |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2372 | 2000-10-17 | Unknown | |
