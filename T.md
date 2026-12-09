@@ -25,7 +25,7 @@
 | [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2195 | 1995-08-20 | Unknown | |
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 1936 | 1995-06-05 | Unknown | |
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | PASS (2020-02-21) | PASS (2026-12-06) | 1903 | 1995-06-07 | Unknown | |
-| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | Unknown | PASS (2026-12-06) | 2245 | 1998-08-05 | 2.3.1 | |
+| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2245 | 1998-08-05 | 2.3.1 | |
 | [TPP500](http://aminet.net/text/tex/TPP500.lha) | Unknown | PASS (2026-12-06) | 1918 | 1994-01-10 | Unknown | |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | Unknown | PASS (2026-12-06) | 2070 | 1997-04-02 | Unknown | |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | Unknown | PASS (2026-12-06) | 2036 | 1998-01-26 | 1.0 | |
