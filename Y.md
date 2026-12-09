@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3236 | 2001-05-28 | 1.0 | Execution: YAG_Genesis/Install, InstallerLG 40c3fbf. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
-| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | Unknown | PASS (2026-12-06) | 7634 | 1999-01-10 | 1.3.5 | |
+| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7634 | 1999-01-10 | 1.3.5 | |
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | Unknown | PASS (2026-12-06) | 8117 | 1999-07-12 | 2.0 (Release 2) | |
 | [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | Unknown | PASS (2026-12-06) | 6958 | 2014-04-19 | 2.9p1 | |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | Unknown | PASS (2026-12-06) | 6780 | 2014-04-19 | 2.9p1 | |
