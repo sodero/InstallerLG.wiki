@@ -61,7 +61,7 @@
 | [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | Unknown | PASS (2026-12-06) | 2060 | 1997-10-27 | Unknown | |
 | [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | Unknown | PASS (2026-12-06) | 2226 | 1997-10-20 | Unknown | |
 | [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | Unknown | PASS (2026-12-06) | 2050 | 1997-10-20 | Unknown | |
-| [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | Unknown | PASS (2026-12-06) | 2032 | 1997-10-20 | Unknown | |
+| [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2032 | 1997-10-20 | Unknown | Execution: opus56sv/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | Unknown | PASS (2026-12-06) | 2243 | 1997-11-15 | Unknown | |
 | [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | Unknown | PASS (2026-12-06) | 2606 | 2008-05-23 | Unknown | |
 | [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | Unknown | PASS (2026-12-06) | 2440 | 1997-10-20 | Unknown | |
