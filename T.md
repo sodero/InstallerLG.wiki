@@ -178,7 +178,7 @@
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | Unknown | PASS (2026-12-06) | 2194 | 1994-12-20 | Unknown | |
 | [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | Unknown | PASS (2026-12-06) | 144 | 2026-12-03 | 0.11.2 | |
 | [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | Unknown | PASS (2026-12-06) | 73 | 2026-12-03 | 0.11.2 | |
-| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | Unknown | PASS (2026-12-06) | 3230 | 2010-09-18 | 3.2 (XMP 3.2.0) | |
+| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3230 | 2010-09-18 | 3.2 (XMP 3.2.0) | Execution: xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | Unknown | PASS (2026-12-06) | 2629 | 2002-10-13 | 1.00 | |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2597 | 2000-12-17 | 0.82 | |
 | [txadreader](http://aminet.net/dev/misc/txadreader.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2545 | 1996-11-11 | 4.03 | |
