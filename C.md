@@ -14,7 +14,7 @@
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7860 | 1998-06-04 | Unknown | |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7564 | 2002-03-24 | Unknown | |
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | Unknown | PASS (2026-12-06) | 7499 | 2003-01-09 | 1.0 | |
-| [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | Unknown | PASS (2026-12-06) | 8301 | 1999-02-22 | Unknown | |
+| [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8301 | 1999-02-22 | Unknown | |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | PASS (2020-03-03) | PASS (2026-12-06) | 2530 | 2020-03-03 | 1.0 | |
 | [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2654 | 1996-05-28 | Unknown | Execution: Debug_Update/InstallPatch, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2187 | 1997-12-24 | 0.771 | |
