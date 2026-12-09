@@ -111,7 +111,7 @@
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2237 | 2000-10-29 | 1.14 | |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | Unknown | PASS (2026-12-06) | 2250 | 1996-11-11 | 2.5a | |
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | Unknown | PASS (2026-12-06) | 2044 | 1999-12-14 | Unknown | |
-| [Ital301](http://aminet.net/text/misc/Ital301.lha) | Unknown | PASS (2026-12-06) | 2253 | 2001-08-05 | Unknown | |
+| [Ital301](http://aminet.net/text/misc/Ital301.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2253 | 2001-08-05 | Unknown | |
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | Unknown | PASS (2026-12-06) | 3566 | 1996-05-21 | 2.0 | |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | Unknown | PASS (2026-12-06) | 7816 | 2006-06-26 | 6.0 | |
 | [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | Unknown | Unknown (2026-12-06) | 7689 | 2006-06-26 | 6.0 | |
