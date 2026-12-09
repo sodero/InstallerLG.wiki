@@ -162,7 +162,7 @@
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | Unknown | PASS (2026-12-06) | 2528 | 1997-04-15 | Unknown | |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | Unknown | PASS (2026-12-06) | 2431 | 1995-01-30 | Unknown | |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1989 | 1996-07-13 | Unknown | Execution: DD/INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | Unknown | PASS (2026-12-06) | 1970 | 1996-09-03 | Unknown | |
+| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1970 | 1996-09-03 | Unknown | Execution: dRE!NEW_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.". |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | Unknown | PASS (2026-12-06) | 1944 | 1996-09-04 | Unknown | |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Unknown | Unknown (2026-12-06) | 2240 | 2003-05-30 | 1.2 | |
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2357 | 1998-12-24 | 3.4 | Execution: mEGA-vIEW/INSTALL, InstallerLG 0092bb1. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
