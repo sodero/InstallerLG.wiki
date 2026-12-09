@@ -252,7 +252,7 @@
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | Unknown | PASS (2026-12-06) | 6485 | 1998-12-10 | Unknown | |
 | [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | Unknown | PASS (2026-12-06) | 6132 | 1998-12-12 | Unknown | |
 | [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | Unknown | PASS (2026-12-06) | 5859 | 1998-12-08 | Unknown | |
-| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | Unknown | PASS (2026-12-06) | 2159 | 1996-12-29 | Unknown | |
+| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2159 | 1996-12-29 | Unknown | |
 | [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2153 | 1997-12-03 | Unknown | |
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2539 | 1998-10-25 | 2.0 | |
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2854 | 2002-06-16 | Unknown | |
