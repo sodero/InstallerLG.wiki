@@ -321,7 +321,7 @@
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | Unknown | PASS (2026-12-06) | 2206 | 1998-02-25 | Unknown | |
 | [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | Unknown | PASS (2026-12-06) | 2342 | 1998-02-17 | Unknown | |
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | Unknown | PASS (2026-12-06) | 2759 | 1998-03-17 | 1.0 (als.library 6.12) | |
-| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | Unknown | PASS (2026-12-06) | 2159 | 2002-05-05 | 3.0.20 | |
+| [mp32html](http://aminet.net/mus/misc/mp32html.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2159 | 2002-05-05 | 3.0.20 | Execution: MP3-2-HTML/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 19.". |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | Unknown | PASS (2026-12-06) | 2044 | 2002-04-21 | Unknown | |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Unknown | Unknown (2026-12-06) | 2298 | 2000-05-17 | Unknown | |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | Unknown | PASS (2026-12-06) | 2028 | 1997-08-22 | 2.1 | |
