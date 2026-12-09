@@ -277,7 +277,7 @@
 | [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7434 | 1995-12-07 | Unknown | Execution: Install_AmiWinUpd, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 7976 | 1995-12-07 | Unknown | |
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7691 | 1995-12-07 | Unknown | Execution: Install_AmiWinUpd, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | Unknown | PASS (2026-12-06) | 7498 | 1995-09-12 | Unknown | |
+| [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7498 | 1995-09-12 | Unknown | Execution: Install_AmiWinSASC, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | Unknown | PASS (2026-12-06) | 7545 | 2010-11-13 | 1.0 | |
 | [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | PASS (2020-05-10) | PASS (2026-12-06) | 10099 | 2004-02-15 | Unknown | |
 | [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7177 | 1999-03-24 | Version 1.3 | |
