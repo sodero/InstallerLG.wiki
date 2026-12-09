@@ -87,7 +87,7 @@
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2282 | 1999-11-05 | 0.95b | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2542 | 2000-03-22 | 1.2 | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2632 | 2003-09-21 | 1.1 | |
-| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | Unknown | PASS (2026-12-06) | 2169 | 1995-12-05 | Unknown | |
+| [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2169 | 1995-12-05 | Unknown | Execution: GolDICE/Install, InstallerLG 2e47acd. Both end alike with nothing installed. |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2149 | 1994-05-19 | Unknown | |
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | Unknown | FAIL (2026-12-06) | 1958 | 2023-02-02 | 1.4 | Syntax: Rozpakuj line 215: one ')' too many. |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2636 | 1998-01-09 | Unknown | |
