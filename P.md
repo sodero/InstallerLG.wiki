@@ -246,7 +246,7 @@
 | [protris](http://aminet.net/game/wb/protris.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2518 | 1994-06-23 | Unknown | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | Unknown | PASS (2026-12-06) | 2071 | 1995-02-18 | 42.50 | |
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | Unknown | PASS (2026-12-06) | 2214 | 2005-10-01 | 39.36 | |
-| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | Unknown | PASS (2026-12-06) | 1768 | 2000-01-04 | Unknown | |
+| [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1768 | 2000-01-04 | Unknown | Execution: Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PrintManager" in line 80.". |
 | [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | Unknown | PASS (2026-12-06) | 1906 | 2023-05-08 | Unknown | |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | Unknown | PASS (2026-12-06) | 2063 | 1994-10-12 | Unknown | |
 | [ps3b3](http://aminet.net/text/dtp/ps3b3.lha) | Unknown | PASS (2026-12-06) | 1898 | 2023-05-08 | Unknown | |
