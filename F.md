@@ -140,7 +140,7 @@
 | [facts](http://aminet.net/comm/tcp/facts.lha) | Unknown | PASS (2026-12-06) | 7696 | 2022-01-24 | 5.10 | |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | Unknown | PASS (2026-12-06) | 1913 | 1996-07-08 | Unknown | |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | Unknown | PASS (2026-12-06) | 2002 | 1996-07-08 | Unknown | |
-| [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | Unknown | PASS (2026-12-06) | 93 | 2026-12-02 | 20261201 | |
+| [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 93 | 2026-12-02 | 20261201 | |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | Unknown | PASS (2026-12-06) | 7572 | 1998-11-25 | 1.8 | |
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7799 | 2001-09-14 | 3.4 | |
 | [fda](http://aminet.net/disk/cache/fda.lha) | Unknown | PASS (2026-12-06) | 8537 | 2001-09-14 | 3.4 | |
