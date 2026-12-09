@@ -355,7 +355,7 @@
 | [srec](http://aminet.net/gfx/misc/srec.lha) | PASS (2020-07-09) | PASS (2026-12-06) | 3862 | 2016-11-17 | 2.6 | |
 | [ssh2fs.i386-aros](http://aminet.net/disk/misc/ssh2fs.i386-aros.lha) | Unknown | PASS (2026-12-06) | 1977 | 2023-06-30 | 53.1 | |
 | [ssh2fs.m68k-amigaos](http://aminet.net/disk/misc/ssh2fs.m68k-amigaos.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2267 | 2023-06-30 | 53.1 | |
-| [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | Unknown | PASS (2026-12-06) | 16838 | 1998-04-06 | Unknown | |
+| [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 16838 | 1998-04-06 | Unknown | |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2809 | 2002-04-15 | Unknown | Execution: Spidersoft_Utilities/Install_Utils, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Spidersoft_Utilities:" in line 39.". |
 | [st2iff.i386-aros](http://aminet.net/gfx/conv/st2iff.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2133 | 2020-11-03 | 1.1 | |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | Unknown | PASS (2026-12-06) | 2074 | 1996-10-10 | Unknown | |
