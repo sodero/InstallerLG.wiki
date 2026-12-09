@@ -44,5 +44,5 @@
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2030 | 1996-06-24 | v1.0 - first public release | |
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | Unknown | PASS (2026-12-06) | 1935 | 1998-01-23 | Unknown | |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2550 | 1994-01-21 | Unknown | |
-| [org11](http://aminet.net/biz/misc/org11.lha) | Unknown | PASS (2026-12-06) | 2493 | 1996-01-03 | Unknown | |
+| [org11](http://aminet.net/biz/misc/org11.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2493 | 1996-01-03 | Unknown | Execution: Org1.1Update/Install-Organizer1.1, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [organize](http://aminet.net/biz/misc/organize.lha) | Unknown | PASS (2026-12-06) | 2417 | 1995-05-25 | Unknown | |
