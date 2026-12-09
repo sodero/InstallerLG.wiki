@@ -119,7 +119,7 @@
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | Unknown | PASS (2026-12-06) | 7122 | 1998-10-13 | Unknown | |
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | Unknown | PASS (2026-12-06) | 2464 | 1996-11-08 | Unknown | |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | Unknown | PASS (2026-12-06) | 3083 | 2012-12-29 | 1.9.3r1 | |
-| [runargs](http://aminet.net/util/wb/runargs.lha) | Unknown | PASS (2026-12-06) | 2597 | 2002-01-20 | 3.2 | |
+| [runargs](http://aminet.net/util/wb/runargs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2597 | 2002-01-20 | 3.2 | Execution: RunArgs/Install, InstallerLG 2e47acd. Both end alike with nothing installed. |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3485 | 2006-02-03 | 17.4 | |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2395 | 2006-02-03 | 14.3 | |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2335 | 2006-02-03 | 2.0 | |
