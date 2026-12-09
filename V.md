@@ -16,7 +16,7 @@
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | Unknown | PASS (2026-12-06) | 2801 | 2002-12-15 | 37.20 | |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | Unknown | PASS (2026-12-06) | 2514 | 1996-08-30 | Unknown | |
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1937 | 1995-05-12 | Unknown | |
-| [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | Unknown | PASS (2026-12-06) | 2014 | 1996-03-27 | Unknown | |
+| [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2014 | 1996-03-27 | Unknown | Execution: Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [Verbes](http://aminet.net/misc/edu/Verbes.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2374 | 1996-03-09 | 1.7 | |
 | [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2426 | 1997-10-13 | 1.1 | |
 | [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2162 | 2000-01-12 | 1.7a | |
