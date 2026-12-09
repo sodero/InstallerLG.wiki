@@ -157,5 +157,5 @@
 | [irslave](http://aminet.net/util/misc/irslave.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2253 | 1997-04-04 | 2.00 | |
 | [isomount](http://aminet.net/util/rexx/isomount.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8234 | 2026-07-26 | 3.3.9 | |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | Unknown | Unknown (2026-12-06) | 1964 | 1992-11-20 | Unknown | |
-| [itacats](http://aminet.net/util/misc/itacats.lha) | Unknown | PASS (2026-12-06) | 2294 | 1997-04-09 | 1.5 | |
+| [itacats](http://aminet.net/util/misc/itacats.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2294 | 1997-04-09 | 1.5 | Execution: Installa ItaCats, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "CT:" in line 135.". |
 | [ivdemo](http://aminet.net/gfx/misc/ivdemo.lha) | Unknown | PASS (2026-12-06) | 2067 | 2020-08-15 | Unknown | |
