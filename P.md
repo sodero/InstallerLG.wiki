@@ -152,7 +152,7 @@
 | [parserutils](http://aminet.net/util/libs/parserutils.lha) | Unknown | PASS (2026-12-06) | 2605 | 2012-04-08 | 1.5 (0.1.1) | |
 | [pasmo](http://aminet.net/dev/cross/pasmo.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 3094 | 2010-10-17 | 0.6.0.20070113.0 | |
 | [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | Unknown | PASS (2026-12-06) | 1856 | 1995-06-20 | Unknown | |
-| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | Unknown | PASS (2026-12-06) | 2156 | 1997-05-12 | Unknown | |
+| [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2156 | 1997-05-12 | Unknown | |
 | [pbill36](http://aminet.net/comm/misc/pbill36.lha) | Unknown | PASS (2026-12-06) | 2153 | 1997-12-30 | Unknown | |
 | [pccard](http://aminet.net/util/libs/pccard.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5733 | 2024-12-24 | 2.2 | |
 | [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | Unknown | PASS (2026-12-06) | 2163 | 1996-05-26 | 1.00 Beta | |
