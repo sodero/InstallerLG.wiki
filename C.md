@@ -167,7 +167,7 @@
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | Unknown | PASS (2026-12-06) | 2639 | 1998-12-31 | 1.78 | |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | Unknown | PASS (2026-12-06) | 2656 | 1998-12-31 | 1.78 | |
 | [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | Unknown | PASS (2026-12-06) | 7419 | 1997-03-30 | Unknown | |
-| [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | Unknown | PASS (2026-12-06) | 7423 | 1997-06-08 | Unknown | |
+| [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7423 | 1997-06-08 | Unknown | Execution: cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the same results. |
 | [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | Unknown | PASS (2026-12-06) | 3022 | 1999-03-05 | Unknown | |
 | [Czech](http://aminet.net/text/misc/Czech.lha) | Unknown | PASS (2026-12-06) | 2101 | 1997-10-27 | 1.0 | |
 | [calculus](http://aminet.net/misc/math/calculus.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7880 | 2003-11-02 | Unknown | Execution: Install_Calculus, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Calculus_0:Macro" in line 223.". |
