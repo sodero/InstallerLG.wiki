@@ -260,7 +260,7 @@
 | [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 2149 | 1998-01-07 | 2.3 | |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | Unknown | PASS (2026-12-06) | 2593 | 1996-01-28 | 1.4 | |
 | [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | Unknown | PASS (2026-12-06) | 2487 | 1996-12-29 | 1.0 | |
-| [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | Unknown | PASS (2026-12-06) | 9561 | 2001-03-10 | Unknown | |
+| [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9561 | 2001-03-10 | Unknown | Execution: AmiSlate-Source/Install/Install_AmiSlate, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmiSlate" in line 31.". |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 7235 | 2003-03-08 | 0.64 | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | Unknown | PASS (2026-12-06) | 2711 | 2003-01-25 | Unknown | |
 | [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 6987 | 2001-12-17 | 0.94 | |
