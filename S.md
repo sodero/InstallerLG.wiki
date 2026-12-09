@@ -223,7 +223,7 @@
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | Unknown | PASS (2026-12-06) | 2489 | 1997-04-27 | Unknown | |
 | [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | Unknown | PASS (2026-12-06) | 2713 | 1997-03-20 | 2.0 | |
 | [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | Unknown | PASS (2026-12-06) | 2933 | 1996-08-17 | 1.1 | |
-| [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | Unknown | PASS (2026-12-06) | 2763 | 1997-04-06 | 42.10 beta (20.03.1997) | |
+| [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2763 | 1997-04-06 | 42.10 beta (20.03.1997) | Execution: stormamiga_lib-V42_10/HD-Installer_script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "stormamiga_C++_startups.o" in line 283.". |
 | [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2568 | 1997-03-19 | 2.1 | Execution: Mui-Class-Lib/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "StormC:Include/TWiClasses" in line 294.". |
 | [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | Unknown | PASS (2026-12-06) | 3003 | 2006-01-23 | Unknown | |
 | [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | Unknown | PASS (2026-12-06) | 2778 | 2006-01-23 | Unknown | |
