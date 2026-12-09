@@ -124,7 +124,7 @@
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 4350 | 1999-02-07 | Unknown | |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2436 | 1998-02-16 | Unknown | |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2055 | 1995-07-20 | Unknown | |
-| [SetDST](http://aminet.net/util/time/SetDST.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7609 | 2001-03-24 | 1.9 | |
+| [SetDST](http://aminet.net/util/time/SetDST.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7609 | 2001-03-24 | 1.9 | |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | Unknown | PASS (2026-12-06) | 2023 | 2005-05-28 | 1.0 | |
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | Unknown | PASS (2026-12-06) | 2055 | 1998-07-09 | 1.1 | |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | Unknown | PASS (2026-12-06) | 1997 | 1998-07-09 | 1.1 | |
