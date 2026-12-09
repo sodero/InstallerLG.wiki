@@ -28,7 +28,7 @@
 | [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 359 | 2026-12-02 | 1.3 | |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | PASS (2022-03-28) | Unknown | | | Unknown | |
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | Unknown | PASS (2026-12-06) | 6709 | 2001-04-19 | 0.9 | |
-| [DITO41](http://aminet.net/misc/edu/DITO41.lha) | Unknown | PASS (2026-12-06) | 6849 | 1997-01-24 | 4.1.0 | |
+| [DITO41](http://aminet.net/misc/edu/DITO41.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6849 | 1997-01-24 | 4.1.0 | |
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7197 | 1997-02-08 | 4.1.2 | |
 | [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown | Unknown (2026-12-06) | 2218 | 1997-12-06 | Unknown | |
 | [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown | Unknown (2026-12-06) | 1955 | 1997-12-06 | Unknown | |
