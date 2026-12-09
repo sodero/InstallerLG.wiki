@@ -15,7 +15,7 @@
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | PASS (2019-04-22) | PASS (2026-12-06) | | | Unknown | |
 | [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2321 | 1998-04-07 | Unknown | |
 | [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2507 | 2018-07-04 | 1.0 | Execution: ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed. |
-| [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | Unknown | PASS (2026-12-06) | 2955 | 2018-09-02 | 1.3 | |
+| [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2955 | 2018-09-02 | 1.3 | Execution: ICFDesert_fix/Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | Unknown | PASS (2026-12-06) | 2997 | 1999-04-20 | 1.01 | |
 | [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 2650 | 2020-03-16 | 1.0 | |
 | [ICS](http://aminet.net/driver/other/ICS.lha) | Unknown | PASS (2026-12-06) | 4097 | 2002-07-31 | 2.03 LE | |
