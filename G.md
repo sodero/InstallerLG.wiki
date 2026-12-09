@@ -71,7 +71,7 @@
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 6765 | 1996-11-29 | Unknown | Execution: GetNET/Install GetNET, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [GetPayed](http://aminet.net/biz/misc/GetPayed.lha) | PASS (2020-04-14) | PASS (2026-12-06) | 2258 | 1998-05-30 | 1.1 | |
 | [GetSize](http://aminet.net/util/cli/GetSize.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2130 | 1996-11-26 | 40.4 | |
-| [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | Unknown | PASS (2026-12-06) | 2134 | 1996-05-03 | 4.00 | |
+| [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2134 | 1996-05-03 | 4.00 | Execution: GetVer/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 204.". |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | Unknown | PASS (2026-12-06) | 2160 | 2002-01-27 | 1.0 | |
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1817 | 2023-09-21 | 54.0 | |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 574 | 2026-10-13 | 0.2 | |
