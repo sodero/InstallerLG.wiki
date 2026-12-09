@@ -151,7 +151,7 @@
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | Unknown | PASS (2026-12-06) | 16728 | 2026-10-07 | 3.4.0 | |
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 971 | 2026-03-30 | 0.8.3 | |
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | Unknown | PASS (2026-12-06) | 290 | 2026-10-13 | 1.0 | |
-| [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | Unknown | PASS (2026-12-06) | 3094 | 2024-01-03 | 5.6.0 | |
+| [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3094 | 2024-01-03 | 5.6.0 | |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | Unknown | PASS (2026-12-06) | 3060 | 2024-03-02 | Unknown | |
 | [ApAssist.adf](http://aminet.net/text/hyper/ApAssist.adf) | Unknown | PASS (2026-12-09) | 6910 | 2008-06-10 | Unknown | |
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | Unknown | PASS (2026-12-06) | 5029 | 2021-01-21 | 2.03 | |
