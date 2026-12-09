@@ -80,7 +80,7 @@
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2480 | 1998-09-24 | Unknown | Execution: webPlug_1.45/install/Install_webPlug.si, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2840 | 2000-05-25 | 1.45 freeware | Execution: webplug_1.45/install/Install_webPlug, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2458 | 2003-08-24 | 2.01.10 | |
-| [webalizer](http://aminet.net/util/cli/webalizer.lha) | Unknown | PASS (2026-12-06) | 2434 | 2003-08-24 | 2.01.10 | |
+| [webalizer](http://aminet.net/util/cli/webalizer.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2434 | 2003-08-24 | 2.01.10 | |
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2539 | 1999-02-08 | Release II Version 0.5 (beta) | |
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4175 | 2012-09-26 | 1.6 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WebP.info (content 8331 -> 8327 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6671 | 2012-09-26 | 4.1 | |
