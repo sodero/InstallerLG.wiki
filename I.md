@@ -131,7 +131,7 @@
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | Unknown | PASS (2026-12-06) | 5973 | 1995-10-28 | Unknown | |
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | Unknown | PASS (2026-12-06) | 3975 | 2024-09-28 | 0.12 | |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-AddOn-ODS.lha) | Unknown | PASS (2026-12-06) | 8921 | 2024-09-28 | 0.40 | |
-| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | Unknown | PASS (2026-12-06) | 7552 | 2017-03-05 | Beta 1 | |
+| [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 7552 | 2017-03-05 | Beta 1 | Execution: ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:ignition/ignition.info (content 872 -> 871 bytes). |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | Unknown | PASS (2026-12-06) | 8466 | 2026-10-31 | 1.31 | |
 | [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | Unknown | PASS (2026-12-06) | 1942 | 1995-09-24 | Unknown | |
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2025 | 2001-10-11 | 2.4 | |
