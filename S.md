@@ -152,7 +152,7 @@
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2083 | 1997-12-24 | 1.7 | Execution: SCDPlayer/Install, InstallerLG d4ad6bc. PASS by design. Line 284 is (copyfiles (source "SCDPLyrics.rexx") (dest #toal_dir) ...), and #toal_dir, a typo for #total_dir, is never set. Commodore's Installer 43.3 stops there with "DEST: String argument expected in line 284."; InstallerLG takes the unset variable without an error and goes on, so only it installs C:Delay and, in Work:SCDPlayer, the guides, catalogs, images and ARexx scripts. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). As in Netface. |
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2536 | 1998-10-21 | Unknown | |
 | [SkinPatch](http://aminet.net/util/wb/SkinPatch.lha) | Unknown | PASS (2026-12-06) | 265 | 2026-11-23 | 1.3 | |
-| [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | Unknown | PASS (2026-12-06) | 2863 | 2006-12-22 | 2.2 | |
+| [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2863 | 2006-12-22 | 2.2 | |
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | Unknown | PASS (2026-12-06) | 2070 | 1995-05-02 | 1.16 | |
 | [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | Unknown | PASS (2026-12-06) | 2052 | 1997-02-24 | 3.1 | |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | Unknown | PASS (2026-12-06) | 2037 | 1997-02-24 | 1.3 | |
