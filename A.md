@@ -10,7 +10,7 @@
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 12256 | 1998-12-27 | 4.2 Release | |
 | [AAText](http://aminet.net/util/wb/AAText.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1800 | 2026-11-15 | 0.47 | |
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | PASS (2020-03-19) | PASS (2026-12-06) | 12109 | 1997-02-07 | 3.0 (29.1.1997) | |
-| [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | Unknown | PASS (2026-12-06) | 9195 | 2020-05-17 | Unknown | |
+| [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9195 | 2020-05-17 | Unknown | Execution: AB3DTrainer/AB3DTrainer/Install_AB3DTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ABBS340_999](http://aminet.net/comm/bbs/ABBS340_999.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 299 | 2026-11-03 | 3.4 | |
 | [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | Unknown | PASS (2026-12-06) | 298 | 2026-11-08 | 3.4.2 | |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 11456 | 1995-02-14 | Unknown | |
