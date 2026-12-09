@@ -113,7 +113,7 @@
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 12150 | 2000-08-07 | V2.32 (06-Aug-00) | Execution: DeliTracker_II/Install-DT_II, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Prefs/Env-Archive/DELICONFIG (30 bytes ----rwed); only in A Work:DeliTracker_II/DELICONFIG (dir ----rwed); only in B RAM:T/UnPack (33528 bytes ----rwed); only in A ENV:DELICONFIG (30 bytes ----rwed); only in B ENV:DELICONFIG.A09424 (30 bytes ----rwed). |
 | Deluxe Music 2 | PASS (2019-11-11) | Unknown | | | Unknown | Full version. The Aminet archive lacks an installer |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3379 | 2006-05-22 | 2.43 | |
-| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | Unknown | PASS (2026-12-06) | 7860 | 2002-05-25 | Unknown | |
+| [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7860 | 2002-05-25 | Unknown | |
 | [Detris](http://aminet.net/game/wb/Detris.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2908 | 2002-06-02 | 3.2beta3 | |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | Unknown | PASS (2026-12-06) | 2914 | 2021-01-25 | 1.3 | |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2148 | 1995-11-05 | Unknown | Execution: Deverb1.0/InstallDeverb, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Deverb10.doc" in line 33.". |
