@@ -142,7 +142,7 @@
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | Unknown | PASS (2026-12-06) | 2422 | 2001-06-12 | 2.32 | |
 | [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | Unknown | PASS (2026-12-06) | 2436 | 2000-09-11 | 1.60 | |
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | Unknown | PASS (2026-12-06) | 2024 | 2002-01-03 | Unknown | |
-| [Python152](http://aminet.net/dev/lang/Python152.lha) | Unknown | PASS (2026-12-06) | 2639 | 1999-10-30 | Unknown | |
+| [Python152](http://aminet.net/dev/lang/Python152.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2639 | 1999-10-30 | Unknown | |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | Unknown | PASS (2026-12-06) | 2783 | 2000-10-15 | Unknown | |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 4078 | 2000-10-31 | Unknown | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | Unknown | PASS (2026-12-06) | 3504 | 2006-05-29 | 1.4 | |
