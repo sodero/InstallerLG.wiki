@@ -18,7 +18,7 @@
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | Unknown | PASS (2026-12-06) | 2601 | 1996-08-21 | 2.12 | |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2308 | 1997-09-16 | Unknown | |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | PASS (2020-03-18) | PASS (2026-12-06) | 2474 | 2007-01-01 | 2.3 | |
-| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | Unknown | PASS (2026-12-06) | 3961 | 1997-07-04 | Unknown | |
+| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3961 | 1997-07-04 | Unknown | Execution: TGuestbook/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.". |
 | [THE2](http://aminet.net/util/wb/THE2.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3956 | 2013-01-05 | 2.2 | |
 | [THE](http://aminet.net/util/wb/THE.lha) | Unknown | PASS (2026-12-06) | 3177 | 2000-04-10 | 1.4 | |
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3035 | 1996-05-21 | Unknown | |
