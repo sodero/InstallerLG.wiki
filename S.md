@@ -187,7 +187,7 @@
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2750 | 1997-05-12 | Unknown | |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2063 | 1996-08-10 | 1.1 | |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2415 | 1997-06-06 | 1.2 | |
-| [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | Unknown | PASS (2026-12-06) | 2428 | 1997-12-21 | Unknown | |
+| [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2428 | 1997-12-21 | Unknown | Execution: SouthTyrolAnim/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | Unknown | PASS (2026-12-06) | 2481 | 2013-09-09 | 6.21 | |
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2530 | 2013-09-09 | 6.21 | Execution: SpamFryerSMRX/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2446 | 2013-09-09 | 6.21 | Execution: SpamFryerTHOR/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
