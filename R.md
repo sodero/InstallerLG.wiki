@@ -99,7 +99,7 @@
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | PASS (2019-09-09) | PASS (2026-12-06) | 6519 | 2002-11-24 | Unknown | |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2251 | 1999-05-20 | Unknown | |
 | [rebound](http://aminet.net/game/actio/rebound.lha) | Unknown | PASS (2026-12-06) | 2712 | 1997-04-24 | Unknown | |
-| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | Unknown | PASS (2026-12-06) | 2027 | 1996-03-07 | Unknown | |
+| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2027 | 1996-03-07 | Unknown | Execution: Ref3install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.". |
 | [remote](http://aminet.net/dev/c/remote.lha) | Unknown | PASS (2026-12-06) | 2488 | 1997-10-11 | RA 1.0 (BETA) | |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | Unknown | PASS (2026-12-06) | 2800 | 2012-09-25 | 1.2 | |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | Unknown | PASS (2026-12-06) | 6607 | 1996-03-08 | Unknown | |
