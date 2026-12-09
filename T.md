@@ -27,7 +27,7 @@
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | PASS (2020-02-21) | PASS (2026-12-06) | 1903 | 1995-06-07 | Unknown | |
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2245 | 1998-08-05 | 2.3.1 | |
 | [TPP500](http://aminet.net/text/tex/TPP500.lha) | Unknown | PASS (2026-12-06) | 1918 | 1994-01-10 | Unknown | |
-| [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | Unknown | PASS (2026-12-06) | 2070 | 1997-04-02 | Unknown | |
+| [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2070 | 1997-04-02 | Unknown | Execution: DComment1.10p/DComment.Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | Unknown | PASS (2026-12-06) | 2036 | 1998-01-26 | 1.0 | |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | Unknown | PASS (2026-12-06) | 2222 | 1995-11-14 | Unknown | |
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3016 | 2023-05-14 | 2.0 | |
