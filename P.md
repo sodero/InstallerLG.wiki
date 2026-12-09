@@ -145,7 +145,7 @@
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2639 | 1999-10-30 | Unknown | |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | Unknown | PASS (2026-12-06) | 2783 | 2000-10-15 | Unknown | |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 4078 | 2000-10-31 | Unknown | |
-| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | Unknown | PASS (2026-12-06) | 3504 | 2006-05-29 | 1.4 | |
+| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3504 | 2006-05-29 | 1.4 | |
 | [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | Unknown | PASS (2026-12-06) | 1936 | 2000-01-16 | Unknown | |
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2677 | 1996-02-06 | 1.02 | |
 | [parent](http://aminet.net/util/dopus/parent.lha) | Unknown | PASS (2026-12-06) | 2366 | 2002-11-06 | 1.1 | |
