@@ -349,7 +349,7 @@
 | [muicd](http://aminet.net/disk/cdrom/muicd.lha) | Unknown | FAIL (2026-12-06) | 2510 | 1998-09-30 | 1.13 | Syntax: Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select). |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2790 | 2002-06-16 | Unknown | Execution: MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 94.". |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2239 | 2002-06-16 | Unknown | Execution: MUINList.MiamiPanel/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.". |
-| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | Unknown | PASS (2026-12-06) | 2599 | 2006-02-03 | 12.3 | |
+| [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2599 | 2006-02-03 | 12.3 | Execution: MUINList.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.". |
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2793 | 2006-02-03 | 12.8 | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | Unknown | PASS (2026-12-06) | 2990 | 2006-02-03 | 12.8 | |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | Unknown | PASS (2026-12-06) | 2358 | 2005-07-10 | 4.07 | |
