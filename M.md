@@ -335,7 +335,7 @@
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | Unknown | PASS (2026-12-06) | 2039 | 1996-12-02 | 1.1 | |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2016 | 1994-09-28 | Unknown | |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2314 | 1996-03-27 | Unknown | |
-| [mtool22](http://aminet.net/util/dir/mtool22.lha) | Unknown | PASS (2026-12-06) | 2745 | 1997-01-11 | Unknown | |
+| [mtool22](http://aminet.net/util/dir/mtool22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2745 | 1997-01-11 | Unknown | |
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1919 | 1995-04-28 | Unknown | |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | Unknown | PASS (2026-12-06) | 2258 | 1999-11-17 | Unknown | |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2055 | 1995-05-03 | Unknown | |
