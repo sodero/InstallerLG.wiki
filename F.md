@@ -118,7 +118,7 @@
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | Unknown | PASS (2026-12-06) | 2250 | 1998-09-26 | 1.02 | |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | PASS (2020-03-10) | PASS (2026-12-06) | 2567 | 2020-03-10 | 1.0 | |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | Unknown | PASS (2026-12-06) | 3429 | 2001-12-15 | Unknown | |
-| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | Unknown | PASS (2026-12-06) | 2262 | 2000-11-08 | Unknown | |
+| [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2262 | 2000-11-08 | Unknown | |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | Unknown | PASS (2026-12-06) | 2769 | 1998-07-18 | 0.8 | |
 | [French](http://aminet.net/text/misc/French.lha) | Unknown | PASS (2026-12-06) | 2144 | 1996-05-03 | 1.1 | |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | Unknown | PASS (2026-12-06) | 3105 | 1996-11-20 | 2.0 | |
