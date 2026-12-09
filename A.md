@@ -439,7 +439,7 @@
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3426 | 2003-06-22 | Unknown | |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7686 | 1998-04-18 | 1.0 | |
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | Unknown | PASS (2026-12-06) | 3221 | 1998-07-09 | Unknown | |
-| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | Unknown | PASS (2026-12-06) | 8871 | 1996-12-18 | Unknown | |
+| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 8871 | 1996-12-18 | Unknown | Execution: APurify/APurify-Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:S/APurify-UnInstall.tmp (protection -s--rwed -> ----rwed). |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | Unknown | PASS (2026-12-06) | 9033 | 1997-04-07 | 2.6 | |
 | [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | Unknown | PASS (2026-12-06) | 8943 | 1997-04-09 | 2.8 | |
 | [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | Unknown | PASS (2026-12-06) | 9019 | 1997-05-15 | 2.9 | |
