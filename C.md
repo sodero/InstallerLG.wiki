@@ -207,7 +207,7 @@
 | [clipper](http://aminet.net/util/wb/clipper.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2794 | 2000-04-10 | 5.6 (09/04/2000) | |
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2319 | 1994-11-11 | Unknown | |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | Unknown | PASS (2026-12-06) | 2091 | 1997-10-05 | Unknown | |
-| [cnet5demo](http://aminet.net/comm/cnet/cnet5demo.lha) | Unknown | PASS (2026-12-06) | 2342 | 1999-03-24 | Unknown | |
+| [cnet5demo](http://aminet.net/comm/cnet/cnet5demo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2342 | 1999-03-24 | Unknown | |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 1895 | 1995-09-07 | Unknown | |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | PASS (2018-10-25) | Unknown | | | Unknown | |
 | [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | Unknown | PASS (2026-12-06) | 5649 | 2024-02-28 | 6.22 | |
