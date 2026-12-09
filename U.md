@@ -42,7 +42,7 @@
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | Unknown | Unknown (2026-12-06) | 1976 | 1994-05-19 | Unknown | |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | Unknown | PASS (2026-12-06) | 1815 | 1999-02-22 | 1.0 | |
 | [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | Unknown | PASS (2026-12-06) | 1863 | 1996-03-25 | 0.12 | |
-| [umszco](http://aminet.net/comm/ums/umszco.lha) | Unknown | PASS (2026-12-06) | 1801 | 1998-04-12 | 1.4 | |
+| [umszco](http://aminet.net/comm/ums/umszco.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1801 | 1998-04-12 | 1.4 | Execution: UMS/Install/Install_UMSZCo, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2427 | 1999-07-20 | Unknown | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | Unknown | Unknown (2026-12-06) | 2192 | 1994-12-08 | Unknown | |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1708 | 1998-12-10 | 1.0 | Execution: Univ_of_Agr_Install/Univ_of_Agr_Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
