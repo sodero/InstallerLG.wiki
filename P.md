@@ -12,7 +12,7 @@
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | Unknown | PASS (2026-12-06) | 2688 | 1997-05-13 | Unknown | |
 | [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | Unknown | PASS (2026-12-06) | 2716 | 1997-10-19 | Unknown | |
 | [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | Unknown | PASS (2026-12-06) | 2874 | 1998-03-20 | Unknown | |
-| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | Unknown | PASS (2026-12-06) | 8050 | 1996-05-29 | Unknown | |
+| [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8050 | 1996-05-29 | Unknown | Execution: PC2Am/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [PCCardInfo](http://aminet.net/util/misc/PCCardInfo.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2573 | 2024-12-24 | 1.2 | |
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2788 | 2001-08-18 | 44.3 | |
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 3050 | 2002-03-31 | 43.14a | |
