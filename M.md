@@ -359,7 +359,7 @@
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | Unknown | PASS (2026-12-06) | 788 | 2006-11-26 | 1.3.2 | |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2710 | 1994-01-05 | Unknown | |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2529 | 1997-06-11 | Unknown | |
-| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | Unknown | PASS (2026-12-06) | 1839 | 1997-12-10 | 1.32 free | |
+| [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1839 | 1997-12-10 | 1.32 free | Execution: MVMail_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.". |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | Unknown | PASS (2026-12-06) | 2116 | 1996-07-15 | Unknown | |
 | [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | Unknown | PASS (2026-12-06) | 2378 | 2005-03-14 | 1.0 | |
 | [mykinf](http://aminet.net/util/cli/mykinf.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2089 | 1995-06-25 | Unknown | |
