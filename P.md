@@ -173,7 +173,7 @@
 | [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | Unknown | PASS (2026-12-06) | 2008 | 1996-11-11 | Unknown | |
 | [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | Unknown | PASS (2026-12-06) | 1944 | 1996-07-22 | Unknown | |
 | [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | Unknown | PASS (2026-12-06) | 2013 | 1996-07-22 | Unknown | |
-| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | Unknown | PASS (2026-12-06) | 2013 | 1996-07-22 | Unknown | |
+| [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2013 | 1996-07-22 | Unknown | Execution: 3.1beta2/Install-Beta2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | Unknown | PASS (2026-12-06) | 2081 | 1996-08-07 | Unknown | |
 | [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | Unknown | PASS (2026-12-06) | 1989 | 1996-08-17 | Unknown | |
 | [pgs31b42](http://aminet.net/text/dtp/pgs31b42.lha) | Unknown | PASS (2026-12-06) | 1998 | 1996-08-17 | Unknown | |
