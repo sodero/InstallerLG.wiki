@@ -71,7 +71,7 @@
 | [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 7921 | 1996-04-30 | Unknown | |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | Unknown | PASS (2026-12-06) | 8021 | 1996-03-04 | Unknown | |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7570 | 1996-02-10 | Unknown | Execution: Install_English, InstallerLG 0092bb1. Both end alike and leave the same results. |
-| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | Unknown | PASS (2026-12-06) | 10259 | 1995-10-06 | V3.09 | |
+| [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | FAIL (2026-12-09) | PASS (2026-12-06) | 10259 | 1995-10-06 | V3.09 | Execution: BrowserII_v3_09/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Libs/RexxDosSupport.library (8636 bytes ----rwed); changed System:WBStartup/BrowserII.info (content 1754 -> 1752 bytes). |
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2974 | 1999-08-12 | 3.4 | |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8870 | 1996-12-30 | 1.0 | |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | PASS (2020-05-09) | PASS (2026-12-06) | 7952 | 1998-12-13 | 2.20 | |
