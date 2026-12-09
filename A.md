@@ -193,7 +193,7 @@
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2620 | 1999-08-28 | 1.03 | Execution: Install-Aweb2Miami, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | Unknown | PASS (2026-12-06) | 3826 | 1998-01-24 | 3.1 | |
 | [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | Unknown | PASS (2026-12-06) | 2662 | 1998-03-08 | 1.2 | |
-| [AWeb](http://aminet.net/comm/www/AWeb.lha) | Unknown | PASS (2026-12-06) | 6635 | 1998-07-16 | 3.2DEMO | |
+| [AWeb](http://aminet.net/comm/www/AWeb.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6635 | 1998-07-16 | 3.2DEMO | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order). |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | Unknown | PASS (2026-12-06) | 8097 | 1996-02-27 | Unknown | |
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9506 | 1997-12-24 | Unknown | |
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 2591 | 2001-01-09 | 1.05ß | |
