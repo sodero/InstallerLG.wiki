@@ -148,7 +148,7 @@
 | [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2127 | 2000-10-09 | Unknown | |
 | [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | Unknown | PASS (2026-12-06) | 2086 | 2000-04-07 | Unknown | |
 | [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2069 | 2000-04-07 | Unknown | |
-| [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | Unknown | PASS (2026-12-06) | 2011 | 1998-02-23 | Unknown | |
+| [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2011 | 1998-02-23 | Unknown | Execution: HD_INSTALL, InstallerLG d741022. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CF:" in line 41.". |
 | [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | Unknown | PASS (2026-12-06) | 9704 | 2008-12-05 | 41.22/r71 | |
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | Unknown | PASS (2026-12-06) | 8465 | 2008-12-05 | 42.7/r4 | |
 | [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | Unknown | PASS (2026-12-06) | 9038 | 2008-12-05 | 42.7/r5 | |
