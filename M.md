@@ -353,7 +353,7 @@
 | [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2793 | 2006-02-03 | 12.8 | |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2990 | 2006-02-03 | 12.8 | Execution: MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.". |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2358 | 2005-07-10 | 4.07 | Execution: MUIPictureCatalog/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIPictureCatalog" in line 75.". |
-| [muita](http://aminet.net/comm/bbs/muita.lha) | Unknown | PASS (2026-12-06) | 1837 | 1993-09-16 | Unknown | |
+| [muita](http://aminet.net/comm/bbs/muita.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1837 | 1993-09-16 | Unknown | Execution: MUI-TransAmiga-Cfg Instal, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.". |
 | [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | Unknown | Unknown (2026-12-06) | 2937 | 2002-04-14 | 2.1 | |
 | [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | Unknown | Unknown (2026-12-06) | 2690 | 1999-11-28 | 1.1 | |
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 788 | 2006-11-26 | 1.3.2 | |
