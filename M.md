@@ -128,7 +128,7 @@
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2350 | 1998-02-09 | 1.0A | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:MaVi.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2293 | 1998-05-04 | 2.1 | |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2884 | 1999-04-16 | 40.4 | |
-| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | Unknown | PASS (2026-12-06) | 2884 | 1998-12-21 | 2.6 | |
+| [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2884 | 1998-12-21 | 2.6 | |
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | Unknown | PASS (2026-12-06) | 7474 | 2021-10-24 | 42.00 | Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name. |
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2266 | 1995-03-27 | Unknown | |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1971 | 2001-05-15 | 1.01 | Execution: magellaniipl/Install, InstallerLG b1d5aa3. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOPUS5:Catalogs/" in line 20.". |
