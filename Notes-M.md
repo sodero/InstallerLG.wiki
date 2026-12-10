@@ -48,6 +48,10 @@ Install-MPImage, InstallerLG d4ad6bc. Both end alike with nothing installed. Com
 
 Install-MRBackup, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:MRBackup/.info (142 bytes ----rwed). Not counted, known differences (the user, 2026-12-08): System:MRBackup.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: line 144 copies (pattern "#?.info") from the root of the install disk, where the archive has a 142-byte file named just ".info". Commodore's Installer 43.3 copies it with a (pattern), though it skips such a file when it copies a drawer; InstallerLG never copies it. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
 
+### <a name="text-edit-mui-vim-m68k-amigaos-novice"></a>MUI-Vim-m68k-amigaos · Novice
+
+MUI-Vim/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
 ### <a name="util-sys-muiexchangepl-novice"></a>MUIExchangePL · Novice
 
 muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
