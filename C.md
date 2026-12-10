@@ -133,7 +133,7 @@
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 8204 | 1999-09-10 | Unknown | Execution: CutNPaste/Install Cut'n'Paste, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2319 | 1997-06-06 | 1.0 | |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2470 | 1997-03-21 | Unknown | |
-| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | Unknown | PASS (2026-12-06) | 3765 | 1998-01-23 | 1.12 | |
+| [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 3765 | 1998-01-23 | 1.12 | |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | Unknown | PASS (2026-12-06) | 2740 | 1999-04-02 | Unknown | |
 | [CyberClock](http://aminet.net/util/time/CyberClock.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 2318 | 2000-04-07 | 1.20 | |
 | [CyberClock_ces](http://aminet.net/util/time/CyberClock_ces.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2080 | 2000-02-03 | Unknown | |
