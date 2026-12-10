@@ -64,7 +64,7 @@
 | [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | Unknown | PASS (2026-12-06) | 2264 | 1998-12-12 | 3.6b | |
 | [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | Unknown | PASS (2026-12-06) | 2342 | 1998-12-23 | 3.7 | |
 | [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | Unknown | PASS (2026-12-06) | 2276 | 1999-03-27 | 3.8 | |
-| [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | Unknown | PASS (2026-12-06) | 2611 | 2000-02-29 | 4.1 | |
+| [STFax41Upd](http://aminet.net/comm/misc/STFax41Upd.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2611 | 2000-02-29 | 4.1 | Execution: Update STFax, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [STFax45Upd](http://aminet.net/comm/misc/STFax45Upd.lha) | Unknown | PASS (2026-12-06) | 2620 | 2012-03-31 | 4.5 | |
 | [STFax4Demo](http://aminet.net/comm/misc/STFax4Demo.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2471 | 1999-10-26 | 4.0 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [STFax4](http://aminet.net/comm/misc/STFax4.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 4007 | 2003-10-25 | 4.0 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
