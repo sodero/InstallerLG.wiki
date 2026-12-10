@@ -23,7 +23,7 @@
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2071 | 1995-01-09 | Unknown |
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-edit-ped-phrcmp-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2168 | 1996-07-08 | 1.2 |
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-thor-peinstaller-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6871 | 1996-11-21 | Unknown |
-| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2226 | 1998-11-17 | Unknown |
+| [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-misc-pfs2_4142-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2226 | 1998-11-17 | Unknown |
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3964 | 1999-11-20 | Unknown |
 | [PFS3_53](http://aminet.net/disk/misc/PFS3_53.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | 28340 | 2011-04-22 | 5.3 |
 | [PFSSalv2_FR](http://aminet.net/disk/salv/PFSSalv2_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5796 | 2020-12-18 | 1.0 |

@@ -24,6 +24,10 @@ ped-phrasecomp/Install, InstallerLG d4ad6bc. Both end alike with nothing install
 
 ProcessEvents13.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="disk-misc-pfs2_4142-novice"></a>PFS2_4142 · Novice
+
+Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the message "Please insert your original PFS2 CD", a CD the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-135346-pkg-commodore and 20261210-135528-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="text-dtp-pgs3id1-novice"></a>PGS3ID1 · Novice
 
 3.0iUpdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
