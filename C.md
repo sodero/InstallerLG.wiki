@@ -116,7 +116,7 @@
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2313 | 1996-05-24 | Unknown | |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | Unknown | PASS (2026-12-06) | 2211 | 1999-05-22 | 2.92 | |
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2165 | 1998-06-09 | 1.0 | Execution: C_Speedway_Install/C_Speed_Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
-| [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | Unknown | PASS (2026-12-06) | 4186 | 1998-06-04 | 1.0 | |
+| [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 4186 | 1998-06-04 | 1.0 | Execution: crosscountry/cross country/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cross Country:" in line 67.". |
 | [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | Unknown | PASS (2026-12-06) | 3020 | 1995-11-23 | Unknown | |
 | [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | Unknown | PASS (2026-12-06) | 3018 | 1998-04-02 | Unknown | |
 | [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | Unknown | PASS (2026-12-06) | 3479 | 1999-05-30 | Unknown | |
