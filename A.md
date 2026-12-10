@@ -148,7 +148,7 @@
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 340 | 2026-11-20 | 0.11 |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 424 | 2026-10-15 | 3.5 |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-e-amigae_cubicide_addon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 292 | 2026-10-25 | 1.0 |
-| [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 16728 | 2026-10-07 | 3.4.0 |
+| [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-A#util-misc-amigagpt-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 16728 | 2026-10-07 | 3.4.0 |
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 971 | 2026-03-30 | 0.8.3 |
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 290 | 2026-10-13 | 1.0 |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3094 | 2024-01-03 | 5.6.0 |
