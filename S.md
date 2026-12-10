@@ -242,7 +242,7 @@
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2303 | 1998-03-21 | 1.9 | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Stratego/PrefsDocs/StrategoPrefs.guide.info (content 1816 -> 1812 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [Streamer2ItaCat](http://aminet.net/comm/www/Streamer2ItaCat.lha) | Unknown | PASS (2026-12-06) | 2537 | 2020-12-27 | 2.0 | |
 | [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 1998 | 1997-11-17 | 2.2 | |
-| [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | Unknown | PASS (2026-12-06) | 3363 | 2006-03-08 | 1.2 | |
+| [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 3363 | 2006-03-08 | 1.2 | |
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2160 | 1998-08-01 | 1.2 | Execution: Stroke/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1863 | 1997-06-01 | Unknown | |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | Unknown | PASS (2026-12-06) | 5987 | 1997-05-30 | Unknown | |
