@@ -45,7 +45,7 @@
 | [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2595 | 2002-10-13 | 1.6 | |
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2522 | 2002-12-22 | 2.00 | Execution: DM_MinMax/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2334 | 2002-10-13 | 1.4 | |
-| [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | Unknown | PASS (2026-12-06) | 2481 | 2002-10-13 | 1.4 | |
+| [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2481 | 2002-10-13 | 1.4 | |
 | [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2330 | 2002-10-13 | 1.4 | |
 | [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | Unknown | PASS (2026-12-06) | 2139 | 1997-12-11 | 0.50 | |
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4303 | 1997-04-20 | Unknown | |
