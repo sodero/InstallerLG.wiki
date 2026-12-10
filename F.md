@@ -112,7 +112,7 @@
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2847 | 2004-06-06 | 1.4 | Execution: flexy_1.4/Flexy.install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (SET @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | Unknown | PASS (2026-12-06) | 7692 | 2008-09-26 | 1.00 | |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | Unknown | PASS (2026-12-06) | 2651 | 2005-07-30 | Unknown | |
-| [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | Unknown | PASS (2026-12-06) | 3260 | 1996-06-10 | 1.3 | |
+| [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 3260 | 1996-06-10 | 1.3 | |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2032 | 1998-10-14 | 1.2 | |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2340 | 1996-12-04 | 1.0 german | |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2250 | 1998-09-26 | 1.02 | Execution: FramsticksInstall/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
