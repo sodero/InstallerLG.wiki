@@ -80,7 +80,7 @@
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | Unknown | 2343 | 2016-08-18 | 3.2 |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2072 | 1996-06-06 | Unknown |
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-misc-lexicon-multi-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1907 | 2000-06-21 | 1.5 |
-| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2262 | 1997-02-27 | 2.0 |
+| [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-sys-lfsb20-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2262 | 1997-02-27 | 2.0 |
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2246 | 1998-06-20 | 2.1 |
 | [libffi_os4](http://aminet.net/dev/lib/libffi_os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2635 | 2011-12-15 | 3.0.10 |
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libiconv_so-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2539 | 2010-09-17 | 1.13.1 |
