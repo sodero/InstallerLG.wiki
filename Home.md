@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 00:41 (MCC_ImageButto, Novice PASS) |
+| Last test run | 2026-12-11 00:42 (MCC_ImgButton, Novice PASS) |
 | Added or reset since then, untested | 1032 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1218 |
@@ -1118,8 +1118,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4728 | 2979 | 0 | 0 |
+| PASS | 4728 | 2980 | 0 | 0 |
 | FAIL | 24 | 18 | 0 | 0 |
-| Unknown | 104 | 1859 | 4856 | 4856 |
+| Unknown | 104 | 1858 | 4856 | 4856 |
 
-Updated 2026-12-11 00:41, InstallerLG de3896e.
+Updated 2026-12-11 00:42, InstallerLG de3896e.
