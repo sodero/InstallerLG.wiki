@@ -133,7 +133,7 @@
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-AddOn-ODS.lha) | Unknown | PASS (2026-12-06) | 8921 | 2024-09-28 | 0.40 | |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 7552 | 2017-03-05 | Beta 1 | Execution: ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:ignition/ignition.info (content 872 -> 871 bytes). Cause: the (tooltype) at lines 369-378 sets the tool types in (if) branches of two (settooltype) each, such as ((settooltype "FONTS") (settooltype "(FONTS" "<dir>)")). InstallerLG applies both; Commodore's Installer 43.3 applies only the first of each pair (the only way a model of its tool type code gives its icon of 872 bytes). Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09). |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | Unknown | PASS (2026-12-06) | 8466 | 2026-10-31 | 1.31 | |
-| [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | Unknown | PASS (2026-12-06) | 1942 | 1995-09-24 | Unknown | |
+| [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1942 | 1995-09-24 | Unknown | |
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2025 | 2001-10-11 | 2.4 | |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | Unknown | PASS (2026-12-06) | 6470 | 1997-01-13 | Unknown | |
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | Unknown | Unknown (2026-12-06) | 2120 | 2004-07-28 | Unknown | |
