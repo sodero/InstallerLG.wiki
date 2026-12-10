@@ -43,7 +43,7 @@
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-time-ezcron-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2226 | 1998-01-30 | Release 3 v3.046 |
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2877 | 2001-04-13 | 1.7 |
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2891 | 1997-11-11 | 1.11Demo |
-| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2120 | 1997-01-09 | Unknown |
+| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-ezpatch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2120 | 1997-01-09 | Unknown |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2317 | 2000-07-23 | 1.1 |
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | Unknown | 8631 | 2020-07-13 | Unknown |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | Unknown | 3394 | 2011-10-25 | 1.9 |
