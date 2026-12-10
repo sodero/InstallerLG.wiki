@@ -27,7 +27,7 @@
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_libarchive-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3218 | 2019-06-21 | 3.3 |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 20560 | 2012-02-12 | 2.5 |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xfd-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4033 | 2014-08-26 | 1.2 |
-| [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3941 | 2012-01-27 | 1.2 |
+| [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xz-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3941 | 2012-01-27 | 1.2 |
 | [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9374 | 2003-10-18 | 12.1 |
 | [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 19714 | 2003-12-07 | 12.1a |
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-02-07</sub> | Unknown | Unknown | 9944 | 2003-12-07 | 12.1a |
