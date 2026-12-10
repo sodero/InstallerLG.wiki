@@ -177,3 +177,7 @@ Install TurboText 2.0, InstallerLG 7c4dce4. Both Installers stop at the same poi
 ### <a name="mus-play-tunenet_xmp-novice"></a>tunenet_xmp · Novice
 
 xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-misc-tv-prog-novice"></a>tv-prog · Novice
+
+TVprogram/Install_TV, InstallerLG 7c4dce4. Both Installers stop at the same point: the requester "Musisz byc OnLine!" (BugRaport Error) of the program the script starts, waiting for OK. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-155416-pkg-commodore and 20261210-155800-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
