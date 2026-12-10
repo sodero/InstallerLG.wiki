@@ -1,6 +1,6 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
-| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | Unknown | PASS (2026-12-06) | 2487 | 1996-03-06 | Unknown | |
+| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2487 | 1996-03-06 | Unknown | Execution: E-DEVeloper/Install/Install_E-DEV_english, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "E-DEVeloper.info" in line 35.". |
 | [E-UAEReactionItaCat](http://aminet.net/misc/emu/E-UAEReactionItaCat.lha) | Unknown | PASS (2026-12-06) | 243 | 2026-11-09 | 1.0 | |
 | [E-UAEReactionItaCat](http://aminet.net/util/misc/E-UAEReactionItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 256 | 2026-10-31 | 2.0 | |
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | Unknown | PASS (2026-12-06) | 2258 | 2018-06-27 | 06.01.02 | |
