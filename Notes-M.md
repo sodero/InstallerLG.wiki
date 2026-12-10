@@ -100,6 +100,10 @@ TCP-IP-Master.dir/Install_Master_D, InstallerLG d6bb9f9. PASS by design. With no
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-megasearch101-novice"></a>MegaSearch101 · Novice
+
+MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
 ### <a name="comm-www-metalweb401-novice"></a>MetalWEB401 · Novice
 
 Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix.
