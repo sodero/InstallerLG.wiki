@@ -1,6 +1,6 @@
 *This page is updated automatically with the results of automated tests. Manual edits may be overwritten.*
 
-Installers tested with [InstallerLG](https://github.com/sodero/InstallerLG), a reimplementation of the AmigaOS Installer. Each letter page (0–9, A .. Z) has one row per package:
+Installers tested with [InstallerLG](https://github.com/sodero/InstallerLG), a reimplementation of the AmigaOS Installer. The primary source of the packages is [Aminet](https://aminet.net). The list is updated daily: new packages with installers are added, and replaced archives are tested again. Each letter page (0–9, A .. Z) has one row per package:
 
 * **Syntax**: `Installer <script> SYNTAX`: the installer scripts are parsed, nothing is executed. PASS if every installer script in the package parses, FAIL if one of them has a syntax error, Unknown if not tested or not testable. The date is that of the last syntax test.
 * **Novice**, **Average**, **Expert**: a full run of the installer at that user level. PASS means it ran to the end and the installed result was checked and found OK, FAIL otherwise, Unknown if not tested yet. The date is that of the run.
@@ -8,7 +8,7 @@ Installers tested with [InstallerLG](https://github.com/sodero/InstallerLG), a r
 * **Released**: the package's release date.
 * **Version**: the package's version (the `Version:` field of its readme); Unknown when it can't be found.
 
-A * after a result links to a note about it, on the letter's notes page. Novice, Average and Expert go back to Unknown when the archive is replaced or its syntax test starts failing, since the old results no longer apply. New packages with installers are added every day.
+A * after a result links to a note about it, on the letter's notes page. Novice, Average and Expert go back to Unknown when the archive is replaced or its syntax test starts failing, since the old results no longer apply.
 
 The tables below show what has changed since the last test run.
 
@@ -42,4 +42,4 @@ The tables below show what has changed since the last test run.
 | FAIL | 15 | 18 | 0 | 0 |
 | Unknown | 102 | 844 | 3840 | 3840 |
 
-Updated 2026-12-10 22:41, InstallerLG de3896e.
+Updated 2026-12-10 22:53, InstallerLG de3896e.
