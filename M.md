@@ -251,7 +251,7 @@
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | Unknown | PASS (2026-12-06) | 1909 | 1994-11-30 | 1.1 | |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 5875 | 2011-04-30 | 1.71 | |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | PASS (2020-08-22) | Unknown | | | Unknown | |
-| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | Unknown | PASS (2026-12-06) | 2385 | 1996-03-14 | Unknown | |
+| [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2385 | 1996-03-14 | Unknown | |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2262 | 1999-06-17 | Unknown | |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2031 | 1994-02-21 | Unknown | |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2158 | 1999-10-13 | Unknown | |
