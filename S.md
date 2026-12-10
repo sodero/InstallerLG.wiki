@@ -206,7 +206,7 @@
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | PASS (2020-03-16) | PASS (2026-12-06) | 2405 | 2000-12-09 | Unknown | |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2967 | 2007-04-01 | Unknown | |
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | PASS (2022-08-20) | PASS (2026-12-06) | | | Unknown | |
-| [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | Unknown | PASS (2026-12-06) | 2263 | 1999-10-20 | Unknown | |
+| [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2263 | 1999-10-20 | Unknown | |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 3079 | 1996-06-13 | Unknown | |
 | [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | Unknown | PASS (2026-12-06) | 2812 | 2002-05-05 | 1.20 | |
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2220 | 1999-03-08 | 1.8 | |
