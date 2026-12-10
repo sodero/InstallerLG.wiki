@@ -100,6 +100,10 @@ FileCheck/Install-FileCheck, InstallerLG 7c4dce4. Both end alike with nothing in
 
 ign-AddOn-XLSX/xlsx-install-english, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="biz-spread-ign-addon-ods-novice"></a>ign-addon-ods · Novice
+
+Both end alike with nothing installed.
+
 ### <a name="biz-spread-ignition-1-0beta1-novice"></a>ignition-1.0beta1 · Novice
 
 ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:ignition/ignition.info (content 872 -> 871 bytes). Cause: the (tooltype) at lines 369-378 sets the tool types in (if) branches of two (settooltype) each, such as ((settooltype "FONTS") (settooltype "(FONTS" "<dir>)")). InstallerLG applies both; Commodore's Installer 43.3 applies only the first of each pair (the only way a model of its tool type code gives its icon of 872 bytes). Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
