@@ -105,7 +105,7 @@
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 6607 | 1996-03-08 | Unknown | |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2423 | 1997-01-17 | Unknown | |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 3188 | 2019-02-14 | 2.3 | |
-| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | Unknown | PASS (2026-12-06) | 2096 | 1999-01-01 | 1.4 | |
+| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2096 | 1999-01-01 | 1.4 | Execution: ProRexxCD/Install_RexxCD, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 78.". |
 | [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | Unknown | PASS (2026-12-06) | 1978 | 2021-02-07 | 3.3 | |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5067 | 2008-01-03 | 23.2 | |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2471 | 2005-02-18 | 3.0 | |
