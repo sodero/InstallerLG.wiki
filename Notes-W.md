@@ -1,5 +1,9 @@
 Notes for the [W](W) table.
 
+### <a name="game-wb-wbperplexity16-novice"></a>WBPerplexity16 · Novice
+
+WBPInstall/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: WBPerplexity and its guide, which the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-160906-pkg-commodore and 20261210-161109-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="util-boot-wbstartupplus-novice"></a>WBStartupPlus · Novice
 
 WBStartup+V2.8/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WBStartup+.guide" in line 135.".
