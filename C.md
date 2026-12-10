@@ -216,7 +216,7 @@
 | [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8039 | 1995-02-06 | Unknown | Execution: ConfScan/Install-ConfScan, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.". |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5791 | 2000-01-07 | 2.80 | |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2850 | 2000-02-26 | V0.79 | Execution: cp4_update/Uninstall, InstallerLG 2e47acd. Both end alike with nothing installed. |
-| [cp6](http://aminet.net/comm/tcp/cp6.lha) | Unknown | PASS (2026-12-06) | 2549 | 1996-05-14 | Unknown | |
+| [cp6](http://aminet.net/comm/tcp/cp6.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2549 | 1996-05-14 | Unknown | Execution: install.tis, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | Unknown | PASS (2026-12-06) | 2402 | 2005-02-18 | 2.0 | |
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | Unknown | PASS (2026-12-06) | 3178 | 1996-08-16 | Unknown | |
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | PASS (2020-10-19) | PASS (2026-12-06) | 2309 | 1994-10-27 | Unknown | |
