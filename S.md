@@ -348,7 +348,7 @@
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2181 | 1996-09-14 | 3.2 DEMO | |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2676 | 2005-07-20 | 1.9se | |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3259 | 2011-10-17 | 2.4 | |
-| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | Unknown | PASS (2026-12-06) | 1869 | 1997-01-16 | Unknown | |
+| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1869 | 1997-01-16 | Unknown | |
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | Unknown | PASS (2026-12-06) | 2804 | 1995-02-10 | Unknown | |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | Unknown | PASS (2026-12-06) | 2745 | 1995-02-10 | Unknown | |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | Unknown | PASS (2026-12-06) | 3128 | 1995-03-28 | Unknown | |
