@@ -62,7 +62,7 @@
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6064 | 2026-05-11 | 1.1 |
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7069 | 2023-05-22 | 1.2 |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7678 | 2026-03-02 | 2.1 |
-| [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3753 | 2024-06-03 | 1.0 |
+| [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3753 | 2024-06-03 | 1.0 |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9354 | 2026-09-21 | 2.2 |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2275 | 1997-12-18 | 1.04 |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2487 | 1999-02-02 | 3.2 |
