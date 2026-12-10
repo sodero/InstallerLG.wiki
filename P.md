@@ -195,7 +195,7 @@
 | [pgs3ef](http://aminet.net/text/dtp/pgs3ef.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3ef-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2040 | 1995-02-10 | Unknown |
 | [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3g1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1968 | 1995-03-26 | Unknown |
 | [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3h1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2089 | 1995-07-07 | Unknown |
-| [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2031 | 1995-10-17 | Unknown |
+| [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3h21-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2031 | 1995-10-17 | Unknown |
 | [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3hi-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2134 | 1996-05-24 | Unknown |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 1886 | 1996-01-16 | Unknown |
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-mail-pine3-93_base-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1984 | 1996-06-03 | Unknown |
