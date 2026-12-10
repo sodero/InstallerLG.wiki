@@ -1,3 +1,5 @@
+*This page is updated automatically with the results of automated tests. Manual edits may be overwritten.*
+
 Installers tested with [InstallerLG](https://github.com/sodero/InstallerLG), a reimplementation of the AmigaOS Installer. Each letter page (0–9, A .. Z) has one row per package:
 
 * **Syntax**: `Installer <script> SYNTAX`: the installer scripts are parsed, nothing is executed. PASS if every installer script in the package parses, FAIL if one of them has a syntax error, Unknown if not tested or not testable. The date is that of the last syntax test.
