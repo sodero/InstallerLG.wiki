@@ -132,7 +132,7 @@
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-spread-ign-addon-xlsx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3975 | 2024-09-28 | 0.12 |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-AddOn-ODS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8921 | 2024-09-28 | 0.40 |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-spread-ignition-1-0beta1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7552 | 2017-03-05 | Beta 1 |
-| [ignition](http://aminet.net/biz/spread/ignition.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8466 | 2026-10-31 | 1.31 |
+| [ignition](http://aminet.net/biz/spread/ignition.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 8466 | 2026-10-31 | 1.31 |
 | [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1942 | 1995-09-24 | Unknown |
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2025 | 2001-10-11 | 2.4 |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6470 | 1997-01-13 | Unknown |
