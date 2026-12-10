@@ -74,7 +74,7 @@
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2352 | 1993-06-03 | Unknown | |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2420 | 1997-04-14 | 5.57 | Broken beyond the scope of this table. |
 | [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 412 | 2026-05-01 | 47.1 | |
-| [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | Unknown | PASS (2026-12-06) | 2252 | 1999-10-14 | Unknown | |
+| [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2252 | 1999-10-14 | Unknown | Execution: photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | Unknown | PASS (2026-12-06) | 673 | 2026-11-02 | Unknown | |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | Unknown | PASS (2026-12-06) | 2154 | 1995-11-12 | Unknown | |
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2920 | 1997-05-26 | Unknown | |
