@@ -12,6 +12,10 @@ KVICE/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the 
 
 KVICE/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the KVICE Resource Installer the script starts, waiting for Check, Download missing or Quit. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-114551-pkg-commodore and 20261210-114956-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="misc-emu-kvicer4-novice"></a>KVICEr4 · Novice
+
+KVICE/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the KVICE Resource Installer the script starts, waiting for Check, Download missing or Quit. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-115411-pkg-commodore and 20261210-115613-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="game-shoot-kens-labyrinth-novice"></a>Kens-Labyrinth · Novice
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
