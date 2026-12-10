@@ -60,6 +60,10 @@ HD-Installation, InstallerLG 570290d. Both end alike and leave the same results.
 
 HD-Installation, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Oldtimer1:Oldtimer.inf" in line 21.".
 
+### <a name="misc-amag-am9509_4a-novice"></a>AM9509_4a · Novice
+
+install canontreiber/Install-Driver, InstallerLG 7c4dce4. Both Installers stop at the same point: the Printer preferences editor the script starts, waiting for Save, Use or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-163933-pkg-commodore and 20261210-164115-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="text-edit-ansi-draw_v097-novice"></a>ANSI-Draw_v097 · Novice
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
