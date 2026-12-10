@@ -40,6 +40,10 @@ Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different resu
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
+
+HollywoodPlayer/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
 ### <a name="comm-misc-homebank_sk-novice"></a>Homebank_SK · Novice
 
 HB_4.40/HB.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
