@@ -68,7 +68,7 @@
 | [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8613 | 2026-09-07 | 9.37 |
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9612 | 2026-09-08 | 9.37 |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 12627 | 2026-09-07 | 9.37 |
-| [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2051 | 1996-11-26 | 0.4 (beta) |
+| [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-wormsshell-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2051 | 1996-11-26 | 0.4 (beta) |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2533 | 1996-09-17 | Unknown |
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5226 | 2026-12-02 | 1.20.00 |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-warwall1_2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2001 | 1999-10-28 | Unknown |
