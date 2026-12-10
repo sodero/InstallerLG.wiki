@@ -109,7 +109,7 @@
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2118 | 1998-03-29 | Unknown | |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2981 | 1997-04-11 | 3.2 | |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2345 | 1997-01-06 | 1.2 | |
-| [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | Unknown | PASS (2026-12-06) | 2001 | 1997-12-24 | Unknown | |
+| [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2001 | 1997-12-24 | Unknown | |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2207 | 1995-06-28 | 2.0 | |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2442 | 1997-03-28 | Unknown | |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2508 | 1996-11-18 | 1.5 | |
