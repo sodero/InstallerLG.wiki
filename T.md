@@ -11,7 +11,7 @@
 | [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown | 1873 | 1996-09-11 | Unknown |
 | [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown | 1882 | 1996-09-11 | Unknown |
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcphelp120nolb-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2385 | 1996-06-30 | Unknown |
-| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2363 | 1996-06-30 | Unknown |
+| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcphelp120-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2363 | 1996-06-30 | Unknown |
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcpip-master15-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2709 | 1996-01-21 | Unknown |
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2045 | 1999-09-01 | 2c (Almost ready for Release) |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4204 | 1998-05-11 | 1.0 |
