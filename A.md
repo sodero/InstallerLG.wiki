@@ -217,7 +217,7 @@
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 13850 | 2001-05-22 | 1.1 | |
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8298 | 1994-03-09 | Unknown | |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | Unknown | PASS (2026-12-06) | 9712 | 1998-08-21 | Unknown | |
-| [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | Unknown | PASS (2026-12-06) | 8869 | 1998-08-21 | Unknown | |
+| [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 8869 | 1998-08-21 | Unknown | Execution: AlgoMusic/Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 11091 | 2003-02-02 | 1.37 | |
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | Unknown | PASS (2026-12-06) | 10271 | 1997-01-26 | Unknown | |
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | Unknown | PASS (2026-12-06) | 8927 | 2001-08-01 | 2.98 | |
