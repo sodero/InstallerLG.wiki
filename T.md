@@ -74,7 +74,7 @@
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 4482 | 1996-06-03 | Unknown | |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | Unknown | PASS (2026-12-06) | 2997 | 2008-03-13 | 0.57 R1 | |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 8543 | 1998-06-02 | 3.1 | |
-| [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | Unknown | PASS (2026-12-06) | 2055 | 1996-08-17 | 1.0 | |
+| [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2055 | 1996-08-17 | 1.0 | Execution: ToolPaket01/MaReg_V1.1/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicRequest.mdRexx" in line 69.". |
 | [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2268 | 1997-06-06 | 1.4 | |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 12048 | 1994-01-31 | Unknown | |
 | [ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2779 | 2021-07-26 | 1.11 | |
