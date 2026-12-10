@@ -4,6 +4,10 @@ Notes for the [Q](Q) table.
 
 Q2_Mod_Pack_1/installer data/Mods Installer Pack 1, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="game-shoot-q2_modpack1_68k-novice"></a>Q2_Modpack1_68k · Novice
+
+installer data/Mods Installer Pack 1, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
 ### <a name="comm-net-qsendfile1-00b-novice"></a>QSendFile1.00B · Novice
 
 QSendFile/Install_SendFile, InstallerLG e90b872. Both end alike and leave the same results.
