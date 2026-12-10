@@ -182,7 +182,7 @@ CivHackV4/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. C
 
 ### <a name="util-wb-classaction-novice"></a>classaction · Novice
 
-ClassAction/ClassAction.install, InstallerLG 7c4dce4. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261210-000450-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0). Commodore's log ends with "Interpreter: Executing non-function in line 66.".
+ClassAction/ClassAction.install, InstallerLG 7c4dce4. Commodore's Installer 43.3 stops at line 66 with "Interpreter: Executing non-function in line 66.": (showmedia "capic" "Welcome" ...) is an Installer 44 function. InstallerLG goes on and installs the package (71 files and drawers, among them SYS:MRE/, the ClassAction guide and libs:popupmenu.library, line 123), then runs (run "sys:prefs/classactionprefs") (line 131), which waits for the program to end. The program crashes on the rig's machine: a Software Failure requester, "sys:prefs/classactionprefs Program failed (error #80000006)" (run 20261210-000450-pkg-installerlg, screens/timeout.png), and the run times out (100 s). The crash is the prefs program's, not InstallerLG's (earlier versions of this note said otherwise). ClassActionPrefs wants libraries and classes of OS 3.5 (resource.library V39, window.class V44); Commodore's Installer would reach the same (run) if it knew (showmedia). Counted as PASS (the user's decision: when 43.3 stops at an Installer 44 function and InstallerLG goes on, PASS with a note).
 
 ### <a name="util-dtype-clidt_39-4-novice"></a>clidt_39.4 · Novice
 
