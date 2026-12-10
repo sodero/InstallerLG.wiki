@@ -52,7 +52,7 @@
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-whatsrelated-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2481 | 1998-10-28 | Unknown |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2018 | 2001-08-01 | 0.2 |
 | [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-whizz2hd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2101 | 1998-02-21 | Unknown |
-| [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2083 | 1996-02-04 | 1.2 |
+| [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-whizzhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2083 | 1996-02-04 | 1.2 |
 | [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 197 | 2026-11-21 | 3.0 |
 | [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown | 2475 | 2002-03-03 | 1.3 |
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2292 | 1997-10-21 | Unknown |
