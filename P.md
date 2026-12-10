@@ -36,7 +36,7 @@
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2052 | 1998-06-09 | Unknown | Execution: Companion_Release/InstallMe, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.". |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS (2020-03-15) | PASS (2026-12-06) | 1966 | 1996-04-06 | Unknown | |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2134 | 1997-05-25 | Unknown | |
-| [PMU](http://aminet.net/misc/misc/PMU.lha) | Unknown | PASS (2026-12-06) | 1852 | 1999-02-15 | freeware ,demo only, but you can | |
+| [PMU](http://aminet.net/misc/misc/PMU.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1852 | 1999-02-15 | freeware ,demo only, but you can | Execution: Install.PMU, InstallerLG 7c4dce4. Both end alike and leave the same results. |
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2600 | 1999-06-15 | 2.92 | |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2190 | 2002-11-06 | Unknown | |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3658 | 1997-10-27 | Unknown | |
