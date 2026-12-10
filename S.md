@@ -376,4 +376,4 @@
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2250 | 1998-02-23 | Unknown | |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2292 | 1998-07-09 | Unknown | |
 | [sylpheed](http://aminet.net/comm/mail/sylpheed.lha) | Unknown | PASS (2026-12-06) | 2309 | 2023-08-13 | 3.7.0 | |
-| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | Unknown | PASS (2026-12-06) | 2011 | 1999-10-28 | Unknown | |
+| [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2011 | 1999-10-28 | Unknown | Execution: Install.script, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "systeminfo" in line 44.". |
