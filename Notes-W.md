@@ -32,6 +32,10 @@ Warden/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: War
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".
 
+### <a name="comm-tcp-webvision22a-novice"></a>WebVision22a · Novice
+
+WebVision/Install WebVision, InstallerLG 7c4dce4. Both Installers stop at the same point: the OpenURL Library Preferences editor the script starts, waiting for Save, Use or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-003623-pkg-commodore and 20261210-004008-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="comm-bbs-werbemakerv2-novice"></a>WerbemakerV2 · Novice
 
 werbe-maker_Installer, InstallerLG d6bb9f9. Both end alike and leave the same results.
