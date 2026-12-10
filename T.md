@@ -139,7 +139,7 @@
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5272 | 1996-03-20 | Unknown | Execution: telser/telser_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.". |
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | Unknown | FAIL (2026-12-06) | 2013 | 1996-11-17 | Unknown | Syntax: Update-term4.7 line 67: one ')' too many. |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | Unknown | PASS (2026-12-06) | 1983 | 1997-01-05 | Unknown | |
-| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | Unknown | PASS (2026-12-06) | 2027 | 1997-02-25 | Unknown | |
+| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2027 | 1997-02-25 | Unknown | Execution: Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2373 | 1995-03-21 | Unknown | |
 | [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2351 | 2021-01-20 | 1.0 | |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2151 | 1996-09-01 | Unknown | |
