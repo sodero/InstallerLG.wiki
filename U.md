@@ -41,7 +41,7 @@
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | Unknown | PASS (2026-12-06) | 2681 | 2005-11-24 | Unknown | |
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | Unknown | Unknown (2026-12-06) | 1976 | 1994-05-19 | Unknown | |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1815 | 1999-02-22 | 1.0 | Execution: UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed. |
-| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | Unknown | PASS (2026-12-06) | 1863 | 1996-03-25 | 0.12 | |
+| [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1863 | 1996-03-25 | 0.12 | Execution: UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1801 | 1998-04-12 | 1.4 | Execution: UMS/Install/Install_UMSZCo, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2427 | 1999-07-20 | Unknown | |
 | [uninstall](http://aminet.net/util/rexx/uninstall.lha) | Unknown | Unknown (2026-12-06) | 2192 | 1994-12-08 | Unknown | |
