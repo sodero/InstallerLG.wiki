@@ -26,7 +26,7 @@
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10732 | 1995-12-15 | Unknown | Execution: ADProRunner/Install ADProRunner, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.". |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 10182 | 1999-07-23 | v1.41 | |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9827 | 1999-05-23 | v2.0517 | |
-| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | Unknown | PASS (2026-12-06) | 6665 | 1998-06-10 | 1.0 | |
+| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 6665 | 1998-06-10 | 1.0 | Execution: AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | Unknown | PASS (2026-12-06) | 9734 | 2000-04-10 | 2.30 | |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | Unknown | FAIL (2026-12-06) | 10572 | 1997-09-17 | 1.0 | Syntax: InstallAEP line 197: unterminated string in (tackon). |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9466 | 2022-11-24 | 10.0.0.0 | Execution: Install, InstallerLG 570290d. Both end alike with nothing installed. |
