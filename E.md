@@ -66,7 +66,7 @@
 | [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3073 | 1998-03-27 | Unknown |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2194 | 1997-05-06 | Unknown |
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3125 | 2001-09-23 | 2.4 |
-| [EmojiGear6.1](http://aminet.net/text/edit/EmojiGear6.1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 539 | 2026-09-30 | 6.1 |
+| [EmojiGear6.1](http://aminet.net/text/edit/EmojiGear6.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 539 | 2026-09-30 | 6.1 |
 | [Emperor](http://aminet.net/dev/c/Emperor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-c-emperor-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2483 | 2002-10-13 | 4.5 |
 | [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-gui-emperor_v4-3-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7450 | 2002-06-23 | 4.3 |
 | [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2167 | 2000-04-10 | Unknown |
