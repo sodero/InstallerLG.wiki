@@ -1,4 +1,4 @@
-*This page is updated automatically with the results of automated tests. Manual edits may be overwritten.*
+*The tables below are updated automatically.*
 
 Installers tested with [InstallerLG](https://github.com/sodero/InstallerLG), a reimplementation of the AmigaOS Installer. The primary source of the packages is [Aminet](https://aminet.net). The list is updated daily: new packages with installers are added, and replaced archives are tested again. Each letter page (0–9, A .. Z) has one row per package:
 
