@@ -162,7 +162,7 @@
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2412 | 2002-03-11 | 0.91 | |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | Unknown | PASS (2026-12-06) | 4673 | 2001-06-03 | 6.0m | |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | Unknown | PASS (2026-12-06) | 2145 | 1995-03-20 | Unknown | |
-| [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | Unknown | PASS (2026-12-06) | 2051 | 2022-11-17 | 1.5 (06 Nov 2022) | |
+| [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2051 | 2022-11-17 | 1.5 (06 Nov 2022) | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order). |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | Unknown | PASS (2026-12-06) | 2536 | 1994-01-08 | Unknown | |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | Unknown | PASS (2026-12-06) | 2540 | 2002-01-20 | 1.7 | |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2532 | 2001-01-29 | 2.4 | |
