@@ -250,6 +250,10 @@ Install/Install_mftp, InstallerLG 7c4dce4. Both end alike with nothing installed
 
 MoktarHD/Install_Moktar, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Insérez le disque de Moktar dans un lecteur", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-133054-pkg-commodore and 20261210-133438-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-monkey2hd-novice"></a>monkey2hd · Novice
+
+MonkeyIsland2Fix/Install_Monkey2, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Monkey Island 2 disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-133644-pkg-commodore and 20261210-133827-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="mus-misc-mp32html-novice"></a>mp32html · Novice
 
 MP3-2-HTML/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 19.".
