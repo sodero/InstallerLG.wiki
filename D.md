@@ -21,7 +21,7 @@
 | [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | Unknown | PASS (2026-12-06) | 386 | 2026-12-06 | 5.106 | |
 | [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | Unknown | PASS (2026-12-06) | 451 | 2026-12-06 | 5.106 | |
 | [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 687 | 2026-12-06 | 5.106 | |
-| [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | Unknown | PASS (2026-12-06) | 470 | 2026-12-06 | 5.106 | |
+| [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 470 | 2026-12-06 | 5.106 | |
 | [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | Unknown | PASS (2026-12-06) | 381 | 2026-12-06 | 5.106 | |
 | [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 183 | 2026-11-30 | 1.4 | |
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2190 | 2021-01-25 | 1.0 | |
