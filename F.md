@@ -136,7 +136,7 @@
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2415 | 1999-11-12 | 36.10 |
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2548 | 1999-11-12 | 36.10 |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-gcc-f2c-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9585 | 2006-01-13 | 20050501 |
-| [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2345 | 1997-11-10 | Unknown |
+| [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-role-fgraal2a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2345 | 1997-11-10 | Unknown |
 | [facts](http://aminet.net/comm/tcp/facts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 7696 | 2022-01-24 | 5.10 |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_develop-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1913 | 1996-07-08 | Unknown |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_install-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2002 | 1996-07-08 | Unknown |
