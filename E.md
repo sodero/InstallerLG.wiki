@@ -80,7 +80,7 @@
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1933 | 1997-12-14 | Unknown | Execution: lexikon/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1989 | 1994-11-18 | Unknown | |
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2128 | 1996-06-27 | Unknown | |
-| [Espanol](http://aminet.net/text/misc/Espanol.lha) | Unknown | PASS (2026-12-06) | 2136 | 1995-08-21 | 1.0 | |
+| [Espanol](http://aminet.net/text/misc/Espanol.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2136 | 1995-08-21 | 1.0 | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | Unknown | Unknown (2026-12-06) | 8641 | 1989-10-20 | Unknown | |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2154 | 1998-04-29 | 1.0 | |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | Unknown | PASS (2026-12-06) | 2122 | 1996-12-27 | Unknown | |
