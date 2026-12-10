@@ -208,7 +208,7 @@
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2022-08-20</sub> | Unknown | Unknown | | | Unknown |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2263 | 1999-10-20 | Unknown |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 3079 | 1996-06-13 | Unknown |
-| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2812 | 2002-05-05 | 1.20 |
+| [StartMenu](http://aminet.net/util/wb/StartMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-startmenu-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2812 | 2002-05-05 | 1.20 |
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 2220 | 1999-03-08 | 1.8 |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown | 2120 | 1996-03-29 | 1.45 |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-boot-startupctrl233-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2216 | 1998-09-19 | V2.33 |
