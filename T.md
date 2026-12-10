@@ -12,7 +12,7 @@
 | [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | PASS (2020-03-14) | PASS (2026-12-06) | 1882 | 1996-09-11 | Unknown | |
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | Unknown | PASS (2026-12-06) | 2385 | 1996-06-30 | Unknown | |
 | [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | Unknown | PASS (2026-12-06) | 2363 | 1996-06-30 | Unknown | |
-| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | Unknown | PASS (2026-12-06) | 2709 | 1996-01-21 | Unknown | |
+| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2709 | 1996-01-21 | Unknown | Execution: TCP-IP-Master/Install_Master, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TCP-IP-Master" in line 30.". |
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2045 | 1999-09-01 | 2c (Almost ready for Release) | |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 4204 | 1998-05-11 | 1.0 | |
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | Unknown | PASS (2026-12-06) | 2601 | 1996-08-21 | 2.12 | |
