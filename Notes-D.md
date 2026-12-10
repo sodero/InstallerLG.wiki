@@ -268,6 +268,10 @@ DS1.1Update/Install-Datastore1.1, InstallerLG d4ad6bc. Both end alike with nothi
 
 Dtr!Drop/Install_Dtr!Drop, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Doors:Desaster/Dtr!Drop" in line 44.".
 
+### <a name="misc-sci-dudemo-novice"></a>dudemo · Novice
+
+DUDemo_Install/DUDemo-Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:DUDemo.info" in line 55.".
+
 ### <a name="util-dir-dw21pch-novice"></a>dw21pch · Novice
 
 DW_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
