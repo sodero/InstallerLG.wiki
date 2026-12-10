@@ -17,7 +17,7 @@
 | [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | Unknown | Unknown (2026-12-06) | 3749 | 1995-07-04 | Unknown | |
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | Unknown | PASS (2026-12-06) | 2142 | 1995-10-29 | Unknown | |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | PASS (2020-05-10) | PASS (2026-12-06) | 2408 | 1997-04-02 | 2.30 | |
-| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | Unknown | PASS (2026-12-06) | 2426 | 1997-06-25 | 1.3 | |
+| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | FAIL (2026-12-10) | PASS (2026-12-06) | 2426 | 1997-06-25 | 1.3 | Execution: EPAGrWb/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FKey.info (content 935 -> 935 bytes). |
 | [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2326 | 1998-04-21 | Unknown | |
 | [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2429 | 1998-04-21 | Unknown | |
 | [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | PASS (2020-08-07) | PASS (2026-12-06) | 2371 | 1998-04-23 | Unknown | |
