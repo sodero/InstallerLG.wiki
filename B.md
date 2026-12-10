@@ -61,7 +61,7 @@
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-www-bookcon1-4pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2401 | 2001-04-02 | 1.0 |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown | 2652 | 1998-12-09 | 1.4b |
 | [BootController](http://aminet.net/util/boot/BootController.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-boot-bootcontroller-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2181 | 1995-11-04 | 2.0 |
-| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2144 | 1998-05-08 | 2.06 (German only) |
+| [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-boot-bootdockv2-06-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2144 | 1998-05-08 | 2.06 (German only) |
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2054 | 1997-09-08 | 2.0 |
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2166 | 1996-06-15 | Unknown |
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2778 | 1993-11-22 | Unknown |
