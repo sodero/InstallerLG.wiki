@@ -124,7 +124,7 @@
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | Unknown | FAIL<sup>[*](Notes-G#biz-misc-golembetademo-novice)</sup><br><sub>2020-07-30</sub> | Unknown | Unknown | | | Unknown |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2353 | 2002-02-17 | Unknown |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5867 | 2002-09-22 | 3.0 |
-| [graal2a](http://aminet.net/game/role/graal2a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2857 | 1998-12-08 | Unknown |
+| [graal2a](http://aminet.net/game/role/graal2a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-role-graal2a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2857 | 1998-12-08 | Unknown |
 | [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-math-graph2d320-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2210 | 1995-12-03 | Unknown |
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-math-graphdq-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1881 | 1994-03-21 | Unknown |
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2156 | 2005-03-28 | 3.0 |

@@ -148,6 +148,10 @@ GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing install
 
 Embedded (choices) in (prompt).
 
+### <a name="game-role-graal2a-novice"></a>graal2a · Novice
+
+HD_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert disk GRAAL 2.3 - Disk A:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-105629-pkg-commodore and 20261210-105811-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="misc-math-graph2d320-novice"></a>graph2d320 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Graph2D/Graph2D.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Graph2D/Graph2DHistory.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
