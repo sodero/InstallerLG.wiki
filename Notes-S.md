@@ -112,6 +112,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 TT/ShowDVI1/ShowDVI1.install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-arc-sigarc11-novice"></a>SigArc11 · Novice
+
+signarch/InstallSignArch, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Please verify that you already have checked files with MD5SUM and PGP...", whose buttons (Verified, Verified) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-144826-pkg-commodore and 20261210-145230-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="comm-tcp-simpleftp27_pl-novice"></a>SimpleFTP27_PL · Novice
 
 SimpleFTP_2.7PL/Instalacja, InstallerLG 7c4dce4. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "SimpleFTP.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/SimpleFTP.catalog (4130 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).

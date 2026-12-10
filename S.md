@@ -145,7 +145,7 @@
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-tex-showdvi1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1843 | 1996-08-31 | Unknown |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 2134 | 1996-11-04 | 1.01 |
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-12</sub> | Unknown | Unknown | 3924 | 2001-01-08 | 3.32 |
-| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2387 | 1995-03-03 | Unknown |
+| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-arc-sigarc11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2387 | 1995-03-03 | Unknown |
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-simpleftp27_pl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2381 | 2002-01-19 | 1.0 |
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-simpleftp-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3834 | 2000-07-26 | 2.70 |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-dir-simplefind3pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2004 | 2001-11-30 | 1.0 |
