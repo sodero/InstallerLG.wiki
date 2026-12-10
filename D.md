@@ -35,7 +35,7 @@
 | [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6608 | 1997-01-24 | Unknown | Execution: DITOdev/Install_Includes, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Include:" in line 26.". |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1948 | 1999-04-09 | Unknown | Execution: DLG_1_27/Install_DLG, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2569 | 2010-10-15 | Unknown | Execution: Disk1/Install_DLG, InstallerLG 7c4dce4. Both end alike and leave the same results. |
-| [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | Unknown | PASS (2026-12-06) | 2509 | 1995-04-25 | Unknown | |
+| [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2509 | 1995-04-25 | Unknown | |
 | [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | PASS (2020-06-23) | PASS (2026-12-06) | 3149 | 2020-04-12 | 1.2 | |
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | Unknown | PASS (2026-12-06) | 2613 | 2003-04-09 | Unknown | |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | Unknown | PASS (2026-12-06) | 3865 | 1993-07-20 | Unknown | |
