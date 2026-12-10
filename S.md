@@ -193,7 +193,7 @@
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2446 | 2013-09-09 | 6.21 | Execution: SpamFryerTHOR/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2614 | 2013-09-09 | 6.21 | Execution: SpamFryerYAM/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2551 | 1995-11-03 | Unknown | |
-| [Spanish](http://aminet.net/text/misc/Spanish.lha) | Unknown | PASS (2026-12-06) | 1975 | 1996-05-03 | 1.1 | |
+| [Spanish](http://aminet.net/text/misc/Spanish.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1975 | 1996-05-03 | 1.1 | Execution: Install, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2077 | 1997-01-06 | Unknown | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2516 | 2000-02-03 | 0.33 | |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2730 | 1998-09-06 | Unknown | |
