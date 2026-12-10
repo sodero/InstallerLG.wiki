@@ -224,6 +224,10 @@ dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG 2e47acd. Both end alike with not
 
 dRE!NEW_PUB/Install/who.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!WhO" in line 105.".
 
+### <a name="game-patch-darkseedhd-novice"></a>darkseedhd · Novice
+
+DarkSeedHD/Install_DarkSeed, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert DarkSeed disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-051507-pkg-commodore and 20261210-051649-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="mus-play-dc-mp3r2-novice"></a>dc-mp3r2 · Novice
 
 dc^mp3gui/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 7: (set @user-level 0) -> (user 0); line 17: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.

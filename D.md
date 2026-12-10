@@ -185,7 +185,7 @@
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-d_who120-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2025 | 1996-09-14 | Unknown |
 | [dad_pub](http://aminet.net/util/app/dad_pub.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6708 | 1994-08-31 | Unknown |
 | [dada](http://aminet.net/game/board/dada.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | Unknown | 2794 | 1998-04-06 | Unknown |
-| [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2132 | 1998-02-26 | Unknown |
+| [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-darkseedhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2132 | 1998-02-26 | Unknown |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | Unknown | 2487 | 1999-07-22 | 2.1 (12.07.1999) |
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#mus-play-dc-mp3r2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2407 | 1997-09-28 | Unknown |
 | [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcall105-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2014 | 1997-04-02 | Unknown |
