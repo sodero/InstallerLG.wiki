@@ -52,6 +52,10 @@ Lib-Install/Lib-Install, InstallerLG d4ad6bc. Both end alike with nothing instal
 
 Ling/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 194.".
 
+### <a name="misc-misc-lottopl-novice"></a>LottoPL · Novice
+
+Lotto-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Instalacja polskich liter...", whose buttons (Tak, Nie) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-120427-pkg-commodore and 20261210-120812-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="mus-play-lumiamp-novice"></a>LumiAMP · Novice
 
 LumiAMP/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
