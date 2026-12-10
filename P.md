@@ -143,7 +143,7 @@
 | [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2436 | 2000-09-11 | 1.60 | Execution: PureBasic_Update1.60/Install, InstallerLG 0092bb1. Both end alike with nothing installed. |
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2024 | 2002-01-03 | Unknown | Execution: PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2639 | 1999-10-30 | Unknown | |
-| [Python16](http://aminet.net/dev/lang/Python16.lha) | Unknown | PASS (2026-12-06) | 2783 | 2000-10-15 | Unknown | |
+| [Python16](http://aminet.net/dev/lang/Python16.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2783 | 2000-10-15 | Unknown | |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 4078 | 2000-10-31 | Unknown | |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3504 | 2006-05-29 | 1.4 | |
 | [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1936 | 2000-01-16 | Unknown | Execution: Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.". |
