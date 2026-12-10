@@ -103,7 +103,7 @@
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 7322 | 1998-06-15 | Unknown |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-wb-deficons44-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4248 | 2000-09-15 | Unknown |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2619 | 1997-05-27 | Unknown |
-| [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2115 | 1998-03-08 | Unknown |
+| [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-defender-train-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2115 | 1998-03-08 | Unknown |
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2493 | 1994-11-17 | Unknown |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8281 | 2003-12-18 | 1.2 |
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-misc-delfinit-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2985 | 2000-08-03 | 2.1 |

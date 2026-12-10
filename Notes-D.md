@@ -120,6 +120,10 @@ Decode_Intui/InstallerScript, InstallerLG d4ad6bc. Both end alike with nothing i
 
 DefIcons44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-defender-train-novice"></a>Defender-Train · Novice
+
+Defender-Trainer/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert disk Defender1:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-094710-pkg-commodore and 20261210-094912-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="util-misc-delfinit-novice"></a>DelfInit · Novice
 
 DelfInit/Install, InstallerLG 570290d. The script copies into System:C/Delfina, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "DelfInit" in line 212.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:C/Delfina (dir ----rwed); only in B System:C/Delfina/bin (dir ----rwed); only in B System:C/Delfina/bin/DelfInit (14260 bytes ----rwed); only in B System:C/Delfina/Docs (dir ----rwed); only in B System:C/Delfina/Docs/DelfInit.guide (17128 bytes ----rwed); only in B System:C/Delfina/Docs/DelfInit.guide.info (2933 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
