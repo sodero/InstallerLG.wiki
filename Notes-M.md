@@ -92,6 +92,10 @@ MagicSelector/Install MagicSelector, InstallerLG 7c4dce4. Both Installers stop a
 
 Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-mail-maildemon4_11-novice"></a>MailDemon4_11 · Novice
+
+MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install mode in a (while (= 1 1)) loop that ends only on its last choice; at NOVICE (askchoice) takes the default, a full install, every time, so both Installers install again and again until the timeout (400 s), each in the middle of the same copy. Same files on disk. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="comm-tcp-master1_772-novice"></a>Master1_772 · Novice
 
 TCP-IP-Master.dir/Install_Master_D, InstallerLG d6bb9f9. PASS by design. With no AmiTCP: or Inet: assign the askdir default is "", so the script works in its own drawer, finds its own tcp-ip-master there and runs its "old version" branch. Lines 99-101 are (message ... (tackon AmIRCdir "TCP-IP-Master")), and AmIRCdir is never set. Commodore's Installer 43.3 stops there with "TACKON: String argument expected in line 100."; InstallerLG takes the unset variable and goes on, so only it copies the old tcp-ip-master to TCP-IP-Master1.771 (with its icon) and puts icons/TCP-IP-Master.info over TCP-IP-Master.info. Then it stops at line 115 with "Could not create directory 'TCP-IP-Master'", as the file tcp-ip-master is in the way. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). As in SkandalfoCDP.

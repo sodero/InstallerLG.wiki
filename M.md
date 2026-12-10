@@ -149,7 +149,7 @@
 | [Magyar](http://aminet.net/util/sys/Magyar.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2672 | 1996-06-14 | 1.2 |
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2780 | 2001-10-27 | 1.2 (27.08.01) |
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2150 | 1995-03-19 | Unknown |
-| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2175 | 1996-10-29 | Unknown |
+| [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-maildemon4_11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2175 | 1996-10-29 | Unknown |
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2162 | 1998-04-19 | 1.31 |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2140 | 1994-10-26 | Unknown |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 1902 | 1998-10-25 | Unknown |
