@@ -341,7 +341,7 @@
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artproup32-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7499 | 2000-05-31 | 3.2 |
 | [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artstudiodemo1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7259 | 1997-01-10 | Unknown |
 | [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artstudiodemo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7346 | 1996-10-13 | Unknown |
-| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7385 | 1998-03-12 | Unknown |
+| [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artstudioproup-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7385 | 1998-03-12 | Unknown |
 | [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown | 8137 | 1998-03-13 | Unknown |
 | [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7527 | 1997-01-09 | Unknown |
 | [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8171 | 1996-11-01 | Unknown |
