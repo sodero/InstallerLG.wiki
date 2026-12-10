@@ -104,7 +104,7 @@
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | Unknown | PASS (2026-12-06) | 2472 | 1996-01-18 | Unknown | |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2502 | 1994-05-19 | Unknown | |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1715 | 1997-05-25 | 2.22 | Execution: hydra/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.". |
-| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | Unknown | PASS (2026-12-06) | 2725 | 1997-02-19 | Unknown | |
+| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2725 | 1997-02-19 | Unknown | Execution: ha3_update_gs01/INSTALL, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 247.". |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1844 | 1999-10-28 | Unknown | Execution: Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 107.". |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | Unknown | PASS (2026-12-06) | 1841 | 1999-11-18 | Unknown | |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | Unknown | PASS (2026-12-06) | 1986 | 1996-06-08 | 2.01 | |
