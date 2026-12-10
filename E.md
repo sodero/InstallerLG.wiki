@@ -9,7 +9,7 @@
 | [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2090 | 1994-08-26 | Unknown |
 | [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2236 | 1995-06-13 | Unknown |
 | [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-edit-edpatchdeu-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2056 | 1998-06-02 | Unknown |
-| [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2026 | 1998-06-02 | Unknown |
+| [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-edit-edpatcheng-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2026 | 1998-06-02 | Unknown |
 | [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2185 | 1994-02-25 | Unknown |
 | [EDm_game](http://aminet.net/game/demo/EDm_game.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2562 | 1996-10-22 | Unknown |
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7927 | 1996-01-28 | Unknown |
