@@ -153,6 +153,7 @@
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 290 | 2026-10-13 | 1.0 |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3094 | 2024-01-03 | 5.6.0 |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3060 | 2024-03-02 | Unknown |
+| [Amix570](http://aminet.net/comm/amiex/Amix570.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 174 | 2026-12-06 | 5.7.0 |
 | [ApAssist.adf](http://aminet.net/text/hyper/ApAssist.adf) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 6910 | 2008-06-10 | Unknown |
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5029 | 2021-01-21 | 2.03 |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3714 | 2023-08-08 | 3.20 |
