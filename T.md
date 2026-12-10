@@ -167,7 +167,7 @@
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2240 | 2003-05-30 | 1.2 |
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-trsi-m34-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2357 | 1998-12-24 | 3.4 |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2018 | 2003-05-18 | Unknown |
-| [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4017 | 1998-06-02 | Unknown |
+| [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-misc-trsi-sam-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4017 | 1998-06-02 | Unknown |
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2692 | 1998-03-26 | 6.9 (24.03.1998) |
 | [trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2688 | 2021-02-01 | 1.2b3 |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-font-ts25a-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1934 | 1994-12-02 | Unknown |
