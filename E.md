@@ -116,6 +116,7 @@
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9738 | 1996-10-29 | 1.23 (7.1.93) |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2292 | 1994-01-27 | Unknown |
 | [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 330 | 2026-11-29 | 0.55 |
+| [edgesnap.aarch64-aros](http://aminet.net/util/cdity/edgesnap.aarch64-aros.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 350 | 2026-12-09 | 0.56 |
 | [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 737 | 2026-11-29 | 0.55 |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 3236 | 2008-12-06 | 6.0.1 |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-ifx-efxp161-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7335 | 1994-08-22 | Unknown |
