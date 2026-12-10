@@ -40,7 +40,7 @@
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2476 | 2007-04-06 | 1.00 | |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2651 | 2007-03-12 | 3.04 | |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | Unknown | PASS (2026-12-06) | 2414 | 2006-06-10 | Unknown | |
-| [EZCron](http://aminet.net/util/time/EZCron.lha) | Unknown | PASS (2026-12-06) | 2226 | 1998-01-30 | Release 3 v3.046 | |
+| [EZCron](http://aminet.net/util/time/EZCron.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2226 | 1998-01-30 | Release 3 v3.046 | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:EZCron.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2877 | 2001-04-13 | 1.7 | |
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2891 | 1997-11-11 | 1.11Demo | |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | Unknown | PASS (2026-12-06) | 2120 | 1997-01-09 | Unknown | |
