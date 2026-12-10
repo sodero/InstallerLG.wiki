@@ -92,6 +92,10 @@ Fixed failure (getversion).
 
 search1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Search.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Search.catalog (648 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-sys-serprefs-novice"></a>SerPrefs · Novice
+
+SerPrefs/SerPrefs-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the requester "Loading Preference file failed!" of SerPrefs, which the script starts, waiting for OK. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-144043-pkg-commodore and 20261210-144246-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="gfx-show-show2-11-6iso-novice"></a>Show2.11.6ISO · Novice
 
 show2.11.6iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Show.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Show.catalog (12680 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
