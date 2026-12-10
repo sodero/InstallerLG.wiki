@@ -64,11 +64,9 @@ newnet/install-newNET, InstallerLG 994aa38. Both end alike with nothing installe
 
 nfs-handler/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="game-data-ngl-muiminedz-rmx"></a>ngl-MUIMineDZ-RMX
+### <a name="game-data-ngl-muiminedz-rmx-novice"></a>ngl-MUIMineDZ-RMX · Novice
 
 Broken script and archive. It doesn't work with the CBM installer (44.10) either.
-
-### <a name="game-data-ngl-muiminedz-rmx-novice"></a>ngl-MUIMineDZ-RMX · Novice
 
 ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG 40c3fbf. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Images/#?" in line 45.".
 

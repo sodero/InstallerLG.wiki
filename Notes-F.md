@@ -208,7 +208,7 @@ Filter1.5/Install Filter, InstallerLG 0092bb1. Both end alike with nothing insta
 
 FinalExecute/Installation-Script, InstallerLG 570290d. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FinalExecute.info (content 2022 -> 2022 bytes). Cause: the script deletes the tool types CX_PRIORITY, CX_ENVHOTKEY, MAXLASTINPUTS, DTLEVEL and HELPFILE from the icon and then sets them again (lines 402-442). The icon is a NewIcon (Icons/FinalExecute_NI.info): its two images are the tool types IM1=... and IM2=... after the line "*** DON'T EDIT THE FOLLOWING LINES!! ***". Commodore's Installer 43.3 deletes a tool type by moving the icon's last tool type into its place, so for MAXLASTINPUTS and DTLEVEL the last two IM2= lines move up before that line, out of the image; InstallerLG removes them and keeps the order. Both icons have the same tool types, in another order. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
 
-### <a name="gfx-fract-flashmandelwos"></a>FlashMandelWOS
+### <a name="gfx-fract-flashmandelwos-novice"></a>FlashMandelWOS · Novice
 
 Sound isn't supported.
 
@@ -252,7 +252,7 @@ INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
-### <a name="util-dtype-flic_dt"></a>flic_dt
+### <a name="util-dtype-flic_dt-novice"></a>flic_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/FLIC.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

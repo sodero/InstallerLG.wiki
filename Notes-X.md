@@ -48,7 +48,7 @@ xfile/Install-XFile, InstallerLG 0092bb1. Both end alike and leave the same resu
 
 xpkL2XZ/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="util-dtype-xpm-dt"></a>xpm-dt
+### <a name="util-dtype-xpm-dt-novice"></a>xpm-dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -56,6 +56,6 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 xtr-adf/Install_Tracks, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="util-virus-xvslibrary"></a>xvslibrary
+### <a name="util-virus-xvslibrary-novice"></a>xvslibrary · Novice
 
 nice background

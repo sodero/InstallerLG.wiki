@@ -72,11 +72,9 @@ ToolPaket01/MaReg_V1.1/Install, InstallerLG 7c4dce4. Both end alike with nothing
 
 Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with line 93: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
-### <a name="util-boot-tragicwb-1-3"></a>TragicWB-1.3
+### <a name="util-boot-tragicwb-1-3-novice"></a>TragicWB-1.3 · Novice
 
 Double application name in (startup).
-
-### <a name="util-boot-tragicwb-1-3-novice"></a>TragicWB-1.3 · Novice
 
 Install_TragicWB, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/TragicWB (1764 bytes ----rwed); only in B System:Locale/Help/english/.info (564 bytes ----rw-d); only in B System:Locale/Help/english/TragicWB.guide (8992 bytes ----rwed); only in B System:Locale/Help/english/TragicWB.guide.info (1658 bytes ----rwed). Commodore's log ends with "Interpreter: Executing non-function in line 10.". Cause: Line 10, (if (= @user-level 0) (fail "...This script does not run in Novice mode.")), calls (fail), which no Installer has. Commodore's Installer 43.3 stops there with "Interpreter: Executing non-function in line 10." (on its screen), which is how the script refuses Novice mode, and installs nothing. InstallerLG, not in strict mode, takes a call of a name it does not know as a format-string call (h_gosub_fmt; fail is not set, so it gives "") and goes on without a word: at Novice it installs what the script means to refuse.
 
@@ -92,7 +90,7 @@ Install_TragicWB, InstallerLG 994aa38. Both end alike with nothing installed. Co
 
 Trashman/Install-Trashman, InstallerLG d6bb9f9. PASS by design. Lines 53-55 are (if (= @language "italiano") ( )), an empty block. Commodore's Installer 43.3 refuses the script before it runs ("Unable to compile script. ERROR: empty clause not allowed on line 54") and installs nothing; InstallerLG accepts the empty block and runs the script to the end: Trashman with its icon, guides and catalog sources into SYS:Utilities, and the catalogs into LOCALE: (norsk into System:Locale; italiano and polski into System:System/MUI/Locale, the only directory of the multi-assign that has those drawers). InstallerLG lets an empty block pass when @strict is off, on purpose (decision 2026-12-06).
 
-### <a name="biz-dbase-trekkie"></a>Trekkie
+### <a name="biz-dbase-trekkie-novice"></a>Trekkie · Novice
 
 Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK.
 

@@ -48,7 +48,7 @@ CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installe
 
 Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
 
-### <a name="gfx-edit-candyprodemo"></a>CandyProDemo
+### <a name="gfx-edit-candyprodemo-novice"></a>CandyProDemo · Novice
 
 Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options.
 

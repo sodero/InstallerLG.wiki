@@ -52,7 +52,7 @@ Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
 PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
-### <a name="biz-dbase-phonemaster"></a>Phonemaster
+### <a name="biz-dbase-phonemaster-novice"></a>Phonemaster · Novice
 
 Broken beyond the scope of this table.
 
@@ -252,7 +252,7 @@ Install-TuneUp3, InstallerLG 0092bb1. Both end alike with nothing installed. Com
 
 3.0iupdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="comm-mail-pine3-93_base"></a>pine3.93_base
+### <a name="comm-mail-pine3-93_base-novice"></a>pine3.93_base · Novice
 
 (startup) second argument.
 
@@ -276,7 +276,7 @@ PLone/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different resul
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins and Plugins/data in the package's drawer and copy the plugin there; same results (the rig compares the package drawer too).
 
-### <a name="util-dtype-pnm_dt"></a>pnm_dt
+### <a name="util-dtype-pnm_dt-novice"></a>pnm_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/PNM ASCII.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/PNM Binary.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

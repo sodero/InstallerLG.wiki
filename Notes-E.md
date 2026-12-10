@@ -12,7 +12,7 @@ E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing i
 
 EPAGrWb/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FKey.info (content 935 -> 935 bytes).
 
-### <a name="util-time-ezcron"></a>EZCron
+### <a name="util-time-ezcron-novice"></a>EZCron · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:EZCron.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

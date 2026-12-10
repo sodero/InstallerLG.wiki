@@ -28,7 +28,7 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 Kuang Eleven 3/Install Kuang Eleven, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
-### <a name="util-cdity-kcx25a_ok"></a>kcx25a_ok
+### <a name="util-cdity-kcx25a_ok-novice"></a>kcx25a_ok · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Utilities/KCXPrinter.info (content 986 -> 982 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

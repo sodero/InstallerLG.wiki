@@ -40,11 +40,11 @@ Update STFax, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 Update STFax, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
-### <a name="comm-misc-stfax4demo"></a>STFax4Demo
+### <a name="comm-misc-stfax4demo-novice"></a>STFax4Demo · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
-### <a name="comm-misc-stfax4"></a>STFax4
+### <a name="comm-misc-stfax4-novice"></a>STFax4 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -80,7 +80,7 @@ Schlachtfeld/Installieren, InstallerLG 0092bb1. Commodore's Installer ran the sc
 
 Scion508/InstallScion, InstallerLG 0092bb1. Commodore's Installer ran the script with line 33: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
-### <a name="morphos-storage-net-id-1715242"></a>SDL 2
+### <a name="morphos-storage-net-id-1715242-novice"></a>SDL 2 · Novice
 
 Fixed failure (getversion).
 
@@ -92,7 +92,7 @@ search1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/C
 
 show2.11.6iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Show.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Show.catalog (12680 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
-### <a name="util-sys-showconfigenh"></a>ShowConfigEnh
+### <a name="util-sys-showconfigenh-novice"></a>ShowConfigEnh · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ShowConfigEnh.info (content 826 -> 822 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -156,7 +156,7 @@ SkyWall2_0/Installation, InstallerLG 7c4dce4. The script installs into Prometheu
 
 SlotMachine1_5/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SkyTools:SlotMachine" in line 26.".
 
-### <a name="disk-misc-smartinfo"></a>SmartInfo
+### <a name="disk-misc-smartinfo-novice"></a>SmartInfo · Novice
 
 Sound isn't supported.
 
@@ -208,7 +208,7 @@ stormamiga_lib-V42_10/HD-Installer_script, InstallerLG d4ad6bc. Both end alike w
 
 Mui-Class-Lib/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "StormC:Include/TWiClasses" in line 294.".
 
-### <a name="game-board-strategoprefs"></a>StrategoPrefs
+### <a name="game-board-strategoprefs-novice"></a>StrategoPrefs · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Stratego/PrefsDocs/StrategoPrefs.guide.info (content 1816 -> 1812 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

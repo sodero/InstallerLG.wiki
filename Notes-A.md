@@ -64,7 +64,7 @@ HD-Installation, InstallerLG 570290d. Both end alike with nothing installed. Com
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="util-arc-archandler2_0c"></a>ARCHandler2_0c
+### <a name="util-arc-archandler2_0c-novice"></a>ARCHandler2_0c · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ARCHandler.info (content 1360 -> 1360 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -84,7 +84,7 @@ Levels/Install, InstallerLG 0812e2e. The script copies into Work:Levels, a drawe
 
 ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Data:Docs/" in line 16.".
 
-### <a name="text-misc-aspell"></a>ASpell
+### <a name="text-misc-aspell-novice"></a>ASpell · Novice
 
 (set a "a" "b" "c")
 
@@ -96,7 +96,7 @@ Register line 30: the German texts break off in the middle of a string, (set cou
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
-### <a name="comm-net-amimatters"></a>AmiMatters
+### <a name="comm-net-amimatters-novice"></a>AmiMatters · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:AmiMatters/Rexx.info (content 880 -> 876 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -104,7 +104,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="util-cdity-amisnip"></a>AmiSnip
+### <a name="util-cdity-amisnip-novice"></a>AmiSnip · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -144,7 +144,7 @@ Install-Aweb2Miami, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 AWeb31/Install-AWeb31, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
-### <a name="comm-www-aweb"></a>AWeb
+### <a name="comm-www-aweb-novice"></a>AWeb · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
 
@@ -160,7 +160,7 @@ ACEimage/InstallACEimage, InstallerLG 2e47acd. Both end alike with nothing insta
 
 Action/Install Action, InstallerLG d4ad6bc. PASS by design. At NOVICE line 57 copies Action.guide into (askdir ... (default "")), which is the script's own drawer, so onto itself. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Action.guide""; InstallerLG leaves the file as it is and goes on, so only it installs the next steps, Libs:Gui.Library and Libs:FileID.library. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08).
 
-### <a name="util-cdity-activity"></a>Activity
+### <a name="util-cdity-activity-novice"></a>Activity · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:activity.info (content 883 -> 883 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -188,11 +188,9 @@ AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing install
 
 AmiComSys/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
-### <a name="util-dir-amidisk_2-02"></a>AmiDisk_2.02
+### <a name="util-dir-amidisk_2-02-novice"></a>AmiDisk_2.02 · Novice
 
 Source dir is the same as choice file.
-
-### <a name="util-dir-amidisk_2-02-novice"></a>AmiDisk_2.02 · Novice
 
 AmiDisk/Install, InstallerLG d6bb9f9. Both end alike with nothing installed.
 
@@ -296,7 +294,7 @@ ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothin
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed.
 
-### <a name="util-wb-assignlist"></a>AssignList
+### <a name="util-wb-assignlist-novice"></a>AssignList · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -432,7 +430,7 @@ MAPatch27-%3e28/Patch.install, InstallerLG d4ad6bc. Both end alike with nothing 
 
 MAPatch28-%3e29/Patch.install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="util-dtype-ascii_hdtc"></a>ascii_hdtc
+### <a name="util-dtype-ascii_hdtc-novice"></a>ascii_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

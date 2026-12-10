@@ -4,7 +4,7 @@ Notes for the [W](W) table.
 
 WBStartup+V2.8/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WBStartup+.guide" in line 135.".
 
-### <a name="misc-emu-whdlopener"></a>WHDLOpener
+### <a name="misc-emu-whdlopener-novice"></a>WHDLOpener · Novice
 
 It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release.
 
@@ -44,7 +44,7 @@ WorldsOfLegend/Install, InstallerLG 7c4dce4. Both end alike with nothing install
 
 Install.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "warwall" in line 45.".
 
-### <a name="util-dtype-wbmp_dt"></a>wbmp_dt
+### <a name="util-dtype-wbmp_dt-novice"></a>wbmp_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WBMP.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -56,7 +56,7 @@ webPlug_1.45/install/Install_webPlug.si, InstallerLG 0092bb1. Both end alike wit
 
 webplug_1.45/install/Install_webPlug, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="util-dtype-webp_dt"></a>webp_dt
+### <a name="util-dtype-webp_dt-novice"></a>webp_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WebP.info (content 8331 -> 8327 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

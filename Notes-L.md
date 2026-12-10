@@ -1,14 +1,14 @@
 Notes for the [L](L) table.
 
-### <a name="comm-misc-lcr-i"></a>LCR-I
+### <a name="comm-misc-lcr-i-novice"></a>LCR-I · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
 
-### <a name="comm-misc-lcr-p"></a>LCR-P
+### <a name="comm-misc-lcr-p-novice"></a>LCR-P · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
 
-### <a name="comm-misc-lcr-t"></a>LCR-T
+### <a name="comm-misc-lcr-t-novice"></a>LCR-T · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
 

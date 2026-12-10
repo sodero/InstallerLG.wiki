@@ -76,7 +76,7 @@ binarydt/Install, InstallerLG 0092bb1. Both end alike and leave the same results
 
 BlueInstall/Install, InstallerLG 0092bb1. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BlueInstall.catalog" in line 64.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/BlueInstall.catalog (1286 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
-### <a name="comm-tcp-bitskim"></a>bitskim
+### <a name="comm-tcp-bitskim-novice"></a>bitskim · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

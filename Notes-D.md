@@ -1,6 +1,6 @@
 Notes for the [D](D) table.
 
-### <a name="driver-input-dcekeyfix"></a>DCEKeyFix
+### <a name="driver-input-dcekeyfix-novice"></a>DCEKeyFix · Novice
 
 README isn't shown. Only images are supported by (showmedia)
 
@@ -120,7 +120,7 @@ DelfInit/Install, InstallerLG 570290d. The script copies into System:C/Delfina, 
 
 deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.".
 
-### <a name="deluxe-music-2"></a>Deluxe Music 2
+### <a name="deluxe-music-2-novice"></a>Deluxe Music 2 · Novice
 
 Full version. The Aminet archive lacks an installer
 
@@ -164,7 +164,7 @@ Doom/Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script
 
 Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
-### <a name="comm-www-downloadzeit"></a>DownLoadZeit
+### <a name="comm-www-downloadzeit-novice"></a>DownLoadZeit · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
 

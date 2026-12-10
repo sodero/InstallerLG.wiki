@@ -52,11 +52,11 @@ muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale
 
 muisearch1.3pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "MUISearch.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/MUISearch.catalog (1128 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
-### <a name="gfx-show-mavi1-0t1a"></a>MaVi1-0T1A
+### <a name="gfx-show-mavi1-0t1a-novice"></a>MaVi1-0T1A · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:MaVi.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
-### <a name="driver-audio-maestix"></a>Maestix
+### <a name="driver-audio-maestix-novice"></a>Maestix · Novice
 
 Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name.
 
@@ -84,7 +84,7 @@ TCP-IP-Master.dir/Install_Master_D, InstallerLG d6bb9f9. PASS by design. With no
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
-### <a name="comm-www-metalweb401"></a>MetalWEB401
+### <a name="comm-www-metalweb401-novice"></a>MetalWEB401 · Novice
 
 Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix.
 
@@ -180,11 +180,9 @@ mandt/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. C
 
 MarbleMadness2/Install_MarbleMadness, InstallerLG 2e47acd. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.".
 
-### <a name="disk-cdrom-mcdplay"></a>mcdplay
+### <a name="disk-cdrom-mcdplay-novice"></a>mcdplay · Novice
 
 Naked 'nofail' and 'force'.
-
-### <a name="disk-cdrom-mcdplay-novice"></a>mcdplay · Novice
 
 MCDP/MCDP_Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files (MCDPlay with icon, panels, CDDB list and disk icons in SYS:Utilities, fonts in FONTS:) with the same protection bits. Only Commodore's Installer 43.3 writes System:Utilities/.info (564 bytes, ----rw-d): the destination is the askdir default "SYS:Utilities/" with a trailing slash and (infos), and Commodore's writes DEST.info, which is then Utilities/.info. InstallerLG strips the slash (src/file.c h_suffix), finds the existing SYS:Utilities.info and writes nothing (see ARTM2_04, LOCALE:HELP/).
 
@@ -236,7 +234,7 @@ Install_DataTypes line 66: the French string has no closing '"' at the end of li
 
 MQwkID/Install_MQwkID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:MQwkID" in line 16.".
 
-### <a name="game-misc-mris1_1"></a>mris1_1
+### <a name="game-misc-mris1_1-novice"></a>mris1_1 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:mris/mris.info (content 1087 -> 1087 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

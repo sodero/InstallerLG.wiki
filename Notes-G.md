@@ -140,11 +140,11 @@ Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed.
 
-### <a name="biz-misc-golembetademo"></a>golembetademo
+### <a name="biz-misc-golembetademo-novice"></a>golembetademo · Novice
 
 Embedded (choices) in (prompt).
 
-### <a name="misc-math-graph2d320"></a>graph2d320
+### <a name="misc-math-graph2d320-novice"></a>graph2d320 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Graph2D/Graph2D.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Graph2D/Graph2DHistory.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 

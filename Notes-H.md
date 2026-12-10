@@ -36,7 +36,7 @@ LionKingAGA/Lion King Install, InstallerLG e90b872. Both end alike and leave the
 
 Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/Notification.log (content 394 -> 394 bytes). Cause: the only difference is RAM:T/Notification.log, a file the script does not write (same size, other content), so not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
 
-### <a name="util-misc-hexsee"></a>HexSee
+### <a name="util-misc-hexsee-novice"></a>HexSee · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -108,7 +108,7 @@ UnInstall_HDPP line 27: (delete "FONTS:HDPP.font") is closed before its options,
 
 Heretic2_Deutsch_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
-### <a name="util-dtype-hguide_hdtc"></a>hguide_hdtc
+### <a name="util-dtype-hguide_hdtc-novice"></a>hguide_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -116,7 +116,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 hotlist_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="misc-emu-hpasm3-10e"></a>hpasm3.10e
+### <a name="misc-emu-hpasm3-10e-novice"></a>hpasm3.10e · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:HPAsm/examples/MagicDemo.cod.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:HPAsm/HPAsm.info (content 1370 -> 1366 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Prefs/Env-Archive/HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
@@ -128,7 +128,7 @@ InstallerScript, InstallerLG 0092bb1. Both end alike with nothing installed. Com
 
 html-php/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
-### <a name="util-dtype-html_hdtc"></a>html_hdtc
+### <a name="util-dtype-html_hdtc-novice"></a>html_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
