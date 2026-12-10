@@ -48,7 +48,7 @@
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 11077 | 2008-09-15 | 6.8 (13.9.2008) | |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | PASS (2020-08-05) | PASS (2026-12-06) | 4210 | 1996-09-18 | 1.1 | |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | Unknown | PASS (2026-12-06) | 6816 | 1992-12-03 | Unknown | |
-| [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | Unknown | PASS (2026-12-06) | 1867 | 1994-10-31 | Unknown | |
+| [AM9402_1](http://aminet.net/misc/amag/AM9402_1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1867 | 1994-10-31 | Unknown | Execution: rsys/rsys13.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:@@@/RSys.info" in line 206.". |
 | [AM9403_4](http://aminet.net/misc/amag/AM9403_4.lha) | Unknown | PASS (2026-12-06) | 1758 | 1994-10-31 | Unknown | |
 | [AM9410_2](http://aminet.net/misc/amag/AM9410_2.lha) | Unknown | PASS (2026-12-06) | 1917 | 1994-10-09 | Unknown | |
 | [AM9410_6](http://aminet.net/misc/amag/AM9410_6.lha) | Unknown | PASS (2026-12-06) | 2165 | 1994-10-09 | Unknown | |
