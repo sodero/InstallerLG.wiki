@@ -88,7 +88,7 @@
 | [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2268 | 2000-12-18 | v 1.21 (16-12-00) |
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2290 | 2000-10-22 | v 1.1 (19-10-00) |
 | [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2378 | 2001-01-29 | Unknown |
-| [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2503 | 1998-01-27 | Unknown |
+| [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#biz-dbase-fiasco2_11_pch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2503 | 1998-01-27 | Unknown |
 | [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | 2609 | 1999-10-15 | Unknown |
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1929 | 1997-07-11 | 2.50 |
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6403 | 1997-03-12 | Unknown |

@@ -204,6 +204,10 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e90b872. Both end alike
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="biz-dbase-fiasco2_11_pch-novice"></a>Fiasco2_11_pch · Novice
+
+Fiasco_2.11_Patch/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. It repeats (askdir (default "Work:")) in (while (not destok) ...) until the chosen drawer holds Fiasco, the program the patch is for; at NOVICE (askdir) returns Work: without asking, there is no Work:Fiasco, and the (message) saying so is not shown at NOVICE. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-193328-pkg-commodore and 20261210-194716-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="util-time-filofaxpro_v15-novice"></a>FiloFaxPro_v15 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:FiloFax/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:WBStartup/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
