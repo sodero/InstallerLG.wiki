@@ -81,7 +81,7 @@
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2488 | 2001-12-06 | 2.6 | |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 3357 | 2000-04-19 | V4.08 | |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | PASS (2020-05-04) | PASS (2026-12-06) | 1944 | 1995-12-19 | 1.0 | |
-| [SavePage](http://aminet.net/comm/www/SavePage.lha) | Unknown | PASS (2026-12-06) | 2728 | 1999-02-15 | 1.0 | |
+| [SavePage](http://aminet.net/comm/www/SavePage.lha) | FAIL (2026-12-10) | PASS (2026-12-06) | 2728 | 1999-02-15 | 1.0 | Execution: SavePage/Install SavePage, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:SavePage/Plugins (dir ----rwed); only in B pkg:SavePage/Plugins.info (564 bytes ----rw-d); only in B pkg:SavePage/Plugins/SavePage.awebrx (13704 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx.info (1873 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme (537 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme.info (1430 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "Install SavePage" doesn't exist in line 174.". |
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 2862 | 2005-02-14 | 1.0 | |
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | Unknown | PASS (2026-12-06) | 2147 | 2003-02-23 | 3.1 | |
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | PASS (2020-08-18) | PASS (2026-12-06) | 5302 | 2000-04-19 | 1.2b | |
