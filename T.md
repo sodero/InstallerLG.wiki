@@ -173,7 +173,7 @@
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1934 | 1994-12-02 | Unknown | Execution: 2.5aUpdate/Install-TypeSmith2.5a, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1962 | 1995-10-17 | Unknown | Execution: 2.5bUpdate/Install-TypeSmith2.5b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 3177 | 1999-01-01 | 0.7.8 | |
-| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | Unknown | PASS (2026-12-06) | 2156 | 1999-03-05 | Unknown | |
+| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2156 | 1999-03-05 | Unknown | Execution: t&tscanner/VLabScan.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | Unknown | PASS (2026-12-06) | 2139 | 1997-02-01 | Unknown | |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | Unknown | PASS (2026-12-06) | 2194 | 1994-12-20 | Unknown | |
 | [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | Unknown | PASS (2026-12-06) | 144 | 2026-12-03 | 0.11.2 | |
