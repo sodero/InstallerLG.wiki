@@ -156,7 +156,7 @@
 | [pbill36](http://aminet.net/comm/misc/pbill36.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2153 | 1997-12-30 | Unknown | |
 | [pccard](http://aminet.net/util/libs/pccard.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 5733 | 2024-12-24 | 2.2 | |
 | [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | Unknown | PASS (2026-12-06) | 2163 | 1996-05-26 | 1.00 Beta | |
-| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3962 | 1996-12-29 | Unknown | Execution: InstallerScript, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". |
+| [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 3962 | 1996-12-29 | Unknown | Execution: InstallerScript, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". |
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2092 | 2006-07-06 | 2.6.3in | |
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2352 | 2001-05-15 | 3.0 | |
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | Unknown | PASS (2026-12-06) | 2426 | 2009-10-12 | 3.3 | |
