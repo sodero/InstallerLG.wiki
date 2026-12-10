@@ -108,6 +108,10 @@ ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave differe
 
 imdb3_5/MDB-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: MovieMUI's error requester "Cannot access movie-titles", from MovieMUI, which the script starts, waiting for OK. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-112759-pkg-commodore and 20261210-113204-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-imperiumhd-novice"></a>imperiumhd · Novice
+
+ImperiumHD/Install_Imperium, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Imperium disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-113351-pkg-commodore and 20261210-113736-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="util-misc-irmaster333-novice"></a>irmaster333 · Novice
 
 IR-Master333/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".

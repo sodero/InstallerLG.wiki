@@ -137,7 +137,7 @@
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2025 | 2001-10-11 | 2.4 |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#misc-imdb-imdb3_5_bin-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 6470 | 1997-01-13 | Unknown |
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2120 | 2004-07-28 | Unknown |
-| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1892 | 1998-03-15 | Unknown |
+| [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-imperiumhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1892 | 1998-03-15 | Unknown |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 8208 | 2010-05-17 | 1.4 |
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2079 | 2010-05-17 | 1.6 |
 | [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7857 | 2010-05-17 | 1.2 |
