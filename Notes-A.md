@@ -148,6 +148,10 @@ Install-Aweb2Miami, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 AWeb31/Install-AWeb31, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-www-awebpng-novice"></a>AWebPNG · Novice
+
+awebpng/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-aweb-novice"></a>AWeb · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).

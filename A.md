@@ -192,7 +192,7 @@
 | [AWeb-MOS](http://aminet.net/comm/www/AWeb-MOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | Unknown | 4515 | 2014-03-13 | 3.5.11 |
 | [AWeb2Miami](http://aminet.net/comm/www/AWeb2Miami.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb2miami-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2620 | 1999-08-28 | 1.03 |
 | [AWeb31pch](http://aminet.net/comm/www/AWeb31pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb31pch-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3826 | 1998-01-24 | 3.1 |
-| [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2662 | 1998-03-08 | 1.2 |
+| [AWebPNG](http://aminet.net/comm/www/AWebPNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-awebpng-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2662 | 1998-03-08 | 1.2 |
 | [AWeb](http://aminet.net/comm/www/AWeb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6635 | 1998-07-16 | 3.2DEMO |
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-shell-axsh1_32-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8097 | 1996-02-27 | Unknown |
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9506 | 1997-12-24 | Unknown |
