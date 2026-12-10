@@ -186,7 +186,7 @@
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1911 | 1995-02-07 | Unknown |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2287 | 1997-03-30 | 1.2 |
-| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1468 | 1997-12-24 | Unknown |
+| [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1468 | 1997-12-24 | Unknown |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2107 | 1997-06-20 | Unknown |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3813 | 2000-02-21 | Menu-Lzx&Lha 5.0 |
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2403 | 1995-11-26 | Unknown |
