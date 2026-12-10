@@ -90,7 +90,7 @@ libiconv-1.13.1/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing in
 
 ### <a name="dev-lib-libjpeg8-novice"></a>libjpeg8 · Novice
 
-libjpeg-8b/Install-OS4, InstallerLG 7c4dce4. The script's procedure p_schedulesobj runs (makedir "SObjs:so-installer") (line 16), and the rig has no SObjs: (an AmigaOS 4 assign). Both Installers put up "Please insert volume SObjs", which the rig answers with Cancel. Commodore's Installer 43.3 takes the Cancel as a failed copy and stops with the error above (rc 20): "MAKEDIR: Couldn't create directory 'SObjs:so-installer' in line 16". InstallerLG goes on while showing "Copying libjpeg.so.8..." and puts the requester up again after each Cancel (6 times); after the sixth Cancel the Amiga stops answering the rig (RigCtl, no screen after that), and the run times out (100 s).
+libjpeg-8b/Install-OS4, InstallerLG 7c4dce4. The script's procedure p_schedulesobj runs (makedir "SObjs:so-installer") (line 16), and the rig has no SObjs: (an AmigaOS 4 assign). Both Installers put up "Please insert volume SObjs", which the rig answers with Cancel. Commodore's Installer 43.3 takes the Cancel as a failed copy and stops with an error (rc 20): "MAKEDIR: Couldn't create directory 'SObjs:so-installer' in line 16". InstallerLG goes on while showing "Copying libjpeg.so.8..." and puts the requester up again after each Cancel (6 times); after the sixth Cancel the Amiga stops answering the rig (RigCtl, no screen after that), and the run times out (100 s).
 
 ### <a name="dev-lib-libsps-novice"></a>libsps · Novice
 
