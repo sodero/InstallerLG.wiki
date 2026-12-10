@@ -24,6 +24,10 @@ Installer, InstallerLG e90b872. Both end alike with nothing installed.
 
 HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
 
+### <a name="comm-mail-htmlread-novice"></a>HTMLread · Novice
+
+HTMLreadINSTALL/Install, InstallerLG 7c4dce4. The script copies to drawers on YAM:, and the rig has no YAM: (the YAM mailer's assign). Both Installers put up "Please insert volume YAM", which the rig answers with Cancel. Commodore's Installer 43.3 takes the Cancel as a failed copy and stops with the error above (rc 20): "COPYFILES: Couldn't copy file 'UnInstall' in line 114". InstallerLG, at "Copy HTMLread-drawer!", puts the requester up again after each Cancel (9 times); then the Amiga stops answering the rig (RigCtl, no screen after that), and the run times out (100 s).
+
 ### <a name="comm-www-httpresume_pol-novice"></a>HTTPResume_Pol · Novice
 
 httpresume1.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "HTTPResume.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/HTTPResume.catalog (4598 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
