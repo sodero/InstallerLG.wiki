@@ -105,7 +105,7 @@
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2472 | 1996-06-03 | Unknown | |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2457 | 1995-07-27 | Unknown | Execution: IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 2175 | 2020-04-12 | 16.3 | |
-| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | Unknown | PASS (2026-12-06) | 2321 | 1997-06-06 | 1.6 | |
+| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2321 | 1997-06-06 | 1.6 | |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS (2020-07-29) | PASS (2026-12-06) | 2080 | 1999-08-31 | Unknown | |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | Unknown | PASS (2026-12-06) | 2434 | 1998-12-14 | 2.12 | |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS (2020-08-21) | PASS (2026-12-06) | 2237 | 2000-10-29 | 1.14 | |
