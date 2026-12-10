@@ -1,7 +1,7 @@
 | Installer | Execution            | Syntax            | Downloads | Released   | Version | Comment |
 | :-------  | :------------------- | :---------------- | --------: | :--------- | :------ | :------ |
 | [T-Net](http://aminet.net/comm/misc/T-Net.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2500 | 2001-12-30 | 1.3 | |
-| [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | Unknown | PASS (2026-12-06) | 2444 | 2001-03-24 | 1.0 | |
+| [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2444 | 2001-03-24 | 1.0 | Execution: t1engine2.0pl/Install, InstallerLG 7c4dce4. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "T1Manager.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/T1Manager.catalog (11198 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | Unknown | PASS (2026-12-06) | 3189 | 2012-01-23 | 1.26 | |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | Unknown | PASS (2026-12-06) | 2148 | 1995-12-07 | TAFileTagger 1.1.6 | |
 | [TB-303](http://aminet.net/mus/misc/TB-303.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2431 | 1997-12-12 | Unknown | |
