@@ -140,6 +140,10 @@ AHI/Install AHI, InstallerLG 0092bb1. Both finish (rc 0) but leave different res
 
 AmiCygnix-Base/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="misc-x11-amicygnix-tools-novice"></a>amicygnix-tools · Novice
+
+AmiCygnix-Tools/Install, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="util-dir-arbor-novice"></a>arbor · Novice
 
 arbor/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.

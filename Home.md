@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 00:27 (amicygnix-base, Novice PASS) |
+| Last test run | 2026-12-11 00:27 (amicygnix-tools, Novice PASS) |
 | Added or reset since then, untested | 1032 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 204 |
+| Added or reset in the last 30 days, untested | 203 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -1118,8 +1118,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4728 | 2975 | 0 | 0 |
+| PASS | 4728 | 2976 | 0 | 0 |
 | FAIL | 24 | 18 | 0 | 0 |
-| Unknown | 104 | 1863 | 4856 | 4856 |
+| Unknown | 104 | 1862 | 4856 | 4856 |
 
 Updated 2026-12-11 00:27, InstallerLG de3896e.
