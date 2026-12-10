@@ -280,7 +280,7 @@
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | Unknown | PASS (2026-12-06) | 3074 | 1999-08-31 | 0.36.2 | |
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | Unknown | PASS (2026-12-06) | 3538 | 1999-11-17 | 0.36.8 | |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2292 | 1995-05-18 | Unknown | |
-| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | Unknown | PASS (2026-12-06) | 2211 | 2000-05-20 | Unknown | |
+| [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2211 | 2000-05-20 | Unknown | Execution: mandt/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.". |
 | [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2554 | 2000-05-17 | 1.42 | |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1992 | 1997-08-22 | Unknown | Execution: MarbleMadness2/Install_MarbleMadness, InstallerLG 2e47acd. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.". |
 | [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 249 | 2026-11-15 | 1.0 | |
