@@ -4,6 +4,14 @@ Notes for the [O](O) table.
 
 ONline_Check413/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
 
+### <a name="oberon-v3-2-syntax"></a>Oberon v3.2 · Syntax
+
+Install-Oberon line 21: Symbol name expected, at the top level so always executed at 'cat'.
+
+### <a name="oberon-v3-2-1994-a-l-disk-1-of-4-wb-syntax"></a>Oberon v3.2 1994 A L Disk 1 of 4 WB · Syntax
+
+Install-Oberon line 21: Symbol name expected, at the top level so always executed at 'cat'.
+
 ### <a name="text-misc-oneline-novice"></a>OneLine · Novice
 
 OneLine/Install_OneLine, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:OneLine/Fonts/" in line 69.".

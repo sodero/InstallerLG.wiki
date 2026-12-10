@@ -75,7 +75,11 @@
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2189 | 2000-11-22 | 0.70beta |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2056 | 1994-10-13 | 1.0 |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 45179 | 2026-11-22 | 47.12 |
+| MMULib.OS3.47.12 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MMV8_302_Disk_1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5462 | 2022-06-19 | 3.16 |
+| MMV8_Disk_1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MMV8_Disk_1_303 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2137 | 2001-08-18 | 1.0 |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | Unknown | 2422 | 1997-03-27 | Unknown |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2852 | 2006-06-12 | 1.2 |
@@ -104,11 +108,11 @@
 | [MT_Rech_228](http://aminet.net/biz/dbase/MT_Rech_228.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2392 | 1996-02-07 | Unknown |
 | [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2019-09-20</sub> | Unknown | Unknown | | | Unknown |
 | [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2290 | 1997-01-25 | MUI-IControl 1.6 680xx |
-| [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 117 | 2026-12-06 | 9.2.1470 |
-| [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-m68k-amigaos-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 271 | 2026-12-06 | 9.2.1470 |
-| [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 143 | 2026-12-06 | 9.2.1470 |
-| [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 137 | 2026-12-06 | 9.2.1470 |
-| [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 95 | 2026-12-06 | 9.2.1470 |
+| [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 184 | 2026-12-06 | 9.2.1470 |
+| [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-m68k-amigaos-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 454 | 2026-12-06 | 9.2.1470 |
+| [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 209 | 2026-12-06 | 9.2.1470 |
+| [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 212 | 2026-12-06 | 9.2.1470 |
+| [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 148 | 2026-12-06 | 9.2.1470 |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | Unknown | 2854 | 1997-11-13 | 1.62 (28.10.97) |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-sys-muiexchangepl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2080 | 2001-02-23 | 1.0 |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2004 | 1994-04-17 | Unknown |
@@ -123,15 +127,20 @@
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2076 | 1996-06-27 | Unknown |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2268 | 1996-07-20 | Unknown |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2187 | 1996-01-22 | Unknown |
+| MUIbase-4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | Unknown | PASS<br><sub>2019-03-29</sub> | Unknown | Unknown | | | Unknown |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2175 | 1998-04-12 | Unknown |
+| MaVi Preview 1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-show-mavi1-0t1a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2350 | 1998-02-09 | 1.0A |
 | [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2293 | 1998-05-04 | 2.1 |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2884 | 1999-04-16 | 40.4 |
+| Macro68 v3.165 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2884 | 1998-12-21 | 2.6 |
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | PASS<br><sub>2026-12-06</sub> | Unknown<sup>[*](Notes-M#driver-audio-maestix-novice)</sup> | Unknown | Unknown | 7474 | 2021-10-24 | 42.00 |
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2266 | 1995-03-27 | Unknown |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-dopus-magellaniipl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1971 | 2001-05-15 | 1.01 |
+| Magic Expansion v1.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Magic Workbench Extras Volume 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magic2morph-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 506 | 2026-05-16 | 1.0 |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magica2024_1_1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2167 | 1994-11-30 | 1.1 |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown | 4159 | 1998-12-08 | 40.7 |
@@ -153,26 +162,53 @@
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2162 | 1998-04-19 | 1.31 |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2140 | 1994-10-26 | Unknown |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 1902 | 1998-10-25 | Unknown |
-| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2260 | 1990-03-05 | 2.01 |
+| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2274 | 1990-03-05 | 2.01 |
+| MainActor Broadcast v1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Mainactor Broadcast v1.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-06</sub> | Unknown | Unknown | 2447 | 1998-06-20 | 1.93 |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2128 | 1997-04-19 | 2.0 |
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-03</sub> | Unknown | Unknown | 6592 | 1999-03-24 | 3.2b |
 | [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2964 | 2021-11-29 | 3.2d |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown | 2841 | 2002-07-25 | 0.95 |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1974 | 1997-03-20 | Unknown |
+| Maple V r3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown | 2244 | 1999-11-14 | 1.7c |
+| Master Virus Killer Professional The v3.1378 1993-12-06 BAYS Ste | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Master Virus Killer Professional, The v3.1378 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-master1_772-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2211 | 1996-06-02 | Unknown |
+| MasterISO v1.26 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MasterISO v1.29 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MasterISO v2.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2186 | 1997-11-22 | 2.0 (13.11.1997) |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 1775 | 1997-07-24 | 1.5 |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2135 | 1997-04-09 | Unknown |
 | [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1983 | 2020-12-11 | 0.5 |
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1878 | 1997-06-25 | 1.1 |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 374 | 2026-10-10 | 0.1 |
+| MaxDOS v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | Unknown | 2226 | 1997-12-24 | Unknown |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-maxs-maxmanagerdemo-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1858 | 1996-04-25 | Unknown |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown | 1899 | 1997-05-17 | Unknown |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2566 | 1998-06-02 | Unknown |
+| Maxon Basic v3.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Basic v3.00 1994-10-25 MAXON Computer DE Disk 1 of 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon C++ Light v3.00.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon C++ v1.01.6 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Cinema 4D Professional v2.1 (1995)(MAXON Computer) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Cinema 4D Professional v2.1 (1995)(MAXON Computer)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Cinema 4D Professional v2.1 (demo) (1995)(MAXON Computer) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Cinema 4D Professional v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Cinema 4D Professional v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Cinema 4D v1.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Magic v2.0 (1993)(MAXON Computer)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Magic v2.0 (1994)(MAXON Computer) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Magic v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Multimedia | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Pascal v3.00.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Pascal v3.00.0 1994-07-27 MAXON Computer DE Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Maxon Word v0.985 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MaxonBASIC3_D](http://aminet.net/dev/basic/MaxonBASIC3_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown | 2793 | 1996-06-14 | Unknown |
+| MaxonCAD v2.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | Unknown | 2334 | 1996-06-16 | Unknown |
 | [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown | 1896 | 1996-06-14 | Unknown |
 | [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown | 2304 | 1994-04-03 | 1.0 |
@@ -182,15 +218,25 @@
 | [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown | 2198 | 1996-06-14 | Unknown |
 | [McF51](http://aminet.net/biz/dbase/McF51.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-10</sub> | Unknown | Unknown | 2392 | 1997-12-01 | 5.1 |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2497 | 1996-12-18 | Unknown |
+| MediaMAGIC | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MediaPoint v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MediaPoint v3.5 1993 MediaPoint International Disk 1 of 6 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Medication](http://aminet.net/driver/other/Medication.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2957 | 2001-07-02 | 1.01 |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1911 | 1995-02-07 | Unknown |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2287 | 1997-03-30 | 1.2 |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#disk-cdrom-megasearch101-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1468 | 1997-12-24 | Unknown |
+| MegaloSound v1.35 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MegaloSound v1.37 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MegaloSound v1.39 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2107 | 1997-06-20 | Unknown |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3813 | 2000-02-21 | Menu-Lzx&Lha 5.0 |
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2403 | 1995-11-26 | Unknown |
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2337 | 1995-10-13 | Unknown |
+| Merlin Install | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Merlin Install v1.36 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Merlin Install v1.40 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Merlin Install v1.44 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2134 | 1998-10-25 | Unknown |
 | [Messie](http://aminet.net/driver/other/Messie.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2576 | 1997-01-26 | 1.01 |
 | [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1927 | 1996-06-16 | 1.6a |
@@ -224,10 +270,14 @@
 | [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 551 | 2026-10-10 | 1.1.1 |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | Unknown | 2291 | 1994-07-01 | Unknown |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2372 | 1996-07-17 | 1.11 |
+| Miser Print v1.14 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown | 1745 | 1995-11-12 | Unknown |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2163 | 1996-02-07 | release 1.27 including ModPlay 2 |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown | 8336 | 2001-01-16 | Unknown |
 | [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2251 | 1994-07-28 | Unknown |
+| Money Matters v3.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Money Matters v4.02 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Money Matters v4.02 1996 Digita HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-04-13</sub> | Unknown | Unknown | 2132 | 1997-08-24 | Unknown |
 | [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2249 | 1997-08-22 | Unknown |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown | 2420 | 2000-03-25 | 1.1 Beta 1 |
@@ -235,32 +285,54 @@
 | [Monitor](http://aminet.net/util/moni/Monitor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2752 | 1997-06-06 | 1.7 |
 | [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown | 2342 | 1996-11-10 | 1.4 |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1937 | 1998-04-28 | Unknown |
+| Montage 24 AGA | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Montage Postscript Module | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Montage v1.02 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2061 | 1995-11-10 | Unknown |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2331 | 2015-06-26 | 1.0 |
-| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 131 | 2026-12-04 | 0.4 |
-| [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 146 | 2026-12-04 | 0.4 |
+| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 205 | 2026-12-04 | 0.4 |
+| [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 234 | 2026-12-04 | 0.4 |
+| Moonlight-Amiga.OS3.0.3.38 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2204 | 1996-03-17 | Unknown |
-| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2953 | 1995-01-18 | Unknown |
+| Morph Plus | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2958 | 1995-01-18 | Unknown |
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2171 | 1996-01-05 | Unknown |
-| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1967 | 1998-08-09 | Unknown |
+| MovieGuide Pro v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieGuide Pro v1.02 - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieGuide Pro v1.1 - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieGuide Pro v2.0 - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieGuide Pro v2.0c | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieGuide v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieShop v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieShop v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieShop v4.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [MrSplitInterfa](http://aminet.net/util/cli/MrSplitInterfa.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 1973 | 1998-08-09 | Unknown |
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2621 | 1999-02-20 | 5.3 |
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 17219 | 2022-08-20 | 47.2 |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-misc-mumu10-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2468 | 1994-02-01 | Unknown |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | Unknown | 2303 | 1996-04-03 | Unknown |
+| Multi Fax Professional v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Multi Fax Professional v4.0 1995 TKR Disk 1 of 3 WB | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Multi File Zoo Randomizer | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Multi Icons v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2024 | 1996-10-04 | Unknown |
+| MultiConnect v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MultiLayer v1.730 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1909 | 1994-11-30 | 1.1 |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | Unknown | 5875 | 2011-04-30 | 1.71 |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown | | | Unknown |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2385 | 1996-03-14 | Unknown |
+| Multitudinous v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Music-X v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | 2262 | 1999-06-17 | Unknown |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2031 | 1994-02-21 | Unknown |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown | 2158 | 1999-10-13 | Unknown |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-mymenu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2573 | 1998-03-08 | V1.0 |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown | 2833 | 2003-01-01 | 0.5 |
-| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4979 | 2021-10-27 | v1.07 |
+| [MysticView](http://aminet.net/gfx/show/MysticView.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 4986 | 2021-10-27 | v1.07 |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2054 | 1997-10-14 | Unknown |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 17891 | 2006-06-26 | 6.0 |
-| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 15102 | 2006-06-26 | 6.0 |
+| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 15141 | 2006-06-26 | 6.0 |
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-maxs-mag-ch_11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1809 | 1997-12-08 | Unknown |
 | [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2183 | 1997-05-06 | Unknown |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-news-mnews1-4b_rel3-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 7321 | 1998-06-15 | Unknown |
@@ -323,7 +395,7 @@
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2759 | 1998-03-17 | 1.0 (als.library 6.12) |
 | [mp32html](http://aminet.net/mus/misc/mp32html.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#mus-misc-mp32html-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2159 | 2002-05-05 | 3.0.20 |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#mus-misc-mp32html_deu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2044 | 2002-04-21 | Unknown |
-| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2298 | 2000-05-17 | Unknown |
+| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2308 | 2000-05-17 | Unknown |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2028 | 1997-08-22 | 2.1 |
 | [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3401 | 2007-08-06 | 20.5 |
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2016 | 1997-09-19 | 2.3 |
@@ -354,8 +426,8 @@
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muipanel-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2990 | 2006-02-03 | 12.8 |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#text-dtp-muipiccatalog-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2358 | 2005-07-10 | 4.07 |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-bbs-muita-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1837 | 1993-09-16 | Unknown |
-| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2937 | 2002-04-14 | 2.1 |
-| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2690 | 1999-11-28 | 1.1 |
+| [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2951 | 2002-04-14 | 2.1 |
+| [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2701 | 1999-11-28 | 1.1 |
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 788 | 2006-11-26 | 1.3.2 |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2710 | 1994-01-05 | Unknown |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2529 | 1997-06-11 | Unknown |

@@ -12,14 +12,14 @@
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2225 | 1996-07-11 | Unknown |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2028 | 1996-04-03 | Unknown |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2231 | 1997-05-08 | Unknown |
-| [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 172 | 2026-12-02 | 6.5.0b-20261202 |
+| [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 391 | 2026-12-07 | 6.5.0b-20261207 |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-mail-gdmail_1-4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2110 | 1995-06-26 | Unknown |
 | [GDTrainer](http://aminet.net/game/patch/GDTrainer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-patch-gdtrainer-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2674 | 2020-05-18 | Unknown |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-ged-phrcmp1-4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2109 | 1996-04-29 | 1.4 |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | Unknown | 2352 | 2018-03-08 | 0.75 |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-ged_hexedit-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2154 | 2000-09-04 | Unknown |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown | 2856 | 2020-08-22 | 1.3 |
-| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2156 | 1998-03-16 | 0.5 |
+| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2165 | 1998-03-16 | 0.5 |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2422 | 2002-04-14 | 4.2 |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2671 | 1998-02-05 | Unknown |
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 495 | 2026-11-27 | 1.7.1 |
@@ -31,13 +31,23 @@
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-www-gngrabber1-0pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2452 | 2001-03-24 | 1.0 |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2561 | 1999-01-10 | 0.42 |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown | 2405 | 1996-01-21 | Unknown |
+| GPFax v2.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| GPFax v2.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8728 | 2001-06-23 | Unknown |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-gs510-install-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2692 | 1998-11-09 | Unknown |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2479 | 2020-03-04 | 1.1 |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2100 | 1994-05-17 | Unknown |
+| GVP A1200 SCSI-RAM Install Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| GVP A1230 Turbo+ Performance Series II Install Disk v1.00 (1993-09)(Great Valley Products) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| GVP A1230 Turbo+ Performance Series II Install Disk v1.00 (1993-09)(Great Valley Products)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| GVP A1291 SCSI kit Perfomance Series II Install Disk v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| GVP A4008 Install Disk v2.07 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| GVP IOExtender Install Disk v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| GVP IOExtender Install Disk v1.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3036 | 1998-06-25 | Unknown |
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#gfx-misc-gallery-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1994 | 1997-12-17 | Unknown |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2205 | 1999-03-19 | 1.3 |
+| GameSmith | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#biz-misc-gene1_1demo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2095 | 1994-09-26 | Unknown |
 | [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | Unknown | 2032 | 1999-11-12 | Unknown |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-gedinstaller-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2184 | 1999-01-30 | Unknown |
@@ -57,6 +67,7 @@
 | [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd12-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1761 | 2000-11-14 | Unknown |
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd13-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1734 | 2002-01-27 | Unknown |
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown | 1868 | 1997-12-30 | Unknown |
+| Geografia | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1854 | 1998-11-07 | 1.6 |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd03-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1833 | 1998-03-29 | Unknown |
 | [German](http://aminet.net/text/misc/German.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | Unknown | 2274 | 1996-05-03 | 1.1 |
@@ -74,6 +85,8 @@
 | [GetVer400](http://aminet.net/util/misc/GetVer400.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-misc-getver400-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2134 | 1996-05-03 | 4.00 |
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2160 | 2002-01-27 | 1.0 |
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1817 | 2023-09-21 | 54.0 |
+| GigaMem v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| GigaMem v3.12 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 574 | 2026-10-13 | 0.2 |
 | [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 436 | 2026-10-15 | 0.2 |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-wb-globaltrash-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3037 | 1999-06-07 | 1.4 |
@@ -91,6 +104,7 @@
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown | 2149 | 1994-05-19 | Unknown |
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | FAIL<sup>[*](Notes-G#biz-misc-golem-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1958 | 2023-02-02 | 1.4 |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2636 | 1998-01-09 | Unknown |
+| Graphics Workbench v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-cnet-greed2_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1893 | 1995-12-21 | Unknown |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-05</sub> | Unknown | Unknown | 2616 | 1999-01-23 | 1.12 |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2019-08-10</sub> | Unknown | Unknown | 4472 | 2019-06-28 | 2.18 |
@@ -101,12 +115,12 @@
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 1894 | 1998-10-31 | 1.01 |
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2740 | 1997-11-10 | 1.77 |
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2610 | 1994-09-22 | Unknown |
-| [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2255 | 1998-03-16 | 3.0.2 |
+| [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2262 | 1998-03-16 | 3.0.2 |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8307 | 2006-03-19 | 1.1a |
 | [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8997 | 1995-09-02 | Unknown |
-| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8460 | 1993-03-19 | Unknown |
+| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 8482 | 1993-03-19 | Unknown |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | Unknown | 6644 | 2017-05-12 | 1.4 |
-| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3149 | 1998-03-16 | 4.16 |
+| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 3162 | 1998-03-16 | 4.16 |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-tcp-gendemo104-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 8256 | 1999-02-15 | Unknown |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2527 | 2006-02-03 | 4.9 |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2081 | 1994-11-10 | Unknown |
@@ -138,5 +152,5 @@
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2068 | 1997-10-07 | 37.10 |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2458 | 1997-10-07 | 37.10 |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2483 | 1997-09-29 | 37.10 |
-| [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5628 | 1998-03-16 | 1.2.4 |
+| [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 5637 | 1998-03-16 | 1.2.4 |
 | [gzrt.i386-aros](http://aminet.net/util/arc/gzrt.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2378 | 2021-01-29 | 0.5 |

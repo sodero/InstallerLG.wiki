@@ -7,6 +7,10 @@
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-demo-pbdemoup01-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2051 | 2002-03-24 | Unknown |
 | [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-demo-pbdemoup02-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2016 | 2002-03-24 | Unknown |
 | [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-data-pbtimelev-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2291 | 2002-06-30 | Unknown |
+| PC-Task v3.00 r1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PC-Task v3.10 r2.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PC-Task v3.10 r2.00 Updater | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PC-Task v4.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2694 | 1995-03-27 | Unknown |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2701 | 1997-02-22 | Unknown |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2688 | 1997-05-13 | Unknown |
@@ -17,11 +21,14 @@
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2788 | 2001-08-18 | 44.3 |
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown | 3050 | 2002-03-31 | 43.14a |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2145 | 1995-02-05 | Unknown |
+| PCx - The Professional x86 Emulator v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2441 | 1996-01-10 | 1.2b |
 | [PDFDatatype](http://aminet.net/util/dtype/PDFDatatype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 901 | 2026-11-27 | 1.12 |
 | [PDFPrinter](http://aminet.net/driver/print/PDFPrinter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1021 | 2026-09-28 | 1.3 |
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2071 | 1995-01-09 | Unknown |
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-edit-ped-phrcmp-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2168 | 1996-07-08 | 1.2 |
+| PEGGER v1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PEGGER v2.06 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-thor-peinstaller-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6871 | 1996-11-21 | Unknown |
 | [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-misc-pfs2_4142-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2226 | 1998-11-17 | Unknown |
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-misc-pfs3_5153-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3964 | 1999-11-20 | Unknown |
@@ -34,6 +41,7 @@
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgsunifilter22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2141 | 2001-11-17 | 2.2LE |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2068 | 1998-07-08 | Unknown |
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_comp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2052 | 1998-06-09 | Unknown |
+| PLATOTerm v0.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | Unknown | 1966 | 1996-04-06 | Unknown |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2134 | 1997-05-25 | Unknown |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-misc-pmu-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1852 | 1999-02-15 | freeware ,demo only, but you can |
@@ -59,43 +67,88 @@
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 1925 | 1997-03-17 | Unknown |
 | [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2155 | 1997-08-20 | 0.5 |
 | [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-pack-packit119-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2104 | 1995-05-06 | Unknown |
+| PageMonster v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageSetter III | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageSetter III v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 - Gary's Effects | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 - JPEG Filter v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 - Postscript Printer Drivers | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 - TrueType Font Engine | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 - WordsWorth Filter v1.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 v1.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 v3.0h - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 v3.0i | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream 3 v3.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PageStream v2.2 Hot Links | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Pagesetter III v3.1 1992 Gold Disk Inc. AGA Disk 3 of 3 Install | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 2481 | 2000-07-03 | 1.8 |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown | 2176 | 1999-04-13 | 1.0 |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2127 | 1998-09-22 | 1.0 |
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2080 | 1998-10-21 | 2.1 |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 3472 | 2007-10-10 | 1.1 |
+| ParBENCH - ParNET & SerNET Installation Scripts Disk v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ParBENCH - ParNET Installation Scripts Disk v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ParBENCH - ParNET Installation Scripts Disk v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3691 | 1993-11-13 | Unknown |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2604 | 1995-11-17 | Unknown |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3758 | 2002-01-07 | Unknown |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | 2126 | 1995-05-31 | Unknown |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-04-10</sub> | Unknown | Unknown | 2287 | 2020-04-04 | 1.2 |
+| Personal Paint v6.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Personal Paint v6.1 (1994)(Cloanto) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Personal Paint v6.1 (1994)(Cloanto)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Personal Paint v6.3 (1994)(Cloanto) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Personal Paint v6.3 (1994)(Cloanto)(IT) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Personal Paint v6.4 (1995)(Cloanto) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Personal Paint v6.4 (1995)(Cloanto)(M3) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Personal Paint v6.4 1995 Cloanto Disk 2 of 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2238 | 1998-11-03 | 2.1 |
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | 2154 | 1996-01-29 | Unknown |
 | [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | 2352 | 1993-06-03 | Unknown |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#biz-dbase-phonemaster-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2420 | 1997-04-14 | 5.57 |
 | [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 412 | 2026-05-01 | 47.1 |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-show-photofolio1_2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2252 | 1999-10-14 | Unknown |
+| PhotoWorkX v1.71 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-photocraft_m68k_1-0_rc2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 673 | 2026-11-02 | Unknown |
+| Photogenics v1.0 rev 1.161 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Photogenics v1.1 rev 1.177 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Photogenics v1.1 rev 1.177 Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Photogenics v1.1a rev 1.179 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Photogenics v1.2 rev 1.252 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Photogenics v1.2a rev 1.307 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Photogenics v2.0a rev 1.338 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2154 | 1995-11-12 | Unknown |
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2920 | 1997-05-26 | Unknown |
 | [PicShow](http://aminet.net/gfx/show/PicShow.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-19</sub> | Unknown | Unknown | 4882 | 2003-07-20 | 1.29 |
+| Picasso Software v1.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Picasso Software v1.71 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Picasso Software v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Picasso Software v2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 61521 | 1999-11-17 | 2.0 |
+| Picasso96 Install v1.33 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Picasso96-2_1.e | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5880 | 1997-08-31 | 1.25 |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2015 | 1996-09-07 | Unknown |
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3573 | 1997-12-01 | Unknown |
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1897 | 1997-08-20 | 1.2 |
+| Pisarz v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Pixel 3D Professional v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2540 | 2004-04-12 | 4.3 - freeware |
-| [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 297 | 2026-11-30 | 2.0 |
+| [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 326 | 2026-11-30 | 2.0 |
+| PixooLib.OS3.1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1977 | 1995-12-06 | Unknown |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-cdrom-playcdda_norsk-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2049 | 1997-12-24 | Unknown |
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2861 | 2001-08-05 | 3.2 |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2185 | 1998-09-15 | 1.0907 |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2271 | 1998-11-11 | 1.1029 |
+| PlaySID v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2230 | 1998-04-06 | 3.35 |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2084 | 1998-04-06 | 3.35 |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | 2051 | 1997-12-24 | 1.0 |
-| [Plumage](http://aminet.net/util/wb/Plumage.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 91 | 2026-12-04 | 0.49 (preview) |
-| [Plumage_68k_0.50](http://aminet.net/util/wb/Plumage_68k_0.50.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 78 | 2026-12-06 | 0.50 (preview) |
+| [Plumage](http://aminet.net/util/wb/Plumage.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 169 | 2026-12-04 | 0.49 (preview) |
+| Plumage.OS3.0.48-preview | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [Plumage_68k_0.50](http://aminet.net/util/wb/Plumage_68k_0.50.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 81 | 2026-12-06 | 0.50 (preview) |
 | [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown | 2579 | 1995-05-23 | Unknown |
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2245 | 1995-07-06 | Unknown |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-03</sub> | Unknown | Unknown | 2176 | 2020-03-03 | 1.0 |
@@ -105,13 +158,19 @@
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2112 | 1995-04-06 | Unknown |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5312 | 2004-01-04 | 2.2 (30-Dec-03) |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | Unknown | 2158 | 1995-10-31 | V1.0 |
+| Power Player v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8277 | 1997-12-24 | Unknown |
+| PowerCache v37.104 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2114 | 1999-02-02 | 1.31 |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2680 | 1993-09-24 | Unknown |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2041 | 1996-11-17 | Unknown |
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2125 | 1999-10-14 | V1.01a |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown | 4180 | 1999-03-19 | Unknown |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3503 | 1994-02-11 | Unknown |
+| PowerTablet Driver for Genius Newsketch v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PowerUP and 060 Accelerator Disk - Install Disk v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PowerUP and 060 Accelerator Disk - Install Disk v2.0b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PowerUP and 060 Accelerator Disk - Install Disk v2.0d | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | 2721 | 1997-12-21 | 0.8 |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-tcp-powerweb-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2395 | 1998-03-17 | 2.00 |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2229 | 1997-07-24 | 1.1.1 |
@@ -120,17 +179,38 @@
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1922 | 1996-09-03 | Unknown |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8591 | 2020-10-21 | 6.37 |
 | [PreludeSoftwareBundleV4](http://aminet.net/driver/audio/PreludeSoftwareBundleV4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4277 | 2024-05-27 | 4.1 |
+| Presentation Master v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 523 | 2026-08-13 | 0.1 |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1846 | 1997-06-06 | 1.3 |
 | [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 561 | 2026-11-02 | 3.2 |
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-edit-prismarecskins-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 433 | 2026-11-02 | 1.0 |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2353 | 1997-02-13 | 3.1 |
+| ProCONTROL v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-bbs-proguidelist-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1881 | 1996-08-14 | 1.3 |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | FAIL<sup>[*](Notes-P#util-misc-propassword-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2105 | 1999-09-20 | Unknown |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 1937 | 1997-12-21 | ProRen V2.02 |
+| ProTracker v3.32 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ProTracker v3.33 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ProTracker v3.50 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ProTracker v3.55 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ProTracker v3.58 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ProWrite v3.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2003 | 2001-12-30 | 1.0 |
+| Professional Conversion Pack v2.3.0b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Professional Conversion Pack v2.3.0c | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Professional Conversion Pack v2.5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Professional Draw v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Professional Page v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Professional Page v4.0 1993 Gold Disk Disk 1 of 4 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Professional Page v4.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Professional Page v4.1 Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Professional Page v4.1 Update 1993 Gold Disk update disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-misc-profipacket-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2229 | 1999-06-29 | 0.26 |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2147 | 1994-03-09 | 1.14 beta |
+| Proper Grammer 2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Protext v6.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Protext v6.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Protext v6.11 1993 Arnor Disk 1 of 4 Program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-edit-protracker3-61-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 13080 | 1996-08-24 | V3.61 |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2206 | 1995-03-23 | 1.6 |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2433 | 1996-07-13 | Unknown |
@@ -163,7 +243,7 @@
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2426 | 2009-10-12 | 3.3 |
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 2695 | 2008-11-13 | 3.2 |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-pdreamhd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2352 | 1997-12-12 | Unknown |
-| [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3250 | 2002-08-04 | 5.7.1 |
+| [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 3262 | 2002-08-04 | 5.7.1 |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2643 | 1997-03-14 | Unknown |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2074 | 1995-12-29 | Unknown |
 | [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs30a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1873 | 2023-05-08 | Unknown |
@@ -221,14 +301,14 @@
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2115 | 1998-03-26 | 1.25 (07.01.98) |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-populoushd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2042 | 1998-11-03 | Unknown |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2163 | 1999-10-27 | .5 Beta Release |
-| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2078 | 1994-05-19 | Unknown |
+| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2087 | 1994-05-19 | Unknown |
 | [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2229 | 2020-12-25 | 50.2 |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-os-posinstall-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7602 | 1997-09-02 | Unknown |
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | Unknown | 18684 | 2013-12-23 | 16.1 |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7538 | 2006-06-26 | 6.0 |
-| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7731 | 2006-06-26 | 6.0 |
+| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 7752 | 2006-06-26 | 6.0 |
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7352 | 2006-06-26 | 6.0 |
-| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8873 | 2006-06-26 | 6.0 |
+| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 8895 | 2006-06-26 | 6.0 |
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5912 | 2007-02-19 | 0.9d |
 | [ppcrack.i386-aros](http://aminet.net/util/crypt/ppcrack.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2082 | 2021-01-28 | 1.0a |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2197 | 1996-02-13 | Unknown |
@@ -257,6 +337,8 @@
 | [ps3d](http://aminet.net/text/dtp/ps3d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-ps3d-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1863 | 2023-05-08 | Unknown |
 | [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2317 | 2021-07-06 | 2.1 |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2246 | 1996-02-07 | Unknown |
+| ptable.OS3.v20261115 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ptable.v20261115.OS3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ptable.v20261127](http://aminet.net/util/libs/ptable.v20261127.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 157 | 2026-11-27 | 20261127 |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-play-ptplay_tnplug-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2564 | 2012-08-06 | 1.4 |
 | [ptreplay_lib](http://aminet.net/util/libs/ptreplay_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3315 | 2009-07-19 | 7.2 |

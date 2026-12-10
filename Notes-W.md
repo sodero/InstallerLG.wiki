@@ -56,6 +56,10 @@ WhizzHD-Install/WhizzHD-Install, InstallerLG 7c4dce4. Both Installers stop at th
 
 WorldsOfLegend/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="wordworth-v3-1se-syntax"></a>Wordworth v3.1SE · Syntax
+
+Install-Ww3.1SE line 1706: unexpected SYM, expecting ')' at '#LocaleName'.
+
 ### <a name="game-patch-wormsshell-novice"></a>WormsShell · Novice
 
 Install_WormsShell, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Insert Worms disk 1", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-162459-pkg-commodore and 20261210-162702-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).

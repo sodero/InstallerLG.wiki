@@ -1,5 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
+| D-Access v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2637 | 2000-10-24 | Unknown |
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8371 | 1999-05-22 | Unknown |
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-02-21</sub> | Unknown | Unknown | 2581 | 2020-02-10 | 1.0 |
@@ -9,29 +10,85 @@
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#driver-input-dcekeyfix-novice)</sup><br><sub>2020-07-20</sub> | Unknown | Unknown | 9125 | 2003-04-19 | Unknown |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_ms10-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2108 | 1996-10-10 | v1.0 |
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcsxc100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2118 | 1997-06-11 | 1.00 |
+| DCTV v1.1b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DCTV v1.1c | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2640 | 2026-10-05 | 1.10 |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | Unknown | PASS<br><sub>2020-02-05</sub> | Unknown | Unknown | | | Unknown |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2258 | 1995-04-11 | Unknown |
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2065 | 1995-01-29 | Unknown |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-ddaemonkey-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2490 | 2004-02-22 | Unknown |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 654 | 2026-10-07 | Unknown |
-| [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 425 | 2026-11-30 | 4.20 |
+| DFAddress v2.104 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DMS Intuition Interface v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_AGA_074010 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_AGA_074011 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_AGA_074012 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_AGA_074013 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_AGA_074014 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_RTG_074009 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_RTG_074010 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_RTG_074011 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_RTG_074012 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_RTG_074013 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_RTG_074014 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOSBox_RTG_074016 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 601 | 2026-11-30 | 4.20 |
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 274 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 876 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 |
-| [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 386 | 2026-12-06 | 5.106 |
-| [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 451 | 2026-12-06 | 5.106 |
-| [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 687 | 2026-12-06 | 5.106 |
-| [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 470 | 2026-12-06 | 5.106 |
-| [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 381 | 2026-12-06 | 5.106 |
-| [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 183 | 2026-11-30 | 1.4 |
+| [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 438 | 2026-12-06 | 5.106 |
+| DOpus5_i386-aros.5.105 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 529 | 2026-12-06 | 5.106 |
+| DOpus5_mos.5.105 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 960 | 2026-12-06 | 5.106 |
+| [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 585 | 2026-12-06 | 5.106 |
+| DOpus5_os3-68000.5.105 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOpus5_os3.5.105 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 452 | 2026-12-06 | 5.106 |
+| DOpus5_os4.5.105 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DRAW 2000 v2.62 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DV Lab - Digital Video Laboratory v0.79 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DataChrome v1.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Datastore v1.0r2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Datastore v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Datastore v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DePack! v38.411 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DePack! v38.893 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Dear Diary 3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 227 | 2026-11-30 | 1.4 |
+| DefBrowser.OS3.1.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Delitracker v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Deluxe Music II v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Deluxe Music II v2.0 1993 Eletronics Arts Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Deluxe Paint IV v4.61 Update | FAIL<sup>[*](Notes-D#deluxe-paint-iv-v4-61-update-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Deluxe Paint V v5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Deluxe Paint V v5.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Demo Mania v1.80 (1994)(Black Legend)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Demo Mania v1.80 (1995)(Silicon Motion)(SW) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DesktopMAGIC v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DesktopMAGIC v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2190 | 2021-01-25 | 1.0 |
-| [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 359 | 2026-12-02 | 1.3 |
+| Device-Masher System - DMS v2.03 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Device-Masher System - DMS v2.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup Pro v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup Pro v3.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup Pro v3.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup v1.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup v1.12 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup v1.22 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup v1.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup v1.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Dice C v3 - Amiga Shopper Cutdown | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 407 | 2026-12-02 | 1.3 |
+| DiffMaster.OS3.1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiffMaster.OS3.1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiffMaster.OS3.1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | Unknown | PASS<br><sub>2022-03-28</sub> | Unknown | Unknown | | | Unknown |
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-edu-digiochmann09-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 6709 | 2001-04-19 | 0.9 |
 | [DITO41](http://aminet.net/misc/edu/DITO41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6849 | 1997-01-24 | 4.1.0 |
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7197 | 1997-02-08 | 4.1.2 |
-| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2218 | 1997-12-06 | Unknown |
-| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1955 | 1997-12-06 | Unknown |
+| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2230 | 1997-12-06 | Unknown |
+| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 1965 | 1997-12-06 | Unknown |
 | [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-edu-ditodev-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 6608 | 1997-01-24 | Unknown |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg1_27-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1948 | 1999-04-09 | Unknown |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg_disk1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2569 | 2010-10-15 | Unknown |
@@ -126,25 +183,58 @@
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondsfx1_2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2268 | 1996-05-21 | Unknown |
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2286 | 1995-06-06 | Unknown |
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3004 | 1998-04-14 | Unknown |
+| DigiLab v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DigiLab v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Digita Organiser | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Digita Organiser 96 Plus Pack | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Digita Organiser v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Digita Organiser v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Digita Print Manager v2 AGA | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Digital Image | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Digital Sound Studio v2.03 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Digital Universe v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-digitalimaged-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2737 | 1995-10-19 | Unknown |
 | [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-dir2html1-1pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 7735 | 2001-06-05 | 1.0 |
 | [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 898 | 2026-03-20 | 1.2 |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-wb-dirscanner29pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2407 | 2001-11-01 | 1.0 |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2511 | 1997-02-07 | 1.7 |
+| DirWork v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Direct Templates | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v4.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v4.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v4.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v4.12 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v4.12A | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v5.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v5.5 (1996)(GP Software) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v5.5 (1996-08-20)(GP Software) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v5.5 Magellan Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v5.61 Magellan Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8109 | 1995-11-13 | Unknown |
+| DiskExpander v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | Unknown | 2324 | 1997-12-24 | Unknown |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5964 | 1995-01-05 | Unknown |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | Unknown | 5982 | 1995-10-13 | Unknown |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2420 | 2002-09-01 | V1.0 |
+| DiskMAGIC v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiskMAGIC v2.96 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DiskMaster27ItaCat](http://aminet.net/util/dir/DiskMaster27ItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-21</sub> | Unknown | Unknown | 6248 | 2020-03-21 | 2.4 |
 | [DiskMimic](http://aminet.net/disk/misc/DiskMimic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3543 | 2021-06-30 | 1.0 |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6713 | 1996-05-27 | Unknown |
+| DiskSalv 3 v12.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiskSalv 3 v12.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiskSalv Four v13.6f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiskSalv v2 rev11.31 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-04</sub> | Unknown | Unknown | 7077 | 2020-03-23 | 1.0 |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-04</sub> | Unknown | Unknown | 18112 | 2014-02-08 | 4 (13.6) |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown | 4284 | 1997-04-09 | Unknown |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4721 | 1999-02-04 | Unknown |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | Unknown | 2299 | 1999-01-22 | 0.2 |
 | [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2548 | 2020-11-12 | 0.3 |
+| Distant Suns v4.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Distant Suns v5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2283 | 1997-02-26 | 3.0 |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2279 | 1997-02-27 | 3.0a |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2182 | 1997-03-21 | 3.0b |
@@ -160,12 +250,18 @@
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2237 | 1995-07-09 | Unknown |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2677 | 1995-06-24 | Unknown |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2412 | 2002-03-11 | 0.91 |
+| DosControl v4.0 | FAIL<sup>[*](Notes-D#doscontrol-v4-0-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DosControl v5.0f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DosControl v5.1c | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DosControl v5.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DosControl v6.0m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-doscontrol60-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4673 | 2001-06-03 | 6.0m |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2145 | 1995-03-20 | Unknown |
 | [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-www-downloadzeit-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2051 | 2022-11-17 | 1.5 (06 Nov 2022) |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2536 | 1994-01-08 | Unknown |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2540 | 2002-01-20 | 1.7 |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2532 | 2001-01-29 | 2.4 |
+| DrawStudio v1.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3552 | 2024-10-01 | 0.8 |
 | [DropBox-Handler](http://aminet.net/comm/net/DropBox-Handler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 878 | 2026-10-12 | 2.0 |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2362 | 1994-12-01 | 0.98 |
@@ -212,12 +308,13 @@
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2112 | 2021-01-15 | 40.8 |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2161 | 1993-07-27 | Unknown |
 | [dma043](http://aminet.net/game/role/dma043.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-role-dma043-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2281 | 1995-06-30 | Unknown |
-| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2600 | 2026-09-25 | 1.0.7b (beta-test version) |
+| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2610 | 2026-09-25 | 1.0.7b (beta-test version) |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2118 | 1999-07-15 | Unknown |
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2214 | 2020-11-19 | 40.40 (31.5.2002) |
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2115 | 1996-09-03 | 1.0 |
-| [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7205 | 2007-04-29 | 1.5.12-1 |
+| [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 7220 | 2007-04-29 | 1.5.12-1 |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | Unknown | 2845 | 1997-12-24 | Unknown |
+| dopus422 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3212 | 1997-10-01 | 2.403 |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dragonwarshd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2062 | 1998-06-10 | Unknown |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3163 | 2022-11-03 | 53.9 |

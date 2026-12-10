@@ -1,6 +1,8 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
 | [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown | 4318 | 1999-02-04 | Unknown |
+| X-CAD 2000 v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| X-DVE v3.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-dopus-xadopus1-2iso-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2278 | 2001-09-14 | 1.0 |
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-dopus-xadopus1-2pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2206 | 2001-09-14 | 1.0 |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3180 | 2005-04-29 | 7.3.1 (27.04.2005) |
@@ -15,6 +17,8 @@
 | [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | Unknown | 2409 | 1995-05-19 | Unknown |
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3592 | 2000-04-13 | 1.8 |
 | [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1871 | 1996-03-25 | Unknown |
+| XenoLink z4 v1.90 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| XenoLink z4 v1.90 1994-03 Xenomiga Technology Disk 1 of 2 cr Medellin | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2125 | 1998-03-25 | 1.0 |
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#gfx-misc-xipaint4-ita-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2026 | 1996-05-14 | Unknown |
 | [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | Unknown | 2103 | 1997-08-31 | 3.7 |
@@ -25,6 +29,7 @@
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | Unknown | 3496 | 2014-04-07 | 53.1 |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_lha-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 10420 | 2011-02-08 | 1.16 |
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_libarchive-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3218 | 2019-06-21 | 3.3 |
+| xad_libarchive_31 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 20560 | 2012-02-12 | 2.5 |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xfd-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4033 | 2014-08-26 | 1.2 |
 | [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xz-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3941 | 2012-01-27 | 1.2 |

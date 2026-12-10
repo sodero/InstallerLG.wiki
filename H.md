@@ -27,6 +27,7 @@
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2018-10-13</sub> | Unknown | Unknown | 10306 | 2018-02-20 | 1.2 |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10894 | 2026-05-25 | 1.4 |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 12124 | 2026-10-19 | 1.7 |
+| HWP_AVCodec_1.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9918 | 2026-05-11 | 1.2 |
 | [HWP_FLIC](http://aminet.net/dev/hwood/HWP_FLIC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3634 | 2023-05-22 | 1.2 |
 | [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2018-10-18</sub> | Unknown | Unknown | 9712 | 2015-07-31 | 1.1 |
@@ -47,6 +48,8 @@
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | Unknown | PASS<br><sub>2018-10-21</sub> | Unknown | Unknown | | | Unknown |
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 8706 | 2020-12-08 | 1.3 |
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 10815 | 2024-09-11 | 2.2a |
+| HWP_RapaGUI_2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| HWP_RapaGUI_2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 8447 | 2020-09-28 | 1.1 |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7919 | 2024-09-21 | 2.0 |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2018-10-21</sub> | Unknown | Unknown | 8997 | 2017-04-02 | 1.2 |
@@ -55,26 +58,40 @@
 | [HWP_SoundFX](http://aminet.net/dev/hwood/HWP_SoundFX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 982 | 2026-06-30 | 1.0 |
 | [HWP_TIFF](http://aminet.net/dev/hwood/HWP_TIFF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7834 | 2026-05-25 | 1.3 |
 | [HWP_VectorGfx](http://aminet.net/dev/hwood/HWP_VectorGfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8470 | 2026-05-25 | 1.3 |
+| HWP_VectorGfx_12 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HWP_XAD](http://aminet.net/dev/hwood/HWP_XAD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7298 | 2026-05-31 | 1.1 |
 | [HWP_XLSX](http://aminet.net/dev/hwood/HWP_XLSX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3256 | 2026-09-15 | 1.1 |
 | [HWP_XML](http://aminet.net/dev/hwood/HWP_XML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3457 | 2026-06-08 | 2.1 |
 | [HWP_XMLParser](http://aminet.net/dev/hwood/HWP_XMLParser.lha) | Unknown | PASS<br><sub>2018-10-17</sub> | Unknown | Unknown | | | Unknown |
 | [HWP_XMP](http://aminet.net/dev/hwood/HWP_XMP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6064 | 2026-05-11 | 1.1 |
+| HWP_XMP_10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7069 | 2023-05-22 | 1.2 |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7678 | 2026-03-02 | 2.1 |
 | [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3753 | 2024-06-03 | 1.0 |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9354 | 2026-09-21 | 2.2 |
+| HWP_hURL_10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| HWP_hURL_11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| HWP_hURL_2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2275 | 1997-12-18 | 1.04 |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2487 | 1999-02-02 | 3.2 |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown | 3504 | 2004-01-13 | 0.33 |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-patch-hd_lion_v_m-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1938 | 2001-03-24 | Unknown |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2399 | 1997-05-04 | 2.057 |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2125 | 1994-09-27 | Unknown |
+| Helm v1.46 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Helm v1.46 1993 Eagle Tree Software Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2196 | 1998-12-04 | Unknown |
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-cdity-herald-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 682 | 2026-11-22 | 1.6 |
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-misc-hexsee-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2569 | 2022-12-05 | 1.0.2 |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2320 | 2024-02-21 | 1.1 |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | Unknown | 2529 | 1997-06-15 | V1R0 |
+| HiSoft BASIC v2.00 | FAIL<sup>[*](Notes-H#hisoft-basic-v2-00-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| HiSoft BASIC v2.00 1994 HiSoft | FAIL<sup>[*](Notes-H#hisoft-basic-v2-00-1994-hisoft-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| HiSoft C++ v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| High Speed Pascal 2 v1.20 | FAIL<sup>[*](Notes-H#high-speed-pascal-2-v1-20-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Hiper Slownik - Angielsko-Polski | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Hiper Slownik - Polsko-Angielski | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Hisoft C v4.0 1997 Hisoft Disk 1 of 7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2244 | 2000-04-20 | 1.6r |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2364 | 1998-05-18 | 1.6 |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2193 | 1998-05-18 | 1.0 |
@@ -86,6 +103,10 @@
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-misc-homebank_sk-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2386 | 2002-01-05 | 4.4 (release 0) |
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | Unknown | 2334 | 1996-05-15 | 1.5 |
 | [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2195 | 1998-11-24 | Unknown |
+| HotHelp v3.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Hothelp 3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Hothelp 3.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Humanoid v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2036 | 2000-08-25 | 0.1b |
 | [HuntnGather](http://aminet.net/util/dir/HuntnGather.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3356 | 2021-12-10 | 1.7.7 |
 | [Hurl](http://aminet.net/comm/mail/Hurl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | Unknown | 2161 | 1999-06-01 | 2.15 |
@@ -102,6 +123,7 @@
 | [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu7-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1843 | 1999-08-06 | 1.07 |
 | [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu8-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1843 | 1999-08-09 | 1.08 |
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2472 | 1996-01-18 | Unknown |
+| HyperCache v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2502 | 1994-05-19 | Unknown |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-maxs-h_max_222-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1715 | 1997-05-25 | 2.22 |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-ha3upgs1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2725 | 1997-02-19 | Unknown |
@@ -112,6 +134,7 @@
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | FAIL<sup>[*](Notes-H#util-boot-hdpp20-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2136 | 2000-08-29 | 2.0 (03-02-1999) |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-data-heretic2_ger-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2394 | 2003-03-23 | Unknown |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dtype-hguide_hdtc-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2533 | 1998-06-02 | 40.20 |
+| high speed pascal v1.20 1994 hisoft disk 1 of 2 | FAIL<sup>[*](Notes-H#high-speed-pascal-v1-20-1994-hisoft-disk-1-of-2-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-08</sub> | Unknown | Unknown | 4840 | 2007-12-01 | 1.3 |
 | [hivelyreplay.i386-aros](http://aminet.net/mus/play/hivelyreplay.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2169 | 2021-01-27 | 0.2 |
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2266 | 1996-01-25 | Unknown |
@@ -121,7 +144,7 @@
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1831 | 1996-04-16 | Unknown |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-print-hp_dj600-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1728 | 1996-10-14 | Unknown |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-hpasm3-10e-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2438 | 1994-10-13 | Unknown |
-| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1848 | 1998-11-19 | Unknown |
+| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 1855 | 1998-11-19 | Unknown |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1852 | 1998-09-24 | Unknown |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2116 | 1998-09-24 | 0.917 |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hsdisk1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2174 | 1995-04-16 | Unknown |

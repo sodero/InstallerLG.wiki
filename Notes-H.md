@@ -48,6 +48,18 @@ Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different resu
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="hisoft-basic-v2-00-syntax"></a>HiSoft BASIC v2.00 · Syntax
+
+Install_HiSoft_Basic_2 line 141: unexpected SYM, expecting '(' or ')' at '@LQ'.
+
+### <a name="hisoft-basic-v2-00-1994-hisoft-syntax"></a>HiSoft BASIC v2.00 1994 HiSoft · Syntax
+
+Install_HiSoft_Basic_2 line 141: unexpected SYM, expecting '(' or ')' at '@LQ'.
+
+### <a name="high-speed-pascal-2-v1-20-syntax"></a>High Speed Pascal 2 v1.20 · Syntax
+
+Install_HighSpeed_Pascal line 131: unexpected SYM, expecting '(' or ')' at '@KB'.
+
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
 HollywoodPlayer/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
@@ -123,6 +135,10 @@ Heretic2_Deutsch_Install, InstallerLG 7c4dce4. Both end alike with nothing insta
 ### <a name="util-dtype-hguide_hdtc-novice"></a>hguide_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="high-speed-pascal-v1-20-1994-hisoft-disk-1-of-2-syntax"></a>high speed pascal v1.20 1994 hisoft disk 1 of 2 · Syntax
+
+Install_HighSpeed_Pascal line 131: unexpected SYM, expecting '(' or ')' at '@KB'.
 
 ### <a name="util-dopus-hotlist_module-novice"></a>hotlist_module · Novice
 

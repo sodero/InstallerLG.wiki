@@ -16,6 +16,10 @@ SX/SX_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the 
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="deluxe-paint-iv-v4-61-update-syntax"></a>Deluxe Paint IV v4.61 Update · Syntax
+
+Install-Patch.fr line 139: unexpected DISK, expecting ')'.
+
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
 OchmannInstall/Install DIGIOchmann, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
@@ -179,6 +183,10 @@ Doom/Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script
 ### <a name="util-misc-doomgate08r3a-novice"></a>DoomGATE08r3a · Novice
 
 Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="doscontrol-v4-0-syntax"></a>DosControl v4.0 · Syntax
+
+Install_DosControl line 1: unexpected SYM, expecting '(' at 'DC01'.
 
 ### <a name="util-dir-doscontrol60-novice"></a>DosControl60 · Novice
 

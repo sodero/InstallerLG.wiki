@@ -23,6 +23,8 @@
 | [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#game-patch-rtinstall-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2353 | 2020-05-18 | Unknown |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | 1877 | 1999-02-15 | 2.0 |
 | [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 683 | 2026-11-27 | 0.20 |
+| RadeonGL.OS3.0.15 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| RadeonGL.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2057 | 2000-02-05 | Unknown |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2312 | 2000-05-03 | Unknown |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2857 | 2000-09-11 | Unknown |
@@ -36,14 +38,20 @@
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2019 | 1996-12-23 | 1.01 |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#dev-misc-recatitpro_pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2349 | 2001-05-24 | 1.0 |
 | [ReKeyIt2_4a](http://aminet.net/util/wb/ReKeyIt2_4a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-wb-rekeyit2_4a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2225 | 1995-05-23 | Unknown |
+| ReOrg v3.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ReOrg3_1](http://aminet.net/disk/optim/ReOrg3_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-06-27</sub> | Unknown | Unknown | 10733 | 1997-12-24 | Unknown |
+| ReSource v6.06 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2052 | 1997-12-24 | Unknown |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-16</sub> | Unknown | Unknown | 2668 | 1999-11-21 | 0.7 |
+| Real 3D v2.47 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Real 3D v3.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2235 | 1996-10-14 | Unknown |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2126 | 1995-05-16 | Unknown |
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-bbs-reccoon-eval-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2079 | 1996-06-21 | 0.67 |
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1835 | 2002-08-04 | 1.0 |
 | [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2425 | 2021-01-19 | 1.5 |
+| Reflections v3.05 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Reflections v3.06 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-reflections4de-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2437 | 1996-12-06 | v4 |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 1877 | 1996-11-20 | Unknown |
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | 2198 | 1996-06-24 | Unknown |
@@ -52,6 +60,39 @@
 | [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 913 | 2026-03-21 | 1.0 |
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3531 | 2023-04-29 | 1.81 |
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11266 | 2026-10-31 | 8.72 |
+| ReportPlus-OS4_712 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_714 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_72 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_721 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_73 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_74 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_741 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_75 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_751 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_752 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_753 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_76 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_77 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_771 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_78 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_781 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_79 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_791 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_792 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_793 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.6 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.62 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.63 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.64 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.65 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.66 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.67 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_8.68 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_80 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_802 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus-OS4_803 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus71 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 13984 | 2026-11-03 | 8.72 |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 22850 | 2026-10-31 | 8.72 |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 4348 | 2003-10-12 | Unknown |
@@ -60,8 +101,11 @@
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | 1853 | 1995-02-06 | Unknown |
 | [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2715 | 2025-09-25 | V1.20 Release 1 |
 | [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2779 | 2025-08-06 | V1.21 Beta 12 |
+| RetroArchCores_Inst_3x_v.21beta10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2726 | 2025-09-27 | V1.20 Release 1.1 |
+| RetroArchWos_1.21r1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#dev-c-revco10-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2260 | 1994-04-04 | Unknown |
+| Rexecute | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2247 | 2003-11-09 | 1.1 |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2092 | 1997-10-25 | 2.14 |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-net-rexxnet-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2418 | 1996-07-24 | 1.3 |

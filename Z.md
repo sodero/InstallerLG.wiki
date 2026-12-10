@@ -5,12 +5,17 @@
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2096 | 1995-10-20 | Unknown |
 | [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2149 | 2024-04-30 | 1.0.0 |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | Unknown | 2481 | 1994-12-01 | 1.0c |
+| Zeus BBS v0.145 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Zeus BBS v0.145 1995 - Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2373 | 2025-04-21 | 1.71 |
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3375 | 2022-12-23 | 1.36 |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2118 | 1999-01-02 | 2.66 |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 2800 | 2001-01-22 | 2.39 |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-06-29</sub> | Unknown | Unknown | 2460 | 2018-06-10 | 1.1a |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1572 | 2026-11-27 | 2026.11.26 - Beta 6 |
+| Zune68.OS3.2026-11-18beta4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Zune68.OS3.20261122b5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Zune68.OS3.2026116-beta3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1930 | 2021-10-27 | 1.1 |
 | [z_lib.i386-aros](http://aminet.net/util/libs/z_lib.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2148 | 2023-06-30 | 2.1 |
 | [z_lib.m68k-amigaos](http://aminet.net/util/libs/z_lib.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2894 | 2023-06-30 | 2.1 |
