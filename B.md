@@ -53,7 +53,7 @@
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | PASS (2020-11-04) | PASS (2026-12-06) | 9217 | 1997-05-28 | 2.30 | |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 9165 | 1997-03-15 | 1.12 | |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | Unknown | PASS (2026-12-06) | 10127 | 2008-12-05 | 41.19/r70a | |
-| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | Unknown | PASS (2026-12-06) | 7743 | 1996-05-24 | Unknown | |
+| [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 7743 | 1996-05-24 | Unknown | Execution: BlocNotes/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "BlocNotes.guide" in line 54.". |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3140 | 1997-01-04 | 1.0 | |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 20889 | 2025-06-09 | 3.122 | |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2411 | 1997-07-29 | 1.34 | |
