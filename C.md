@@ -188,7 +188,7 @@
 | [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown | 10472 | 2014-01-07 | 52.7 |
 | [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dtype-cdt_39-15-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8323 | 1995-11-29 | Unknown |
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cdxnetl_1b9-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2542 | 1996-08-15 | 1.00b9-fix4 |
-| [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2419 | 1995-12-21 | 3.20b |
+| [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-cdity-cdxsizer-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2419 | 1995-12-21 | 3.20b |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8255 | 1996-05-26 | 1.17 |
 | [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 167 | 2026-11-27 | 20261127 |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | Unknown | 2004 | 1997-12-24 | Unknown |

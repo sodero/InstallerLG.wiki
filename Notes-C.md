@@ -164,6 +164,10 @@ cdt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Com
 
 cdxNetL_1b9/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-cdity-cdxsizer-novice"></a>cdxsizer · Novice
+
+cdxSizer/Install_cdxSizer, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Do you want that cdxSizer V3.20b will automatically be started when the Workbench is being loaded?", whose buttons (Yep !, Nope !) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-080736-pkg-commodore and 20261210-080919-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="game-edit-civhack-novice"></a>civhack · Novice
 
 CivHackV4/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CivHack" in line 74.".
