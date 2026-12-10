@@ -17,7 +17,7 @@
 | [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | PASS (2020-03-15) | PASS (2026-12-06) | 1915 | 1996-01-20 | 2.1 | |
 | [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | PASS (2020-07-07) | PASS (2026-12-06) | 3164 | 2011-11-30 | 1.27 | |
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2025 | 1997-02-20 | 1.25 | |
-| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | Unknown | PASS (2026-12-06) | 2023 | 1996-11-14 | 2.7 final | |
+| [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2023 | 1996-11-14 | 2.7 final | Execution: InstallerScript, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.". |
 | [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 471 | 2026-10-31 | 1.2 | |
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2739 | 1999-01-14 | Unknown | |
 | [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2353 | 2020-05-18 | Unknown | Execution: RTInstall/RTInstall/Install_R-Type, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
