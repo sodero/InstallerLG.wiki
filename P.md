@@ -58,7 +58,7 @@
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2129 | 1997-07-02 | 1.45 |
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 1925 | 1997-03-17 | Unknown |
 | [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2155 | 1997-08-20 | 0.5 |
-| [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2104 | 1995-05-06 | Unknown |
+| [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-pack-packit119-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2104 | 1995-05-06 | Unknown |
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 2481 | 2000-07-03 | 1.8 |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown | 2176 | 1999-04-13 | 1.0 |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2127 | 1998-09-22 | 1.0 |

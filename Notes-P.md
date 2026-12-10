@@ -60,6 +60,10 @@ Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
 PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
+### <a name="util-pack-packit119-novice"></a>PackIt119 · Novice
+
+PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
 ### <a name="biz-dbase-phonemaster-novice"></a>Phonemaster · Novice
 
 Broken beyond the scope of this table.
