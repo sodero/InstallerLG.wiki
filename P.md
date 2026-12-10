@@ -124,7 +124,7 @@
 | [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | Unknown | PASS (2026-12-06) | 561 | 2026-11-02 | 3.2 | |
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 433 | 2026-11-02 | 1.0 | Execution: PrismaRecSkins/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | Unknown | PASS (2026-12-06) | 2353 | 1997-02-13 | 3.1 | |
-| [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | Unknown | PASS (2026-12-06) | 1881 | 1996-08-14 | 1.3 | |
+| [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1881 | 1996-08-14 | 1.3 | Execution: ProGuideList/Install_PGL, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "Prometheus:doks/" in line 319.". |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | Unknown | FAIL (2026-12-06) | 2105 | 1999-09-20 | Unknown | Syntax: Install_PPW line 15: invalid option (force) in (delete), meant as (optional "force"); the Commodore Installer stops there too, at run time ("Executing non-function"). |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1937 | 1997-12-21 | ProRen V2.02 | |
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2003 | 2001-12-30 | 1.0 | |
