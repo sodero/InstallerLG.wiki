@@ -61,7 +61,7 @@
 | [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3870 | 2026-07-01 | 2.4 |
 | [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#mus-play-lumiamp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 339 | 2026-11-03 | 0.5 |
 | [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-tcp-lumiftp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 779 | 2026-11-08 | 1.3 |
-| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1147 | 2026-12-06 | 0.5 |
+| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1147 | 2026-12-06 | 0.5 |
 | [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 800 | 2026-12-06 | 0.5 |
 | [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 726 | 2026-12-06 | 0.5 |
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1467 | 2026-09-17 | 1.5 |
