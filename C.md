@@ -154,7 +154,7 @@
 | [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9038 | 2008-12-05 | 42.7/r5 |
 | [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9456 | 2008-12-05 | 42.7/r6 |
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2684 | 1998-01-23 | 1.4 |
-| [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2268 | 1996-04-20 | Unknown |
+| [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-role-cyberspc-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2268 | 1996-04-20 | Unknown |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2398 | 1996-07-26 | Unknown |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9266 | 1998-02-26 | Unknown |
 | [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8294 | 2008-12-05 | 41.19/r70a |
