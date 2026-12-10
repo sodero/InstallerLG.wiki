@@ -88,7 +88,7 @@
 | [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | Unknown | PASS (2026-12-06) | 268 | 2026-11-29 | 45.3 | |
 | [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | Unknown | PASS (2026-12-06) | 260 | 2026-11-29 | 45.3 | |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2553 | 1997-06-25 | Unknown | |
-| [webworld](http://aminet.net/comm/www/webworld.lha) | Unknown | PASS (2026-12-06) | 2786 | 2000-05-28 | 5.2 | |
+| [webworld](http://aminet.net/comm/www/webworld.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2786 | 2000-05-28 | 5.2 | Execution: Webworld/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2019 | 1997-08-26 | Unknown | |
 | [wet](http://aminet.net/util/wb/wet.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 11142 | 2019-03-04 | 6.7 | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6424 | 2022-07-14 | 6.9 | Execution: Wet_update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
