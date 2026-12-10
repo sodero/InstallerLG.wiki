@@ -79,7 +79,7 @@ The tables below show what has changed since the last test run.
 | Last test run | 2026-12-11 00:27 (amicygnix-tools, Novice PASS) |
 | Added or reset since then, untested | 1032 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 203 |
+| Added or reset in the last 30 days, untested | 1219 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
