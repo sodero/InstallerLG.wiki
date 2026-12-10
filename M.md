@@ -223,7 +223,7 @@
 | [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | Unknown | PASS (2026-12-06) | 843 | 2026-09-06 | 1.3.3 | |
 | [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 551 | 2026-10-10 | 1.1.1 | |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | PASS (2020-08-26) | PASS (2026-12-06) | 2291 | 1994-07-01 | Unknown | |
-| [Misc](http://aminet.net/util/misc/Misc.lha) | Unknown | PASS (2026-12-06) | 2372 | 1996-07-17 | 1.11 | |
+| [Misc](http://aminet.net/util/misc/Misc.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2372 | 1996-07-17 | 1.11 | |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 1745 | 1995-11-12 | Unknown | |
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2163 | 1996-02-07 | release 1.27 including ModPlay 2 | |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 8336 | 2001-01-16 | Unknown | |
