@@ -196,6 +196,10 @@ MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: 
 
 MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: the full-screen display of the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-131917-pkg-commodore and 20261210-132302-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="misc-emu-mame060-novice"></a>mame060 · Novice
+
+MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: the full-screen display of the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-132522-pkg-commodore and 20261210-132907-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="util-wb-mandt_v39-4-novice"></a>mandt_v39.4 · Novice
 
 mandt/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.".

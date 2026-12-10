@@ -276,7 +276,7 @@
 | [makecat](http://aminet.net/dev/c/makecat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-c-makecat-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2181 | 1993-08-14 | Unknown |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-emu-mame030-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3344 | 1998-09-23 | 0.34.3a |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-emu-mame040-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3385 | 1998-09-23 | 0.34.3a |
-| [mame060](http://aminet.net/misc/emu/mame060.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4201 | 1999-05-15 | 0.35.12 |
+| [mame060](http://aminet.net/misc/emu/mame060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-emu-mame060-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4201 | 1999-05-15 | 0.35.12 |
 | [mameppc36b2](http://aminet.net/misc/emu/mameppc36b2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3074 | 1999-08-31 | 0.36.2 |
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3538 | 1999-11-17 | 0.36.8 |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2292 | 1995-05-18 | Unknown |
