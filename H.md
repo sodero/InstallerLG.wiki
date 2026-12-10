@@ -7,7 +7,7 @@
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | Unknown | PASS (2026-12-06) | 3208 | 2020-09-07 | 0.10 beta | |
 | [HF1](http://aminet.net/game/2play/HF1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2200 | 1995-09-03 | Unknown | Execution: Install-HF, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HF1:" in line 11.". |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2782 | 1996-10-04 | Unknown | |
-| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | Unknown | PASS (2026-12-06) | 2350 | 1997-09-23 | Unknown | |
+| [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2350 | 1997-09-23 | Unknown | Execution: HangInThere!/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.". |
 | [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | PASS (2020-10-01) | PASS (2026-12-06) | 2200 | 2000-06-15 | 1.0 | |
 | [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2547 | 1997-03-31 | HotListHandler 1.10 (30-Mar-97) | Execution: Installer, InstallerLG e90b872. Both end alike with nothing installed. |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1755 | 1996-08-03 | 2.00 | Execution: HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.". |
