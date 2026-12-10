@@ -88,6 +88,10 @@ LFSystemBinder2.1/Install_LFSystemBinder21, InstallerLG 7c4dce4. Both Installers
 
 libiconv-1.13.1/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 16.".
 
+### <a name="dev-lib-libjpeg8-novice"></a>libjpeg8 · Novice
+
+libjpeg-8b/Install-OS4, InstallerLG 7c4dce4. The script's procedure p_schedulesobj runs (makedir "SObjs:so-installer") (line 16), and the rig has no SObjs: (an AmigaOS 4 assign). Both Installers put up "Please insert volume SObjs", which the rig answers with Cancel. Commodore's Installer 43.3 takes the Cancel as a failed copy and stops with the error above (rc 20): "MAKEDIR: Couldn't create directory 'SObjs:so-installer' in line 16". InstallerLG goes on while showing "Copying libjpeg.so.8..." and puts the requester up again after each Cancel (6 times); after the sixth Cancel the Amiga stops answering the rig (RigCtl, no screen after that), and the run times out (100 s).
+
 ### <a name="dev-lib-libsps-novice"></a>libsps · Novice
 
 sps/Install, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:sps.info (content 564 -> 35249 bytes; protection ----rw-d -> ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "sps_exception.cpp" in line 106.". Earlier finding (InstallerLG 0092bb1): Under investigation: the askdir defaults on sdk: do not exist on the test machine, so the script installs into its own drawer (the dest "/sps", line 97, is pkg:sps itself). Commodore's Installer 43.3 stops copying sps_exception.cpp onto itself (line 106); InstallerLG goes on. The only difference is pkg:sps.info: in A the default drawer icon of (makedir (infos)) at line 102, in B a 35249-byte icon like the archive's include/sps.info (35233 bytes), which line 74 copies into pkg:sps. Where InstallerLG takes it from is not found yet.
