@@ -115,7 +115,7 @@
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | Unknown | PASS (2026-12-06) | 3260 | 1996-06-10 | 1.3 | |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2032 | 1998-10-14 | 1.2 | |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2340 | 1996-12-04 | 1.0 german | |
-| [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | Unknown | PASS (2026-12-06) | 2250 | 1998-09-26 | 1.02 | |
+| [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2250 | 1998-09-26 | 1.02 | Execution: FramsticksInstall/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | PASS (2020-03-10) | PASS (2026-12-06) | 2567 | 2020-03-10 | 1.0 | |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | Unknown | PASS (2026-12-06) | 3429 | 2001-12-15 | Unknown | |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2262 | 2000-11-08 | Unknown | |
