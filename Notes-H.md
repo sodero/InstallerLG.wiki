@@ -124,6 +124,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 hotlist_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-print-hp_dj600-novice"></a>hp_dj600 · Novice
+
+hp-dj600/Install-HP_DeskJet600, InstallerLG 7c4dce4. Both Installers stop at the same point: the Printer preferences editor the script starts, waiting for Save, Use or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-110630-pkg-commodore and 20261210-110812-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="misc-emu-hpasm3-10e-novice"></a>hpasm3.10e · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:HPAsm/examples/MagicDemo.cod.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:HPAsm/HPAsm.info (content 1370 -> 1366 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Prefs/Env-Archive/HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
