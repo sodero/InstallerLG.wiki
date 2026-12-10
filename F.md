@@ -139,7 +139,7 @@
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | Unknown | PASS (2026-12-06) | 2345 | 1997-11-10 | Unknown | |
 | [facts](http://aminet.net/comm/tcp/facts.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 7696 | 2022-01-24 | 5.10 | |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1913 | 1996-07-08 | Unknown | Execution: INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | Unknown | PASS (2026-12-06) | 2002 | 1996-07-08 | Unknown | |
+| [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2002 | 1996-07-08 | Unknown | Execution: INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results. |
 | [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 93 | 2026-12-02 | 20261201 | |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | Unknown | PASS (2026-12-06) | 7572 | 1998-11-25 | 1.8 | |
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 7799 | 2001-09-14 | 3.4 | |
