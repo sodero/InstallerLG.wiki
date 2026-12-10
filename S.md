@@ -139,7 +139,7 @@
 | [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2434 | 1996-06-26 | 1.4 |
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2508 | 1994-12-09 | Unknown |
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-show-show2-11-6iso-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2113 | 2001-09-09 | 1.0 |
-| [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2992 | 2000-02-26 | 2.3c (25.02.2000) |
+| [ShowAmiga96](http://aminet.net/util/boot/ShowAmiga96.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-boot-showamiga96-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2992 | 2000-02-26 | 2.3c (25.02.2000) |
 | [ShowAmiga96_Up](http://aminet.net/util/boot/ShowAmiga96_Up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-boot-showamiga96_up-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2230 | 2000-02-27 | 2.3c (25.02.2000) |
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-sys-showconfigenh-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2317 | 1996-04-17 | 2.0 |
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-tex-showdvi1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1843 | 1996-08-31 | Unknown |
