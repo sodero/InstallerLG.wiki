@@ -46,7 +46,7 @@
 | [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8497 | 2023-12-11 | 2.2 |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | Unknown | PASS<br><sub>2018-10-21</sub> | Unknown | Unknown | | | Unknown |
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 8706 | 2020-12-08 | 1.3 |
-| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 10815 | 2024-09-11 | 2.2a |
+| [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 10815 | 2024-09-11 | 2.2a |
 | [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8447 | 2020-09-28 | 1.1 |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7919 | 2024-09-21 | 2.0 |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2018-10-21</sub> | Unknown | Unknown | 8997 | 2017-04-02 | 1.2 |
