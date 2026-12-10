@@ -56,6 +56,10 @@ Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options.
 
 CandyFactoryProDisk/Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="comm-bbs-chatwizard20-novice"></a>ChatWizard20 · Novice
+
+CHATWizard/CHATWizard-Install, InstallerLG 33c19ec. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Extras/CHATWizard" in line 408.".
+
 ### <a name="game-hint-cheatscodes-novice"></a>CheatsCodes · Novice
 
 CheatCodes/.Install/Cruise/Install-English, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cruise1:" in line 41.".
