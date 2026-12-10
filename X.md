@@ -34,7 +34,7 @@
 | [xaf](http://aminet.net/comm/xeno/xaf.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6410 | 1995-07-06 | Unknown | Execution: XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.". |
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1789 | 1995-02-25 | Unknown | Execution: XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.". |
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | PASS (2021-09-15) | PASS (2026-12-06) | 4748 | 2001-05-15 | Unknown | |
-| [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | Unknown | PASS (2026-12-06) | 2619 | 1994-11-30 | Unknown | |
+| [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2619 | 1994-11-30 | Unknown | |
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 4007 | 2014-08-26 | 1.2a | |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 20921 | 2003-10-18 | 1.38 / 39.15 | |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | PASS (2020-07-14) | PASS (2026-12-06) | 3062 | 2014-09-12 | 53.7 | |
