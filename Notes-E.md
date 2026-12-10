@@ -8,6 +8,10 @@ E-DEVeloper/Install/Install_E-DEV_english, InstallerLG 7c4dce4. Both end alike w
 
 E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-edit-edpatchdeu-novice"></a>EDPatchDeu · Novice
+
+EDPatchDiskDeu/Install_ElasticDreams, InstallerLG 7c4dce4. Both Installers stop at the same point: SAS Patch's console window "Patch failed, File not changed. Hit Return" (the script patches a file the test machine does not have). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-095518-pkg-commodore and 20261210-095903-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="util-wb-epagrwb-novice"></a>EPAGrWb · Novice
 
 EPAGrWb/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FKey.info (content 935 -> 935 bytes).
