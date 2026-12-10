@@ -127,7 +127,7 @@
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2174 | 1995-04-16 | Unknown | Execution: InstallerScript, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.". |
 | [hserv](http://aminet.net/comm/www/hserv.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2853 | 2006-02-03 | 35.0 | |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2385 | 2002-04-15 | 3.6 | Execution: html-php/Install, InstallerLG 0812e2e. Both end alike with nothing installed. |
-| [html-text](http://aminet.net/text/misc/html-text.lha) | Unknown | PASS (2026-12-06) | 1984 | 1996-10-31 | Unknown | |
+| [html-text](http://aminet.net/text/misc/html-text.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1984 | 1996-10-31 | Unknown | |
 | [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | Unknown | PASS (2026-12-06) | 585 | 2026-10-18 | 1.2 | |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2475 | 1997-12-10 | 40.8 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | Unknown | PASS (2026-12-06) | 1914 | 1997-09-05 | 2.10 | |
