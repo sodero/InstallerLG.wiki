@@ -285,7 +285,7 @@
 | [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6445 | 1994-12-09 | Unknown | |
 | [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9895 | 2004-04-18 | 1.0 | |
 | [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 2504 | 2020-04-19 | 0.9 | |
-| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | Unknown | PASS (2026-12-06) | 7870 | 1997-05-06 | Unknown | |
+| [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 7870 | 1997-05-06 | Unknown | Execution: SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.". |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 10962 | 1997-09-28 | Unknown | |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 10207 | 1997-10-13 | 1.3 | |
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 9874 | 1999-10-17 | 1.4 | |
