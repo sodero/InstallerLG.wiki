@@ -168,6 +168,10 @@ installdemo, InstallerLG 0092bb1. The script copies into System:Camouflage/patt,
 
 cdda_mpeg_op5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="disk-misc-cdp505-lzh-novice"></a>cdp505 · Novice
+
+502/diag/Expert_ConfigDisk, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 465: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-dtype-cdt_39-15-novice"></a>cdt_39.15 · Novice
 
 cdt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "c.datatype.rev" in line 146.".
