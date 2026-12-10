@@ -317,7 +317,7 @@
 | [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11113 | 2001-07-19 | Unknown |
 | [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11385 | 2001-07-19 | Unknown |
 | [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11514 | 2001-07-19 | Unknown |
-| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11655 | 2001-07-19 | Unknown |
+| [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 11655 | 2001-07-19 | Unknown |
 | [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11709 | 2001-07-19 | Unknown |
 | [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown | 7578 | 1995-06-27 | Unknown |
 | [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 14172 | 2005-09-07 | 1.3.33 |
