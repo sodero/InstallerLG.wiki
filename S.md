@@ -334,7 +334,7 @@
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | PASS (2020-02-29) | PASS (2026-12-06) | 1855 | 1995-10-24 | Unknown | |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | PASS (2023-01-28) | PASS (2026-12-06) | 1822 | 1995-10-24 | Unknown | |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | PASS (2023-01-28) | PASS (2026-12-06) | 1862 | 1995-10-24 | Unknown | |
-| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | Unknown | PASS (2026-12-06) | 1846 | 1995-10-24 | Unknown | |
+| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1846 | 1995-10-24 | Unknown | Execution: SN_XFerTracker/Install_XFT, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_XFerTracker" in line 33.". |
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2413 | 1995-09-02 | Unknown | Execution: socklink/socklink_install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 53.". |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2469 | 1998-10-20 | 2.0 | Execution: SOCKS Proxy/Install SOCKS Proxy, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3895 | 2000-11-17 | 1.2 | |
