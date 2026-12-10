@@ -240,7 +240,7 @@
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | Unknown | PASS (2026-12-06) | 25178 | 2025-03-05 | 2.9 | |
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | Unknown | PASS (2026-12-06) | 2727 | 1996-05-02 | Unknown | |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2783 | 1997-01-17 | Unknown | |
-| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | Unknown | PASS (2026-12-06) | 2530 | 1995-04-12 | Unknown | |
+| [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2530 | 1995-04-12 | Unknown | |
 | [proged24](http://aminet.net/text/edit/proged24.lha) | Unknown | PASS (2026-12-06) | 2251 | 1997-05-12 | Unknown | |
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1958 | 1997-07-05 | Unknown | Execution: ProPoint/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.". |
 | [protris](http://aminet.net/game/wb/protris.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2518 | 1994-06-23 | Unknown | |
