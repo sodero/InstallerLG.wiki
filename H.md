@@ -107,7 +107,7 @@
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2725 | 1997-02-19 | Unknown | Execution: ha3_update_gs01/INSTALL, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 247.". |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1844 | 1999-10-28 | Unknown | Execution: Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 107.". |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | Unknown | PASS (2026-12-06) | 1841 | 1999-11-18 | Unknown | |
-| [hboot201](http://aminet.net/util/boot/hboot201.lha) | Unknown | PASS (2026-12-06) | 1986 | 1996-06-08 | 2.01 | |
+| [hboot201](http://aminet.net/util/boot/hboot201.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1986 | 1996-06-08 | 2.01 | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2143 | 1994-05-06 | Unknown | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | Unknown | FAIL (2026-12-06) | 2136 | 2000-08-29 | 2.0 (03-02-1999) | Syntax: UnInstall_HDPP line 27: (delete "FONTS:HDPP.font") is closed before its options, leaving a ')' too many. |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2394 | 2003-03-23 | Unknown | Execution: Heretic2_Deutsch_Install, InstallerLG 7c4dce4. Both end alike with nothing installed. |
