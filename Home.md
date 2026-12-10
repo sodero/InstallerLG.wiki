@@ -1,3 +1,17 @@
+Installers tested with [InstallerLG](https://github.com/sodero/InstallerLG), a reimplementation of the AmigaOS Installer. Each letter page (0–9, A .. Z) has one row per package:
+
+* **Syntax**: `Installer <script> SYNTAX`: the installer scripts are parsed, nothing is executed. PASS if every installer script in the package parses, FAIL if one of them has a syntax error, Unknown if not tested or not testable. The date is that of the last syntax test.
+* **Novice**, **Average**, **Expert**: a full run of the installer at that user level. PASS means it ran to the end and the installed result was checked and found OK, FAIL otherwise, Unknown if not tested yet. The date is that of the run.
+* **Downloads**: the download count when the row was last tested.
+* **Released**: the package's release date.
+* **Version**: the package's version (the `Version:` field of its readme); Unknown when it can't be found.
+
+A * after a result links to a note about it, on the letter's notes page. Novice, Average and Expert go back to Unknown when the archive is replaced or its syntax test starts failing, since the old results no longer apply. New packages with installers are added every day.
+
+The tables below show what has changed since the last test run.
+
+<!-- summary: written by the daily job, everything below is replaced -->
+
 | Testing | |
 | :-- | --: |
 | Last test run | 2026-12-10 20:38 (MailDemon4_11, Novice PASS) |
@@ -26,4 +40,4 @@
 | FAIL | 15 | 18 | 0 | 0 |
 | Unknown | 102 | 844 | 3840 | 3840 |
 
-Updated 2026-12-10 21:48, InstallerLG de3896e.
+Updated 2026-12-10 22:41, InstallerLG de3896e.
