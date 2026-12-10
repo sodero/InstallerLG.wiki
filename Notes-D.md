@@ -8,6 +8,10 @@ README isn't shown. Only images are supported by (showmedia)
 
 dcn!msgscan/INSTALL, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-bbs-dcsxc100-novice"></a>DCSXC100 · Novice
+
+SX/SX_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the string requester "Enter your alias/handle:" of the program the script starts, waiting for Ok or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-043233-pkg-commodore and 20261210-043416-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="comm-misc-ddaemonkey-novice"></a>DDaemonKey · Novice
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

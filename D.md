@@ -8,7 +8,7 @@
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2060 | 1997-12-24 | Unknown |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#driver-input-dcekeyfix-novice)</sup><br><sub>2020-07-20</sub> | Unknown | Unknown | 9125 | 2003-04-19 | Unknown |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_ms10-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2108 | 1996-10-10 | v1.0 |
-| [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2118 | 1997-06-11 | 1.00 |
+| [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcsxc100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2118 | 1997-06-11 | 1.00 |
 | [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2640 | 2026-10-05 | 1.10 |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | Unknown | PASS<br><sub>2020-02-05</sub> | Unknown | Unknown | | | Unknown |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2258 | 1995-04-11 | Unknown |
