@@ -49,7 +49,7 @@
 | [neon](http://aminet.net/dev/lib/neon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 2881 | 2012-04-07 | 0.29.6 |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-01</sub> | Unknown | Unknown | 3656 | 2016-07-22 | 2.11 |
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-netinput37-3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2578 | 1995-07-26 | Unknown |
-| [netsurf](http://aminet.net/comm/www/netsurf.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 18740 | 2024-01-04 | 3.11 |
+| [netsurf](http://aminet.net/comm/www/netsurf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-netsurf-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 18740 | 2024-01-04 | 3.11 |
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-netsurf_os3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 12235 | 2024-01-06 | 3.11 BETA |
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-mail-newnet-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2118 | 1997-07-04 | V1.20 (27-Jun-97 17:00) |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2064 | 2000-11-11 | 1.3 |

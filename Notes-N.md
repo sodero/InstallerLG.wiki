@@ -52,6 +52,10 @@ Install, InstallerLG 0092bb1. The script copies into System:Devs/networks, a dra
 
 NetInput/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "netinputd" in line 109.".
 
+### <a name="comm-www-netsurf-novice"></a>netsurf · Novice
+
+NetSurf/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
 ### <a name="comm-www-netsurf_os3-novice"></a>netsurf_os3 · Novice
 
 NetSurf/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
