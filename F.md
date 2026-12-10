@@ -162,7 +162,7 @@
 | [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2267 | 1995-02-01 | Unknown |
 | [fpc-3.2.2-arm-aros](http://aminet.net/dev/lang/fpc-3.2.2-arm-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2663 | 2021-05-23 | 3.2.2 |
 | [fpc-3.2.2-i386-aros](http://aminet.net/dev/lang/fpc-3.2.2-i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3042 | 2021-05-23 | 3.2.2 |
-| [fpc-3.2.2-m68k-amiga](http://aminet.net/dev/lang/fpc-3.2.2-m68k-amiga.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3359 | 2021-05-23 | 3.2.2 |
+| [fpc-3.2.2-m68k-amiga](http://aminet.net/dev/lang/fpc-3.2.2-m68k-amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3359 | 2021-05-23 | 3.2.2 |
 | [fpc-3.2.2-ppc-amiga](http://aminet.net/dev/lang/fpc-3.2.2-ppc-amiga.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2859 | 2021-05-23 | 3.2.2 |
 | [fpc-3.2.2-ppc-morphos](http://aminet.net/dev/lang/fpc-3.2.2-ppc-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2837 | 2021-05-23 | 3.2.2 |
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | Unknown | PASS<br><sub>2020-06-29</sub> | Unknown | Unknown | | | Unknown |
