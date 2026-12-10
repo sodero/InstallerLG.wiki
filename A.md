@@ -156,7 +156,7 @@
 | [ApAssist.adf](http://aminet.net/text/hyper/ApAssist.adf) | Unknown | PASS (2026-12-09) | 6910 | 2008-06-10 | Unknown | |
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | Unknown | PASS (2026-12-06) | 5029 | 2021-01-21 | 2.03 | |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | Unknown | PASS (2026-12-06) | 3714 | 2023-08-08 | 3.20 | |
-| [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | Unknown | PASS (2026-12-06) | 510 | 2026-08-30 | 1.0 | |
+| [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 510 | 2026-08-30 | 1.0 | |
 | [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6191 | 2026-07-31 | 3.4 | |
 | [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | Unknown | PASS (2026-12-06) | 1841 | 2026-02-10 | 1.1 | |
 | [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | Unknown | PASS (2026-12-06) | 7360 | 2020-11-24 | 0.0 | |
