@@ -264,6 +264,10 @@ Install-TuneUp3, InstallerLG 0092bb1. Both end alike with nothing installed. Com
 
 (startup) second argument.
 
+### <a name="util-dtype-pinfo_hdtc-novice"></a>pinfo_hdtc · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="gfx-ppaint-pio_icon-novice"></a>pio_icon · Novice
 
 pio_icon/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.".
