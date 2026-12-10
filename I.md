@@ -101,7 +101,7 @@
 | [Installer](http://aminet.net/util/misc/Installer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 12990 | 2007-03-24 | 43.3 |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 13115 | 2011-06-03 | 1.37 |
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6103 | 1995-04-13 | Unknown |
-| [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2218 | 1997-12-24 | Unknown |
+| [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2218 | 1997-12-24 | Unknown |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | 2472 | 1996-06-03 | Unknown |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-dbase-intuidex22-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2457 | 1995-07-27 | Unknown |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | 2175 | 2020-04-12 | 16.3 |
