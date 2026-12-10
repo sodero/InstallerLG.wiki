@@ -83,7 +83,7 @@
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 1719 | 1997-01-17 | Unknown | |
 | [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2299 | 1997-11-10 | 1.6 | |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2700 | 1995-08-15 | Unknown | |
-| [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | Unknown | PASS (2026-12-06) | 2620 | 1995-08-15 | Unknown | |
+| [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2620 | 1995-08-15 | Unknown | |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2282 | 1999-11-05 | 0.95b | |
 | [GoFetch](http://aminet.net/comm/net/GoFetch.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2542 | 2000-03-22 | 1.2 | |
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 2632 | 2003-09-21 | 1.1 | |
