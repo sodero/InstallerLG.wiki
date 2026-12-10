@@ -176,6 +176,10 @@ Doom/Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script
 
 Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-dir-doscontrol60-novice"></a>DosControl60 · Novice
+
+Install_DosControl, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Wie sollen die von DosControl_6.0 benötigten Daten gesichert werden?", whose buttons (Lokal, Global) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-095101-pkg-commodore and 20261210-095244-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="comm-www-downloadzeit-novice"></a>DownLoadZeit · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).

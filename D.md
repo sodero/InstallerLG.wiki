@@ -160,7 +160,7 @@
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2237 | 1995-07-09 | Unknown |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2677 | 1995-06-24 | Unknown |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2412 | 2002-03-11 | 0.91 |
-| [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4673 | 2001-06-03 | 6.0m |
+| [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-doscontrol60-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4673 | 2001-06-03 | 6.0m |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2145 | 1995-03-20 | Unknown |
 | [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-www-downloadzeit-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2051 | 2022-11-17 | 1.5 (06 Nov 2022) |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2536 | 1994-01-08 | Unknown |
