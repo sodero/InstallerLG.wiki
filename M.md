@@ -261,7 +261,7 @@
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2054 | 1997-10-14 | Unknown | |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | Unknown | PASS (2026-12-06) | 17891 | 2006-06-26 | 6.0 | |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown | Unknown (2026-12-06) | 15102 | 2006-06-26 | 6.0 | |
-| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | Unknown | PASS (2026-12-06) | 1809 | 1997-12-08 | Unknown | |
+| [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1809 | 1997-12-08 | Unknown | Execution: mAGNUMcHAT/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2183 | 1997-05-06 | Unknown | |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 7321 | 1998-06-15 | Unknown | Execution: mNews/Install/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "mNews" in line 54.". |
 | [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | PASS (2020-06-22) | PASS (2026-12-06) | 2853 | 1999-06-10 | 2.0.10.1 | |
