@@ -209,7 +209,7 @@
 | [Miami32b-sve](http://aminet.net/comm/tcp/Miami32b-sve.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2269 | 2000-04-22 | 3.2b | Execution: MiamiSvenska_Install/Install_Svenska, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [Miami32b2-main](http://aminet.net/comm/tcp/Miami32b2-main.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 11977 | 2000-04-22 | 3.2b2 | Execution: Miami32b_Install/Install_Miami, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 19575 | 2000-04-22 | 3.2b2 | Execution: MiamiDx10_Install/Install_MiamiDx, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | Unknown | PASS (2026-12-06) | 2834 | 1997-05-31 | 1.1 | |
+| [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2834 | 1997-05-31 | 1.1 | Execution: Install_MiamiSSL, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | PASS (2020-08-22) | PASS (2026-12-06) | 4623 | 2000-04-22 | 2.21 | |
 | [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2296 | 2004-01-13 | Unknown | |
 | [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2351 | 2004-01-13 | Unknown | |
