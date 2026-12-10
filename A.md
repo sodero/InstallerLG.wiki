@@ -264,7 +264,7 @@
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | PASS (2020-07-15) | PASS (2026-12-06) | 7235 | 2003-03-08 | 0.64 | |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | Unknown | PASS (2026-12-06) | 2711 | 2003-01-25 | Unknown | |
 | [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | PASS (2020-08-19) | PASS (2026-12-06) | 6987 | 2001-12-17 | 0.94 | |
-| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | Unknown | PASS (2026-12-06) | 2441 | 1995-06-10 | Unknown | |
+| [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2441 | 1995-06-10 | Unknown | Execution: AmiTALK/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "talk" in line 29.". |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 4664 | 1993-11-22 | Release 2.2 | Execution: AmiTCP-2.2/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 16119 | 2012-08-01 | 3.0b2 | Execution: AmiTCP-3.0b2/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
 | [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9188 | 1994-10-29 | Release 4.0 demo version | Execution: AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". |
