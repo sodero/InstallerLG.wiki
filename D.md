@@ -14,7 +14,7 @@
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2258 | 1995-04-11 | Unknown |
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2065 | 1995-01-29 | Unknown |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-ddaemonkey-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2490 | 2004-02-22 | Unknown |
-| [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 654 | 2026-10-07 | Unknown |
+| [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 654 | 2026-10-07 | Unknown |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 425 | 2026-11-30 | 4.20 |
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 274 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 876 | 2026-11-13 | 4.16 Vampire Edition 1.0 beta 1 |
