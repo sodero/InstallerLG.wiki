@@ -170,6 +170,10 @@ trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 t&tscanner/VLabScan.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="text-edit-ttxdemo-novice"></a>ttxdemo · Novice
+
+Install TurboText 2.0, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "This program lets you install TurboText 2.0 Demo...", whose buttons (Do Hard Disk Install, Do Floppy Install) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-154556-pkg-commodore and 20261210-155001-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="mus-play-tunenet_xmp-novice"></a>tunenet_xmp · Novice
 
 xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

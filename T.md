@@ -175,7 +175,7 @@
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3177 | 1999-01-01 | 0.7.8 |
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-show-ttscanner-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2156 | 1999-03-05 | Unknown |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2139 | 1997-02-01 | Unknown |
-| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2194 | 1994-12-20 | Unknown |
+| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-edit-ttxdemo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2194 | 1994-12-20 | Unknown |
 | [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 144 | 2026-12-03 | 0.11.2 |
 | [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 73 | 2026-12-03 | 0.11.2 |
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-play-tunenet_xmp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3230 | 2010-09-18 | 3.2 (XMP 3.2.0) |
