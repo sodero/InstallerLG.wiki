@@ -65,7 +65,7 @@
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2080 | 1998-10-21 | 2.1 | |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 3472 | 2007-10-10 | 1.1 | |
 | [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | Unknown | PASS (2026-12-06) | 3691 | 1993-11-13 | Unknown | |
-| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | Unknown | PASS (2026-12-06) | 2604 | 1995-11-17 | Unknown | |
+| [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2604 | 1995-11-17 | Unknown | |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | Unknown | PASS (2026-12-06) | 3758 | 2002-01-07 | Unknown | |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2126 | 1995-05-31 | Unknown | |
 | [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | PASS (2020-04-10) | PASS (2026-12-06) | 2287 | 2020-04-04 | 1.2 | |
