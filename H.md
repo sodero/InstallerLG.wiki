@@ -130,7 +130,7 @@
 | [html-text](http://aminet.net/text/misc/html-text.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1984 | 1996-10-31 | Unknown |
 | [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 585 | 2026-10-18 | 1.2 |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dtype-html_hdtc-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2475 | 1997-12-10 | 40.8 |
-| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1914 | 1997-09-05 | 2.10 |
+| [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1914 | 1997-09-05 | 2.10 |
 | [httphandler](http://aminet.net/comm/www/httphandler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3906 | 2022-06-03 | 1.11 |
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-tcp-httpproxy-0_14-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2338 | 1996-08-22 | 0.14 public beta |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 2930 | 2012-04-08 | 1.3 (0.1.2) |
