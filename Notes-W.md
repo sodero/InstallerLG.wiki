@@ -4,13 +4,13 @@ Notes for the [W](W) table.
 
 WBStartup+V2.8/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WBStartup+.guide" in line 135.".
 
-### <a name="misc-emu-whdlopener-novice"></a>WHDLOpener · Novice
-
-It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release.
-
 ### <a name="misc-emu-whdlopener-syntax"></a>WHDLOpener · Syntax
 
 Install line 767: the (copyfiles) on line 677 is never closed; the parser of the Commodore Installer 43.3 stops at the end of the file too ("Unexpected end of file").
+
+### <a name="misc-emu-whdlopener-novice"></a>WHDLOpener · Novice
+
+It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release.
 
 ### <a name="comm-www-wwwworkbenchaw-novice"></a>WWWworkbenchAW · Novice
 

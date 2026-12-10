@@ -84,13 +84,13 @@ Levels/Install, InstallerLG 0812e2e. The script copies into Work:Levels, a drawe
 
 ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Data:Docs/" in line 16.".
 
-### <a name="text-misc-aspell-novice"></a>ASpell · Novice
-
-(set a "a" "b" "c")
-
 ### <a name="text-misc-aspell-syntax"></a>ASpell · Syntax
 
 Register line 30: the German texts break off in the middle of a string, (set country-text "Welche, so the quotes pair up wrongly from there on and the file ends two ')' short; the Commodore Installer stops at the end of the file too ("Unexpected end of file"). Line 7, two strings after the name in (set intro-text ...), is only an error when executed.
+
+### <a name="text-misc-aspell-novice"></a>ASpell · Novice
+
+(set a "a" "b" "c")
 
 ### <a name="comm-tcp-atc_install-novice"></a>ATC_Install · Novice
 
