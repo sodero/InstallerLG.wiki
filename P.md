@@ -248,7 +248,7 @@
 | [prtman39](http://aminet.net/text/print/prtman39.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2214 | 2005-10-01 | 39.36 |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-print-prtman39_gr-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1768 | 2000-01-04 | Unknown |
 | [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-ps3b01-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1906 | 2023-05-08 | Unknown |
-| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2063 | 1994-10-12 | Unknown |
+| [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-ps3b2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2063 | 1994-10-12 | Unknown |
 | [ps3b3](http://aminet.net/text/dtp/ps3b3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-ps3b3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1898 | 2023-05-08 | Unknown |
 | [ps3ba1](http://aminet.net/text/dtp/ps3ba1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-ps3ba1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2012 | 2023-05-08 | Unknown |
 | [ps3btu](http://aminet.net/text/dtp/ps3btu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1766 | 2023-05-08 | Unknown |
