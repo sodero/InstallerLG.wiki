@@ -347,7 +347,7 @@
 | [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 8171 | 1996-11-01 | Unknown | |
 | [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 3453 | 2000-05-30 | Unknown | |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 9865 | 1999-09-11 | 00.99 | |
-| [AssignList](http://aminet.net/util/wb/AssignList.lha) | Unknown | PASS (2026-12-06) | 2539 | 1996-04-16 | 1.51 | |
+| [AssignList](http://aminet.net/util/wb/AssignList.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2539 | 1996-04-16 | 1.51 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2395 | 1993-08-04 | Unknown | |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 5781 | 2026-11-11 | 1.2 | |
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 8138 | 1997-01-10 | Unknown | |
