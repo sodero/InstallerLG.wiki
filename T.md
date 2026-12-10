@@ -168,7 +168,7 @@
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2357 | 1998-12-24 | 3.4 | Execution: mEGA-vIEW/INSTALL, InstallerLG 0092bb1. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2018 | 2003-05-18 | Unknown | |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | Unknown | PASS (2026-12-06) | 4017 | 1998-06-02 | Unknown | |
-| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | Unknown | PASS (2026-12-06) | 2692 | 1998-03-26 | 6.9 (24.03.1998) | |
+| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2692 | 1998-03-26 | 6.9 (24.03.1998) | |
 | [trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2688 | 2021-02-01 | 1.2b3 | |
 | [ts25a](http://aminet.net/text/font/ts25a.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1934 | 1994-12-02 | Unknown | Execution: 2.5aUpdate/Install-TypeSmith2.5a, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ts25b](http://aminet.net/text/font/ts25b.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1962 | 1995-10-17 | Unknown | Execution: 2.5bUpdate/Install-TypeSmith2.5b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
