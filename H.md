@@ -135,4 +135,4 @@
 | [httpproxy-0_14](http://aminet.net/comm/tcp/httpproxy-0_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-tcp-httpproxy-0_14-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2338 | 1996-08-22 | 0.14 public beta |
 | [hubbub](http://aminet.net/util/libs/hubbub.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 2930 | 2012-04-08 | 1.3 (0.1.2) |
 | [hypass10](http://aminet.net/dev/cross/hypass10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2715 | 1998-07-08 | Unknown |
-| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2585 | 1998-06-02 | 40.27 |
+| [hypertext_dtc](http://aminet.net/util/dtype/hypertext_dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dtype-hypertext_dtc-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2585 | 1998-06-02 | 40.27 |
