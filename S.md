@@ -197,7 +197,7 @@
 | [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2077 | 1997-01-06 | Unknown | |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | PASS (2020-10-04) | PASS (2026-12-06) | 2516 | 2000-02-03 | 0.33 | |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2730 | 1998-09-06 | Unknown | |
-| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | Unknown | PASS (2026-12-06) | 1905 | 1998-04-29 | 1.1 | |
+| [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1905 | 1998-04-29 | 1.1 | |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1968 | 1998-04-29 | 1.1 | |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | PASS (2020-08-15) | PASS (2026-12-06) | 2762 | 2001-09-09 | 1.3 | |
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown | Unknown (2026-12-06) | 3462 | 2021-11-08 | 1.7.5 | |
