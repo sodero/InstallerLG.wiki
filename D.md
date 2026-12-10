@@ -58,7 +58,7 @@
 | [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | Unknown | PASS (2026-12-06) | 2029 | 1997-09-16 | Unknown | |
 | [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2122 | 1997-10-20 | Unknown | Execution: DOpus565_magyar/Install_Magellan_magyar, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1973 | 1997-10-20 | Unknown | Execution: opus56nl/Installeer, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
-| [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | Unknown | PASS (2026-12-06) | 2060 | 1997-10-27 | Unknown | |
+| [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2060 | 1997-10-27 | Unknown | Execution: opus56norsk/Install Norsk, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | Unknown | PASS (2026-12-06) | 2226 | 1997-10-20 | Unknown | |
 | [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | Unknown | PASS (2026-12-06) | 2050 | 1997-10-20 | Unknown | |
 | [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2032 | 1997-10-20 | Unknown | Execution: opus56sv/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
