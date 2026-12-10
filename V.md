@@ -63,7 +63,7 @@
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | Unknown | PASS (2026-12-06) | 2283 | 2000-12-26 | Unknown | |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | Unknown | PASS (2026-12-06) | 2286 | 1998-11-18 | 2.4 | |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | PASS (2020-08-16) | PASS (2026-12-06) | 2715 | 1996-05-03 | 1.33 | |
-| [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | Unknown | PASS (2026-12-06) | 1936 | 1999-07-04 | 1.08 | |
+| [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1936 | 1999-07-04 | 1.08 | Execution: Voimariini/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.". |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | PASS (2020-05-08) | PASS (2026-12-06) | 4916 | 1997-05-02 | 2.70 | |
 | [v2eth](http://aminet.net/driver/net/v2eth.lha) | Unknown | PASS (2026-12-06) | 373 | 2026-10-01 | 1.0 | |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | Unknown | PASS (2026-12-06) | 2531 | 2001-04-26 | Unknown | |
