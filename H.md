@@ -110,7 +110,7 @@
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | Unknown | PASS (2026-12-06) | 1986 | 1996-06-08 | 2.01 | |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | PASS (2020-10-24) | PASS (2026-12-06) | 2143 | 1994-05-06 | Unknown | |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | Unknown | FAIL (2026-12-06) | 2136 | 2000-08-29 | 2.0 (03-02-1999) | Syntax: UnInstall_HDPP line 27: (delete "FONTS:HDPP.font") is closed before its options, leaving a ')' too many. |
-| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | Unknown | PASS (2026-12-06) | 2394 | 2003-03-23 | Unknown | |
+| [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2394 | 2003-03-23 | Unknown | Execution: Heretic2_Deutsch_Install, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2533 | 1998-06-02 | 40.20 | Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | PASS (2020-07-08) | PASS (2026-12-06) | 4840 | 2007-12-01 | 1.3 | |
 | [hivelyreplay.i386-aros](http://aminet.net/mus/play/hivelyreplay.i386-aros.lha) | Unknown | PASS (2026-12-06) | 2169 | 2021-01-27 | 0.2 | |
