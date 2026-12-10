@@ -72,7 +72,7 @@
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2119 | 1995-05-16 | Unknown |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2148 | 2000-09-06 | Unknown |
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2256 | 2000-11-22 | 0.70beta |
-| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2189 | 2000-11-22 | 0.70beta |
+| [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2189 | 2000-11-22 | 0.70beta |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2056 | 1994-10-13 | 1.0 |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 45179 | 2026-11-22 | 47.12 |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5462 | 2022-06-19 | 3.16 |
