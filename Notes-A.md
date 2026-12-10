@@ -438,6 +438,10 @@ MAPatch28-%3e29/Patch.install, InstallerLG 2e47acd. Both end alike with nothing 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="comm-tcp-aswpop12a-novice"></a>aswpop12a · Novice
+
+Installer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:aswpop" in line 32.".
+
 ### <a name="comm-www-aweb3-5-09_68k_20070721-novice"></a>aweb3.5.09_68k_20070721 · Novice
 
 AWeb_APL/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "iso-8859-1.charset" in line 276.".
