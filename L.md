@@ -56,7 +56,7 @@
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 2221 | 1997-04-27 | 4.3 |
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 2293 | 1996-06-06 | Unknown |
 | [Login](http://aminet.net/comm/irc/Login.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1904 | 2002-11-06 | Unknown |
-| [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 624 | 2026-12-07 | 1.6 (06.12.2026) |
+| [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 624 | 2026-12-07 | 1.6 (06.12.2026) |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2563 | 2000-06-10 | Unknown |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2012 | 1997-05-21 | v1.04 |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-misc-lottopl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1916 | 2000-10-10 | 1.1 (10.2000) |
