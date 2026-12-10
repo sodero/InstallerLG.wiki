@@ -1,0 +1,169 @@
+Notes for the [T](T) table.
+
+### <a name="util-libs-t1engine2-0pl-novice"></a>T1Engine2.0PL · Novice
+
+t1engine2.0pl/Install, InstallerLG 7c4dce4. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "T1Manager.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/T1Manager.catalog (11198 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="comm-bbs-tafiletagger-novice"></a>TAFileTagger · Novice
+
+Install_TAFileTagger, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.".
+
+### <a name="dev-asm-tbsource-novice"></a>TBSource · Novice
+
+VoiceShell/Final/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
+
+### <a name="comm-tcp-tcpip-master15-novice"></a>TCPIP-Master15 · Novice
+
+TCP-IP-Master/Install_Master, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TCP-IP-Master" in line 30.".
+
+### <a name="comm-tcp-tguestbook-novice"></a>TGuestbook · Novice
+
+TGuestbook/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.".
+
+### <a name="util-wb-the-novice"></a>THE · Novice
+
+T.H.E%2e/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-tex-tpp500-novice"></a>TPP500 · Novice
+
+TPP/Install/Install_TPP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "TeX:macros/latex" in line 453.".
+
+### <a name="comm-bbs-trsi-dc110p-novice"></a>TRSI-DC110p · Novice
+
+DComment1.10p/DComment.Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-trsi-mdl-novice"></a>TRSI-MDL · Novice
+
+mEGA-DLC/INSTALL, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 19: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-tcp-tview1-3-10pl-novice"></a>TView1.3.10PL · Novice
+
+tview1.3.10pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TView.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TView.catalog (2406 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="comm-bbs-tag11-novice"></a>Tag11 · Novice
+
+the guide's askdir default is AmigaGuide:, which the rig does not have; the "Please insert volume AmigaGuide" requester is answered with Cancel. Both install C:Tag and stop with an error on the guide's copyfiles in line 42 (Commodore's Installer 43.3: "Couldn't copy file Tag.guide"; InstallerLG: "Could not create directory 'AmigaGuide:'"); same results.
+
+### <a name="comm-tcp-tango-novice"></a>Tango · Novice
+
+tango/Install_Tango, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Samba:Tango" in line 8.".
+
+### <a name="disk-misc-testhd1-5iso-novice"></a>TestHD1.5ISO · Novice
+
+testhd1.5iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TestHD.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TestHD.catalog (2176 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="disk-misc-testhd1-5pl-novice"></a>TestHD1.5PL · Novice
+
+testhd1.5pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TestHD.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TestHD.catalog (2176 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="comm-thor-thorger2_4-novice"></a>ThorGer2_4 · Novice
+
+THORdeutsch/InstallLocales, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-time-timee1_1-novice"></a>TimeE1_1 · Novice
+
+TimeEvent_1.1/Install/Installer.script, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="comm-ambos-toolpaket_01-novice"></a>ToolPaket_01 · Novice
+
+ToolPaket01/MaReg_V1.1/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicRequest.mdRexx" in line 69.".
+
+### <a name="util-boot-tragicwb-1-2-novice"></a>TragicWB-1.2 · Novice
+
+Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with line 93: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="util-boot-tragicwb-1-3"></a>TragicWB-1.3
+
+Double application name in (startup).
+
+### <a name="util-boot-tragicwb-1-3-novice"></a>TragicWB-1.3 · Novice
+
+Install_TragicWB, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/TragicWB (1764 bytes ----rwed); only in B System:Locale/Help/english/.info (564 bytes ----rw-d); only in B System:Locale/Help/english/TragicWB.guide (8992 bytes ----rwed); only in B System:Locale/Help/english/TragicWB.guide.info (1658 bytes ----rwed). Commodore's log ends with "Interpreter: Executing non-function in line 10.". Cause: Line 10, (if (= @user-level 0) (fail "...This script does not run in Novice mode.")), calls (fail), which no Installer has. Commodore's Installer 43.3 stops there with "Interpreter: Executing non-function in line 10." (on its screen), which is how the script refuses Novice mode, and installs nothing. InstallerLG, not in strict mode, takes a call of a name it does not know as a format-string call (h_gosub_fmt; fail is not set, so it gives "") and goes on without a word: at Novice it installs what the script means to refuse.
+
+Install_TragicWB, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/TragicWB (1764 bytes ----rwed); only in B System:Locale/Help/english/.info (564 bytes ----rw-d); only in B System:Locale/Help/english/TragicWB.guide (8992 bytes ----rwed); only in B System:Locale/Help/english/TragicWB.guide.info (1658 bytes ----rwed). Commodore's log ends with "Interpreter: Executing non-function in line 10.".
+
+Install_TragicWB, InstallerLG 40c3fbf. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
+
+Install_TragicWB, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
+
+Install_TragicWB, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
+
+### <a name="util-wb-trashman-novice"></a>Trashman · Novice
+
+Trashman/Install-Trashman, InstallerLG d6bb9f9. PASS by design. Lines 53-55 are (if (= @language "italiano") ( )), an empty block. Commodore's Installer 43.3 refuses the script before it runs ("Unable to compile script. ERROR: empty clause not allowed on line 54") and installs nothing; InstallerLG accepts the empty block and runs the script to the end: Trashman with its icon, guides and catalog sources into SYS:Utilities, and the catalogs into LOCALE: (norsk into System:Locale; italiano and polski into System:System/MUI/Locale, the only directory of the multi-assign that has those drawers). InstallerLG lets an empty block pass when @strict is off, on purpose (decision 2026-12-06).
+
+### <a name="biz-dbase-trekkie"></a>Trekkie
+
+Strange TRUE as a run option. This is not a documented feature and it doesn't do anything. The original installer doesn't complain and continues as if everything is OK.
+
+### <a name="text-bfont-tupelo_fonts-novice"></a>Tupelo_Fonts · Novice
+
+DWFfont_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
+
+### <a name="comm-bbs-turbotop11-novice"></a>TurboTop11 · Novice
+
+TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
+
+### <a name="comm-bbs-tyxx-novice"></a>TyxX · Novice
+
+TyxX1_1/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:TyxX" in line 26.".
+
+### <a name="game-patch-tangramhd-novice"></a>tangramhd · Novice
+
+Tangram/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.".
+
+### <a name="comm-bbs-teamail12pr-novice"></a>teamail12pr · Novice
+
+TeaMail/tea_install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="comm-tcp-telser140-novice"></a>telser140 · Novice
+
+telser/telser_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.".
+
+### <a name="comm-term-term_47a_pch-syntax"></a>term_47a_pch · Syntax
+
+Update-term4.7 line 67: one ')' too many.
+
+### <a name="comm-term-term_47b_pch-novice"></a>term_47b_pch · Novice
+
+Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-term-term_47c_pch-novice"></a>term_47c_pch · Novice
+
+Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-boot-titleshadow-novice"></a>titleshadow · Novice
+
+TitleShadow/InstallData/TitleShadow.Install, InstallerLG d4ad6bc. Line 123 is (showmedia 'iconpic' #iconpic 'upper_left' 'none' 1): (showmedia) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 123." and installs nothing. InstallerLG runs it and the rest of the script and installs (changed System:S/user-startup (content 1276 -> 1341 bytes)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="comm-bbs-trsi-dd1-novice"></a>trsi-dd1 · Novice
+
+DD/INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-trsi-dn3-novice"></a>trsi-dn3 · Novice
+
+dRE!NEW_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.".
+
+### <a name="comm-bbs-trsi-dw2-novice"></a>trsi-dw2 · Novice
+
+dRE!WEEk_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="comm-misc-trsi-m34-novice"></a>trsi-m34 · Novice
+
+mEGA-vIEW/INSTALL, InstallerLG 0092bb1. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="text-font-ts25a-novice"></a>ts25a · Novice
+
+2.5aUpdate/Install-TypeSmith2.5a, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-font-ts25b-novice"></a>ts25b · Novice
+
+2.5bUpdate/Install-TypeSmith2.5b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-show-ttscanner-novice"></a>ttscanner · Novice
+
+t&tscanner/VLabScan.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="mus-play-tunenet_xmp-novice"></a>tunenet_xmp · Novice
+
+xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

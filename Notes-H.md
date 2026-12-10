@@ -1,0 +1,137 @@
+Notes for the [H](H) table.
+
+### <a name="util-boot-hdenv14-novice"></a>HDEnv14 · Novice
+
+HDEnv/Install-HDEnv, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Env/mui/UNNAMED.1.prefs (90 bytes ----rw-d). Commodore's log ends with "Interpreter: Executing non-function in line 135.". Cause: both stop at line 135, where (newnam "Startup-sequence.bak") is a typo for (newname ...): Commodore's Installer 43.3 with "Executing non-function", InstallerLG with "Undefined function 'newnam'". The one difference is MUI's prefs file UNNAMED.1.prefs, which InstallerLG, a MUI program, writes to ENV:mui, where the test machine knows it and doesn't count it. Here the script has just moved ENV: to System:Env (lines 84-110, (makeassign "ENV" env)), so the file shows up there. Counted as PASS (the user's decision, 2026-12-09).
+
+### <a name="game-2play-hf1-novice"></a>HF1 · Novice
+
+Install-HF, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HF1:" in line 11.".
+
+### <a name="game-wb-hit1_0-novice"></a>HIT1_0 · Novice
+
+HangInThere!/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.".
+
+### <a name="comm-www-hlhandler110-novice"></a>HLHandler110 · Novice
+
+Installer, InstallerLG e90b872. Both end alike with nothing installed.
+
+### <a name="comm-maxs-hmax200e-novice"></a>HMAX200e · Novice
+
+HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
+
+### <a name="comm-www-httpresume_pol-novice"></a>HTTPResume_Pol · Novice
+
+httpresume1.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "HTTPResume.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/HTTPResume.catalog (4598 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="comm-www-httx-novice"></a>HTTX · Novice
+
+httx/Install-AWebHTTXPlugin, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-patch-hd_lion_v_m-novice"></a>Hd_Lion_V_M · Novice
+
+LionKingAGA/Lion King Install, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "hf1:" in line 63.".
+
+### <a name="util-cdity-herald-novice"></a>Herald · Novice
+
+Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/Notification.log (content 394 -> 394 bytes). Cause: the only difference is RAM:T/Notification.log, a file the script does not write (same size, other content), so not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
+
+### <a name="util-misc-hexsee"></a>HexSee
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="comm-misc-homebank_sk-novice"></a>Homebank_SK · Novice
+
+HB_4.40/HB.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu10-novice"></a>HydraBBSu10 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 41: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu11-novice"></a>HydraBBSu11 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu12-novice"></a>HydraBBSu12 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG e90b872. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu1-novice"></a>HydraBBSu1 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 1: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu2-novice"></a>HydraBBSu2 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu3-novice"></a>HydraBBSu3 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG e90b872. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu4-novice"></a>HydraBBSu4 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu5-novice"></a>HydraBBSu5 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu6-novice"></a>HydraBBSu6 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu7-novice"></a>HydraBBSu7 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-hydrabbsu8-novice"></a>HydraBBSu8 · Novice
+
+HBBS_Upgrade/Installer_Script, InstallerLG e90b872. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-maxs-h_max_222-novice"></a>h_max_222 · Novice
+
+hydra/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
+
+### <a name="misc-emu-ha3upgs1-novice"></a>ha3upgs1 · Novice
+
+ha3_update_gs01/INSTALL, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 247.".
+
+### <a name="comm-bbs-hardchecker1_8-novice"></a>hardchecker1_8 · Novice
+
+Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 107.".
+
+### <a name="util-boot-hdpp20-syntax"></a>hdpp20 · Syntax
+
+UnInstall_HDPP line 27: (delete "FONTS:HDPP.font") is closed before its options, leaving a ')' too many.
+
+### <a name="game-data-heretic2_ger-novice"></a>heretic2_ger · Novice
+
+Heretic2_Deutsch_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="util-dtype-hguide_hdtc"></a>hguide_hdtc
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="util-dopus-hotlist_module-novice"></a>hotlist_module · Novice
+
+hotlist_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-emu-hpasm3-10e"></a>hpasm3.10e
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:HPAsm/examples/MagicDemo.cod.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:HPAsm/HPAsm.info (content 1370 -> 1366 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Prefs/Env-Archive/HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="comm-bbs-hsdisk1-novice"></a>hsdisk1 · Novice
+
+InstallerScript, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
+
+### <a name="text-edit-html-php-novice"></a>html-php · Novice
+
+html-php/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
+
+### <a name="util-dtype-html_hdtc"></a>html_hdtc
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="comm-tcp-httpproxy-0_14-novice"></a>httpproxy-0_14 · Novice
+
+httpproxy/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

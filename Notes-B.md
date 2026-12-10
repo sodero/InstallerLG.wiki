@@ -1,0 +1,85 @@
+Notes for the [B](B) table.
+
+### <a name="text-edit-bah-novice"></a>BAH · Novice
+
+bah3.6/Install.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "BAH" in line 221.".
+
+### <a name="comm-amiex-bk-ss153-novice"></a>BK-SS153 · Novice
+
+SysdudeSend/Install_SysdudeSend, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BBS:Commands/BBS.CMD" in line 242.".
+
+### <a name="util-blank-bogl-novice"></a>BOGL · Novice
+
+BOGL/BOGL.install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="util-misc-bprefs1-31iso-novice"></a>BPrefs1.31ISO · Novice
+
+bprefs1.31iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "bprefs.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/bprefs.catalog (3522 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-misc-bprefs1-31pl-novice"></a>BPrefs1.31PL · Novice
+
+bprefs1.31pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "bprefs.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/bprefs.catalog (3522 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-virus-bx5-23b-novice"></a>BX5.23b · Novice
+
+BootX5.23b/Installer.script, InstallerLG 0092bb1. The script copies into Work:Utilities, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BootX" in line 93.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Utilities (dir ----rwed); only in B Work:Utilities/.info (564 bytes ----rw-d); only in B Work:Utilities/BootX (79912 bytes ----rwed); only in B Work:Utilities/BootX.Alarm (6450 bytes ----rwed); only in B Work:Utilities/BootX.Alarm.info (372 bytes ----rwed); only in B Work:Utilities/BootX.BBLib (3188 bytes ----rwed); only in B Work:Utilities/BootX.BBLib.info (712 bytes ----rwed); only in B Work:Utilities/BootX.Brain (32868 bytes ----rwed); only in B Work:Utilities/BootX.Brain.info (712 bytes ----rwed); only in B Work:Utilities/BootX.doc (92806 bytes ----rwed); only in B Work:Utilities/BootX.doc.info (582 bytes ----rwed); only in B Work:Utilities/BootX.Guide (87587 bytes ----rwed); only in B Work:Utilities/BootX.Guide.info (471 bytes ----rwed); only in B Work:Utilities/BootX.info (725 bytes ----rwed); only in B Work:Utilities/BootX.Recog (33488 bytes ----rwed); only in B Work:Utilities/BootX.Recog.info (712 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-2play-battleduel1-7p-novice"></a>BattleDuel1.7P · Novice
+
+battleduel1.7pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BattleDuel.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BattleDuel.catalog (12936 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-wb-beam68-novice"></a>Beam68 · Novice
+
+Beam68/Install, InstallerLG 0a72954. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5696 -> 5696 bytes). Cause: Beam68.index is written by Beam68 itself, which the script starts at the end, and both hold the same entries; only SYS:System/MUI/Libs comes before SYS:System/MUI/Docs in InstallerLG's, on every run. Most likely the rig, not the Installer: FS-UAE lists a host directory partly in the order the Amiga looked things up, and InstallerLG, a MUI program, loads its classes from MUI:Libs/mui first. Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
+
+### <a name="util-wb-beam68-0-2-novice"></a>Beam68-0.2 · Novice
+
+Beam68/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5486 -> 5486 bytes).
+
+### <a name="comm-irc-blackirc1-1pl-novice"></a>BlackIRC1.1PL · Novice
+
+blackirc1.1pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BlackIRC.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BlackIRC.catalog (6424 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-cdity-blocnotes39-novice"></a>BlocNotes39 · Novice
+
+BlocNotes/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "BlocNotes.guide" in line 54.".
+
+### <a name="comm-www-bookcon1-4pl-novice"></a>BookCon1.4PL · Novice
+
+bookcon1.4pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BookCon.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BookCon.catalog (3690 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-boot-bootcontroller-novice"></a>BootController · Novice
+
+the guide's askdir default is Guides:, which the rig does not have; the rig answers the "Please insert volume Guides" requester with Cancel. Both Installers install C:BootController (68020 version) and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's Installer 43.3 says "COPYFILES: Couldn't copy file BootController.guide in line 40" (where the call starts), InstallerLG "Line 43: Could not create directory 'Guides:'" (where it ends), and InstallerLG raised the volume requester 6 times to Commodore's 2.
+
+### <a name="game-patch-breathless1_1f-novice"></a>Breathless1_1F · Novice
+
+Install_English, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
+### <a name="game-patch-breathless1_1-novice"></a>Breathless1_1 · Novice
+
+Install_English, InstallerLG 0092bb1. Both end alike and leave the same results.
+
+### <a name="util-dir-browserii-novice"></a>BrowserII · Novice
+
+BrowserII_v3_09/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Libs/RexxDosSupport.library (8636 bytes ----rwed); changed System:WBStartup/BrowserII.info (content 1754 -> 1752 bytes). Cause: RexxDosSupport.library has no version string; Commodore's Installer 43.3 reads version 2.1 from the library's RTF_AUTOINIT table and copies it, InstallerLG 0092bb1 read none and skipped it (fixed in InstallerLG 580915b, which reads it the same way). The icon: line 334 deletes the tool type CX_POPUP=NO with (settooltype "CX_POPUP=NO"); Commodore's Installer 43.3 mishandles a tool type found by its whole text and deletes the icon's last tool type, DONOTWAIT, instead; InstallerLG deletes CX_POPUP=NO. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
+
+### <a name="game-patch-bbagafix-novice"></a>bbagafix · Novice
+
+BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dtype-binarydt_39-11-novice"></a>binarydt_39.11 · Novice
+
+binarydt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.".
+
+### <a name="util-wb-binstall-novice"></a>binstall · Novice
+
+BlueInstall/Install, InstallerLG 0092bb1. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BlueInstall.catalog" in line 64.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/BlueInstall.catalog (1286 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="comm-tcp-bitskim"></a>bitskim
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="dev-lib-blitz-novice"></a>blitz · Novice
+
+Blitz-0.8/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "SDK:Local/clib2/include/" in line 62.".

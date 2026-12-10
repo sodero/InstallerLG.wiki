@@ -1,0 +1,85 @@
+Notes for the [N](N) table.
+
+### <a name="comm-news-nntpspool-novice"></a>NNTPSpool · Novice
+
+NNTPSpool1.0/Install NNTPSpool, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NNTPSpool" in line 33.".
+
+### <a name="comm-www-ns4navbar4ib-novice"></a>NS4NavBar4IB · Novice
+
+NS4 Nav Bar 4 IB/Install, InstallerLG 7c4dce4. Commodore's Installer 43.3 does not get past its first page: the script's welcome text runs over the user level choices and the Proceed button, so the rig cannot find the button, and the machine stops answering (run 20261210-070038-pkg-commodore). InstallerLG goes on and ends at the script's own (abort) "You did not locate the IBrowse directory and program correctly!", since the test machine has no IBrowse, with nothing installed (run 20261210-070241-pkg-installerlg). Counted as PASS: the result is plausible (the user's decision, 2026-12-10: when Commodore's Installer hangs, judge InstallerLG's run on its own).
+
+### <a name="game-patch-napalmpl-novice"></a>NapalmPL · Novice
+
+napalmpl/Install, InstallerLG 7c4dce4. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Napalm.catalog" in line 18.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Napalm.catalog (2310 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="comm-net-netgat13-novice"></a>NetGat13 · Novice
+
+NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
+
+### <a name="comm-net-netgt13a-novice"></a>NetGt13a · Novice
+
+NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
+
+### <a name="comm-misc-netface-novice"></a>Netface · Novice
+
+Install-Netface2-5, InstallerLG d4ad6bc. PASS by design. Line 143 is an (askstring) with (default @news-name1), which the script sets with (if @node-name (cat ...)) and no else, so to 0 when there is no node name. Commodore's Installer 43.3 stops there with "DEFAULT: String argument expected in line 143."; InstallerLG takes the number and goes on, so only it installs the rest: C:RX, C:WaitForPort, the drawers in pkg:NetFace and its lines in S:user-startup. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08).
+
+### <a name="dev-blitz-newcommandset-novice"></a>NewCommandSet · Novice
+
+NewCommandSet_V1.90/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:NewCommandSet_V1.90/NExamples/App.bb2 (1467 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/App.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Asl.bb2 (2733 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Asl.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Chunky.bb2 (1407 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Chunky.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Clipboard.bb2 (294 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Clipboard.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Commodity.bb2 (6123 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Commodity.bb2.xtra (1218 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/DoubleBuffering.bb2 (959 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/DoubleBuffering.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Drawing.bb2 (1034 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Drawing.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Font.bb2 (699 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Font.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/GadTools 1.bb2 (4886 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/GadTools 1.bb2.xtra (1210 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/GadTools 2.bb2 (1439 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/GadTools 2.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/GT ImageGadget.bb2 (3775 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/GT ImageGadget.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Locale.bb2 (741 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Locale.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Menu.bb2 (2029 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Menu.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Palette.bb2 (942 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Palette.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Picture.bb2 (1404 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Picture.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Program 1.bb2 (3705 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Program 1.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Screen 1.bb2 (850 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Screen 1.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Screen 2.bb2 (747 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Screen 2.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/ScreenModePref.bb2 (9302 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/ScreenModePref.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Sort.bb2 (623 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Sort.bb2.xtra (1210 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/ToolTypes1.bb2 (1559 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/ToolTypes1.bb2.xtra (1218 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/ToolTypes2.bb2 (3240 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/ToolTypes2.bb2.xtra (1218 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Window 1.bb2 (1563 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Window 1.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Window 2.bb2 (1462 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Window 2.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/XPK.bb2 (2076 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/XPK.bb2.xtra (1214 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "App.obj" in line 64.". Cause: the askdir default BlitzLibs: (line 16) does not exist on the test machine, so the destination becomes the package's own drawer, and line 64 copies NLibs/#?.obj onto itself. Commodore's Installer 43.3 fails there and stops; InstallerLG skips the copy of a file onto itself and goes on. Counted as PASS (the user's decision, 2026-12-09).
+
+### <a name="dev-blitz-newlibraryset-novice"></a>NewLibrarySet · Novice
+
+NewLibrarySet_V1.10/Install, InstallerLG d4ad6bc. PASS by design. BlitzLibs: and Blitz2: do not exist, so (expandpath) gives "" and both destinations are the script's own drawer: line 47 copies NLibs/#?.obj onto themselves. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Chunky.obj""; InstallerLG leaves the files intact and goes on, so only it copies the next step, the four examples (.bb2 and .bb2.xtra), into the script's drawer. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). As in Action.
+
+### <a name="text-misc-norwegian-novice"></a>Norwegian · Novice
+
+Install, InstallerLG 2e47acd. Both end alike with nothing installed.
+
+### <a name="comm-tcp-nc21-novice"></a>nc21 · Novice
+
+2.1/Install, InstallerLG 7c4dce4. The script copies into System:Devs/networks, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "appp.device" in line 38.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/networks (dir ----rwed); only in B System:Devs/networks/appp.device (113364 bytes ----rwed); only in B System:System/MUI/Libs/mui/NFloattext.mcc (4584 bytes ----rwed); only in B System:System/MUI/Libs/mui/NList.mcc (122988 bytes ----rwed); only in B System:System/MUI/Libs/mui/NListview.mcc (7308 bytes ----rwed); only in B System:System/MUI/Libs/mui/NListviews.mcp (19272 bytes ----rwed); only in B System:System/MUI/Libs/mui/Textinput.mcc (31648 bytes ----rwed); only in B System:System/MUI/Libs/mui/textinput.mcp (11600 bytes ----rwed); only in B System:System/MUI/Libs/mui/Textinputscroll.mcc (2192 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="comm-tcp-nc22-novice"></a>nc22 · Novice
+
+Install, InstallerLG 0092bb1. The script copies into System:Devs/networks, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "appp.device" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/networks (dir ----rwed); only in B System:Devs/networks/appp.device (124364 bytes ----rwed); only in B System:System/MUI/Libs/mui/NList.mcc (133224 bytes ----rwed); only in B System:System/MUI/Libs/mui/Textinput.mcc (31620 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="comm-tcp-nc23-novice"></a>nc23 · Novice
+
+2.3/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "AmiTCP:" in line 40.".
+
+### <a name="comm-tcp-netinput37-3-novice"></a>netinput37.3 · Novice
+
+NetInput/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "netinputd" in line 109.".
+
+### <a name="comm-www-netsurf_os3-novice"></a>netsurf_os3 · Novice
+
+NetSurf/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="comm-mail-newnet-novice"></a>newNET · Novice
+
+newnet/install-newNET, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-net-nfs-handler_rs-novice"></a>nfs-handler_rs · Novice
+
+nfs-handler/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-data-ngl-muiminedz-rmx"></a>ngl-MUIMineDZ-RMX
+
+Broken script and archive. It doesn't work with the CBM installer (44.10) either.
+
+### <a name="game-data-ngl-muiminedz-rmx-novice"></a>ngl-MUIMineDZ-RMX · Novice
+
+ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG 40c3fbf. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Images/#?" in line 45.".
+
+### <a name="util-misc-nlwinner-novice"></a>nlwinner · Novice
+
+NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.".
+
+### <a name="util-dtype-nsbmp_dt-novice"></a>nsbmp_dt · Novice
+
+nsbmp_dt/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
+
+### <a name="dev-c-nuqneh-novice"></a>nuqneh · Novice
+
+Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "nuqneH" in line 21.".

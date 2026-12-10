@@ -1,0 +1,197 @@
+Notes for the [C](C) table.
+
+### <a name="util-wb-ca_nederlands-novice"></a>CA_Nederlands · Novice
+
+Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 121.".
+
+### <a name="gfx-misc-cd3008-novice"></a>CD3008 · Novice
+
+ModemUpdate_CanDo/InstallPatch, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-misc-cdg001-novice"></a>CDG001 · Novice
+
+Debug_Update/InstallPatch, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="disk-cdrom-cdvdfs-1-10-amigaos-novice"></a>CDVDFS-1.10-AmigaOS · Novice
+
+CDVDFS/CDVDFS.Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Charsets" in line 511.".
+
+### <a name="util-dopus-cd_mm_opus5-novice"></a>CD_MM_OPUS5 · Novice
+
+cd_mm_opus5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-data-cfnc-novice"></a>CFNC · Novice
+
+CFNC/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="comm-bbs-cl5-demo543-novice"></a>CL5-Demo543 · Novice
+
+CL-Install/InstallCL, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with ";END Connectline".
+
+### <a name="comm-bbs-cl51_demo-novice"></a>CL51_Demo · Novice
+
+CL-Install/InstallCL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with ";END Connectline".
+
+### <a name="comm-misc-cmanager-novice"></a>CManager · Novice
+
+CManager/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 132.".
+
+### <a name="comm-misc-cmanager_old-novice"></a>CManager_OLD · Novice
+
+CManager/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 117.".
+
+### <a name="dev-c-cprfix-novice"></a>CPRFiX · Novice
+
+CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-edit-candypro103b-novice"></a>CandyPro103b · Novice
+
+Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
+
+### <a name="gfx-edit-candyprodemo"></a>CandyProDemo
+
+Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options.
+
+### <a name="gfx-edit-candyproupdate-novice"></a>CandyProUpdate · Novice
+
+CandyFactoryProDisk/Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
+
+### <a name="game-hint-cheatscodes-novice"></a>CheatsCodes · Novice
+
+CheatCodes/.Install/Cruise/Install-English, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cruise1:" in line 41.".
+
+### <a name="game-edit-civpatcher2-1-novice"></a>CivPatcher2.1 · Novice
+
+CivPatcher2/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): RAM:T/CivPatcher2/Civil.2.info (content 546 -> 546 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="util-wb-classact4-1pl-novice"></a>ClassAct4.1PL · Novice
+
+classaction4.1pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "ClassAction.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ClassAction.catalog (3072 bytes ----rwed); only in B System:Locale/Catalogs/Polski/ClassActionPrefs.catalog (3162 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-wb-classaction42p-novice"></a>ClassAction42P · Novice
+
+classaction4.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "ClassAction.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ClassAction.catalog (3002 bytes ----rwed); only in B System:Locale/Catalogs/Polski/ClassActionPrefs.catalog (5450 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-cdity-cliptool38_1-novice"></a>ClipTool38_1 · Novice
+
+ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="util-wb-clipper_awnp-novice"></a>Clipper_AWNP · Novice
+
+Clipper_AWNP/Install-Clipper, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
+### <a name="comm-tcp-cobbweb1-novice"></a>CobbWeb1 · Novice
+
+CobbWeb_Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CobbWeb:CobbWeb" in line 744.".
+
+### <a name="comm-irc-codesets-amirc-novice"></a>Codesets-AmIRC · Novice
+
+run with APPNAME Codesets, from the script icon's tool type (the script builds file names from @app-name). AmIRC is not installed, so @default-dest (getenv Vapor/AmIRC_LASTUSEDDIR) is empty and the copylib destination is the package's own Plugins drawer, where Codesets.AmIPlug already is: neither Installer changed it. Both write, run and delete T:UpdateAmirc.rexx; same results. Hidden by that: the copylib source differs, since (database "cpu") is "68030" vs "M68030" on the rig (see acuseeme2_02), so (= (database "cpu") "68030") picks Codesets.AmIPlug_020 with Commodore's Installer and Codesets.AmIPlug with InstallerLG. Commodore's Installer also writes RAM:install.log, not counted: its own log (it ignores LOGFILE once a script sets @default-dest).
+
+### <a name="gfx-misc-collector3-5pl-novice"></a>Collector3.5PL · Novice
+
+collector3.5pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "collector.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/collector.catalog (10082 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-wb-coloursetter-novice"></a>ColourSetter · Novice
+
+ColourSetter/Install_ColourSetter, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ColourSetter" in line 36.".
+
+### <a name="comm-misc-connect-novice"></a>Connect · Novice
+
+Connect/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="util-sys-convert35icon-novice"></a>Convert35Icon · Novice
+
+Convert35Icon/Install, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/Convert35Icon (content 6104 -> 5640 bytes); changed System:C/Convert35Icon.info (content 1565 -> 1551 bytes); only in B RAM:T/Convert35Icon (5640 bytes ----rwed); only in B RAM:T/Convert35Icon.info (1551 bytes ----rw-d); changed pkg:Convert35Icon/Convert35Icon.info (content 1565 -> 1528 bytes; protection ----rw-d -> ----rwed). Cause: The script asks (askbool (prompt "Do You want OS3.1 version installed?") ... (default 2)) and tests (= #os31 1). At NOVICE Commodore's Installer 43.3 returns the default as given, 2, so it takes the OS3.5 branch and copies the archive's Convert35Icon (6104 bytes); InstallerLG returns 1 for any default that is not 0, so it takes the OS3.1 branch, patches the program into T: with GPatch (5640 bytes, the copies left in RAM:T are from that branch) and copies that. A probe on the rig: Commodore's askbool returns 2 for (default 2) and -1 for (default -1), InstallerLG 1 for both. Counted as PASS (the user's decision, 2026-12-08).
+
+### <a name="game-2play-crazy_speedway-novice"></a>Crazy_Speedway · Novice
+
+C_Speedway_Install/C_Speed_Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="game-jump-crosscountry-novice"></a>CrossCountry · Novice
+
+crosscountry/cross country/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cross Country:" in line 67.".
+
+### <a name="dev-hwood-cubicide_hw100-novice"></a>CubicIDE_HW100 · Novice
+
+hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="dev-hwood-cubicide_hw110-novice"></a>CubicIDE_HW110 · Novice
+
+hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="dev-hwood-cubicide_hw90-novice"></a>CubicIDE_HW90 · Novice
+
+hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="dev-hwood-cubicide_hw91-novice"></a>CubicIDE_HW91 · Novice
+
+hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="util-dopus-cutnpaste34-novice"></a>CutNPaste34 · Novice
+
+CutNPaste/Install Cut'n'Paste, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-patch-cyberforce2hd-novice"></a>CyberForce2HD · Novice
+
+HD_INSTALL, InstallerLG d741022. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CF:" in line 41.".
+
+### <a name="dev-m2-cyclonebinv094-novice"></a>CycloneBinV094 · Novice
+
+cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the same results.
+
+### <a name="text-misc-czech-novice"></a>Czech · Novice
+
+Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-math-calculus-novice"></a>calculus · Novice
+
+Install_Calculus, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Calculus_0:Macro" in line 223.".
+
+### <a name="mus-midi-camouflage149e-novice"></a>camouflage149E · Novice
+
+installdemo, InstallerLG 0092bb1. The script copies into System:Camouflage/patt, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "p1" in line 175.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Camouflage/patt (dir ----rwed); only in B System:Camouflage/patt/p1 (2560 bytes ----rwed); only in B System:Camouflage/patt/p10 (2560 bytes ----rwed); only in B System:Camouflage/patt/p11 (2560 bytes ----rwed); only in B System:Camouflage/patt/p12 (2560 bytes ----rwed); only in B System:Camouflage/patt/p13 (2560 bytes ----rwed); only in B System:Camouflage/patt/p2 (2560 bytes ----rwed); only in B System:Camouflage/patt/p3 (2560 bytes ----rwed); only in B System:Camouflage/patt/p4 (2560 bytes ----rwed); only in B System:Camouflage/patt/p5 (2560 bytes ----rwed); only in B System:Camouflage/patt/p6 (2560 bytes ----rwed); only in B System:Camouflage/patt/p7 (2560 bytes ----rwed); only in B System:Camouflage/patt/p8 (2560 bytes ----rwed); only in B System:Camouflage/patt/p9 (2560 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-dopus-cdda_mpeg_op5-novice"></a>cdda_mpeg_op5 · Novice
+
+cdda_mpeg_op5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dtype-cdt_39-15-novice"></a>cdt_39.15 · Novice
+
+cdt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "c.datatype.rev" in line 146.".
+
+### <a name="comm-tcp-cdxnetl_1b9-novice"></a>cdxNetL_1b9 · Novice
+
+cdxNetL_1b9/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-edit-civhack-novice"></a>civhack · Novice
+
+CivHackV4/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CivHack" in line 74.".
+
+### <a name="util-wb-classaction-novice"></a>classaction · Novice
+
+ClassAction/ClassAction.install, InstallerLG 7c4dce4. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261210-000450-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0). Commodore's log ends with "Interpreter: Executing non-function in line 66.".
+
+### <a name="util-dtype-clidt_39-4-novice"></a>clidt_39.4 · Novice
+
+clidt/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.".
+
+### <a name="util-dopus-clipboard-novice"></a>clipboard · Novice
+
+Clipboard/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clipboard.module" in line 149.".
+
+### <a name="util-dopus-compare_module-novice"></a>compare_module · Novice
+
+compare_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-amiex-confscan26b-novice"></a>confscan26b · Novice
+
+ConfScan/Install-ConfScan, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.".
+
+### <a name="misc-emu-cp4_update-novice"></a>cp4_update · Novice
+
+cp4_update/Uninstall, InstallerLG 2e47acd. Both end alike with nothing installed.
+
+### <a name="comm-tcp-cp6-novice"></a>cp6 · Novice
+
+install.tis, InstallerLG 7c4dce4. Both end alike with nothing installed.

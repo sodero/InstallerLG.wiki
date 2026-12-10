@@ -1,0 +1,265 @@
+Notes for the [D](D) table.
+
+### <a name="driver-input-dcekeyfix"></a>DCEKeyFix
+
+README isn't shown. Only images are supported by (showmedia)
+
+### <a name="comm-bbs-dcn_ms10-novice"></a>DCN_MS10 · Novice
+
+dcn!msgscan/INSTALL, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-misc-ddaemonkey-novice"></a>DDaemonKey · Novice
+
+DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
+
+OchmannInstall/Install DIGIOchmann, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-ditodev-novice"></a>DITOdev · Novice
+
+DITOdev/Install_Includes, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Include:" in line 26.".
+
+### <a name="comm-dlg-dlg1_27-novice"></a>DLG1_27 · Novice
+
+DLG_1_27/Install_DLG, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="comm-dlg-dlg_disk1-novice"></a>DLG_Disk1 · Novice
+
+Disk1/Install_DLG, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
+### <a name="util-cdity-dm_minmax-novice"></a>DM_MinMax · Novice
+
+DM_MinMax/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="util-dopus-dopus511ita-novice"></a>DOpus511Ita · Novice
+
+DOpus511ita/Installer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopus511nl-novice"></a>DOpus511NL · Novice
+
+DOpus511NL/Installeer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopus511norsk-novice"></a>DOpus511Norsk · Novice
+
+dopus511norsk/Installer, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopus55it-novice"></a>DOpus55IT · Novice
+
+opus55it/Installa, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopus55sv-novice"></a>DOpus55SV · Novice
+
+Opus55SV/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopus56magyar-novice"></a>DOpus56Magyar · Novice
+
+DOpus565_magyar/Install_Magellan_magyar, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopus56nl-novice"></a>DOpus56NL · Novice
+
+opus56nl/Installeer, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopus56norsk-novice"></a>DOpus56Norsk · Novice
+
+opus56norsk/Install Norsk, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopus56sv-novice"></a>DOpus56SV · Novice
+
+opus56sv/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dopus-dopusxfd-novice"></a>DOpusXFD · Novice
+
+DOpusXFD/Install_DOpusXFD, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOpusXFD" in line 11.".
+
+### <a name="util-dir-dw2releaseupd1-novice"></a>DW2ReleaseUpd1 · Novice
+
+Install-DirWork, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
+
+### <a name="text-misc-danish-novice"></a>Danish · Novice
+
+Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="biz-spread-datam_ii-novice"></a>DataM_II · Novice
+
+DataM_II/Install/DataM_II.install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:DataM_II/ARexx.info (content 564 -> 6761 bytes; protection ----rw-d -> ----rwed); only in B Work:DataM_II/ARexx/Bereiche.rexx (359 bytes ----rwed); only in B Work:DataM_II/ARexx/Blocktest.rexx (1950 bytes ----rwed); only in B Work:DataM_II/ARexx/Fakultät.rexx (1118 bytes ----rwed); only in B Work:DataM_II/ARexx/Function_Pattern.rexx (1213 bytes ----rwed); only in B Work:DataM_II/ARexx/Language.rexx (831 bytes ----rwed); only in B Work:DataM_II/ARexx/Streifen.rexx (2617 bytes ----rwed); only in B Work:DataM_II/ARexx/TCGrabber.rexx (1469 bytes ----rwed); only in B Work:DataM_II/ARexx/Testsuche.rexx (1902 bytes ----rwed); only in B Work:DataM_II/Beta.readme.info (2750 bytes ----rwed); only in B Work:DataM_II/Catalogs/english (dir ----rwed); only in B Work:DataM_II/Catalogs/english/DataM_II.catalog (11610 bytes ----rwed); only in B Work:DataM_II/DataM_II (837632 bytes ----rwed); only in B Work:DataM_II/DataM_II.info (6413 bytes ----rwed); changed Work:DataM_II/Docs.info (content 564 -> 6531 bytes; protection ----rw-d -> ----rwed); only in B Work:DataM_II/Docs/english (dir ----rwed); only in B Work:DataM_II/Docs/english.info (6851 bytes ----rwed); only in B Work:DataM_II/Docs/english/index.html (769 bytes ----rwed); only in B Work:DataM_II/Docs/Registration (1474 bytes ----rwed); only in B Work:DataM_II/Docs/Registration.info (6133 bytes ----rwed); only in B Work:DataM_II/Examples.info (6637 bytes ----rwed); only in B Work:DataM_II/Examples/DiagrammTest.dmt (5228 bytes ----rwed); only in B Work:DataM_II/Examples/DiagrammTest.dmt.info (438 bytes ----rwed); only in B Work:DataM_II/Examples/DiagrammTest5.dmt (31401 bytes ----rwed); only in B Work:DataM_II/Examples/DiagrammTest5.dmt.info (438 bytes ----rwed); only in B Work:DataM_II/Examples/ExcelFilter.dmt (36294 bytes ----rwed); only in B Work:DataM_II/Examples/ExcelFilter.dmt.info (438 bytes ----rwed); only in B Work:DataM_II/Examples/ExternDemo.dmt (1594 bytes ----rwed); only in B Work:DataM_II/Examples/ExternDemo.dmt.info (438 bytes ----rwed); only in B Work:DataM_II/Examples/formeltest.dmt (21452 bytes ----rwed); only in B Work:DataM_II/Examples/formeltest.dmt.info (438 bytes ----rwed); only in B Work:DataM_II/Examples/Rechnung.dmt (11143 bytes ----rwed); only in B Work:DataM_II/Examples/Rechnung.dmt.info (438 bytes ----rwed); only in B Work:DataM_II/Examples/test_4.dmt (5621 bytes ----rwed); only in B Work:DataM_II/Examples/test_4.dmt.info (438 bytes ----rwed); only in B Work:DataM_II/Examples/Tilgungsplan.dmt (10898 bytes ----rwed); only in B Work:DataM_II/Examples/Tilgungsplan.dmt.info (438 bytes ----rwed); changed Work:DataM_II/Icons.info (content 564 -> 6505 bytes; protection ----rw-d -> ----rwed); only in B Work:DataM_II/Icons/def_dma.info (6518 bytes ----rwed); only in B Work:DataM_II/Icons/def_dmf.info (6512 bytes ----rwed); only in B Work:DataM_II/Icons/def_dmm.info (6514 bytes ----rwed); only in B Work:DataM_II/Icons/def_dmp.info (6514 bytes ----rwed); only in B Work:DataM_II/Icons/def_dmr.info (6514 bytes ----rwed); only in B Work:DataM_II/Icons/def_dmt.info (6506 bytes ----rwed); only in B Work:DataM_II/Icons/def_dmx.info (6518 bytes ----rwed); only in B Work:DataM_II/Icons/def_undef.info (6466 bytes ----rwed); only in B Work:DataM_II/Install.info (6523 bytes ----rwed); only in B Work:DataM_II/Schalter/cancel (320 bytes ----rwed); only in B Work:DataM_II/Schalter/cancel.klein (328 bytes ----rwed); only in B Work:DataM_II/Schalter/copy (352 bytes ----rwed); only in B Work:DataM_II/Schalter/cut (312 bytes ----rwed); only in B Work:DataM_II/Schalter/delete (350 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_2d_torten (982 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_2d_torten_p (982 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_3d_flaechen (1168 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_3d_linien (1162 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_3d_saeulen (1196 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_3d_torten (956 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_3d_torten_p (972 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_flaechen (1080 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_flaesu (1080 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_flaesu_3d (1138 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_flaesu_3d_p (1154 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_flaesu_p (1090 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_linien (1086 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_punkt (1076 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_saeulen (1084 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_saeulen_3d (1230 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_saeusu (1070 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_saeusu_3d (1194 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_saeusu_3d_p (1188 bytes ----rwed); only in B Work:DataM_II/Schalter/dia_saeusu_p (1086 bytes ----rwed); only in B Work:DataM_II/Schalter/diagramm (334 bytes ----rwed); only in B Work:DataM_II/Schalter/eigenschaften_diagramm (380 bytes ----rwed); only in B Work:DataM_II/Schalter/eigenschaften_zelle (350 bytes ----rwed); only in B Work:DataM_II/Schalter/ellipse (288 bytes ----rwed); only in B Work:DataM_II/Schalter/ellipse_gefuellt (312 bytes ----rwed); only in B Work:DataM_II/Schalter/fett (282 bytes ----rwed); only in B Work:DataM_II/Schalter/formel (282 bytes ----rwed); only in B Work:DataM_II/Schalter/formel.klein (290 bytes ----rwed); only in B Work:DataM_II/Schalter/grafik (356 bytes ----rwed); only in B Work:DataM_II/Schalter/help (326 bytes ----rwed); only in B Work:DataM_II/Schalter/kursiv (282 bytes ----rwed); only in B Work:DataM_II/Schalter/linie (276 bytes ----rwed); only in B Work:DataM_II/Schalter/linie_doppelt (224 bytes ----rwed); only in B Work:DataM_II/Schalter/linie_eng_gestrichelt (220 bytes ----rwed); only in B Work:DataM_II/Schalter/linie_gepunktet (220 bytes ----rwed); only in B Work:DataM_II/Schalter/linie_gestrichelt (220 bytes ----rwed); only in B Work:DataM_II/Schalter/linie_normal (220 bytes ----rwed); only in B Work:DataM_II/Schalter/linie_strichpunkt (220 bytes ----rwed); only in B Work:DataM_II/Schalter/linie_strichpunkt2 (220 bytes ----rwed); only in B Work:DataM_II/Schalter/links (310 bytes ----rwed); only in B Work:DataM_II/Schalter/Logo (3516 bytes ----rwed); only in B Work:DataM_II/Schalter/minus (268 bytes ----rwed); only in B Work:DataM_II/Schalter/minus.klein (268 bytes ----rwed); only in B Work:DataM_II/Schalter/mitte (312 bytes ----rwed); only in B Work:DataM_II/Schalter/mitte_v (304 bytes ----rwed); only in B Work:DataM_II/Schalter/nach_hinten (324 bytes ----rwed); only in B Work:DataM_II/Schalter/nach_vorne (330 bytes ----rwed); only in B Work:DataM_II/Schalter/neu (330 bytes ----rwed); only in B Work:DataM_II/Schalter/new (330 bytes ----rwed); only in B Work:DataM_II/Schalter/new_sheet (350 bytes ----rwed); only in B Work:DataM_II/Schalter/oben (304 bytes ----rwed); only in B Work:DataM_II/Schalter/ok (344 bytes ----rwed); only in B Work:DataM_II/Schalter/ok.klein (348 bytes ----rwed); only in B Work:DataM_II/Schalter/open (350 bytes ----rwed); only in B Work:DataM_II/Schalter/paste (362 bytes ----rwed); only in B Work:DataM_II/Schalter/plus (358 bytes ----rwed); only in B Work:DataM_II/Schalter/plus.klein (358 bytes ----rwed); only in B Work:DataM_II/Schalter/print (354 bytes ----rwed); only in B Work:DataM_II/Schalter/print.old (428 bytes ----rwed); only in B Work:DataM_II/Schalter/Raender (2526 bytes ----rwed); only in B Work:DataM_II/Schalter/rechteck (288 bytes ----rwed); only in B Work:DataM_II/Schalter/rechteck_gefuellt (312 bytes ----rwed); only in B Work:DataM_II/Schalter/rechts (312 bytes ----rwed); only in B Work:DataM_II/Schalter/redo (320 bytes ----rwed); only in B Work:DataM_II/Schalter/reihenfolge_a (600 bytes ----rwed); only in B Work:DataM_II/Schalter/reihenfolge_b (600 bytes ----rwed); only in B Work:DataM_II/Schalter/save (350 bytes ----rwed); only in B Work:DataM_II/Schalter/undo (322 bytes ----rwed); only in B Work:DataM_II/Schalter/unten (304 bytes ----rwed); only in B Work:DataM_II/Schalter/unterstrichen (286 bytes ----rwed); only in B Work:DataM_II/Schalter/zoom_minus (296 bytes ----rwed); only in B Work:DataM_II/Schalter/zoom_plus (334 bytes ----rwed); only in B Work:DataM_II/Schalter_MI (dir ----rwed); only in B Work:DataM_II/Schalter_MI/.config (11 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/cancel (658 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/cancel.klein (658 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/copy (726 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/cut (740 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/delete (696 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_2d_torten (1078 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_2d_torten_p (1102 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_3d_flaechen (1268 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_3d_linien (1250 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_3d_saeulen (1288 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_3d_torten (1008 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_3d_torten_p (1034 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_flaechen (1210 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_flaesu (1210 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_flaesu_3d (1238 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_flaesu_3d_p (1242 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_flaesu_p (1208 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_linien (1190 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_punkt (1166 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_saeulen (1230 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_saeulen_3d (1262 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_saeusu (1230 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_saeusu_3d (1262 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_saeusu_3d_p (1268 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/dia_saeusu_p (1230 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/diagramm (678 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/eigenschaften_diagramm (722 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/eigenschaften_zelle (770 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/ellipse (664 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/ellipse_gefuellt (664 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/fett (590 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/formel (614 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/formel.klein (614 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/grafik (740 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/help (650 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/kursiv (590 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/linie (662 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/linie_doppelt (224 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/linie_eng_gestrichelt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/linie_gepunktet (220 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/linie_gestrichelt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/linie_normal (220 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/linie_strichpunkt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/linie_strichpunkt2 (220 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/links (590 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/Logo (8006 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/minus (500 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/minus.klein (500 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/mitte (590 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/mitte_v (674 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/nach_hinten (710 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/nach_vorne (722 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/neu (732 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/new (732 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/new_sheet (684 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/oben (674 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/ok (662 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/ok.klein (662 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/open (688 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/paste (738 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/plus (620 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/plus.klein (620 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/print (756 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/print.old (756 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/Raender (6216 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/rechteck (666 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/rechteck_gefuellt (666 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/rechts (590 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/redo (710 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/reihenfolge_a (1046 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/reihenfolge_b (1044 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/save (710 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/undo (708 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/unten (674 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/unterstrichen (618 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/zoom_minus (734 bytes ----rwed); only in B Work:DataM_II/Schalter_MI/zoom_plus (734 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke (dir ----rwed); only in B Work:DataM_II/Schalter_OTacke/.config (11 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/cancel (918 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/cancel.klein (918 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/copy (884 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/cut (910 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/delete (934 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_2d_torten (982 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_2d_torten_p (982 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_3d_flaechen (1168 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_3d_linien (1162 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_3d_saeulen (1196 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_3d_torten (956 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_3d_torten_p (972 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_flaechen (1080 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_flaesu (1080 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_flaesu_3d (1138 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_flaesu_3d_p (1154 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_flaesu_p (1090 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_linien (1086 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_punkt (1076 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_saeulen (1084 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_saeulen_3d (1230 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_saeusu (1070 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_saeusu_3d (1194 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_saeusu_3d_p (1188 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/dia_saeusu_p (1086 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/diagramm (910 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/eigenschaften_diagramm (918 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/eigenschaften_zelle (932 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/ellipse (862 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/ellipse_gefuellt (890 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/fett (898 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/formel (840 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/formel.klein (840 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/grafik (940 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/help (920 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/help2 (882 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/help3 (918 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/kursiv (898 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/linie (864 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/linie_doppelt (224 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/linie_eng_gestrichelt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/linie_gepunktet (220 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/linie_gestrichelt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/linie_normal (220 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/linie_strichpunkt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/linie_strichpunkt2 (220 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/links (866 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/Logo (3516 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/minus (858 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/minus.klein (268 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/mitte (876 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/mitte_v (846 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/nach_hinten (906 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/nach_vorne (904 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/neu (870 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/new (870 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/new_sheet (878 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/oben (842 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/ok (920 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/ok.klein (920 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/open (910 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/paste (940 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/plus (910 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/plus.klein (358 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/print (924 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/print.old (924 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/Raender (3356 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/rechteck (864 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/rechteck_gefuellt (900 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/rechts (876 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/redo (920 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/reihenfolge_a (1244 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/reihenfolge_b (1250 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/save (934 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/undo (926 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/unten (848 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/unterstrichen (906 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/zoom_minus (944 bytes ----rwed); only in B Work:DataM_II/Schalter_OTacke/zoom_plus (944 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim (dir ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/.config (11 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/cancel (904 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/cancel.klein (842 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/copy (850 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/cut (906 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/delete (860 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_2d_torten (982 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_2d_torten_p (982 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_3d_flaechen (1168 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_3d_linien (1162 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_3d_saeulen (1196 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_3d_torten (956 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_3d_torten_p (972 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_flaechen (1080 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_flaesu (1080 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_flaesu_3d (1138 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_flaesu_3d_p (1154 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_flaesu_p (1090 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_linien (1086 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_punkt (1076 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_saeulen (1084 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_saeulen_3d (1230 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_saeusu (1070 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_saeusu_3d (1194 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_saeusu_3d_p (1188 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/dia_saeusu_p (1086 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/diagramm (858 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/eigenschaften_diagramm (892 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/eigenschaften_zelle (882 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/ellipse (828 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/ellipse_gefuellt (828 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/fett (836 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/formel (856 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/formel.klein (856 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/grafik (906 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/help (856 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/kursiv (842 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/linie (818 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/linie_doppelt (224 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/linie_eng_gestrichelt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/linie_gepunktet (220 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/linie_gestrichelt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/linie_normal (220 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/linie_strichpunkt (220 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/linie_strichpunkt2 (220 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/links (818 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/Logo (3516 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/minus (776 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/minus.klein (268 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/mitte (818 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/mitte_v (872 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/nach_hinten (900 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/nach_vorne (900 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/neu (874 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/new (874 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/new_sheet (902 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/oben (876 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/ok (900 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/ok.klein (832 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/open (918 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/paste (948 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/plus (824 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/plus.klein (358 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/print (914 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/print.old (848 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/Raender (2526 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/rechteck (818 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/rechteck_gefuellt (818 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/rechts (818 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/redo (882 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/reihenfolge_a (600 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/reihenfolge_b (600 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/save (884 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/undo (878 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/unten (872 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/unterstrichen (838 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/zoom_minus (910 bytes ----rwed); only in B Work:DataM_II/Schalter_TPeterseim/zoom_plus (910 bytes ----rwed); only in B Work:DataM_II/std.dmp (1277 bytes ----rwed); changed Work:DataM_II/Tabellen.info (content 564 -> 6521 bytes; protection ----rw-d -> ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "DataM_II.catalog" in line 803.". Cause: the script makes Work:DataM_II/catalogs/englisch (line 802) but copies the catalog into catalogs/english/ (line 803), a drawer that does not exist. Commodore's Installer 43.3 does not create it and stops there; InstallerLG creates the drawer and installs, going on with the rest of the script, where all the other differences come from: the four changed drawer icons are the default icons made by (makedir (infos)) at lines 738-744 in A, and in B the archive's icons copied over them from line 866 on. Counted as PASS: InstallerLG does the right thing here, as for XiPaint4-ITA and mexch127 (the user's decision, 2026-12-09).
+
+### <a name="biz-dbase-datasat-e-novice"></a>DataSAT-E · Novice
+
+Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 36.".
+
+### <a name="biz-dbase-datasatpro-r-novice"></a>DataSATPro-r · Novice
+
+DataSAT-Pro-1.1/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
+
+### <a name="biz-dbase-datasatpro13-novice"></a>DataSATPro13 · Novice
+
+Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
+
+### <a name="comm-bbs-daydreambbs-novice"></a>DayDreamBBS · Novice
+
+DayDream/InstallDD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes). Cause: the only difference is pkg:DayDream/Data/UserBase.DAT, which the BBS itself writes: the script starts it at line 145 ("DayDream:DayDream n1 lc"). Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
+
+### <a name="dev-debug-debuglib-1-0-novice"></a>DebugLib-1.0 · Novice
+
+Install DebugLib, InstallerLG d4ad6bc. Both end alike and leave the same results.
+
+### <a name="comm-ums-decode_intui-novice"></a>Decode_intui · Novice
+
+Decode_Intui/InstallerScript, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Decode.intui" in line 74.".
+
+### <a name="util-wb-deficons44-novice"></a>DefIcons44 · Novice
+
+DefIcons44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-misc-delfinit-novice"></a>DelfInit · Novice
+
+DelfInit/Install, InstallerLG 570290d. The script copies into System:C/Delfina, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "DelfInit" in line 212.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:C/Delfina (dir ----rwed); only in B System:C/Delfina/bin (dir ----rwed); only in B System:C/Delfina/bin/DelfInit (14260 bytes ----rwed); only in B System:C/Delfina/Docs (dir ----rwed); only in B System:C/Delfina/Docs/DelfInit.guide (17128 bytes ----rwed); only in B System:C/Delfina/Docs/DelfInit.guide.info (2933 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-dopus-deliplay1-1-novice"></a>DeliPlay1.1 · Novice
+
+deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.".
+
+### <a name="deluxe-music-2"></a>Deluxe Music 2
+
+Full version. The Aminet archive lacks an installer
+
+### <a name="mus-misc-deverb10-novice"></a>Deverb10 · Novice
+
+Deverb1.0/InstallDeverb, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Deverb10.doc" in line 33.".
+
+### <a name="game-misc-diamondedit1_6-novice"></a>DiamondEdit1_6 · Novice
+
+Editor1.6/InstallEditor, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="game-misc-diamondgfx1_1-novice"></a>DiamondGfx1_1 · Novice
+
+Gfx1.1/InstallGfx, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="game-misc-diamondpref1-3-novice"></a>DiamondPref1.3 · Novice
+
+Prefs1.3/InstallPrefs, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="game-misc-diamondsfx1_2-novice"></a>DiamondSfx1_2 · Novice
+
+Sfx1.2/InstallSfx, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="gfx-edit-digitalimaged-novice"></a>DigitalImageD · Novice
+
+Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DigitalImage_Demo:bin" in line 68.".
+
+### <a name="util-dir-dir2html1-1pl-novice"></a>Dir2HTML1.1PL · Novice
+
+dir2html1.1pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "dir2html.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/dir2html.catalog (2422 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-wb-dirscanner29pl-novice"></a>DirScanner29PL · Novice
+
+dirscanner2.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "DirScanner.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/DirScanner.catalog (3064 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-misc-doomgate08r3-novice"></a>DoomGATE08r3 · Novice
+
+Doom/Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="util-misc-doomgate08r3a-novice"></a>DoomGATE08r3a · Novice
+
+Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-www-downloadzeit"></a>DownLoadZeit
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
+
+### <a name="game-patch-dune_greek-novice"></a>Dune_Greek · Novice
+
+Dune_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="text-misc-dutch-novice"></a>Dutch · Novice
+
+Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="comm-irc-dwarfxnw-novice"></a>DwarfxNW · Novice
+
+DWaRFx-TNG/InstallDFX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 127.".
+
+### <a name="comm-tcp-dwarfx-novice"></a>Dwarfx · Novice
+
+DWaRFx-TNG/InstallDFX, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 126.".
+
+### <a name="comm-bbs-dcn_lv10-novice"></a>dCN_LV10 · Novice
+
+Install dCN!ViewLog v1.o, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-dcn_z20-novice"></a>dCN_Z20 · Novice
+
+dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 102.".
+
+### <a name="comm-bbs-d_new310-novice"></a>d_new310 · Novice
+
+dRE!NEW_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.".
+
+### <a name="comm-bbs-d_top10-novice"></a>d_top10 · Novice
+
+dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "FAME:MODULES/UTILS" in line 116.".
+
+### <a name="comm-bbs-d_who120-novice"></a>d_who120 · Novice
+
+dRE!NEW_PUB/Install/who.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!WhO" in line 105.".
+
+### <a name="mus-play-dc-mp3r2-novice"></a>dc-mp3r2 · Novice
+
+dc^mp3gui/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 7: (set @user-level 0) -> (user 0); line 17: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="comm-bbs-dcall105-novice"></a>dcall105 · Novice
+
+Dreamcall/dcall_install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 34.".
+
+### <a name="comm-bbs-dcn_nu15-novice"></a>dcn_nu15 · Novice
+
+dcn!nuke/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-shoot-deu-novice"></a>deu · Novice
+
+DEU/Install_DEU, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-show-devedie-novice"></a>devedie · Novice
+
+devedie/devedie.install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/mui/devedie.1.prefs (4512 bytes ----rwed); only in B Work:devedie (dir ----rwed); only in B Work:devedie.info (564 bytes ----rw-d); only in B Work:devedie/Devedie (117740 bytes ----rwed); only in B Work:devedie/DEVEDIE.1.cfg (1006 bytes ----rwed); only in B Work:devedie/DEVEDIE.1.prefs (4512 bytes ----rwed); only in B Work:devedie/Devedie.info (13307 bytes ----rwed); only in B Work:devedie/devedie.install (3757 bytes ----rwed); only in B Work:devedie/devedie.playlist (102 bytes ----rwed); only in B Work:devedie/devedie.readme (2894 bytes ----rwed); only in B Work:devedie/devedie.readme.info (7285 bytes ----rwed); only in B Work:devedie/devedie.ru.readme (3039 bytes ----rwed); only in B Work:devedie/devedie.ru.readme.info (7285 bytes ----rwed); only in B Work:devedie/English.info (5860 bytes ----rwed); only in B Work:devedie/images (dir ----rwed); only in B Work:devedie/images/about.png (139905 bytes ----rwed); only in B Work:devedie/images/devedie_old.png (26829 bytes ----rwed); only in B Work:devedie/muigfx (dir ----rwed); only in B Work:devedie/muigfx/devedie (dir ----rwed); only in B Work:devedie/muigfx/devedie/down.mim (250 bytes ----rwed); only in B Work:devedie/muigfx/devedie/dvd.mim (261 bytes ----rwed); only in B Work:devedie/muigfx/devedie/pause.mim (97 bytes ----rwed); only in B Work:devedie/muigfx/devedie/play.mim (251 bytes ----rwed); only in B Work:devedie/muigfx/devedie/playlist.mim (119 bytes ----rwed); only in B Work:devedie/muigfx/devedie/popfile.mim (123 bytes ----rwed); only in B Work:devedie/muigfx/devedie/stop.mim (228 bytes ----rwed); only in B Work:devedie/muigfx/devedie/up.mim (245 bytes ----rwed); only in B Work:devedie/prefs (dir ----rwed); only in B Work:devedie/prefs/devedie.1.prefs (4512 bytes ----rwed); only in B Work:devedie/skins (dir ----rwed); only in B Work:devedie/skins/devedie_skin.mcc (8368 bytes ----rwed); only in B Work:devedie/skins/devedie_skin_bubble.mcc (16000 bytes ----rwed); only in B Work:devedie/skins/devedie_skin_old.mcc (15128 bytes ----rwed); only in B Work:devedie/skins/devedie_skin_standart.mcc (20304 bytes ----rwed); only in B ENV:mui/devedie.1.prefs (4512 bytes ----rwed). Cause: line 39 calls (effect), a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there and installs nothing (as classaction's log shows for (showmedia), also V44: "Executing non-function"); InstallerLG installs. Counted as PASS: the script needs a newer Installer than 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
+
+### <a name="util-dtype-dfadt-391-novice"></a>dfadt-391 · Novice
+
+dfadt/Install-DFADT, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "all_includes.h" in line 82.".
+
+### <a name="comm-maxs-dfbv13-novice"></a>dfbv13 · Novice
+
+dfb/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.".
+
+### <a name="game-role-dma043-novice"></a>dma043 · Novice
+
+DMA/Install, InstallerLG 570290d. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="game-patch-dragonwarshd-novice"></a>dragonwarshd · Novice
+
+DragonWars/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "dragon.wars.1:" in line 98.".
+
+### <a name="comm-term-dreamterm150-novice"></a>dreamterm150 · Novice
+
+DreamTerm/Install.Me, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:DreamTerm/BugReport.txt (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Buttons/Lazy(tm).txt (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/create_catalog (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/dterm.cd (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/english.readme (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/english.sd (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/english/dreamterm.catalog (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/FlexCat (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/suomi.ct (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/suomi.lueminut (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Catalogs/suomi/dreamterm.catalog (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Conversion tables/ISO->ISO_capture.ct (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Conversion tables/ISO->SF7.ct (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Conversion tables/ISO->SF8.ct (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Conversion tables/NoConversion.ct (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Conversion tables/SF8->ISO.ct (protection ----rw-d -> ---arw-d); changed System:DreamTerm/Conversion tables/SF8->ISO_capture.ct (protection ----rw-d -> ---arw-d); changed System:DreamTerm/DreamTerm (protection ----rw-d -> ---arw-d); changed System:DreamTerm/DreamTerm.guide (protection ----rw-d -> ---arw-d); changed System:DreamTerm/DreamTerm.guide.info (protection ----rw-d -> ---arw-d); changed System:DreamTerm/DreamTerm.info (protection ----rw-d -> ---arw-d); changed System:DreamTerm/PhoneBooks/NewUser.pb (protection ----rw-d -> ---arw-d); changed System:Fonts/DT_IBM01.font (protection ----rw-d -> ---arw-d); changed System:Fonts/DT_IBM01/8 (protection ----rw-d -> ---arw-d); changed System:Fonts/DT_IBM02.font (protection ----rw-d -> ---arw-d); changed System:Fonts/DT_IBM02/8 (protection ----rw-d -> ---arw-d); changed System:Libs/asyncio.library (protection ----rw-d -> ---arw-d); changed System:Libs/compressors/xpkIDEA.library (protection ----rw-d -> ---arw-d); changed System:Libs/xemamiga.library (protection ----rw-d -> ---arw-d); changed System:Libs/xembbs.library (protection ----rw-d -> ---arw-d); changed System:Libs/xemibm.library (protection ----rw-d -> ---arw-d); changed System:Libs/xemvt340.library (protection ----rw-d -> ---arw-d); changed System:Libs/xpkmaster.library (protection ----rw-d -> ---arw-d); changed System:Libs/xprdmodem.library (protection ----rw-d -> ---arw-d); changed System:Libs/xprzmodem.library (protection ----rw-d -> ---arw-d). Cause: InstallerLG's copyfiles keeps the source's archive bit, which Commodore's clears on the copy (see keno-francais). Counted as PASS (the user's decision, 2026-12-09).
+
+### <a name="biz-dbase-ds11-novice"></a>ds11 · Novice
+
+DS1.1Update/Install-Datastore1.1, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="biz-dbase-ds1r2-novice"></a>ds1r2 · Novice
+
+1.0r2Update/Install-Datastore1.0r2, InstallerLG b1d5aa3. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="biz-dbase-ds1r3-novice"></a>ds1r3 · Novice
+
+1.0r3Update/Install-Datastore1.0r3, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-dtr-d05-novice"></a>dtr-d05 · Novice
+
+Dtr!Drop/Install_Dtr!Drop, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Doors:Desaster/Dtr!Drop" in line 44.".
+
+### <a name="util-dir-dw21pch-novice"></a>dw21pch · Novice
+
+DW_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".

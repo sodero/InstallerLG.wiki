@@ -1,0 +1,329 @@
+Notes for the [F](F) table.
+
+### <a name="comm-bbs-f123_dev-novice"></a>F123_DEV · Novice
+
+INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-f123_ins-novice"></a>F123_INS · Novice
+
+INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
+### <a name="game-edit-f1gp-saveed-novice"></a>F1GP-SaveEd · Novice
+
+F1GP-SaveEd/HD_Install, InstallerLG b1d5aa3. Both end alike with nothing installed.
+
+### <a name="util-dtype-faxx-dt-novice"></a>FAXX-dt · Novice
+
+FAXX-Datatype/akDT_Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="util-dtype-faxx43x-novice"></a>FAXX43x · Novice
+
+faxx-Datatype/akDT_Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="game-think-fbn-soii-novice"></a>FBN-SoII · Novice
+
+mt-program/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MT-Program:Fonts/" in line 16.".
+
+### <a name="comm-misc-fenstarter-novice"></a>FENStarter · Novice
+
+AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-frequest-novice"></a>FRequest · Novice
+
+frequest/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "FRequest.mdmrexx" in line 84.".
+
+### <a name="game-data-fs_25thyear-novice"></a>FS_25thyear · Novice
+
+25thyear/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/25thyearp1.fsm (35253 bytes ----rwed); only in B Work:Data/missions/25thyearp2.fsm (36757 bytes ----rwed); only in B Work:Data/missions/25thyearp3.fsm (23996 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/25thyear.guide (1751 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_acsacrifice-novice"></a>FS_ACSacrifice · Novice
+
+ACostlySacrifice/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Sacrifice.fsm (40830 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/ACostlySacrifice.guide (1302 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_bfav2-0-novice"></a>FS_BFAv2.0 · Novice
+
+BFAv2.0/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/BFA.fsc (2410 bytes ----rwed); only in B Work:Data/missions/Bfap1.fsm (24850 bytes ----rwed); only in B Work:Data/missions/Bfap2.fsm (32014 bytes ----rwed); only in B Work:Data/missions/BFAP3.fsm (33303 bytes ----rwed); only in B Work:Data/missions/BFAP4.fsm (32481 bytes ----rwed); only in B Work:Data/missions/Bfap5.fsm (32101 bytes ----rwed); only in B Work:Data/missions/BFAP6.fsm (36978 bytes ----rwed); only in B Work:Data/missions/BFAP7.fsm (32274 bytes ----rwed); only in B Work:Data/missions/BFAP8.fsm (32338 bytes ----rwed); only in B Work:Data/missions/Bfap9.fsm (40861 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/BFAv2.0.guide (1880 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_bforsol-novice"></a>FS_BForSol · Novice
+
+BattleForSol/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/BattleForSol.fsm (42492 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/BattleForSol.guide (1688 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_black_h-novice"></a>FS_Black_H · Novice
+
+blkhrzn/Mod.install, InstallerLG 0092bb1. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:data (dir ----rwed); only in B Work:data/missions (dir ----rwed); only in B Work:data/missions/bh1-omen.fsm (45896 bytes ----rwed); only in B Work:data/missions/bh10-phn.fsm (180535 bytes ----rwed); only in B Work:data/missions/bh1mm2.fsm (80321 bytes ----rwed); only in B Work:data/missions/bh1mm4.fsm (59330 bytes ----rwed); only in B Work:data/missions/bh1mm5.fsm (115361 bytes ----rwed); only in B Work:data/missions/bh2-ghst.fsm (82041 bytes ----rwed); only in B Work:data/missions/bh3-tres.fsm (68078 bytes ----rwed); only in B Work:data/missions/bh4-into.fsm (60442 bytes ----rwed); only in B Work:data/missions/bh5-runf.fsm (116204 bytes ----rwed); only in B Work:data/missions/bh6-apoc.fsm (75390 bytes ----rwed); only in B Work:data/missions/bh7-void.fsm (95787 bytes ----rwed); only in B Work:data/missions/bh8-fort.fsm (94001 bytes ----rwed); only in B Work:data/missions/bh9-brng.fsm (80475 bytes ----rwed); only in B Work:data/missions/BlkHorzn.fsc (4110 bytes ----rwed); only in B Work:data/voice (dir ----rwed); only in B Work:data/voice/special (dir ----rwed); only in B Work:data/voice/special/5_unknown.wav (43980 bytes ----rwed); only in B Work:data/voice/special/elecshrt.wav (51332 bytes ----rwed); only in B Work:data/voice/special/msgbeep.wav (37924 bytes ----rwed); only in B Work:data/voice/special/msgend.wav (2522 bytes ----rwed); only in B Work:data/voice/special/msgstart.wav (2354 bytes ----rwed); only in B Work:data/voice/special/TC_demon.wav (29268 bytes ----rwed); only in B Work:data/voice/special/vasudantalk.wav (199478 bytes ----rwed); only in B Work:data/voice/special/VS-talk1.wav (93032 bytes ----rwed); only in B Work:data/voice/special/VS-talk2.wav (107748 bytes ----rwed); only in B Work:data/voice/special/VS-talk3.wav (43154 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Black_Horizon.guide (6234 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_ddaunting-novice"></a>FS_DDaunting · Novice
+
+Dark Daunting/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Badaboom.fsm (34700 bytes ----rwed); only in B Work:Data/missions/betray.fsm (44848 bytes ----rwed); only in B Work:Data/missions/CanRob.fsm (23066 bytes ----rwed); only in B Work:Data/missions/Caught.fsm (35867 bytes ----rwed); only in B Work:Data/missions/Caughtpt 2.fsm (31795 bytes ----rwed); only in B Work:Data/missions/DarkD.fsc (5515 bytes ----rwed); only in B Work:Data/missions/Harras.fsm (16997 bytes ----rwed); only in B Work:Data/missions/pent.fsm (35926 bytes ----rwed); only in B Work:Data/missions/Return.fsm (14633 bytes ----rwed); only in B Work:Data/missions/return2.fsm (19970 bytes ----rwed); only in B Work:Data/missions/Start2.fsm (26654 bytes ----rwed); only in B Work:Data/missions/Tokdo.fsm (25807 bytes ----rwed); only in B Work:Data/missions/tricky.fsm (38697 bytes ----rwed); only in B Work:Data/missions/Undercover.fsm (46693 bytes ----rwed); only in B Work:Data/missions/wacky.fsm (23129 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Dark Daunting.guide (1545 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_dukesquad-novice"></a>FS_DukeSquad · Novice
+
+Duke Squad/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Ds01.fsm (52268 bytes ----rwed); only in B Work:Data/missions/Ds02.fsm (41020 bytes ----rwed); only in B Work:Data/missions/Ds03a.fsm (29451 bytes ----rwed); only in B Work:Data/missions/Ds03b.fsm (25761 bytes ----rwed); only in B Work:Data/missions/Ds04.fsm (32672 bytes ----rwed); only in B Work:Data/missions/Ds05.fsm (29862 bytes ----rwed); only in B Work:Data/missions/Ds06.fsm (39913 bytes ----rwed); only in B Work:Data/missions/Ds07.fsm (31941 bytes ----rwed); only in B Work:Data/missions/Ds08.fsm (36578 bytes ----rwed); only in B Work:Data/missions/Duke_Squad.fsc (3465 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Duke Squad.guide (1652 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_faway-multi-novice"></a>FS_FAway-Multi · Novice
+
+FarAway-Multi/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/FarAway-Multi.fsm (42158 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/FarAway-Multi.guide (1619 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_lprototype-novice"></a>FS_LPrototype · Novice
+
+LaserPrototype/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/LaserPrototype.fsm (26813 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/LaserPrototype.guide (1521 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_lilith2-novice"></a>FS_Lilith2 · Novice
+
+Lilith2/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Lilith2.fsm (39357 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Lilith2.guide (1494 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_multipack01-novice"></a>FS_MultiPack01 · Novice
+
+MultiplayerPack01/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/4vs4_asteroid.fsm (12787 bytes ----rwed); only in B Work:Data/missions/arrival.fsm (50340 bytes ----rwed); only in B Work:Data/missions/coolzach.fsm (27804 bytes ----rwed); only in B Work:Data/missions/football.fsm (11832 bytes ----rwed); only in B Work:Data/missions/onehit.fsm (16332 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack01.guide (2930 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_multipack02-novice"></a>FS_MultiPack02 · Novice
+
+MultiplayerPack02/Mod.install, InstallerLG b1d5aa3. Line 61 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 61." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/attack.fsm (26895 bytes ----rwed); only in B Work:Data/missions/melee.fsm (9005 bytes ----rwed); only in B Work:Data/missions/skirmish.fsm (6600 bytes ----rwed); only in B Work:Data/missions/troy.fsm (17407 bytes ----rwed); only in B Work:Data/missions/wow_mp.fsm (33967 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack02.guide (3290 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_multipack03-novice"></a>FS_MultiPack03 · Novice
+
+MultiplayerPack03/Mod.install, InstallerLG d4ad6bc. Line 61 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 61." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/captflag.fsm (31181 bytes ----rwed); only in B Work:Data/missions/captflag2.fsm (32577 bytes ----rwed); only in B Work:Data/missions/captflag3.fsm (43573 bytes ----rwed); only in B Work:Data/missions/ctf_m.fsm (16492 bytes ----rwed); only in B Work:Data/missions/thelure.fsm (78884 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack03.guide (3656 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_multipack04-novice"></a>FS_MultiPack04 · Novice
+
+Mod.install, InstallerLG d4ad6bc. Line 61 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 61." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/coalitionmulti.fsm (50292 bytes ----rwed); only in B Work:Data/missions/destroyerduel.fsm (36437 bytes ----rwed); only in B Work:Data/missions/escape.fsm (51824 bytes ----rwed); only in B Work:Data/missions/savior.fsm (43068 bytes ----rwed); only in B Work:Data/missions/unstoppable2.fsm (21662 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack04.guide (2728 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_multipack05-novice"></a>FS_MultiPack05 · Novice
+
+MultiplayerPack05/Mod.install, InstallerLG d4ad6bc. Line 61 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 61." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/caishabelt.fsm (34901 bytes ----rwed); only in B Work:Data/missions/cott.fsm (77505 bytes ----rwed); only in B Work:Data/missions/rockhard.fsm (56245 bytes ----rwed); only in B Work:Data/missions/sirus.fsm (61382 bytes ----rwed); only in B Work:Data/missions/stopit.fsm (38357 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack05.guide (2960 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_multipack06-novice"></a>FS_MultiPack06 · Novice
+
+MultiplayerPack06/Mod.install, InstallerLG b1d5aa3. Line 61 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 61." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/descendance.fsm (24827 bytes ----rwed); only in B Work:Data/missions/dragonmp.fsm (12581 bytes ----rwed); only in B Work:Data/missions/fourman_subspace.fsm (9240 bytes ----rwed); only in B Work:Data/missions/p-ball.fsm (24251 bytes ----rwed); only in B Work:Data/missions/tiburon.fsm (22295 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack06.guide (2813 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_multipack07-novice"></a>FS_MultiPack07 · Novice
+
+MultiplayerPack07/Mod.install, InstallerLG b1d5aa3. Line 61 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 61." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/dcpfs2.fsm (19367 bytes ----rwed); only in B Work:Data/missions/dcpfs2mp.fsm (18654 bytes ----rwed); only in B Work:Data/missions/decius.fsm (30831 bytes ----rwed); only in B Work:Data/missions/fduel.fsm (32140 bytes ----rwed); only in B Work:Data/missions/myth.fsm (45762 bytes ----rwed); only in B Work:Data/missions/thefallen.fsm (40425 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack07.guide (2374 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_multipack08-novice"></a>FS_MultiPack08 · Novice
+
+MultiplayerPack08/Mod.install, InstallerLG b1d5aa3. Line 61 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 61." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/astriod melee(wo_astriods).fsm (50710 bytes ----rwed); only in B Work:Data/missions/astriod melee.fsm (50565 bytes ----rwed); only in B Work:Data/missions/bang!!!! (no st).fsm (80553 bytes ----rwed); only in B Work:Data/missions/bang!!!!.fsm (80874 bytes ----rwed); only in B Work:Data/missions/blacklion.fsc (994 bytes ----rwed); only in B Work:Data/missions/fduel.fsm (32140 bytes ----rwed); only in B Work:Data/missions/hostiletake.fsm (38003 bytes ----rwed); only in B Work:Data/missions/myth.fsm (45762 bytes ----rwed); only in B Work:Data/missions/savior.fsm (43068 bytes ----rwed); only in B Work:Data/missions/thefallen.fsm (40425 bytes ----rwed); only in B Work:Data/missions/typhon.bak (56815 bytes ----rwed); only in B Work:Data/missions/typhon.fsm (57503 bytes ----rwed); only in B Work:Data/missions/typhon2.bak (57563 bytes ----rwed); only in B Work:Data/missions/typhon2.fsm (57709 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack08.guide (2444 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_nightfall-novice"></a>FS_Nightfall · Novice
+
+Nightfall/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Nightfall.fsm (43684 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Nightfall.guide (1655 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_prelude2-novice"></a>FS_Prelude2 · Novice
+
+Prelude2/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Prelude2.fsm (35954 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Prelude2.guide (1596 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_swuo2-novice"></a>FS_SWUO2 · Novice
+
+SWUO2/Mod.install, InstallerLG d4ad6bc. Line 70 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 70." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/gw2-m9a.fsm (31306 bytes ----rwed); only in B Work:Data/tables (dir ----rwed); only in B Work:Data/tables/ships.tbl (146168 bytes ----rwed); only in B Work:Data/tables/weapons.tbl (86205 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/SWUO2.guide (1669 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_swuo-novice"></a>FS_SWUO · Novice
+
+SWUO/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/gw2-m1a.fsm (14445 bytes ----rwed); only in B Work:Data/missions/gw2-m2a.fsm (17671 bytes ----rwed); only in B Work:Data/missions/gw2-m3a.fsm (29721 bytes ----rwed); only in B Work:Data/missions/gw2-m4a.fsm (36626 bytes ----rwed); only in B Work:Data/missions/gw2-m4b.fsm (16675 bytes ----rwed); only in B Work:Data/missions/gw2-m5a.fsm (51160 bytes ----rwed); only in B Work:Data/missions/gw2-m6a.fsm (42039 bytes ----rwed); only in B Work:Data/missions/SW-Unit1.fsc (2183 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/SWUO.guide (3774 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_slasercamp-novice"></a>FS_SlaserCamp · Novice
+
+Slaser Campaign/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Begining.fsm (27065 bytes ----rwed); only in B Work:Data/missions/Champ1.fsm (23845 bytes ----rwed); only in B Work:Data/missions/Clean.fsm (54014 bytes ----rwed); only in B Work:Data/missions/Cleanpt2.fsm (48488 bytes ----rwed); only in B Work:Data/missions/connap.fsm (30687 bytes ----rwed); only in B Work:Data/missions/Convoy_SP.fsm (38500 bytes ----rwed); only in B Work:Data/missions/Gauntlet.fsm (27150 bytes ----rwed); only in B Work:Data/missions/Intermix.fsm (21402 bytes ----rwed); only in B Work:Data/missions/Retrive1.fsm (24863 bytes ----rwed); only in B Work:Data/missions/Returnhol.fsm (53225 bytes ----rwed); only in B Work:Data/missions/SlaserCamp.fsc (2010 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Slaser Campaign.guide (1599 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_w_p_legacy-novice"></a>FS_W_P_Legacy · Novice
+
+Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Wolf Pack Legacy.fsc (4128 bytes ----rwed); only in B Work:Data/missions/WPL1.bak (25614 bytes ----rwed); only in B Work:Data/missions/WPL1.fsm (25630 bytes ----rwed); only in B Work:Data/missions/WPL2.bak (19736 bytes ----rwed); only in B Work:Data/missions/WPL2.fsm (19737 bytes ----rwed); only in B Work:Data/missions/WPL3.bak (23324 bytes ----rwed); only in B Work:Data/missions/WPL3.fsm (23302 bytes ----rwed); only in B Work:Data/missions/Wpl4.bak (35290 bytes ----rwed); only in B Work:Data/missions/Wpl4.fsm (35305 bytes ----rwed); only in B Work:Data/missions/WPL5.bak (25016 bytes ----rwed); only in B Work:Data/missions/WPL5.fsm (25013 bytes ----rwed); only in B Work:Data/missions/Wpl6.bak (31494 bytes ----rwed); only in B Work:Data/missions/Wpl6.fsm (31492 bytes ----rwed); only in B Work:Data/missions/WPL7.bak (15740 bytes ----rwed); only in B Work:Data/missions/WPL7.fsm (15762 bytes ----rwed); only in B Work:Data/missions/WPL8.bak (17615 bytes ----rwed); only in B Work:Data/missions/WPL8.fsm (17615 bytes ----rwed); only in B Work:Data/missions/Wpl9.bak (23977 bytes ----rwed); only in B Work:Data/missions/Wpl9.fsm (25110 bytes ----rwed); only in B Work:Data/missions/WPLx10.bak (17731 bytes ----rwed); only in B Work:Data/missions/WPLx10.fsm (17713 bytes ----rwed); only in B Work:Data/missions/WPLx11.bak (22958 bytes ----rwed); only in B Work:Data/missions/WPLx11.fsm (22958 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Wolf_Pack_Legacy.guide (1390 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_admnt10-novice"></a>FS_admnt10 · Novice
+
+admnt10/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/admnt10.fsm (43360 bytes ----rwed); only in B Work:Data/Voice (dir ----rwed); only in B Work:Data/Voice/Special (dir ----rwed); only in B Work:Data/Voice/Special/generic.wav (44154 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/admnt10.guide (1808 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_attack-1-novice"></a>FS_attack-1 · Novice
+
+attack-1/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Attack-1.fsm (69039 bytes ----rwed); only in B Work:Data/voice (dir ----rwed); only in B Work:Data/voice/special (dir ----rwed); only in B Work:Data/voice/special/2_a3m1_aa.wav (24544 bytes ----rwed); only in B Work:Data/voice/special/beep.wav (37924 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/attack-1.guide (1465 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_babylon5mod-novice"></a>FS_babylon5mod · Novice
+
+Babylon5_Mod/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/players (dir ----rwed); only in B Work:Data/players/images (dir ----rwed); only in B Work:Data/players/images/biggs.pcx (21833 bytes ----rwed); only in B Work:Data/players/images/delenn.pcx (19193 bytes ----rwed); only in B Work:Data/players/images/garibaldi.pcx (20629 bytes ----rwed); only in B Work:Data/players/images/GKar.pcx (14933 bytes ----rwed); only in B Work:Data/players/images/ivanova.pcx (20096 bytes ----rwed); only in B Work:Data/players/images/keffer.pcx (20431 bytes ----rwed); only in B Work:Data/players/images/kosh.pcx (20290 bytes ----rwed); only in B Work:Data/players/images/lennier.pcx (20320 bytes ----rwed); only in B Work:Data/players/images/marcus.pcx (20376 bytes ----rwed); only in B Work:Data/players/images/mulari.pcx (19864 bytes ----rwed); only in B Work:Data/players/images/natoth.pcx (20844 bytes ----rwed); only in B Work:Data/players/images/sheridan.pcx (18846 bytes ----rwed); only in B Work:Data/players/images/vir.pcx (18673 bytes ----rwed); only in B Work:Data/players/images/winters.pcx (20286 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Babylon5_Pictures.guide (2947 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_cap-node-novice"></a>FS_cap-node · Novice
+
+capture-node/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/capture-node.fsm (32233 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/capture-node.guide (1631 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_competition-novice"></a>FS_competition · Novice
+
+competition/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/interface (dir ----rwed); only in B Work:Data/interface/CommandBrief.pcx (70473 bytes ----rwed); only in B Work:Data/maps (dir ----rwed); only in B Work:Data/maps/LoadingBG.pcx (83527 bytes ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/comp.fsm (35744 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Competition.guide (2285 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_pilotspic-novice"></a>FS_pilotspic · Novice
+
+pilots pictures/Mod.install, InstallerLG 0092bb1. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/players (dir ----rwed); only in B Work:Data/players/images (dir ----rwed); only in B Work:Data/players/images/4assmonkey.pcx (5343 bytes ----rwed); only in B Work:Data/players/images/ash.pcx (44601 bytes ----rwed); only in B Work:Data/players/images/baranecle.pcx (11016 bytes ----rwed); only in B Work:Data/players/images/d3_pestpose.pcx (11595 bytes ----rwed); only in B Work:Data/players/images/d3_redtrooper.pcx (17485 bytes ----rwed); only in B Work:Data/players/images/dk2_mistress.pcx (9972 bytes ----rwed); only in B Work:Data/players/images/jack.pcx (15018 bytes ----rwed); only in B Work:Data/players/images/king.pcx (14812 bytes ----rwed); only in B Work:Data/players/images/Laura.pcx (13213 bytes ----rwed); only in B Work:Data/players/images/lights.pcx (14561 bytes ----rwed); only in B Work:Data/players/images/macplus3.pcx (22351 bytes ----rwed); only in B Work:Data/players/images/Macross_Plus.pcx (19253 bytes ----rwed); only in B Work:Data/players/images/maxx.pcx (14046 bytes ----rwed); only in B Work:Data/players/images/McQueen.pcx (20969 bytes ----rwed); only in B Work:Data/players/images/monkeyboy.pcx (20556 bytes ----rwed); only in B Work:Data/players/images/mp_close.pcx (16715 bytes ----rwed); only in B Work:Data/players/images/mp_esa1.pcx (13428 bytes ----rwed); only in B Work:Data/players/images/Pikachu.pcx (6144 bytes ----rwed); only in B Work:Data/players/images/Riggs.pcx (11920 bytes ----rwed); only in B Work:Data/players/images/rowland.pcx (13762 bytes ----rwed); only in B Work:Data/players/images/rt24.pcx (17736 bytes ----rwed); only in B Work:Data/players/images/rt31.pcx (14886 bytes ----rwed); only in B Work:Data/players/images/rt34.pcx (13592 bytes ----rwed); only in B Work:Data/players/images/rt5.pcx (15360 bytes ----rwed); only in B Work:Data/players/images/shivan2.pcx (10374 bytes ----rwed); only in B Work:Data/players/images/smaxx.pcx (8953 bytes ----rwed); only in B Work:Data/players/images/tia9.pcx (13628 bytes ----rwed); only in B Work:Data/players/images/TPilot1.pcx (19969 bytes ----rwed); only in B Work:Data/players/images/TPilot2.pcx (17771 bytes ----rwed); only in B Work:Data/players/images/Vansen.pcx (14833 bytes ----rwed); only in B Work:Data/players/images/Vasudan.pcx (16072 bytes ----rwed); only in B Work:Data/players/images/Vindicator21.pcx (17704 bytes ----rwed); only in B Work:Data/players/images/wedge.pcx (21846 bytes ----rwed); only in B Work:Data/players/images/West.pcx (11068 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/pilots_pictures.guide (3035 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_soc01-novice"></a>FS_soc01 · Novice
+
+soc01/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Soc01.fsm (46758 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/soc01.guide (1550 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_startrekmod-novice"></a>FS_startrekmod · Novice
+
+Star_Trek_Mod/Mod.install, InstallerLG 0092bb1. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/players (dir ----rwed); only in B Work:Data/players/images (dir ----rwed); only in B Work:Data/players/images/7of9.pcx (18659 bytes ----rwed); only in B Work:Data/players/images/Bashir.pcx (21237 bytes ----rwed); only in B Work:Data/players/images/Chakotay.pcx (15707 bytes ----rwed); only in B Work:Data/players/images/Crusher.pcx (15397 bytes ----rwed); only in B Work:Data/players/images/Data.pcx (9975 bytes ----rwed); only in B Work:Data/players/images/Doctor.pcx (20999 bytes ----rwed); only in B Work:Data/players/images/Jadzia.pcx (20075 bytes ----rwed); only in B Work:Data/players/images/Janeway.pcx (16750 bytes ----rwed); only in B Work:Data/players/images/Kes.pcx (13566 bytes ----rwed); only in B Work:Data/players/images/Kim.pcx (17367 bytes ----rwed); only in B Work:Data/players/images/Kira.pcx (18489 bytes ----rwed); only in B Work:Data/players/images/LaForge.pcx (12447 bytes ----rwed); only in B Work:Data/players/images/Neelix.pcx (20122 bytes ----rwed); only in B Work:Data/players/images/Obrien.pcx (16854 bytes ----rwed); only in B Work:Data/players/images/Odo.pcx (18097 bytes ----rwed); only in B Work:Data/players/images/Paris.pcx (16476 bytes ----rwed); only in B Work:Data/players/images/Picard.pcx (16158 bytes ----rwed); only in B Work:Data/players/images/Riker.pcx (8298 bytes ----rwed); only in B Work:Data/players/images/Sisko.pcx (16517 bytes ----rwed); only in B Work:Data/players/images/Torres.pcx (21379 bytes ----rwed); only in B Work:Data/players/images/Troi.pcx (10144 bytes ----rwed); only in B Work:Data/players/images/Tuvok.pcx (17235 bytes ----rwed); only in B Work:Data/players/images/Worf.pcx (19363 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Star_Trek_Pictures.guide (2967 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="game-data-fs_starwarsmod-novice"></a>FS_starwarsmod · Novice
+
+Star_Wars_Mod/Mod.install, InstallerLG b1d5aa3. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/players (dir ----rwed); only in B Work:Data/players/images (dir ----rwed); only in B Work:Data/players/images/darthmaul2.pcx (11764 bytes ----rwed); only in B Work:Data/players/images/darthvad.pcx (14544 bytes ----rwed); only in B Work:Data/players/images/Dmaul1.pcx (17333 bytes ----rwed); only in B Work:Data/players/images/han1.pcx (22288 bytes ----rwed); only in B Work:Data/players/images/luke1.pcx (23061 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Star_Wars_Pictures.guide (2959 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_ugep1m03-novice"></a>FS_ugep1m03 · Novice
+
+ugep1m03/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/ugep1m03.fsm (53725 bytes ----rwed); only in B Work:Data/voice (dir ----rwed); only in B Work:Data/voice/special (dir ----rwed); only in B Work:Data/voice/special/complete.wav (30136 bytes ----rwed); only in B Work:Data/voice/special/d+d.wav (76858 bytes ----rwed); only in B Work:Data/voice/special/hqdep.wav (43578 bytes ----rwed); only in B Work:Data/voice/special/pup.wav (64058 bytes ----rwed); only in B Work:Data/voice/special/rep.wav (64058 bytes ----rwed); only in B Work:Data/voice/special/trans.wav (62778 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/ugep1m03.guide (2228 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="game-data-fs_wk_100b-novice"></a>FS_wk_100b · Novice
+
+wk_100b/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/wk_100.bak (78433 bytes ----rwed); only in B Work:Data/missions/wk_100.fsm (78595 bytes ----rwed); only in B Work:Data/voice (dir ----rwed); only in B Work:Data/voice/special (dir ----rwed); only in B Work:Data/voice/special/ban.wav (16800 bytes ----rwed); only in B Work:Data/voice/special/cue.wav (27794 bytes ----rwed); only in B Work:Data/voice/special/del.wav (27248 bytes ----rwed); only in B Work:Data/voice/special/en.wav (16624 bytes ----rwed); only in B Work:Data/voice/special/eps.wav (21362 bytes ----rwed); only in B Work:Data/voice/special/getout.wav (49596 bytes ----rwed); only in B Work:Data/voice/special/tc.wav (23390 bytes ----rwed); only in B Work:Data/voice/special/tcarrr.wav (27382 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/wk_100b.guide (1962 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="text-fwrit-fw30int3-novice"></a>FW30INT3 · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw30_030pch-novice"></a>FW30_030pch · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw30int-030pch-novice"></a>FW30int-030pch · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fwpch030-novice"></a>FWPch030 · Novice
+
+Install FinalWriter-030, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-edit-fantasticdrupd-novice"></a>FantasticDrUpd · Novice
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG d6bb9f9. Both end alike and leave the same results.
+
+### <a name="gfx-edit-fantasticdream-novice"></a>FantasticDream · Novice
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e90b872. Both end alike and leave the same results.
+
+### <a name="gfx-edit-fantasticupdat-novice"></a>FantasticUpdat · Novice
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike and leave the same results.
+
+### <a name="comm-mail-filter-novice"></a>Filter · Novice
+
+Filter1.5/Install Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:Filter" in line 15.".
+
+### <a name="util-wb-finalexe-novice"></a>FinalExe · Novice
+
+FinalExecute/Installation-Script, InstallerLG 570290d. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FinalExecute.info (content 2022 -> 2022 bytes). Cause: the script deletes the tool types CX_PRIORITY, CX_ENVHOTKEY, MAXLASTINPUTS, DTLEVEL and HELPFILE from the icon and then sets them again (lines 402-442). The icon is a NewIcon (Icons/FinalExecute_NI.info): its two images are the tool types IM1=... and IM2=... after the line "*** DON'T EDIT THE FOLLOWING LINES!! ***". Commodore's Installer 43.3 deletes a tool type by moving the icon's last tool type into its place, so for MAXLASTINPUTS and DTLEVEL the last two IM2= lines move up before that line, out of the image; InstallerLG removes them and keeps the order. Both icons have the same tool types, in another order. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
+
+### <a name="gfx-fract-flashmandelwos"></a>FlashMandelWOS
+
+Sound isn't supported.
+
+### <a name="pix-theme-flatpapillon_skin_1-4-novice"></a>FlatPapillon_SKIN_1.4 · Novice
+
+FlatPapillon SKIN 1.4/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="dev-misc-flexy-novice"></a>Flexy · Novice
+
+flexy_1.4/Flexy.install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (SET @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="misc-sci-framsticks-novice"></a>Framsticks · Novice
+
+FramsticksInstall/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-misc-french-novice"></a>French · Novice
+
+Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="util-wb-fullpalettehu-novice"></a>FullPaletteHU · Novice
+
+FullPalette/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FPPrefs" in line 241.".
+
+### <a name="comm-irc-funfont2-3-novice"></a>FunFont2.3 · Novice
+
+funfont2.3/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "Amirc:" in line 33.".
+
+### <a name="game-edit-f1gp-sav-novice"></a>f1gp-sav · Novice
+
+F1GP-SaveEd/HD_Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="dev-gcc-f2c-novice"></a>f2c · Novice
+
+f2c/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "f2c" in line 65.".
+
+### <a name="comm-bbs-fame_develop-novice"></a>fame_develop · Novice
+
+INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-fame_install-novice"></a>fame_install · Novice
+
+INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
+### <a name="util-dtype-flic_dt"></a>flic_dt
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/FLIC.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="comm-bbs-fmqwk20-novice"></a>fmqwk20 · Novice
+
+Install-FMQWK, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "bbs:extras/fmqwk" in line 18.".
+
+### <a name="comm-bbs-fmt12-novice"></a>fmt12 · Novice
+
+mULTI-tOP/mULTI-tOP.install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 18: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-bbs-fmt132-novice"></a>fmt132 · Novice
+
+mULTI-tOP/mULTI-tOP.install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 20: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="dev-e-frumsplugs11-novice"></a>frumSPlugs11 · Novice
+
+frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.".
+
+### <a name="text-print-ftree0-3-syntax"></a>ftree0.3 · Syntax
+
+install-ftree line 153: missing ')' at the end of line 151, (set execrel ...).
+
+### <a name="text-fwrit-fw30int5-novice"></a>fw30int5 · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw30int6-novice"></a>fw30int6 · Novice
+
+Install FinalWriter-030, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw30int7-novice"></a>fw30int7 · Novice
+
+Install FinalWriter-030, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw4030r2-novice"></a>fw4030r2 · Novice
+
+Install FinalWriter-030, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw4030r3-novice"></a>fw4030r3 · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw4030r4-novice"></a>fw4030r4 · Novice
+
+Install FinalWriter-030, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw5030r1-novice"></a>fw5030r1 · Novice
+
+Install FinalWriter-030, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw5030r2-novice"></a>fw5030r2 · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw5030r3-novice"></a>fw5030r3 · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw5030r4-novice"></a>fw5030r4 · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw5030r5-novice"></a>fw5030r5 · Novice
+
+Install FinalWriter-030, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw5030r6-novice"></a>fw5030r6 · Novice
+
+Install FinalWriter-030, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-fwrit-fw9730r1-novice"></a>fw9730r1 · Novice
+
+Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

@@ -1,0 +1,121 @@
+Notes for the [U](U) table.
+
+### <a name="gfx-conv-uconv_pbmpgm_k-novice"></a>UConv_PBMPGM_K · Novice
+
+UConv_PBMPGM_Kit/Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "pnm2pbm" in line 106.".
+
+### <a name="game-patch-ufoquicksav-novice"></a>UFOquicksav · Novice
+
+UFOInstall/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="comm-ums-ums109_1-novice"></a>UMS109_1 · Novice
+
+Install-UMS, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.".
+
+### <a name="comm-ums-ums11_6_beta-novice"></a>UMS11_6_beta · Novice
+
+UMS/UMS-Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
+### <a name="comm-ums-ums11_9_beta-novice"></a>UMS11_9_beta · Novice
+
+UMS/UMS-Install, InstallerLG 994aa38. Both end alike and leave the same results.
+
+### <a name="text-show-ucodeglyphpak1-novice"></a>UcodeGlyphPak1 · Novice
+
+Ucode_GlyphPack1/Install-GlyphPack1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-show-ucodeglyphs2-novice"></a>UcodeGlyphs2 · Novice
+
+UcodeGlyphs2/Install-UcodeGlyphs2, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-show-ucodeglyphs3-novice"></a>UcodeGlyphs3 · Novice
+
+UcodeGlyphs3/Install-UcodeGlyphs3, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-show-ucodeglyphs4-novice"></a>UcodeGlyphs4 · Novice
+
+UcodeGlyphs4/Install-UcodeGlyphs4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-show-ucodeglyphs5-novice"></a>UcodeGlyphs5 · Novice
+
+UcodeGlyphs5/Install-UcodeGlyphs5, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-show-ucodeglyphs6-novice"></a>UcodeGlyphs6 · Novice
+
+UcodeGlyphs6/Install-UcodeGlyphs6, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-show-ucodeglyphs7-novice"></a>UcodeGlyphs7 · Novice
+
+UcodeGlyphs7/Install-UcodeGlyphs7, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-show-ucodeglyphs8-novice"></a>UcodeGlyphs8 · Novice
+
+UcodeGlyphs8/Install-UcodeGlyphs8, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-show-ucodeglyphs9-novice"></a>UcodeGlyphs9 · Novice
+
+UcodeGlyphs9/Install-UcodeGlyphs9, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-patch-umuttarlalari-novice"></a>UmutTarlalari · Novice
+
+UmutTarlalari Install/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-wb-updatenicon1-0-novice"></a>UpdateNIcon1.0 · Novice
+
+UpdateNewIcon_V1.0/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="util-wb-updatenewicon-novice"></a>UpdateNewIcon · Novice
+
+UpdateNewIcon_V1.2/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="misc-emu-uae-app_015-novice"></a>uae-app_015 · Novice
+
+uae-app/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-emu-uae_app_015fix-novice"></a>uae_app_015fix · Novice
+
+Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="dev-blitz-ubbinstall-novice"></a>ubbinstall · Novice
+
+UltimateBB_CD/InstallBlitz2, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BlitzCD:Blitz2/Blitz2" in line 61.".
+
+### <a name="text-misc-ukacd-novice"></a>ukacd · Novice
+
+Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="comm-ums-umsrfc1_0-novice"></a>umsrfc1_0 · Novice
+
+UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="comm-ums-umsrfc-novice"></a>umsrfc · Novice
+
+UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="comm-ums-umszco-novice"></a>umszco · Novice
+
+UMS/Install/Install_UMSZCo, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-gag-univ_ag-novice"></a>univ_ag · Novice
+
+Univ_of_Agr_Install/Univ_of_Agr_Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="game-gag-univ_apl-novice"></a>univ_apl · Novice
+
+Univ_of_Agr_Install_PL/Univ_of_Agr_Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="comm-bbs-upl121-novice"></a>upl121 · Novice
+
+Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.".
+
+### <a name="comm-bbs-upl12-novice"></a>upl12 · Novice
+
+Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.".
+
+### <a name="comm-bbs-usered13-novice"></a>usered13 · Novice
+
+User-Editor/INSTALL, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="comm-mebbs-userid201-novice"></a>userid201 · Novice
+
+UserID/Install_UserID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:UserID" in line 228.".

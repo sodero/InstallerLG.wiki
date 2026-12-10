@@ -1,0 +1,285 @@
+Notes for the [M](M) table.
+
+### <a name="gfx-edit-mabpatch103fix-novice"></a>MABPatch103FIX · Novice
+
+MAB_Patch103/Install-Patch, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-edit-mabpatch104-novice"></a>MABPatch104 · Novice
+
+MAB_Patch104/Install-Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="dev-mui-mcc-install-novice"></a>MCC-Install · Novice
+
+MCC-Install/MCC-Install, InstallerLG 2e47acd. Both end alike with nothing installed.
+
+### <a name="dev-mui-mcc_thebar-26-22-novice"></a>MCC_TheBar-26.22 · Novice
+
+MCC_TheBar/Install-MCC, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="util-cdity-mcp133b1-novice"></a>MCP133b1 · Novice
+
+MCP133b1/MCP-Install.english, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="util-cdity-mcxprefs-novice"></a>MCXPrefs · Novice
+
+MCXPrefs/Install_MCXPrefs, InstallerLG e90b872. Line 4 is (trace): (trace) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 4." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B System:L/WBStart-Handler (2628 bytes ----rwed); only in B System:Locale/Help/english/.info (564 bytes ----rw-d); only in B System:Locale/Help/english/mcxprefs.guide (57312 bytes ----rwed); only in B System:Locale/Help/english/mcxprefs.guide.info (2714 bytes ----rwed); only in B System:Prefs/.info (564 bytes ----rw-d); only in B System:Prefs/MCXPrefs (163844 bytes ----rwed); only in B System:Prefs/MCXPrefs.info (1697 bytes ----rw-d)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="comm-mail-mimehandlerii-novice"></a>MIMEhandlerII · Novice
+
+MIMEhandlerII/MIMEhandlerII.install, InstallerLG 0812e2e. Both end alike with nothing installed.
+
+### <a name="dev-gui-mpgui5xs-novice"></a>MPGui5xs · Novice
+
+Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.".
+
+### <a name="gfx-conv-mpimage7xs-novice"></a>MPImage7xs · Novice
+
+Install-MPImage, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 176.".
+
+### <a name="gfx-conv-mpimage82s-novice"></a>MPImage82s · Novice
+
+Install-MPImage, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 211.".
+
+### <a name="disk-bakup-mrbackup221dis-novice"></a>MRBackup221Dis · Novice
+
+Install-MRBackup, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:MRBackup/.info (142 bytes ----rwed). Not counted, known differences (the user, 2026-12-08): System:MRBackup.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: line 144 copies (pattern "#?.info") from the root of the install disk, where the archive has a 142-byte file named just ".info". Commodore's Installer 43.3 copies it with a (pattern), though it skips such a file when it copies a drawer; InstallerLG never copies it. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
+
+### <a name="util-sys-muiexchangepl-novice"></a>MUIExchangePL · Novice
+
+muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-wb-muisearch1-3pl-novice"></a>MUISearch1.3PL · Novice
+
+muisearch1.3pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "MUISearch.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/MUISearch.catalog (1128 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="gfx-show-mavi1-0t1a"></a>MaVi1-0T1A
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:MaVi.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="driver-audio-maestix"></a>Maestix
+
+Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name.
+
+### <a name="util-dopus-magellaniipl-novice"></a>MagellanIIPL · Novice
+
+magellaniipl/Install, InstallerLG b1d5aa3. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOPUS5:Catalogs/" in line 20.".
+
+### <a name="util-wb-magic2morph-novice"></a>Magic2Morph · Novice
+
+Magic2Morph/Install, InstallerLG d4ad6bc. PASS by design. The script copies with (source @source), and @source is no Installer variable, so it is never set. Commodore's Installer 43.3 stops at once with "SOURCE: String argument expected in line 7" and installs nothing; InstallerLG takes the unset variable as "", the script's own drawer, and installs C:Magic2Morph and ENVARC:Magic2Morph.template from the (choices). InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08).
+
+### <a name="util-wb-magica2024_1_1-novice"></a>MagicA2024_1_1 · Novice
+
+MagicA2024/MagicA2024-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicA2024.info" in line 49.".
+
+### <a name="util-dopus-magnum_opus31a-novice"></a>Magnum_Opus31a · Novice
+
+Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-master1_772-novice"></a>Master1_772 · Novice
+
+TCP-IP-Master.dir/Install_Master_D, InstallerLG d6bb9f9. PASS by design. With no AmiTCP: or Inet: assign the askdir default is "", so the script works in its own drawer, finds its own tcp-ip-master there and runs its "old version" branch. Lines 99-101 are (message ... (tackon AmIRCdir "TCP-IP-Master")), and AmIRCdir is never set. Commodore's Installer 43.3 stops there with "TACKON: String argument expected in line 100."; InstallerLG takes the unset variable and goes on, so only it copies the old tcp-ip-master to TCP-IP-Master1.771 (with its icon) and puts icons/TCP-IP-Master.info over TCP-IP-Master.info. Then it stops at line 115 with "Could not create directory 'TCP-IP-Master'", as the file tcp-ip-master is in the way. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). As in SkandalfoCDP.
+
+### <a name="comm-maxs-maxmanagerdemo-novice"></a>MaxManagerDemo · Novice
+
+MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="comm-www-metalweb401"></a>MetalWEB401
+
+Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix.
+
+### <a name="comm-tcp-miami32b-cze-novice"></a>Miami32b-cze · Novice
+
+MiamiCzech_Install/Install_Czech, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-deu-novice"></a>Miami32b-deu · Novice
+
+MiamiDeutsch_Install/Installieren_Deutsch, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-hrv-novice"></a>Miami32b-hrv · Novice
+
+MiamiHrvatski_Install/Install_Hrvatski, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-ita-novice"></a>Miami32b-ita · Novice
+
+MiamiItaliano_Install/Install_Italiano, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-ned-novice"></a>Miami32b-ned · Novice
+
+MiamiNederlands_Install/Install_Nederlands, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-rus-novice"></a>Miami32b-rus · Novice
+
+MiamiRussian_Install/Install_Russian, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-slo-novice"></a>Miami32b-slo · Novice
+
+MiamiSlovensko_Install/Install_Slovensko, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-srp-novice"></a>Miami32b-srp · Novice
+
+MiamiSrpski_Install/Install_Srpski, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-suo-novice"></a>Miami32b-suo · Novice
+
+MiamiSuomi_Install/Install_Suomi, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b-sve-novice"></a>Miami32b-sve · Novice
+
+MiamiSvenska_Install/Install_Svenska, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miami32b2-main-novice"></a>Miami32b2-main · Novice
+
+Miami32b_Install/Install_Miami, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miamidx10cmain-novice"></a>MiamiDx10cmain · Novice
+
+MiamiDx10_Install/Install_MiamiDx, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-miamissl11-novice"></a>MiamiSSL11 · Novice
+
+Install_MiamiSSL, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-misc-mumu10-novice"></a>MuMu10 · Novice
+
+MuMu/Install MuMu, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="util-wb-mymenu-novice"></a>MyMenu · Novice
+
+MyMenu.Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-maxs-mag-ch_11-novice"></a>mAG-cH_11 · Novice
+
+mAGNUMcHAT/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-news-mnews1-4b_rel3-novice"></a>mNews1.4b_rel3 · Novice
+
+mNews/Install/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "mNews" in line 54.".
+
+### <a name="util-arc-mads1_5-novice"></a>mads1_5 · Novice
+
+MADS/Install/MADS Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/MADS (dir ----rwed); only in B System:Prefs/Env-Archive/MADS/Version (3 bytes ----rwed); only in A RAM:T/MADS (dir ----rwed); only in A RAM:T/MADS/Version (3 bytes ----rwed); only in B ENV:MADS (dir ----rwed); only in B ENV:MADS/Version (3 bytes ----rwed); only in B pkg:MADS/Install/Docs (dir ----rwed); only in B pkg:MADS/Install/Docs.info (2301 bytes ----rwed); only in B pkg:MADS/Install/Docs/English.Guide (18591 bytes ----rwed); only in B pkg:MADS/Install/Docs/English.Guide.info (3788 bytes ----rwed); only in B pkg:MADS/Install/Docs/Preview-1 (123302 bytes ----rwed); only in B pkg:MADS/Install/Docs/Preview-2 (95430 bytes ----rwed); only in B pkg:MADS/Install/Docs/Svenska.Guide (17954 bytes ----rwed); only in B pkg:MADS/Install/Docs/Svenska.Guide.info (3753 bytes ----rwed); only in B pkg:MADS/Install/Goodies (dir ----rwed); only in B pkg:MADS/Install/Goodies/ReadMe (487 bytes ----rwed); only in B pkg:MADS/Install/Goodies/ReadMe.info (5416 bytes ----rwed); only in B pkg:MADS/Install/Goodies/Web (dir ----rwed); only in B pkg:MADS/Install/Goodies/Web.info (2300 bytes ----rwed); only in B pkg:MADS/Install/Goodies/Web/MADS.AnimGIF (40550 bytes ----rwed); only in B pkg:MADS/Install/Goodies/Web/MADS.AnimGIF.info (3237 bytes ----rwed); only in B pkg:MADS/Install/Goodies/YAUU (dir ----rwed); only in B pkg:MADS/Install/Goodies/YAUU.info (2297 bytes ----rwed); only in B pkg:MADS/Install/Goodies/YAUU/YAUU (19700 bytes ----rwed); only in B pkg:MADS/Install/Goodies/YAUU/YAUU.guide (8263 bytes ----rwed); only in B pkg:MADS/Install/Goodies/YAUU/YAUU.guide.info (3802 bytes ----rwed); only in B pkg:MADS/Install/Goodies/YAUU/YAUU.info (5139 bytes ----rwed); only in B pkg:MADS/Install/MADS (62108 bytes ----rwed); only in B pkg:MADS/Install/Programs (dir ----rwed); only in B pkg:MADS/Install/Programs/MADS.01 (53592 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.02 (67072 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.03 (63692 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.04 (64712 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.05 (12840 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.06 (27708 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.07 (23676 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.08 (54316 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.09 (22460 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.10 (13560 bytes ----rwed); only in B pkg:MADS/Install/Programs/MADS.11 (72832 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't create directory "ENVARC:MADS/" in line 135.".
+
+### <a name="comm-net-magplip38-1-novice"></a>magPLIP38.1 · Novice
+
+magplip/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "magplip.device" in line 119.".
+
+### <a name="util-boot-magicscrip-novice"></a>magicscrip · Novice
+
+MagicScripts/Install-Scripts, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "KillAll.sh" in line 86.".
+
+### <a name="dev-c-makecat-novice"></a>makecat · Novice
+
+MakeCat/Install/MakeCat_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":MakeCat/MakeCat" in line 179.".
+
+### <a name="util-wb-mandt_v39-4-novice"></a>mandt_v39.4 · Novice
+
+mandt/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.".
+
+### <a name="game-patch-marble2hd-novice"></a>marble2hd · Novice
+
+MarbleMadness2/Install_MarbleMadness, InstallerLG 2e47acd. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.".
+
+### <a name="disk-cdrom-mcdplay"></a>mcdplay
+
+Naked 'nofail' and 'force'.
+
+### <a name="disk-cdrom-mcdplay-novice"></a>mcdplay · Novice
+
+MCDP/MCDP_Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files (MCDPlay with icon, panels, CDDB list and disk icons in SYS:Utilities, fonts in FONTS:) with the same protection bits. Only Commodore's Installer 43.3 writes System:Utilities/.info (564 bytes, ----rw-d): the destination is the askdir default "SYS:Utilities/" with a trailing slash and (infos), and Commodore's writes DEST.info, which is then Utilities/.info. InstallerLG strips the slash (src/file.c h_suffix), finds the existing SYS:Utilities.info and writes nothing (see ARTM2_04, LOCALE:HELP/).
+
+### <a name="comm-mail-md2v-novice"></a>md2v · Novice
+
+MD2V/Install_MD2V, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="util-cdity-meautostart-novice"></a>meautostart · Novice
+
+meautostart/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="util-cdity-meexchange-novice"></a>meexchange · Novice
+
+meexchange/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="dev-misc-memake-novice"></a>memake · Novice
+
+memake/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="comm-misc-messplus-novice"></a>messplus · Novice
+
+messplus/InstallMESS+, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-cdity-mexch127-novice"></a>mexch127 · Novice
+
+magic-exchange/Install-Exchange, InstallerLG d6bb9f9. The script copies into Work:Documentation/ (line 62, with a trailing slash), a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Documentation/" in line 62.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:S/MagicCx.rexx (2183 bytes ----rwed); only in B System:S/MagicEx.rexx (1735 bytes ----rwed); only in B Work:Documentation (dir ----rwed); only in B Work:Documentation/Exchange.guide (6559 bytes ----rwed); only in B Work:Documentation/Exchange.guide.info (1857 bytes ----rwed); only in B Work:WbStartup (dir ----rwed); only in B Work:WbStartup/Exchange (16904 bytes ----rwed); only in B Work:WbStartup/Exchange.info (1716 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). Until d4ad6bc the row was FAIL for one more difference: InstallerLG read "$VER: Magic-Exchange V1.27" as 1.27 and copylib copied Exchange to SYS:WBStartup; from d6bb9f9 it finds no version there, as Commodore's does, and copies nothing.
+
+### <a name="disk-misc-mfs21-novice"></a>mfs21 · Novice
+
+MFS/MFS-install, InstallerLG 0092bb1. Both end alike and leave the same results.
+
+### <a name="comm-tcp-mftp1_34-novice"></a>mftp1_34 · Novice
+
+Install/Install_mftp, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="mus-misc-mp32html-novice"></a>mp32html · Novice
+
+MP3-2-HTML/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 19.".
+
+### <a name="mus-misc-mp32html_deu-novice"></a>mp32html_deu · Novice
+
+MP3-2-HTML/Install_Deutsch, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 20.".
+
+### <a name="util-cdity-mplspatch_1_85-syntax"></a>mplspatch_1_85 · Syntax
+
+Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on.
+
+### <a name="comm-mebbs-mqwkid100-novice"></a>mqwkid100 · Novice
+
+MQwkID/Install_MQwkID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:MQwkID" in line 16.".
+
+### <a name="game-misc-mris1_1"></a>mris1_1
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:mris/mris.info (content 1087 -> 1087 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="dev-mui-mui36loc-novice"></a>mui36loc · Novice
+
+mui36loc/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="comm-tcp-muibwmiamipane-novice"></a>muibwmiamipane · Novice
+
+MUI_BW.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI_BW.MiamiPanel" in line 94.".
+
+### <a name="disk-cdrom-muicd-syntax"></a>muicd · Syntax
+
+Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select).
+
+### <a name="comm-tcp-muimiamipanel-novice"></a>muimiamipanel · Novice
+
+MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 94.".
+
+### <a name="comm-tcp-muinlmiamipane-novice"></a>muinlmiamipane · Novice
+
+MUINList.MiamiPanel/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.".
+
+### <a name="comm-tcp-muinlpanel-novice"></a>muinlpanel · Novice
+
+MUINList.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.".
+
+### <a name="comm-tcp-muipanel-novice"></a>muipanel · Novice
+
+MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.".
+
+### <a name="text-dtp-muipiccatalog-novice"></a>muipiccatalog · Novice
+
+MUIPictureCatalog/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIPictureCatalog" in line 75.".
+
+### <a name="comm-bbs-muita-novice"></a>muita · Novice
+
+MUI-TransAmiga-Cfg Instal, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.".
+
+### <a name="comm-bbs-mv-m132-novice"></a>mv-m132 · Novice
+
+MVMail_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.".
+
+### <a name="mus-edit-my_sfx_toolbar-novice"></a>my_sfx_toolbar · Novice
+
+MySFXToolbar/Install_MySFXToolbar, InstallerLG d4ad6bc. Both end alike with nothing installed.

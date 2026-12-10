@@ -1,0 +1,89 @@
+Notes for the [W](W) table.
+
+### <a name="util-boot-wbstartupplus-novice"></a>WBStartupPlus · Novice
+
+WBStartup+V2.8/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WBStartup+.guide" in line 135.".
+
+### <a name="misc-emu-whdlopener"></a>WHDLOpener
+
+It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release.
+
+### <a name="misc-emu-whdlopener-syntax"></a>WHDLOpener · Syntax
+
+Install line 767: the (copyfiles) on line 677 is never closed; the parser of the Commodore Installer 43.3 stops at the end of the file too ("Unexpected end of file").
+
+### <a name="comm-www-wwwworkbenchaw-novice"></a>WWWworkbenchAW · Novice
+
+WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-wb-wangipad-novice"></a>WangiPad · Novice
+
+WangiPad/Install_WangiPad, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1065 bytes). Earlier finding (InstallerLG d4ad6bc): Cause: (settooltype "DONOTWAIT" "") on an icon that already has a bare DONOTWAIT: Commodore's Installer 43.3 appends a second DONOTWAIT (14 bytes), InstallerLG finds the one there and leaves it. A probe on the rig with a copy of the icon gives the same; a tool type the icon does not have yet, and NAME=value ones, come out alike.
+
+### <a name="comm-tcp-webftp_demo-novice"></a>WebFTP_DEMO · Novice
+
+Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".
+
+### <a name="comm-bbs-werbemakerv2-novice"></a>WerbemakerV2 · Novice
+
+werbe-maker_Installer, InstallerLG d6bb9f9. Both end alike and leave the same results.
+
+### <a name="comm-www-whatsrelated-novice"></a>WhatsRelated · Novice
+
+Install-WhatsRelated, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-patch-whizz2hd-novice"></a>Whizz2HD · Novice
+
+WhizzHD-Install, InstallerLG 994aa38. Both end alike with nothing installed.
+
+### <a name="game-patch-wol_hd-novice"></a>WoL_HD · Novice
+
+WorldsOfLegend/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-warwall1_2-novice"></a>warwall1_2 · Novice
+
+Install.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "warwall" in line 45.".
+
+### <a name="util-dtype-wbmp_dt"></a>wbmp_dt
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WBMP.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="comm-www-webplugsi-novice"></a>webPlugSi · Novice
+
+webPlug_1.45/install/Install_webPlug.si, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-www-webplugv145-novice"></a>webPlugv145 · Novice
+
+webplug_1.45/install/Install_webPlug, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dtype-webp_dt"></a>webp_dt
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WebP.info (content 8331 -> 8327 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="comm-www-webworld-novice"></a>webworld · Novice
+
+Webworld/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="util-wb-wet_update-novice"></a>wet_update · Novice
+
+Wet_update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-3d-wfmhcybergfx-novice"></a>wfmhcybergfx · Novice
+
+wfmhcybergfx_r3d/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.library" in line 184.".
+
+### <a name="dev-cross-wildsmeg-novice"></a>wildsmeg · Novice
+
+WildSMEG12/First_Time_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.".
+
+### <a name="game-patch-wildstreetswhd-novice"></a>wildstreetswhd · Novice
+
+WildStreets/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="mus-play-wsr_tnplug-novice"></a>wsr_tnplug · Novice
+
+Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="comm-tcp-wu-ftpd-37-21-novice"></a>wu-ftpd-37.21 · Novice
+
+wu-ftpd/Install_FTPD, InstallerLG 7c4dce4. Both end alike with nothing installed.

@@ -1,0 +1,333 @@
+Notes for the [P](P) table.
+
+### <a name="game-demo-pbdemoup01-novice"></a>PBDemoUp01 · Novice
+
+PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 0812e2e. Both end alike with nothing installed.
+
+### <a name="game-demo-pbdemoup02-novice"></a>PBDemoUp02 · Novice
+
+PBDemoUpdate02/PuzzleBOBS_Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="game-data-pbtimelev-novice"></a>PBTimeLev · Novice
+
+PuzzleBOBS_TIME.lev/Install_level, InstallerLG 0812e2e. Both end alike with nothing installed.
+
+### <a name="comm-misc-pc2am308-novice"></a>PC2Am308 · Novice
+
+PC2Am/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-edit-ped-phrcmp-novice"></a>PED-PhrCmp · Novice
+
+ped-phrasecomp/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
+
+### <a name="comm-thor-peinstaller-novice"></a>PEInstaller · Novice
+
+ProcessEvents13.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="text-dtp-pgs3id1-novice"></a>PGS3ID1 · Novice
+
+3.0iUpdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgsunifilter22-novice"></a>PGSUniFilter22 · Novice
+
+PageStream_Filter/Install-Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-edit-pgs_comp-novice"></a>PGS_Comp · Novice
+
+Companion_Release/InstallMe, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.".
+
+### <a name="misc-misc-pmu-novice"></a>PMU · Novice
+
+Install.PMU, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
+### <a name="gfx-ppaint-pp71b_68020-novice"></a>PP71B_68020 · Novice
+
+PP71B_68020/Install, InstallerLG 994aa38. Both end alike with nothing installed.
+
+### <a name="gfx-ppaint-pp71b_680x0_in-novice"></a>PP71B_680x0_in · Novice
+
+Install, InstallerLG 994aa38. Both end alike with nothing installed.
+
+### <a name="gfx-ppaint-ppaint7_update-novice"></a>PPaint7_Update · Novice
+
+PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing installed.
+
+### <a name="biz-dbase-phonemaster"></a>Phonemaster
+
+Broken beyond the scope of this table.
+
+### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
+
+photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="disk-cdrom-playcdda_norsk-novice"></a>PlayCDDA_Norsk · Novice
+
+playcdda_norsk/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-tcp-powerweb-novice"></a>PowerWEB · Novice
+
+PowerWEB/Install_PowerWEB, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PowerWEB" in line 87.".
+
+### <a name="mus-edit-prismarecskins-novice"></a>PrismaRecSkins · Novice
+
+PrismaRecSkins/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-bbs-proguidelist-novice"></a>ProGuideList · Novice
+
+ProGuideList/Install_PGL, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "Prometheus:doks/" in line 319.".
+
+### <a name="util-misc-propassword-syntax"></a>ProPassWord · Syntax
+
+Install_PPW line 15: invalid option (force) in (delete), meant as (optional "force"); the Commodore Installer stops there too, at run time ("Executing non-function").
+
+### <a name="comm-misc-profipacket-novice"></a>ProfiPacket · Novice
+
+ProfiPacket/Install_HD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:ProfiPacket/Data/users.dat (content 678 -> 678 bytes); changed System:ProfiPacket/Data/users.idx (content 32 -> 32 bytes). Cause: the only differences are users.dat and users.idx, which the package's ConvertUsers writes: the script runs it on users.dat (line 547). Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
+
+### <a name="mus-edit-protracker3-61-novice"></a>Protracker3.61 · Novice
+
+Install-Protracker/ProtrackerEngl-Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="dev-basic-purebas_up2-00-novice"></a>PureBas_Up2.00 · Novice
+
+PureBasic_Update_2.00/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="dev-basic-purebasicu1-43-novice"></a>PureBasicU1.43 · Novice
+
+PureBasic_Update1.43/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="dev-basic-purebasicupd-novice"></a>PureBasicUpd · Novice
+
+PureBasic_Update_2.33/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="dev-basic-purebasic_upd2-novice"></a>PureBasic_Upd2 · Novice
+
+PureBasic_Update_2.32/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="dev-basic-purebasic_upd-novice"></a>PureBasic_Upd · Novice
+
+PureBasic_Update1.60/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="game-demo-puzzlebobs_dem-novice"></a>PuzzleBOBS_Dem · Novice
+
+PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="comm-bbs-p_hc19f-novice"></a>p_hc19f · Novice
+
+Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.".
+
+### <a name="util-dopus-parent-novice"></a>parent · Novice
+
+Parent/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "parent.module" in line 149.".
+
+### <a name="comm-mebbs-pathid100-novice"></a>pathid100 · Novice
+
+PathID/Install_PathID, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PathID" in line 17.".
+
+### <a name="misc-emu-pcxdemo21-novice"></a>pcxdemo21 · Novice
+
+InstallerScript, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.".
+
+### <a name="game-patch-pdreamhd-novice"></a>pdreamhd · Novice
+
+PinballDreams/Install-Pinball, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs30a-novice"></a>pgs30a · Novice
+
+3.0aUpdate/Install-PageStream3.0a, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs30f-novice"></a>pgs30f · Novice
+
+3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31_10-novice"></a>pgs31_10 · Novice
+
+3.1Final/Install-3.1, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31_i1-novice"></a>pgs31_i1 · Novice
+
+3.1Final/Install-3.1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31_i2-novice"></a>pgs31_i2 · Novice
+
+3.1Final/Install-3.1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31_i3-novice"></a>pgs31_i3 · Novice
+
+3.1Final/Install-3.1, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31b21-novice"></a>pgs31b21 · Novice
+
+3.1Beta2/Install-Beta2, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31b24-novice"></a>pgs31b24 · Novice
+
+3.1beta2/Install-Beta2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31b25-novice"></a>pgs31b25 · Novice
+
+3.1Beta2/Install-Beta2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31b41-novice"></a>pgs31b41 · Novice
+
+3.1Beta4/Install-Beta4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31b42-novice"></a>pgs31b42 · Novice
+
+3.1Beta4/Install-Beta4, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs31b5-novice"></a>pgs31b5 · Novice
+
+3.1Beta5/Install-Beta5, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32b59-novice"></a>pgs32b59 · Novice
+
+3.2Beta9/Install-Beta9, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32b69-novice"></a>pgs32b69 · Novice
+
+3.2Beta9/Install-Beta9, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32b71-novice"></a>pgs32b71 · Novice
+
+3.2Beta7/Install-Beta7, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32b72-novice"></a>pgs32b72 · Novice
+
+3.2Beta7/Install-Beta7, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32b79-novice"></a>pgs32b79 · Novice
+
+3.2Beta9/Install-Beta9, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32b81-novice"></a>pgs32b81 · Novice
+
+3.2Beta8/Install-Beta8, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32b89-novice"></a>pgs32b89 · Novice
+
+3.2Beta9/Install-Beta9, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32i-novice"></a>pgs32i · Novice
+
+3.0iupdate/Install-PageStream3.0i, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs32tu3-novice"></a>pgs32tu3 · Novice
+
+Install-TuneUp3, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs33a_33-novice"></a>pgs33a_33 · Novice
+
+3.3a/Install-3.3a, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs3af-novice"></a>pgs3af · Novice
+
+3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs3bf-novice"></a>pgs3bf · Novice
+
+3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs3cf-novice"></a>pgs3cf · Novice
+
+3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs3df-novice"></a>pgs3df · Novice
+
+3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs3ef-novice"></a>pgs3ef · Novice
+
+3.0fupdate/Install-PageStream3.0f, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs3g1-novice"></a>pgs3g1 · Novice
+
+3.0gUpdate/Install-PageStream3.0g, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs3h1-novice"></a>pgs3h1 · Novice
+
+3.0hUpdate/Install-PageStream3.0h, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-pgs3hi-novice"></a>pgs3hi · Novice
+
+3.0iupdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-mail-pine3-93_base"></a>pine3.93_base
+
+(startup) second argument.
+
+### <a name="gfx-ppaint-pio_icon-novice"></a>pio_icon · Novice
+
+pio_icon/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.".
+
+### <a name="misc-sci-pl_pix-novice"></a>pl_pix · Novice
+
+Install-Plan_pix, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tools/LhA" in line 94.".
+
+### <a name="util-dopus-player3_0opus5-novice"></a>player3_0opus5 · Novice
+
+player3_0opus5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="mus-play-plone-novice"></a>plone · Novice
+
+PLone/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Fonts/XEN (dir ----rwed); only in B System:Fonts/XEN.font (784 bytes ----rwed); only in B System:Fonts/XEN/11 (3692 bytes ----rwed); only in B System:Fonts/XEN/13 (1576 bytes ----rwed); only in B System:Fonts/XEN/8 (2440 bytes ----rwed); only in B System:Fonts/XEN/9 (2284 bytes ----rwed); only in B System:Fonts/XHelvetica (dir ----rwed); only in B System:Fonts/XHelvetica.font (784 bytes ----rwed); only in B System:Fonts/XHelvetica/11 (5104 bytes ----rwed); only in B System:Fonts/XHelvetica/13 (5780 bytes ----rwed); only in B System:Fonts/XHelvetica/9 (4404 bytes ----rwed); only in B System:Libs/rexxreqtools.library (11664 bytes ----rwed); only in B System:Libs/rexxtricks.library (49796 bytes ----rwed); only in B RAM:.info (564 bytes ----rw-d); only in B RAM:convert (10 bytes ----rwed); only in B RAM:convert.info (1708 bytes ----rwed); only in B RAM:converter (2228 bytes ----rwed); only in B RAM:def (dir ----rwed); only in B RAM:def/background (12524 bytes ----rwed); only in B RAM:def/help (5656 bytes ----rwed); only in B RAM:def/lv_pic (3324 bytes ----rwed); only in B RAM:def/op_pic (3332 bytes ----rwed); only in B RAM:def/playerctrl (1626 bytes ----rwed); only in B RAM:Gui (4528 bytes ----rwed); only in B RAM:Gui4Cli (162800 bytes ----rwed); only in B RAM:Help (dir ----rwed); only in B RAM:Help/Deutsch (dir ----rwed); only in B RAM:Help/Deutsch/add (243 bytes ----rwed); only in B RAM:Help/Deutsch/adddir (141 bytes ----rwed); only in B RAM:Help/Deutsch/addfile (210 bytes ----rwed); only in B RAM:Help/Deutsch/addline (138 bytes ----rwed); only in B RAM:Help/Deutsch/clear (109 bytes ----rwed); only in B RAM:Help/Deutsch/delete (116 bytes ----rwed); only in B RAM:Help/Deutsch/edit (203 bytes ----rwed); only in B RAM:Help/Deutsch/export (207 bytes ----rwed); only in B RAM:Help/Deutsch/hide (183 bytes ----rwed); only in B RAM:Help/Deutsch/import (162 bytes ----rwed); only in B RAM:Help/Deutsch/load (129 bytes ----rwed); only in B RAM:Help/Deutsch/newskin (200 bytes ----rwed); only in B RAM:Help/Deutsch/play (140 bytes ----rwed); only in B RAM:Help/Deutsch/playerctrl (182 bytes ----rwed); only in B RAM:Help/Deutsch/quit (40 bytes ----rwed); only in B RAM:Help/Deutsch/save (134 bytes ----rwed); only in B RAM:Help/Deutsch/saveas (138 bytes ----rwed); only in B RAM:Help/Deutsch/settings (219 bytes ----rwed); only in B RAM:Help/Deutsch/sort (109 bytes ----rwed); only in B RAM:Help/English (dir ----rwed); only in B RAM:Help/English/add (103 bytes ----rwed); only in B RAM:Help/English/adddir (101 bytes ----rwed); only in B RAM:Help/English/addfile (106 bytes ----rwed); only in B RAM:Help/English/addline (88 bytes ----rwed); only in B RAM:Help/English/clear (59 bytes ----rwed); only in B RAM:Help/English/delete (86 bytes ----rwed); only in B RAM:Help/English/edit (150 bytes ----rwed); only in B RAM:Help/English/export (139 bytes ----rwed); only in B RAM:Help/English/hide (111 bytes ----rwed); only in B RAM:Help/English/import (112 bytes ----rwed); only in B RAM:Help/English/load (62 bytes ----rwed); only in B RAM:Help/English/newskin (147 bytes ----rwed); only in B RAM:Help/English/play (92 bytes ----rwed); only in B RAM:Help/English/playerctrl (156 bytes ----rwed); only in B RAM:Help/English/quit (37 bytes ----rwed); only in B RAM:Help/English/save (100 bytes ----rwed); only in B RAM:Help/English/saveas (79 bytes ----rwed); only in B RAM:Help/English/settings (98 bytes ----rwed); only in B RAM:Help/English/sort (56 bytes ----rwed); only in B RAM:PLone (67233 bytes ----rwed); only in B RAM:PLone.info (1405 bytes ----rwed); only in B RAM:PLone_eng.guide (15031 bytes ----rwed); only in B RAM:PLone_eng.guide.info (2165 bytes ----rwed); only in B RAM:PLoneLauncher (2320 bytes ----rwed); only in B RAM:Pref (dir ----rwed); only in B RAM:Preview.jpg (64537 bytes ----rwed); only in B RAM:Preview.jpg.info (1343 bytes ----rwed); only in B RAM:Skins (dir ----rwed); only in B RAM:Skins/Nebula (dir ----rwed); only in B RAM:Skins/nebula-jpeg (dir ----rwed); only in B RAM:Skins/nebula-jpeg/back (14069 bytes ----rwed); only in B RAM:Skins/nebula-jpeg/lv_pic (2655 bytes ----rwed); only in B RAM:Skins/nebula-jpeg/op_pic (2748 bytes ----rwed); only in B RAM:Skins/nebula-jpeg/playerctrl (2306 bytes ----rwed); only in B RAM:Skins/Nebula/back (58478 bytes ----rwed); only in B RAM:Skins/Nebula/lv_pic (4890 bytes ----rwed); only in B RAM:Skins/Nebula/op_pic (4706 bytes ----rwed); only in B RAM:Skins/Nebula/playerctrl (5036 bytes ----rwed); only in B RAM:Skins/pl_bw (dir ----rwed); only in B RAM:Skins/pl_bw/back (7066 bytes ----rwed); only in B RAM:Skins/pl_bw/background (8052 bytes ----rwed); only in B RAM:Skins/pl_bw/lv_pic (1708 bytes ----rwed); only in B RAM:Skins/pl_bw/op_pic (1512 bytes ----rwed); only in B RAM:Skins/pl_bw/playerctrl (2988 bytes ----rwed); only in B RAM:Skins/pl_bw/skin.txt (127 bytes ----rwed); only in B RAM:Skins/pl_lineshow (dir ----rwed); only in B RAM:Skins/pl_lineshow/back (58132 bytes ----rwed); only in B RAM:Skins/pl_lineshow/lv_pic (3130 bytes ----rwed); only in B RAM:Skins/pl_lineshow/op_pic (3556 bytes ----rwed); only in B RAM:Skins/pl_simple (dir ----rwed); only in B RAM:Skins/pl_simple/back (14584 bytes ----rwed); only in B RAM:SkinsTemplate (dir ----rwed); only in B RAM:SkinsTemplate/help_template.iff (4136 bytes ----rwed); only in B RAM:SkinsTemplate/lv_pic_template.iff (1216 bytes ----rwed); only in B RAM:SkinsTemplate/op_pic_template.iff (1216 bytes ----rwed); only in B RAM:SkinsTemplate/playerctrl_template.iff (1252 bytes ----rwed); only in B RAM:SkinsTemplate/PLone_template.iff (5718 bytes ----rwed). Cause: Commodore's Installer 43.3 does not run the script at all: the three (copylib) at lines 224-246 have the parameter (all), which 43.3 does not allow in (copylib) (its keyword table gives ALL no bit for (copylib)), so its parser rejects the script ("invalid parameter for statement", line 227) and it installs nothing and logs nothing. InstallerLG accepts the script and installs. Counted as PASS: Commodore's Installer 43.3 can't run this script at all; InstallerLG runs it as written (the user's decision, 2026-12-09).
+
+### <a name="mus-play-pmd_tnplug-novice"></a>pmd_tnplug · Novice
+
+TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins and Plugins/data in the package's drawer and copy the plugin there; same results (the rig compares the package drawer too).
+
+### <a name="util-dtype-pnm_dt"></a>pnm_dt
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/PNM ASCII.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/PNM Binary.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="gfx-show-pnmview_grf-novice"></a>pnmview_grf · Novice
+
+pnmview_grf/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 9: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 62.".
+
+### <a name="game-patch-populoushd-novice"></a>populoushd · Novice
+
+Populous/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Populous:" in line 275.".
+
+### <a name="comm-bbs-ppoint29-novice"></a>ppoint29 · Novice
+
+ProPoint/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
+
+### <a name="comm-bbs-propoint224-novice"></a>propoint224 · Novice
+
+ProPoint/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
+
+### <a name="text-print-prtman39_gr-novice"></a>prtman39_gr · Novice
+
+Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PrintManager" in line 80.".
+
+### <a name="text-dtp-ps3b01-novice"></a>ps3b01 · Novice
+
+3.0bUpdate/Install-PageStream3.0b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-ps3b3-novice"></a>ps3b3 · Novice
+
+Install-Help3.0b, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-ps3ba1-novice"></a>ps3ba1 · Novice
+
+3.0bUpdate/Install-PageStream3.0b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-ps3c-novice"></a>ps3c · Novice
+
+3.0cUpdate/Install-PageStream3.0c, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-dtp-ps3d-novice"></a>ps3d · Novice
+
+3.0dUpdate/Install-PageStream3.0d, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="mus-play-ptplay_tnplug-novice"></a>ptplay_tnplug · Novice
+
+TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_PTPlay.tnplug there; same results (the rig compares the package drawer too).
+
+### <a name="game-think-puzle_00-novice"></a>puzle_00 · Novice
+
+Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "PUZLE_00:libs/amos.library" in line 109.".
+
+### <a name="dev-debug-pv142-novice"></a>pv142 · Novice
+
+InstallPV, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:S/.info (564 bytes ----rw-d); only in B System:S/PowerVisor-startup (2097 bytes ----rwed); only in B System:S/pv (dir ----rwed); only in B System:S/pv.info (564 bytes ----rw-d); only in B System:S/pv/assem.pv (32056 bytes ----rwed); only in B System:S/pv/CheckBrackets (432 bytes ----rwed); only in B System:S/pv/cmd.pv (1068 bytes ----rwed); only in B System:S/pv/cmdline.pv (1055 bytes ----rwed); only in B System:S/pv/CopyLogWin (328 bytes ----rwed); only in B System:S/pv/db (1477 bytes ----rwed); only in B System:S/pv/DispMemList.pv (1961 bytes ----rwed); only in B System:S/pv/ExampleSetting (153 bytes ----rwed); only in B System:S/pv/Exec.pvsd (2298 bytes ----rwed); only in B System:S/pv/ExtraAliases (673 bytes ----rwed); only in B System:S/pv/GetCode (816 bytes ----rwed); only in B System:S/pv/GetLogWin (400 bytes ----rwed); only in B System:S/pv/GetQual (352 bytes ----rwed); only in B System:S/pv/icopy (208 bytes ----rwed); only in B System:S/pv/ikey (473 bytes ----rwed); only in B System:S/pv/intuition.pvsd (6709 bytes ----rwed); only in B System:S/pv/ListEnv.pv (5859 bytes ----rwed); only in B System:S/pv/mkeys (1467 bytes ----rwed); only in B System:S/pv/mkeys.explained (12052 bytes ----rwed); only in B System:S/pv/PrintHist.pv (338 bytes ----rwed); only in B System:S/pv/PrintMode.pv (2376 bytes ----rwed); only in B System:S/pv/ProtectRCustom (412 bytes ----rwed); only in B System:S/pv/ProtectWCustom (783 bytes ----rwed); only in B System:S/pv/SearchHist (164 bytes ----rwed); only in B System:S/pv/SearchKeyWord.pv (5406 bytes ----rwed); only in B System:S/pv/ShowAscii.pv (201 bytes ----rwed); only in B System:S/pv/StopCustom (266 bytes ----rwed); only in B System:S/pv/TypeMemory (756 bytes ----rwed); only in B Work:PV (dir ----rwed); only in B Work:PV.info (564 bytes ----rw-d); only in B Work:PV/c (dir ----rwed); only in B Work:PV/c.info (564 bytes ----rw-d); only in B Work:PV/c/ArcFiles (4708 bytes ----rwed); only in B Work:PV/c/Help (7252 bytes ----rwed); only in B Work:PV/c/makeHelp (4084 bytes ----rwed); only in B Work:PV/c/MStruct (2984 bytes ----rwed); only in B Work:PV/c/PowerVisor-ctrl (12783 bytes ----rwed); only in B Work:PV/c/PowerVisor-errors (9310 bytes ----rwed); only in B Work:PV/c/PowerVisor-help (233179 bytes ----rwed); only in B Work:PV/c/PowerVisor-menus (3989 bytes ----rwed); only in B Work:PV/c/pv (111664 bytes ----rwed); only in B Work:PV/c/pv.info (1347 bytes ----rwed); only in B Work:PV/docs (dir ----rwed); only in B Work:PV/docs.info (564 bytes ----rw-d); only in B Work:PV/docs/Aliases.guide (15306 bytes ----rwed); only in B Work:PV/docs/Aliases.guide.info (518 bytes ----rwed); only in B Work:PV/docs/CommandRef.guide (242903 bytes ----rwed); only in B Work:PV/docs/CommandRef.guide.info (518 bytes ----rwed); only in B Work:PV/docs/ConvertGuide2Doc (7616 bytes ----rwed); only in B Work:PV/docs/ConvertGuide2Doc.c (2121 bytes ----rwed); only in B Work:PV/docs/Debug.guide (63433 bytes ----rwed); only in B Work:PV/docs/Debug.guide.info (518 bytes ----rwed); only in B Work:PV/docs/Expressions.guide (28020 bytes ----rwed); only in B Work:PV/docs/Expressions.guide.info (518 bytes ----rwed); only in B Work:PV/docs/Functions.guide (37868 bytes ----rwed); only in B Work:PV/docs/Functions.guide.info (518 bytes ----rwed); only in B Work:PV/docs/GettingStarted.guide (37750 bytes ----rwed); only in B Work:PV/docs/GettingStarted.guide.info (518 bytes ----rwed); only in B Work:PV/docs/Glossary.guide (71372 bytes ----rwed); only in B Work:PV/docs/Glossary.guide.info (518 bytes ----rwed); only in B Work:PV/docs/Help.doc (19466 bytes ----rwed); only in B Work:PV/docs/HowDoYou.guide (4517 bytes ----rwed); only in B Work:PV/docs/HowDoYou.guide.info (518 bytes ----rwed); only in B Work:PV/docs/InstallingPV.guide (38736 bytes ----rwed); only in B Work:PV/docs/InstallingPV.guide.info (518 bytes ----rwed); only in B Work:PV/docs/Lists.guide (53658 bytes ----rwed); only in B Work:PV/docs/Lists.guide.info (518 bytes ----rwed); only in B Work:PV/docs/LookingAtThings.guide (57595 bytes ----rwed); only in B Work:PV/docs/LookingAtThings.guide.info (518 bytes ----rwed); only in B Work:PV/docs/PowerVisor.guide (2037 bytes ----rwed); only in B Work:PV/docs/PowerVisor.guide.info (518 bytes ----rwed); only in B Work:PV/docs/Screen.guide (48601 bytes ----rwed); only in B Work:PV/docs/Screen.guide.info (518 bytes ----rwed); only in B Work:PV/docs/Scripts.guide (16528 bytes ----rwed); only in B Work:PV/docs/Scripts.guide.info (518 bytes ----rwed); only in B Work:PV/docs/searchit (2688 bytes ----rwed); only in B Work:PV/docs/searchit.c (604 bytes ----rwed); only in B Work:PV/docs/searchit.gcc (2688 bytes ----rwed); only in B Work:PV/docs/searchit.lc (8728 bytes ----rwed); only in B Work:PV/docs/TechnicalInfo.guide (13426 bytes ----rwed); only in B Work:PV/docs/TechnicalInfo.guide.info (518 bytes ----rwed); only in B Work:PV/docs/TheWizCorner.guide (93823 bytes ----rwed); only in B Work:PV/docs/TheWizCorner.guide.info (518 bytes ----rwed); only in B Work:PV/Examples (dir ----rwed); only in B Work:PV/Examples.info (564 bytes ----rw-d); only in B Work:PV/Examples/BuggyProgram (260 bytes ----rwed); only in B Work:PV/Examples/BuggyProgram2 (156 bytes ----rwed); only in B Work:PV/Examples/crash3 (124 bytes ----rwed); only in B Work:PV/Examples/crash4 (124 bytes ----rwed); only in B Work:PV/Examples/crash5 (120 bytes ----rwed); only in B Work:PV/Examples/crash8 (132 bytes ----rwed); only in B Work:PV/Examples/crasha (124 bytes ----rwed); only in B Work:PV/Examples/freeerror (64 bytes ----rwed); only in B Work:PV/Examples/pptest (204 bytes ----rwed); only in B Work:PV/Examples/stackovf (60 bytes ----rwed); only in B Work:PV/History (59456 bytes ----rwed); only in B Work:PV/History.info (341 bytes ----rwed); only in B Work:PV/HowToGetTheSource (2220 bytes ----rwed); only in B Work:PV/HowToGetTheSource.info (341 bytes ----rwed); only in B Work:PV/HowToInstall (19920 bytes ----rwed); only in B Work:PV/HowToInstall.info (341 bytes ----rwed); only in B Work:PV/PowerVisorLib (dir ----rwed); only in B Work:PV/PowerVisorLib.info (564 bytes ----rw-d); only in B Work:PV/PowerVisorLib/pv_lib.fd (301 bytes ----rwed); only in B Work:PV/PowerVisorLib/pv_lib.h (316 bytes ----rwed); only in B Work:PV/PowerVisorLib/pv_lib.i (194 bytes ----rwed); only in B Work:PV/pv.bugs (3633 bytes ----rwed); only in B Work:PV/pv.bugs.info (341 bytes ----rwed); only in B Work:PV/ReadThisFirst (45585 bytes ----rwed); only in B Work:PV/ReadThisFirst.info (341 bytes ----rwed); only in B Work:PV/Source (dir ----rwed); only in B Work:PV/Source.info (564 bytes ----rw-d); only in B Work:PV/Source/BuggyProgram.asm (1200 bytes ----rwed); only in B Work:PV/Source/BuggyProgram2.asm (365 bytes ----rwed); only in B Work:PV/Source/CheckBrackets.c (1145 bytes ----rwed); only in B Work:PV/Source/CopyLogWin.c (1121 bytes ----rwed); only in B Work:PV/Source/Exec.struct (3059 bytes ----rwed); only in B Work:PV/Source/FreeError.asm (69 bytes ----rwed); only in B Work:PV/Source/GetCode.c (1609 bytes ----rwed); only in B Work:PV/Source/GetLogWin.c (1214 bytes ----rwed); only in B Work:PV/Source/GetQual.c (822 bytes ----rwed); only in B Work:PV/Source/intuition.struct (7761 bytes ----rwed); only in B Work:PV/Source/mkeys.explained (12052 bytes ----rwed); only in B Work:PV/Source/pptest.asm (725 bytes ----rwed); only in B Work:PV/Source/SearchHist.asm (2548 bytes ----rwed); only in B Work:PV/Source/stackovf.asm (128 bytes ----rwed). Cause: Commodore's Installer 43.3 does not run the script at all: line 452 puts (prompt) in (working), and its parser rejects a parameter outside a statement ("parameter outside of statement"; in the keyword table of 43.3, (working) is not a statement that (prompt) belongs to), so it installs nothing and logs nothing. InstallerLG accepts the script and installs. Counted as PASS: Commodore's Installer 43.3 can't run this script at all; InstallerLG runs it as written (the user's decision, 2026-12-09).

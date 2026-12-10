@@ -1,0 +1,161 @@
+Notes for the [G](G) table.
+
+### <a name="util-blank-gbcookie-novice"></a>GBCookie · Novice
+
+Cookie/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-blank-gblvshuf-novice"></a>GBLvshuf · Novice
+
+LivingShuffle/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-blank-gbsnwplt-novice"></a>GBSnwplt · Novice
+
+SnowPlants/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-mail-gdmail_1-4-novice"></a>GDMail_1.4 · Novice
+
+gdmail/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.".
+
+### <a name="game-patch-gdtrainer-novice"></a>GDTrainer · Novice
+
+GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-edit-ged-phrcmp1-4-novice"></a>GED-PhrCmp1.4 · Novice
+
+ged-phrasecomp/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
+
+### <a name="text-edit-ged_hexedit-novice"></a>GED_Hexedit · Novice
+
+envHEX15/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="comm-www-gngrabber1-0pl-novice"></a>GNGrabber1.0PL · Novice
+
+gngrabber1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "GiambyNetGrabber.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GiambyNetGrabber.catalog (4772 bytes ----rwed); only in B System:Locale/Catalogs/Polski/HTTP_Downloader.catalog (1372 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="text-dtp-gs510-install-novice"></a>GS510-Install · Novice
+
+Install_Ghost/Install_GS510, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-misc-gallery-novice"></a>Gallery · Novice
+
+Gallery/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Locale/Help/english/Gallery.guide (21400 bytes ----rwed); only in B Work:Gallery (dir ----rwed); only in B Work:Gallery.info (564 bytes ----rw-d); only in B Work:Gallery/Gallery (425624 bytes ----rwed); only in B Work:Gallery/Gallery.info (459 bytes ----rw-d); only in B Work:Gallery/gfx (dir ----rwed); only in B Work:Gallery/gfx.info (564 bytes ----rw-d); only in B Work:Gallery/gfx/back.iff (81704 bytes ----rwed); only in B Work:Gallery/gfx/compare.iff (2904 bytes ----rwed); only in B Work:Gallery/gfx/Help.iff (2650 bytes ----rwed); only in B Work:Gallery/gfx/HTML.iff (2822 bytes ----rwed); only in B Work:Gallery/gfx/Load.iff (2966 bytes ----rwed); only in B Work:Gallery/gfx/Manager.iff (2800 bytes ----rwed); only in B Work:Gallery/gfx/Prefs.iff (2814 bytes ----rwed); only in B Work:Gallery/gfx/Save.iff (2964 bytes ----rwed); only in B Work:Gallery/gfx/Shell.iff (2958 bytes ----rwed); only in B Work:Gallery/pattern (dir ----rwed); only in B Work:Gallery/pattern.info (564 bytes ----rw-d); only in B Work:Gallery/pattern/blau.gif (31598 bytes ----rwed); only in B Work:Gallery/pattern/braun.gif (28446 bytes ----rwed); only in B Work:Gallery/pattern/dunkelrot.gif (10260 bytes ----rwed); only in B Work:Gallery/pattern/elepap.gif (15170 bytes ----rwed); only in B Work:Gallery/pattern/kiesel03.jpg (8166 bytes ----rwed); only in B Work:Gallery/pattern/lila.gif (17810 bytes ----rwed); only in B Work:Gallery/pattern/o021.jpg (18298 bytes ----rwed); only in B Work:Gallery/pattern/o023.jpg (3150 bytes ----rwed); only in B Work:Gallery/pattern/paper1.gif (11654 bytes ----rwed); only in B Work:Gallery/pattern/rot.gif (33348 bytes ----rwed); only in B Work:Gallery/pattern/tan_paper.gif (21584 bytes ----rwed); only in B Work:Gallery/pattern/tile1.jpg (6410 bytes ----rwed); only in B Work:Gallery/projects (dir ----rwed); only in B Work:Gallery/projects.info (564 bytes ----rw-d); only in B Work:Gallery/projects/Default.gpr (99 bytes ----rwed); only in B Work:Gallery/sound (dir ----rwed); only in B Work:Gallery/sound.info (564 bytes ----rw-d); only in B Work:Gallery/tools (dir ----rwed); only in B Work:Gallery/tools.info (564 bytes ----rw-d); only in B Work:Gallery/tools/ScalePicture (80172 bytes ----rwed); only in B Work:Gallery/tools/ShowPicture (118416 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't create directory "work:Gallery/gfx" in line 174.". Cause: the script copies into work:Gallery/gfx (line 174), and work:Gallery, the askdir default, does not exist and is never made. Commodore's Installer 43.3 creates a missing dest drawer only when its parent exists, so it stops there; InstallerLG creates the drawers and installs. Counted as PASS: InstallerLG does the right thing here, as for XiPaint4-ITA and mexch127 (the user's decision, 2026-12-09).
+
+### <a name="biz-misc-gene1_1demo-novice"></a>GeNe1_1Demo · Novice
+
+GeNe1.1-Install/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:S/user-startup (content 1276 -> 1297 bytes); only in B Rig:GeNe/bin (dir ----rwed); only in B Rig:GeNe/bin/InstallerLG (220788 bytes ----rwed); only in B Rig:GeNe/GeNe (dir ----rwed); only in B Rig:GeNe/pkg (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install.info (628 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/english (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/english/GeNe.catalog (4846 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/english/GeNe.helps (9954 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/english/GeNeStock.catalog (363 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/italiano (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/italiano/GeNe.catalog (5091 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/italiano/GeNe.helps (12594 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/italiano/GeNeStock.catalog (437 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Clienti (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Clienti/Clienti.att (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Clienti/Clienti.num (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Dats (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Dats/Cambi.dat (4 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Dats/Categs.dat (4 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Dats/IVA.dat (4 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Dats/Pagam.dat (4 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Dats/Tipi.dat (4 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Dats/Trasp.dat (4 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Dats/Valute.dat (4 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Disk.info (612 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis/Bolle (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis/Bolle/Bolle.num (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis/FattAcc (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis/FattAcc/FattAcc.num (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis/Fatture (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis/Fatture/Fatture.num (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis/Ordini (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Doc_Fis/Ordini/Ordini.num (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/GeNe (135608 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/GeNe.inf (468 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Gene1_1.readme (3389 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/GeNe1_1.readme.info (463 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/GeNeDir.inf (628 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/GeNePrefs (45536 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/GeNePrefs.inf (518 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/GeNeStock (26004 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/GeNeStock.bat (40 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Install (10097 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Install.info (952 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Installer (115144 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Prodotti (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Prodotti/Prodotti.att (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Prodotti/Prodotti.num (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Produtt (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Produtt/Produtt.att (8 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Produtt/Produtt.num (8 bytes ----rwed); only in B Rig:GeNe/RigExec (2324 bytes ----rwed); only in B Rig:GeNe/run (325 bytes ----rwed); only in B Rig:GeNe/started (19 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "output.log" in line 264.". Cause: the script installs from ":", the root of the volume it is started from, meant to be the GeNe disk ((askdir (default ":")) at line 352, (copyfiles (source ":")) from line 264 on). On the test machine that is the rig's own volume, Rig:, so both copy the rig's files into Rig:GeNe. Commodore's Installer 43.3 can't copy output.log, the rig's log, which is open while the test runs, and stops (line 264); InstallerLG gets past it and finishes, which also adds the GeNe: assign to S:User-Startup. Counted as PASS: an artifact of the test machine, as for NewCommandSet (the user's decision, 2026-12-09).
+
+### <a name="text-edit-gedinstaller-novice"></a>GedInstaller · Novice
+
+gedinstaller/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="misc-edu-geoworld-devto-novice"></a>GeoWorld-DevTo · Novice
+
+geoworld_developer/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-geoworld-upd01-novice"></a>GeoWorld-Upd01 · Novice
+
+GeoWorld-Update/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="misc-edu-geoworld-upd02-novice"></a>GeoWorld-Upd02 · Novice
+
+GeoWorld-Update2/Install, InstallerLG d4ad6bc. The script copies into Work:GeoWorld, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "SZ_Bevoelkerung" in line 84.", installing nothing there; InstallerLG creates the drawer and installs (only in B Work:GeoWorld (dir ----rwed); only in B Work:GeoWorld/LInfo (dir ----rwed); only in B Work:GeoWorld/LInfo/SZ_Bevoelkerung (466 bytes ----rwed); only in B Work:GeoWorld/LInfo/SZ_Natur (2147 bytes ----rwed); only in B Work:GeoWorld/LInfo/SZ_Politik (819 bytes ----rwed); only in B Work:GeoWorld/LInfo/SZ_Sonstiges (3 bytes ----rwed); only in B Work:GeoWorld/SInfo (dir ----rwed); only in B Work:GeoWorld/SInfo/SZ_Wirtschaft (3379 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="misc-edu-geoworld-upd04-novice"></a>GeoWorld-Upd04 · Novice
+
+GeoWorld_Update/Install_V1.05, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="misc-edu-geoworld-upd05-novice"></a>GeoWorld-Upd05 · Novice
+
+GeoWorld_V1.08/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-geoworld-upd06-novice"></a>GeoWorld-Upd06 · Novice
+
+GeoWorld_Update6/Install_English, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-geoworld-upd07-novice"></a>GeoWorld-Upd07 · Novice
+
+GeoWoorld_Update7/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-geoworld-upd09-novice"></a>GeoWorld-Upd09 · Novice
+
+geoworld_update9/Install_Update, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-geoworld-upd10-novice"></a>GeoWorld-Upd10 · Novice
+
+geoworld_update10/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
+
+### <a name="misc-edu-geoworld-upd11-novice"></a>GeoWorld-Upd11 · Novice
+
+geoworld_update11/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-geoworld-upd12-novice"></a>GeoWorld-Upd12 · Novice
+
+geoworld_update12/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-geoworld-upd13-novice"></a>GeoWorld-Upd13 · Novice
+
+geoworld_update13/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-edu-geoworld-upd03-novice"></a>Geoworld-Upd03 · Novice
+
+GeoWorld_Upd03/Install_V1.04_English, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="biz-misc-gestion2-novice"></a>Gestion2 · Novice
+
+installe, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Gestion2000:Gestion_2000" in line 34.".
+
+### <a name="comm-tcp-getmailv1-novice"></a>GetMailv1 · Novice
+
+GetMail/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.".
+
+### <a name="comm-thor-getnet22-novice"></a>GetNET22 · Novice
+
+GetNET/Install GetNET, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-misc-getver400-novice"></a>GetVer400 · Novice
+
+GetVer/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 204.".
+
+### <a name="util-wb-globaltrash-novice"></a>GlobalTrash · Novice
+
+GlobalTrash/InstallGlobalTrash, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/GlobalTrash.info (protection ----rw-d -> ----rwed). Cause: at the default prefs path the script deletes the tool type PREFERENCES (lines 1105-1108), and the icon has none (only "(PREFERENCES=SYS:Prefs/GlobalTrashPrefs)", in parentheses). Commodore's Installer 43.3 writes the icon back although nothing changed, and the new file loses its e bit; InstallerLG leaves the icon as it was copied. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
+
+### <a name="game-patch-gloomtrainer-novice"></a>GloomTrainer · Novice
+
+GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="dev-c-goldice-novice"></a>GolDICE · Novice
+
+GolDICE/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
+
+### <a name="biz-misc-golem-syntax"></a>Golem · Syntax
+
+Rozpakuj line 215: one ')' too many.
+
+### <a name="comm-cnet-greed2_1-novice"></a>Greed2_1 · Novice
+
+Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="dev-misc-gms_dev-novice"></a>gms_dev · Novice
+
+GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="biz-misc-golembetademo"></a>golembetademo
+
+Embedded (choices) in (prompt).
+
+### <a name="misc-math-graph2d320"></a>graph2d320
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Graph2D/Graph2D.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Graph2D/Graph2DHistory.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="misc-math-graphdq-novice"></a>graphdq · Novice
+
+GraphDQ/Install GraphDQ, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "APPLICATIONS:GraphDQ" in line 11.".
+
+### <a name="game-patch-gs2000agafix-novice"></a>gs2000AGAfix · Novice
+
+gs2000AGAfix/Install Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="text-edit-guideformat-novice"></a>guideformat · Novice
+
+GuideFormat/Install/GuideFormat.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.".

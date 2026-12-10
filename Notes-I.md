@@ -1,0 +1,117 @@
+Notes for the [I](I) table.
+
+### <a name="game-patch-icfdesert_greek-novice"></a>ICFDesert_Greek · Novice
+
+ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="game-patch-icfdesert_fix-novice"></a>ICFDesert_fix · Novice
+
+ICFDesert_fix/Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="util-wb-iicopier2-0pl-novice"></a>IICopier2.0PL · Novice
+
+iicopier2.0pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "IconImageCopier.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/IconImageCopier.catalog (2152 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="gfx-3d-iopeditor-novice"></a>IOPEditor · Novice
+
+HDInstall, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="game-strat-it2000_st-novice"></a>IT2000_ST · Novice
+
+ST/Install_ST, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-misc-ita1004daemon-novice"></a>ITA1004Daemon · Novice
+
+ITA1004Daemon-Install/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-misc-icelandic-novice"></a>Icelandic · Novice
+
+Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="util-libs-identifydev-novice"></a>IdentifyDev · Novice
+
+Identify/examples/InstallIfy, InstallerLG 0812e2e. Both end alike with nothing installed.
+
+### <a name="gfx-edit-imengv3-41p1-novice"></a>ImEngV3.41p1 · Novice
+
+ImEngV3.41p1/Install_Part_1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="gfx-edit-imengv3-41p2-syntax"></a>ImEngV3.41p2 · Syntax
+
+ImEngV3.41p2/Extra/ARexx/Install line 10: unterminated string "directory.
+
+### <a name="apps-amistore-net-imagefx"></a>ImageFX
+
+https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1
+
+### <a name="gfx-conv-imagestudiopch-novice"></a>ImageStudioPch · Novice
+
+ImageStudioPch/InstallPatch, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="gfx-conv-imagestudio_1-novice"></a>ImageStudio_1 · Novice
+
+Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ImageStudio_1:" in line 72.".
+
+### <a name="util-dopus-install-o55cd-novice"></a>Install-O55CD · Novice
+
+InstallOpus/InstallOpus, InstallerLG 0812e2e. Both end alike with nothing installed.
+
+### <a name="comm-tcp-installamitcp-syntax"></a>InstallAmiTCP · Syntax
+
+Install_AmiTCP line 61: (help ...) from line 55 is not closed.
+
+### <a name="util-misc-installerfx-novice"></a>InstallerFX · Novice
+
+InstallerFX/Examples/InstallerFX Example, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (set @user-level 0) -> (user 0); line 32: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
+### <a name="util-sys-installerlg-m68kamigaos-novice"></a>InstallerLG.m68kamigaos · Novice
+
+Install, InstallerLG 570290d. Line 8 is (effect "center" 'horizontal' $00222222 $00eeeeee): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 8." (on the screen: its log has no line yet) and installs nothing. InstallerLG runs it and the rest of the script and installs (changed System:C/installer (content 109956 -> 211544 bytes)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="util-sys-installerlg-src-novice"></a>InstallerLG.src · Novice
+
+InstallerLG-1.0.3/dist/InstallerLG installer, InstallerLG 570290d. Both end alike with nothing installed.
+
+### <a name="util-sys-installerng-syntax"></a>InstallerNG · Syntax
+
+Install line 252: Undefined function, at the top level so always executed at 'swing'. (+1 more)
+
+### <a name="biz-dbase-intuidex22-novice"></a>IntuiDex22 · Novice
+
+IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="biz-dbase-icdb-novice"></a>icdb · Novice
+
+Install, InstallerLG 40c3fbf. PASS by design. The script copies its font with (copyfiles (source "icdbfont") (dest "FONTS:") (newname "icdb") (all)), where icdbfont is a drawer holding the font file 11. Commodore's Installer 43.3 ignores (newname) there and copies the drawer's contents as they are ("Copy contents of drawer icdbfont to FONTS:"), giving System:Fonts/11; InstallerLG uses the new name and writes the file as System:Fonts/icdb (both 3144 bytes). Everything else is the same. Neither makes FONTS:icdb/11, which icdb.font needs (a script bug). InstallerLG honours (newname) here on purpose; ignoring it is a bug in Commodore's Installer (decision 2026-12-08).
+
+### <a name="util-arc-icearc150-novice"></a>icearc150 · Novice
+
+IceArc/IceArc_Install, InstallerLG 2e47acd. Both copy IceArc into C: (29480 bytes) and then stop (rc 0) at line 42, the copy of IceArc.guide to the askdir default AmigaGuide:, an assign the rig does not have (the rig cancels the volume requester), leaving the same files.
+
+### <a name="gfx-misc-id_v143-novice"></a>id_v143 · Novice
+
+ID/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="comm-bbs-idpfc400-novice"></a>idpfc400 · Novice
+
+FileCheck/Install-FileCheck, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="biz-spread-ign-addon-xlsx-novice"></a>ign-AddOn-XLSX · Novice
+
+ign-AddOn-XLSX/xlsx-install-english, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="biz-spread-ignition-1-0beta1-novice"></a>ignition-1.0beta1 · Novice
+
+ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:ignition/ignition.info (content 872 -> 871 bytes). Cause: the (tooltype) at lines 369-378 sets the tool types in (if) branches of two (settooltype) each, such as ((settooltype "FONTS") (settooltype "(FONTS" "<dir>)")). InstallerLG applies both; Commodore's Installer 43.3 applies only the first of each pair (the only way a model of its tool type code gives its icon of 872 bytes). Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
+
+### <a name="util-misc-irmaster333-novice"></a>irmaster333 · Novice
+
+IR-Master333/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-misc-itacats-novice"></a>itacats · Novice
+
+Installa ItaCats, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "CT:" in line 135.".
+
+### <a name="gfx-misc-ivdemo-novice"></a>ivdemo · Novice
+
+Install_IV, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "IV_Install_1.0:Fonts" in line 70.".

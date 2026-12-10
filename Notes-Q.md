@@ -1,0 +1,25 @@
+Notes for the [Q](Q) table.
+
+### <a name="comm-net-qsendfile1-00b-novice"></a>QSendFile1.00B · Novice
+
+QSendFile/Install_SendFile, InstallerLG e90b872. Both end alike and leave the same results.
+
+### <a name="game-data-quake_fin-novice"></a>Quake_FIN · Novice
+
+Quake_FIN/Asenna, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="biz-dbase-quickfile_3-27-novice"></a>QuickFile_3.27 · Novice
+
+QuickFile/Installation, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="dev-lib-qscintilla2-novice"></a>qscintilla2 · Novice
+
+QScintilla-gpl-2.6/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Qt:lib/so-installer" in line 14.".
+
+### <a name="util-cli-quip7e-novice"></a>quip7e · Novice
+
+Quip/Install Quip, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:docs (dir ----rwed); only in A System:docs.info (564 bytes ----rw-d); only in A System:docs/Quip.guide (67518 bytes ----rwed); only in A System:docs/Quip.guide.info (841 bytes ----rwed); only in A System:S/Quip.dat (503526 bytes ----rwed); only in A System:S/quip.tab (14676 bytes ----rwed); only in A System:Utilities/Quip (43660 bytes ----rwed); only in A System:Utilities/Quip.info (1729 bytes ----rwed). Cause: line 2 of the script is (set @pretend 1). Commodore's Installer 43.3 ignores a set of @pretend (it keeps the mode itself) and installs for real; InstallerLG honours it, as the script asks, and runs the whole script in pretend mode, so it installs nothing. Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-09).
+
+### <a name="comm-cnet-qwe_flut4-novice"></a>qwe_flut4 · Novice
+
+Flut!/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Pfiles:Flut!" in line 155.".

@@ -1,0 +1,109 @@
+Notes for the [E](E) table.
+
+### <a name="dev-e-e-develop1_0pd-novice"></a>E-DEVelop1_0pd · Novice
+
+E-DEVeloper/Install/Install_E-DEV_english, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "E-DEVeloper.info" in line 35.".
+
+### <a name="game-patch-e2140_english_020401-novice"></a>E2140_English_020401 · Novice
+
+E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-wb-epagrwb-novice"></a>EPAGrWb · Novice
+
+EPAGrWb/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FKey.info (content 935 -> 935 bytes).
+
+### <a name="util-time-ezcron"></a>EZCron
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:EZCron.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="dev-e-easyplugins-novice"></a>EasyPLUGINs · Novice
+
+EasyPLUGINs/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "EModules:EasyPLUGINs" in line 32.".
+
+### <a name="dev-misc-easyrcs13-novice"></a>EasyRCS13 · Novice
+
+easyrcs_1.3/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "EasyRCS" in line 24.".
+
+### <a name="dev-misc-easyrexxv30-novice"></a>EasyRexxV30 · Novice
+
+EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): Work:EasyRexx/AREXX.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:EasyRexx/Projects.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="dev-misc-easyrexxv32-novice"></a>EasyRexxV32 · Novice
+
+EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): Work:EasyRexx/AREXX.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:EasyRexx/Projects.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="dev-amos-easylife110_p1-novice"></a>Easylife110_P1 · Novice
+
+Install-Engish, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.".
+
+### <a name="dev-c-easyrexxsource-novice"></a>EasyrexxSource · Novice
+
+EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): Work:EasyRexx/AREXX.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:EasyRexx/Projects.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="dev-c-emperor-novice"></a>Emperor · Novice
+
+Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="dev-gui-emperor_v4-3-novice"></a>Emperor_v4.3 · Novice
+
+Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-net-envoy20patch1-novice"></a>Envoy20Patch1 · Novice
+
+Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="comm-net-envoy3_1update-novice"></a>Envoy3_1Update · Novice
+
+EnvoyUpdate3.1/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-net-envoy_fr-novice"></a>Envoy_FR · Novice
+
+Envoy_FR/Install_Catalog, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/français, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "envoyprefs.catalog" in line 39.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/français (dir ----rwed); only in B System:Locale/Catalogs/français/sys (dir ----rwed); only in B System:Locale/Catalogs/français/sys/envoyprefs.catalog (9640 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="misc-misc-epiclexikonpa-novice"></a>EpicLexikonPa · Novice
+
+lexikon/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="misc-os-euro-update-novice"></a>Euro-Update · Novice
+
+Euro-Update/Euro-Install, InstallerLG 0092bb1. Line 3 is (effect "lower_right" "horizontal" $FFFFFF $FFFFFF): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 3." (on the screen: its log has no line yet) and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B System:Devs/Keymaps/cdn (1388 bytes ----rwed); only in B System:Devs/Keymaps/cdn.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/ch1 (1408 bytes ----rwed); only in B System:Devs/Keymaps/ch1.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/ch2 (1408 bytes ----rwed); only in B System:Devs/Keymaps/ch2.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/d (1544 bytes ----rwed); only in B System:Devs/Keymaps/d.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/d_pc (1440 bytes ----rwed); only in B System:Devs/Keymaps/d_pc.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/dk (1388 bytes ----rwed); only in B System:Devs/Keymaps/dk.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/e (1384 bytes ----rwed); only in B System:Devs/Keymaps/e.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/f (1364 bytes ----rwed); only in B System:Devs/Keymaps/f.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/gb (1356 bytes ----rwed); only in B System:Devs/Keymaps/gb.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/i (1364 bytes ----rwed); only in B System:Devs/Keymaps/i.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/is (1368 bytes ----rwed); only in B System:Devs/Keymaps/is.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/n (1384 bytes ----rwed); only in B System:Devs/Keymaps/n.info (2730 bytes ----rwed); only in B System:Devs/Keymaps/po (1516 bytes ----rwed); only in B System:Devs/Keymaps/po.info (2730 bytes ----rwed); changed System:Devs/Keymaps/s (content 1356 -> 1384 bytes); changed System:Devs/Keymaps/s.info (content 831 -> 2730 bytes; protection ----rw-d -> ----rwed); only in B System:Devs/Keymaps/usa1 (1360 bytes ----rwed); only in B System:Devs/Keymaps/usa1.info (2730 bytes ----rwed); changed System:Devs/Keymaps/usa2 (content 1288 -> 1320 bytes); only in B System:Devs/Keymaps/usa2.info (2730 bytes ----rwed); changed System:Fonts/courier.font (content 1304 -> 1304 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/courier/11 (content 3020 -> 3372 bytes); changed System:Fonts/courier/13 (content 3444 -> 3936 bytes); changed System:Fonts/courier/15 (content 4116 -> 4776 bytes); changed System:Fonts/courier/18 (content 5156 -> 6056 bytes); changed System:Fonts/courier/24 (content 7556 -> 9236 bytes); changed System:Fonts/diamond.font (content 524 -> 524 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/diamond/12 (content 3884 -> 4460 bytes); changed System:Fonts/diamond/20 (content 7188 -> 8348 bytes); changed System:Fonts/emerald.font (content 524 -> 524 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/emerald/17 (content 6168 -> 7088 bytes); changed System:Fonts/emerald/20 (content 6988 -> 8108 bytes); changed System:Fonts/garnet.font (content 524 -> 524 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/garnet/16 (content 5380 -> 6052 bytes); changed System:Fonts/garnet/9 (content 3732 -> 4112 bytes); changed System:Fonts/helvetica.font (content 1564 -> 1564 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/helvetica/11 (content 3000 -> 3484 bytes); changed System:Fonts/helvetica/13 (content 3392 -> 3988 bytes); changed System:Fonts/helvetica/15 (content 3936 -> 4716 bytes); changed System:Fonts/helvetica/18 (content 5228 -> 6380 bytes); changed System:Fonts/helvetica/24 (content 7796 -> 9764 bytes); changed System:Fonts/helvetica/9 (content 2652 -> 2996 bytes); changed System:Fonts/opal.font (content 524 -> 524 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/opal/12 (content 3812 -> 4460 bytes); changed System:Fonts/opal/9 (content 3284 -> 3788 bytes); changed System:Fonts/ruby.font (content 784 -> 784 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/ruby/12 (content 4292 -> 4916 bytes); changed System:Fonts/ruby/15 (content 5708 -> 6636 bytes); changed System:Fonts/ruby/8 (content 3348 -> 3748 bytes); changed System:Fonts/sapphire.font (content 524 -> 524 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/sapphire/14 (content 5040 -> 5600 bytes); changed System:Fonts/sapphire/19 (content 6928 -> 7800 bytes); changed System:Fonts/times.font (content 1304 -> 1304 bytes; known: the same font sizes in another order; protection ----rwed -> ----rw-d); changed System:Fonts/times/11 (content 3020 -> 3484 bytes); changed System:Fonts/times/13 (content 3548 -> 4092 bytes); changed System:Fonts/times/15 (content 4028 -> 4776 bytes); changed System:Fonts/times/18 (content 5264 -> 6344 bytes); changed System:Fonts/times/24 (content 7700 -> 9716 bytes); changed System:Fonts/topaz.font (protection ----rwed -> ----rw-d); changed System:Fonts/topaz/11 (content 3192 -> 3564 bytes); changed System:Locale/Countries/belgie.country (content 538 -> 586 bytes); changed System:Locale/Countries/belgique.country (content 538 -> 588 bytes); changed System:Locale/Countries/deutschland.country (content 538 -> 590 bytes); only in B System:Locale/Countries/espa±a.country (586 bytes ----rwed); changed System:Locale/Countries/france.country (content 538 -> 586 bytes); changed System:Locale/Countries/italia.country (content 538 -> 586 bytes); changed System:Locale/Countries/nederland.country (content 538 -> 588 bytes); changed System:Locale/Countries/portugal.country (content 538 -> 588 bytes); only in B System:Locale/Countries/÷sterreich.country (590 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
+### <a name="util-sys-execute_101nol-novice"></a>Execute_101NoL · Novice
+
+Execute/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/bgui.library" in line 59.".
+
+### <a name="util-misc-executive-novice"></a>Executive · Novice
+
+Executive_V2.10/Install, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Executive/DashboardPrefs/Icon (content 612 -> 612 bytes). Earlier finding (InstallerLG 0092bb1): Under investigation: DashboardPrefs/Icon is an icon: the script has the archive's RAM:Tool set its default tool (line 1084) and then renames Icon.info to Icon (line 1093). Why the two differ needs both files.
+
+### <a name="util-sys-extrainfo-novice"></a>ExtraInfo · Novice
+
+ExtraInfo/ExtraInfo.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="text-misc-enote1-4pl-novice"></a>eNote1.4PL · Novice
+
+enote1.4pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "eNote.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/eNote.catalog (4712 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="gfx-ifx-efxp161-novice"></a>efxp161 · Novice
+
+EFX_Patch/Install-Patch, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-misc-elcid22-novice"></a>elCID22 · Novice
+
+elCID/Install_elCID, InstallerLG 570290d. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B Work:elCID/Libs/elcid.library (15948 bytes ----rwed). Cause: (copylib) at line 901 copies elcid.library, which has no version string, only a RomTag (version 2) in its second hunk, a 644-byte data hunk. Commodore's Installer 43.3 looks for a RomTag by scanning forward from the first hunk in memory, so it finds this one only when the second hunk happens to lie right after the first; on this run it found none, and it skips a library without a version where none is installed yet, without a word. InstallerLG reads the RomTag and copies the library. The same as superplay.library in Headquarters, which Commodore's Installer copied on a rerun. Counted as PASS: what Commodore's Installer 43.3 does here depends on where the library lands in memory; InstallerLG does the right thing (the user's decision, 2026-12-09).
+
+### <a name="game-patch-encounterwhd-novice"></a>encounterwhd · Novice
+
+Encounter/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="text-edit-envsof21-novice"></a>envSOF21 · Novice
+
+envsof21/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="text-edit-envwrd44_itali-novice"></a>envWRD44_itali · Novice
+
+envWRD44/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
+
+### <a name="text-edit-envwrd_ital-novice"></a>envWRD_ital · Novice
+
+envWRD44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.

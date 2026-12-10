@@ -1,0 +1,61 @@
+Notes for the [X](X) table.
+
+### <a name="util-dopus-xadopus1-2iso-novice"></a>XADOpus1.2ISO · Novice
+
+xadopus1.2iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "XADopus.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/XADopus.catalog (732 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-dopus-xadopus1-2pl-novice"></a>XADOpus1.2PL · Novice
+
+xadopus1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "XADopus.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/XADopus.catalog (732 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-moni-xopa1_95-novice"></a>XOpa1_95 · Novice
+
+xopa/XOpa-Installation, InstallerLG 0092bb1. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="util-moni-xopa1_96-novice"></a>XOpa1_96 · Novice
+
+xopa/XOpa-Installation, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 15: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="gfx-misc-xipaint4-ita-novice"></a>XiPaint4-ITA · Novice
+
+XiPaint-Italiano/Installa traduzione, InstallerLG d4ad6bc. The script copies into Work:XiPaint40, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't create directory "Work:XiPaint40/languages" in line 14.", installing nothing there; InstallerLG creates the drawer and installs (only in B Work:XiPaint40 (dir ----rwed); only in B Work:XiPaint40/languages (dir ----rwed); only in B Work:XiPaint40/languages/Aiuto (46846 bytes ----rwed); only in B Work:XiPaint40/languages/Italiano (9111 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-arc-xad_lha-novice"></a>xad_lha · Novice
+
+xad_lha/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
+
+### <a name="util-arc-xad_libarchive-novice"></a>xad_libarchive · Novice
+
+xad_libarchive/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="util-arc-xad_xfd-novice"></a>xad_xfd · Novice
+
+xad_xfd/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="comm-xeno-xaf-novice"></a>xaf · Novice
+
+XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.".
+
+### <a name="comm-xeno-xareafix-novice"></a>xareafix · Novice
+
+XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.".
+
+### <a name="comm-xeno-xfile-novice"></a>xfile · Novice
+
+xfile/Install-XFile, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "XFile" in line 78.".
+
+### <a name="util-pack-xpkl2xz-novice"></a>xpkL2XZ · Novice
+
+xpkL2XZ/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-dtype-xpm-dt"></a>xpm-dt
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="game-data-xtr-adf-novice"></a>xtr-adf · Novice
+
+xtr-adf/Install_Tracks, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-virus-xvslibrary"></a>xvslibrary
+
+nice background

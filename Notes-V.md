@@ -1,0 +1,53 @@
+Notes for the [V](V) table.
+
+### <a name="misc-edu-verbesregpch13-novice"></a>VerbesRegPch13 · Novice
+
+Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="util-cli-verscheck-syntax"></a>VersCheck · Syntax
+
+VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_release ...).
+
+### <a name="biz-dbase-viewcsv-novice"></a>ViewCSV · Novice
+
+ViewCSV/Install ViewCSV, InstallerLG 0092bb1. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
+### <a name="comm-misc-viperdaemon-novice"></a>ViperDaemon · Novice
+
+ViperDaemon-Install/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="util-virus-virus_checkerp-novice"></a>Virus_CheckerP · Novice
+
+virus_checkeriipl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "VCPrefs.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/VCPrefs.catalog (3828 bytes ----rwed); only in B System:Locale/Catalogs/Polski/Virus_CheckerII.catalog (10708 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="util-virus-virus_chkii_pl-novice"></a>Virus_ChkII_PL · Novice
+
+virus_checkeriipl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Virus_CheckerII.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Virus_CheckerII.catalog (10708 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
+### <a name="gfx-ifx-visionfx-novice"></a>VisionFX · Novice
+
+VisionFX/VisionFX_Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JPEG.PPC" in line 63.".
+
+### <a name="text-hyper-voimariini-novice"></a>Voimariini · Novice
+
+Voimariini/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
+
+### <a name="dev-c-vbcc_bin_powerup-novice"></a>vbcc_bin_powerup · Novice
+
+vbcc_bin_powerup/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="dev-c-vbcc_target_m68k-amiga-novice"></a>vbcc_target_m68k-amiga · Novice
+
+vbcc_target_m68k-amigaos/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="dev-c-vbcc_target_m68k-kick13-novice"></a>vbcc_target_m68k-kick13 · Novice
+
+vbcc_target_m68k-kick13/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="mus-play-vgmstream_tnplug-novice"></a>vgmstream_tnplug · Novice
+
+Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="util-dtype-vtx_dt"></a>vtx_dt
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/CPT-ASCII.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/CPT.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Teletext.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Videotex.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
