@@ -12,7 +12,7 @@
 | [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 791 | 2026-03-22 | 1.15 |
 | [LHArchiver_OS4](http://aminet.net/util/arc/LHArchiver_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2679 | 2026-03-22 | 1.15 |
 | [LHArchiver_WOS](http://aminet.net/util/arc/LHArchiver_WOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2544 | 2026-03-22 | 1.15 |
-| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2089 | 1996-03-14 | Unknown |
+| [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-print-lj4boost121-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2089 | 1996-03-14 | Unknown |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2181 | 1994-11-02 | Unknown |
 | [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 230 | 2026-11-15 | 0.1 |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2427 | 2006-12-27 | 1.0 |
