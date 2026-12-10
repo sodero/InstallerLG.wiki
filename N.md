@@ -67,7 +67,7 @@
 | [nst0002.adf](http://aminet.net/demo/sound/nst0002.adf) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 3393 | 2010-04-02 | 2.0 |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2044 | 1997-02-12 | 1.89 |
 | [ntfs3g.i386-aros](http://aminet.net/disk/misc/ntfs3g.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2667 | 2026-03-04 | 53.5 |
-| [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1030 | 2026-03-04 | 53.5 |
+| [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1030 | 2026-03-04 | 53.5 |
 | [ntfs3g.x86_64-aros](http://aminet.net/disk/misc/ntfs3g.x86_64-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 733 | 2026-03-04 | 53.5 |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2280 | 1994-10-17 | Unknown |
 | [nucleus](http://aminet.net/util/misc/nucleus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2537 | 1996-07-14 | 1.1a |
