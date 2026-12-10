@@ -332,7 +332,7 @@
 | [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2054 | 1996-07-02 | 1.00 | |
 | [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1800 | 1995-06-20 | Unknown | Execution: MQwkID/Install_MQwkID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:MQwkID" in line 16.". |
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | Unknown | PASS (2026-12-06) | 2336 | 1997-02-18 | 1.2 | |
-| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | Unknown | PASS (2026-12-06) | 2039 | 1996-12-02 | 1.1 | |
+| [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2039 | 1996-12-02 | 1.1 | Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:mris/mris.info (content 1087 -> 1087 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2016 | 1994-09-28 | Unknown | |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2314 | 1996-03-27 | Unknown | |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2745 | 1997-01-11 | Unknown | |
