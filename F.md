@@ -77,7 +77,7 @@
 | [FX111](http://aminet.net/util/wb/FX111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2447 | 1996-07-18 | 1.11 (12.7.96) |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3046 | 2022-01-26 | 1.2 |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8112 | 2007-08-22 | 1.0 |
-| [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2261 | 1996-12-28 | 3.5a |
+| [FamCon35a_demo](http://aminet.net/biz/dbase/FamCon35a_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#biz-dbase-famcon35a_demo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2261 | 1996-12-28 | 3.5a |
 | [Famos](http://aminet.net/biz/dbase/Famos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | Unknown | 2245 | 1996-03-19 | Unknown |
 | [FantasticDemoE](http://aminet.net/gfx/edit/FantasticDemoE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2984 | 1998-12-12 | Unknown |
 | [FantasticDemoG](http://aminet.net/gfx/edit/FantasticDemoG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2882 | 1998-12-12 | Unknown |
