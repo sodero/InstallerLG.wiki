@@ -6,7 +6,7 @@
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 8382 | 1998-07-14 | 43.20 | |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2516 | 1997-07-05 | 1.90 | |
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2245 | 1999-08-09 | 0.3b | |
-| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | Unknown | PASS (2026-12-06) | 2135 | 2001-03-10 | 1.11 | |
+| [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2135 | 2001-03-10 | 1.11 | Execution: napalmpl/Install, InstallerLG 7c4dce4. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Napalm.catalog" in line 18.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Napalm.catalog (2310 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2261 | 2003-12-18 | 1.1 | |
 | [NerveEX1_0](http://aminet.net/util/misc/NerveEX1_0.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2104 | 1995-02-07 | 1.0 | |
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1877 | 1995-07-05 | Unknown | |
