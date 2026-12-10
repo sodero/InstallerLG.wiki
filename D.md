@@ -168,7 +168,7 @@
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2532 | 2001-01-29 | 2.4 |
 | [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3552 | 2024-10-01 | 0.8 |
 | [DropBox-Handler](http://aminet.net/comm/net/DropBox-Handler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 878 | 2026-10-12 | 2.0 |
-| [DropIt](http://aminet.net/util/wb/DropIt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2362 | 1994-12-01 | 0.98 |
+| [DropIt](http://aminet.net/util/wb/DropIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2362 | 1994-12-01 | 0.98 |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | Unknown | 2135 | 1998-10-19 | 1.2 |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dune_greek-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2234 | 2018-08-02 | 1.0 |
 | [Dungeonkeeper](http://aminet.net/game/strat/Dungeonkeeper.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1087 | 2026-09-21 | 1.4.0.0 |
