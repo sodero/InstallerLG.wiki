@@ -84,7 +84,7 @@
 | [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-clipper_awnp-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2573 | 2000-04-07 | 4.4 (05/02/00) |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2044 | 1998-02-02 | 1.0 |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown | 2171 | 1995-11-07 | Unknown |
-| [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2317 | 1994-07-10 | Unknown |
+| [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnet305c_d1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2317 | 1994-07-10 | Unknown |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cobbweb1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2656 | 1995-03-29 | Unknown |
 | [Codecraft.adf](http://aminet.net/dev/misc/Codecraft.adf) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 2747 | 2025-04-05 | 1.16 |
 | [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-irc-codesets-amirc-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 658 | 2026-04-21 | 1.3 |
