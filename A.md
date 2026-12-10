@@ -307,7 +307,7 @@
 | [ami2ha-0.3.1](http://aminet.net/comm/tcp/ami2ha-0.3.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 623 | 2026-08-30 | 0.3.1 |
 | [ami2ha-0.4](http://aminet.net/comm/tcp/ami2ha-0.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 665 | 2026-09-07 | 0.4 |
 | [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 483 | 2026-10-15 | 0.5 |
-| [amicygnix-base](http://aminet.net/misc/x11/amicygnix-base.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3676 | 2023-03-13 | 1.7r2 |
+| [amicygnix-base](http://aminet.net/misc/x11/amicygnix-base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-base-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3676 | 2023-03-13 | 1.7r2 |
 | [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4092 | 2023-01-06 | 1.7 |
 | [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 308 | 2026-11-10 | 0.9.0 |
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2671 | 2020-11-24 | 0.9.1 |
