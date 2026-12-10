@@ -264,6 +264,10 @@ INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="disk-cache-fda-novice"></a>fda · Novice
+
+FDA_Demo/Install_FDA, InstallerLG 7c4dce4. Both Installers stop at the same point: the Future Drive Accelerator Preferences editor (FDAPref) the script starts, waiting for Save, Use or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-103957-pkg-commodore and 20261210-104200-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="util-dtype-flic_dt-novice"></a>flic_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/FLIC.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
