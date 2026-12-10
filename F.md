@@ -72,7 +72,7 @@
 | [FW30_030pch](http://aminet.net/text/fwrit/FW30_030pch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6000 | 1995-01-06 | Unknown | Execution: Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 6009 | 1995-01-17 | Unknown | Execution: Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | Unknown | PASS (2026-12-06) | 2779 | 2002-07-25 | Unknown | |
-| [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | Unknown | PASS (2026-12-06) | 1787 | 1994-05-20 | Unknown | |
+| [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1787 | 1994-05-20 | Unknown | Execution: Install FinalWriter-030, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | PASS (2020-10-23) | PASS (2026-12-06) | 2033 | 2000-07-20 | 3 | |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | Unknown | PASS (2026-12-06) | 2447 | 1996-07-18 | 1.11 (12.7.96) | |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 3046 | 2022-01-26 | 1.2 | |
