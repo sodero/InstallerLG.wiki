@@ -200,6 +200,10 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e90b872. Both end alike
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="util-time-filofaxpro_v15-novice"></a>FiloFaxPro_v15 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:FiloFax/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:WBStartup/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="comm-mail-filter-novice"></a>Filter · Novice
 
 Filter1.5/Install Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:Filter" in line 15.".
