@@ -49,7 +49,7 @@
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2198 | 1996-06-24 | Unknown | |
 | [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2114 | 1993-04-19 | Unknown | |
 | [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 229 | 2026-11-09 | 1.1 | |
-| [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | Unknown | PASS (2026-12-06) | 913 | 2026-03-21 | 1.0 | |
+| [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 913 | 2026-03-21 | 1.0 | |
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3531 | 2023-04-29 | 1.81 | |
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | Unknown | PASS (2026-12-06) | 11266 | 2026-10-31 | 8.72 | |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | Unknown | PASS (2026-12-06) | 13984 | 2026-11-03 | 8.72 | |
