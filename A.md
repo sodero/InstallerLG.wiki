@@ -365,7 +365,7 @@
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2540 | 1995-09-18 | Unknown | |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2457 | 1999-04-04 | v1.31 | |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | PASS (2020-04-22) | PASS (2026-12-06) | 2407 | 1997-10-04 | 1.02 | |
-| [aavd15](http://aminet.net/util/wb/aavd15.lha) | Unknown | PASS (2026-12-06) | 11389 | 1995-05-02 | Unknown | |
+| [aavd15](http://aminet.net/util/wb/aavd15.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 11389 | 1995-05-02 | Unknown | |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 12797 | 1999-08-23 | Unknown | |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | PASS (2020-08-28) | PASS (2026-12-06) | 15193 | 1997-01-06 | Unknown | |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 11171 | 1996-08-17 | 4.0 | Execution: abfdikv4.0/required_pd_progs/dms2.04/Install DMS, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Device Masher International:Libs/reqtools.library" in line 36.". |
