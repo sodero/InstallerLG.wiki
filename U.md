@@ -53,7 +53,7 @@
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2113 | 1997-03-25 | Unknown | Execution: Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.". |
 | [urltext](http://aminet.net/dev/mui/urltext.lha) | PASS (2020-08-08) | PASS (2026-12-06) | 2330 | 2002-02-08 | 15.4 | |
 | [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2600 | 1996-04-09 | Unknown | |
-| [usered13](http://aminet.net/comm/bbs/usered13.lha) | Unknown | PASS (2026-12-06) | 2125 | 1998-07-29 | V1.30 | |
+| [usered13](http://aminet.net/comm/bbs/usered13.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2125 | 1998-07-29 | V1.30 | Execution: User-Editor/INSTALL, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1735 | 1995-06-20 | Unknown | Execution: UserID/Install_UserID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:UserID" in line 228.". |
 | [utgv1](http://aminet.net/game/role/utgv1.lha) | PASS (2020-07-28) | PASS (2026-12-06) | 2193 | 1993-08-04 | Unknown | |
 | [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | Unknown | PASS (2026-12-06) | 2222 | 1999-01-14 | Unknown | |
