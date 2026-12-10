@@ -188,7 +188,7 @@
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | Unknown | PASS (2026-12-06) | 2132 | 1998-02-26 | Unknown | |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | PASS (2020-05-17) | PASS (2026-12-06) | 2487 | 1999-07-22 | 2.1 (12.07.1999) | |
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2407 | 1997-09-28 | Unknown | Execution: dc^mp3gui/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 7: (set @user-level 0) -> (user 0); line 17: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. |
-| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | Unknown | PASS (2026-12-06) | 2014 | 1997-04-02 | Unknown | |
+| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2014 | 1997-04-02 | Unknown | Execution: Dreamcall/dcall_install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 34.". |
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2081 | 1997-01-05 | v1.5 | Execution: dcn!nuke/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | Unknown | PASS (2026-12-06) | 2100 | 1997-06-13 | 1.00 | |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | Unknown | PASS (2026-12-06) | 2240 | 1997-12-10 | 1.30 beta 4 | |
