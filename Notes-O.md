@@ -47,3 +47,7 @@ OperationStealthHD/Install_Stealth, InstallerLG 7c4dce4. Both Installers stop at
 ### <a name="biz-misc-org11-novice"></a>org11 · Novice
 
 Org1.1Update/Install-Organizer1.1, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="biz-misc-organize-novice"></a>organize · Novice
+
+OrganiserInstall/Install Organiser, InstallerLG 7c4dce4. Both Installers stop at the same point: the requester "Please select your printer" of the printer installer the script starts, waiting for OK. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-014218-pkg-commodore and 20261210-014400-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
