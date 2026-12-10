@@ -245,7 +245,7 @@
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1958 | 1997-07-05 | Unknown | Execution: ProPoint/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.". |
 | [protris](http://aminet.net/game/wb/protris.lha) | PASS (2020-07-30) | PASS (2026-12-06) | 2518 | 1994-06-23 | Unknown | |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | Unknown | PASS (2026-12-06) | 2071 | 1995-02-18 | 42.50 | |
-| [prtman39](http://aminet.net/text/print/prtman39.lha) | Unknown | PASS (2026-12-06) | 2214 | 2005-10-01 | 39.36 | |
+| [prtman39](http://aminet.net/text/print/prtman39.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2214 | 2005-10-01 | 39.36 | |
 | [prtman39_gr](http://aminet.net/text/print/prtman39_gr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1768 | 2000-01-04 | Unknown | Execution: Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PrintManager" in line 80.". |
 | [ps3b01](http://aminet.net/text/dtp/ps3b01.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 1906 | 2023-05-08 | Unknown | Execution: 3.0bUpdate/Install-PageStream3.0b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [ps3b2](http://aminet.net/text/dtp/ps3b2.lha) | Unknown | PASS (2026-12-06) | 2063 | 1994-10-12 | Unknown | |
