@@ -60,7 +60,7 @@
 | [STFax33bUpd](http://aminet.net/comm/misc/STFax33bUpd.lha) | Unknown | PASS (2026-12-06) | 2288 | 1998-07-08 | 3.3b | |
 | [STFax34Upd](http://aminet.net/comm/misc/STFax34Upd.lha) | Unknown | PASS (2026-12-06) | 2356 | 1998-08-19 | 3.4 | |
 | [STFax35Upd](http://aminet.net/comm/misc/STFax35Upd.lha) | Unknown | PASS (2026-12-06) | 2285 | 1998-10-13 | 3.5 | |
-| [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | Unknown | PASS (2026-12-06) | 2365 | 1998-12-08 | 3.6 | |
+| [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2365 | 1998-12-08 | 3.6 | Execution: Update STFax, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | Unknown | PASS (2026-12-06) | 2264 | 1998-12-12 | 3.6b | |
 | [STFax37Upd](http://aminet.net/comm/misc/STFax37Upd.lha) | Unknown | PASS (2026-12-06) | 2342 | 1998-12-23 | 3.7 | |
 | [STFax38Upd](http://aminet.net/comm/misc/STFax38Upd.lha) | Unknown | PASS (2026-12-06) | 2276 | 1999-03-27 | 3.8 | |
