@@ -93,7 +93,7 @@
 | [wet](http://aminet.net/util/wb/wet.lha) | PASS (2020-06-28) | PASS (2026-12-06) | 11142 | 2019-03-04 | 6.7 | |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 6424 | 2022-07-14 | 6.9 | Execution: Wet_update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2170 | 1997-05-03 | Unknown | Execution: wfmhcybergfx_r3d/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.library" in line 184.". |
-| [whool](http://aminet.net/game/shoot/whool.lha) | Unknown | PASS (2026-12-06) | 2469 | 1998-02-05 | Unknown | |
+| [whool](http://aminet.net/game/shoot/whool.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2469 | 1998-02-05 | Unknown | |
 | [widelands](http://aminet.net/game/strat/widelands.lha) | PASS (2020-07-04) | Unknown (2026-12-06) | 4003 | 2013-03-16 | build-17 | |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2844 | 2002-10-13 | Unknown | Execution: WildSMEG12/First_Time_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.". |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 1985 | 1998-05-08 | Unknown | Execution: WildStreets/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". |
