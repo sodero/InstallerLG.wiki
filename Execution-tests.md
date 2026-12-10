@@ -1,0 +1,59 @@
+*This page describes the automated tests behind the Novice, Average and Expert columns.*
+
+Each package is installed twice on an emulated Amiga, once with Commodore's Installer 43.3 and once with InstallerLG, starting from the same clean system both times. Then the two results are compared. The tests run unattended, and nobody clicks anything by hand.
+
+## The machine
+
+* [FS-UAE](https://fs-uae.net) emulating an A1200 with a 68030, 2 MB chip RAM, 64 MB Zorro III RAM and a Picasso96 graphics board, Kickstart 3.1 (40.68) and Workbench 3.1, with MUI and the usual libraries installed.
+* The hard disks are copies of a working system: System:, Work: and a volume of the test itself. Every run gets fresh copies, so no run sees what an earlier one did.
+* The emulator runs in warp mode, with its window hidden.
+
+## Getting the package
+
+* The archive is downloaded from Aminet and unpacked on the Amiga with its own LhA, so protection bits and file comments are kept as a user would get them.
+* A disk image (.adf, .dms) is put in DF0: and copied to the hard disk. The script then finds its files under the disk's volume name, which is assigned to the copy.
+* An archive inside the archive is unpacked in place when the package has no installer script outside it.
+* The script is the package's one Install script. When a package has several, one is chosen by hand, the same for both Installers.
+
+## Running an Installer
+
+* The Installer is started from the Shell in the script's own drawer, as double-clicking its icon would:
+
+      Installer <script> APPNAME <name> MINUSER NOVICE DEFUSER NOVICE LOGFILE <log> NOPRETEND
+
+  APPNAME comes from the script icon's tool types, or else from the package's name. At Average and Expert, MINUSER and DEFUSER are AVERAGE or EXPERT.
+* InstallerLG is a build of the commit named in each result's note. Commodore's Installer is version 43.3.
+* 43.3 ignores `(set @user-level N)`, which some scripts use to show their questions. Commodore's run therefore gets a copy of the script with `(user N)` in its place, so both Installers ask the same questions. The rewritten script is left out of the comparison.
+
+## Answering the dialogs
+
+A program on the host looks at the Amiga's screen through a small helper on the Amiga, which takes the screenshots and makes the clicks. No keyboard or mouse input comes from the host.
+
+* Buttons are recognised by their pictures: Proceed, Yes, OK, the script's own first choice, Save in a program the script starts, and the like. The rule is to go on with the installation, the way a user who accepts every default would. Abort is never pressed. The one exception is InstallerLG's requester for a script's own `(abort)`, where it is the only button.
+* At Average and Expert, `(askbool)` shows the script's own labels. They are found on the screen by drawing them in the Amiga's own fonts, and the script's default answer is clicked, the one Novice takes without asking.
+* A request for a disk or volume that isn't there ("Please insert volume X") is cancelled, and the comparison then covers how each Installer handles that.
+* A run that hasn't finished after 100 seconds (more for very large packages) stops with a timeout. The last screen is kept and checked.
+
+## Comparing the results
+
+After each run, these are listed with each file's contents, protection bits and comment: System:, Work:, RAM:, the package's drawer, ENV:, and the assigns. The two lists are then compared.
+
+Some differences are not counted, because they are not the script's doing:
+* InstallerLG's MUI settings file in ENV:mui.
+* Commodore's log file in RAM:.
+* An icon whose tool types differ only in order or by an empty list.
+* A difference in the case of a name alone.
+
+## What the results mean
+
+* **PASS**: both Installers ran to the end and left the same files, protection bits, comments and assigns. A note explains anything worth knowing, such as a volume request that was cancelled.
+* **PASS** also covers these cases, each with a note saying which applies:
+  * Both end alike with nothing installed.
+  * Both stop at the same point (the same disk request, or the same program waiting for its user) with the same files on disk.
+  * Commodore's Installer hangs or crashes, and InstallerLG's run alone looks right.
+  * The script uses an Installer 44 function that 43.3 lacks, and InstallerLG goes on.
+  * InstallerLG creates a destination drawer that 43.3 fails on.
+* **FAIL**: the results differ, or InstallerLG fails where Commodore's doesn't. The note lists every difference, and what was on the screen if an Installer stopped.
+* **Unknown**: not run yet, or no result that could be judged.
+
+The date in a cell is the day of the run. The note and the commit that wrote the result name the script, the InstallerLG commit and the runs.

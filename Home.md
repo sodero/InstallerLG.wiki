@@ -3,7 +3,7 @@
 Installers tested with [InstallerLG](https://github.com/sodero/InstallerLG), a reimplementation of the AmigaOS Installer. The primary source of the packages is [Aminet](https://aminet.net). The list is updated daily: new packages with installers are added, and replaced archives are tested again. Each letter page (0–9, A .. Z) has one row per package:
 
 * **Syntax**: `Installer <script> SYNTAX`: the installer scripts are parsed, nothing is executed. PASS if every installer script in the package parses, FAIL if one of them has a syntax error, Unknown if not tested or not testable. The date is that of the last syntax test.
-* **Novice**, **Average**, **Expert**: a full run of the installer at that user level. PASS means it ran to the end and the installed result was checked and found OK, FAIL otherwise, Unknown if not tested yet. The date is that of the run.
+* **Novice**, **Average**, **Expert**: a full run of the installer at that user level, on an emulated A1200, once with Commodore's Installer 43.3 and once with InstallerLG, from the same clean system. PASS means both ran to the end and left the same result on disk, FAIL that the results differ or InstallerLG failed where Commodore's did not, Unknown if not tested yet. The date is that of the run. [How the tests are run](Execution-tests).
 * **Downloads**: the download count when the row was last tested.
 * **Released**: the package's release date.
 * **Version**: the package's version (the `Version:` field of its readme); Unknown when it can't be found.
