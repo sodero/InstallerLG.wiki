@@ -4,7 +4,6 @@
 | Added or reset since then, untested | 12 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 201 |
-| All untested packages with Syntax PASS | 760 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -27,4 +26,4 @@
 | FAIL | 15 | 18 | 0 | 0 |
 | Unknown | 102 | 844 | 3840 | 3840 |
 
-Updated 2026-12-10 21:43, InstallerLG de3896e.
+Updated 2026-12-10 21:48, InstallerLG de3896e.
