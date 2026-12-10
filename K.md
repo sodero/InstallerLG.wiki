@@ -28,7 +28,7 @@
 | [Konto](http://aminet.net/biz/misc/Konto.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-02-18</sub> | Unknown | Unknown | 2323 | 2000-06-28 | 3.1 |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#comm-irc-kuangeleven3gm-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2503 | 1999-01-06 | 3.0 |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#util-cdity-kcx25a_ok-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2280 | 1993-07-03 | Unknown |
-| [keen4](http://aminet.net/game/jump/keen4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 806 | 2026-10-01 | 0.1.0 |
+| [keen4](http://aminet.net/game/jump/keen4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-jump-keen4-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 806 | 2026-10-01 | 0.1.0 |
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#misc-misc-keno-belge-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1810 | 1999-02-09 | freeware,demo only, but you can |
 | [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#misc-misc-keno-francais-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1895 | 1999-02-09 | freeware,demo only, but you can |
 | [kesc](http://aminet.net/util/boot/kesc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2258 | 1996-09-13 | 1.273 |
