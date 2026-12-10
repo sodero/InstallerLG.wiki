@@ -115,7 +115,7 @@
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2163 | 2001-05-28 | 3.04 (26.05.2001) | |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2130 | 2001-05-28 | 1.04 (26.05.2001) | |
 | [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2039 | 2020-12-11 | 0.8 | |
-| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | Unknown | PASS (2026-12-06) | 2142 | 2000-05-19 | 0.4 | |
+| [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2142 | 2000-05-19 | 0.4 | |
 | [MUIRexx_3_0a](http://aminet.net/dev/mui/MUIRexx_3_0a.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 4423 | 1997-08-09 | Unknown | |
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 3078 | 1995-06-21 | Unknown | |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1454 | 2001-10-21 | 1.0 | Execution: muisearch1.3pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "MUISearch.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/MUISearch.catalog (1128 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
