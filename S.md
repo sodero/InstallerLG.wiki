@@ -117,7 +117,7 @@
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | PASS (2023-01-28) | Unknown | | | Unknown | Fixed failure (getversion). |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1383 | 2001-10-21 | 1.0 | Execution: search1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Search.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Search.catalog (648 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 1353 | 1997-01-06 | 0.8.2.3 | |
-| [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | Unknown | PASS (2026-12-06) | 2336 | 2000-02-26 | 2.00 | |
+| [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2336 | 2000-02-26 | 2.00 | |
 | [Sensei](http://aminet.net/driver/other/Sensei.lha) | Unknown | PASS (2026-12-06) | 3751 | 2022-12-15 | 1.6 | |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | PASS (2020-10-22) | PASS (2026-12-06) | 1880 | 1997-01-24 | V1.1 | |
 | [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | Unknown | PASS (2026-12-06) | 2253 | 1999-01-03 | 42.2 | |
