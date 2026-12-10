@@ -5,7 +5,7 @@
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2162 | 2003-08-03 | Unknown | Execution: UFOInstall/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2352 | 1998-04-14 | 1.2 | |
 | [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2327 | 2000-01-09 | 1.3beta6 | |
-| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | Unknown | PASS (2026-12-06) | 1886 | 1994-08-03 | Unknown | |
+| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 1886 | 1994-08-03 | Unknown | Execution: Install-UMS, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.". |
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | Unknown | PASS (2026-12-06) | 1887 | 1995-08-04 | Unknown | |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2178 | 1999-06-13 | 11.9 | Execution: UMS/UMS-Install, InstallerLG 994aa38. Both end alike and leave the same results. |
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | PASS (2020-10-25) | PASS (2026-12-06) | 3679 | 1997-05-21 | 2.1 | |
