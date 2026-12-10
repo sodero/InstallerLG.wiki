@@ -75,7 +75,7 @@
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#biz-dbase-phonemaster-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2420 | 1997-04-14 | 5.57 |
 | [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 412 | 2026-05-01 | 47.1 |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-show-photofolio1_2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2252 | 1999-10-14 | Unknown |
-| [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 673 | 2026-11-02 | Unknown |
+| [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-photocraft_m68k_1-0_rc2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 673 | 2026-11-02 | Unknown |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2154 | 1995-11-12 | Unknown |
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2920 | 1997-05-26 | Unknown |
 | [PicShow](http://aminet.net/gfx/show/PicShow.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-19</sub> | Unknown | Unknown | 4882 | 2003-07-20 | 1.29 |

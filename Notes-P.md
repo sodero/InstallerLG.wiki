@@ -60,6 +60,10 @@ Broken beyond the scope of this table.
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-edit-photocraft_m68k_1-0_rc2-novice"></a>Photocraft_m68k_1.0_RC2 · Novice
+
+PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-playcdda_norsk-novice"></a>PlayCDDA_Norsk · Novice
 
 playcdda_norsk/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
