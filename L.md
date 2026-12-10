@@ -69,6 +69,7 @@
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1467 | 2026-09-17 | 1.5 |
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 477 | 2026-11-09 | 1.4 |
 | [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 309 | 2026-11-14 | 1.0 |
+| [LumiSVG](http://aminet.net/util/dtype/LumiSVG.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 36 | 2026-12-09 | 50.1 |
 | [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 140 | 2026-11-27 | 0.5 |
 | [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 327 | 2026-10-30 | 1.0 |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 691 | 2026-10-12 | 1.4 |
