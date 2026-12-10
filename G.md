@@ -107,7 +107,7 @@
 | [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8460 | 1993-03-19 | Unknown |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | Unknown | 6644 | 2017-05-12 | 1.4 |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3149 | 1998-03-16 | 4.16 |
-| [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8256 | 1999-02-15 | Unknown |
+| [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-tcp-gendemo104-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 8256 | 1999-02-15 | Unknown |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2527 | 2006-02-03 | 4.9 |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2081 | 1994-11-10 | Unknown |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2592 | 1995-10-13 | 1.2 |

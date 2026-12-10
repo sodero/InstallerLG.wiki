@@ -140,6 +140,10 @@ Rozpakuj line 215: one ')' too many.
 
 Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-gendemo104-novice"></a>gendemo104 · Novice
+
+Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the GENESiS demo's window (Continue testing, Buy online!, Start registration utility), from the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-012131-pkg-commodore and 20261210-012314-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="dev-misc-gms_dev-novice"></a>gms_dev · Novice
 
 GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed.
