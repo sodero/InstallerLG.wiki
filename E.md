@@ -105,7 +105,7 @@
 | [Explorer](http://aminet.net/util/wb/Explorer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2672 | 2000-04-24 | 5.01 |
 | [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2279 | 1997-09-20 | 1.20 |
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2174 | 1997-04-05 | 1.1 |
-| [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2298 | 1997-10-24 | 2.0 |
+| [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2298 | 1997-10-24 | 2.0 |
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2213 | 1997-01-18 | 1.0 |
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-sys-extrainfo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2256 | 1995-08-17 | Unknown |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2910 | 2005-09-10 | 2.1 |
