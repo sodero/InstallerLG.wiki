@@ -110,7 +110,7 @@
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | Unknown | PASS (2026-12-06) | 2041 | 1996-11-17 | Unknown | |
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2125 | 1999-10-14 | V1.01a | |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 4180 | 1999-03-19 | Unknown | |
-| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | Unknown | PASS (2026-12-06) | 3503 | 1994-02-11 | Unknown | |
+| [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 3503 | 1994-02-11 | Unknown | |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2721 | 1997-12-21 | 0.8 | |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2395 | 1998-03-17 | 2.00 | Execution: PowerWEB/Install_PowerWEB, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PowerWEB" in line 87.". |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | Unknown | PASS (2026-12-06) | 2229 | 1997-07-24 | 1.1.1 | |
