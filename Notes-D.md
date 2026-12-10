@@ -28,6 +28,10 @@ DLG_1_27/Install_DLG, InstallerLG 7c4dce4. Both end alike with nothing installed
 
 Disk1/Install_DLG, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="util-arc-dmsii_v1-0-novice"></a>DMSII_V1.0 · Novice
+
+Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DMSII/DMSII" in line 81.".
+
 ### <a name="util-cdity-dm_minmax-novice"></a>DM_MinMax · Novice
 
 DM_MinMax/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
