@@ -62,7 +62,7 @@
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2166 | 1996-07-30 | 1.0 |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | Unknown | 2189 | 2020-04-24 | 2.0 |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | Unknown | 2555 | 2007-10-17 | 1.1 |
-| [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3095 | 1998-03-27 | Unknown |
+| [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3095 | 1998-03-27 | Unknown |
 | [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3073 | 1998-03-27 | Unknown |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2194 | 1997-05-06 | Unknown |
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3125 | 2001-09-23 | 2.4 |
