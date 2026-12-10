@@ -82,7 +82,7 @@
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | PASS (2020-08-09) | PASS (2026-12-06) | 2128 | 1996-06-27 | Unknown | |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | Unknown | PASS (2026-12-06) | 2136 | 1995-08-21 | 1.0 | |
 | [Etale](http://aminet.net/text/show/Etale.lha) | Unknown | Unknown (2026-12-06) | 8641 | 1989-10-20 | Unknown | |
-| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | Unknown | PASS (2026-12-06) | 2154 | 1998-04-29 | 1.0 | |
+| [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2154 | 1998-04-29 | 1.0 | |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | Unknown | PASS (2026-12-06) | 2122 | 1996-12-27 | Unknown | |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | Unknown | PASS (2026-12-06) | 2148 | 1997-01-05 | Unknown | |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | Unknown | PASS (2026-12-06) | 2148 | 1996-12-21 | Unknown | |
