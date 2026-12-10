@@ -139,7 +139,7 @@
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | Unknown | PASS (2026-12-06) | 1942 | 1998-03-25 | Unknown | |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2877 | 1995-12-24 | Unknown | |
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | Unknown | PASS (2026-12-06) | 2125 | 1995-08-14 | Unknown | |
-| [MagicMenu_3.1](http://aminet.net/util/wb/MagicMenu_3.1.lha) | Unknown | PASS (2026-12-06) | 723 | 2026-08-15 | 3.1 | |
+| [MagicMenu_3.1](http://aminet.net/util/wb/MagicMenu_3.1.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 723 | 2026-08-15 | 3.1 | |
 | [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | Unknown | PASS (2026-12-06) | 2083 | 1997-05-24 | Unknown | |
 | [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | PASS (2020-07-20) | PASS (2026-12-06) | 2149 | 2001-12-06 | 1.4 | |
 | [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | PASS (2020-10-02) | PASS (2026-12-06) | 2004 | 1998-09-18 | 0.46 | |
