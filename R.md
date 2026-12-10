@@ -30,7 +30,7 @@
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2198 | 1995-10-20 | Unknown | |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2244 | 1997-10-14 | Unknown | |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 1959 | 1997-10-04 | Unknown | |
-| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | Unknown | PASS (2026-12-06) | 2177 | 1994-06-09 | 2.92 (1994.3.12) | |
+| [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2177 | 1994-06-09 | 2.92 (1994.3.12) | Execution: Install_HD, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.". |
 | [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2618 | 1995-07-06 | Unknown | |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 2149 | 1998-09-24 | 1.2 | |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | PASS (2026-12-07) | PASS (2026-12-06) | 2019 | 1996-12-23 | 1.01 | |
