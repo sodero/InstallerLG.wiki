@@ -60,6 +60,10 @@ STIMP_noise/Install, InstallerLG 0092bb1. Commodore's Installer ran the script w
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SVConvert.dopus5" in line 31.".
 
+### <a name="util-virus-safe-novice"></a>Safe · Novice
+
+Safe18.0/InstallSafe, InstallerLG 7c4dce4. Both Installers stop at the same point: the console window "No xvs.library?" of the program the script starts, waiting for input. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-143415-pkg-commodore and 20261210-143617-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="comm-www-savepage-novice"></a>SavePage · Novice
 
 SavePage/Install SavePage, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:SavePage/Plugins (dir ----rwed); only in B pkg:SavePage/Plugins.info (564 bytes ----rw-d); only in B pkg:SavePage/Plugins/SavePage.awebrx (13704 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx.info (1873 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme (537 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme.info (1430 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "Install SavePage" doesn't exist in line 174.".
