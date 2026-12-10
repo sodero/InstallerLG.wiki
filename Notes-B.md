@@ -103,3 +103,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 ### <a name="dev-lib-blitz-novice"></a>blitz · Novice
 
 Blitz-0.8/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "SDK:Local/clib2/include/" in line 62.".
+
+### <a name="game-patch-boulderkithd-novice"></a>boulderkithd · Novice
+
+BoulderDash/Install_BoulderDash, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Boulder Dash disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-030651-pkg-commodore and 20261210-030833-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
