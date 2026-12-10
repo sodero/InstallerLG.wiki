@@ -20,7 +20,7 @@
 | [QMaster](http://aminet.net/mus/misc/QMaster.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 2464 | 1999-02-06 | 1.3 FULL VERSION - FREEWARE | |
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | PASS (2026-12-08) | PASS (2026-12-06) | 2264 | 1997-06-17 | 1.00B | Execution: QSendFile/Install_SendFile, InstallerLG e90b872. Both end alike and leave the same results. |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | PASS (2020-10-03) | PASS (2026-12-06) | 3246 | 1994-11-16 | Unknown | |
-| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | Unknown | PASS (2026-12-06) | 2270 | 2000-06-04 | 1.0 | |
+| [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | PASS (2026-12-10) | PASS (2026-12-06) | 2270 | 2000-06-04 | 1.0 | Execution: Quake_FIN/Asenna, InstallerLG 7c4dce4. Both end alike with nothing installed. |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | PASS (2020-08-11) | PASS (2026-12-06) | 1955 | 1998-05-16 | Unknown | |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | Unknown | PASS (2026-12-06) | 2537 | 1994-07-30 | Unknown | |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | PASS (2026-12-09) | PASS (2026-12-06) | 2274 | 2001-05-20 | V3.27 | Execution: QuickFile/Installation, InstallerLG 0092bb1. Both end alike with nothing installed. |
