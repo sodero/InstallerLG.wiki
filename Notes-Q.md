@@ -8,6 +8,10 @@ Q2_Mod_Pack_1/installer data/Mods Installer Pack 1, InstallerLG 7c4dce4. Both en
 
 installer data/Mods Installer Pack 1, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="game-shoot-q2_modpack2-novice"></a>Q2_Modpack2 · Novice
+
+Q2_Mod_Pack_2/installer data/Mods Installer Pack 2, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
 ### <a name="comm-net-qsendfile1-00b-novice"></a>QSendFile1.00B · Novice
 
 QSendFile/Install_SendFile, InstallerLG e90b872. Both end alike and leave the same results.
