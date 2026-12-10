@@ -24,6 +24,10 @@ WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 0092bb1. Both end alike wit
 
 WangiPad/Install_WangiPad, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1065 bytes). Earlier finding (InstallerLG d4ad6bc): Cause: (settooltype "DONOTWAIT" "") on an icon that already has a bare DONOTWAIT: Commodore's Installer 43.3 appends a second DONOTWAIT (14 bytes), InstallerLG finds the one there and leaves it. A probe on the rig with a copy of the icon gives the same; a tool type the icon does not have yet, and NAME=value ones, come out alike.
 
+### <a name="util-cdity-warden-novice"></a>Warden · Novice
+
+Warden/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: Warden's requester "Ram Disk: running out of space", from Warden, which the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-161259-pkg-commodore and 20261210-161644-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+
 ### <a name="comm-tcp-webftp_demo-novice"></a>WebFTP_DEMO · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".
