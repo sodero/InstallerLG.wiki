@@ -1,3 +1,5 @@
+![Test results: PASS, FAIL and Unknown per user level, tests per hour and the success rate](results.svg)
+
 *This page is updated automatically with the results of automated tests. Manual edits may be overwritten.*
 
 The primary source of installers is [Aminet](https://aminet.net). The list is updated daily. New packages with installers are added and replaced archives are tested again. Each letter page, 0–9, A .. Z, has one row per package:
@@ -70,36 +72,4 @@ Some differences are not counted, because they are not the script's doing:
 
 The date in a cell is the day of the run. The note and the commit that wrote the result name the script, the InstallerLG commit and the runs.
 
-![Test results: PASS, FAIL and Unknown per user level, tests per hour and the success rate](results.svg)
-
-The tables below show what has changed since the last test run.
-
 <!-- summary: written by the daily job, everything below is replaced -->
-
-| Testing | |
-| :-- | --: |
-| Last test run | 2026-12-12 00:05 (AAText.OS3.0.45, Novice PASS) |
-| Added or reset since then, untested | 10 |
-| InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1075 |
-
-| Untested since | Installer | Page | Syntax | Why | Downloads | Released |
-| :-- | :-- | :-- | :-- | :-- | --: | :-- |
-| 2026-12-11 | ASM-One v1.20 | [A](A) | PASS | new |  |  |
-| 2026-12-11 | Deluxe Paint IV v4.5 | [D](D) | PASS | new |  |  |
-| 2026-12-11 | edgesnap.OS4.0.55 | [E](E) | PASS | new |  |  |
-| 2026-12-11 | Helm v1.37 | [H](H) | PASS | new |  |  |
-| 2026-12-11 | Lorraine.MorphOS.1.5-14112026 | [L](L) | PASS | new |  |  |
-| 2026-12-11 | Maxon Magic v2.0 | [M](M) | PASS | new |  |  |
-| 2026-12-11 | SkinPatch.OS3.1.3 | [S](S) | PASS | new |  |  |
-| 2026-12-11 | Trasfondo.OS3.2.9.13 | [T](T) | PASS | new |  |  |
-| 2026-12-11 | tucanstudio-amiga.OS3.0.11.2 | [T](T) | PASS | new |  |  |
-| 2026-12-11 | VirusWorkshop v6.7 (1997-09-28)(Tristar & Red Sector inc) | [V](V) | PASS | new |  |  |
-
-| | Syntax | Novice | Average | Expert |
-| :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2499 | 854 | 0 |
-| FAIL | 24 | 47 | 1 | 0 |
-| Unknown | 102 | 2326 | 4017 | 4872 |
-
-Updated 2026-12-12 00:05, InstallerLG de3896e.
