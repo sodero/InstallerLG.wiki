@@ -136,7 +136,7 @@
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2884 | 1999-04-16 | 40.4 |
 | Macro68 v3.165 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2884 | 1998-12-21 | 2.6 |
-| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | PASS<br><sub>2026-12-06</sub> | Unknown<sup>[*](Notes-M#driver-audio-maestix-novice)</sup> | Unknown | Unknown | 7474 | 2021-10-24 | 42.00 |
+| [Maestix](http://aminet.net/driver/audio/Maestix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#driver-audio-maestix-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7474 | 2021-10-24 | 42.00 |
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2266 | 1995-03-27 | Unknown |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-dopus-magellaniipl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1971 | 2001-05-15 | 1.01 |
 | Magic Expansion v1.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
