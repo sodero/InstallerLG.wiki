@@ -16,7 +16,7 @@
 | EGS-ImageFX | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-E#driver-video-egsa2410classi-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7927 | 1996-01-28 | Unknown |
 | [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 4849 | 1996-12-19 | Release 9 |
-| [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 3771 | 1995-07-04 | Unknown |
+| [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 3772 | 1995-07-04 | Unknown |
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#biz-misc-elsdemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2142 | 1995-10-29 | Unknown |
 | ENLAN-DFS v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 2408 | 1997-04-02 | 2.30 |
@@ -114,7 +114,7 @@
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2136 | 1995-08-21 | 1.0 |
 | Essence Vol 1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Essence Vol 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [Etale](http://aminet.net/text/show/Etale.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 8661 | 1989-10-20 | Unknown |
+| [Etale](http://aminet.net/text/show/Etale.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 8663 | 1989-10-20 | Unknown |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2154 | 1998-04-29 | 1.0 |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2122 | 1996-12-27 | Unknown |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2148 | 1997-01-05 | Unknown |
@@ -150,19 +150,19 @@
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-21</sub> | Unknown | 2342 | 2003-05-18 | 1.10 |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#driver-net-eb920-sanaii-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9738 | 1996-10-29 | 1.23 (7.1.93) |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2292 | 1994-01-27 | Unknown |
-| [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 360 | 2026-12-09 | 0.56 |
+| [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 364 | 2026-12-09 | 0.56 |
 | edgesnap.OS4-MorphOS.0.64 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | edgesnap.OS4.0.55 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [edgesnap.aarch64-aros](http://aminet.net/util/cdity/edgesnap.aarch64-aros.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-aarch64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 360 | 2026-12-09 | 0.56 |
+| [edgesnap.aarch64-aros](http://aminet.net/util/cdity/edgesnap.aarch64-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-aarch64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 364 | 2026-12-09 | 0.56 |
 | edgesnap.aarch64-aros.0.53 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | edgesnap.aarch64-aros.0.54 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [edgesnap.i386-aros](http://aminet.net/util/cdity/edgesnap.i386-aros.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 300 | 2026-12-09 | 0.56 |
+| [edgesnap.i386-aros](http://aminet.net/util/cdity/edgesnap.i386-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 303 | 2026-12-09 | 0.56 |
 | edgesnap.i386-aros.0.53 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | edgesnap.i386-aros.0.54 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | edgesnap.m68k-amigaos.0.53beta | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | edgesnap.m68k-amigaos.0.54beta | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | edgesnap.m68k-amigaos.OS3.0.51-beta | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-x86_64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 793 | 2026-12-09 | 0.56 |
+| [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-x86_64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 797 | 2026-12-09 | 0.56 |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | PASS<br><sub>2026-12-09</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 3236 | 2008-12-06 | 6.0.1 |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-ifx-efxp161-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7335 | 1994-08-22 | Unknown |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9204 | 2011-08-05 | 0.2 |
@@ -181,11 +181,11 @@
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 10110 | 2019-01-27 | 2.01 |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2406 | 2006-02-02 | 1.2 |
 | [event12](http://aminet.net/util/cdity/event12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2252 | 1994-03-03 | Unknown |
-| [evo](http://aminet.net/dev/e/evo.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6791 | 2026-12-01 | 3.10.0 |
+| [evo](http://aminet.net/dev/e/evo.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6795 | 2026-12-01 | 3.10.0 |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-bbs-ex121kdemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2107 | 1996-07-05 | Unknown |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2221 | 1995-07-06 | Unknown |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2477 | 2000-04-16 | Unknown |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 2221 | 2015-12-26 | 53.2 |
-| [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2328 | 2002-04-28 | 0.4.3 |
+| [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2330 | 2002-04-28 | 0.4.3 |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 2514 | 2016-03-13 | Release4 |
 | [ezhome](http://aminet.net/misc/misc/ezhome.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 2397 | 2016-03-13 | 1.0 |

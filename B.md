@@ -33,7 +33,7 @@
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-demo-barkanoid2demo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 8826 | 2006-08-21 | Unknown |
 | [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-2play-battleduel1-7p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 7504 | 2001-03-20 | 1.2 |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8559 | 2001-03-03 | 1.7.105 |
-| [Beam68](http://aminet.net/util/wb/Beam68.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-B#util-wb-beam68-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 405 | 2026-12-01 | 0.7 |
+| [Beam68](http://aminet.net/util/wb/Beam68.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#util-wb-beam68-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 410 | 2026-12-01 | 0.7 |
 | Beam68-0.1.OS3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-B#util-wb-beam68-0-2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 268 | 2026-11-15 | 0.2 |
 | Beam68.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
@@ -65,7 +65,7 @@
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3140 | 1997-01-04 | 1.0 |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 20889 | 2025-06-09 | 3.122 |
 | [BobClip](http://aminet.net/dev/amos/BobClip.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2411 | 1997-07-29 | 1.34 |
-| [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 147 | 2026-12-02 | 1.0.0 |
+| [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 150 | 2026-12-02 | 1.0.0 |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-www-bookcon1-4pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2401 | 2001-04-02 | 1.0 |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2652 | 1998-12-09 | 1.4b |
 | [BootController](http://aminet.net/util/boot/BootController.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-boot-bootcontroller-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2181 | 1995-11-04 | 2.0 |
@@ -111,13 +111,13 @@
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-dtype-binarydt_39-11-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8472 | 1995-04-13 | Unknown |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-wb-binstall-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2481 | 1999-04-22 | Unknown |
 | [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-08</sub> | Unknown | 2304 | 1997-03-18 | Unknown |
-| [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 8490 | 1998-03-16 | 1.25 |
-| [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-B#comm-tcp-bitskim-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 406 | 2026-12-01 | 0.3 |
+| [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 8495 | 1998-03-16 | 1.25 |
+| [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#comm-tcp-bitskim-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 410 | 2026-12-01 | 0.3 |
 | bitskim.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | bitskim.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#dev-lib-blitz-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 12686 | 2005-05-01 | 0.8 |
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7735 | 2015-03-27 | 43.1 (05.02.1998) |
-| [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 379 | 2026-12-01 | 1.0.0 |
+| [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 384 | 2026-12-01 | 1.0.0 |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 7802 | 1999-04-02 | Unknown |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2022 | 1997-05-16 | 1.0ß |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7928 | 1996-10-10 | Unknown |
