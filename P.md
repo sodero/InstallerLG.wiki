@@ -240,7 +240,7 @@
 | [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-emu-pcxdemo21-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3962 | 1996-12-29 | Unknown |
 | [pdbmake](http://aminet.net/util/conv/pdbmake.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2092 | 2006-07-06 | 2.6.3in |
 | [pdhfic](http://aminet.net/gfx/conv/pdhfic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2352 | 2001-05-15 | 3.0 |
-| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2426 | 2009-10-12 | 3.3 |
+| [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2426 | 2009-10-12 | 3.3 |
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2695 | 2008-11-13 | 3.2 |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-pdreamhd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2352 | 1997-12-12 | Unknown |
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 3266 | 2002-08-04 | 5.7.1 |
