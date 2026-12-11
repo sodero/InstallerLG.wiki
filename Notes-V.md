@@ -8,6 +8,10 @@ Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_release ...).
 
+### <a name="util-cli-verscheck-novice"></a>VersCheck · Novice
+
+VersCheck/VersCheckInstallScript, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10.
+
 ### <a name="driver-other-videotext-novice"></a>VideoText · Novice
 
 VideoText5.41p/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:VideoText5.41p/VideoText.info (content 1747 -> 1746 bytes).
