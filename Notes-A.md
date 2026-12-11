@@ -100,6 +100,10 @@ Register line 30: the German texts break off in the middle of a string, (set cou
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="gfx-misc-amicanscan-novice"></a>AmiCanScan · Novice
+
+AmiCanScan/Install-AmiCanScan, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-net-amimatters-novice"></a>AmiMatters · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:AmiMatters/Rexx.info (content 880 -> 876 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
