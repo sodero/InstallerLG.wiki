@@ -276,6 +276,10 @@ StudioV2.13_Part_I/Install-StudioUpdate, InstallerLG de3896e. Both end alike wit
 
 StudioV2.13_Part_III/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 356.".
 
+### <a name="driver-print-studioup214c-novice"></a>StudioUp214c · Novice
+
+Studio_Update_V2.14/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 331.".
+
 ### <a name="mus-play-superplaylib31-novice"></a>SuperPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
