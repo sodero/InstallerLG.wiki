@@ -388,7 +388,7 @@ ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothin
 
 ### <a name="gfx-misc-artstudioproup-novice"></a>ArtStudioProUp · Novice
 
-ArtStudioProDisk/Install_ArtStudio, InstallerLG 7c4dce4. Both Installers stop at the same point: SAS Patch's console window "Patch failed, File not changed. Hit Return" (the script patches a file the test machine does not have). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-015216-pkg-commodore and 20261210-015600-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+ArtStudioProDisk/Install_ArtStudio, InstallerLG de3896e. Both end alike and leave the same results.
 
 ### <a name="util-wb-assignlist-novice"></a>AssignList · Novice
 
