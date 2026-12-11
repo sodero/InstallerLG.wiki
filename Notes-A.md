@@ -216,10 +216,6 @@ AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing install
 
 AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed.
 
-### <a name="disk-cdrom-amicdrom-1-15-novice"></a>AmiCDROM-1.15 · Novice
-
-AmiCDROM/AmiCDROM.Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Do you want to auto-mount CD0: during every system-start?", whose buttons (Auto-Mount, No) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-091248-pkg-commodore and 20261210-091633-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
-
 ### <a name="comm-net-amicomsys-novice"></a>AmiComSys · Novice
 
 AmiComSys/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
