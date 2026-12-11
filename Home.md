@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 10:47 (LocalePL20, Novice PASS) |
+| Last test run | 2026-12-11 10:58 (GS-FullGame01, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1218 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 3006 | 0 | 0 |
-| FAIL | 24 | 19 | 0 | 0 |
-| Unknown | 102 | 1837 | 4862 | 4862 |
+| PASS | 4736 | 2153 | 854 | 0 |
+| FAIL | 24 | 18 | 1 | 0 |
+| Unknown | 102 | 2691 | 4007 | 4862 |
 
-Updated 2026-12-11 10:47, InstallerLG de3896e.
+Updated 2026-12-11 10:58, InstallerLG de3896e.
