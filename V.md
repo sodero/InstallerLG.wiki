@@ -124,7 +124,7 @@
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2715 | 1996-05-03 | 1.33 |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-hyper-voimariini-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1936 | 1999-07-04 | 1.08 |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 4916 | 1997-05-02 | 2.70 |
-| [v2eth](http://aminet.net/driver/net/v2eth.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 373 | 2026-10-01 | 1.0 |
+| [v2eth](http://aminet.net/driver/net/v2eth.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 373 | 2026-10-01 | 1.0 |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2531 | 2001-04-26 | Unknown |
 | [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6171 | 2025-09-28 | 0.9h patch2 |
 | vbcc_bin_amigaos68k_09f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
