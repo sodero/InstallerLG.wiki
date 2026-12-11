@@ -387,7 +387,7 @@
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4164 | 1996-10-24 | Unknown |
 | [mlink132](http://aminet.net/comm/net/mlink132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2823 | 1995-04-30 | Unknown |
 | [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1946 | 2000-02-02 | 0.9a |
-| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7791 | 1996-08-10 | 1.21 |
+| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mmgr-mmgr-030-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7791 | 1996-08-10 | 1.21 |
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7555 | 1996-08-10 | 1.21 |
 | [modlist.i386-aros](http://aminet.net/util/shell/modlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2171 | 2020-12-26 | 50.4 |
 | [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-moktarhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1953 | 1998-04-13 | Unknown |

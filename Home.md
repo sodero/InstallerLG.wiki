@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 17:25 (CanonDisk398d, Novice PASS) |
+| Last test run | 2026-12-11 17:38 (mmgr-030, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1176 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2300 | 854 | 0 |
+| PASS | 4746 | 2301 | 854 | 0 |
 | FAIL | 24 | 28 | 1 | 0 |
-| Unknown | 102 | 2544 | 4017 | 4872 |
+| Unknown | 102 | 2543 | 4017 | 4872 |
 
-Updated 2026-12-11 17:25, InstallerLG de3896e.
+Updated 2026-12-11 17:38, InstallerLG de3896e.
