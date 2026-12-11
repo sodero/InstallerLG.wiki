@@ -297,5 +297,5 @@
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2309 | 1994-10-27 | Unknown |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2300 | 1998-03-16 | 1.9.16 |
 | [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4983 | 1995-11-16 | Unknown |
-| [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8061 | 1998-02-26 | 39.12 |
+| [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8061 | 1998-02-26 | 39.12 |
 | [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-22</sub> | Unknown | 7521 | 1997-07-21 | 1.33a |
