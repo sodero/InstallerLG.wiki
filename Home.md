@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 14:15 (blizzard2060systemdisk, Novice PASS) |
+| Last test run | 2026-12-11 14:39 (BlizzardVision_install, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1183 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2224 | 854 | 0 |
+| PASS | 4736 | 2225 | 854 | 0 |
 | FAIL | 24 | 25 | 1 | 0 |
-| Unknown | 102 | 2613 | 4007 | 4862 |
+| Unknown | 102 | 2612 | 4007 | 4862 |
 
-Updated 2026-12-11 14:15, InstallerLG de3896e.
+Updated 2026-12-11 14:39, InstallerLG de3896e.
