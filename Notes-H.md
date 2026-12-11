@@ -48,6 +48,10 @@ Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different resu
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-misc-hexsee_os4-novice"></a>HexSee_OS4 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 1928 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="hisoft-basic-v2-00-syntax"></a>HiSoft BASIC v2.00 · Syntax
 
 Install_HiSoft_Basic_2 line 141: unexpected SYM, expecting '(' or ')' at '@LQ'.
