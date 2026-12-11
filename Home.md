@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 16:32 (CyberVisionPPC_install, Novice PASS) |
+| Last test run | 2026-12-11 16:33 (Runner12, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1180 |
@@ -100,4 +100,4 @@ The tables below show what has changed since the last test run.
 | FAIL | 24 | 27 | 1 | 0 |
 | Unknown | 102 | 2560 | 4017 | 4872 |
 
-Updated 2026-12-11 16:32, InstallerLG de3896e.
+Updated 2026-12-11 16:33, InstallerLG de3896e.

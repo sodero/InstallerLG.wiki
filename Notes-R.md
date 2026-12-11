@@ -64,7 +64,7 @@ RoboticsDP/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different 
 
 ### <a name="util-wb-runner12-novice"></a>Runner12 · Novice
 
-Runner1.2/Install-Script, InstallerLG 7c4dce4. Both Installers stop at the same point: the requester "Runner ist Shareware..." of the program the script starts, waiting for OK. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-142210-pkg-commodore and 20261210-142413-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+Both stop at the same point with the same files. At its end the script starts the program it installed, (run "Runner") (line 306), which stays running (its screen title "Runner Waiting..."), so neither Installer gets to the end before the run times out (100 s).
 
 ### <a name="util-dir-rushpch2-novice"></a>RushPch2 · Novice
 
