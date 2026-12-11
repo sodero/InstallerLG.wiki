@@ -87,7 +87,7 @@
 | CanonDisk v3.98 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.99 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8437 | 1998-12-09 | 3.98d |
-| [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8462 | 1998-03-14 | Unknown |
+| [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-print-canonst216up-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8462 | 1998-03-14 | Unknown |
 | [CanonSt221Up](http://aminet.net/driver/print/CanonSt221Up.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7953 | 1998-12-08 | Unknown |
 | [CatEdit1_2b](http://aminet.net/dev/misc/CatEdit1_2b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3406 | 1995-03-28 | Unknown |
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 4618 | 1997-12-24 | Unknown |
