@@ -112,6 +112,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-net-aminetxduo-1-0-0-rc1-novice"></a>AmiNetXDuo-1.0.0-rc1 · Novice
+
+AmiNetXDuo/Install-AmiNetXDuo, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-cdity-amisnip-novice"></a>AmiSnip · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
