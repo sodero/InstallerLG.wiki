@@ -184,7 +184,7 @@
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1846 | 1997-06-06 | 1.3 |
 | [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 561 | 2026-11-02 | 3.2 |
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-edit-prismarecskins-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 433 | 2026-11-02 | 1.0 |
-| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2353 | 1997-02-13 | 3.1 |
+| [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2353 | 1997-02-13 | 3.1 |
 | ProCONTROL v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-bbs-proguidelist-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1881 | 1996-08-14 | 1.3 |
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | FAIL<sup>[*](Notes-P#util-misc-propassword-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2105 | 1999-09-20 | Unknown |
