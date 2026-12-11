@@ -8,7 +8,7 @@
 | [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-emu-ldba1-30-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2216 | 2025-06-24 | 1.30 |
 | [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 3405 | 1998-11-07 | 3.20 |
 | LHArchiver_1.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2702 | 2026-03-22 | 1.15 |
+| [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2702 | 2026-03-22 | 1.15 |
 | [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3545 | 2026-03-22 | 1.15 |
 | [LHArchiver_OS3_FPU](http://aminet.net/util/arc/LHArchiver_OS3_FPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 791 | 2026-03-22 | 1.15 |
 | [LHArchiver_OS4](http://aminet.net/util/arc/LHArchiver_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2679 | 2026-03-22 | 1.15 |
