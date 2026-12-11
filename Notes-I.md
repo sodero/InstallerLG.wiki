@@ -8,6 +8,10 @@ ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with no
 
 ICFDesert_fix/Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="driver-other-ics101-novice"></a>ICS101 · Novice
+
+ICS/Install-ICS, InstallerLG de3896e. Both end alike and leave the same results.
+
 ### <a name="driver-other-ics-novice"></a>ICS · Novice
 
 ICS/Install-ICS, InstallerLG de3896e. Both end alike and leave the same results.
