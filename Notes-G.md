@@ -148,6 +148,10 @@ Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.".
 
+### <a name="driver-input-gb_mac-novice"></a>gb_mac · Novice
+
+gb_mac/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gb_mac_ISO-8859-15" in line 5.".
+
 ### <a name="text-dtp-ghostscriptinstaller-novice"></a>ghostscriptinstaller · Novice
 
 GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Ghostscript (dir ----rwed); changed System:S/user-startup (content 1276 -> 1473 bytes); only in B assign gs870: System:Ghostscript; only in B assign gs: System:Ghostscript.
