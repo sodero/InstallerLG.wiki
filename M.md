@@ -414,7 +414,7 @@
 | [muchmore46](http://aminet.net/text/show/muchmore46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5681 | 1995-03-13 | Unknown |
 | [mui20usr](http://aminet.net/dev/mui/mui20usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3050 | 2020-07-25 | 2.0 |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mui36loc-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2330 | 1996-10-16 | Unknown |
-| [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2634 | 1996-12-10 | Unknown |
+| [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-libs-mui36loc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2634 | 1996-12-10 | Unknown |
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 73525 | 1997-02-15 | 3.8 |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2487 | 1994-10-01 | Unknown |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muibwmiamipane-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2293 | 2002-04-23 | Unknown |
