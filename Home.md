@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 16:50 (CanDo v2.51, Novice PASS) |
+| Last test run | 2026-12-11 16:50 (A4091 SCSI Controller Install Disk, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1179 |
+| Added or reset in the last 30 days, untested | 1178 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2290 | 854 | 0 |
+| PASS | 4746 | 2291 | 854 | 0 |
 | FAIL | 24 | 27 | 1 | 0 |
-| Unknown | 102 | 2555 | 4017 | 4872 |
+| Unknown | 102 | 2554 | 4017 | 4872 |
 
 Updated 2026-12-11 16:50, InstallerLG de3896e.
