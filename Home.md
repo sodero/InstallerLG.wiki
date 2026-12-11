@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 21:08 (raystorm_ppc, Novice PASS) |
+| Last test run | 2026-12-11 21:14 (rman-3.3.i386-aros, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1109 |
+| Added or reset in the last 30 days, untested | 1108 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2393 | 854 | 0 |
+| PASS | 4746 | 2394 | 854 | 0 |
 | FAIL | 24 | 42 | 1 | 0 |
-| Unknown | 102 | 2437 | 4017 | 4872 |
+| Unknown | 102 | 2436 | 4017 | 4872 |
 
-Updated 2026-12-11 21:08, InstallerLG de3896e.
+Updated 2026-12-11 21:14, InstallerLG de3896e.

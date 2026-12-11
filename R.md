@@ -150,7 +150,7 @@
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2423 | 1997-01-17 | Unknown |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 3188 | 2019-02-14 | 2.3 |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#disk-cdrom-rexxcd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2096 | 1999-01-01 | 1.4 |
-| [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1978 | 2021-02-07 | 3.3 |
+| [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1978 | 2021-02-07 | 3.3 |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5067 | 2008-01-03 | 23.2 |
 | [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2471 | 2005-02-18 | 3.0 |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#mus-midi-rolandjv1080-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2116 | 1999-07-28 | 1.347 |
