@@ -292,7 +292,7 @@
 | [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3003 | 2006-01-23 | Unknown |
 | [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2778 | 2006-01-23 | Unknown |
 | [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2888 | 2006-01-23 | Unknown |
-| [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2735 | 2006-01-23 | Unknown |
+| [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2735 | 2006-01-23 | Unknown |
 | [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2977 | 2006-01-23 | Unknown |
 | [StormMesa_Demos3PPC](http://aminet.net/util/libs/StormMesa_Demos3PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2714 | 2006-01-23 | Unknown |
 | [StormMesa_Demos468K](http://aminet.net/util/libs/StormMesa_Demos468K.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2914 | 2006-01-23 | Unknown |
