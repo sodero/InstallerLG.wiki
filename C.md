@@ -231,7 +231,7 @@
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-22</sub> | Unknown | 2429 | 1996-06-23 | Unknown |
 | [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybergraphx_4-3r3_grex-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8080 | 2008-12-05 | 42.7/r3 |
 | [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-22</sub> | Unknown | 7212 | 2000-01-04 | 0.5.1 |
-| [Cybervision64_install.adf](http://aminet.net/driver/video/Cybervision64_install.adf) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 6829 | 2020-05-16 | Unknown |
+| [Cybervision64_install.adf](http://aminet.net/driver/video/Cybervision64_install.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6829 | 2020-05-16 | Unknown |
 | [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2690 | 2005-04-20 | 1.78 |
 | [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4008 | 2005-04-20 | 1.78 |
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2639 | 1998-12-31 | 1.78 |
