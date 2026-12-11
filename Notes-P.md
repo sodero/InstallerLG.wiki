@@ -176,6 +176,10 @@ PinballDreams/Install-Pinball, InstallerLG 0092bb1. Both end alike and leave the
 
 3.1Beta2/Install-Beta2, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-pgs31b23-novice"></a>pgs31b23 · Novice
+
+3.1beta2/Install-Beta2, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-pgs31b24-novice"></a>pgs31b24 · Novice
 
 3.1beta2/Install-Beta2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

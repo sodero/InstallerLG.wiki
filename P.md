@@ -253,7 +253,7 @@
 | [pgs31_i2](http://aminet.net/text/dtp/pgs31_i2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31_i2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2195 | 1996-11-11 | Unknown |
 | [pgs31_i3](http://aminet.net/text/dtp/pgs31_i3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31_i3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2008 | 1996-11-11 | Unknown |
 | [pgs31b21](http://aminet.net/text/dtp/pgs31b21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31b21-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1944 | 1996-07-22 | Unknown |
-| [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2013 | 1996-07-22 | Unknown |
+| [pgs31b23](http://aminet.net/text/dtp/pgs31b23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31b23-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2013 | 1996-07-22 | Unknown |
 | [pgs31b24](http://aminet.net/text/dtp/pgs31b24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31b24-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2013 | 1996-07-22 | Unknown |
 | [pgs31b25](http://aminet.net/text/dtp/pgs31b25.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31b25-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2081 | 1996-08-07 | Unknown |
 | [pgs31b41](http://aminet.net/text/dtp/pgs31b41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31b41-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1989 | 1996-08-17 | Unknown |
