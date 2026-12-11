@@ -128,7 +128,7 @@
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-bfont-tupelo_fonts-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2754 | 1994-04-09 | Unknown |
 | TurboCalc v3.5 (1995)(Scatztruhe) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | TurboCalc v3.5 (1995)(Schatztruhe)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4436 | 1997-01-29 | Unknown |
+| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc401-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4436 | 1997-01-29 | Unknown |
 | [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3914 | 1997-03-12 | Unknown |
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4077 | 1997-04-23 | Unknown |
 | [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3448 | 1997-08-07 | Unknown |
