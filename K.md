@@ -6,7 +6,7 @@
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAIL<sup>[*](Notes-K#gfx-fract-kfrac50-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2118 | 1996-08-27 | Unknown |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | Unknown | 2471 | 1996-03-08 | Unknown |
 | [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 663 | 2026-10-10 | 1.0 |
-| [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#misc-emu-kvicer2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 627 | 2026-10-27 | 2.0 |
+| [KVICEr2](http://aminet.net/misc/emu/KVICEr2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 627 | 2026-10-27 | 2.0 |
 | [KVICEr4](http://aminet.net/misc/emu/KVICEr4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#misc-emu-kvicer4-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 616 | 2026-10-31 | 4.0 |
 | [KViceItaCat](http://aminet.net/misc/emu/KViceItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 161 | 2026-11-24 | 1.0 |
 | [KeepAlive](http://aminet.net/comm/tcp/KeepAlive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 2379 | 2002-06-10 | Unknown |
