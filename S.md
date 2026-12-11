@@ -450,7 +450,7 @@
 | [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2572 | 2009-08-11 | 52.2 |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2770 | 1997-03-02 | Unknown |
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2122 | 2005-02-18 | 2.0 |
-| [sv128e](http://aminet.net/dev/debug/sv128e.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2409 | 1997-05-17 | Unknown |
+| [sv128e](http://aminet.net/dev/debug/sv128e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2409 | 1997-05-17 | Unknown |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2500 | 2008-11-24 | 52.1 |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2192 | 1997-10-07 | Unknown |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2250 | 1998-02-23 | Unknown |
