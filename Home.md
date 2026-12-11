@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 14:06 (Zeus_BBS_release_1.7, Novice FAIL) |
+| Last test run | 2026-12-11 14:06 (Zune68, Novice FAIL) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1187 |
+| Added or reset in the last 30 days, untested | 1186 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -95,7 +95,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4736 | 2215 | 854 | 0 |
-| FAIL | 24 | 24 | 1 | 0 |
-| Unknown | 102 | 2623 | 4007 | 4862 |
+| FAIL | 24 | 25 | 1 | 0 |
+| Unknown | 102 | 2622 | 4007 | 4862 |
 
 Updated 2026-12-11 14:06, InstallerLG de3896e.
