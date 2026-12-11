@@ -1,7 +1,7 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
 | D-Access v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2637 | 2000-10-24 | Unknown |
+| [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2637 | 2000-10-24 | Unknown |
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8371 | 1999-05-22 | Unknown |
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-02-21</sub> | Unknown | Unknown | 2581 | 2020-02-10 | 1.0 |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2098 | 2000-05-12 | 1.8.16 |
