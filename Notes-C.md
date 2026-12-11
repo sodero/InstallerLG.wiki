@@ -92,6 +92,10 @@ InstallCNet, InstallerLG 7c4dce4. Both Installers stop at the same point: the re
 
 CobbWeb_Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CobbWeb:CobbWeb" in line 744.".
 
+### <a name="dev-misc-codecraft-adf-novice"></a>Codecraft.adf · Novice
+
+Install, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="comm-irc-codesets-amirc-novice"></a>Codesets-AmIRC · Novice
 
 run with APPNAME Codesets, from the script icon's tool type (the script builds file names from @app-name). AmIRC is not installed, so @default-dest (getenv Vapor/AmIRC_LASTUSEDDIR) is empty and the copylib destination is the package's own Plugins drawer, where Codesets.AmIPlug already is: neither Installer changed it. Both write, run and delete T:UpdateAmirc.rexx; same results. Hidden by that: the copylib source differs, since (database "cpu") is "68030" vs "M68030" on the rig (see acuseeme2_02), so (= (database "cpu") "68030") picks Codesets.AmIPlug_020 with Commodore's Installer and Codesets.AmIPlug with InstallerLG. Commodore's Installer also writes RAM:install.log, not counted: its own log (it ignores LOGFILE once a script sets @default-dest).

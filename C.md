@@ -129,7 +129,7 @@
 | Cocolino PS-2 Mouse Interface v1.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Cocolino PS-2 Mouse Interface v1.3c | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Codecraft v1.15 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [Codecraft.adf](http://aminet.net/dev/misc/Codecraft.adf) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 2747 | 2025-04-05 | 1.16 |
+| [Codecraft.adf](http://aminet.net/dev/misc/Codecraft.adf) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#dev-misc-codecraft-adf-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2747 | 2025-04-05 | 1.16 |
 | [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-irc-codesets-amirc-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 658 | 2026-04-21 | 1.3 |
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-misc-collector3-5pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1964 | 2001-06-01 | 1.0 |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1991 | 1998-03-14 | 3.3 |
