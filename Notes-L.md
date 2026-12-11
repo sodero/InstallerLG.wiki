@@ -76,6 +76,10 @@ Lupa-1.1.12/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different
 
 LeXiCoN/Install-Lexicon, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Vent.AMIRX" in line 109.".
 
+### <a name="dev-lib-libffi_os4-novice"></a>libffi_os4 · Novice
+
+libffi/Install-OS4, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
+
 ### <a name="dev-lib-libiconv_so-novice"></a>libiconv_so · Novice
 
 libiconv-1.13.1/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 16.".
