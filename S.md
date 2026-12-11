@@ -267,7 +267,7 @@
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2220 | 1999-03-08 | 1.8 |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2120 | 1996-03-29 | 1.45 |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-boot-startupctrl233-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2216 | 1998-09-19 | V2.33 |
-| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2190 | 1995-02-07 | Unknown |
+| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-startupmngr12-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2190 | 1995-02-07 | Unknown |
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2205 | 1997-10-23 | 2.1a (minor update) |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2488 | 1997-11-18 | 40.1 |
 | [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2161 | 1995-04-11 | Unknown |
