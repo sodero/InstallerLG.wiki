@@ -600,7 +600,7 @@
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6783 | 2026-08-01 | 4.1 |
 | [aview](http://aminet.net/util/misc/aview.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3238 | 2001-11-11 | Unknown |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2326 | 1997-04-09 | Unknown |
-| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4228 | 2006-12-06 | 0.1 |
+| [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb-3-5-08-plugins-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4228 | 2006-12-06 | 0.1 |
 | [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb3-5-09_68k_20070721-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 5552 | 2020-07-25 | 3.5.09 |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3484 | 2005-02-23 | 3.5.05 |
 | [awebjfif68020](http://aminet.net/comm/www/awebjfif68020.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-30</sub> | Unknown | 2602 | 2002-02-17 | 1.10 |
