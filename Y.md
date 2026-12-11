@@ -8,7 +8,7 @@
 | [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6801 | 2014-04-19 | 2.9p1 |
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8437 | 2014-04-19 | 2.9p1 |
 | [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7110 | 2014-04-19 | 2.9p1 |
-| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7043 | 2014-04-19 | 2.9p1 |
+| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7043 | 2014-04-19 | 2.9p1 |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2410 | 2001-04-18 | 1.0 |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2509 | 2002-07-13 | 1.0 |
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2807 | 2002-05-11 | 2.7 |
