@@ -104,6 +104,10 @@ eTeacher-GermanManualUpd/UpdateETeacher_DEHandbook, InstallerLG de3896e. Both en
 
 eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-cdity-edgesnap-aarch64-aros-novice"></a>edgesnap.aarch64-aros · Novice
+
+EdgeSnap/Install.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-ifx-efxp161-novice"></a>efxp161 · Novice
 
 EFX_Patch/Install-Patch, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
