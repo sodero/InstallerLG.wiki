@@ -146,6 +146,10 @@ UpdateTwist2, InstallerLG de3896e. Both end alike with nothing installed.
 
 TyxX1_1/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:TyxX" in line 26.".
 
+### <a name="driver-input-tabbycontrol-novice"></a>tabbycontrol · Novice
+
+TabbyControl/Install-TABBY, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TabbyControl:" in line 31.".
+
 ### <a name="game-patch-tangramhd-novice"></a>tangramhd · Novice
 
 Tangram/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.".
