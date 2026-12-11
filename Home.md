@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 18:40 (muicd, Novice PASS) |
+| Last test run | 2026-12-11 18:40 (ProPassWord, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1166 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2320 | 854 | 0 |
+| PASS | 4746 | 2321 | 854 | 0 |
 | FAIL | 24 | 34 | 1 | 0 |
-| Unknown | 102 | 2518 | 4017 | 4872 |
+| Unknown | 102 | 2517 | 4017 | 4872 |
 
 Updated 2026-12-11 18:40, InstallerLG de3896e.

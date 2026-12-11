@@ -187,7 +187,7 @@
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2353 | 1997-02-13 | 3.1 |
 | ProCONTROL v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ProGuideList](http://aminet.net/comm/bbs/ProGuideList.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-bbs-proguidelist-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1881 | 1996-08-14 | 1.3 |
-| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | FAIL<sup>[*](Notes-P#util-misc-propassword-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2105 | 1999-09-20 | Unknown |
+| [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | FAIL<sup>[*](Notes-P#util-misc-propassword-syntax)</sup><br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-propassword-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2105 | 1999-09-20 | Unknown |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 1937 | 1997-12-21 | ProRen V2.02 |
 | ProTracker v3.32 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ProTracker v3.33 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
