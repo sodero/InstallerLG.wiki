@@ -32,6 +32,10 @@ Wave-GL_68K/Wave-Script, InstallerLG de3896e. InstallerLG fails with a Software 
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
 
+### <a name="biz-dbase-sqlman-novice"></a>SQLMan · Novice
+
+SQLMan/Install_SQLMan, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:SQLMan/Examples.info (content 564 -> 11420 bytes).
+
 ### <a name="game-patch-st25th-patch-novice"></a>ST25th-Patch · Novice
 
 ST25-Patch/Install-Patch, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

@@ -55,7 +55,7 @@
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2410 | 1997-08-16 | Unknown |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-splaylib31-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2357 | 1994-12-02 | Unknown |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2344 | 2000-03-02 | Unknown |
-| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5580 | 2025-02-16 | 0.6 |
+| [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#biz-dbase-sqlman-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 5580 | 2025-02-16 | 0.6 |
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2045 | 1998-04-14 | Unknown |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2215 | 1999-03-03 | 6.1c |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6380 | 1996-01-15 | 2.10b |
