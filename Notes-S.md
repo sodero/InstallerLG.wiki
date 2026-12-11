@@ -284,6 +284,10 @@ Studio_Update_V2.14/Install-StudioUpdate, InstallerLG de3896e. Both end alike wi
 
 Studio_Update_V2.15c/Install-StudioUpdate, InstallerLG de3896e. Both end alike and leave the same results.
 
+### <a name="driver-print-studioupv216c-novice"></a>StudioUpV216c · Novice
+
+Studio_Update_V2.16c/Install-StudioUpdate, InstallerLG de3896e. Both end alike and leave the same results.
+
 ### <a name="mus-play-superplaylib31-novice"></a>SuperPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".

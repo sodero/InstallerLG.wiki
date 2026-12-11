@@ -321,7 +321,7 @@
 | [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioup213iii-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 5921 | 1997-05-30 | Unknown |
 | [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioup214c-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 5879 | 1997-05-30 | Unknown |
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioupv215c-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6485 | 1998-12-10 | Unknown |
-| [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6132 | 1998-12-12 | Unknown |
+| [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioupv216c-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6132 | 1998-12-12 | Unknown |
 | [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5859 | 1998-12-08 | Unknown |
 | [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2159 | 1996-12-29 | Unknown |
 | [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2153 | 1997-12-03 | Unknown |
