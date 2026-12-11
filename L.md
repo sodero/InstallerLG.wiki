@@ -71,7 +71,7 @@
 | LumiGram.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 874 | 2026-12-06 | 0.5 |
+| [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 874 | 2026-12-06 | 0.5 |
 | LumiGram_MOS.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram_MOS.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram_MOS.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
