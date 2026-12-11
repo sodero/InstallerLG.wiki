@@ -334,6 +334,10 @@ pOS_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the re
 
 ProPoint/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
 
+### <a name="driver-net-prism2v2-novice"></a>prism2v2 · Novice
+
+prism2v2/Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-bbs-propoint224-novice"></a>propoint224 · Novice
 
 ProPoint/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
