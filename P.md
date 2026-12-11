@@ -178,7 +178,7 @@
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4268 | 2000-01-22 | 2.1.911 |
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1922 | 1996-09-03 | Unknown |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8591 | 2020-10-21 | 6.37 |
-| [PreludeSoftwareBundleV4](http://aminet.net/driver/audio/PreludeSoftwareBundleV4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4277 | 2024-05-27 | 4.1 |
+| [PreludeSoftwareBundleV4](http://aminet.net/driver/audio/PreludeSoftwareBundleV4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#driver-audio-preludesoftwarebundlev4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4277 | 2024-05-27 | 4.1 |
 | Presentation Master v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 523 | 2026-08-13 | 0.1 |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1846 | 1997-06-06 | 1.3 |
