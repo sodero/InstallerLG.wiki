@@ -78,7 +78,7 @@
 | LumiGram_OS4.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram_OS4.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram_OS4.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [LumiJPEG](http://aminet.net/util/dtype/LumiJPEG.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 50 | 2026-12-09 | 50.1 |
+| [LumiJPEG](http://aminet.net/util/dtype/LumiJPEG.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 50 | 2026-12-09 | 50.1 |
 | [LumiPNG](http://aminet.net/util/dtype/LumiPNG.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 48 | 2026-12-09 | 50.1 |
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1467 | 2026-09-17 | 1.5 |
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 477 | 2026-11-09 | 1.4 |
