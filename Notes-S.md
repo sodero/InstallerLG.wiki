@@ -88,6 +88,10 @@ Scalos_Info/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
 Scalos_Rename/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Rename.module" in line 54.".
 
+### <a name="driver-other-scantrax-novice"></a>ScanTrax · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed pkg:ScanTrax/ScanTrax/ScanTrax.info (content 3164 -> 3164 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="game-strat-schlachtfeld-novice"></a>Schlachtfeld · Novice
 
 Schlachtfeld/Installieren, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
