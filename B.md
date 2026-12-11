@@ -72,7 +72,7 @@
 | [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-boot-bootdockv2-06-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2144 | 1998-05-08 | 2.06 (German only) |
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2054 | 1997-09-08 | 2.0 |
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2166 | 1996-06-15 | Unknown |
-| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-boot-bootman11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2778 | 1993-11-22 | Unknown |
+| [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2778 | 1993-11-22 | Unknown |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2774 | 2001-11-06 | 1.2 |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2414 | 1994-03-08 | Unknown |
 | BootUte v2.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
