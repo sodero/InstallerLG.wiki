@@ -64,6 +64,10 @@ PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing install
 
 PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="personal-paint-v6-4-1995-cloanto-novice"></a>Personal Paint v6.4 (1995)(Cloanto) · Novice
+
+Two disks; the script, PP_Locale/InstallPPaint, is on disk 2 (PPaint_2). InstallerLG stops at the end with the script's (onerror) message ("An error interrupted the installation procedure..."), where Commodore's Installer 43.3 completes. The last step is (run "SYS:System/FixFonts >NIL: <NIL:"): Commodore's run rewrites the system's .font files there (FixFonts ran), InstallerLG's leaves them untouched, and the rest of what both installed is the same. So the error is at that (run).
+
 ### <a name="biz-dbase-phonemaster-novice"></a>Phonemaster · Novice
 
 Broken beyond the scope of this table.

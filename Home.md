@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 16:50 (A4091 SCSI Controller Install Disk, Novice PASS) |
+| Last test run | 2026-12-11 16:50 (Personal Paint v6.4 (1995)(Cloanto), Novice FAIL) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1178 |
+| Added or reset in the last 30 days, untested | 1177 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -97,7 +97,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4746 | 2291 | 854 | 0 |
-| FAIL | 24 | 27 | 1 | 0 |
-| Unknown | 102 | 2554 | 4017 | 4872 |
+| FAIL | 24 | 28 | 1 | 0 |
+| Unknown | 102 | 2553 | 4017 | 4872 |
 
 Updated 2026-12-11 16:50, InstallerLG de3896e.
