@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 15:48 (openpci-rtl8029, Novice PASS) |
+| Last test run | 2026-12-11 15:49 (PrismaMegamixNG, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1175 |
+| Added or reset in the last 30 days, untested | 1174 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2260 | 854 | 0 |
+| PASS | 4736 | 2261 | 854 | 0 |
 | FAIL | 24 | 27 | 1 | 0 |
-| Unknown | 102 | 2575 | 4007 | 4862 |
+| Unknown | 102 | 2574 | 4007 | 4862 |
 
-Updated 2026-12-11 15:48, InstallerLG de3896e.
+Updated 2026-12-11 15:49, InstallerLG de3896e.

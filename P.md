@@ -182,7 +182,7 @@
 | Presentation Master v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PrintTools](http://aminet.net/comm/misc/PrintTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 523 | 2026-08-13 | 0.1 |
 | [PrinterSpooler](http://aminet.net/text/print/PrinterSpooler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1846 | 1997-06-06 | 1.3 |
-| [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 561 | 2026-11-02 | 3.2 |
+| [PrismaMegamixNG](http://aminet.net/driver/audio/PrismaMegamixNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 561 | 2026-11-02 | 3.2 |
 | [PrismaRecSkins](http://aminet.net/mus/edit/PrismaRecSkins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-edit-prismarecskins-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 433 | 2026-11-02 | 1.0 |
 | [ProBench3-9](http://aminet.net/driver/video/ProBench3-9.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2353 | 1997-02-13 | 3.1 |
 | ProCONTROL v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
