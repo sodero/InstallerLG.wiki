@@ -80,6 +80,10 @@ InstallerLG-1.0.3/dist/InstallerLG installer, InstallerLG 570290d. Both end alik
 
 Install line 252: Undefined function, at the top level so always executed at 'swing'. (+1 more)
 
+### <a name="util-sys-installer-novice"></a>Installer · Novice
+
+Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/installer (content 109956 -> 325668 bytes); only in B System:C/Installer_Classic (109956 bytes ----rwed); only in B System:Tools/Installer.info (14065 bytes ----rwed).
+
 ### <a name="biz-dbase-intuidex22-novice"></a>IntuiDex22 · Novice
 
 IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed.
