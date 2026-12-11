@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 18:48 (AmiSSL-v5-OS4, Novice PASS) |
+| Last test run | 2026-12-11 18:49 (AmiSSL-v6-OS4, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1164 |
+| Added or reset in the last 30 days, untested | 1163 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2323 | 854 | 0 |
+| PASS | 4746 | 2324 | 854 | 0 |
 | FAIL | 24 | 36 | 1 | 0 |
-| Unknown | 102 | 2513 | 4017 | 4872 |
+| Unknown | 102 | 2512 | 4017 | 4872 |
 
-Updated 2026-12-11 18:48, InstallerLG de3896e.
+Updated 2026-12-11 18:49, InstallerLG de3896e.
