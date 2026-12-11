@@ -140,6 +140,10 @@ GolDICE/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
 
 Rozpakuj line 215: one ')' too many.
 
+### <a name="biz-misc-golem-novice"></a>Golem · Novice
+
+GolemInstall/Rozpakuj, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10.
+
 ### <a name="comm-cnet-greed2_1-novice"></a>Greed2_1 · Novice
 
 Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
