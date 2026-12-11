@@ -3,7 +3,7 @@
 | [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#misc-emu-yag_genesis-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3236 | 2001-05-28 | 1.0 |
 | [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7634 | 1999-01-10 | 1.3.5 |
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8117 | 1999-07-12 | 2.0 (Release 2) |
-| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6958 | 2014-04-19 | 2.9p1 |
+| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6958 | 2014-04-19 | 2.9p1 |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6780 | 2014-04-19 | 2.9p1 |
 | [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6801 | 2014-04-19 | 2.9p1 |
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8437 | 2014-04-19 | 2.9p1 |
