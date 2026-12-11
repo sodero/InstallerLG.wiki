@@ -51,7 +51,7 @@
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2054 | 1995-04-12 | Unknown |
 | [xpkL2XZ](http://aminet.net/util/pack/xpkL2XZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-pack-xpkl2xz-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2212 | 2014-09-29 | 1.1 |
 | [xpkLZ40](http://aminet.net/util/pack/xpkLZ40.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 2167 | 2014-10-14 | 1.1 |
-| [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11240 | 2014-09-14 | 2.1 |
+| [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-X#util-pack-xpksqsh_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 11240 | 2014-09-14 | 2.1 |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 18167 | 2000-12-11 | 5.2a |
 | [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-dtype-xpm-dt-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2950 | 2000-03-28 | 43.2 |
 | [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2766 | 1995-02-04 | Unknown |

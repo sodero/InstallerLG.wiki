@@ -56,6 +56,10 @@ xfile/Install-XFile, InstallerLG 0092bb1. Both end alike and leave the same resu
 
 xpkL2XZ/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-pack-xpksqsh_os4-novice"></a>xpkSQSH_OS4 · Novice
+
+xpkSQSH/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Libs/Compressors (dir ----rwed); only in B System:Libs/Compressors/xpkSQSH.library (7180 bytes ----rwed).
+
 ### <a name="util-dtype-xpm-dt-novice"></a>xpm-dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).

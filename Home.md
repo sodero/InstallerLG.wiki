@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 22:25 (zmakebas.i386-aros, Novice PASS) |
+| Last test run | 2026-12-11 22:25 (xpkSQSH_OS4, Novice FAIL) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1090 |
@@ -97,7 +97,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4746 | 2461 | 854 | 0 |
-| FAIL | 24 | 44 | 1 | 0 |
-| Unknown | 102 | 2367 | 4017 | 4872 |
+| FAIL | 24 | 45 | 1 | 0 |
+| Unknown | 102 | 2366 | 4017 | 4872 |
 
 Updated 2026-12-11 22:25, InstallerLG de3896e.
