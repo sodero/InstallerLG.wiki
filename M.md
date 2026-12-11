@@ -337,7 +337,7 @@
 | [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2183 | 1997-05-06 | Unknown |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-news-mnews1-4b_rel3-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 7321 | 1998-06-15 | Unknown |
 | [mSQL-20101-bas](http://aminet.net/biz/dbase/mSQL-20101-bas.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-22</sub> | Unknown | 2853 | 1999-06-10 | 2.0.10.1 |
-| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2371 | 1999-06-10 | 2.0.10.1 |
+| [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#biz-dbase-msql-20101-upd-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2371 | 1999-06-10 | 2.0.10.1 |
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 2027 | 1996-02-10 | Unknown |
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-16</sub> | Unknown | 7756 | 2006-03-25 | 2.0 |
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-M#util-arc-mads1_5-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2652 | 1997-09-13 | Unknown |
