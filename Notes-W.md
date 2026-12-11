@@ -28,7 +28,7 @@ WangiPad/Install_WangiPad, InstallerLG 7f58a2b. Both finish (rc 0) but leave dif
 
 ### <a name="util-cdity-warden-novice"></a>Warden · Novice
 
-Warden/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: Warden's requester "Ram Disk: running out of space", from Warden, which the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-161259-pkg-commodore and 20261210-161644-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+RAM:T/Warden.log differs in content (same size): Warden, started by the script, writes it as it runs, and two runs of Commodore's Installer differ the same way. Apart from that, same results apart from known differences, not counted (the user, 2026-12-08): two Warden.guide.info icons that differ only by an empty tool-type list.
 
 ### <a name="demo-mag-warriorsinn12-dms-novice"></a>WarriorsInn12.dms · Novice
 

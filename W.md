@@ -18,7 +18,7 @@
 | [WWWworkbenchAW](http://aminet.net/comm/www/WWWworkbenchAW.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-wwwworkbenchaw-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2598 | 1998-10-07 | 2.1 |
 | [Wallchop](http://aminet.net/comm/irc/Wallchop.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-19</sub> | Unknown | 2255 | 2003-11-09 | 3.2 |
 | [WangiPad](http://aminet.net/util/wb/WangiPad.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-W#util-wb-wangipad-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2528 | 1995-03-14 | 1.16 |
-| [Warden](http://aminet.net/util/cdity/Warden.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-cdity-warden-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 309 | 2026-10-22 | 1.0 |
+| [Warden](http://aminet.net/util/cdity/Warden.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-cdity-warden-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 309 | 2026-10-22 | 1.0 |
 | [Warhammer](http://aminet.net/game/role/Warhammer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2164 | 1997-01-16 | Unknown |
 | [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3753 | 2001-04-07 | Unknown |
 | [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7562 | 2002-10-13 | Unknown |
