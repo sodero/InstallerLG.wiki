@@ -217,7 +217,7 @@
 | CyberGraphX v3 - CyberVisionPPC v2.8 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybergraphx3-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9704 | 2008-12-05 | 41.22/r71 |
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybergraphx_4-3rc4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8465 | 2008-12-05 | 42.7/r4 |
-| [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9038 | 2008-12-05 | 42.7/r5 |
+| [CyberGraphX_4.3rc5](http://aminet.net/driver/video/CyberGraphX_4.3rc5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybergraphx_4-3rc5-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9038 | 2008-12-05 | 42.7/r5 |
 | [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9456 | 2008-12-05 | 42.7/r6 |
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2684 | 1998-01-23 | 1.4 |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-role-cyberspc-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2268 | 1996-04-20 | Unknown |
