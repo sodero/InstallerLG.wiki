@@ -407,7 +407,7 @@
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2410 | 1996-01-23 | 37.51 |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smail2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1981 | 1993-12-02 | Unknown |
 | [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smailsr2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1979 | 1993-12-02 | Unknown |
-| [smb2fs.i386-aros](http://aminet.net/disk/misc/smb2fs.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2492 | 2025-06-27 | 53.10 |
+| [smb2fs.i386-aros](http://aminet.net/disk/misc/smb2fs.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2492 | 2025-06-27 | 53.10 |
 | [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9456 | 2025-06-27 | 53.10 |
 | [smb2fs.x86_64-aros](http://aminet.net/disk/misc/smb2fs.x86_64-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 729 | 2026-02-18 | 53.10 |
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3225 | 2006-05-20 | 1.05 |
