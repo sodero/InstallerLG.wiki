@@ -98,7 +98,7 @@ Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's
 
 ### <a name="util-virus-safe-novice"></a>Safe · Novice
 
-Safe18.0/InstallSafe, InstallerLG 7c4dce4. Both Installers stop at the same point: the console window "No xvs.library?" of the program the script starts, waiting for input. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-143415-pkg-commodore and 20261210-143617-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+S:User-Startup differs in the line (startup "Safe" (command ("%s%s%s%s%ld" (tackon dirk safename) PAR1 PAR2 PAR3 PAR4))) adds (line 164). PAR4 is (set PAR4 "") at the start and stays the empty string when the C:MOUNT question is answered No, so "%ld" gets a string. Commodore's Installer 43.3 prints the string's address: "C:Safe1075362322" (0x4018BA12); InstallerLG prints 0: "C:Safe0". The same in two runs of each.
 
 ### <a name="comm-www-savepage-novice"></a>SavePage · Novice
 
