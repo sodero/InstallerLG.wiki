@@ -67,7 +67,7 @@
 | CanDo v2.01 (1992-09)(Inovatronics) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CanDo v2.01 (1992-09)(Inovatronics)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CanDo v2.03 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| CanDo v2.51 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CanDo v2.51 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-51-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | | | Unknown |
 | CanDo v2.511 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CanDo v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CanDo v3.0 1994-11 Inovatronics Disk 1 of 4 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
