@@ -228,7 +228,7 @@ AmiDisk/Install, InstallerLG d6bb9f9. Both end alike with nothing installed.
 
 ### <a name="comm-tcp-amiftp-novice"></a>AmiFTP · Novice
 
-AmiFTP/Install_AmiFTP, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Prefs/Env-Archive/AmiFTP.prefs (1000 bytes ----rwed); only in A ENV:AmiFTP.prefs (1000 bytes ----rwed). Cause: (copyfiles (source "AmiFTP") (dest amiftpdir) (if (= keeper 1) (infos)) (optional "askuser" "force" "nofail")) (lines 187-191); amiftpdir is Inet:, the askdir default when there is no AmiTCP: assign, and the rig has no Inet: (AS225, I-Net 225). Commodore's Installer 43.3 skips the copy without a word, as nofail asks, and goes on to put the example AmiFTP.prefs in ENV: and ENVARC:; InstallerLG asks for the volume Inet (the rig answers Cancel) and stops with "Line 191: Could not create directory 'Inet:'" (on its screen), nofail or not. As in WerbemakerV2.
+AmiFTP/Install_AmiFTP, InstallerLG de3896e. Both end alike and leave the same results.
 
 ### <a name="comm-net-amiphone1-92-novice"></a>AmiPhone1.92 · Novice
 
