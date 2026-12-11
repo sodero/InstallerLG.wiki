@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 01:59 (MCC_BBalance, Novice PASS) |
+| Last test run | 2026-12-11 01:59 (MPMorph4xs, Novice PASS) |
 | Added or reset since then, untested | 1032 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1213 |
@@ -1118,8 +1118,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4728 | 2989 | 0 | 0 |
+| PASS | 4728 | 2990 | 0 | 0 |
 | FAIL | 24 | 18 | 0 | 0 |
-| Unknown | 104 | 1849 | 4856 | 4856 |
+| Unknown | 104 | 1848 | 4856 | 4856 |
 
 Updated 2026-12-11 01:59, InstallerLG de3896e.
