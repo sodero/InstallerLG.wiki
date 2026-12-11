@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 21:14 (rtf-riddle.i386-aros, Novice PASS) |
+| Last test run | 2026-12-11 21:18 (ruby-os4, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1107 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2395 | 854 | 0 |
+| PASS | 4746 | 2396 | 854 | 0 |
 | FAIL | 24 | 42 | 1 | 0 |
-| Unknown | 102 | 2435 | 4017 | 4872 |
+| Unknown | 102 | 2434 | 4017 | 4872 |
 
-Updated 2026-12-11 21:14, InstallerLG de3896e.
+Updated 2026-12-11 21:18, InstallerLG de3896e.

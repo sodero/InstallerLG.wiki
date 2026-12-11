@@ -162,7 +162,7 @@
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2660 | 1998-10-13 | Unknown |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7122 | 1998-10-13 | Unknown |
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2464 | 1996-11-08 | Unknown |
-| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3083 | 2012-12-29 | 1.9.3r1 |
+| [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3083 | 2012-12-29 | 1.9.3r1 |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-wb-runargs-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2597 | 2002-01-20 | 3.2 |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3485 | 2006-02-03 | 17.4 |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2395 | 2006-02-03 | 14.3 |
