@@ -138,7 +138,7 @@
 | [Fitz](http://aminet.net/comm/tcp/Fitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1502 | 2026-11-03 | 2.3 |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2291 | 2002-05-25 | 2.0 (30.08.2001) |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2230 | 1997-08-09 | Unknown |
-| [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2927 | 2011-12-24 | 0.15 |
+| [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-role-flare_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2927 | 2011-12-24 | 0.15 |
 | [FlashMandelNG_OS4](http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 10537 | 2026-10-19 | 5.5 (19/10/2026) |
 | FlashMandelNG_OS4_5.3-30-dec-2024 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | FlashMandelNG_OS4_5.4_27-jul-2025 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
