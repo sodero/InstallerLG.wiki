@@ -52,6 +52,10 @@ vbcc_target_m68k-amigaos/Install, InstallerLG 0092bb1. Both end alike with nothi
 
 vbcc_target_m68k-kick13/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="driver-other-vc-2_2-novice"></a>vc-2_2 · Novice
+
+Install_Software, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "vectorpar.h" in line 203.".
+
 ### <a name="mus-play-vgmstream_tnplug-novice"></a>vgmstream_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
