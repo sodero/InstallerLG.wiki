@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 19:34 (filex-2.6-morphos, Novice PASS) |
+| Last test run | 2026-12-11 19:35 (filex-2.7-morphos, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1141 |
+| Added or reset in the last 30 days, untested | 1140 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2351 | 854 | 0 |
+| PASS | 4746 | 2352 | 854 | 0 |
 | FAIL | 24 | 37 | 1 | 0 |
-| Unknown | 102 | 2484 | 4017 | 4872 |
+| Unknown | 102 | 2483 | 4017 | 4872 |
 
-Updated 2026-12-11 19:34, InstallerLG de3896e.
+Updated 2026-12-11 19:35, InstallerLG de3896e.
