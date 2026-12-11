@@ -165,7 +165,7 @@
 | AmiAtlas Pro v2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmiAtlas v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [AmiBlocks-AmiCC23-free](http://aminet.net/dev/c/AmiBlocks-AmiCC23-free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1051 | 2026-08-14 | 1.0 |
-| [AmiCanPrint](http://aminet.net/driver/print/AmiCanPrint.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 155 | 2026-12-01 | 0.1 |
+| [AmiCanPrint](http://aminet.net/driver/print/AmiCanPrint.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#driver-print-amicanprint-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 155 | 2026-12-01 | 0.1 |
 | [AmiCanScan](http://aminet.net/gfx/misc/AmiCanScan.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#gfx-misc-amicanscan-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 145 | 2026-12-01 | 0.9 |
 | [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 409 | 2026-11-20 | 0.11 |
 | AmiCloud.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
