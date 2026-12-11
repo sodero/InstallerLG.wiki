@@ -144,7 +144,7 @@
 | [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_target_m68k-amiga-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 12475 | 2022-06-19 | 0.9h patch3 |
 | vbcc_target_m68k-amigaos | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [vbcc_target_m68k-kick13](http://aminet.net/dev/c/vbcc_target_m68k-kick13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_target_m68k-kick13-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8920 | 2022-06-19 | 0.9h patch3 |
-| [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3760 | 2020-12-02 | 0.9g |
+| [vbcc_target_ppc-amigaos](http://aminet.net/dev/c/vbcc_target_ppc-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_target_ppc-amigaos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3760 | 2020-12-02 | 0.9g |
 | [vbcc_target_ppc-morphos](http://aminet.net/dev/c/vbcc_target_ppc-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4258 | 2022-06-19 | 0.9h patch3 |
 | [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3739 | 2020-12-02 | 0.9g |
 | [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3771 | 2020-12-02 | 0.9g |
