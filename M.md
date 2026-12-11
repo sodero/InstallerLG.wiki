@@ -419,7 +419,7 @@
 | [mui38usr](http://aminet.net/util/libs/mui38usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 73525 | 1997-02-15 | 3.8 |
 | [mui_game](http://aminet.net/game/wb/mui_game.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2487 | 1994-10-01 | Unknown |
 | [muibwmiamipane](http://aminet.net/comm/tcp/muibwmiamipane.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muibwmiamipane-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2293 | 2002-04-23 | Unknown |
-| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | FAIL<sup>[*](Notes-M#disk-cdrom-muicd-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2510 | 1998-09-30 | 1.13 |
+| [muicd](http://aminet.net/disk/cdrom/muicd.lha) | FAIL<sup>[*](Notes-M#disk-cdrom-muicd-syntax)</sup><br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#disk-cdrom-muicd-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2510 | 1998-09-30 | 1.13 |
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muimiamipanel-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2790 | 2002-06-16 | Unknown |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muinlmiamipane-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2239 | 2002-06-16 | Unknown |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muinlpanel-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2599 | 2006-02-03 | 12.3 |
