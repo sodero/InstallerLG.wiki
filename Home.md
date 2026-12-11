@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 11:54 (PicBoot-Prefs, Novice PASS) |
+| Last test run | 2026-12-11 12:07 (pl_3_0, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1216 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2163 | 854 | 0 |
+| PASS | 4736 | 2164 | 854 | 0 |
 | FAIL | 24 | 18 | 1 | 0 |
-| Unknown | 102 | 2681 | 4007 | 4862 |
+| Unknown | 102 | 2680 | 4007 | 4862 |
 
-Updated 2026-12-11 11:54, InstallerLG de3896e.
+Updated 2026-12-11 12:07, InstallerLG de3896e.

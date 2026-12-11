@@ -283,7 +283,7 @@
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-dtype-pinfo_hdtc-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2048 | 1998-06-02 | 40.4 |
 | [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pio_icon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8739 | 2004-06-27 | 5.17 (15.11.03) |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 2947 | 2018-12-21 | 53.4 |
-| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1970 | 1996-12-18 | Unknown |
+| [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1970 | 1996-12-18 | Unknown |
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-sci-pl_pix-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2701 | 1996-12-18 | Unknown |
 | [play16start](http://aminet.net/mus/play/play16start.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2231 | 1999-04-09 | 0.5 |
 | [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-dopus-player3_0opus5-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1917 | 1995-11-12 | Unknown |
