@@ -56,6 +56,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 InstallOpus/InstallOpus, InstallerLG 0812e2e. Both end alike with nothing installed.
 
+### <a name="util-boot-install-scsi-v43-45-novice"></a>Install-SCSI-v43.45 · Novice
+
+Licenses/GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-installamitcp-syntax"></a>InstallAmiTCP · Syntax
 
 Install_AmiTCP line 61: (help ...) from line 55 is not closed.
