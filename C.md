@@ -268,7 +268,7 @@
 | [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 167 | 2026-11-27 | 20261127 |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 2004 | 1997-12-24 | Unknown |
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 9382 | 1998-03-13 | 8.0 |
-| [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8524 | 1999-03-17 | Unknown |
+| [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cgxv42_r1-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8524 | 1999-03-17 | Unknown |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7352 | 1997-08-12 | 1.24 (revised and bugs free) |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 6934 | 1996-10-04 | 1.5 |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2570 | 2001-09-09 | 3.741 |

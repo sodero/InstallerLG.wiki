@@ -236,6 +236,10 @@ cdxNetL_1b9/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 cdxSizer/Install_cdxSizer, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Do you want that cdxSizer V3.20b will automatically be started when the Workbench is being loaded?", whose buttons (Yep !, Nope !) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-080736-pkg-commodore and 20261210-080919-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="driver-video-cgxv42_r1-novice"></a>cgxv42_r1 · Novice
+
+Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
+
 ### <a name="game-edit-civhack-novice"></a>civhack · Novice
 
 CivHackV4/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CivHack" in line 74.".
