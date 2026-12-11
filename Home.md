@@ -10,7 +10,7 @@ The primary source of installers is [Aminet](https://aminet.net). The list is up
 
 A * after a result links to a note about it, on the letter's notes page. Novice, Average and Expert go back to Unknown when the archive is replaced or its syntax test starts failing, since the old results no longer apply.
 
-## How the execution tests are run
+## How tests are run
 
 Each package is installed twice on an emulated Amiga, once with Commodore's Installer 43.3 and once with InstallerLG, starting from the same clean system both times. Then the two results are compared. The tests run unattended, and nobody clicks anything by hand.
 
