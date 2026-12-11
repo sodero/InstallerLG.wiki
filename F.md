@@ -199,7 +199,7 @@
 | [filex-2.6-morphos](http://aminet.net/disk/moni/filex-2.6-morphos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6673 | 2023-01-09 | 2.6 |
 | [filex-2.7-morphos](http://aminet.net/disk/moni/filex-2.7-morphos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5239 | 2021-05-16 | 2.7 |
 | [fixzappo](http://aminet.net/disk/cdrom/fixzappo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2057 | 1997-12-24 | Unknown |
-| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2766 | 2014-04-06 | 0.19 |
+| [flare_os4_0_19](http://aminet.net/game/role/flare_os4_0_19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-role-flare_os4_0_19-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2766 | 2014-04-06 | 0.19 |
 | [flashbackhd](http://aminet.net/game/patch/flashbackhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-patch-flashbackhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2169 | 1999-02-02 | Unknown |
 | [flic_dt](http://aminet.net/util/dtype/flic_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-dtype-flic_dt-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3252 | 2009-03-27 | 1.8 |
 | [flite_device](http://aminet.net/mus/misc/flite_device.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 3611 | 2013-01-26 | 53.1 |

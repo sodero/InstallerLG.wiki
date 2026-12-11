@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 20:09 (Flare_OS4, Novice PASS) |
+| Last test run | 2026-12-11 20:09 (flare_os4_0_19, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1134 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2359 | 854 | 0 |
+| PASS | 4746 | 2360 | 854 | 0 |
 | FAIL | 24 | 39 | 1 | 0 |
-| Unknown | 102 | 2474 | 4017 | 4872 |
+| Unknown | 102 | 2473 | 4017 | 4872 |
 
 Updated 2026-12-11 20:09, InstallerLG de3896e.
