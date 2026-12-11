@@ -12,6 +12,10 @@ VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_rel
 
 ViewCSV/Install ViewCSV, InstallerLG 0092bb1. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="gfx-show-viewtool-novice"></a>ViewTool · Novice
+
+ViewTool/Install/Install-Script, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="comm-misc-viperdaemon-novice"></a>ViperDaemon · Novice
 
 ViperDaemon-Install/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
