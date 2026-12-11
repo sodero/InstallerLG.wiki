@@ -142,6 +142,10 @@ Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Comm
 
 TitleShadow/InstallData/TitleShadow.Install, InstallerLG d4ad6bc. Line 123 is (showmedia 'iconpic' #iconpic 'upper_left' 'none' 1): (showmedia) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 123." and installs nothing. InstallerLG runs it and the rest of the script and installs (changed System:S/user-startup (content 1276 -> 1341 bytes)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
 
+### <a name="demo-tp95-tp5-emb1-dms-novice"></a>tp5-emb1.dms · Novice
+
+demoinstall, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-trsi-dd1-novice"></a>trsi-dd1 · Novice
 
 DD/INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 01:59 (WarriorsInn12.dms, Novice FAIL) |
+| Last test run | 2026-12-11 01:59 (tp5-emb1.dms, Novice PASS) |
 | Added or reset since then, untested | 1032 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1211 |
+| Added or reset in the last 30 days, untested | 1210 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -1118,8 +1118,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4728 | 2991 | 0 | 0 |
+| PASS | 4728 | 2992 | 0 | 0 |
 | FAIL | 24 | 19 | 0 | 0 |
-| Unknown | 104 | 1846 | 4856 | 4856 |
+| Unknown | 104 | 1845 | 4856 | 4856 |
 
 Updated 2026-12-11 01:59, InstallerLG de3896e.

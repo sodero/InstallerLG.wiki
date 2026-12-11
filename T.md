@@ -187,7 +187,7 @@
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-titleshadow-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4684 | 2001-10-24 | Unknown |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-18</sub> | Unknown | Unknown | 2108 | 2002-06-09 | 0.04 |
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2421 | 2005-02-18 | 2.1 |
-| [tp5-emb1.dms](http://aminet.net/demo/tp95/tp5-emb1.dms) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 1856 | 1996-01-11 | Unknown |
+| [tp5-emb1.dms](http://aminet.net/demo/tp95/tp5-emb1.dms) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#demo-tp95-tp5-emb1-dms-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1856 | 1996-01-11 | Unknown |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2180 | 1995-09-30 | Unknown |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2276 | 1997-08-24 | Unknown |
