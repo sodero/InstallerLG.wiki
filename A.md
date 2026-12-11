@@ -40,7 +40,7 @@
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9827 | 1999-05-23 | v2.0517 |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-arteff-ae2_patch3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 6665 | 1998-06-10 | 1.0 |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9734 | 2000-04-10 | 2.30 |
-| [AEP](http://aminet.net/dev/basic/AEP.lha) | FAIL<sup>[*](Notes-A#dev-basic-aep-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 10572 | 1997-09-17 | 1.0 |
+| [AEP](http://aminet.net/dev/basic/AEP.lha) | FAIL<sup>[*](Notes-A#dev-basic-aep-syntax)</sup><br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-A#dev-basic-aep-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 10572 | 1997-09-17 | 1.0 |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aexplorer_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9466 | 2022-11-24 | 10.0.0.0 |
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-wb-af-artkanoidskin-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 10630 | 2007-04-13 | 1.0 |
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9240 | 1999-04-05 | Unknown |

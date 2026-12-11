@@ -28,6 +28,10 @@ AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG 7c4dce4. Both end 
 
 InstallAEP line 197: unterminated string in (tackon).
 
+### <a name="dev-basic-aep-novice"></a>AEP · Novice
+
+AEP/InstallAEP, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10.
+
 ### <a name="comm-net-aexplorer_update-novice"></a>AExplorer_Update · Novice
 
 Install, InstallerLG 570290d. Both end alike with nothing installed.
