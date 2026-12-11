@@ -78,6 +78,7 @@
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-patch-hd_lion_v_m-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1938 | 2001-03-24 | Unknown |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2399 | 1997-05-04 | 2.057 |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2125 | 1994-09-27 | Unknown |
+| Helm v1.37 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Helm v1.46 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Helm v1.46 1993 Eagle Tree Software Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2196 | 1998-12-04 | Unknown |
@@ -144,7 +145,7 @@
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1831 | 1996-04-16 | Unknown |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1728 | 1996-10-14 | Unknown |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-hpasm3-10e-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2438 | 1994-10-13 | Unknown |
-| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 1856 | 1998-11-19 | Unknown |
+| [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 1857 | 1998-11-19 | Unknown |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-hyper-hsc-source-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1852 | 1998-09-24 | Unknown |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2116 | 1998-09-24 | 0.917 |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hsdisk1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2174 | 1995-04-16 | Unknown |

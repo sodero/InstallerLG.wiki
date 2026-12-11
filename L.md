@@ -17,7 +17,7 @@
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-print-lj4boost121-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2089 | 1996-03-14 | Unknown |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2181 | 1994-11-02 | Unknown |
 | [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 230 | 2026-11-15 | 0.1 |
-| [LOON02](http://aminet.net/game/hint/LOON02.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2432 | 2006-12-27 | 1.0 |
+| [LOON02](http://aminet.net/game/hint/LOON02.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2434 | 2006-12-27 | 1.0 |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 2340 | 2000-12-03 | Unknown |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up060-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2149 | 2001-02-14 | 0.95 beta |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2180 | 2001-02-14 | 0.95 beta |
@@ -32,7 +32,7 @@
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2345 | 1996-03-24 | 1.0 |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-role-legendelvesupd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2132 | 1999-09-06 | 1.5 |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2400 | 1999-09-06 | 1.5 |
-| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 7579 | 1995-01-18 | 2.0 |
+| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 7582 | 1995-01-18 | 2.0 |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-edit-lem2leved210rg-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2628 | 1998-10-28 | V2.1 (04-May-98) |
 | Leto v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 2270 | 1997-01-05 | 1.0 DEMO |
@@ -56,7 +56,8 @@
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2221 | 1997-04-27 | 4.3 |
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2293 | 1996-06-06 | Unknown |
 | [Login](http://aminet.net/comm/irc/Login.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1904 | 2002-11-06 | Unknown |
-| [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 635 | 2026-12-07 | 1.6 (06.12.2026) |
+| [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 641 | 2026-12-07 | 1.6 (06.12.2026) |
+| Lorraine.MorphOS.1.5-14112026 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2563 | 2000-06-10 | Unknown |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2012 | 1997-05-21 | v1.04 |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1916 | 2000-10-10 | 1.1 (10.2000) |
@@ -66,28 +67,28 @@
 | [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3870 | 2026-07-01 | 2.4 |
 | [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#mus-play-lumiamp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 339 | 2026-11-03 | 0.5 |
 | [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-tcp-lumiftp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 779 | 2026-11-08 | 1.3 |
-| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1411 | 2026-12-06 | 0.5 |
+| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1418 | 2026-12-06 | 0.5 |
 | LumiGram.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 866 | 2026-12-06 | 0.5 |
+| [LumiGram_MOS](http://aminet.net/comm/net/LumiGram_MOS.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 874 | 2026-12-06 | 0.5 |
 | LumiGram_MOS.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram_MOS.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram_MOS.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 792 | 2026-12-06 | 0.5 |
+| [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 800 | 2026-12-06 | 0.5 |
 | LumiGram_OS4.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram_OS4.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | LumiGram_OS4.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [LumiJPEG](http://aminet.net/util/dtype/LumiJPEG.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 50 | 2026-12-09 | 50.1 |
-| [LumiPNG](http://aminet.net/util/dtype/LumiPNG.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 48 | 2026-12-09 | 50.1 |
+| [LumiJPEG](http://aminet.net/util/dtype/LumiJPEG.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 54 | 2026-12-09 | 50.1 |
+| [LumiPNG](http://aminet.net/util/dtype/LumiPNG.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 51 | 2026-12-09 | 50.1 |
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1467 | 2026-09-17 | 1.5 |
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 477 | 2026-11-09 | 1.4 |
 | [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 309 | 2026-11-14 | 1.0 |
-| [LumiSVG](http://aminet.net/util/dtype/LumiSVG.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 46 | 2026-12-09 | 50.1 |
+| [LumiSVG](http://aminet.net/util/dtype/LumiSVG.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 51 | 2026-12-09 | 50.1 |
 | [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 140 | 2026-11-27 | 0.5 |
 | [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 327 | 2026-10-30 | 1.0 |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 691 | 2026-10-12 | 1.4 |
-| [LumiWebP](http://aminet.net/util/dtype/LumiWebP.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 44 | 2026-12-09 | 50.1 |
+| [LumiWebP](http://aminet.net/util/dtype/LumiWebP.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 49 | 2026-12-09 | 50.1 |
 | [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-arc-lumizip-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 480 | 2026-10-18 | 1.0 |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2120 | 1996-10-18 | 1.0 |
 | [Lupa](http://aminet.net/util/cdity/Lupa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-cdity-lupa-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 588 | 2026-11-27 | 1.1.12 |
@@ -112,7 +113,7 @@
 | [libsps](http://aminet.net/dev/lib/libsps.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-L#dev-lib-libsps-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2727 | 2006-09-12 | 1.0 |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3107 | 2010-03-22 | 3.8.2 |
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libtre-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2577 | 2012-10-13 | 0.8.0 |
-| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2760 | 2013-05-13 | 0.1.6 |
+| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2762 | 2013-05-13 | 0.1.6 |
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libxmi-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2420 | 2009-11-29 | 1.2 |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1998 | 1996-01-02 | Unknown |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6153 | 2025-08-19 | 1.17 |
@@ -121,7 +122,7 @@
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-misc-loto-francais-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1905 | 1999-02-09 | freeware,demo only, but you can |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-24</sub> | Unknown | 2240 | 1997-11-17 | 1.0 |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1999 | 1996-12-07 | Unknown |
-| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2251 | 2001-04-26 | Unknown |
+| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2252 | 2001-04-26 | Unknown |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1905 | 2001-07-02 | 2.3 |
 | [ltris](http://aminet.net/game/think/ltris.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 747 | 2006-05-07 | 1.0.11 |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2819 | 2010-06-03 | 5.0 |

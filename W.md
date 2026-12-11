@@ -49,7 +49,7 @@
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2593 | 1997-02-17 | Unknown |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-webvision22a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2705 | 1999-10-17 | Unknown |
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemakerv2-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2002 | 1997-09-15 | Unknown |
-| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2820 | 2000-06-21 | 2.4 |
+| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2821 | 2000-06-21 | 2.4 |
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3525 | 2026-02-01 | Unknown |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-whatsrelated-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2481 | 1998-10-28 | Unknown |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2018 | 2001-08-01 | 0.2 |
@@ -82,7 +82,7 @@
 | Wordworth v7.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v7.0 1998 Digita International cr FTH Disk 1 of 4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Workbench v2.1 rev 38.30 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Workbench v2.1 rev 38.35 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Workbench v2.1 rev 38.35 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Workbench v2.1 rev 38.36 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Workbench v3.0 rev 39.29 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Workbench v3.1 rev 40.29 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
@@ -100,7 +100,7 @@
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 12627 | 2026-09-07 | 9.37 |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-wormsshell-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2051 | 1996-11-26 | 0.4 (beta) |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-misc-wtw_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2533 | 1996-09-17 | Unknown |
-| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5270 | 2026-12-02 | 1.20.00 |
+| [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5272 | 2026-12-02 | 1.20.00 |
 | Wzonka-Lad.OS3.1.10.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wzonka-Lad.OS3.1.11.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wzonka-Lad.OS3.1.12.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
@@ -118,9 +118,9 @@
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2539 | 1999-02-08 | Release II Version 0.5 (beta) |
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-dtype-webp_dt-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4175 | 2012-09-26 | 1.6 |
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6671 | 2012-09-26 | 4.1 |
-| [webpdt](http://aminet.net/util/dtype/webpdt.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 45 | 2026-12-09 | 45.4 |
-| [webpdt-MOS](http://aminet.net/util/dtype/webpdt-MOS.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-mos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 33 | 2026-12-09 | 45.4 |
-| [webpdt-OS4](http://aminet.net/util/dtype/webpdt-OS4.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 39 | 2026-12-09 | 45.4 |
+| [webpdt](http://aminet.net/util/dtype/webpdt.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 52 | 2026-12-09 | 45.4 |
+| [webpdt-MOS](http://aminet.net/util/dtype/webpdt-MOS.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-mos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 37 | 2026-12-09 | 45.4 |
+| [webpdt-OS4](http://aminet.net/util/dtype/webpdt-OS4.lha) | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 43 | 2026-12-09 | 45.4 |
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 368 | 2026-11-29 | 45.3 |
 | [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 268 | 2026-11-29 | 45.3 |
 | [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 260 | 2026-11-29 | 45.3 |
@@ -131,7 +131,7 @@
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-wb-wet_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6424 | 2022-07-14 | 6.9 |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#gfx-3d-wfmhcybergfx-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2170 | 1997-05-03 | Unknown |
 | [whool](http://aminet.net/game/shoot/whool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2469 | 1998-02-05 | Unknown |
-| [widelands](http://aminet.net/game/strat/widelands.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 4031 | 2013-03-16 | build-17 |
+| [widelands](http://aminet.net/game/strat/widelands.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 4032 | 2013-03-16 | build-17 |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#dev-cross-wildsmeg-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2844 | 2002-10-13 | Unknown |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-wildstreetswhd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1985 | 1998-05-08 | Unknown |
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-misc-winarng068b-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2601 | 1995-07-08 | Unknown |

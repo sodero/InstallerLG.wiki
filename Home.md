@@ -77,25 +77,27 @@ The tables below show what has changed since the last test run.
 | Testing | |
 | :-- | --: |
 | Last test run | 2026-12-11 16:00 (SCANdalItaCat, Novice PASS) |
-| Added or reset since then, untested | 8 |
+| Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1171 |
+| Added or reset in the last 30 days, untested | 1181 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
-| 2026-12-11 | Art Department Professional v2.3.0 | [A](A) | PASS | new |  |  |
-| 2026-12-11 | ArtioDactyl Block Editor v3.056A | [A](A) | PASS | new |  |  |
-| 2026-12-11 | [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | [D](D) | PASS | reset (was Novice PASS) | 1005 | 2026-12-11 |
-| 2026-12-11 | [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | [D](D) | PASS | reset (was Novice PASS) | 601 | 2026-12-11 |
-| 2026-12-11 | [NG-nfs-handler](http://aminet.net/comm/net/NG-nfs-handler.lha) | [N](N) | PASS | new | 154 | 2026-12-10 |
-| 2026-12-11 | [ngnfs.aarch64-aros](http://aminet.net/comm/net/ngnfs.aarch64-aros.lha) | [N](N) | PASS | new | 62 | 2026-12-10 |
-| 2026-12-11 | [ngnfs.i386-aros](http://aminet.net/comm/net/ngnfs.i386-aros.lha) | [N](N) | PASS | new | 70 | 2026-12-10 |
-| 2026-12-11 | [ngnfs.x86_64-aros](http://aminet.net/comm/net/ngnfs.x86_64-aros.lha) | [N](N) | PASS | new | 75 | 2026-12-10 |
+| 2026-12-11 | ASM-One v1.20 | [A](A) | PASS | new |  |  |
+| 2026-12-11 | Deluxe Paint IV v4.5 | [D](D) | PASS | new |  |  |
+| 2026-12-11 | edgesnap.OS4.0.55 | [E](E) | PASS | new |  |  |
+| 2026-12-11 | Helm v1.37 | [H](H) | PASS | new |  |  |
+| 2026-12-11 | Lorraine.MorphOS.1.5-14112026 | [L](L) | PASS | new |  |  |
+| 2026-12-11 | Maxon Magic v2.0 | [M](M) | PASS | new |  |  |
+| 2026-12-11 | SkinPatch.OS3.1.3 | [S](S) | PASS | new |  |  |
+| 2026-12-11 | Trasfondo.OS3.2.9.13 | [T](T) | PASS | new |  |  |
+| 2026-12-11 | tucanstudio-amiga.OS3.0.11.2 | [T](T) | PASS | new |  |  |
+| 2026-12-11 | VirusWorkshop v6.7 (1997-09-28)(Tristar & Red Sector inc) | [V](V) | PASS | new |  |  |
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2270 | 854 | 0 |
+| PASS | 4746 | 2270 | 854 | 0 |
 | FAIL | 24 | 27 | 1 | 0 |
-| Unknown | 102 | 2565 | 4007 | 4862 |
+| Unknown | 102 | 2575 | 4017 | 4872 |
 
-Updated 2026-12-11 16:00, InstallerLG de3896e.
+Updated 2026-12-11 16:03, InstallerLG de3896e.
