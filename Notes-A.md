@@ -120,6 +120,10 @@ AmiSuperLotto/Install, InstallerLG de3896e. Both end alike with nothing installe
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-www-aweb_apl34_full_040-novice"></a>AWeb_APL34_full_040 · Novice
+
+AWeb_APL_040/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-misc-amicanscan-novice"></a>AmiCanScan · Novice
 
 AmiCanScan/Install-AmiCanScan, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
