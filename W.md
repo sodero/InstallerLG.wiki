@@ -21,7 +21,7 @@
 | [Warden](http://aminet.net/util/cdity/Warden.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-cdity-warden-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 309 | 2026-10-22 | 1.0 |
 | [Warhammer](http://aminet.net/game/role/Warhammer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2164 | 1997-01-16 | Unknown |
 | [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3753 | 2001-04-07 | Unknown |
-| [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7562 | 2002-10-13 | Unknown |
+| [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7562 | 2002-10-13 | Unknown |
 | [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-22</sub> | Unknown | 6462 | 2020-05-10 | 45.8 |
 | [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6078 | 2023-05-21 | 45.12 |
 | [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 10029 | 2022-10-09 | 45.17 |
