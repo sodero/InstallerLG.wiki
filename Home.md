@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 14:06 (WarriorsInn12.dms, Novice FAIL) |
+| Last test run | 2026-12-11 14:06 (winarng068b, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1188 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2213 | 854 | 0 |
+| PASS | 4736 | 2214 | 854 | 0 |
 | FAIL | 24 | 23 | 1 | 0 |
-| Unknown | 102 | 2626 | 4007 | 4862 |
+| Unknown | 102 | 2625 | 4007 | 4862 |
 
 Updated 2026-12-11 14:06, InstallerLG de3896e.

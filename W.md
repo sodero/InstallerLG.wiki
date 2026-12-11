@@ -134,7 +134,7 @@
 | [widelands](http://aminet.net/game/strat/widelands.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 4031 | 2013-03-16 | build-17 |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#dev-cross-wildsmeg-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2844 | 2002-10-13 | Unknown |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-wildstreetswhd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1985 | 1998-05-08 | Unknown |
-| [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2601 | 1995-07-08 | Unknown |
+| [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-misc-winarng068b-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2601 | 1995-07-08 | Unknown |
 | [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2151 | 1996-03-29 | Unknown |
 | wirenet_1999 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2209 | 1997-09-08 | Unknown |

@@ -120,6 +120,10 @@ WildSMEG12/First_Time_Install, InstallerLG d4ad6bc. Both end alike with nothing 
 
 WildStreets/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-misc-winarng068b-novice"></a>winarng068b · Novice
+
+winarrange0.68beta/Install_English, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.".
+
 ### <a name="text-edit-write_4-144-novice"></a>write_4.144 · Novice
 
 WRITE/WRITE.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
