@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 12:53 (Q2_Modpack6, Novice PASS) |
+| Last test run | 2026-12-11 13:03 (Q2_Modpack7, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1194 |
+| Added or reset in the last 30 days, untested | 1193 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2195 | 854 | 0 |
+| PASS | 4736 | 2196 | 854 | 0 |
 | FAIL | 24 | 20 | 1 | 0 |
-| Unknown | 102 | 2647 | 4007 | 4862 |
+| Unknown | 102 | 2646 | 4007 | 4862 |
 
-Updated 2026-12-11 12:53, InstallerLG de3896e.
+Updated 2026-12-11 13:03, InstallerLG de3896e.

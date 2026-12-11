@@ -12,7 +12,7 @@
 | [Q2_Modpack5_68k](http://aminet.net/game/shoot/Q2_Modpack5_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5090 | 2024-04-30 | 1.0.0 |
 | [Q2_Modpack6](http://aminet.net/game/shoot/Q2_Modpack6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2462 | 2024-04-12 | Unknown |
 | [Q2_Modpack6_68k](http://aminet.net/game/shoot/Q2_Modpack6_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2667 | 2024-04-30 | 1.0.0 |
-| [Q2_Modpack7](http://aminet.net/game/shoot/Q2_Modpack7.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4902 | 2024-04-12 | Unknown |
+| [Q2_Modpack7](http://aminet.net/game/shoot/Q2_Modpack7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 4902 | 2024-04-12 | Unknown |
 | [Q2_Modpack7_68k](http://aminet.net/game/shoot/Q2_Modpack7_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2325 | 2024-04-30 | 1.0.0 |
 | [QBox-v1.16e](http://aminet.net/util/cdity/QBox-v1.16e.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2065 | 1996-01-17 | v1.16e (EVALUATION) |
 | [QED098](http://aminet.net/mus/midi/QED098.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2087 | 1995-05-18 | Unknown |
