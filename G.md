@@ -141,7 +141,7 @@
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-role-graal2a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2857 | 1998-12-08 | Unknown |
 | [graph2d320](http://aminet.net/misc/math/graph2d320.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-math-graph2d320-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2210 | 1995-12-03 | Unknown |
 | [graphdq](http://aminet.net/misc/math/graphdq.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-math-graphdq-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1881 | 1994-03-21 | Unknown |
-| [grepppc](http://aminet.net/text/misc/grepppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2156 | 2005-03-28 | 3.0 |
+| [grepppc](http://aminet.net/text/misc/grepppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2156 | 2005-03-28 | 3.0 |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-patch-gs2000agafix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2474 | 2018-04-17 | 1.0 |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2271 | 2005-02-18 | 2.3 |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2871 | 2000-02-21 | Unknown |
