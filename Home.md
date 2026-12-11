@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 21:20 (StormMesa_Demos1PPC, Novice PASS) |
+| Last test run | 2026-12-11 21:20 (OS4Emu, Novice FAIL) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1107 |
+| Added or reset in the last 30 days, untested | 1106 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -97,7 +97,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4746 | 2398 | 854 | 0 |
-| FAIL | 24 | 42 | 1 | 0 |
-| Unknown | 102 | 2432 | 4017 | 4872 |
+| FAIL | 24 | 43 | 1 | 0 |
+| Unknown | 102 | 2431 | 4017 | 4872 |
 
 Updated 2026-12-11 21:20, InstallerLG de3896e.

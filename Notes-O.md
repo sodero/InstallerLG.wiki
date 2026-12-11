@@ -4,6 +4,10 @@ Notes for the [O](O) table.
 
 ONline_Check413/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
 
+### <a name="misc-emu-os4emu-novice"></a>OS4Emu · Novice
+
+OS4Emu/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:S/user-startup (content 1326 -> 1326 bytes).
+
 ### <a name="oberon-v3-2-syntax"></a>Oberon v3.2 · Syntax
 
 Install-Oberon line 21: Symbol name expected, at the top level so always executed at 'cat'.
