@@ -144,6 +144,10 @@ InstallAW, InstallerLG de3896e. Both finish (rc 0) but leave different results (
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="aplayer-accessibleplayer-v2-10-novice"></a>APlayer - AccessiblePlayer v2.10 · Novice
+
+APlayer/HDInstall, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="util-arc-archandler2_0c-novice"></a>ARCHandler2_0c · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ARCHandler.info (content 1360 -> 1360 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
