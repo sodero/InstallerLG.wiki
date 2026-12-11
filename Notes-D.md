@@ -200,6 +200,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
 
+### <a name="comm-misc-dragondaemon-novice"></a>DragonDaemon · Novice
+
+DragonDaemon107-Install/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-patch-dune_greek-novice"></a>Dune_Greek · Novice
 
 Dune_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.

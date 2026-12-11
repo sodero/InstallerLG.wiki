@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 23:19 (MetaInstall16a, Novice PASS) |
+| Last test run | 2026-12-11 23:20 (DragonDaemon, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1089 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2475 | 854 | 0 |
+| PASS | 4746 | 2476 | 854 | 0 |
 | FAIL | 24 | 47 | 1 | 0 |
-| Unknown | 102 | 2350 | 4017 | 4872 |
+| Unknown | 102 | 2349 | 4017 | 4872 |
 
-Updated 2026-12-11 23:19, InstallerLG de3896e.
+Updated 2026-12-11 23:20, InstallerLG de3896e.

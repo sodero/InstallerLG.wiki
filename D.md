@@ -260,7 +260,7 @@
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2145 | 1995-03-20 | Unknown |
 | [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-www-downloadzeit-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2051 | 2022-11-17 | 1.5 (06 Nov 2022) |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2536 | 1994-01-08 | Unknown |
-| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2540 | 2002-01-20 | 1.7 |
+| [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dragondaemon-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2540 | 2002-01-20 | 1.7 |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2532 | 2001-01-29 | 2.4 |
 | DrawStudio v1.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3552 | 2024-10-01 | 0.8 |
