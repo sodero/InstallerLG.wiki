@@ -52,6 +52,10 @@ vbcc_target_m68k-kick13/Install, InstallerLG 0092bb1. Both end alike with nothin
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="text-edit-vim-bin-novice"></a>vim-bin · Novice
+
+Vim7-AmigaOS4/Install, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="util-dtype-vtx_dt-novice"></a>vtx_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/CPT-ASCII.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/CPT.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Teletext.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Videotex.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
