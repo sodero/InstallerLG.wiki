@@ -116,7 +116,7 @@
 | bitskim.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | bitskim.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#dev-lib-blitz-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 12686 | 2005-05-01 | 0.8 |
-| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7735 | 2015-03-27 | 43.1 (05.02.1998) |
+| [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7735 | 2015-03-27 | 43.1 (05.02.1998) |
 | [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 376 | 2026-12-01 | 1.0.0 |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 7802 | 1999-04-02 | Unknown |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2022 | 1997-05-16 | 1.0ß |
