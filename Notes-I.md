@@ -92,6 +92,10 @@ Install, InstallerLG 570290d. Line 8 is (effect "center" 'horizontal' $00222222 
 
 Install, InstallerLG de3896e. Line 8 is (effect "center" 'horizontal' $00222222 $00eeeeee): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 8." (on the screen: its log has no line yet) and installs nothing. InstallerLG runs it and the rest of the script and installs (changed System:C/installer (content 109956 -> 319968 bytes)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
 
+### <a name="util-sys-installerlg-ppc-morphos-novice"></a>InstallerLG.ppc-morphos · Novice
+
+Install, InstallerLG de3896e. Line 8 is (effect "center" 'horizontal' $00222222 $00eeeeee): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 8." (on the screen: its log has no line yet) and installs nothing. InstallerLG runs it and the rest of the script and installs (changed System:C/installer (content 109956 -> 334804 bytes)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+
 ### <a name="util-sys-installerlg-src-novice"></a>InstallerLG.src · Novice
 
 InstallerLG-1.0.3/dist/InstallerLG installer, InstallerLG 570290d. Both end alike with nothing installed.
