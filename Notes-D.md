@@ -10,7 +10,7 @@ dcn!msgscan/INSTALL, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 ### <a name="comm-bbs-dcsxc100-novice"></a>DCSXC100 · Novice
 
-SX/SX_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the string requester "Enter your alias/handle:" of the program the script starts, waiting for Ok or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-043233-pkg-commodore and 20261210-043416-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+Both stop at the same point with the same files (apart from the case of some icon names, which the rig does not count: Dev.Guide.info and Dev.GUIDE.info). During the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the run times out (100 s).
 
 ### <a name="comm-misc-ddaemonkey-novice"></a>DDaemonKey · Novice
 
