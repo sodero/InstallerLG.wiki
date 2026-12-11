@@ -139,7 +139,7 @@
 | [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-turbotop11-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1926 | 1996-05-18 | Unknown |
 | [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-11-04</sub> | Unknown | 8088 | 2002-02-08 | 2.5 (27.01.2002) |
 | [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2397 | 1998-02-06 | 1.5 |
-| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2304 | 1997-06-03 | Unknown |
+| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2304 | 1997-06-03 | Unknown |
 | Twist v1.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Twist2 v2.08 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Twist2 v2.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
