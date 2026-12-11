@@ -49,4 +49,4 @@
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#game-patch-opstealthhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1935 | 1998-01-23 | Unknown |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2550 | 1994-01-21 | Unknown |
 | [org11](http://aminet.net/biz/misc/org11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#biz-misc-org11-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2493 | 1996-01-03 | Unknown |
-| [organize](http://aminet.net/biz/misc/organize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#biz-misc-organize-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2417 | 1995-05-25 | Unknown |
+| [organize](http://aminet.net/biz/misc/organize.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-O#biz-misc-organize-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2417 | 1995-05-25 | Unknown |
