@@ -44,6 +44,10 @@ Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 EricUpdate1.5/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-edit-lem2leved210rg-novice"></a>Lem2LevEd210Rg · Novice
+
+L2Ed-Install/L2Ed-Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="dev-misc-lib-install-novice"></a>Lib-Install · Novice
 
 Lib-Install/Lib-Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
