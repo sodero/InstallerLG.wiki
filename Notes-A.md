@@ -20,6 +20,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 A4091Setup/A4091Setup, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="a4091-scsi-controller-install-disk-commodore-1993-novice"></a>A4091 SCSI Controller Install Disk Commodore 1993 · Novice
+
+A4091Setup/A4091Setup, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="game-patch-ab3dtrainer-novice"></a>AB3DTrainer · Novice
 
 AB3DTrainer/AB3DTrainer/Install_AB3DTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
