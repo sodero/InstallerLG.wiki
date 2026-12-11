@@ -16,6 +16,8 @@ Install line 767: the (copyfiles) on line 677 is never closed; the parser of the
 
 It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release.
 
+WHDLOpener/Install, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10.
+
 ### <a name="comm-www-wwwworkbenchaw-novice"></a>WWWworkbenchAW · Novice
 
 WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
