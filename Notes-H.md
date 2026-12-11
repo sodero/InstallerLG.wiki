@@ -26,7 +26,7 @@ HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. C
 
 ### <a name="comm-mail-htmlread-novice"></a>HTMLread · Novice
 
-HTMLreadINSTALL/Install, InstallerLG 7c4dce4. The script copies to drawers on YAM:, and the rig has no YAM: (the YAM mailer's assign). Both Installers put up "Please insert volume YAM", which the rig answers with Cancel. Commodore's Installer 43.3 takes the Cancel as a failed copy and stops with an error (rc 20): "COPYFILES: Couldn't copy file 'UnInstall' in line 114". InstallerLG, at "Copy HTMLread-drawer!", puts the requester up again after each Cancel (9 times); then the Amiga stops answering the rig (RigCtl, no screen after that), and the run times out (100 s).
+HTMLreadINSTALL/Install, InstallerLG de3896e. Commodore's Installer ran the script with line 7: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "UnInstall" in line 114.".
 
 ### <a name="comm-www-httpresume_pol-novice"></a>HTTPResume_Pol · Novice
 
