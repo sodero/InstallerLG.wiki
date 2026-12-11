@@ -360,7 +360,7 @@
 | [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3891 | 1996-11-15 | Unknown |
 | [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2409 | 2001-03-13 | Unknown |
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2375 | 2001-12-30 | 2.21 |
-| [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2277 | 1996-09-04 | Unknown |
+| [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2277 | 1996-09-04 | Unknown |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2132 | 1997-04-27 | Unknown |
 | [s3host](http://aminet.net/comm/misc/s3host.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2432 | 1994-03-11 | Unknown |
 | [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-edit-sfilter-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2034 | 1997-08-26 | Unknown |
