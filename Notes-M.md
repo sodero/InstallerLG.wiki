@@ -124,6 +124,10 @@ MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike wi
 
 MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="comm-mail-metainstall16a-novice"></a>MetaInstall16a · Novice
+
+MetaTool_install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Can't open file "AmiTCP:.EMailAddr" in line 146.".
+
 ### <a name="comm-www-metalweb401-novice"></a>MetalWEB401 · Novice
 
 Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix.
