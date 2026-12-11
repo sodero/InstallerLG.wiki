@@ -184,7 +184,7 @@
 | [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amimatters-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1483 | 2026-11-27 | 2.3 |
 | [AmiNetXDuo-1.0.0-beta8](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-beta8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-beta8-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 882 | 2026-10-09 | 1.0.0-beta8 |
 | [AmiNetXDuo-1.0.0-rc1](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-rc1-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 969 | 2026-10-15 | 1.0.0-rc1 |
-| [AmiNetXDuo-1.0.0-rc3](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 849 | 2026-11-03 | 1.0.0-rc3 |
+| [AmiNetXDuo-1.0.0-rc3](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-rc3-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 849 | 2026-11-03 | 1.0.0-rc3 |
 | [AmiNetXDuo-1.0.0-rc7](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc7.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 618 | 2026-11-20 | 1.0.0-rc7 |
 | [AmiNotis](http://aminet.net/util/wb/AmiNotis.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 200 | 2026-12-01 | 0.2 |
 | AmiNotis.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
