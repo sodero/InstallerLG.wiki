@@ -39,7 +39,7 @@
 | [Origami_1_6_92](http://aminet.net/text/edit/Origami_1_6_92.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2153 | 1994-04-27 | Unknown |
 | [obvious](http://aminet.net/game/data/obvious.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2237 | 2001-07-23 | 1.6 |
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#comm-misc-oc41pro-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2182 | 1997-11-21 | 4.10 pro 17.11.1997 |
-| [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 574 | 2026-08-18 | 1.0 |
+| [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 574 | 2026-08-18 | 1.0 |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2193 | 1995-02-17 | Unknown |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3028 | 1998-02-08 | 1.06 |
 | [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 161 | 2026-11-24 | 2.0 |
