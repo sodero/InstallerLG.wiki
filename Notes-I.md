@@ -8,6 +8,10 @@ ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with no
 
 ICFDesert_fix/Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="driver-other-ics-novice"></a>ICS · Novice
+
+ICS/Install-ICS, InstallerLG de3896e. Both end alike and leave the same results.
+
 ### <a name="util-wb-iicopier2-0pl-novice"></a>IICopier2.0PL · Novice
 
 iicopier2.0pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "IconImageCopier.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/IconImageCopier.catalog (2152 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).

@@ -19,7 +19,7 @@
 | [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-icfdesert_fix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2955 | 2018-09-02 | 1.3 |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2997 | 1999-04-20 | 1.01 |
 | [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 2650 | 2020-03-16 | 1.0 |
-| [ICS](http://aminet.net/driver/other/ICS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4097 | 2002-07-31 | 2.03 LE |
+| [ICS](http://aminet.net/driver/other/ICS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#driver-other-ics-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4097 | 2002-07-31 | 2.03 LE |
 | [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2139 | 1996-03-24 | 1.0 (20.02.96) |
 | [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2168 | 1996-01-02 | 2.96 (01.01.96) |
 | [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2101 | 1996-02-10 | 1.1 (08.02.95) |
