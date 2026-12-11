@@ -318,7 +318,7 @@
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2024 | 1996-10-04 | Unknown |
 | MultiConnect v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | MultiLayer v1.730 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1909 | 1994-11-30 | 1.1 |
+| [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1909 | 1994-11-30 | 1.1 |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 5875 | 2011-04-30 | 1.71 |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | Unknown | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | | | Unknown |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2385 | 1996-03-14 | Unknown |
