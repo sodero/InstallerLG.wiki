@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 22:06 (vbcc_target_ppc-warpos, Novice PASS) |
+| Last test run | 2026-12-11 22:09 (WormWars-OS4, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1094 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2450 | 854 | 0 |
+| PASS | 4746 | 2451 | 854 | 0 |
 | FAIL | 24 | 44 | 1 | 0 |
-| Unknown | 102 | 2378 | 4017 | 4872 |
+| Unknown | 102 | 2377 | 4017 | 4872 |
 
-Updated 2026-12-11 22:06, InstallerLG de3896e.
+Updated 2026-12-11 22:09, InstallerLG de3896e.
