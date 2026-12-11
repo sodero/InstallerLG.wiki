@@ -24,6 +24,10 @@ Install_SMSMasterMUI, InstallerLG 994aa38. Commodore's Installer ran the script 
 
 Bounce-GL_PPC/Bounce-Script, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="util-libs-sm_morph3d_ppc-novice"></a>SM_Morph3D_PPC · Novice
+
+Morph-GL_PPC/Morph3D-Script, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="util-libs-sm_olympic_68k-novice"></a>SM_Olympic_68k · Novice
 
 Olympic-GL_68K/Olympic-Script, InstallerLG de3896e. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261211-112400-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0).
