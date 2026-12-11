@@ -391,7 +391,7 @@
 | sfx-bin_40m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | sfx-bin_60m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2479 | 1995-06-28 | Unknown |
-| [sguard](http://aminet.net/util/time/sguard.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2262 | 1999-03-19 | 1.04 |
+| [sguard](http://aminet.net/util/time/sguard.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2262 | 1999-03-19 | 1.04 |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mebbs-shellid100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1756 | 1995-06-20 | Unknown |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1960 | 1996-10-15 | Unknown |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-dopus-show_opus5-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1969 | 1996-08-16 | Unknown |
