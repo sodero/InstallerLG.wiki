@@ -78,10 +78,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 23:59 (A-Max IV v4.0, Novice PASS) |
+| Last test run | 2026-12-12 00:00 (A-Max IV v4.0 1993 ReadySoft WB emulator, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1079 |
+| Added or reset in the last 30 days, untested | 1078 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -98,8 +98,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2495 | 854 | 0 |
+| PASS | 4746 | 2496 | 854 | 0 |
 | FAIL | 24 | 47 | 1 | 0 |
-| Unknown | 102 | 2330 | 4017 | 4872 |
+| Unknown | 102 | 2329 | 4017 | 4872 |
 
-Updated 2026-12-11 23:59, InstallerLG de3896e.
+Updated 2026-12-12 00:00, InstallerLG de3896e.
