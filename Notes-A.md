@@ -48,6 +48,10 @@ MakeCat/Install/install.script, InstallerLG 7c4dce4. Both Installers stop at the
 
 rsys/rsys13.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:@@@/RSys.info" in line 206.".
 
+### <a name="misc-amag-am9403_4-novice"></a>AM9403_4 · Novice
+
+Both stop at the same point with nothing installed. The script asks with (askdisk) for the disk "ARTIKELFinder", which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the run times out (100 s).
+
 ### <a name="misc-amag-am9503_2-novice"></a>AM9503_2 · Novice
 
 CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "drivers/adpro/CyBERgraphics" in line 777.".
