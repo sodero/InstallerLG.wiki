@@ -425,7 +425,7 @@
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-thor-sortmail-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2126 | 1997-03-16 | 3.35 |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2524 | 1999-01-11 | Unknown |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-soundmonplay-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3156 | 2005-05-22 | 3.0 |
-| [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2322 | 2021-02-09 | 6.51 rel 4 |
+| [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#dev-misc-spatch-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2322 | 2021-02-09 | 6.51 rel 4 |
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2181 | 1996-09-14 | 3.2 DEMO |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2676 | 2005-07-20 | 1.9se |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3259 | 2011-10-17 | 2.4 |

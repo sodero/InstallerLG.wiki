@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 21:40 (testdms.i386-aros, Novice PASS) |
+| Last test run | 2026-12-11 21:40 (spatch.i386-aros, Novice FAIL) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1100 |
+| Added or reset in the last 30 days, untested | 1099 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -97,7 +97,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4746 | 2423 | 854 | 0 |
-| FAIL | 24 | 43 | 1 | 0 |
-| Unknown | 102 | 2406 | 4017 | 4872 |
+| FAIL | 24 | 44 | 1 | 0 |
+| Unknown | 102 | 2405 | 4017 | 4872 |
 
 Updated 2026-12-11 21:40, InstallerLG de3896e.
