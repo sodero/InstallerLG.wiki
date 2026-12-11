@@ -59,7 +59,7 @@
 | [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 229 | 2026-11-09 | 1.1 |
 | [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 913 | 2026-03-21 | 1.0 |
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3531 | 2023-04-29 | 1.81 |
-| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11266 | 2026-10-31 | 8.72 |
+| [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 11266 | 2026-10-31 | 8.72 |
 | ReportPlus-OS4_712 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ReportPlus-OS4_714 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ReportPlus-OS4_72 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
