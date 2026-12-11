@@ -8,7 +8,7 @@
 | [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-ums109_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1886 | 1994-08-03 | Unknown |
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-ums11_6_beta-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1887 | 1995-08-04 | Unknown |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-ums11_9_beta-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2178 | 1999-06-13 | 11.9 |
-| [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown | 3679 | 1997-05-21 | 2.1 |
+| [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 3679 | 1997-05-21 | 2.1 |
 | [UcodeGlyphPak1](http://aminet.net/text/show/UcodeGlyphPak1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphpak1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1990 | 2002-03-24 | Unknown |
 | [UcodeGlyphs2](http://aminet.net/text/show/UcodeGlyphs2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphs2-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1968 | 2002-04-17 | Unknown |
 | [UcodeGlyphs3](http://aminet.net/text/show/UcodeGlyphs3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphs3-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1958 | 2002-04-24 | Unknown |
@@ -18,8 +18,8 @@
 | [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphs7-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1967 | 2002-04-24 | Unknown |
 | [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphs8-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2072 | 2002-04-24 | Unknown |
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphs9-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1983 | 2002-04-24 | Unknown |
-| [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 2471 | 2011-10-06 | 0.01 (02-Oct-2011) |
-| [Ucode](http://aminet.net/text/show/Ucode.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2022-05-16</sub> | Unknown | Unknown | 2727 | 2002-03-24 | Unknown |
+| [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2471 | 2011-10-06 | 0.01 (02-Oct-2011) |
+| [Ucode](http://aminet.net/text/show/Ucode.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2022-05-16</sub> | Unknown | 2727 | 2002-03-24 | Unknown |
 | [UmutTarlalari](http://aminet.net/game/patch/UmutTarlalari.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-patch-umuttarlalari-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 151 | 2026-11-24 | 1.0 |
 | [UnRAR_FR](http://aminet.net/util/arc/UnRAR_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2537 | 2020-12-11 | 5.90 |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2608 | 1998-02-17 | 40.4 |
@@ -31,9 +31,9 @@
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#util-wb-updatenewicon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2531 | 1999-02-09 | 1.1 |
 | Upper Disk Tools v1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Upper Disk Tools v1.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown | 2505 | 1997-09-13 | UrlTools Version 1.00 |
+| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2505 | 1997-09-13 | UrlTools Version 1.00 |
 | [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2253 | 2026-10-31 | 0.5.0 |
-| [uade](http://aminet.net/mus/play/uade.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | Unknown | 3509 | 2012-08-26 | 2.13r8 |
+| [uade](http://aminet.net/mus/play/uade.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 3509 | 2012-08-26 | 2.13r8 |
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#misc-emu-uae-app_015-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3917 | 1999-04-26 | Unknown |
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#misc-emu-uae_app_015fix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3014 | 1999-04-29 | Unknown |
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#dev-blitz-ubbinstall-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2697 | 1999-06-02 | Unknown |
@@ -54,9 +54,9 @@
 | [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 496 | 2026-11-20 | Unknown |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-upl121-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2070 | 1997-03-31 | Unknown |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-upl12-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2113 | 1997-03-25 | Unknown |
-| [urltext](http://aminet.net/dev/mui/urltext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | Unknown | 2330 | 2002-02-08 | 15.4 |
+| [urltext](http://aminet.net/dev/mui/urltext.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 2330 | 2002-02-08 | 15.4 |
 | [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2600 | 1996-04-09 | Unknown |
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-usered13-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2125 | 1998-07-29 | V1.30 |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-mebbs-userid201-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1735 | 1995-06-20 | Unknown |
-| [utgv1](http://aminet.net/game/role/utgv1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-28</sub> | Unknown | Unknown | 2193 | 1993-08-04 | Unknown |
+| [utgv1](http://aminet.net/game/role/utgv1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-28</sub> | Unknown | 2193 | 1993-08-04 | Unknown |
 | [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2222 | 1999-01-14 | Unknown |

@@ -152,7 +152,7 @@ GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave
 
 GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed.
 
-### <a name="biz-misc-golembetademo-novice"></a>golembetademo · Novice
+### <a name="biz-misc-golembetademo-average"></a>golembetademo · Average
 
 Embedded (choices) in (prompt).
 

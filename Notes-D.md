@@ -1,6 +1,6 @@
 Notes for the [D](D) table.
 
-### <a name="driver-input-dcekeyfix-novice"></a>DCEKeyFix · Novice
+### <a name="driver-input-dcekeyfix-average"></a>DCEKeyFix · Average
 
 README isn't shown. Only images are supported by (showmedia)
 
@@ -140,7 +140,7 @@ DelfInit/Install, InstallerLG 570290d. The script copies into System:C/Delfina, 
 
 deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.".
 
-### <a name="deluxe-music-2-novice"></a>Deluxe Music 2 · Novice
+### <a name="deluxe-music-2-average"></a>Deluxe Music 2 · Average
 
 Full version. The Aminet archive lacks an installer
 

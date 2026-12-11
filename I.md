@@ -13,29 +13,29 @@
 | [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2331 | 1997-06-24 | 1.12a |
 | [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2432 | 2002-01-27 | 1.8 |
 | IBrowse2.3-Documentation | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2019-04-22</sub> | Unknown | Unknown | | | Unknown |
+| [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-04-22</sub> | Unknown | | | Unknown |
 | [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2321 | 1998-04-07 | Unknown |
 | [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-icfdesert_greek-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2507 | 2018-07-04 | 1.0 |
 | [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-icfdesert_fix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2955 | 2018-09-02 | 1.3 |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2997 | 1999-04-20 | 1.01 |
-| [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown | 2650 | 2020-03-16 | 1.0 |
+| [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 2650 | 2020-03-16 | 1.0 |
 | [ICS](http://aminet.net/driver/other/ICS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4097 | 2002-07-31 | 2.03 LE |
 | [ICookie_BGUI](http://aminet.net/util/misc/ICookie_BGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2139 | 1996-03-24 | 1.0 (20.02.96) |
 | [ICookie_MUI](http://aminet.net/util/misc/ICookie_MUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2168 | 1996-01-02 | 2.96 (01.01.96) |
 | [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2101 | 1996-02-10 | 1.1 (08.02.95) |
 | IDEfix v104.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 40997 | 1999-10-31 | 3.5 |
+| [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 40997 | 1999-10-31 | 3.5 |
 | [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3625 | 1997-12-29 | 1.02 |
 | [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2193 | 1998-05-12 | 2.0a |
-| [IFX](http://aminet.net/util/cdity/IFX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | Unknown | 2556 | 1998-02-27 | 2.38 |
+| [IFX](http://aminet.net/util/cdity/IFX.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2556 | 1998-02-27 | 2.38 |
 | [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2259 | 1997-06-25 | Unknown |
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2123 | 1997-06-25 | Unknown |
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-wb-iicopier2-0pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2068 | 2002-08-06 | 1.1 |
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2370 | 1996-08-22 | 0.99c (beta) |
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2734 | 2002-12-15 | 37.20 |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-3d-iopeditor-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2031 | 1996-04-24 | Unknown |
-| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-28</sub> | Unknown | Unknown | 2509 | 2008-01-16 | 1.0 |
-| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | Unknown | 2120 | 1998-07-09 | 1.1 |
+| [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-28</sub> | Unknown | 2509 | 2008-01-16 | 1.0 |
+| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2120 | 1998-07-09 | 1.1 |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2849 | 1999-08-27 | 2.0 |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 4065 | 2001-10-13 | Unknown |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-strat-it2000_st-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3421 | 2001-10-13 | Unknown |
@@ -47,18 +47,18 @@
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#text-misc-icelandic-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1868 | 1996-05-03 | 1.1 |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2372 | 2000-10-17 | Unknown |
 | [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2743 | 1995-02-08 | Unknown |
-| [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2542 | 1997-06-06 | 1.1 |
+| [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2542 | 1997-06-06 | 1.1 |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2408 | 1996-10-23 | 40.2 |
-| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | Unknown | 2417 | 2000-01-07 | Unknown |
-| [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2019-06-12</sub> | Unknown | Unknown | 3996 | 1996-07-25 | Unknown |
-| [IconLink](http://aminet.net/util/wb/IconLink.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 2871 | 2003-03-09 | Unknown |
+| [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2417 | 2000-01-07 | Unknown |
+| [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-06-12</sub> | Unknown | 3996 | 1996-07-25 | Unknown |
+| [IconLink](http://aminet.net/util/wb/IconLink.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2871 | 2003-03-09 | Unknown |
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2375 | 1994-05-28 | Unknown |
-| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | Unknown | 3272 | 2001-04-04 | 1.1 |
-| [IconTool](http://aminet.net/util/wb/IconTool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown | 2109 | 1999-06-30 | 1.1 |
-| [IconV9](http://aminet.net/dev/lang/IconV9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2543 | 1999-03-20 | 9.1 |
+| [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 3272 | 2001-04-04 | 1.1 |
+| [IconTool](http://aminet.net/util/wb/IconTool.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2109 | 1999-06-30 | 1.1 |
+| [IconV9](http://aminet.net/dev/lang/IconV9.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2543 | 1999-03-20 | 9.1 |
 | [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4960 | 1998-09-27 | Unknown |
-| [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-04-10</sub> | Unknown | Unknown | 2285 | 2020-03-31 | 3.2 |
-| [IdB](http://aminet.net/gfx/misc/IdB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2010 | 1996-09-12 | Unknown |
+| [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | 2285 | 2020-03-31 | 3.2 |
+| [IdB](http://aminet.net/gfx/misc/IdB.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2010 | 1996-09-12 | Unknown |
 | [IdentifyDev](http://aminet.net/util/libs/IdentifyDev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-libs-identifydev-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 6583 | 2026-11-26 | 45.2 |
 | [IdentifyLib_FR](http://aminet.net/util/libs/IdentifyLib_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5045 | 2025-09-11 | 45.1 |
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3107 | 2025-05-19 | 2.0 |
@@ -84,8 +84,8 @@
 | Image2PDF_OS4_2.8 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ImageDesk v1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ImageDesk v1.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 2375 | 1996-06-17 | Unknown |
-| [ImageFX](http://apps.amistore.net/imagefx/) | Unknown | PASS<sup>[*](Notes-I#apps-amistore-net-imagefx-novice)</sup><br><sub>2024-01-12</sub> | Unknown | Unknown | | | Unknown |
+| [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2375 | 1996-06-17 | Unknown |
+| [ImageFX](http://apps.amistore.net/imagefx/) | Unknown | Unknown | PASS<sup>[*](Notes-I#apps-amistore-net-imagefx-average)</sup><br><sub>2024-01-12</sub> | Unknown | | | Unknown |
 | ImageFX v1.03.163 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ImageFX v1.50.1265 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ImageFX v1.50.1339 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
@@ -106,10 +106,10 @@
 | Imagine v3.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Imagine v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2195 | 1996-01-16 | Unknown |
-| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | Unknown | 2326 | 2020-04-12 | 1.0 |
+| [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 2326 | 2020-04-12 | 1.0 |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6508 | 1996-03-09 | Unknown |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2102 | 1997-02-23 | v1.24 |
-| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 2386 | 2006-04-20 | 1.0 |
+| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2386 | 2006-04-20 | 1.0 |
 | Infonexus v2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2604 | 1997-08-16 | 1.8c |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-dopus-install-o55cd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2078 | 1996-10-03 | Unknown |
@@ -118,12 +118,12 @@
 | [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | FAIL<sup>[*](Notes-I#comm-tcp-installamitcp-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2199 | 1995-09-04 | Unknown |
 | Installer v43.3 1996 Amiga International | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Installer v43.3 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 69969 | 1996-05-13 | 43.3 |
+| [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 69969 | 1996-05-13 | 43.3 |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 3235 | 1996-12-07 | Unknown |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-installerfx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2564 | 1997-10-05 | Unknown |
-| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-06-27</sub> | Unknown | Unknown | 2423 | 2019-02-13 | 1.1 |
-| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2019-02-19</sub> | Unknown | Unknown | 4163 | 2018-11-16 | 1.5 |
-| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 2483 | 1996-01-30 | 1.23 |
+| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-27</sub> | Unknown | 2423 | 2019-02-13 | 1.1 |
+| [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-02-19</sub> | Unknown | 4163 | 2018-11-16 | 1.5 |
+| [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2483 | 1996-01-30 | 1.23 |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 5607 | 2026-12-02 | 1.0.6 |
 | InstallerLG.i386-aros_0.1.0-alpha.36 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InstallerLG.i386-aros_0.1.0-alpha.37 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
@@ -169,13 +169,13 @@
 | Internet Surfer Package | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Internet Surfer Package 1996 Amiga Technologies Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2218 | 1997-12-24 | Unknown |
-| [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | 2472 | 1996-06-03 | Unknown |
+| [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2472 | 1996-06-03 | Unknown |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-dbase-intuidex22-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2457 | 1995-07-27 | Unknown |
-| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | 2175 | 2020-04-12 | 16.3 |
+| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2175 | 2020-04-12 | 16.3 |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2321 | 1997-06-06 | 1.6 |
-| [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | Unknown | 2080 | 1999-08-31 | Unknown |
+| [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2080 | 1999-08-31 | Unknown |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2434 | 1998-12-14 | 2.12 |
-| [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 2237 | 2000-10-29 | 1.14 |
+| [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2237 | 2000-10-29 | 1.14 |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2250 | 1996-11-11 | 2.5a |
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2044 | 1999-12-14 | Unknown |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2253 | 2001-08-05 | Unknown |
@@ -204,7 +204,7 @@
 | ignition_101 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ignition_OS4_1.30 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1942 | 1995-09-24 | Unknown |
-| [imaged](http://aminet.net/gfx/misc/imaged.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2025 | 2001-10-11 | 2.4 |
+| [imaged](http://aminet.net/gfx/misc/imaged.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2025 | 2001-10-11 | 2.4 |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#misc-imdb-imdb3_5_bin-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 6470 | 1997-01-13 | Unknown |
 | [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2128 | 2004-07-28 | Unknown |
 | [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-imperiumhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1892 | 1998-03-15 | Unknown |
@@ -217,7 +217,7 @@
 | [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2988 | 1994-12-23 | Unknown |
 | [info](http://aminet.net/util/sys/info.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3314 | 2000-04-22 | Unknown |
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2604 | 2008-08-27 | 52.2 |
-| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 6396 | 1995-06-20 | Unknown |
+| [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 6396 | 1995-06-20 | Unknown |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2087 | 1995-12-01 | Unknown |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7101 | 2013-04-21 | 1.1 |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3145 | 2007-03-14 | 2.11 |

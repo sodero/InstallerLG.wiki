@@ -14,11 +14,11 @@
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2807 | 2002-05-11 | 2.7 |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2873 | 1999-03-19 | Unknown |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2978 | 1996-04-30 | Unknown |
-| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | Unknown | 2407 | 2001-03-01 | 1.0 |
-| [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | Unknown | 2359 | 1995-06-17 | 1.4 |
+| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-19</sub> | Unknown | 2407 | 2001-03-01 | 1.0 |
+| [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-19</sub> | Unknown | 2359 | 1995-06-17 | 1.4 |
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2805 | 1999-05-30 | Unknown |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2364 | 1998-07-25 | 2.4 |
-| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | Unknown | 2535 | 2016-08-18 | 2.4 |
+| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 2535 | 2016-08-18 | 2.4 |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-yam-yamexpansion-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7037 | 1999-12-14 | Unknown |
-| [yp](http://aminet.net/gfx/show/yp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | Unknown | 2993 | 1998-08-27 | Unknown |
+| [yp](http://aminet.net/gfx/show/yp.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2993 | 1998-08-27 | Unknown |
 | [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-mail-yuadmin-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2211 | 1996-09-11 | v1.0 |
