@@ -20,6 +20,10 @@ EDPatchDiskEng/Install_ElasticDreams, InstallerLG 7c4dce4. Both Installers stop 
 
 A2410Driver/Install/Install_EGSA2410, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:A2410Driver/Install/EGSA2410Prefs (content 26528 -> 16384 bytes; comment "" -> "EGS-Icon"). Commodore's log ends with "COPYFILES: Couldn't copy file "EGSA2410Driver" in line 53.".
 
+### <a name="biz-misc-elsdemo-novice"></a>ELSDemo · Novice
+
+Both stop at the same point with nothing installed. The script asks with (askdisk) for the master program disk "EasyLedgers_Demo", which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the run times out (100 s).
+
 ### <a name="util-wb-epagrwb-novice"></a>EPAGrWb · Novice
 
 EPAGrWb/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FKey.info (content 935 -> 935 bytes).

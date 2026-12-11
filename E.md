@@ -17,7 +17,7 @@
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-E#driver-video-egsa2410classi-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7927 | 1996-01-28 | Unknown |
 | [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 4849 | 1996-12-19 | Release 9 |
 | [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 3771 | 1995-07-04 | Unknown |
-| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2142 | 1995-10-29 | Unknown |
+| [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#biz-misc-elsdemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2142 | 1995-10-29 | Unknown |
 | ENLAN-DFS v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 2408 | 1997-04-02 | 2.30 |
 | [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-E#util-wb-epagrwb-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2426 | 1997-06-25 | 1.3 |
