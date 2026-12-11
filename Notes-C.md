@@ -80,6 +80,10 @@ Install-driver, InstallerLG de3896e. Both end alike with nothing installed. Comm
 
 CanonStudio_Update_V2.16/Install-CanonStudio, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-print-canonst221up-novice"></a>CanonSt221Up · Novice
+
+CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-bbs-chatwizard20-novice"></a>ChatWizard20 · Novice
 
 CHATWizard/CHATWizard-Install, InstallerLG 33c19ec. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Extras/CHATWizard" in line 408.".
