@@ -210,7 +210,7 @@
 | [ttflib](http://aminet.net/util/libs/ttflib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3177 | 1999-01-01 | 0.7.8 |
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-show-ttscanner-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2156 | 1999-03-05 | Unknown |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2139 | 1997-02-01 | Unknown |
-| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-edit-ttxdemo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2194 | 1994-12-20 | Unknown |
+| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2194 | 1994-12-20 | Unknown |
 | [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 407 | 2026-12-09 | 0.12.1 |
 | tucanstudio-amiga.OS3.0.11.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | tucanstudio-amiga.OS3.0.11.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
