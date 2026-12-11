@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 20:08 (d64.i386-aros, Novice FAIL) |
+| Last test run | 2026-12-11 20:09 (edgesnap.x86_64-aros, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1136 |
+| Added or reset in the last 30 days, untested | 1135 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2357 | 854 | 0 |
+| PASS | 4746 | 2358 | 854 | 0 |
 | FAIL | 24 | 38 | 1 | 0 |
-| Unknown | 102 | 2477 | 4017 | 4872 |
+| Unknown | 102 | 2476 | 4017 | 4872 |
 
-Updated 2026-12-11 20:08, InstallerLG de3896e.
+Updated 2026-12-11 20:09, InstallerLG de3896e.
