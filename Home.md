@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 23:20 (AmiRocket, Novice PASS) |
+| Last test run | 2026-12-11 23:20 (smbconnect, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1088 |
+| Added or reset in the last 30 days, untested | 1087 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2477 | 854 | 0 |
+| PASS | 4746 | 2478 | 854 | 0 |
 | FAIL | 24 | 47 | 1 | 0 |
-| Unknown | 102 | 2348 | 4017 | 4872 |
+| Unknown | 102 | 2347 | 4017 | 4872 |
 
 Updated 2026-12-11 23:20, InstallerLG de3896e.

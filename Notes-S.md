@@ -356,6 +356,10 @@ SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same resu
 
 SMail/install-smail, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/netsupport.library" in line 177.".
 
+### <a name="comm-net-smbconnect-novice"></a>smbconnect · Novice
+
+smbconnect/Install-smbconnect, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-cnet-sn_xft12-novice"></a>sn_xft12 · Novice
 
 SN_XFerTracker/Install_XFT, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_XFerTracker" in line 33.".
