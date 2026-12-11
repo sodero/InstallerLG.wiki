@@ -138,7 +138,7 @@
 | [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_bin_powerup-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3716 | 2022-04-17 | 0.9h patch 2 |
 | vbcc_bin_powerup_09f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | vbcc_bin_powerup_09g | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3741 | 2022-04-17 | 0.9h patch 2 |
+| [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_bin_warpos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3741 | 2022-04-17 | 0.9h patch 2 |
 | vbcc_bin_warpos_09f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | vbcc_bin_warpos_09g | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_target_m68k-amiga-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 12475 | 2022-06-19 | 0.9h patch3 |
