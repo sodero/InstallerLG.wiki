@@ -128,6 +128,10 @@ HD-Installation, InstallerLG 570290d. Both end alike with nothing installed. Com
 
 HotHelp 3, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HotHelpInstall2_1:Tools/LhA" in line 315.".
 
+### <a name="amospro-aga-extension-v1-00-build-312-novice"></a>AMOSPro AGA Extension v1.00 build 312 · Novice
+
+Install_AGA, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-edit-ansi-draw_v097-novice"></a>ANSI-Draw_v097 · Novice
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
