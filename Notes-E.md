@@ -108,6 +108,10 @@ eTeacher-GermanManualUpd/UpdateETeacher_DEHandbook, InstallerLG de3896e. Both en
 
 eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-net-eb920-sanaii-novice"></a>eb920-sanaII · Novice
+
+sanaII/Install-EB920, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "EB920_SANAII:devs_i2/eb920.device" in line 147.".
+
 ### <a name="util-cdity-edgesnap-aarch64-aros-novice"></a>edgesnap.aarch64-aros · Novice
 
 EdgeSnap/Install.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
