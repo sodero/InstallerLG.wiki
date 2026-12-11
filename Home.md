@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 14:06 (vim-bin, Novice PASS) |
+| Last test run | 2026-12-11 14:06 (WarriorsInn12.dms, Novice FAIL) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1188 |
