@@ -293,7 +293,7 @@
 | AsimCDFS v3.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5029 | 2021-01-21 | 2.03 |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3714 | 2023-08-08 | 3.20 |
-| [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 587 | 2026-12-07 | 1.1 |
+| [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 587 | 2026-12-07 | 1.1 |
 | Australian Graphic Atlas v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AutoTrader Project, The v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6191 | 2026-07-31 | 3.4 |
