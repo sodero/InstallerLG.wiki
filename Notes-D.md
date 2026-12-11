@@ -190,7 +190,7 @@ Install_DosControl line 1: unexpected SYM, expecting '(' at 'DC01'.
 
 ### <a name="util-dir-doscontrol60-novice"></a>DosControl60 · Novice
 
-Install_DosControl, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Wie sollen die von DosControl_6.0 benötigten Daten gesichert werden?", whose buttons (Lokal, Global) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-095101-pkg-commodore and 20261210-095244-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
 ### <a name="comm-www-downloadzeit-novice"></a>DownLoadZeit · Novice
 
