@@ -317,7 +317,7 @@
 | [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-bbs-ppoint29-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1863 | 1997-04-16 | Unknown |
 | [preferences](http://aminet.net/util/libs/preferences.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2620 | 2000-08-24 | 39.7 |
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2083 | 1996-02-06 | Unknown |
-| [prism2](http://aminet.net/driver/net/prism2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 23819 | 2008-02-10 | 1.7 |
+| [prism2](http://aminet.net/driver/net/prism2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 23819 | 2008-02-10 | 1.7 |
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 25178 | 2025-03-05 | 2.9 |
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2727 | 1996-05-02 | Unknown |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2783 | 1997-01-17 | Unknown |
