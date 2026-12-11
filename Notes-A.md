@@ -112,6 +112,10 @@ Register line 30: the German texts break off in the middle of a string, (set cou
 
 (set a "a" "b" "c")
 
+### <a name="misc-misc-asuperlottoppc-novice"></a>ASuperLottoPPC · Novice
+
+AmiSuperLotto/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
+
 ### <a name="comm-tcp-atc_install-novice"></a>ATC_Install · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.

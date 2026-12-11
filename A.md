@@ -129,7 +129,7 @@
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-misc-aspellgui-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 7408 | 1996-03-14 | Unknown |
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAIL<sup>[*](Notes-A#text-misc-aspell-syntax)</sup><br><sub>2026-12-06</sub> | Unknown<sup>[*](Notes-A#text-misc-aspell-novice)</sup> | Unknown | Unknown | 7831 | 1996-05-12 | Unknown |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2295 | 1998-03-08 | 4.1 |
-| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6896 | 2001-12-17 | 0.94 |
+| [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-misc-asuperlottoppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6896 | 2001-12-17 | 0.94 |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7500 | 1994-02-06 | Unknown |
 | [ATC_Install](http://aminet.net/comm/tcp/ATC_Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-atc_install-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2527 | 2000-05-07 | 0.9 (07.05.00) |
 | [AT](http://aminet.net/util/time/AT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8674 | 2000-01-03 | 1.1b |
