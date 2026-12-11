@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 15:32 (eb920-sanaII, Novice PASS) |
+| Last test run | 2026-12-11 15:32 (gagedrv_demo, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1179 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2244 | 854 | 0 |
+| PASS | 4736 | 2245 | 854 | 0 |
 | FAIL | 24 | 26 | 1 | 0 |
-| Unknown | 102 | 2592 | 4007 | 4862 |
+| Unknown | 102 | 2591 | 4007 | 4862 |
 
 Updated 2026-12-11 15:32, InstallerLG de3896e.
