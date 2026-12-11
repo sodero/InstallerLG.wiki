@@ -143,7 +143,7 @@
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1353 | 1997-01-06 | 0.8.2.3 |
 | Secal v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2336 | 2000-02-26 | 2.00 |
-| [Sensei](http://aminet.net/driver/other/Sensei.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3751 | 2022-12-15 | 1.6 |
+| [Sensei](http://aminet.net/driver/other/Sensei.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3751 | 2022-12-15 | 1.6 |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-22</sub> | Unknown | 1880 | 1997-01-24 | V1.1 |
 | Sequencer 32 Professional | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | SerNet | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
