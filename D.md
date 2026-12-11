@@ -329,7 +329,7 @@
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-ds1r2-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2398 | 1995-01-25 | Unknown |
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-ds1r3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2402 | 1995-03-13 | Unknown |
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2913 | 1997-02-15 | Unknown |
-| [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6011 | 2021-12-13 | 4.15 |
+| [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6011 | 2021-12-13 | 4.15 |
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2530 | 1994-11-18 | Unknown |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dtr-d05-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1994 | 1998-05-07 | Unknown |
 | [dudemo](http://aminet.net/misc/sci/dudemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-sci-dudemo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3566 | 2009-03-08 | 1.61 |
