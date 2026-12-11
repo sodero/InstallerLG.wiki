@@ -48,7 +48,7 @@
 | [Ling](http://aminet.net/util/misc/Ling.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-misc-ling-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2642 | 2006-02-03 | 1.5 |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2691 | 2000-02-04 | 2.0 |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2361 | 1997-12-08 | 6 |
-| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2508 | 1996-01-31 | 2.0 |
+| [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2508 | 1996-01-31 | 2.0 |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2978 | 2001-06-16 | 1.8 |
 | [Localizer1.38](http://aminet.net/dev/misc/Localizer1.38.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2383 | 1998-03-17 | Unknown |
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 2531 | 2002-11-09 | 1.41 |
