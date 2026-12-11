@@ -182,7 +182,7 @@
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2650 | 1999-03-03 | Unknown |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2264 | 2010-05-17 | 1.0 |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 5875 | 2012-07-22 | 4.0.1.0182 |
-| [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2008 | 2021-01-16 | 40.4 |
+| [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2008 | 2021-01-16 | 40.4 |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2286 | 1996-05-16 | 1.4 |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5660 | 2021-05-19 | 40.18 |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-titleshadow-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4684 | 2001-10-24 | Unknown |
