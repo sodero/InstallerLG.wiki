@@ -302,7 +302,7 @@
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-populoushd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2042 | 1998-11-03 | Unknown |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2163 | 1999-10-27 | .5 Beta Release |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2089 | 1994-05-19 | Unknown |
-| [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2229 | 2020-12-25 | 50.2 |
+| [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2229 | 2020-12-25 | 50.2 |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-os-posinstall-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7602 | 1997-09-02 | Unknown |
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 18684 | 2013-12-23 | 16.1 |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7538 | 2006-06-26 | 6.0 |
