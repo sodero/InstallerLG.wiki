@@ -132,7 +132,7 @@
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1943 | 1998-12-22 | 2.0 |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-08</sub> | Unknown | 2436 | 1995-11-19 | Unknown |
 | [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-misc-radder1_0-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2098 | 1999-07-20 | Unknown |
-| [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2649 | 2020-11-30 | 1.3 |
+| [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2649 | 2020-11-30 | 1.3 |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2203 | 1997-12-03 | Unknown |
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2399 | 1999-05-11 | Unknown |
 | [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2534 | 1999-05-11 | Unknown |
