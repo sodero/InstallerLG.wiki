@@ -302,7 +302,7 @@
 | [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2873 | 2006-01-23 | Unknown |
 | [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2813 | 2006-01-23 | Unknown |
 | [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5018 | 2015-06-03 | 3.1 |
-| [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3901 | 2015-06-03 | 3.1 |
+| [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3901 | 2015-06-03 | 3.1 |
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-board-strategoprefs-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2303 | 1998-03-21 | 1.9 |
 | [Streamer2ItaCat](http://aminet.net/comm/www/Streamer2ItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2537 | 2020-12-27 | 2.0 |
 | [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 1998 | 1997-11-17 | 2.2 |

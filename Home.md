@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 21:28 (StormMesa_Demos6PPC, Novice PASS) |
+| Last test run | 2026-12-11 21:31 (StormMesa_LibsPPC, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1106 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2411 | 854 | 0 |
+| PASS | 4746 | 2412 | 854 | 0 |
 | FAIL | 24 | 43 | 1 | 0 |
-| Unknown | 102 | 2418 | 4017 | 4872 |
+| Unknown | 102 | 2417 | 4017 | 4872 |
 
-Updated 2026-12-11 21:28, InstallerLG de3896e.
+Updated 2026-12-11 21:31, InstallerLG de3896e.
