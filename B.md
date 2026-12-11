@@ -106,7 +106,7 @@
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#driver-net-bcm5780_eth-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 157 | 2026-11-30 | 1.0 |
 | [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3732 | 2022-02-13 | 0.2.2 |
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 6781 | 1997-03-29 | Unknown |
-| [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2418 | 2021-11-04 | 1.2 |
+| [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2418 | 2021-11-04 | 1.2 |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2506 | 2021-11-05 | 1.2 |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-dtype-binarydt_39-11-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8472 | 1995-04-13 | Unknown |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-wb-binstall-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2481 | 1999-04-22 | Unknown |

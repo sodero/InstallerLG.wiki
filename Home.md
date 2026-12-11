@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 19:09 (bde64.i386-aros, Novice PASS) |
+| Last test run | 2026-12-11 19:09 (bin2tap.i386-aros, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1155 |
+| Added or reset in the last 30 days, untested | 1154 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2332 | 854 | 0 |
+| PASS | 4746 | 2333 | 854 | 0 |
 | FAIL | 24 | 36 | 1 | 0 |
-| Unknown | 102 | 2504 | 4017 | 4872 |
+| Unknown | 102 | 2503 | 4017 | 4872 |
 
 Updated 2026-12-11 19:09, InstallerLG de3896e.
