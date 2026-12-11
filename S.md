@@ -194,7 +194,7 @@
 | SkinPatch.OS3.1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | SkinPatch.OS3.1.3 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2863 | 2006-12-22 | 2.2 |
-| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2070 | 1995-05-02 | 1.16 |
+| [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2070 | 1995-05-02 | 1.16 |
 | [SkyChat](http://aminet.net/comm/bbs/SkyChat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-bbs-skychat-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2052 | 1997-02-24 | 3.1 |
 | [SkyLastCaller](http://aminet.net/comm/bbs/SkyLastCaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-bbs-skylastcaller-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2037 | 1997-02-24 | 1.3 |
 | [SkyLister](http://aminet.net/comm/bbs/SkyLister.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-bbs-skylister-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1975 | 1997-02-24 | 1.3 |
