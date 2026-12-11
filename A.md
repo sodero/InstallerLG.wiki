@@ -44,7 +44,7 @@
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aexplorer_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9466 | 2022-11-24 | 10.0.0.0 |
 | [AF-ArTKanoidSkin](http://aminet.net/game/wb/AF-ArTKanoidSkin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-wb-af-artkanoidskin-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 10630 | 2007-04-13 | 1.0 |
 | [AFM3](http://aminet.net/comm/mail/AFM3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9240 | 1999-04-05 | Unknown |
-| AFS - Ami-FileSafe Pro v2.1 Rev 14.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| AFS - Ami-FileSafe Pro v2.1 Rev 14.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#afs-ami-filesafe-pro-v2-1-rev-14-03-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AFS - Ami-FileSafe Pro v2.2 Rev 15.7 (1995-08-16)(Fourth Level Developments) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AFS - Ami-FileSafe Pro v2.2 Rev 15.7 (1995-08-18)(Fourth Level Developments)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AFS - Ami-FileSafe Pro v2.2 Rev 15.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
