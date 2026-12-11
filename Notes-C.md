@@ -56,6 +56,10 @@ Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options.
 
 CandyFactoryProDisk/Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="game-patch-cannon2cheater-novice"></a>Cannon2Cheater · Novice
+
+cannon2cheater/cannonfodder2-installer/Install_Cannon2, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer " :" in line 49.".
+
 ### <a name="comm-bbs-chatwizard20-novice"></a>ChatWizard20 · Novice
 
 CHATWizard/CHATWizard-Install, InstallerLG 33c19ec. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Extras/CHATWizard" in line 408.".
