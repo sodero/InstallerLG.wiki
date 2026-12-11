@@ -146,9 +146,9 @@
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 2230 | 1998-04-06 | 3.35 |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2084 | 1998-04-06 | 3.35 |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | 2051 | 1997-12-24 | 1.0 |
-| [Plumage](http://aminet.net/util/wb/Plumage.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 169 | 2026-12-04 | 0.49 (preview) |
+| [Plumage](http://aminet.net/util/wb/Plumage.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 174 | 2026-12-04 | 0.49 (preview) |
 | Plumage.OS3.0.48-preview | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [Plumage_68k_0.50](http://aminet.net/util/wb/Plumage_68k_0.50.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 81 | 2026-12-06 | 0.50 (preview) |
+| [Plumage_68k_0.50](http://aminet.net/util/wb/Plumage_68k_0.50.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 85 | 2026-12-06 | 0.50 (preview) |
 | [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown | 2579 | 1995-05-23 | Unknown |
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2245 | 1995-07-06 | Unknown |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-03-03</sub> | Unknown | Unknown | 2176 | 2020-03-03 | 1.0 |
@@ -243,7 +243,7 @@
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2426 | 2009-10-12 | 3.3 |
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 2695 | 2008-11-13 | 3.2 |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-pdreamhd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2352 | 1997-12-12 | Unknown |
-| [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 3262 | 2002-08-04 | 5.7.1 |
+| [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 3263 | 2002-08-04 | 5.7.1 |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2643 | 1997-03-14 | Unknown |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2074 | 1995-12-29 | Unknown |
 | [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs30a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1873 | 2023-05-08 | Unknown |
@@ -301,14 +301,14 @@
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2115 | 1998-03-26 | 1.25 (07.01.98) |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-populoushd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2042 | 1998-11-03 | Unknown |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2163 | 1999-10-27 | .5 Beta Release |
-| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2087 | 1994-05-19 | Unknown |
+| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2088 | 1994-05-19 | Unknown |
 | [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2229 | 2020-12-25 | 50.2 |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-os-posinstall-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7602 | 1997-09-02 | Unknown |
 | [powersdl](http://aminet.net/util/libs/powersdl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | Unknown | 18684 | 2013-12-23 | 16.1 |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7538 | 2006-06-26 | 6.0 |
-| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 7752 | 2006-06-26 | 6.0 |
+| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 7754 | 2006-06-26 | 6.0 |
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7352 | 2006-06-26 | 6.0 |
-| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 8895 | 2006-06-26 | 6.0 |
+| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 8898 | 2006-06-26 | 6.0 |
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5912 | 2007-02-19 | 0.9d |
 | [ppcrack.i386-aros](http://aminet.net/util/crypt/ppcrack.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2082 | 2021-01-28 | 1.0a |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2197 | 1996-02-13 | Unknown |

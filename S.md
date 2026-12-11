@@ -16,12 +16,12 @@
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3032 | 2026-11-11 | 1.1 |
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2863 | 1996-10-17 | Unknown |
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2316 | 1997-12-24 | 0.1 |
-| [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 3991 | 1995-01-18 | Unknown |
+| [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 3992 | 1995-01-18 | Unknown |
 | [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | Unknown | 3135 | 1999-12-13 | 2.2 (27/11/99) |
 | [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-sgrab1-14pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1985 | 2001-05-24 | 1.0 |
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-sgrab1-18iso-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2004 | 2001-10-11 | 1.0 |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-sgrab1-18pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2056 | 2001-10-11 | 1.0 |
-| [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 1879 | 1995-04-28 | Unknown |
+| [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 1880 | 1995-04-28 | Unknown |
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1864 | 1995-04-28 | Unknown |
 | SIGMAth v2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 2750 | 2003-11-16 | 1.0.1 |
@@ -137,7 +137,7 @@
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown | 2207 | 1995-06-28 | 2.0 |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2442 | 1997-03-28 | Unknown |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2508 | 1996-11-18 | 1.5 |
-| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 7718 | 2026-09-04 | 1.6.0.06 |
+| [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 7720 | 2026-09-04 | 1.6.0.06 |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | Unknown | PASS<sup>[*](Notes-S#morphos-storage-net-id-1715242-novice)</sup><br><sub>2023-01-28</sub> | Unknown | Unknown | | | Unknown |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-cli-search1-2pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1383 | 2001-10-21 | 1.0 |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1353 | 1997-01-06 | 0.8.2.3 |
@@ -190,7 +190,7 @@
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-dir-simplefind3pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2004 | 2001-11-30 | 1.0 |
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#disk-cdrom-skandalfocdp-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2083 | 1997-12-24 | 1.7 |
 | [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 2536 | 1998-10-21 | Unknown |
-| [SkinPatch](http://aminet.net/util/wb/SkinPatch.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 336 | 2026-12-07 | 1.5 |
+| [SkinPatch](http://aminet.net/util/wb/SkinPatch.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 340 | 2026-12-07 | 1.5 |
 | SkinPatch.OS3.1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SkinsArTKanoid](http://aminet.net/game/wb/SkinsArTKanoid.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2863 | 2006-12-22 | 2.2 |
 | [SkoEd116](http://aminet.net/text/edit/SkoEd116.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2070 | 1995-05-02 | 1.16 |
@@ -254,7 +254,7 @@
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1905 | 1998-04-29 | 1.1 |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1968 | 1998-04-29 | 1.1 |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | 2762 | 2001-09-09 | 1.3 |
-| [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 3473 | 2021-11-08 | 1.7.5 |
+| [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 3474 | 2021-11-08 | 1.7.5 |
 | Star Driver Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-spread-staram_plan881-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7923 | 2006-12-13 | 2.31 |
 | [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6176 | 2006-12-13 | 2.31 |
@@ -328,7 +328,7 @@
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown | 2854 | 2002-06-16 | Unknown |
 | Super DMS v2.001 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Super Play v1.02 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 3594 | 1993-08-03 | 3.0 |
+| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 3595 | 1993-08-03 | 3.0 |
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2016 | 1995-07-14 | Unknown |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-superplaylib31-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2438 | 1994-08-17 | Unknown |
 | [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1904 | 1999-06-27 | SuperToto_New Demo Version 1.8 |
@@ -364,8 +364,8 @@
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2132 | 1997-04-27 | Unknown |
 | [s3host](http://aminet.net/comm/misc/s3host.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2432 | 1994-03-11 | Unknown |
 | [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-edit-sfilter-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2034 | 1997-08-26 | Unknown |
-| [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2278 | 2001-12-18 | Unknown |
-| [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2252 | 2001-12-18 | Unknown |
+| [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2279 | 2001-12-18 | Unknown |
+| [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2253 | 2001-12-18 | Unknown |
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2881 | 2005-09-25 | 1.7 |
 | [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-sc655pch-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3323 | 1995-03-06 | Unknown |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-sc6_3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2804 | 1993-06-17 | Unknown |
@@ -410,7 +410,7 @@
 | [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9456 | 2025-06-27 | 53.10 |
 | [smb2fs.x86_64-aros](http://aminet.net/disk/misc/smb2fs.x86_64-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 729 | 2026-02-18 | 53.10 |
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3225 | 2006-05-20 | 1.05 |
-| [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 169 | 2026-12-01 | 0.1 |
+| [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 173 | 2026-12-01 | 0.1 |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-02-29</sub> | Unknown | Unknown | 1855 | 1995-10-24 | Unknown |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2023-01-28</sub> | Unknown | Unknown | 1822 | 1995-10-24 | Unknown |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2023-01-28</sub> | Unknown | Unknown | 1862 | 1995-10-24 | Unknown |
