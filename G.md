@@ -125,7 +125,7 @@
 | [getit](http://aminet.net/comm/tcp/getit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2527 | 2006-02-03 | 4.9 |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2081 | 1994-11-10 | Unknown |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2592 | 1995-10-13 | 1.2 |
-| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2337 | 2019-12-23 | 1.13 |
+| [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-G#text-dtp-ghostscriptinstaller-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2337 | 2019-12-23 | 1.13 |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2220 | 1997-10-21 | 0.10 |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2311 | 2000-02-02 | 6.1.3 |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-04</sub> | Unknown | Unknown | 2428 | 2001-07-30 | 6.4 |

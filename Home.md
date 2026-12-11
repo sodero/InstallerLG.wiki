@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 10:28 (SigArc11, Novice PASS) |
+| Last test run | 2026-12-11 10:29 (ghostscriptinstaller, Novice FAIL) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1218 |
@@ -95,7 +95,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4736 | 3001 | 0 | 0 |
-| FAIL | 24 | 17 | 0 | 0 |
-| Unknown | 102 | 1844 | 4862 | 4862 |
+| FAIL | 24 | 18 | 0 | 0 |
+| Unknown | 102 | 1843 | 4862 | 4862 |
 
-Updated 2026-12-11 10:28, InstallerLG de3896e.
+Updated 2026-12-11 10:29, InstallerLG de3896e.
