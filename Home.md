@@ -78,10 +78,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-12 00:03 (A2386 PC Bridgeboard Install Disk, Novice PASS) |
+| Last test run | 2026-12-12 00:03 (A2386 PC Bridgeboard Install Disk A2000-A3000 Commodore 1992, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1077 |
+| Added or reset in the last 30 days, untested | 1076 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -98,8 +98,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2497 | 854 | 0 |
+| PASS | 4746 | 2498 | 854 | 0 |
 | FAIL | 24 | 47 | 1 | 0 |
-| Unknown | 102 | 2328 | 4017 | 4872 |
+| Unknown | 102 | 2327 | 4017 | 4872 |
 
 Updated 2026-12-12 00:03, InstallerLG de3896e.
