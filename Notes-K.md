@@ -4,10 +4,6 @@ Notes for the [K](K) table.
 
 Install_KFracPlus.script line 19: Undefined function, at the top level so always executed at 'dirs'.
 
-### <a name="misc-emu-kvicer1-novice"></a>KVICEr1 · Novice
-
-KVICE/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the KVICE Resource Installer the script starts, waiting for Check, Download missing or Quit. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-113956-pkg-commodore and 20261210-114138-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
-
 ### <a name="misc-emu-kvicer2-novice"></a>KVICEr2 · Novice
 
 KVICE/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the KVICE Resource Installer the script starts, waiting for Check, Download missing or Quit. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-114551-pkg-commodore and 20261210-114956-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
