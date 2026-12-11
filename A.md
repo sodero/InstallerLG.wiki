@@ -36,7 +36,7 @@
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-adprorunner1_8-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 10732 | 1995-12-15 | Unknown |
 | [ADV141](http://aminet.net/dev/misc/ADV141.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-26</sub> | Unknown | 10182 | 1999-07-23 | v1.41 |
 | AE PowerEffects for ArtEffect | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| AE PowerPC-Effects for ArtEffect v2.x | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AE PowerPC-Effects for ArtEffect v2.x | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ae-powerpc-effects-for-arteffect-v2-x-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9827 | 1999-05-23 | v2.0517 |
 | [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-arteff-ae2_patch3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 6665 | 1998-06-10 | 1.0 |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9734 | 2000-04-10 | 2.30 |

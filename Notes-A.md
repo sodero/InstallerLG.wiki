@@ -40,6 +40,10 @@ Install_ADMail, InstallerLG 0092bb1. Both end alike and leave the same results. 
 
 ADProRunner/Install ADProRunner, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.".
 
+### <a name="ae-powerpc-effects-for-arteffect-v2-x-novice"></a>AE PowerPC-Effects for ArtEffect v2.x · Novice
+
+Install2-Script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CaricaturePPC.pss" in line 9.".
+
 ### <a name="gfx-arteff-ae2_patch3-novice"></a>AE2_Patch3 · Novice
 
 AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG 7c4dce4. Both end alike with nothing installed.
