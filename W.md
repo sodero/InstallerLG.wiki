@@ -71,7 +71,7 @@
 | [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-wol_hd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2137 | 1997-08-15 | Unknown |
 | [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 3939 | 2009-01-31 | 2.11 |
 | [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-08</sub> | Unknown | 4847 | 2009-01-31 | 2.11 |
-| [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3279 | 2009-01-31 | 2.11 |
+| [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3279 | 2009-01-31 | 2.11 |
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2308 | 1999-09-16 | Unknown |
 | Wordworth v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v3.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
