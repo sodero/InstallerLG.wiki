@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 15:58 (rtgmaster_dev, Novice PASS) |
+| Last test run | 2026-12-11 15:59 (rtgmaster_user, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1173 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2266 | 854 | 0 |
+| PASS | 4736 | 2267 | 854 | 0 |
 | FAIL | 24 | 27 | 1 | 0 |
-| Unknown | 102 | 2569 | 4007 | 4862 |
+| Unknown | 102 | 2568 | 4007 | 4862 |
 
-Updated 2026-12-11 15:58, InstallerLG de3896e.
+Updated 2026-12-11 15:59, InstallerLG de3896e.

@@ -160,7 +160,7 @@
 | [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1905 | 2021-02-06 | 3.97 |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 4749 | 1997-03-03 | Unknown |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2660 | 1998-10-13 | Unknown |
-| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7122 | 1998-10-13 | Unknown |
+| [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7122 | 1998-10-13 | Unknown |
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2464 | 1996-11-08 | Unknown |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3083 | 2012-12-29 | 1.9.3r1 |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-wb-runargs-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2597 | 2002-01-20 | 3.2 |
