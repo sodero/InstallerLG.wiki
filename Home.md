@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 20:16 (LHArchiver_OS4, Novice PASS) |
+| Last test run | 2026-12-11 20:16 (LHArchiver_WOS, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1128 |
+| Added or reset in the last 30 days, untested | 1127 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2368 | 854 | 0 |
+| PASS | 4746 | 2369 | 854 | 0 |
 | FAIL | 24 | 39 | 1 | 0 |
-| Unknown | 102 | 2465 | 4017 | 4872 |
+| Unknown | 102 | 2464 | 4017 | 4872 |
 
 Updated 2026-12-11 20:16, InstallerLG de3896e.
