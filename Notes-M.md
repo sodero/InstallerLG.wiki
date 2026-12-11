@@ -60,6 +60,10 @@ MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different res
 
 MUI-Vim/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="text-edit-mui-vim-ppc-morphos-novice"></a>MUI-Vim-ppc-morphos · Novice
+
+MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Vim.info (content 564 -> 2548 bytes; protection ----rw-d -> ----rwed).
+
 ### <a name="util-sys-muiexchangepl-novice"></a>MUIExchangePL · Novice
 
 muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).

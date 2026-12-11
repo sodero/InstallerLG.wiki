@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 20:42 (MUI-Vim-i386-aros, Novice FAIL) |
+| Last test run | 2026-12-11 20:43 (MUI-Vim-ppc-morphos, Novice FAIL) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1118 |
+| Added or reset in the last 30 days, untested | 1117 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -97,7 +97,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4746 | 2381 | 854 | 0 |
-| FAIL | 24 | 40 | 1 | 0 |
-| Unknown | 102 | 2451 | 4017 | 4872 |
+| FAIL | 24 | 41 | 1 | 0 |
+| Unknown | 102 | 2450 | 4017 | 4872 |
 
-Updated 2026-12-11 20:42, InstallerLG de3896e.
+Updated 2026-12-11 20:43, InstallerLG de3896e.
