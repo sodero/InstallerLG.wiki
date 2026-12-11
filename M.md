@@ -160,7 +160,7 @@
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2150 | 1995-03-19 | Unknown |
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-maildemon4_11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2175 | 1996-10-29 | Unknown |
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2162 | 1998-04-19 | 1.31 |
-| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2140 | 1994-10-26 | Unknown |
+| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2140 | 1994-10-26 | Unknown |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 1902 | 1998-10-25 | Unknown |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2278 | 1990-03-05 | 2.01 |
 | MainActor Broadcast v1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
