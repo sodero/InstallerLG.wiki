@@ -100,7 +100,7 @@
 | [backclock](http://aminet.net/util/time/backclock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8627 | 2003-04-27 | Unknown |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-18</sub> | Unknown | 8568 | 1994-11-01 | Unknown |
 | [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2443 | 2021-10-29 | 2.4 |
-| [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3872 | 2022-02-12 | 1.5 |
+| [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3872 | 2022-02-12 | 1.5 |
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-bbagafix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 7470 | 1998-10-07 | Unknown |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7395 | 1998-10-07 | Unknown |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#driver-net-bcm5780_eth-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 157 | 2026-11-30 | 1.0 |
