@@ -1,5 +1,9 @@
 Notes for the [K](K) table.
 
+### <a name="comm-bbs-kfcdprov25-novice"></a>KFCDProV25 · Novice
+
+KFCDProV2.5/KFCDPro_Installer, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Dokumente (dir ----rwed); only in B System:Dokumente/KFCDPro.GUIDE (37485 bytes ----rwed); only in B System:Dokumente/KFCDPro.GUIDE.info (1419 bytes ----rwed).
+
 ### <a name="gfx-fract-kfrac50-syntax"></a>KFrac50 · Syntax
 
 Install_KFracPlus.script line 19: Undefined function, at the top level so always executed at 'dirs'.
