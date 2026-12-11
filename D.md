@@ -306,7 +306,7 @@
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2436 | 2005-07-10 | 1.1 |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-09</sub> | Unknown | 4548 | 2015-01-15 | 53.4 |
 | [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2598 | 2010-03-11 | 52.1 |
-| [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2112 | 2021-01-15 | 40.8 |
+| [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2112 | 2021-01-15 | 40.8 |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2161 | 1993-07-27 | Unknown |
 | [dma043](http://aminet.net/game/role/dma043.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-role-dma043-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2281 | 1995-06-30 | Unknown |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2612 | 2026-09-25 | 1.0.7b (beta-test version) |
