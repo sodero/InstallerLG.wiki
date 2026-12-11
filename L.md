@@ -97,7 +97,7 @@
 | Lupa.OS3.1.1.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Lupa.OS3.1.1.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2107 | 2002-08-06 | 1.1 |
-| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7781 | 2022-05-01 | 1.01 |
+| [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7781 | 2022-05-01 | 1.01 |
 | [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2321 | 1994-09-16 | Unknown |
 | [lazymines](http://aminet.net/game/think/lazymines.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2458 | 1998-12-19 | 3.2 |
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 2343 | 2016-08-18 | 3.2 |
