@@ -52,7 +52,7 @@
 | [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2032 | 1999-11-12 | Unknown |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-gedinstaller-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2184 | 1999-01-30 | Unknown |
 | [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2351 | 1998-02-17 | Unknown |
-| [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3230 | 1998-06-09 | Unknown |
+| [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3230 | 1998-06-09 | Unknown |
 | [GeoWorld-DevTo](http://aminet.net/misc/edu/GeoWorld-DevTo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-devto-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1853 | 2002-02-17 | Unknown |
 | [GeoWorld-Upd01](http://aminet.net/misc/edu/GeoWorld-Upd01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd01-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1848 | 1997-12-30 | Unknown |
 | [GeoWorld-Upd02](http://aminet.net/misc/edu/GeoWorld-Upd02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd02-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1788 | 1997-12-30 | Unknown |

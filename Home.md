@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 10:59 (GeneticSpecies_Demo3, Novice PASS) |
+| Last test run | 2026-12-11 11:00 (GeneticSpecies_Demo4, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1218 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2154 | 854 | 0 |
+| PASS | 4736 | 2155 | 854 | 0 |
 | FAIL | 24 | 18 | 1 | 0 |
-| Unknown | 102 | 2690 | 4007 | 4862 |
+| Unknown | 102 | 2689 | 4007 | 4862 |
 
-Updated 2026-12-11 10:59, InstallerLG de3896e.
+Updated 2026-12-11 11:00, InstallerLG de3896e.
