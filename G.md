@@ -12,7 +12,7 @@
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2225 | 1996-07-11 | Unknown |
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2028 | 1996-04-03 | Unknown |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2231 | 1997-05-08 | Unknown |
-| [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 403 | 2026-12-07 | 6.5.0b-20261207 |
+| [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 403 | 2026-12-07 | 6.5.0b-20261207 |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-mail-gdmail_1-4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2110 | 1995-06-26 | Unknown |
 | [GDTrainer](http://aminet.net/game/patch/GDTrainer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-patch-gdtrainer-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2674 | 2020-05-18 | Unknown |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-ged-phrcmp1-4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2109 | 1996-04-29 | 1.4 |
