@@ -587,7 +587,7 @@
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2198 | 1997-05-21 | Unknown |
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-ascii_hdtc-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8195 | 1998-02-17 | 40.6 |
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2999 | 1998-03-04 | 2.0 |
-| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 13694 | 1995-07-14 | Unknown |
+| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 13694 | 1995-07-14 | Unknown |
 | [assmas](http://aminet.net/util/wb/assmas.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown | 2806 | 2000-05-19 | 2.1a |
 | [astart](http://aminet.net/util/boot/astart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2518 | 1997-09-14 | 1.21 |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-aswpop12a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2390 | 1996-06-02 | Unknown |
