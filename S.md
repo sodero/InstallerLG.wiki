@@ -430,7 +430,7 @@
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2676 | 2005-07-20 | 1.9se |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3259 | 2011-10-17 | 2.4 |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1869 | 1997-01-16 | Unknown |
-| [sq101105](http://aminet.net/driver/media/sq101105.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2804 | 1995-02-10 | Unknown |
+| [sq101105](http://aminet.net/driver/media/sq101105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq101105-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2804 | 1995-02-10 | Unknown |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2745 | 1995-02-10 | Unknown |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3128 | 1995-03-28 | Unknown |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-09</sub> | Unknown | 3862 | 2016-11-17 | 2.6 |
