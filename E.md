@@ -182,7 +182,7 @@
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2406 | 2006-02-02 | 1.2 |
 | [event12](http://aminet.net/util/cdity/event12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2252 | 1994-03-03 | Unknown |
 | [evo](http://aminet.net/dev/e/evo.lha) | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6791 | 2026-12-01 | 3.10.0 |
-| [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-bbs-ex121kdemo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2107 | 1996-07-05 | Unknown |
+| [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-bbs-ex121kdemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2107 | 1996-07-05 | Unknown |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2221 | 1995-07-06 | Unknown |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2477 | 2000-04-16 | Unknown |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 2221 | 2015-12-26 | 53.2 |

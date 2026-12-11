@@ -158,4 +158,4 @@ envWRD44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 ### <a name="comm-bbs-ex121kdemo-novice"></a>ex121kdemo · Novice
 
-bbsdemo/Install_BBS, InstallerLG 7c4dce4. Both Installers stop at the same point: XPrefs, the EXCELSIOR! BBS preferences editor the script starts, waiting for Save or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-013534-pkg-commodore and 20261210-013939-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
+Work:EXCELBBS/SystemData differs in content (same size). Two runs of Commodore's Installer differ the same way: a program the script runs writes it, not the Installer.
