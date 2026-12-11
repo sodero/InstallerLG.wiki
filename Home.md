@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 14:07 (A1200Atapi_Ita, Novice PASS) |
+| Last test run | 2026-12-11 14:08 (A4K_Atapi_Deu, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1186 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2217 | 854 | 0 |
+| PASS | 4736 | 2218 | 854 | 0 |
 | FAIL | 24 | 25 | 1 | 0 |
-| Unknown | 102 | 2620 | 4007 | 4862 |
+| Unknown | 102 | 2619 | 4007 | 4862 |
 
-Updated 2026-12-11 14:07, InstallerLG de3896e.
+Updated 2026-12-11 14:08, InstallerLG de3896e.

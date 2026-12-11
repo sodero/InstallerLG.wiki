@@ -13,7 +13,7 @@
 | A2386 PC Bridgeboard Install Disk A2000-A3000 Commodore 1992 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | A4091 SCSI Controller Install Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | A4091 SCSI Controller Install Disk Commodore 1993 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 10442 | 1997-12-24 | Unknown |
+| [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 10442 | 1997-12-24 | Unknown |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 10532 | 1997-12-24 | Unknown |
 | [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-19</sub> | Unknown | 12256 | 1998-12-27 | 4.2 Release |
 | [AAText](http://aminet.net/util/wb/AAText.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1800 | 2026-11-15 | 0.47 |
