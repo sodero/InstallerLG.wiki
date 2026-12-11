@@ -344,6 +344,10 @@ install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 UXFormats/Install_UXFormats, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 47.".
 
+### <a name="comm-mail-sylpheed-novice"></a>sylpheed · Novice
+
+Sylpheed-3.7.0/Install, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-systeminfo1_2-novice"></a>systeminfo1_2 · Novice
 
 Install.script, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "systeminfo" in line 44.".

@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 13:46 (svoUXFormats, Novice FAIL) |
+| Last test run | 2026-12-11 13:46 (sylpheed, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1192 |
+| Added or reset in the last 30 days, untested | 1191 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2206 | 854 | 0 |
+| PASS | 4736 | 2207 | 854 | 0 |
 | FAIL | 24 | 22 | 1 | 0 |
-| Unknown | 102 | 2634 | 4007 | 4862 |
+| Unknown | 102 | 2633 | 4007 | 4862 |
 
 Updated 2026-12-11 13:46, InstallerLG de3896e.
