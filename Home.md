@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 20:58 (ppclibemu, Novice PASS) |
+| Last test run | 2026-12-11 20:58 (ppcrack.i386-aros, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1111 |
+| Added or reset in the last 30 days, untested | 1110 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2388 | 854 | 0 |
+| PASS | 4746 | 2389 | 854 | 0 |
 | FAIL | 24 | 42 | 1 | 0 |
-| Unknown | 102 | 2442 | 4017 | 4872 |
+| Unknown | 102 | 2441 | 4017 | 4872 |
 
 Updated 2026-12-11 20:58, InstallerLG de3896e.
