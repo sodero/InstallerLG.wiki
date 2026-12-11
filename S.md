@@ -31,7 +31,7 @@
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-smsmastermui-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2394 | 2000-08-18 | 1.0pre |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2028 | 1996-04-03 | 1.45 |
 | [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2402 | 1998-06-12 | 1.0 |
-| [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2929 | 1998-06-12 | 1.0 |
+| [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_bounce_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2929 | 1998-06-12 | 1.0 |
 | [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2533 | 1998-06-12 | 1.0 |
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2812 | 1998-06-12 | 1.0 |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#util-libs-sm_olympic_68k-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2385 | 1998-06-12 | 1.0 |
