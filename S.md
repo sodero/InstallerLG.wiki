@@ -438,7 +438,7 @@
 | [ssh2fs.m68k-amigaos](http://aminet.net/disk/misc/ssh2fs.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2267 | 2023-06-30 | 53.1 |
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 16838 | 1998-04-06 | Unknown |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-misc-ssutils-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2809 | 2002-04-15 | Unknown |
-| [st2iff.i386-aros](http://aminet.net/gfx/conv/st2iff.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2133 | 2020-11-03 | 1.1 |
+| [st2iff.i386-aros](http://aminet.net/gfx/conv/st2iff.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2133 | 2020-11-03 | 1.1 |
 | [stardriv](http://aminet.net/text/print/stardriv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-print-stardriv-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2074 | 1996-10-10 | Unknown |
 | [starter](http://aminet.net/util/boot/starter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2546 | 1996-12-18 | Unknown |
 | [startmem](http://aminet.net/util/boot/startmem.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-13</sub> | Unknown | 2353 | 1996-08-24 | Unknown |
