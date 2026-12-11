@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 21:37 (smb2fs.i386-aros, Novice PASS) |
+| Last test run | 2026-12-11 21:37 (smb2fs.x86_64-aros, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1104 |
+| Added or reset in the last 30 days, untested | 1103 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2417 | 854 | 0 |
+| PASS | 4746 | 2418 | 854 | 0 |
 | FAIL | 24 | 43 | 1 | 0 |
-| Unknown | 102 | 2412 | 4017 | 4872 |
+| Unknown | 102 | 2411 | 4017 | 4872 |
 
 Updated 2026-12-11 21:37, InstallerLG de3896e.
