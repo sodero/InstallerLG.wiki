@@ -59,7 +59,7 @@
 | [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 624 | 2026-12-07 | 1.6 (06.12.2026) |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2563 | 2000-06-10 | Unknown |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown | 2012 | 1997-05-21 | v1.04 |
-| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-misc-lottopl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1916 | 2000-10-10 | 1.1 (10.2000) |
+| [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1916 | 2000-10-10 | 1.1 (10.2000) |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown | 1949 | 2000-07-05 | 2.01 |
 | [Loves](http://aminet.net/misc/misc/Loves.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2299 | 1996-01-11 | 1.0 |
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-04-10</sub> | Unknown | Unknown | 2495 | 2020-04-04 | 1.0 |
