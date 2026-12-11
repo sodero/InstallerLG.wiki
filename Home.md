@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 13:57 (WhatIFF4.18, Novice PASS) |
+| Last test run | 2026-12-11 14:02 (ZitaFTPServer, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1190 |
+| Added or reset in the last 30 days, untested | 1189 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2210 | 854 | 0 |
+| PASS | 4736 | 2211 | 854 | 0 |
 | FAIL | 24 | 22 | 1 | 0 |
-| Unknown | 102 | 2630 | 4007 | 4862 |
+| Unknown | 102 | 2629 | 4007 | 4862 |
 
-Updated 2026-12-11 13:57, InstallerLG de3896e.
+Updated 2026-12-11 14:02, InstallerLG de3896e.
