@@ -42,7 +42,7 @@
 | [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 574 | 2026-08-18 | 1.0 |
 | [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2193 | 1995-02-17 | Unknown |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3028 | 1998-02-08 | 1.06 |
-| [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 161 | 2026-11-24 | 2.0 |
+| [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#driver-net-openpci-rtl8029-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 161 | 2026-11-24 | 2.0 |
 | [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6607 | 2026-10-22 | 40.16.1 |
 | [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3218 | 1998-05-25 | Unknown |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2030 | 1996-06-24 | v1.0 - first public release |
