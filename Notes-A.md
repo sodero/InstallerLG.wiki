@@ -168,6 +168,10 @@ AmiCygnix-Base/Install, InstallerLG de3896e. Both end alike with nothing install
 
 AmiCygnix-Tools/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="dev-lang-amilisp-novice"></a>amilisp · Novice
+
+amilisp-0.12.0/lib/quicklisp-install.lisp, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="util-dir-arbor-novice"></a>arbor · Novice
 
 arbor/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
