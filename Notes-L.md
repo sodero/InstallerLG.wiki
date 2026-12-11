@@ -72,10 +72,6 @@ Lupa-1.1.12/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different
 
 LeXiCoN/Install-Lexicon, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Vent.AMIRX" in line 109.".
 
-### <a name="util-sys-lfsb20-novice"></a>lfsb20 · Novice
-
-LFSystemBinder2.0/Install_LFSystemBinder20, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Which icon you want to be installed for LFSystemBinder ?", whose buttons (4 Colors icon, 8 Colors icons) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-121535-pkg-commodore and 20261210-121738-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
-
 ### <a name="util-wb-lfsystem-novice"></a>lfsystem · Novice
 
 LFSystemBinder2.1/Install_LFSystemBinder21, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Which icon you want to be installed for LFSystemBinder ?", whose buttons (4 Colors icon, 8 Colors icons) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-122131-pkg-commodore and 20261210-122334-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).

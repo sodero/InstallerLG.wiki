@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 08:34 (LottoPL, Novice PASS) |
+| Last test run | 2026-12-11 08:45 (lfsb20, Novice PASS) |
 | Added or reset since then, untested | 1032 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1210 |
@@ -1122,4 +1122,4 @@ The tables below show what has changed since the last test run.
 | FAIL | 24 | 17 | 0 | 0 |
 | Unknown | 104 | 1839 | 4856 | 4856 |
 
-Updated 2026-12-11 08:34, InstallerLG de3896e.
+Updated 2026-12-11 08:45, InstallerLG de3896e.
