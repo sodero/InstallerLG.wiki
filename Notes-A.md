@@ -4,6 +4,10 @@ Notes for the [A](A) table.
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="a-max-ii-v2-56-novice"></a>A-Max II v2.56 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="a4091-scsi-controller-install-disk-novice"></a>A4091 SCSI Controller Install Disk · Novice
 
 A4091Setup/A4091Setup, InstallerLG de3896e. Both end alike with nothing installed.

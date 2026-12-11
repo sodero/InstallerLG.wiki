@@ -78,10 +78,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 23:57 (A-Max II v2.53, Novice PASS) |
+| Last test run | 2026-12-11 23:58 (A-Max II v2.56, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1081 |
+| Added or reset in the last 30 days, untested | 1080 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -98,8 +98,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2493 | 854 | 0 |
+| PASS | 4746 | 2494 | 854 | 0 |
 | FAIL | 24 | 47 | 1 | 0 |
-| Unknown | 102 | 2332 | 4017 | 4872 |
+| Unknown | 102 | 2331 | 4017 | 4872 |
 
-Updated 2026-12-11 23:57, InstallerLG de3896e.
+Updated 2026-12-11 23:58, InstallerLG de3896e.
