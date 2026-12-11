@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
-| [I2C_Installer](http://aminet.net/driver/other/I2C_Installer.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 154 | 2026-11-30 | 1.1 |
+| [I2C_Installer](http://aminet.net/driver/other/I2C_Installer.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 154 | 2026-11-30 | 1.1 |
 | [IBrowse1.0-1.1-68000](http://aminet.net/comm/www/IBrowse1.0-1.1-68000.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2503 | 2017-09-10 | 1.1 |
 | [IBrowse1.0-1.1-68020](http://aminet.net/comm/www/IBrowse1.0-1.1-68020.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2485 | 2017-09-10 | 1.1 |
 | [IBrowse1.02-1.1-68000](http://aminet.net/comm/www/IBrowse1.02-1.1-68000.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2435 | 2017-09-10 | 1.1 |
