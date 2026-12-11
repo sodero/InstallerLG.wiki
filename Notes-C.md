@@ -228,6 +228,10 @@ Install_Calculus, InstallerLG 0092bb1. Both end alike and leave the same results
 
 installdemo, InstallerLG 0092bb1. The script copies into System:Camouflage/patt, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "p1" in line 175.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Camouflage/patt (dir ----rwed); only in B System:Camouflage/patt/p1 (2560 bytes ----rwed); only in B System:Camouflage/patt/p10 (2560 bytes ----rwed); only in B System:Camouflage/patt/p11 (2560 bytes ----rwed); only in B System:Camouflage/patt/p12 (2560 bytes ----rwed); only in B System:Camouflage/patt/p13 (2560 bytes ----rwed); only in B System:Camouflage/patt/p2 (2560 bytes ----rwed); only in B System:Camouflage/patt/p3 (2560 bytes ----rwed); only in B System:Camouflage/patt/p4 (2560 bytes ----rwed); only in B System:Camouflage/patt/p5 (2560 bytes ----rwed); only in B System:Camouflage/patt/p6 (2560 bytes ----rwed); only in B System:Camouflage/patt/p7 (2560 bytes ----rwed); only in B System:Camouflage/patt/p8 (2560 bytes ----rwed); only in B System:Camouflage/patt/p9 (2560 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-conv-cbmconvert-i386-aros-novice"></a>cbmconvert.i386-aros · Novice
+
+CBMConvert/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/cbmconvert (61376 bytes ----rwed); only in B System:C/disk2zip (9972 bytes ----rwed); only in B System:C/zip2disk (9348 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.".
+
 ### <a name="util-dopus-cdda_mpeg_op5-novice"></a>cdda_mpeg_op5 · Novice
 
 cdda_mpeg_op5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

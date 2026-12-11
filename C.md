@@ -251,7 +251,7 @@
 | [capus2](http://aminet.net/dev/e/capus2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2450 | 1995-04-12 | Unknown |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2375 | 1996-01-16 | Unknown |
 | [cazm-1.27](http://aminet.net/dev/cross/cazm-1.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5784 | 2020-11-30 | 1.27 |
-| [cbmconvert.i386-aros](http://aminet.net/util/conv/cbmconvert.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3529 | 2022-02-21 | 2.1.4 |
+| [cbmconvert.i386-aros](http://aminet.net/util/conv/cbmconvert.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-C#util-conv-cbmconvert-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3529 | 2022-02-21 | 2.1.4 |
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2697 | 1996-12-21 | cd2guide V0.3 |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cdda_mpeg_op5-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8024 | 1996-01-03 | Unknown |
 | [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 7607 | 1997-12-24 | Unknown |
