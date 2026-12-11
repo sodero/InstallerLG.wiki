@@ -135,7 +135,7 @@
 | [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3339 | 1998-01-29 | Unknown |
 | TurboText v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown | 3690 | 2006-12-14 | 2.0 |
-| [TurboTomatoDemo.adf](http://aminet.net/game/demo/TurboTomatoDemo.adf) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 2359 | 2024-07-30 | 1.1.0 |
+| [TurboTomatoDemo.adf](http://aminet.net/game/demo/TurboTomatoDemo.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2359 | 2024-07-30 | 1.1.0 |
 | [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-turbotop11-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1926 | 1996-05-18 | Unknown |
 | [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-11-04</sub> | Unknown | Unknown | 8088 | 2002-02-08 | 2.5 (27.01.2002) |
 | [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2397 | 1998-02-06 | 1.5 |
