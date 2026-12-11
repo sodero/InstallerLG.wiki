@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 19:12 (Apache_1.3.33_OS4, Novice PASS) |
+| Last test run | 2026-12-11 19:12 (Apache_1.3.34_OS4, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1151 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2340 | 854 | 0 |
+| PASS | 4746 | 2341 | 854 | 0 |
 | FAIL | 24 | 36 | 1 | 0 |
-| Unknown | 102 | 2496 | 4017 | 4872 |
+| Unknown | 102 | 2495 | 4017 | 4872 |
 
 Updated 2026-12-11 19:12, InstallerLG de3896e.
