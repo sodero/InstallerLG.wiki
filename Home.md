@@ -2,6 +2,7 @@
 
 ![Test results: PASS, FAIL and Unknown per user level, tests per hour and the success rate](results.svg)
 
+
 The primary source of installers is [Aminet](https://aminet.net). The list is updated daily. New packages with installers are added and replaced archives are tested again. Each letter page, 0–9, A .. Z, has one row per package:
 
 * **Syntax**: `Installer <script> SYNTAX`: the installer scripts are parsed, nothing is executed. PASS if every installer script in the package parses, FAIL if one of them has a syntax error, Unknown if not tested or not testable. The date is that of the last syntax test.
