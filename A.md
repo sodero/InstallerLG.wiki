@@ -148,7 +148,7 @@
 | Alpha Sound v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5062 | 2020-12-11 | 4.4 |
 | [AmbianceMC](http://aminet.net/mus/play/AmbianceMC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 875 | 2026-11-26 | 0.9.7 |
-| AmbianceMC.OS3.0.9.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmbianceMC.OS3.0.9.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmbianceMC.OS3.0.9.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmbianceMC.OS3.0.9.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmbianceMC.OS3.0.9.6 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
