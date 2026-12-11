@@ -114,6 +114,10 @@ DWFfont_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Com
 
 TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
 
+### <a name="biz-dbase-twst207221-novice"></a>Twst207221 · Novice
+
+UpdateTwist2, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-tyxx-novice"></a>TyxX · Novice
 
 TyxX1_1/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:TyxX" in line 26.".
