@@ -164,7 +164,7 @@
 | [Deft_II_v16](http://aminet.net/util/wb/Deft_II_v16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2493 | 1994-11-17 | Unknown |
 | [DegasDT](http://aminet.net/util/dtype/DegasDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8281 | 2003-12-18 | 1.2 |
 | [DelfInit](http://aminet.net/util/misc/DelfInit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-misc-delfinit-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2985 | 2000-08-03 | 2.1 |
-| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8839 | 2002-03-03 | 1.0 |
+| [DelfTweak](http://aminet.net/driver/audio/DelfTweak.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8839 | 2002-03-03 | 1.0 |
 | [DeliPlay1.1](http://aminet.net/util/dopus/DeliPlay1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-deliplay1-1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7638 | 1997-02-02 | Unknown |
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2698 | 1999-06-29 | Unknown |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 12150 | 2000-08-07 | V2.32 (06-Aug-00) |
