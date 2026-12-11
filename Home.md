@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 12:10 (AudioPlayer, Novice PASS) |
+| Last test run | 2026-12-11 12:10 (edgesnap, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1210 |
+| Added or reset in the last 30 days, untested | 1209 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2179 | 854 | 0 |
+| PASS | 4736 | 2180 | 854 | 0 |
 | FAIL | 24 | 20 | 1 | 0 |
-| Unknown | 102 | 2663 | 4007 | 4862 |
+| Unknown | 102 | 2662 | 4007 | 4862 |
 
 Updated 2026-12-11 12:10, InstallerLG de3896e.
