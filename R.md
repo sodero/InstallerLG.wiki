@@ -118,7 +118,7 @@
 | [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2970 | 2023-04-29 | 1.18 |
 | [RoboticsDP](http://aminet.net/dev/c/RoboticsDP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#dev-c-roboticsdp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2415 | 2000-02-26 | 1.0 |
 | [RolandTB3o3](http://aminet.net/util/misc/RolandTB3o3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2167 | 1997-06-18 | Unknown |
-| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2679 | 1996-04-28 | Unknown |
+| [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2679 | 1996-04-28 | Unknown |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2030 | 1995-01-29 | 1.1 |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2260 | 1999-04-13 | Pre V1.0 |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2187 | 1999-05-15 | V1.0 |
