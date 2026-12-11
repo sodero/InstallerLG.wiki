@@ -138,7 +138,7 @@
 | [winshuffle](http://aminet.net/util/cdity/winshuffle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2151 | 1996-03-29 | Unknown |
 | wirenet_1999 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2209 | 1997-09-08 | Unknown |
-| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1943 | 1995-08-08 | Unknown |
+| [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-cnet-wof_cnet_641-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1943 | 1995-08-08 | Unknown |
 | [wordcount.i386-aros](http://aminet.net/util/cli/wordcount.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2163 | 2021-01-25 | 37.10 |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2285 | 1996-11-24 | Unknown |
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 3035 | 2000-08-16 | Unknown |
