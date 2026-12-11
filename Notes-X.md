@@ -8,6 +8,10 @@ xadopus1.2iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale
 
 xadopus1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "XADopus.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/XADopus.catalog (732 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="biz-dbase-xbaze-7-3-novice"></a>XBaze-7.3 · Novice
+
+XBaze/Add-ons/OpenURL/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes).
+
 ### <a name="driver-input-xmoused-novice"></a>XMouseD · Novice
 
 XMouseD-1.0/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:C/.info (564 bytes ----rw-d); only in A System:C/XMouseD (6168 bytes ----rwed); only in A System:Locale/Help/.info (564 bytes ----rw-d); only in A System:Locale/Help/XMouseD.guide (18240 bytes ----rwed); only in A System:Locale/Help/XMouseD.guide.info (2078 bytes ----rwed); changed System:S/user-startup (content 1320 -> 1276 bytes).
