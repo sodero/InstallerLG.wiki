@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 19:13 (cbmconvert.i386-aros, Novice FAIL) |
+| Last test run | 2026-12-11 19:13 (DOpus5_os4, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1150 |
+| Added or reset in the last 30 days, untested | 1149 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2342 | 854 | 0 |
+| PASS | 4746 | 2343 | 854 | 0 |
 | FAIL | 24 | 37 | 1 | 0 |
-| Unknown | 102 | 2493 | 4017 | 4872 |
+| Unknown | 102 | 2492 | 4017 | 4872 |
 
 Updated 2026-12-11 19:13, InstallerLG de3896e.
