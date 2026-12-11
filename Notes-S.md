@@ -32,6 +32,10 @@ Morph-GL_PPC/Morph3D-Script, InstallerLG de3896e. Both end alike with nothing in
 
 Olympic-GL_68K/Olympic-Script, InstallerLG de3896e. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261211-112400-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0).
 
+### <a name="util-libs-sm_olympic_ppc-novice"></a>SM_Olympic_PPC · Novice
+
+Olympic-GL_PPC/Olympic-Script, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="util-libs-sm_wave_68k-novice"></a>SM_Wave_68k · Novice
 
 Wave-GL_68K/Wave-Script, InstallerLG de3896e. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261211-112553-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0).
