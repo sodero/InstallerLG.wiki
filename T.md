@@ -84,7 +84,7 @@
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2297 | 1996-06-20 | Unknown |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-time-timee1_1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1949 | 1994-09-17 | Unknown |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1966 | 1995-01-25 | Unknown |
-| [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 473 | 2026-11-16 | 1.0 |
+| [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 473 | 2026-11-16 | 1.0 |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 4482 | 1996-06-03 | Unknown |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2997 | 2008-03-13 | 0.57 R1 |
 | Toaster Toolkit 4000 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
