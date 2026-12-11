@@ -318,7 +318,7 @@
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1863 | 1997-06-01 | Unknown |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioup213-ii-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 5987 | 1997-05-30 | Unknown |
 | [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioup213-i-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6135 | 1997-05-30 | Unknown |
-| [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5921 | 1997-05-30 | Unknown |
+| [StudioUp213III](http://aminet.net/driver/print/StudioUp213III.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioup213iii-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 5921 | 1997-05-30 | Unknown |
 | [StudioUp214c](http://aminet.net/driver/print/StudioUp214c.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5879 | 1997-05-30 | Unknown |
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6485 | 1998-12-10 | Unknown |
 | [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6132 | 1998-12-12 | Unknown |
