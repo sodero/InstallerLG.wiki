@@ -34,7 +34,7 @@
 | [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2929 | 1998-06-12 | 1.0 |
 | [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2533 | 1998-06-12 | 1.0 |
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2812 | 1998-06-12 | 1.0 |
-| [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2385 | 1998-06-12 | 1.0 |
+| [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#util-libs-sm_olympic_68k-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2385 | 1998-06-12 | 1.0 |
 | [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2739 | 1998-06-12 | 1.0 |
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2395 | 1998-06-12 | 1.0 |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2780 | 1998-06-12 | 1.0 |
