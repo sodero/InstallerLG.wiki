@@ -22,7 +22,7 @@
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-sgrab1-18iso-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2004 | 2001-10-11 | 1.0 |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-sgrab1-18pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2056 | 2001-10-11 | 1.0 |
 | [SHE950425](http://aminet.net/comm/fido/SHE950425.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 1881 | 1995-04-28 | Unknown |
-| [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1864 | 1995-04-28 | Unknown |
+| [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-fido-shelter275-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1864 | 1995-04-28 | Unknown |
 | SIGMAth v2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2750 | 2003-11-16 | 1.0.1 |
 | [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2669 | 2021-01-06 | 1.0 |
