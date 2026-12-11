@@ -88,6 +88,10 @@ BrowserII_v3_09/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but l
 
 BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-net-bcm5780_eth-novice"></a>bcm5780_eth · Novice
+
+bcm5780_eth/Install, InstallerLG de3896e. Both end alike and leave the same results.
+
 ### <a name="util-dtype-binarydt_39-11-novice"></a>binarydt_39.11 · Novice
 
 binarydt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.".
