@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 18:40 (InstallAmiTCP, Novice FAIL) |
+| Last test run | 2026-12-11 18:40 (KFrac50, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1166 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2318 | 854 | 0 |
+| PASS | 4746 | 2319 | 854 | 0 |
 | FAIL | 24 | 34 | 1 | 0 |
-| Unknown | 102 | 2520 | 4017 | 4872 |
+| Unknown | 102 | 2519 | 4017 | 4872 |
 
 Updated 2026-12-11 18:40, InstallerLG de3896e.

@@ -8,6 +8,10 @@ KFCDProV2.5/KFCDPro_Installer, InstallerLG de3896e. Both finish (rc 0) but leave
 
 Install_KFracPlus.script line 19: Undefined function, at the top level so always executed at 'dirs'.
 
+### <a name="gfx-fract-kfrac50-novice"></a>KFrac50 · Novice
+
+KFracPlus/Install_KFracPlus.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 19.".
+
 ### <a name="game-shoot-kens-labyrinth-novice"></a>Kens-Labyrinth · Novice
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
