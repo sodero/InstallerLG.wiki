@@ -530,6 +530,10 @@ AtlantisFix/Install_Atlantis, InstallerLG 7c4dce4. Both Installers stop at the s
 
 AWeb_APL/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "iso-8859-1.charset" in line 276.".
 
+### <a name="comm-www-aweb_os4-novice"></a>aweb_os4 · Novice
+
+AWebPPC/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-awebjfif68030-novice"></a>awebjfif68030 · Novice
 
 awebjfif68030/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
