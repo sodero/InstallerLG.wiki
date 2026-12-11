@@ -20,10 +20,6 @@ MCC_BetterBalance/MCC-Install, InstallerLG de3896e. Both end alike with nothing 
 
 MCC_TheBar/Install-MCC, InstallerLG 0092bb1. Both end alike with nothing installed.
 
-### <a name="util-cdity-mcp130-novice"></a>MCP130 · Novice
-
-MCP/Install_MCP, InstallerLG 7c4dce4. Both Installers stop at the same point: the MCP Preferences editor the script starts, waiting for Save, Use, Test or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-122525-pkg-commodore and 20261210-122911-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
-
 ### <a name="util-cdity-mcp133b1-novice"></a>MCP133b1 · Novice
 
 MCP133b1/MCP-Install.english, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
