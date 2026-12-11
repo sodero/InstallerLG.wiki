@@ -16,7 +16,7 @@
 | Zune68.OS3.2026-11-18beta4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Zune68.OS3.20261122b5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Zune68.OS3.2026116-beta3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1930 | 2021-10-27 | 1.1 |
+| [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1930 | 2021-10-27 | 1.1 |
 | [z_lib.i386-aros](http://aminet.net/util/libs/z_lib.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2148 | 2023-06-30 | 2.1 |
 | [z_lib.m68k-amigaos](http://aminet.net/util/libs/z_lib.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2894 | 2023-06-30 | 2.1 |
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2262 | 1999-08-12 | 1.2 |
