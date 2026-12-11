@@ -90,7 +90,7 @@
 | ParBENCH - ParNET & SerNET Installation Scripts Disk v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ParBENCH - ParNET Installation Scripts Disk v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ParBENCH - ParNET Installation Scripts Disk v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3691 | 1993-11-13 | Unknown |
+| [ParBENCH31](http://aminet.net/comm/net/ParBENCH31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3691 | 1993-11-13 | Unknown |
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2604 | 1995-11-17 | Unknown |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3758 | 2002-01-07 | Unknown |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2126 | 1995-05-31 | Unknown |
