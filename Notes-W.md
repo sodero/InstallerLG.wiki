@@ -92,6 +92,10 @@ webplug_1.45/install/Install_webPlug, InstallerLG 0092bb1. Both end alike with n
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WebP.info (content 8331 -> 8327 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-dtype-webpdt-mos-novice"></a>webpdt-MOS · Novice
+
+webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="comm-www-webworld-novice"></a>webworld · Novice
 
 Webworld/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
