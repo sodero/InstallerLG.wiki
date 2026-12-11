@@ -96,6 +96,10 @@ ExtraInfo/ExtraInfo.install, InstallerLG 7c4dce4. Commodore's Installer ran the 
 
 enote1.4pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "eNote.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/eNote.catalog (4712 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="misc-edu-eteacherpl5-50-novice"></a>eTeacherPL5.50 · Novice
+
+eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-ifx-efxp161-novice"></a>efxp161 · Novice
 
 EFX_Patch/Install-Patch, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
