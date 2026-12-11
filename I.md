@@ -179,7 +179,7 @@
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2250 | 1996-11-11 | 2.5a |
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2044 | 1999-12-14 | Unknown |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2253 | 2001-08-05 | Unknown |
-| [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3566 | 1996-05-21 | 2.0 |
+| [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#driver-other-i2chost-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3566 | 1996-05-21 | 2.0 |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7816 | 2006-06-26 | 6.0 |
 | [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 7709 | 2006-06-26 | 6.0 |
 | [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7670 | 2006-06-26 | 6.0 |
