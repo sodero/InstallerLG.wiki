@@ -178,6 +178,10 @@ Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Comm
 
 Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-thor-thor26_main-novice"></a>thor26_main · Novice
+
+The script asks for the separate BBS archive with (askfile (default "Rig:pkg/THOR_2.6/thor26_bbs.lha")), with no (newpath), and the rig has no such file. Commodore's Installer keeps the name in the requester and returns the path that does not exist; the script then asks "File doesn't exist. Do you want to try again?", the rig answers Yes, and the two repeat until the timeout (also at 400 s). InstallerLG allows a default that does not exist only with (newpath), as the Installer guide has it: it offers the drawer, returns Rig:pkg/THOR_2.6, the script's (exists) is true for the drawer, and the install goes on to the end (ClassAct classes, Work:Thor). Commodore's Installer is stuck in the loop, so InstallerLG is judged alone (the user, 2026-12-10); its result is plausible.
+
 ### <a name="util-boot-titleshadow-novice"></a>titleshadow · Novice
 
 TitleShadow/InstallData/TitleShadow.Install, InstallerLG d4ad6bc. Line 123 is (showmedia 'iconpic' #iconpic 'upper_left' 'none' 1): (showmedia) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 123." and installs nothing. InstallerLG runs it and the rest of the script and installs (changed System:S/user-startup (content 1276 -> 1341 bytes)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
