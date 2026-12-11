@@ -147,7 +147,7 @@
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | Unknown | 1880 | 1997-01-24 | V1.1 |
 | Sequencer 32 Professional | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | SerNet | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-sys-serprefs-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2253 | 1999-01-03 | 42.2 |
+| [SerPrefs](http://aminet.net/util/sys/SerPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2253 | 1999-01-03 | 42.2 |
 | [SerialMouseD](http://aminet.net/driver/input/SerialMouseD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | Unknown | 4350 | 1999-02-07 | Unknown |
 | [SerialPrefs292](http://aminet.net/util/sys/SerialPrefs292.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2436 | 1998-02-16 | Unknown |
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | 2055 | 1995-07-20 | Unknown |
