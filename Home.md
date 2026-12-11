@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 22:25 (xpkSQSH_OS4, Novice FAIL) |
+| Last test run | 2026-12-11 22:26 (TA1_26, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1090 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2461 | 854 | 0 |
+| PASS | 4746 | 2462 | 854 | 0 |
 | FAIL | 24 | 45 | 1 | 0 |
-| Unknown | 102 | 2366 | 4017 | 4872 |
+| Unknown | 102 | 2365 | 4017 | 4872 |
 
-Updated 2026-12-11 22:25, InstallerLG de3896e.
+Updated 2026-12-11 22:26, InstallerLG de3896e.
