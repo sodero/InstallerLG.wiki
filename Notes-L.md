@@ -12,6 +12,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
 
+### <a name="comm-misc-lcr-novice"></a>LCR · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
+
 ### <a name="misc-emu-ldba1-30-novice"></a>LDBA1.30 · Novice
 
 LDBA Install Script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 26.".
