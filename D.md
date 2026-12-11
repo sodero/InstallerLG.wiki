@@ -275,7 +275,7 @@
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2801 | 1997-03-30 | 2.0 |
 | [d64.i386-aros](http://aminet.net/util/conv/d64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-D#util-conv-d64-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3442 | 2022-02-21 | 0.2 |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_lv10-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2008 | 1996-10-10 | v1.0 |
-| [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-D#comm-bbs-dcn_mt20-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1999 | 1996-10-14 | Unknown |
+| [dCN_MT20](http://aminet.net/comm/bbs/dCN_MT20.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-D#comm-bbs-dcn_mt20-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1999 | 1996-10-14 | Unknown |
 | [dCN_Z20](http://aminet.net/comm/bbs/dCN_Z20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_z20-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2002 | 1997-03-12 | Unknown |
 | [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-d_new310-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2058 | 1996-09-11 | Unknown |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-d_top10-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2097 | 1996-09-17 | Unknown |

@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 22:34 (CDVDFS, Novice PASS) |
+| Last test run | 2026-12-11 22:35 (dCN_MT20, Novice FAIL) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1090 |
@@ -100,4 +100,4 @@ The tables below show what has changed since the last test run.
 | FAIL | 24 | 46 | 1 | 0 |
 | Unknown | 102 | 2363 | 4017 | 4872 |
 
-Updated 2026-12-11 22:34, InstallerLG de3896e.
+Updated 2026-12-11 22:35, InstallerLG de3896e.
