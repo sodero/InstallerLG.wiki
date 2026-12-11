@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 19:10 (bin2tap_OS4, Novice PASS) |
+| Last test run | 2026-12-11 19:10 (cprofilerppc, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1153 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2334 | 854 | 0 |
+| PASS | 4746 | 2335 | 854 | 0 |
 | FAIL | 24 | 36 | 1 | 0 |
-| Unknown | 102 | 2502 | 4017 | 4872 |
+| Unknown | 102 | 2501 | 4017 | 4872 |
 
 Updated 2026-12-11 19:10, InstallerLG de3896e.

@@ -292,7 +292,7 @@
 | [convertor](http://aminet.net/misc/math/convertor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5791 | 2000-01-07 | 2.80 |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#misc-emu-cp4_update-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2850 | 2000-02-26 | V0.79 |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cp6-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2549 | 1996-05-14 | Unknown |
-| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2402 | 2005-02-18 | 2.0 |
+| [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2402 | 2005-02-18 | 2.0 |
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3178 | 1996-08-16 | Unknown |
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2309 | 1994-10-27 | Unknown |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2301 | 1998-03-16 | 1.9.16 |
