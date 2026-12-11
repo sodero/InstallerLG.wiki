@@ -128,7 +128,7 @@
 | [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 61521 | 1999-11-17 | 2.0 |
 | Picasso96 Install v1.33 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Picasso96-2_1.e | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5880 | 1997-08-31 | 1.25 |
+| [Picasso96_1.25](http://aminet.net/driver/video/Picasso96_1.25.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#driver-video-picasso96_1-25-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 5880 | 1997-08-31 | 1.25 |
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2015 | 1996-09-07 | Unknown |
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3573 | 1997-12-01 | Unknown |
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1897 | 1997-08-20 | 1.2 |

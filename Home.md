@@ -78,7 +78,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 23:53 (Cybervision64_install.adf, Novice PASS) |
+| Last test run | 2026-12-11 23:56 (Picasso96_1.25, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1084 |
@@ -98,8 +98,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2488 | 854 | 0 |
+| PASS | 4746 | 2489 | 854 | 0 |
 | FAIL | 24 | 47 | 1 | 0 |
-| Unknown | 102 | 2337 | 4017 | 4872 |
+| Unknown | 102 | 2336 | 4017 | 4872 |
 
-Updated 2026-12-11 23:53, InstallerLG de3896e.
+Updated 2026-12-11 23:56, InstallerLG de3896e.

@@ -80,6 +80,10 @@ photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing 
 
 PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="driver-video-picasso96_1-25-novice"></a>Picasso96_1.25 · Novice
+
+Picasso96Install/InstallPicasso96, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="disk-cdrom-playcdda_norsk-novice"></a>PlayCDDA_Norsk · Novice
 
 playcdda_norsk/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
