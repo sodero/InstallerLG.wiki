@@ -184,7 +184,7 @@
 | Siegfried-Copy v1.5 (1995-01-30)(Siegfried Soft)(DE)(de-en) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Siegfried-Copy v1.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Siegfried-Copy v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-arc-sigarc11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2387 | 1995-03-03 | Unknown |
+| [SigArc11](http://aminet.net/util/arc/SigArc11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-arc-sigarc11-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2387 | 1995-03-03 | Unknown |
 | [SimpleFTP27_PL](http://aminet.net/comm/tcp/SimpleFTP27_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-simpleftp27_pl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2381 | 2002-01-19 | 1.0 |
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-simpleftp-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3834 | 2000-07-26 | 2.70 |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-dir-simplefind3pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2004 | 2001-11-30 | 1.0 |
