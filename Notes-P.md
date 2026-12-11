@@ -354,10 +354,6 @@ prism2v2/Install, InstallerLG de3896e. Both end alike and leave the same results
 
 ProPoint/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
 
-### <a name="text-print-prt42_50-novice"></a>prt42_50 · Novice
-
-V42Printer/V42PrinterInstall, InstallerLG 7c4dce4. Both Installers stop at the same point: SAS Patch's console window "Patch failed, File not changed. Hit Return" (the script patches a file the test machine does not have). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-184709-pkg-commodore and 20261210-185053-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
-
 ### <a name="text-print-prtman39_gr-novice"></a>prtman39_gr · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PrintManager" in line 80.".

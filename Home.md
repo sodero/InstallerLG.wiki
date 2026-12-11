@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 23:20 (PureBasicU1.40, Novice PASS) |
+| Last test run | 2026-12-11 23:25 (prt42_50, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1085 |
@@ -100,4 +100,4 @@ The tables below show what has changed since the last test run.
 | FAIL | 24 | 47 | 1 | 0 |
 | Unknown | 102 | 2342 | 4017 | 4872 |
 
-Updated 2026-12-11 23:20, InstallerLG de3896e.
+Updated 2026-12-11 23:25, InstallerLG de3896e.
