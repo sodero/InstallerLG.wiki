@@ -216,6 +216,6 @@
 | tucanstudio-amiga.OS3.0.11.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 146 | 2026-12-09 | 0.12.1 |
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-play-tunenet_xmp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3230 | 2010-09-18 | 3.2 (XMP 3.2.0) |
-| [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-tv-prog-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2629 | 2002-10-13 | 1.00 |
+| [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2629 | 2002-10-13 | 1.00 |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2597 | 2000-12-17 | 0.82 |
 | [txadreader](http://aminet.net/dev/misc/txadreader.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2545 | 1996-11-11 | 4.03 |
