@@ -360,6 +360,10 @@ SoundMon/Install, InstallerLG d6bb9f9. The script asks for the AmiNetRadio drawe
 
 SquirrelSCSI_1.01-1.05/SquirrelUpdate_1.01-1.05, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-media-sq102105-novice"></a>sq102105 · Novice
+
+SquirrelSCSI_1.02-1.05/SquirrelUpdate_1.02-1.05, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-misc-ssutils-novice"></a>ssutils · Novice
 
 Spidersoft_Utilities/Install_Utils, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Spidersoft_Utilities:" in line 39.".
