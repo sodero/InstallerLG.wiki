@@ -155,7 +155,7 @@
 | Ami-Back Plus Tools | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Ami-Back Tools v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Ami-Back Tools v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Ami-Back Tools v1.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Ami-Back Tools v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Ami-Back Tools v1.05 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Ami-Back v2.0f.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [AmiAirPrint](http://aminet.net/driver/print/AmiAirPrint.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 653 | 2026-08-28 | 1.2 |
