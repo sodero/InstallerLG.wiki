@@ -210,7 +210,7 @@
 | [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2095 | 2000-04-07 | Unknown |
 | [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2135 | 2000-04-07 | Unknown |
 | [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2127 | 2000-10-09 | Unknown |
-| [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2086 | 2000-04-07 | Unknown |
+| [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2086 | 2000-04-07 | Unknown |
 | [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2069 | 2000-04-07 | Unknown |
 | [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-cyberforce2hd-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2011 | 1998-02-23 | Unknown |
 | CyberGraphX v3 - BlizzardVisionPPC v2.8 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
