@@ -8,6 +8,10 @@ xadopus1.2iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale
 
 xadopus1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "XADopus.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/XADopus.catalog (732 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="driver-input-xmoused-novice"></a>XMouseD · Novice
+
+XMouseD-1.0/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:C/.info (564 bytes ----rw-d); only in A System:C/XMouseD (6168 bytes ----rwed); only in A System:Locale/Help/.info (564 bytes ----rw-d); only in A System:Locale/Help/XMouseD.guide (18240 bytes ----rwed); only in A System:Locale/Help/XMouseD.guide.info (2078 bytes ----rwed); changed System:S/user-startup (content 1320 -> 1276 bytes).
+
 ### <a name="util-moni-xopa1_95-novice"></a>XOpa1_95 · Novice
 
 xopa/XOpa-Installation, InstallerLG 0092bb1. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
