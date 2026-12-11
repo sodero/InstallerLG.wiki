@@ -96,6 +96,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdt-os4-novice"></a>webpdt-OS4 · Novice
+
+webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="comm-www-webworld-novice"></a>webworld · Novice
 
 Webworld/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
