@@ -24,6 +24,10 @@ Install_SMSMasterMUI, InstallerLG 994aa38. Commodore's Installer ran the script 
 
 Olympic-GL_68K/Olympic-Script, InstallerLG de3896e. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261211-112400-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0).
 
+### <a name="util-libs-sm_wave_68k-novice"></a>SM_Wave_68k · Novice
+
+Wave-GL_68K/Wave-Script, InstallerLG de3896e. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261211-112553-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0).
+
 ### <a name="mus-play-splaylib31-novice"></a>SPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
