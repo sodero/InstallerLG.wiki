@@ -160,6 +160,10 @@ gb_mac/Install, InstallerLG de3896e. Both end alike with nothing installed. Comm
 
 GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Ghostscript (dir ----rwed); changed System:S/user-startup (content 1276 -> 1473 bytes); only in B assign gs870: System:Ghostscript; only in B assign gs: System:Ghostscript.
 
+### <a name="dev-lib-glib_os4-novice"></a>glib_os4 · Novice
+
+glib-2.30.1/Install-OS4, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
+
 ### <a name="dev-misc-gms_dev-novice"></a>gms_dev · Novice
 
 GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed.

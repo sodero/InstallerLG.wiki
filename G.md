@@ -130,7 +130,7 @@
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2311 | 2000-02-02 | 6.1.3 |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-04</sub> | Unknown | 2428 | 2001-07-30 | 6.4 |
 | [glUAE](http://aminet.net/misc/emu/glUAE.lha) | Unknown | Unknown | PASS<br><sub>2020-07-01</sub> | Unknown | | | Unknown |
-| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9555 | 2011-12-15 | 2.30.1 |
+| [glib_os4](http://aminet.net/dev/lib/glib_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-lib-glib_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9555 | 2011-12-15 | 2.30.1 |
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1940 | 1994-11-30 | Unknown |
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-misc-gms_dev-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2657 | 1998-10-28 | 2.1 |
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2512 | 1998-10-28 | 2.1 |
