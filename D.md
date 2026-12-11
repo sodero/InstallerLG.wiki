@@ -287,7 +287,7 @@
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#mus-play-dc-mp3r2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2407 | 1997-09-28 | Unknown |
 | [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcall105-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2014 | 1997-04-02 | Unknown |
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_nu15-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2081 | 1997-01-05 | v1.5 |
-| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2100 | 1997-06-13 | 1.00 |
+| [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcsxm100-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2100 | 1997-06-13 | 1.00 |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2240 | 1997-12-10 | 1.30 beta 4 |
 | [deepdt](http://aminet.net/util/dtype/deepdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8358 | 2005-02-18 | 44.2 |
 | [deu](http://aminet.net/game/shoot/deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-shoot-deu-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2807 | 1998-05-13 | 5.20.3 |
