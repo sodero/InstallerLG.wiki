@@ -196,6 +196,10 @@ Both stop at the same point with nothing installed. The update asks for the Cybe
 
 CS-Install/CS-Install.english, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. Its procedure SelectLHAProgram repeats (askfile (default "LhA")) in (while l ...) until (exists lhaProgram), and at NOVICE (askfile) returns "LhA" without asking, which does not exist in the script's drawer. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Before it both asked for the volume Games (the default (askdir) path), which the rig cancelled. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-191954-pkg-commodore and 20261210-192637-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="driver-video-cybervisionppc_install-novice"></a>CyberVisionPPC_install · Novice
+
+Commodore's Installer 43.3 hangs: after the bootlogo choice it has installed Devs/Monitors/CVisionPPC, Libs/cgxbootpic.library and Libs/cgxsystem.library, the same files as InstallerLG, and then the Amiga stops answering the rig, in two runs. Judged on InstallerLG alone (the user's rule for Commodore hangs, 2026-12-10): it answers 24 questions and ends with "Installation complete", having installed the monitor driver, Prefs/CGXMode, Env-Archive/CyberGraphX/SUPERGELS and Tools/showcgxconfig, which is what the script sets out to do. InstallerLG's first run stalled on the rig too and was run again; the rerun counts.
+
 ### <a name="driver-video-cybergraphx_4-3r3_grex-novice"></a>CybergraphX_4.3r3_GRex · Novice
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).

@@ -227,7 +227,7 @@
 | CyberVision64 Install Disk v1.37 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CyberVision64 Install Disk v1.62 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 9266 | 1998-02-26 | Unknown |
-| [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8294 | 2008-12-05 | 41.19/r70a |
+| [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybervisionppc_install-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8294 | 2008-12-05 | 41.19/r70a |
 | [CyberWindow3_1](http://aminet.net/gfx/show/CyberWindow3_1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-22</sub> | Unknown | 2429 | 1996-06-23 | Unknown |
 | [CybergraphX_4.3r3_GRex](http://aminet.net/driver/video/CybergraphX_4.3r3_GRex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybergraphx_4-3r3_grex-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8080 | 2008-12-05 | 42.7/r3 |
 | [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-22</sub> | Unknown | 7212 | 2000-01-04 | 0.5.1 |
