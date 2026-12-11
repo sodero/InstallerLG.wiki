@@ -309,7 +309,7 @@
 | [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 7756 | 2006-06-26 | 6.0 |
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7352 | 2006-06-26 | 6.0 |
 | [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 8900 | 2006-06-26 | 6.0 |
-| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5912 | 2007-02-19 | 0.9d |
+| [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5912 | 2007-02-19 | 0.9d |
 | [ppcrack.i386-aros](http://aminet.net/util/crypt/ppcrack.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2082 | 2021-01-28 | 1.0a |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2197 | 1996-02-13 | Unknown |
 | [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2112 | 1998-08-12 | 2.1 |
