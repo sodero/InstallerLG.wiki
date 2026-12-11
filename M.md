@@ -221,7 +221,7 @@
 | MediaMAGIC | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | MediaPoint v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | MediaPoint v3.5 1993 MediaPoint International Disk 1 of 6 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [Medication](http://aminet.net/driver/other/Medication.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2957 | 2001-07-02 | 1.01 |
+| [Medication](http://aminet.net/driver/other/Medication.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2957 | 2001-07-02 | 1.01 |
 | [MeetPearlsUpd](http://aminet.net/misc/misc/MeetPearlsUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1911 | 1995-02-07 | Unknown |
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2287 | 1997-03-30 | 1.2 |
