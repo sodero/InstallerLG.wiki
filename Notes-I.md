@@ -84,6 +84,10 @@ Install line 252: Undefined function, at the top level so always executed at 'sw
 
 Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/installer (content 109956 -> 325668 bytes); only in B System:C/Installer_Classic (109956 bytes ----rwed); only in B System:Tools/Installer.info (14065 bytes ----rwed).
 
+### <a name="dev-obero-interfaces3_6-novice"></a>Interfaces3_6 · Novice
+
+compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
+
 ### <a name="biz-dbase-intuidex22-novice"></a>IntuiDex22 · Novice
 
 IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed.

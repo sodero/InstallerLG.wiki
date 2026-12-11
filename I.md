@@ -165,7 +165,7 @@
 | InterTalk Pro v1.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InterTalk v1.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InterWord Pro | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6103 | 1995-04-13 | Unknown |
+| [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#dev-obero-interfaces3_6-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6103 | 1995-04-13 | Unknown |
 | Internet Surfer Package | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Internet Surfer Package 1996 Amiga Technologies Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2218 | 1997-12-24 | Unknown |
