@@ -68,6 +68,10 @@ AmigaFighterSkin/Installer, InstallerLG d4ad6bc. The script copies into Work:gfx
 
 Tools/MFS/MFS-install, InstallerLG de3896e. Both end alike and leave the same results.
 
+### <a name="afs-ami-filesafe-pro-v2-2-rev-15-7-1995-08-16-fourth-level-developments-novice"></a>AFS - Ami-FileSafe Pro v2.2 Rev 15.7 (1995-08-16)(Fourth Level Developments) · Novice
+
+Tools/MFS/MFS-install, InstallerLG de3896e. Both end alike and leave the same results.
+
 ### <a name="comm-misc-ahp_2-2-novice"></a>AHP_2.2 · Novice
 
 ahp_2.2/ahp/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYLIB: Can't open file "AHP_v2.1:Libs/reqtools.library" in line 92.".
