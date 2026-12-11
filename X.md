@@ -45,7 +45,7 @@
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 3062 | 2014-09-12 | 53.7 |
 | [xfile](http://aminet.net/comm/xeno/xfile.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xfile-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1987 | 1995-04-17 | Unknown |
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2021-09-15</sub> | Unknown | 2366 | 1997-04-25 | 1.1 |
-| [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3589 | 2024-12-23 | 1.1 |
+| [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3589 | 2024-12-23 | 1.1 |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 4019 | 2013-03-13 | 4.1 (XMP 3.9.0) |
 | [xpkBZP2](http://aminet.net/util/pack/xpkBZP2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3558 | 2005-03-06 | 1.7 |
 | [xpkDisk37_8c](http://aminet.net/util/pack/xpkDisk37_8c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2054 | 1995-04-12 | Unknown |

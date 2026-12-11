@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 17:54 (Wicher_Installer, Novice PASS) |
+| Last test run | 2026-12-11 17:57 (xircomce2, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1172 |
+| Added or reset in the last 30 days, untested | 1171 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2309 | 854 | 0 |
+| PASS | 4746 | 2310 | 854 | 0 |
 | FAIL | 24 | 28 | 1 | 0 |
-| Unknown | 102 | 2535 | 4017 | 4872 |
+| Unknown | 102 | 2534 | 4017 | 4872 |
 
-Updated 2026-12-11 17:54, InstallerLG de3896e.
+Updated 2026-12-11 17:57, InstallerLG de3896e.
