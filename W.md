@@ -36,7 +36,7 @@
 | [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8407 | 1999-05-25 | 4.0 |
 | [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8406 | 2001-12-19 | 5.1 |
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2540 | 1999-08-18 | Unknown |
-| [WarpWebPdt](http://aminet.net/util/dtype/WarpWebPdt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4717 | 2024-01-12 | 45.5 |
+| [WarpWebPdt](http://aminet.net/util/dtype/WarpWebPdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 4717 | 2024-01-12 | 45.5 |
 | [WarriorsInn12.dms](http://aminet.net/demo/mag/WarriorsInn12.dms) | PASS<br><sub>2026-12-09</sub> | FAIL<sup>[*](Notes-W#demo-mag-warriorsinn12-dms-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1990 | 1994-11-10 | Unknown |
 | [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2515 | 1996-04-25 | 2.0 |
 | WaveLink v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
