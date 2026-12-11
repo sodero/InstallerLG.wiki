@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 17:57 (tabbycontrol, Novice PASS) |
+| Last test run | 2026-12-11 17:57 (VideoText, Novice FAIL) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1170 |
@@ -97,7 +97,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4746 | 2315 | 854 | 0 |
-| FAIL | 24 | 28 | 1 | 0 |
-| Unknown | 102 | 2529 | 4017 | 4872 |
+| FAIL | 24 | 29 | 1 | 0 |
+| Unknown | 102 | 2528 | 4017 | 4872 |
 
 Updated 2026-12-11 17:57, InstallerLG de3896e.
