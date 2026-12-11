@@ -157,7 +157,7 @@
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#mus-midi-rolandjv80-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2133 | 1999-07-28 | 1.85 |
 | [root-handler](http://aminet.net/disk/misc/root-handler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2261 | 1997-04-06 | 39.1 |
 | [rsGUIItaCat](http://aminet.net/comm/net/rsGUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 344 | 2026-09-26 | 1.0 |
-| [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1905 | 2021-02-06 | 3.97 |
+| [rtf-riddle.i386-aros](http://aminet.net/util/conv/rtf-riddle.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1905 | 2021-02-06 | 3.97 |
 | [rtgmaster](http://aminet.net/driver/video/rtgmaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 4749 | 1997-03-03 | Unknown |
 | [rtgmaster_dev](http://aminet.net/driver/video/rtgmaster_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2660 | 1998-10-13 | Unknown |
 | [rtgmaster_user](http://aminet.net/driver/video/rtgmaster_user.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7122 | 1998-10-13 | Unknown |
