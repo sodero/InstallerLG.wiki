@@ -96,7 +96,7 @@
 | World Construction Set v2.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | World Construction Set v2.04 1996-04-10 Questar Productions Disk 1 of 7 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8613 | 2026-09-07 | 9.37 |
-| [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9612 | 2026-09-08 | 9.37 |
+| [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 9612 | 2026-09-08 | 9.37 |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 12627 | 2026-09-07 | 9.37 |
 | [WormsShell](http://aminet.net/game/patch/WormsShell.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-wormsshell-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2051 | 1996-11-26 | 0.4 (beta) |
 | [Wtw_1](http://aminet.net/game/misc/Wtw_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-misc-wtw_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2533 | 1996-09-17 | Unknown |
