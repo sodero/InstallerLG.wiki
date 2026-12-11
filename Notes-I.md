@@ -132,6 +132,10 @@ Install, InstallerLG 40c3fbf. PASS by design. The script copies its font with (c
 
 IceArc/IceArc_Install, InstallerLG 2e47acd. Both copy IceArc into C: (29480 bytes) and then stop (rc 0) at line 42, the copy of IceArc.guide to the askdir default AmigaGuide:, an assign the rig does not have (the rig cancels the volume requester), leaving the same files.
 
+### <a name="util-libs-iconv_os4-novice"></a>iconv_os4 · Novice
+
+iconv-shared-lib/Install-OS4, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
+
 ### <a name="gfx-misc-id_v143-novice"></a>id_v143 · Novice
 
 ID/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.

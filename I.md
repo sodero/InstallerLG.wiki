@@ -188,7 +188,7 @@
 | [iGame-v2.1](http://aminet.net/util/misc/iGame-v2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4489 | 2022-06-05 | 2.1 |
 | [icdb](http://aminet.net/biz/dbase/icdb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-dbase-icdb-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2248 | 1997-02-27 | V1.35 (2/97) |
 | [icearc150](http://aminet.net/util/arc/icearc150.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-arc-icearc150-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2594 | 1997-03-18 | Unknown |
-| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2915 | 2010-11-29 | 1.1 (libiconv 1.13.1) |
+| [iconv_os4](http://aminet.net/util/libs/iconv_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-libs-iconv_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2915 | 2010-11-29 | 1.1 (libiconv 1.13.1) |
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-misc-id_v143-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1939 | 1999-02-20 | 1.4.3 |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#comm-bbs-idpfc400-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2441 | 1998-07-09 | 4.00 |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | Unknown<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 2550 | 1997-09-01 | Second version |
