@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 22:03 (WarpUP_V40, Novice PASS) |
+| Last test run | 2026-12-11 22:04 (WarpUP_V51Upd, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1095 |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2441 | 854 | 0 |
+| PASS | 4746 | 2442 | 854 | 0 |
 | FAIL | 24 | 44 | 1 | 0 |
-| Unknown | 102 | 2387 | 4017 | 4872 |
+| Unknown | 102 | 2386 | 4017 | 4872 |
 
-Updated 2026-12-11 22:03, InstallerLG de3896e.
+Updated 2026-12-11 22:04, InstallerLG de3896e.

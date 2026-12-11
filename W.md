@@ -34,7 +34,7 @@
 | [WarpTIFFdt](http://aminet.net/util/dtype/WarpTIFFdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6121 | 2022-10-31 | 45.12 |
 | [WarpUP_V40Upd](http://aminet.net/misc/os/WarpUP_V40Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7278 | 1999-05-25 | 4.0 |
 | [WarpUP_V40](http://aminet.net/misc/os/WarpUP_V40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8407 | 1999-05-25 | 4.0 |
-| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8406 | 2001-12-19 | 5.1 |
+| [WarpUP_V51Upd](http://aminet.net/misc/os/WarpUP_V51Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8406 | 2001-12-19 | 5.1 |
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2540 | 1999-08-18 | Unknown |
 | [WarpWebPdt](http://aminet.net/util/dtype/WarpWebPdt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4717 | 2024-01-12 | 45.5 |
 | [WarriorsInn12.dms](http://aminet.net/demo/mag/WarriorsInn12.dms) | PASS<br><sub>2026-12-09</sub> | FAIL<sup>[*](Notes-W#demo-mag-warriorsinn12-dms-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1990 | 1994-11-10 | Unknown |
