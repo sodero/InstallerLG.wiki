@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 03:20 (AmiFTP, Novice PASS) |
+| Last test run | 2026-12-11 03:20 (WerbemakerV2, Novice PASS) |
 | Added or reset since then, untested | 1032 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1210 |

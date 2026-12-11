@@ -42,7 +42,7 @@ WebVision/Install WebVision, InstallerLG 7c4dce4. Both Installers stop at the sa
 
 ### <a name="comm-bbs-werbemakerv2-novice"></a>WerbemakerV2 · Novice
 
-werbe-maker_Installer, InstallerLG d6bb9f9. Both end alike and leave the same results.
+werbe-maker_Installer, InstallerLG de3896e. Both end alike and leave the same results.
 
 ### <a name="comm-www-whatsrelated-novice"></a>WhatsRelated · Novice
 

@@ -48,7 +48,7 @@
 | [WebPDatatype](http://aminet.net/util/dtype/WebPDatatype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 345 | 2026-10-01 | 45.1 |
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2593 | 1997-02-17 | Unknown |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-webvision22a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2705 | 1999-10-17 | Unknown |
-| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemakerv2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2002 | 1997-09-15 | Unknown |
+| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemakerv2-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2002 | 1997-09-15 | Unknown |
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 2818 | 2000-06-21 | 2.4 |
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3525 | 2026-02-01 | Unknown |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-whatsrelated-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2481 | 1998-10-28 | Unknown |
