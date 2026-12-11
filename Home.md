@@ -76,10 +76,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 20:08 (HexSee_OS4, Novice PASS) |
+| Last test run | 2026-12-11 20:08 (hivelyreplay.i386-aros, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1138 |
+| Added or reset in the last 30 days, untested | 1137 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -96,8 +96,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2356 | 854 | 0 |
+| PASS | 4746 | 2357 | 854 | 0 |
 | FAIL | 24 | 37 | 1 | 0 |
-| Unknown | 102 | 2479 | 4017 | 4872 |
+| Unknown | 102 | 2478 | 4017 | 4872 |
 
 Updated 2026-12-11 20:08, InstallerLG de3896e.
