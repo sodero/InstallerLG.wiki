@@ -138,7 +138,7 @@
 | [AWeb_APL34_full_020](http://aminet.net/comm/www/AWeb_APL34_full_020.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3533 | 2020-07-25 | 3.4APL |
 | [AWeb_APL34_full_030](http://aminet.net/comm/www/AWeb_APL34_full_030.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2933 | 2020-07-25 | 3.4APL |
 | [AWeb_APL34_full_040](http://aminet.net/comm/www/AWeb_APL34_full_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_apl34_full_040-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3130 | 2020-07-25 | 3.4APL |
-| [AWeb_APL34_full_060](http://aminet.net/comm/www/AWeb_APL34_full_060.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2902 | 2020-07-25 | 3.4APL |
+| [AWeb_APL34_full_060](http://aminet.net/comm/www/AWeb_APL34_full_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_apl34_full_060-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2902 | 2020-07-25 | 3.4APL |
 | [AWeb_APL34_full_MOS](http://aminet.net/comm/www/AWeb_APL34_full_MOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2614 | 2020-07-25 | 3.4APL |
 | [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4063 | 2023-05-03 | 2.20 |
 | AccessX v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
