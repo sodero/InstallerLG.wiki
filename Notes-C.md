@@ -12,6 +12,10 @@ ModemUpdate_CanDo/InstallPatch, InstallerLG 7c4dce4. Both end alike with nothing
 
 Debug_Update/InstallPatch, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="disk-cdrom-cdvdfs-novice"></a>CDVDFS · Novice
+
+CDVDFS/CDVDFS.Install, InstallerLG de3896e. The script copies into System:Libs/Charsets, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't create directory "SYS:Libs/Charsets/" in line 511.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:C/cdcontrol (34816 bytes ----rwed); only in B System:C/cdrom (90996 bytes ----rwed); only in B System:C/checkcd (75228 bytes ----rwed); only in B System:Devs/DOSDrivers/CD0 (424 bytes ----rwed); only in B System:Devs/DOSDrivers/CD0.info (120 bytes ----rw-d); only in B System:L/cdrom-handler (59108 bytes ----rwed); only in B System:Libs/Charsets (dir ----rwed); only in B System:Libs/Charsets/ibm866.txt (10023 bytes ----rwed); only in B System:Libs/Charsets/iso8859-10.txt (7079 bytes ----rwed); only in B System:Libs/Charsets/iso8859-7.txt (6402 bytes ----rwed); only in B System:Libs/Charsets/windows-1250.txt (10671 bytes ----rwed); only in B System:Libs/Charsets/windows-1251.txt (9311 bytes ----rwed); only in B System:Libs/Charsets/windows-1252.txt (10490 bytes ----rwed); only in B System:Locale/Help/CDVDFS.guide (41242 bytes ----rwed); only in B System:Locale/Help/CDVDFS.guide.info (1195 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="disk-cdrom-cdvdfs-1-10-amigaos-novice"></a>CDVDFS-1.10-AmigaOS · Novice
 
 CDVDFS/CDVDFS.Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Charsets" in line 511.".

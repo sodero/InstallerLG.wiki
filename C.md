@@ -22,7 +22,7 @@
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-03</sub> | Unknown | 2530 | 2020-03-03 | 1.0 |
 | [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-misc-cdg001-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2654 | 1996-05-28 | Unknown |
 | [CDP_0_771](http://aminet.net/disk/cdrom/CDP_0_771.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2187 | 1997-12-24 | 0.771 |
-| [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6078 | 2008-06-17 | 1.4 |
+| [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdvdfs-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6078 | 2008-06-17 | 1.4 |
 | [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdvdfs-1-10-amigaos-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2258 | 2025-01-01 | 1.10 (31.12.2024) |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cd_mm_opus5-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7673 | 1996-04-15 | Unknown |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-24</sub> | Unknown | 2284 | 1996-10-29 | Unknown |
