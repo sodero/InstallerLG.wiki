@@ -136,6 +136,10 @@ imdb3_5/MDB-Install, InstallerLG 7c4dce4. Both Installers stop at the same point
 
 ImperiumHD/Install_Imperium, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Imperium disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-113351-pkg-commodore and 20261210-113736-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="driver-print-ipp_dev-novice"></a>ipp_dev · Novice
+
+ipp_dev_r1/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Devs/ipp.device (253028 bytes ----rwed).
+
 ### <a name="util-misc-irmaster333-novice"></a>irmaster333 · Novice
 
 IR-Master333/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".

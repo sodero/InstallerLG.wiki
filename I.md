@@ -219,7 +219,7 @@
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2604 | 2008-08-27 | 52.2 |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 6396 | 1995-06-20 | Unknown |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2087 | 1995-12-01 | Unknown |
-| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7101 | 2013-04-21 | 1.1 |
+| [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-I#driver-print-ipp_dev-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7101 | 2013-04-21 | 1.1 |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3145 | 2007-03-14 | 2.11 |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3148 | 2009-03-24 | 3.11 |
 | [iris](http://aminet.net/comm/mail/iris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2814 | 2000-12-03 | 2.3 |
