@@ -1,4 +1,4 @@
-*This page is updated automatically. Manual edits may be overwritten.*
+*This page is updated automatically with the results of automated tests. Manual edits may be overwritten.*
 
 Installers tested with [InstallerLG](https://github.com/sodero/InstallerLG), a reimplementation of the AmigaOS Installer. The primary source of the packages is [Aminet](https://aminet.net). The list is updated daily: new packages with installers are added, and replaced archives are tested again. Each letter page (0–9, A .. Z) has one row per package:
 
@@ -78,10 +78,10 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-12 00:03 (A2386 PC Bridgeboard Install Disk A2000-A3000 Commodore 1992, Novice PASS) |
+| Last test run | 2026-12-12 00:05 (AAText.OS3.0.45, Novice PASS) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
-| Added or reset in the last 30 days, untested | 1076 |
+| Added or reset in the last 30 days, untested | 1075 |
 
 | Untested since | Installer | Page | Syntax | Why | Downloads | Released |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -98,8 +98,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4746 | 2498 | 854 | 0 |
+| PASS | 4746 | 2499 | 854 | 0 |
 | FAIL | 24 | 47 | 1 | 0 |
-| Unknown | 102 | 2327 | 4017 | 4872 |
+| Unknown | 102 | 2326 | 4017 | 4872 |
 
-Updated 2026-12-12 00:03, InstallerLG de3896e.
+Updated 2026-12-12 00:05, InstallerLG de3896e.
