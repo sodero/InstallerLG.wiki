@@ -70,6 +70,8 @@ Some differences are not counted, because they are not the script's doing:
 
 The date in a cell is the day of the run. The note and the commit that wrote the result name the script, the InstallerLG commit and the runs.
 
+![Test results: PASS, FAIL and Unknown per user level, tests per hour and the success rate](results.svg)
+
 The tables below show what has changed since the last test run.
 
 <!-- summary: written by the daily job, everything below is replaced -->
