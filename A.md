@@ -299,7 +299,7 @@
 | AutoTrader Project, The v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6191 | 2026-07-31 | 3.4 |
 | [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#driver-input-azerty-nf-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1841 | 2026-02-10 | 1.1 |
-| [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7360 | 2020-11-24 | 0.0 |
+| [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7360 | 2020-11-24 | 0.0 |
 | [aamp](http://aminet.net/comm/www/aamp.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5358 | 2023-12-21 | 2.1 |
 | [abcm2ps.i386-aros](http://aminet.net/mus/misc/abcm2ps.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5326 | 2021-07-01 | 8.14.11 |
 | ace_ftp | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
