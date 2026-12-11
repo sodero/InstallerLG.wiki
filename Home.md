@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 14:59 (cfd.v20261127, Novice PASS) |
+| Last test run | 2026-12-11 15:00 (cgxmode-frcat, Novice PASS) |
 | Added or reset since then, untested | 8 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1181 |
@@ -94,8 +94,8 @@ The tables below show what has changed since the last test run.
 
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
-| PASS | 4736 | 2235 | 854 | 0 |
+| PASS | 4736 | 2236 | 854 | 0 |
 | FAIL | 24 | 25 | 1 | 0 |
-| Unknown | 102 | 2602 | 4007 | 4862 |
+| Unknown | 102 | 2601 | 4007 | 4862 |
 
-Updated 2026-12-11 14:59, InstallerLG de3896e.
+Updated 2026-12-11 15:00, InstallerLG de3896e.
