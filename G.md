@@ -134,7 +134,7 @@
 | [gms_10](http://aminet.net/comm/fido/gms_10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1940 | 1994-11-30 | Unknown |
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-misc-gms_dev-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2657 | 1998-10-28 | 2.1 |
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2512 | 1998-10-28 | 2.1 |
-| [gng](http://aminet.net/comm/www/gng.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3035 | 1999-09-18 | 1.01 |
+| [gng](http://aminet.net/comm/www/gng.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3035 | 1999-09-18 | 1.01 |
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | Unknown | Unknown | FAIL<sup>[*](Notes-G#biz-misc-golembetademo-average)</sup><br><sub>2020-07-30</sub> | Unknown | | | Unknown |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2353 | 2002-02-17 | Unknown |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5867 | 2002-09-22 | 3.0 |
