@@ -52,6 +52,10 @@ Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's
 
 Install-MRBackup, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:MRBackup/.info (142 bytes ----rwed). Not counted, known differences (the user, 2026-12-08): System:MRBackup.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: line 144 copies (pattern "#?.info") from the root of the install disk, where the archive has a 142-byte file named just ".info". Commodore's Installer 43.3 copies it with a (pattern), though it skips such a file when it copies a drawer; InstallerLG never copies it. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
 
+### <a name="comm-xeno-mrx_045-novice"></a>MRX_045 · Novice
+
+MUIReaderX/MUIReaderX-Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Xenolink:MUIReaderX" in line 118.".
+
 ### <a name="text-edit-mui-vim-i386-aros-novice"></a>MUI-Vim-i386-aros · Novice
 
 MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Vim.info (content 564 -> 2548 bytes; protection ----rw-d -> ----rwed).
