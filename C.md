@@ -236,7 +236,7 @@
 | [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4008 | 2005-04-20 | 1.78 |
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2639 | 1998-12-31 | 1.78 |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2656 | 1998-12-31 | 1.78 |
-| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7419 | 1997-03-30 | Unknown |
+| [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7419 | 1997-03-30 | Unknown |
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-m2-cyclonebinv094-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7423 | 1997-06-08 | Unknown |
 | CygnusED Professional 3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CygnusEd Professional v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
