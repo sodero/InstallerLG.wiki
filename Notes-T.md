@@ -80,6 +80,10 @@ TimeEvent_1.1/Install/Installer.script, InstallerLG 0092bb1. Both end alike with
 
 ToolPaket01/MaReg_V1.1/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicRequest.mdRexx" in line 69.".
 
+### <a name="misc-misc-tottogolppc-novice"></a>TottogolPPC · Novice
+
+Tottogol/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
+
 ### <a name="util-boot-tragicwb-1-2-novice"></a>TragicWB-1.2 · Novice
 
 Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with line 93: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
