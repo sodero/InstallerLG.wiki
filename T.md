@@ -131,7 +131,7 @@
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc401-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4436 | 1997-01-29 | Unknown |
 | [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc402-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3914 | 1997-03-12 | Unknown |
 | [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc404-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4077 | 1997-04-23 | Unknown |
-| [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3448 | 1997-08-07 | Unknown |
+| [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc405-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3448 | 1997-08-07 | Unknown |
 | [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2750 | 1997-12-14 | Unknown |
 | [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3339 | 1998-01-29 | Unknown |
 | TurboText v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
