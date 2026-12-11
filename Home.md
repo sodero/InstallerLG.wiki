@@ -76,7 +76,7 @@ The tables below show what has changed since the last test run.
 
 | Testing | |
 | :-- | --: |
-| Last test run | 2026-12-11 18:40 (AEP, Novice FAIL) |
+| Last test run | 2026-12-11 18:40 (ftree0.3, Novice FAIL) |
 | Added or reset since then, untested | 10 |
 | InstallerLG commits since then | 0 |
 | Added or reset in the last 30 days, untested | 1167 |
@@ -97,7 +97,7 @@ The tables below show what has changed since the last test run.
 | | Syntax | Novice | Average | Expert |
 | :-- | --: | --: | --: | --: |
 | PASS | 4746 | 2318 | 854 | 0 |
-| FAIL | 24 | 31 | 1 | 0 |
-| Unknown | 102 | 2523 | 4017 | 4872 |
+| FAIL | 24 | 32 | 1 | 0 |
+| Unknown | 102 | 2522 | 4017 | 4872 |
 
 Updated 2026-12-11 18:40, InstallerLG de3896e.

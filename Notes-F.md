@@ -300,6 +300,10 @@ frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing 
 
 install-ftree line 153: missing ')' at the end of line 151, (set execrel ...).
 
+### <a name="text-print-ftree0-3-novice"></a>ftree0.3 · Novice
+
+ftree/install-ftree, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10.
+
 ### <a name="text-fwrit-fw30int5-novice"></a>fw30int5 · Novice
 
 Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
