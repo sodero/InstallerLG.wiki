@@ -128,7 +128,7 @@
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2819 | 2010-06-03 | 5.0 |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3070 | 2001-02-10 | 4.0 |
 | [Lupe](http://aminet.net/util/wb/Lupe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3487 | 2022-10-16 | 2.1 |
-| [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2440 | 2021-01-31 | 1.12 |
+| [lunzip-1.12.i386-aros](http://aminet.net/util/arc/lunzip-1.12.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2440 | 2021-01-31 | 1.12 |
 | [lzd-1.2.i386-aros](http://aminet.net/util/arc/lzd-1.2.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2404 | 2021-02-01 | 1.2 |
 | [lzip-1.22.i386-aros](http://aminet.net/util/pack/lzip-1.22.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2432 | 2021-01-30 | 1.22 |
 | [lzma_lib](http://aminet.net/util/libs/lzma_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2894 | 2011-04-12 | 5.1a (liblzma 5.0.2) |
