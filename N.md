@@ -81,7 +81,7 @@
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#util-dtype-nsbmp_dt-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2593 | 2010-11-22 | 1.3 |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2434 | 2021-02-04 | 1.7.8b2 |
 | [nspark.i386-aros](http://aminet.net/util/arc/nspark.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2434 | 2021-02-04 | 1.7.8b2 |
-| [nst0002.adf](http://aminet.net/demo/sound/nst0002.adf) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 3393 | 2010-04-02 | 2.0 |
+| [nst0002.adf](http://aminet.net/demo/sound/nst0002.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3393 | 2010-04-02 | 2.0 |
 | [nsx_189u](http://aminet.net/game/misc/nsx_189u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2044 | 1997-02-12 | 1.89 |
 | [ntfs3g.i386-aros](http://aminet.net/disk/misc/ntfs3g.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2667 | 2026-03-04 | 53.5 |
 | [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#disk-misc-ntfs3g-m68k-amigaos-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1030 | 2026-03-04 | 53.5 |
