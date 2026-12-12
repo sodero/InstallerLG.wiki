@@ -100,7 +100,7 @@ PASS by design (the user's decision 2026-12-12): "%ld" given a string has no def
 
 ### <a name="comm-www-savepage-novice"></a>SavePage · Novice
 
-SavePage/Install SavePage, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:SavePage/Plugins (dir ----rwed); only in B pkg:SavePage/Plugins.info (564 bytes ----rw-d); only in B pkg:SavePage/Plugins/SavePage.awebrx (13704 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx.info (1873 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme (537 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme.info (1430 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "Install SavePage" doesn't exist in line 174.".
+SavePage/Install SavePage, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:SavePage/Plugins (dir ----rwed); only in B pkg:SavePage/Plugins.info (564 bytes ----rw-d); only in B pkg:SavePage/Plugins/SavePage.awebrx (13704 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx.info (1873 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme (537 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme.info (1430 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "Install SavePage" doesn't exist in line 174.".
 
 ### <a name="util-wb-scalos_informa-novice"></a>Scalos_Informa · Novice
 

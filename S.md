@@ -96,7 +96,7 @@
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2488 | 2001-12-06 | 2.6 |
 | [SampleE](http://aminet.net/mus/edit/SampleE.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 3357 | 2000-04-19 | V4.08 |
 | [SaugInfo](http://aminet.net/comm/ambos/SaugInfo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-04</sub> | Unknown | 1944 | 1995-12-19 | 1.0 |
-| [SavePage](http://aminet.net/comm/www/SavePage.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#comm-www-savepage-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2728 | 1999-02-15 | 1.0 |
+| [SavePage](http://aminet.net/comm/www/SavePage.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#comm-www-savepage-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2728 | 1999-02-15 | 1.0 |
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2862 | 2005-02-14 | 1.0 |
 | Scala InfoChannel IC400 v48.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Scala InfoChannel IC500 v51.27 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
