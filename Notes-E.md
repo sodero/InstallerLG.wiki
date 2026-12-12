@@ -26,7 +26,7 @@ Both stop at the same point with nothing installed. The script asks with (askdis
 
 ### <a name="util-wb-epagrwb-novice"></a>EPAGrWb · Novice
 
-EPAGrWb/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FKey.info (content 935 -> 935 bytes). On 45635d4 both icons have the same tool types; the bytes that differ are pointer fields (GadgetRender, SelectRender, do_ToolTypes) that PutDiskObject writes from memory, not icon data. Counted as PASS (the user's decision, 2026-12-12).
+EPAGrWb/Install, InstallerLG 9493985. Both end alike and leave the same results.
 
 ### <a name="util-time-ezcron-novice"></a>EZCron · Novice
 
