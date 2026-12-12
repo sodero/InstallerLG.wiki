@@ -21,7 +21,7 @@
 | [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2426 | 1997-10-13 | 1.1 |
 | [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2162 | 2000-01-12 | 1.7a |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 2316 | 2000-03-27 | 2.20.2a |
-| [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | PASS<sup>[*](Notes-V#util-cli-verscheck-syntax)</sup><br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-V#util-cli-verscheck-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2255 | 1999-12-16 | 2.19 |
+| [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | PASS<sup>[*](Notes-V#util-cli-verscheck-syntax)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-V#util-cli-verscheck-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2255 | 1999-12-16 | 2.19 |
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2124 | 1999-12-19 | 2.19 |
 | [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2612 | 1997-06-06 | 1.1 |
 | Vertex v2.01.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

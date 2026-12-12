@@ -10,7 +10,7 @@ VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_rel
 
 ### <a name="util-cli-verscheck-novice"></a>VersCheck · Novice
 
-VersCheck/VersCheckInstallScript, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10.
+VersCheck/VersCheckInstallScript, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10. Both refuse the script: the parser of Commodore's Installer 43.3 rejects it too (see the Syntax note), so neither installs anything; only the return codes differ. Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="driver-other-videotext-novice"></a>VideoText · Novice
 
