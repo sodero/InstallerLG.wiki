@@ -345,7 +345,7 @@
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-madtvhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2045 | 1998-08-19 | Unknown |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-net-magplip38-1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 3553 | 1998-06-02 | 38.1 |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2673 | 1996-12-18 | Unknown |
-| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-boot-magicscrip-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2003 | 1995-02-17 | Unknown |
+| [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-boot-magicscrip-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2003 | 1995-02-17 | Unknown |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-c-makecat-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2181 | 1993-08-14 | Unknown |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-emu-mame030-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3344 | 1998-09-23 | 0.34.3a |
 | [mame040](http://aminet.net/misc/emu/mame040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-emu-mame040-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3385 | 1998-09-23 | 0.34.3a |
