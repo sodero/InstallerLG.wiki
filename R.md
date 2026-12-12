@@ -22,7 +22,7 @@
 | [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2739 | 1999-01-14 | Unknown |
 | [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#game-patch-rtinstall-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2353 | 2020-05-18 | Unknown |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 1877 | 1999-02-15 | 2.0 |
-| [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 683 | 2026-11-27 | 0.20 |
+| [RadeonGL](http://aminet.net/driver/video/RadeonGL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#driver-video-radeongl-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 683 | 2026-11-27 | 0.20 |
 | RadeonGL.OS3.0.15 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | RadeonGL.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2057 | 2000-02-05 | Unknown |

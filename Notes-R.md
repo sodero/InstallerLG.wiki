@@ -22,6 +22,10 @@ InstallerScript, InstallerLG 9493985. Both end alike with nothing installed. Com
 
 RTInstall/RTInstall/Install_R-Type, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-video-radeongl-novice"></a>RadeonGL · Novice
+
+RadeonGL/Install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-rashumon3demo-novice"></a>Rashumon3Demo · Novice
 
 Install_HD, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.".
