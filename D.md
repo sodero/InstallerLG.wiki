@@ -65,7 +65,7 @@
 | Deluxe Paint V v5.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Demo Mania v1.80 (1994)(Black Legend)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Demo Mania v1.80 (1995)(Silicon Motion)(SW) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DesktopMAGIC v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | DesktopMAGIC v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2190 | 2021-01-25 | 1.0 |

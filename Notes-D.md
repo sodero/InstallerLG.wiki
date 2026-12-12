@@ -36,6 +36,10 @@ Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's
 
 Install-Patch.dt line 228: a backslash stands alone outside a string, which the parser of the Commodore Installer 43.3 rejects too ("unexpected character"), so neither installer can run that script. Install-Patch.fr line 139: a quote inside the text of a (prompt) is not escaped, so the string ends early and a keyword name that follows is read as a value. The parser of the Commodore Installer 43.3 rejects the script too ("Can't use statement/parameter/function as data"), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
+### <a name="demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice"></a>Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program · Novice
+
+HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Dm_data:" in line 49.".
+
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
 OchmannInstall/Install DIGIOchmann, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
