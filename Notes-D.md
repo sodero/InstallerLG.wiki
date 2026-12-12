@@ -40,6 +40,10 @@ Install-Patch.dt line 228: a backslash stands alone outside a string, which the 
 
 HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Dm_data:" in line 49.".
 
+### <a name="diavolo-backup-pro-v3-4-novice"></a>Diavolo Backup Pro v3.4 · Novice
+
+Install Diavolo, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B Work:Diavolo (dir ----rwed).
+
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
 OchmannInstall/Install DIGIOchmann, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
