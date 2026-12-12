@@ -86,7 +86,7 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 ### <a name="cachecdfs-v2-7-novice"></a>CacheCDFS v2.7 · Novice
 
-Install-TandemCD, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked ("Nothing to select!": the rig has no CD drive), under both Installers, until the rig's timeout.
 
 ### <a name="caligari-broadcast-v3-1-novice"></a>Caligari Broadcast v3.1 · Novice
 
