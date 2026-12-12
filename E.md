@@ -82,7 +82,7 @@
 | [Emperor](http://aminet.net/dev/c/Emperor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-c-emperor-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2483 | 2002-10-13 | 4.5 |
 | [Emperor_v4.3](http://aminet.net/dev/gui/Emperor_v4.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-gui-emperor_v4-3-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7450 | 2002-06-23 | 4.3 |
 | Emplant MAC Emulation Lite v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-lite-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Emplant MAC Emulation Pro v1.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Emplant MAC Emulation Pro v1.4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-pro-v1-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Emplant MAC Emulation Pro v1.4 1996-05-21 Utilities Unlimited HD emulator | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Emplant MAC Emulation v3.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Emplant MAC Emulation v3.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
