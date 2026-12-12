@@ -164,7 +164,7 @@
 | [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-jump-crosscountry-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4186 | 1998-06-04 | 1.0 |
 | CrossDOS 6 Professional v6.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-6-professional-v6-00-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CrossDOS 6 Professional v6.02 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-6-professional-v6-02-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| CrossDOS 6 Professional v6.03 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CrossDOS 6 Professional v6.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-6-professional-v6-03-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CrossDOS 6 Professional v6.06 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CrossDOS 6 Professional v6.06 Patch | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CrossDOS 7 Gold v7.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
