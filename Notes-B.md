@@ -116,6 +116,10 @@ Install_English, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
 Install_English, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="brief-deluxe-ii-v1-12-novice"></a>Brief Deluxe II v1.12 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Utilities/BriefDeluxe2/BriefDeluxe2.info (content 3302 -> 3298 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="brilliance-v2-0-199x-cr-skid-row-disk-1-of-3-novice"></a>Brilliance v2.0 199x - cr Skid Row Disk 1 of 3 · Novice
 
 Both stop at the same point and leave the same results (the same 6 files and drawers, alike in both): the script asks with (askdisk) for "Brilliance Disk 2", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
