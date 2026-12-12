@@ -200,6 +200,10 @@ dir2html1.1pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale
 
 dirscanner2.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "DirScanner.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/DirScanner.catalog (3064 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="directory-opus-v4-10-novice"></a>Directory Opus v4.10 · Novice
+
+InstallOpus, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:.info (564 bytes ----rw-d); only in B System:C/DOpus_Disk (27620 bytes ----rwed); only in B System:C/DOpus_Icon (12560 bytes ----rwed); only in B System:C/DOpus_Print (21908 bytes ----rwed); only in B System:C/DOpusRT (5080 bytes ----rwed); only in B System:ConfigOpus (136180 bytes ----rwed); only in B System:ConfigOpus.info (1718 bytes ----rw-d); only in B System:DirectoryOpus (271156 bytes ----rwed); only in B System:DirectoryOpus.info (1722 bytes ----rw-d); only in B System:Libs/DOpus.Library (63448 bytes ----rwed); only in B System:Libs/InovaMusic.Library (34208 bytes ----rwed); only in B System:Libs/PowerPacker.Library (6036 bytes ----rwed); only in B System:S/ConfigOpus.HLP (40508 bytes ----rwed); only in B System:S/DirectoryOpus.HLP (29553 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 492.".
+
 ### <a name="directory-opus-v4-12a-novice"></a>Directory Opus v4.12A · Novice
 
 InstallOpus, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B assign Dopus_Install: Rig:pkg.

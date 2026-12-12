@@ -203,7 +203,7 @@
 | Direct Templates | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Directory Opus v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Directory Opus v4.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Directory Opus v4.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v4.10 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-D#directory-opus-v4-10-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Directory Opus v4.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Directory Opus v4.12 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Directory Opus v4.12A | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-D#directory-opus-v4-12a-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
