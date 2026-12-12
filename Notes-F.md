@@ -184,6 +184,10 @@ Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing instal
 
 Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-rexx-fwcalendar-novice"></a>FWCalendar · Novice
+
+Both stop at the same point and leave the same results (nothing installed): the script loops (until (> #AppChoice 0)) around an (askoptions) for Final Writer or PageStream with (default 0), then an (askbool) whether to give up, with no default. At Novice neither is shown: the askoptions gives 0 and the askbool 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+
 ### <a name="text-fwrit-fwpch030-novice"></a>FWPch030 · Novice
 
 Install FinalWriter-030, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
