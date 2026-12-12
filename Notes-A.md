@@ -176,6 +176,10 @@ Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installe
 
 Install ASM-One V1.20, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="asm-one-v1-25-novice"></a>ASM-One v1.25 · Novice
+
+Install ASM-One V1.25, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="text-misc-aspellgui-novice"></a>ASpellGUI · Novice
 
 ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Data:Docs/" in line 16.".
