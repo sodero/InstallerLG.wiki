@@ -109,7 +109,7 @@
 | TrapFAX v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 1863 | 1994-09-25 | Unknown |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 1887 | 1995-05-18 | Unknown |
-| [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 445 | 2026-12-09 | 2.11.7 |
+| [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 453 | 2026-12-09 | 2.11.7 |
 | Trasfondo.OS3.2.9.13 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Trasfondo.OS3.2.9.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1823 | 1995-09-11 | Unknown |
@@ -167,7 +167,7 @@
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1950 | 1995-08-24 | Unknown |
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3518 | 2007-12-25 | 0.11 |
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-teamail12pr-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1951 | 1997-06-24 | Unknown |
-| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2412 | 2001-06-10 | 0.32 |
+| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2413 | 2001-06-10 | 0.32 |
 | [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2031 | 1995-03-17 | Unknown |
 | [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1891 | 1995-03-21 | Unknown |
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2191 | 1995-05-30 | Unknown |
@@ -181,7 +181,7 @@
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2151 | 1996-09-01 | Unknown |
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-thor-thor26_main-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2650 | 1999-03-03 | Unknown |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2264 | 2010-05-17 | 1.0 |
-| [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 5881 | 2012-07-22 | 4.0.1.0182 |
+| [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 5885 | 2012-07-22 | 4.0.1.0182 |
 | [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2008 | 2021-01-16 | 40.4 |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2286 | 1996-05-16 | 1.4 |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5660 | 2021-05-19 | 40.18 |
@@ -200,7 +200,7 @@
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dd1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1989 | 1996-07-13 | Unknown |
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dn3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1970 | 1996-09-03 | Unknown |
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dw2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1944 | 1996-09-04 | Unknown |
-| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2261 | 2003-05-30 | 1.2 |
+| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2263 | 2003-05-30 | 1.2 |
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-trsi-m34-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2357 | 1998-12-24 | 3.4 |
 | [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2018 | 2003-05-18 | Unknown |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-misc-trsi-sam-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4017 | 1998-06-02 | Unknown |
@@ -212,11 +212,11 @@
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-show-ttscanner-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2156 | 1999-03-05 | Unknown |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2139 | 1997-02-01 | Unknown |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2194 | 1994-12-20 | Unknown |
-| [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 427 | 2026-12-09 | 0.12.1 |
+| [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 440 | 2026-12-09 | 0.12.1 |
 | tucanstudio-amiga.OS3.0.11.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | tucanstudio-amiga.OS3.0.11.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | tucanstudio-amiga.OS3.0.11.2 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 165 | 2026-12-09 | 0.12.1 |
+| [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 173 | 2026-12-09 | 0.12.1 |
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-play-tunenet_xmp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3230 | 2010-09-18 | 3.2 (XMP 3.2.0) |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2629 | 2002-10-13 | 1.00 |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2597 | 2000-12-17 | 0.82 |
