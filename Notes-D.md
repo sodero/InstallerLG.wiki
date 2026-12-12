@@ -236,6 +236,10 @@ Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with
 
 Install_DosControl is not a text file: after a four-letter header (DC01) it is binary data, packed or encrypted, so it can't be parsed as it is stored. The parser of the Commodore Installer 43.3 rejects the script too ("unexpected character" on line 2), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
+### <a name="doscontrol-v6-0m-novice"></a>DosControl v6.0m · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="util-dir-doscontrol60-novice"></a>DosControl60 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).

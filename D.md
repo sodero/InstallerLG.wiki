@@ -255,7 +255,7 @@
 | DosControl v5.0f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DosControl v5.1c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DosControl v5.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| DosControl v6.0m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DosControl v6.0m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#doscontrol-v6-0m-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-doscontrol60-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4673 | 2001-06-03 | 6.0m |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2145 | 1995-03-20 | Unknown |
 | [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-www-downloadzeit-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2051 | 2022-11-17 | 1.5 (06 Nov 2022) |
