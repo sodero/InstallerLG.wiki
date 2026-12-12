@@ -123,7 +123,7 @@
 | ASM-One v1.15 (1993-03-13)(The Flame Arrows) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-15-1993-03-13-the-flame-arrows-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | ASM-One v1.20 | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#asm-one-v1-20-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | ASM-One v1.25 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-25-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| ASM-One v1.29 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ASM-One v1.29 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-29-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2843 | 1995-07-06 | Unknown |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3314 | 1996-11-22 | 3.1 |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-misc-aspellgui-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 7408 | 1996-03-14 | Unknown |
