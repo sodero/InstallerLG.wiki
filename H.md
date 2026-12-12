@@ -144,7 +144,7 @@
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dopus-hotlist_module-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1972 | 1996-10-18 | Unknown |
 | [hp_control](http://aminet.net/text/print/hp_control.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1831 | 1996-04-16 | Unknown |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1728 | 1996-10-14 | Unknown |
-| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-hpasm3-10e-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2438 | 1994-10-13 | Unknown |
+| [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-hpasm3-10e-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2438 | 1994-10-13 | Unknown |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 1859 | 1998-11-19 | Unknown |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-hyper-hsc-source-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1852 | 1998-09-24 | Unknown |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2116 | 1998-09-24 | 0.917 |
