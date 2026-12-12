@@ -197,7 +197,7 @@
 | AmiSSL-4.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiSSL-v5-OS3](http://aminet.net/util/libs/AmiSSL-v5-OS3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 24886 | 2026-04-09 | 5.27 |
 | AmiSSL-v5-OS3_5.19 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AmiSSL-v5-OS3_5.20 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmiSSL-v5-OS3_5.20 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiSSL-v5-OS3_5.22 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmiSSL-v5-OS3_5.23 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmiSSL-v5-OS3_5.24 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
