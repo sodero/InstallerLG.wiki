@@ -190,7 +190,7 @@ Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with
 
 ### <a name="doscontrol-v4-0-syntax"></a>DosControl v4.0 · Syntax
 
-Install_DosControl line 1: unexpected SYM, expecting '(' at 'DC01'.
+Install_DosControl is not a text file: after a four-letter header (DC01) it is binary data, packed or encrypted, so it can't be parsed as it is stored. The parser of the Commodore Installer 43.3 rejects the script too ("unexpected character" on line 2), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="util-dir-doscontrol60-novice"></a>DosControl60 · Novice
 
