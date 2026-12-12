@@ -12,10 +12,6 @@ xadopus1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/
 
 XBaze/Add-ons/OpenURL/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes).
 
-### <a name="driver-input-xmoused-novice"></a>XMouseD · Novice
-
-XMouseD-1.0/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:C/.info (564 bytes ----rw-d); only in A System:C/XMouseD (6168 bytes ----rwed); only in A System:Locale/Help/.info (564 bytes ----rw-d); only in A System:Locale/Help/XMouseD.guide (18240 bytes ----rwed); only in A System:Locale/Help/XMouseD.guide.info (2078 bytes ----rwed); changed System:S/user-startup (content 1320 -> 1276 bytes).
-
 ### <a name="util-moni-xopa1_95-novice"></a>XOpa1_95 · Novice
 
 xopa/XOpa-Installation, InstallerLG 0092bb1. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
