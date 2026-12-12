@@ -124,6 +124,10 @@ InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 132.".
 
+### <a name="emplant-e586dx-v1-1-novice"></a>Emplant e586DX v1.1 · Novice
+
+InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 132.".
+
 ### <a name="comm-net-envoy20patch1-novice"></a>Envoy20Patch1 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
