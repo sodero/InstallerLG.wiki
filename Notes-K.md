@@ -50,7 +50,7 @@ Install.KENO, InstallerLG 0092bb1. Both finish (rc 0) but leave different result
 
 ### <a name="misc-misc-keno-francais-novice"></a>keno-francais · Novice
 
-Install.KENO, InstallerLG d4ad6bc (rerun after a rig stall). Both install the same 42 entries in Work:KENO-DEMO-FRANCAIS; 7 differ in one protection bit. The script unpacks PROGA.lha into RAM:KENO with (run "LHEX -fwram:KENO x PROGA.lha") and copies that with (copyfiles (source "ram:KENO") (dest destination) (all)). In PROGA.lha, fond-bull and bulletin/mp1, mp2, mp3, mp4, mp5 and mp20 have the archive bit set (protection byte 0x10, FIBF_ARCHIVE). Commodore's Installer 43.3 writes those copies as ----rwed; InstallerLG writes ---arwed. Cause: InstallerLG's copyfiles keeps the source's archive bit, which Commodore's clears on the copy. Counted as PASS (the user's decision, 2026-12-08).
+Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
 
 ### <a name="disk-cdrom-kl3up-novice"></a>kl3up · Novice
 

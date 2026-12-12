@@ -30,7 +30,7 @@
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#util-cdity-kcx25a_ok-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2280 | 1993-07-03 | Unknown |
 | [keen4](http://aminet.net/game/jump/keen4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-jump-keen4-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 806 | 2026-10-01 | 0.1.0 |
 | [keno-belge](http://aminet.net/misc/misc/keno-belge.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#misc-misc-keno-belge-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1810 | 1999-02-09 | freeware,demo only, but you can |
-| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#misc-misc-keno-francais-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1895 | 1999-02-09 | freeware,demo only, but you can |
+| [keno-francais](http://aminet.net/misc/misc/keno-francais.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#misc-misc-keno-francais-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1895 | 1999-02-09 | freeware,demo only, but you can |
 | [kesc](http://aminet.net/util/boot/kesc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2258 | 1996-09-13 | 1.273 |
 | [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#disk-cdrom-kl3up-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1989 | 1997-12-24 | Unknown |
 | [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2144 | 1997-09-04 | 2.5 |
