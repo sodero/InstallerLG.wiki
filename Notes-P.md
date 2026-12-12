@@ -68,6 +68,8 @@ PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same re
 
 Two disks; the script, PP_Locale/InstallPPaint, is on disk 2 (PPaint_2). InstallerLG stops at the end with the script's (onerror) message ("An error interrupted the installation procedure..."), where Commodore's Installer 43.3 completes. The last step is (run "SYS:System/FixFonts >NIL: <NIL:"): Commodore's run rewrites the system's .font files there (FixFonts ran), InstallerLG's leaves them untouched, and the rest of what both installed is the same. So the error is at that (run).
 
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:PPaint/Brushes/Patterns.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:PPaint/Pictures.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:PPaint/PPaint_Prefs.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:PPaint/PPaint_Tools.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:PPaint/Rexx.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="biz-dbase-phonemaster-novice"></a>Phonemaster · Novice
 
 Broken beyond the scope of this table.
