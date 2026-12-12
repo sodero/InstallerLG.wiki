@@ -36,6 +36,10 @@ Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's
 
 Install-Patch.dt line 228: a backslash stands alone outside a string, which the parser of the Commodore Installer 43.3 rejects too ("unexpected character"), so neither installer can run that script. Install-Patch.fr line 139: a quote inside the text of a (prompt) is not escaped, so the string ends early and a keyword name that follows is read as a value. The parser of the Commodore Installer 43.3 rejects the script too ("Can't use statement/parameter/function as data"), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
+### <a name="deluxe-paint-iv-v4-61-update-novice"></a>Deluxe Paint IV v4.61 Update · Novice
+
+Both stop at the same point and leave the same results (nothing installed): the script asks with (askdisk) for "DPaintIV Install Disk 1", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+
 ### <a name="demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice"></a>Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program · Novice
 
 HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Dm_data:" in line 49.".
