@@ -67,7 +67,7 @@
 | HWP_XMP_10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HWP_YAFA](http://aminet.net/dev/hwood/HWP_YAFA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7069 | 2023-05-22 | 1.2 |
 | [HWP_ZIP](http://aminet.net/dev/hwood/HWP_ZIP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7678 | 2026-03-02 | 2.1 |
-| [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3753 | 2024-06-03 | 1.0 |
+| [HWP_hTeX](http://aminet.net/dev/hwood/HWP_hTeX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 3753 | 2024-06-03 | 1.0 |
 | [HWP_hURL](http://aminet.net/dev/hwood/HWP_hURL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9354 | 2026-09-21 | 2.2 |
 | HWP_hURL_10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | HWP_hURL_11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
