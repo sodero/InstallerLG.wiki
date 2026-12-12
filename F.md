@@ -116,7 +116,7 @@
 | Final Writer 1996 Softwood Disk 1 of 9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Writer 19xx - Disk 1 of 9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Writer 97 (1997-03)(SoftWood)(US) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Final Writer 97 (1997-05)(SoftWood)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Final Writer 97 (1997-05)(SoftWood)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-97-1997-05-softwood-de-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Writer r1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Writer r3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Writer r4 (1995-07)(SoftWood)(US) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

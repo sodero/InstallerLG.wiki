@@ -244,6 +244,10 @@ HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="final-writer-97-1997-05-softwood-de-novice"></a>Final Writer 97 (1997-05)(SoftWood)(DE) · Novice
+
+Both stop at the same point and leave the same results (the same 112 files and drawers, alike in both): the script asks with (askdisk) for "Diskette 3", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+
 ### <a name="util-wb-finalexe-novice"></a>FinalExe · Novice
 
 FinalExecute/Installation-Script, InstallerLG 570290d. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FinalExecute.info (content 2022 -> 2022 bytes). Cause: the script deletes the tool types CX_PRIORITY, CX_ENVHOTKEY, MAXLASTINPUTS, DTLEVEL and HELPFILE from the icon and then sets them again (lines 402-442). The icon is a NewIcon (Icons/FinalExecute_NI.info): its two images are the tool types IM1=... and IM2=... after the line "*** DON'T EDIT THE FOLLOWING LINES!! ***". Commodore's Installer 43.3 deletes a tool type by moving the icon's last tool type into its place, so for MAXLASTINPUTS and DTLEVEL the last two IM2= lines move up before that line, out of the image; InstallerLG removes them and keeps the order. Both icons have the same tool types, in another order. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
