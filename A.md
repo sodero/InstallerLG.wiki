@@ -96,7 +96,7 @@
 | [AMidi](http://aminet.net/mus/midi/AMidi.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 9504 | 2008-02-06 | 1.05 |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 10472 | 1998-02-16 | V1.60 |
 | ANIM Workshop v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| ANIM Workshop v1.03 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#anim-workshop-v1-03-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| ANIM Workshop v1.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [ANSI-Draw_v097](http://aminet.net/text/edit/ANSI-Draw_v097.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-edit-ansi-draw_v097-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3370 | 2023-07-31 | 0.97 |
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2414 | 1997-04-25 | 1.1 |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 8060 | 1995-03-08 | Unknown |

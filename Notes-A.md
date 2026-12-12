@@ -146,10 +146,6 @@ Part 2 of 2, V42Printer/V42PrinterInstall: PASS. Both end alike and leave the sa
 
 Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="anim-workshop-v1-03-novice"></a>ANIM Workshop v1.03 · Novice
-
-InstallAW, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Libs/.info (564 bytes ----rw-d); only in A System:Libs/req.library (17996 bytes ----rwed); only in A Work:AWorks (dir ----rwed); only in A Work:AWorks.info (564 bytes ----rw-d); only in A Work:AWorks/AWorks (263936 bytes ----rwed); only in A Work:AWorks/AWorks.Data (2024 bytes ----rwed); only in A Work:AWorks/AWorks.info (1082 bytes ----rw-d); only in A Work:AWorks/AWorks.Options (2264 bytes ----rwed); only in A Work:AWorks/Data (dir ----rwed); only in A Work:AWorks/Data.info (564 bytes ----rw-d); only in A Work:AWorks/Data/blues (1850 bytes ----rwed); only in A Work:AWorks/Data/greens (1850 bytes ----rwed); only in A Work:AWorks/Data/greys (1850 bytes ----rwed); only in A Work:AWorks/Data/reds (1850 bytes ----rwed); only in A Work:AWorks/REXX (dir ----rwed); only in A Work:AWorks/REXX.info (564 bytes ----rw-d); only in A Work:AWorks/REXX/320x400.HAM (867 bytes ----rwed); only in A Work:AWorks/REXX/anim (179 bytes ----rwed); only in A Work:AWorks/REXX/convert (257 bytes ----rwed); only in A Work:AWorks/REXX/readme (730 bytes ----rwed); only in A Work:AWorks/REXX/scale (1071 bytes ----rwed); only in A Work:AWorks/REXX/unlockpal (76 bytes ----rwed); only in A assign AWTemp: Ram Disk:.
-
 ### <a name="text-edit-ansi-draw_v097-novice"></a>ANSI-Draw_v097 · Novice
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
