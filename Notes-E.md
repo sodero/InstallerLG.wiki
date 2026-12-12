@@ -200,6 +200,10 @@ sanaII/Install-EB920, InstallerLG de3896e. Both end alike and leave the same res
 
 EdgeSnap/Install.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="edgesnap-aarch64-aros-0-53-novice"></a>edgesnap.aarch64-aros.0.53 · Novice
+
+EdgeSnap/Install.script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-cdity-edgesnap-i386-aros-novice"></a>edgesnap.i386-aros · Novice
 
 EdgeSnap/Install.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
