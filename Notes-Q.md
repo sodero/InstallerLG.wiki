@@ -42,4 +42,4 @@ Quip/Install Quip, InstallerLG 0092bb1. Both finish (rc 0) but leave different r
 
 ### <a name="comm-cnet-qwe_flut4-novice"></a>qwe_flut4 · Novice
 
-Flut!/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Pfiles:Flut!" in line 155.".
+Flut!/Install_English, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Pfiles:Flut!" in line 155.".

@@ -36,4 +36,4 @@
 | quarterback_src | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#util-cli-quip7e-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1947 | 1993-09-03 | Unknown |
 | [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2001 | 1999-05-24 | Unknown |
-| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#comm-cnet-qwe_flut4-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1929 | 1996-03-24 | Flut v4.0 (23.03.96) |
+| [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#comm-cnet-qwe_flut4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1929 | 1996-03-24 | Flut v4.0 (23.03.96) |
