@@ -54,7 +54,7 @@ L2Ed-Install/L2Ed-Install, InstallerLG 5f12afb. Both end alike with nothing inst
 
 ### <a name="dev-misc-lib-install-novice"></a>Lib-Install · Novice
 
-Lib-Install/Lib-Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Lib-Install/Lib-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="util-misc-ling-novice"></a>Ling · Novice
 

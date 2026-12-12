@@ -37,7 +37,7 @@
 | Leto v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 2270 | 1997-01-05 | 1.0 DEMO |
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 2121 | 1997-10-13 | 1.49 |
-| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-misc-lib-install-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2395 | 1997-12-14 | 43.0 |
+| [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-misc-lib-install-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2395 | 1997-12-14 | 43.0 |
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2655 | 2006-04-13 | April 2006 |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2219 | 2003-02-01 | 31-01-2003 |
 | [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2209 | 2004-02-29 | 22-02-2003 |
