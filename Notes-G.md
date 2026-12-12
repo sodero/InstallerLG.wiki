@@ -190,4 +190,4 @@ gs2000AGAfix/Install Patch, InstallerLG d4ad6bc. Both end alike with nothing ins
 
 ### <a name="text-edit-guideformat-novice"></a>guideformat · Novice
 
-GuideFormat/Install/GuideFormat.install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.".
+GuideFormat/Install/GuideFormat.install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.".
