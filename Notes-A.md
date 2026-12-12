@@ -314,7 +314,7 @@ INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's
 
 ### <a name="amiga-cluster-v2-00-novice"></a>Amiga-Cluster v2.00 · Novice
 
-Cluster Install, InstallerLG 9493985. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:C/RexxCluster.info (content 1274 -> 1270 bytes; known: the same icon but for an empty tool-type list or the order of its tool types; protection ----rw-d -> ----rwed); changed Work:Editor.info (protection ----rw-d -> ----rwed). Not counted, known differences (the user, 2026-12-08): Work:Icons/cl.prog.info (content 1274 -> 1270 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:Icons/Dir.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+Cluster Install, InstallerLG 9493985. Both finish (rc 0) and install the same files; the one difference counted: changed Work:Editor.info (protection ----rw-d -> ----rwed; A: Commodore's Installer 43.3, B: InstallerLG). Cause: the script copies the editor with (copyfiles (pattern "Editor") (infos)) from the first disk, where Editor.info is ----rwed, then runs (tooltype (dest ... "Editor") (swapcolors)) on it. Both icons end with the source's content (the same icon as on the disk), but Commodore's Installer 43.3 writes the icon back as a new file, which loses its e bit; InstallerLG keeps the copied file's protection. The same as GlobalTrash, which the user counted as PASS (a bug in 43.3, 2026-12-09); this row waits for a decision.
 
 ### <a name="dev-e-amigae_cubicide_addon-novice"></a>AmigaE_CubicIDE_Addon · Novice
 
