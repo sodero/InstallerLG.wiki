@@ -84,7 +84,7 @@
 | Emplant MAC Emulation Lite v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-lite-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Emplant MAC Emulation Pro v1.4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-pro-v1-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Emplant MAC Emulation Pro v1.4 1996-05-21 Utilities Unlimited HD emulator | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-pro-v1-4-1996-05-21-utilities-unlimited-hd-emulator-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Emplant MAC Emulation v3.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Emplant MAC Emulation v3.7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-v3-7-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Emplant MAC Emulation v3.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Emplant MAC Emulation v3.91 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Emplant MAC Emulation v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
