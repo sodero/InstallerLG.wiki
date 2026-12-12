@@ -225,7 +225,7 @@
 | [iris](http://aminet.net/comm/mail/iris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2814 | 2000-12-03 | 2.3 |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-irmaster333-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2201 | 1995-09-22 | Unknown |
 | [irslave](http://aminet.net/util/misc/irslave.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2253 | 1997-04-04 | 2.00 |
-| [isomount](http://aminet.net/util/rexx/isomount.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8234 | 2026-07-26 | 3.3.9 |
+| [isomount](http://aminet.net/util/rexx/isomount.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 8234 | 2026-07-26 | 3.3.9 |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 1978 | 1992-11-20 | Unknown |
 | [itacats](http://aminet.net/util/misc/itacats.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-itacats-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2294 | 1997-04-09 | 1.5 |
 | [ivdemo](http://aminet.net/gfx/misc/ivdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-misc-ivdemo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2067 | 2020-08-15 | Unknown |
