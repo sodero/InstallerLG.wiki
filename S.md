@@ -347,7 +347,7 @@
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-swazinfo18b-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4152 | 1995-06-18 | Unknown |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 1955 | 1996-05-03 | 1.1 |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2207 | 1999-02-08 | 1.02 |
-| [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2281 | 1999-05-22 | Unknown |
+| [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#game-edit-swoseditor_151-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2281 | 1999-05-22 | Unknown |
 | [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2900 | 1999-05-26 | Unknown |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2627 | 2005-12-14 | 0.94 |
 | [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 3890 | 1998-02-14 | Unknown |
