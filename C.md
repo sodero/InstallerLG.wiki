@@ -59,7 +59,7 @@
 | Caligari v2.4 19xx - AGA Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CallMan13](http://aminet.net/comm/misc/CallMan13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2283 | 1998-02-25 | Unknown |
 | [CallMan13_Loc](http://aminet.net/comm/misc/CallMan13_Loc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2320 | 1998-11-17 | Unknown |
-| Camouflage v1.03 Basic | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Camouflage v1.03 Basic | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Camouflage v1.11 Basic | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Camouflage v1.28 Basic | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Camouflage v1.35 Basic | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
