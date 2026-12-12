@@ -240,7 +240,7 @@
 | [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-m2-cyclonebinv094-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7423 | 1997-06-08 | Unknown |
 | CygnusED Professional 3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CygnusEd Professional v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| CygnusEd Professional v4.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CygnusEd Professional v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cygnused-professional-v4-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CygnusEd Professional v4.2 1997 ASDG HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CygnusEd_4_Upd](http://aminet.net/text/edit/CygnusEd_4_Upd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3022 | 1999-03-05 | Unknown |
 | [Czech](http://aminet.net/text/misc/Czech.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#text-misc-czech-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2101 | 1997-10-27 | 1.0 |

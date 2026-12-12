@@ -324,6 +324,10 @@ Both stop at the same point with nothing installed. The update asks for the Cybe
 
 cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="cygnused-professional-v4-2-novice"></a>CygnusEd Professional v4.2 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:CygnusEd/Ed.info (content 1402 -> 1398 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:CygnusEd/MetaMac.info (content 1082 -> 1078 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:CygnusEd/RecoverCEDFiles.info (content 1522 -> 1518 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="text-misc-czech-novice"></a>Czech · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
