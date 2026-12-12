@@ -83,7 +83,7 @@
 | [DiffMaster](http://aminet.net/util/dir/DiffMaster.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 421 | 2026-12-02 | 1.3 |
 | DiffMaster.OS3.1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DiffMaster.OS3.1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| DiffMaster.OS3.1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiffMaster.OS3.1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DigiBooster 3](http://www.amigafuture.de/downloads.php?view=detail&df_id=5111) | Unknown | Unknown | PASS<br><sub>2022-03-28</sub> | Unknown | | | Unknown |
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-edu-digiochmann09-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 6709 | 2001-04-19 | 0.9 |
 | [DITO41](http://aminet.net/misc/edu/DITO41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6849 | 1997-01-24 | 4.1.0 |
