@@ -346,6 +346,10 @@ Installation/AnCoS_Install, InstallerLG e0927c1. Both end alike with nothing ins
 
 Both stop at the same point and leave the same results: as in ASDG's CygnusEd script, it loops (while (<> continueOn 1)) around its drawer question and an (askbool) "... will be installed in the following directory: ... Is this correct?" with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="art-department-professional-v2-5-1-novice"></a>Art Department Professional v2.5.1 · Novice
+
+Both stop at the same point and leave the same results: as in ASDG's CygnusEd script, it loops (while (<> continueOn 1)) around its drawer question and an (askbool) "... will be installed in the following directory: ... Is this correct?" with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+
 ### <a name="art-effect-v1-0-novice"></a>Art Effect v1.0 · Novice
 
 Both stop at the same point and leave the same results (the same 76 files and drawers, alike in both): the script shows its text with More and asks with (askdisk) for a disk the set does not include; Commodore's Installer 43.3 asks again after every Proceed, InstallerLG waits in its own requester (Retry, Skip, Abort), until the rig's timeout.

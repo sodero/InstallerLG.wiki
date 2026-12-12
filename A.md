@@ -270,7 +270,7 @@
 | Art Department Professional v2.2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Art Department Professional v2.3.0 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Art Department Professional v2.5.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#art-department-professional-v2-5-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Art Department Professional v2.5.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Art Department Professional v2.5.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#art-department-professional-v2-5-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Art Effect v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#art-effect-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Art Expression v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#art-expression-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Art Expression v1.04 | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#art-expression-v1-04-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
