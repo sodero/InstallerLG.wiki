@@ -104,7 +104,7 @@
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2488 | 1996-03-29 | Unknown |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-time-filofaxpro_v15-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2035 | 1997-07-02 | Unknown |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-mail-filter-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2256 | 1998-02-10 | 1.5 |
-| Final Calc 19xx - cr Trini Disk 1 of 4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Final Calc 19xx - cr Trini Disk 1 of 4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-calc-19xx-cr-trini-disk-1-of-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Calc v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Copy II r1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-copy-ii-r1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Copy II r1 1992 SoftWood Disk 2 of 3 program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
