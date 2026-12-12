@@ -251,7 +251,7 @@
 | AmigaGPT_2.9.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmigaKonto 2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 971 | 2026-03-30 | 0.8.3 |
-| AmigaVision Professional v2.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmigaVision Professional v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaVision Professional v2.04 1992 IMSATT Corp Disk 1 of 5 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmigaVision Professional v2.04 1992 IMSATT Corp Disk 5 of 5 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Amilopedia v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
