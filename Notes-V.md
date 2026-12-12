@@ -6,7 +6,7 @@ Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 ### <a name="util-cli-verscheck-syntax"></a>VersCheck · Syntax
 
-VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_release ...).
+VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_release ...). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="util-cli-verscheck-novice"></a>VersCheck · Novice
 
