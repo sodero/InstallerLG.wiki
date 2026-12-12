@@ -162,6 +162,10 @@ ID/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 
 
 FileCheck/Install-FileCheck, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-ifx-ifxp21a-novice"></a>ifxp21a · Novice
+
+Both stop at the same point and leave the same results (nothing installed): the script loops (while tryagain) around an (askdir) for the drawer where ImageFX is installed, and goes round again until that drawer holds ImageFX. At Novice the askdir is not shown and gives its default, which holds no ImageFX on the rig, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+
 ### <a name="biz-spread-ign-addon-xlsx-novice"></a>ign-AddOn-XLSX · Novice
 
 ign-AddOn-XLSX/xlsx-install-english, InstallerLG 0092bb1. Both end alike with nothing installed.

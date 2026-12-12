@@ -195,7 +195,7 @@
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2340 | 1997-09-27 | 40.2 |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2270 | 1995-03-21 | Unknown |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5943 | 1995-10-28 | Unknown |
-| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5973 | 1995-10-28 | Unknown |
+| [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-ifx-ifxp21a-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 5973 | 1995-10-28 | Unknown |
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-spread-ign-addon-xlsx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3975 | 2024-09-28 | 0.12 |
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-AddOn-ODS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-spread-ign-addon-ods-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 8921 | 2024-09-28 | 0.40 |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-spread-ignition-1-0beta1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7552 | 2017-03-05 | Beta 1 |
