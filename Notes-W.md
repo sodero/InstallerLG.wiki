@@ -14,9 +14,7 @@ Install line 767: the (copyfiles) on line 677 is never closed; the parser of the
 
 ### <a name="misc-emu-whdlopener-novice"></a>WHDLOpener · Novice
 
-It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release.
-
-WHDLOpener/Install, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10.
+It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. WHDLOpener/Install, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10. Both refuse the script: the parser of Commodore's Installer 43.3 rejects it too (see the Syntax note), so neither installs anything; only the return codes differ. Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="comm-www-wwwworkbenchaw-novice"></a>WWWworkbenchAW · Novice
 
