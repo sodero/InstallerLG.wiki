@@ -304,7 +304,7 @@
 | [abcm2ps.i386-aros](http://aminet.net/mus/misc/abcm2ps.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5326 | 2021-07-01 | 8.14.11 |
 | ace_ftp | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ace_ftp-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [afid.i386-aros](http://aminet.net/misc/emu/afid.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6557 | 2020-11-18 | 1.1 |
-| [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-A#dev-misc-ahidev_4-16-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1092 | 2026-03-30 | 4.16 |
+| [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-ahidev_4-16-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1092 | 2026-03-30 | 4.16 |
 | [ahidev_4.18](http://aminet.net/dev/misc/ahidev_4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-ahidev_4-18-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1265 | 2026-03-30 | 4.18 |
 | [alac.i386-aros](http://aminet.net/mus/misc/alac.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5544 | 2021-01-19 | 0.1.3 |
 | [ami2ha-0.3.1](http://aminet.net/comm/tcp/ami2ha-0.3.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 623 | 2026-08-30 | 0.3.1 |
