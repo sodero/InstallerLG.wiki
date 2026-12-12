@@ -35,7 +35,7 @@
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8559 | 2001-03-03 | 1.7.105 |
 | [Beam68](http://aminet.net/util/wb/Beam68.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#util-wb-beam68-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 410 | 2026-12-01 | 0.7 |
 | Beam68-0.1.OS3 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-B#beam68-0-1-os3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-B#util-wb-beam68-0-2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 268 | 2026-11-15 | 0.2 |
+| [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-wb-beam68-0-2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 268 | 2026-11-15 | 0.2 |
 | Beam68.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-B#beam68-os3-0-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Beam68.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-B#beam68-os3-0-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Beam68.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-B#beam68-os3-0-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
