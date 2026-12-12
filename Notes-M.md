@@ -104,10 +104,6 @@ MagicA2024/MagicA2024-Install, InstallerLG 0812e2e. Both end alike with nothing 
 
 mb/Install MagicBoard, InstallerLG 7c4dce4. The update copies to MagicBoard:, and the rig has no such assign. Both Installers put up "Please insert volume MagicBoard", which the rig answers with Cancel. Commodore's Installer 43.3 takes the Cancel as a failed copy and stops with an error (rc 20): "COPYFILES: Couldn't copy file 'MagicBoard' in line 155". InstallerLG, at "Installing MagicBoard...", puts the requester up again after each Cancel, 24 times in 80 s, until the run times out (100 s).
 
-### <a name="util-boot-magicselv1_80-novice"></a>MagicSelV1_80 · Novice
-
-MagicSelector/Install MagicSelector, InstallerLG 7c4dce4. Both Installers stop at the same point: the MagicSelector Preferences editor the script starts, waiting for Save or Cancel. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-123941-pkg-commodore and 20261210-124326-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
-
 ### <a name="util-dopus-magnum_opus31a-novice"></a>Magnum_Opus31a · Novice
 
 Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
