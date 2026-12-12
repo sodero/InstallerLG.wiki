@@ -110,7 +110,7 @@ Install line 252: Undefined function, at the top level so always executed at 'sw
 
 ### <a name="util-sys-installer-novice"></a>Installer · Novice
 
-Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/installer (content 109956 -> 325668 bytes); only in B System:C/Installer_Classic (109956 bytes ----rwed); only in B System:Tools/Installer.info (14065 bytes ----rwed).
+Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/installer (content 109956 -> 325668 bytes); only in B System:C/Installer_Classic (109956 bytes ----rwed); only in B System:Tools/Installer.info (14065 bytes ----rwed). Cause, most likely: the script uses (back (retrace)) and (trace), e.g. line 238, (MESSAGE #bad-installer2 (BACK (RETRACE)) (ALL)), shown because @installer-author is not "Guido Mersmann". Commodore's Installer 43.3 does not have (back), (trace) or (retrace), which came with later Installers, so it stops at the first; InstallerLG has them and installs. Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="dev-obero-interfaces3_6-novice"></a>Interfaces3_6 · Novice
 

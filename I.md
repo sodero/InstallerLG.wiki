@@ -156,7 +156,7 @@
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | FAIL<sup>[*](Notes-I#util-sys-installerng-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 12421 | 2001-02-22 | 1.5 pre, Feb 20, 2001 |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2955 | 1999-12-02 | 37.2 |
 | [Installer](http://aminet.net/util/misc/Installer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 12990 | 2007-03-24 | 43.3 |
-| [Installer](http://aminet.net/util/sys/Installer.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-I#util-sys-installer-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 13115 | 2011-06-03 | 1.37 |
+| [Installer](http://aminet.net/util/sys/Installer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-sys-installer-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 13115 | 2011-06-03 | 1.37 |
 | InterBase Pro | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InterBase v1.02 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InterBase v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
