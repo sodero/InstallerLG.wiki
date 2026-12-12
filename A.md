@@ -232,7 +232,7 @@
 | AmigaCash Professional v1.0 1994-08-30 Individual Software Solutions Disk 2 of 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-e-amigae_cubicide_addon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 292 | 2026-10-25 | 1.0 |
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 16728 | 2026-10-07 | 3.4.0 |
-| AmigaGPT_2.10.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-10-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| AmigaGPT_2.10.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.11.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-11-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.11.1 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-11-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.11.12 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-11-12-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
