@@ -48,6 +48,14 @@ GeNe1.1-Install/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave diffe
 
 gedinstaller/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="game-demo-geneticspecies_demo4-novice"></a>GeneticSpecies_Demo4 · Novice
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): Genetics/AHI/Install AHI, Genetics/RTG/Install_Rtgmaster. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, Genetics/AHI/Install AHI: PASS. Both end alike and leave the same results.
+
+Part 2 of 2, Genetics/RTG/Install_Rtgmaster: PASS. Both end alike and leave the same results.
+
 ### <a name="misc-edu-geoworld-devto-novice"></a>GeoWorld-DevTo · Novice
 
 geoworld_developer/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
