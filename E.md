@@ -169,7 +169,7 @@
 | [egs71-disk1](http://aminet.net/driver/video/egs71-disk1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8728 | 1995-06-03 | Unknown |
 | [elCID22](http://aminet.net/comm/misc/elCID22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-misc-elcid22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2437 | 1998-02-26 | 2.2 |
 | [emperor](http://aminet.net/dev/gui/emperor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7806 | 2005-12-25 | 4.6 |
-| emplant_macsw_55 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| emplant_macsw_55 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant_macsw_55-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | emplant_prosw_14 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [emutools.i386-aros](http://aminet.net/misc/emu/emutools.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-emu-emutools-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2473 | 2020-11-27 | 1.1 |
 | [encounterwhd](http://aminet.net/game/patch/encounterwhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#game-patch-encounterwhd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1918 | 1998-05-13 | Unknown |
