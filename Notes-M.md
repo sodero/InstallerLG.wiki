@@ -102,7 +102,7 @@ MagicA2024/MagicA2024-Install, InstallerLG 0812e2e. Both end alike with nothing 
 
 ### <a name="misc-misc-magicbnsv1-02-novice"></a>MagicBNSv1.02 · Novice
 
-mb/Install MagicBoard, InstallerLG 7c4dce4. The update copies to MagicBoard:, and the rig has no such assign. Both Installers put up "Please insert volume MagicBoard", which the rig answers with Cancel. Commodore's Installer 43.3 takes the Cancel as a failed copy and stops with an error (rc 20): "COPYFILES: Couldn't copy file 'MagicBoard' in line 155". InstallerLG, at "Installing MagicBoard...", puts the requester up again after each Cancel, 24 times in 80 s, until the run times out (100 s).
+mb/Install MagicBoard, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicBoard" in line 155.".
 
 ### <a name="util-dopus-magnum_opus31a-novice"></a>Magnum_Opus31a · Novice
 
