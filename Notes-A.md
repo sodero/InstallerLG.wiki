@@ -288,6 +288,10 @@ AmiRocket/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="amisnip-os3-1-2-novice"></a>AmiSnip.OS3.1.2 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="dev-e-amigae_cubicide_addon-novice"></a>AmigaE_CubicIDE_Addon · Novice
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

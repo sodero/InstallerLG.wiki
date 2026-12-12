@@ -214,7 +214,7 @@
 | [AmiSSL-v6-OS4](http://aminet.net/util/libs/AmiSSL-v6-OS4.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 623 | 2026-12-02 | 6.2 |
 | AmiSSL-v6-OS4.6.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiSnip](http://aminet.net/util/cdity/AmiSnip.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-cdity-amisnip-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 243 | 2026-11-24 | 1.3 |
-| AmiSnip.OS3.1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmiSnip.OS3.1.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amisnip-os3-1-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiTCP v4.22 1994 NSDi cr NetGods Disk 1 of 2 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmiTCP-IP Pro v4.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmiTCP-IP v4.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
