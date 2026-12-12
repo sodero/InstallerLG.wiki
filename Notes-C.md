@@ -90,7 +90,7 @@ CanonStudio_Update_V2.16/Install-CanonStudio, InstallerLG 5f12afb. Both end alik
 
 ### <a name="driver-print-canonst221up-novice"></a>CanonSt221Up · Novice
 
-CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="comm-bbs-chatwizard20-novice"></a>ChatWizard20 · Novice
 
