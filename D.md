@@ -46,7 +46,7 @@
 | [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 509 | 2026-12-11 | 5.107 |
 | DOpus5_os4.5.105 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DRAW 2000 v2.62 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| DV Lab - Digital Video Laboratory v0.79 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DV Lab - Digital Video Laboratory v0.79 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dv-lab-digital-video-laboratory-v0-79-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DataChrome v1.0a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Datastore v1.0r2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Datastore v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
