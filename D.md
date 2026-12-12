@@ -210,7 +210,7 @@
 | Directory Opus v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Directory Opus v5.11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Directory Opus v5.5 (1996)(GP Software) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#directory-opus-v5-5-1996-gp-software-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Directory Opus v5.5 (1996-08-20)(GP Software) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Directory Opus v5.5 (1996-08-20)(GP Software) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#directory-opus-v5-5-1996-08-20-gp-software-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Directory Opus v5.5 Magellan Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Directory Opus v5.61 Magellan Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8109 | 1995-11-13 | Unknown |

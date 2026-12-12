@@ -208,6 +208,10 @@ InstallOpus, InstallerLG e0927c1. Both finish (rc 0) but leave different results
 
 InstallOpus, InstallerLG e0927c1. Both end alike with nothing installed.
 
+### <a name="directory-opus-v5-5-1996-08-20-gp-software-novice"></a>Directory Opus v5.5 (1996-08-20)(GP Software) · Novice
+
+InstallOpus, InstallerLG e0927c1. Both end alike with nothing installed.
+
 ### <a name="game-shoot-doom64-novice"></a>Doom64 · Novice
 
 Doom64/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
