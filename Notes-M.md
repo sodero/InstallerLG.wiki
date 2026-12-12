@@ -22,7 +22,7 @@ MCC_TheBar/Install-MCC, InstallerLG 0092bb1. Both end alike with nothing install
 
 ### <a name="util-cdity-mcp133b1-novice"></a>MCP133b1 · Novice
 
-MCP133b1/MCP-Install.english, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+MCP133b1/MCP-Install.english, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: T:fred/data is the output of the Info command that the test script runs, which lists the free space of RAM: among others; that depends on the memory each installer uses, not on what it installs. Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="util-cdity-mcxprefs-novice"></a>MCXPrefs · Novice
 
