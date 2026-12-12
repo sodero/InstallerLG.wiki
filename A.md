@@ -120,7 +120,7 @@
 | [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7898 | 1999-11-22 | 2.00 |
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 17028 | 2003-01-01 | V1.48 |
 | ASM-One v1.15 (1993-03-11)(The Flame Arrows) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-15-1993-03-11-the-flame-arrows-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| ASM-One v1.15 (1993-03-13)(The Flame Arrows) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ASM-One v1.15 (1993-03-13)(The Flame Arrows) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-15-1993-03-13-the-flame-arrows-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | ASM-One v1.20 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ASM-One v1.25 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ASM-One v1.29 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

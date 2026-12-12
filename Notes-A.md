@@ -168,6 +168,10 @@ Levels/Install, InstallerLG 0812e2e. The script copies into Work:Levels, a drawe
 
 Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="asm-one-v1-15-1993-03-13-the-flame-arrows-novice"></a>ASM-One v1.15 (1993-03-13)(The Flame Arrows) · Novice
+
+Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installed.
+
 ### <a name="text-misc-aspellgui-novice"></a>ASpellGUI · Novice
 
 ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Data:Docs/" in line 16.".
