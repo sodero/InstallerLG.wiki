@@ -49,7 +49,7 @@
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2891 | 1997-11-11 | 1.11Demo |
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-ezpatch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2120 | 1997-01-09 | Unknown |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2317 | 2000-07-23 | 1.1 |
-| EaglePlayer v1.50 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| EaglePlayer v1.50 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | EaglePlayer v1.52 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | EaglePlayer v1.52b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 8631 | 2020-07-13 | Unknown |
