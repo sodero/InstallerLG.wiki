@@ -274,7 +274,7 @@
 | Art Effect v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Art Expression v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#art-expression-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Art Expression v1.04 | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#art-expression-v1-04-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| ArtEffect v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ArtEffect v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | ArtEffect v2.0 Effect Addon | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ArtioDactyl Block Editor v3.056A | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ArtioDactyl Block Editor v3.057D | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
