@@ -264,7 +264,7 @@
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cdxnetl_1b9-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2542 | 1996-08-15 | 1.00b9-fix4 |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-cdity-cdxsizer-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2419 | 1995-12-21 | 3.20b |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8255 | 1996-05-26 | 1.17 |
-| cfd.v20261115.OS3.20261115 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| cfd.v20261115.OS3.20261115 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 167 | 2026-11-27 | 20261127 |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 2004 | 1997-12-24 | Unknown |
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 9382 | 1998-03-13 | 8.0 |
