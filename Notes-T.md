@@ -98,7 +98,7 @@ Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with
 
 Double application name in (startup).
 
-Install_TragicWB, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
+Install_TragicWB, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
 
 ### <a name="util-wb-trashman-novice"></a>Trashman · Novice
 
