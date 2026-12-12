@@ -115,7 +115,7 @@
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-dopus-install-o55cd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2078 | 1996-10-03 | Unknown |
 | Install-PGP5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Install-SCSI-v43.45](http://aminet.net/util/boot/Install-SCSI-v43.45.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-boot-install-scsi-v43-45-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3295 | 2021-12-02 | Unknown |
-| [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | FAIL<sup>[*](Notes-I#comm-tcp-installamitcp-syntax)</sup><br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-I#comm-tcp-installamitcp-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2199 | 1995-09-04 | Unknown |
+| [InstallAmiTCP](http://aminet.net/comm/tcp/InstallAmiTCP.lha) | PASS<sup>[*](Notes-I#comm-tcp-installamitcp-syntax)</sup><br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-I#comm-tcp-installamitcp-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2213 | 1995-09-04 | Unknown |
 | Installer v43.3 1996 Amiga International | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Installer v43.3 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 69969 | 1996-05-13 | 43.3 |

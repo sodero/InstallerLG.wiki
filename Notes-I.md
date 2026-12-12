@@ -70,7 +70,7 @@ Licenses/GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG de3896e. B
 
 ### <a name="comm-tcp-installamitcp-syntax"></a>InstallAmiTCP · Syntax
 
-Install_AmiTCP line 61: (help ...) from line 55 is not closed.
+Install_AmiTCP line 61: (help ...) from line 55 is not closed. The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="comm-tcp-installamitcp-novice"></a>InstallAmiTCP · Novice
 
