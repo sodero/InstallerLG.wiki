@@ -60,7 +60,7 @@
 | Deluxe Music II v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Deluxe Music II v2.0 1993 Eletronics Arts Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Deluxe Paint IV v4.5 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Deluxe Paint IV v4.61 Update | FAIL<sup>[*](Notes-D#deluxe-paint-iv-v4-61-update-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Deluxe Paint IV v4.61 Update | PASS<sup>[*](Notes-D#deluxe-paint-iv-v4-61-update-syntax)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Deluxe Paint V v5.0 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Deluxe Paint V v5.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Demo Mania v1.80 (1994)(Black Legend)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

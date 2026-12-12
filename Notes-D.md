@@ -18,7 +18,7 @@ DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing
 
 ### <a name="deluxe-paint-iv-v4-61-update-syntax"></a>Deluxe Paint IV v4.61 Update · Syntax
 
-Install-Patch.fr line 139: unexpected DISK, expecting ')'.
+Install-Patch.fr line 139: a quote inside the text of a (prompt) is not escaped, so the string ends early and a keyword name that follows is read as a value. The parser of the Commodore Installer 43.3 rejects the script too ("Can't use statement/parameter/function as data"), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
