@@ -285,7 +285,7 @@
 | AsimCDFS v2.0 (1994-07-11)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v2-0-1994-07-11-asimware-innovations-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v2.0 (1994-10-27)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v2-0-1994-10-27-asimware-innovations-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AsimCDFS v3.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AsimCDFS v3.4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AsimCDFS v3.6 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AsimCDFS v3.6b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
