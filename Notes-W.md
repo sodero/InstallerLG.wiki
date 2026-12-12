@@ -10,7 +10,7 @@ WBStartup+V2.8/Install, InstallerLG 7c4dce4. Both end alike and leave the same r
 
 ### <a name="misc-emu-whdlopener-syntax"></a>WHDLOpener · Syntax
 
-Install line 767: the (copyfiles) on line 677 is never closed; the parser of the Commodore Installer 43.3 stops at the end of the file too ("Unexpected end of file").
+Install line 767: the (copyfiles) on line 677 is never closed; the parser of the Commodore Installer 43.3 stops at the end of the file too ("Unexpected end of file"). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="misc-emu-whdlopener-novice"></a>WHDLOpener · Novice
 
