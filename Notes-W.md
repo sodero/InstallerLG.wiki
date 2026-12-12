@@ -22,7 +22,7 @@ WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 0092bb1. Both end alike wit
 
 ### <a name="util-wb-wangipad-novice"></a>WangiPad · Novice
 
-WangiPad/Install_WangiPad, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1065 bytes). Earlier finding (InstallerLG d4ad6bc): Cause: (settooltype "DONOTWAIT" "") on an icon that already has a bare DONOTWAIT: Commodore's Installer 43.3 appends a second DONOTWAIT (14 bytes), InstallerLG finds the one there and leaves it. A probe on the rig with a copy of the icon gives the same; a tool type the icon does not have yet, and NAME=value ones, come out alike.
+WangiPad/Install_WangiPad, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1065 bytes). Cause: the order of the last two tool types. Commodore's Installer 43.3 applies the (settooltype)s of one (tooltype) last first, InstallerLG in script order: A ends with PREF=SYS:Prefs/WangiPrefs, DONOTWAIT, B with DONOTWAIT, PREF=SYS:Prefs/WangiPrefs. Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="util-cdity-warden-novice"></a>Warden · Novice
 
