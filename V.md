@@ -7,7 +7,7 @@
 | [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2974 | 1997-07-01 | Unknown |
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2009 | 1997-05-21 | 1.3 |
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2280 | 1995-09-09 | Unknown |
-| [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7459 | 2016-04-29 | V3 B100 |
+| [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 7459 | 2016-04-29 | V3 B100 |
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3905 | 1996-07-26 | Unknown |
 | [VS122](http://aminet.net/util/misc/VS122.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2645 | 1994-12-16 | Unknown |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2035 | 1995-11-03 | Unknown |
