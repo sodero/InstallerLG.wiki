@@ -52,6 +52,10 @@ HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commo
 
 Both stop at the same point and leave the same results (the same 16 files and drawers, alike in both): the script runs DMS TRANSLATE, which waits in its window for Return, until the rig's timeout.
 
+### <a name="diavolo-backup-pro-v3-0-novice"></a>Diavolo Backup Pro v3.0 · Novice
+
+Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) "Please insert the disk to be formatted into drive DF0!" (Format, Back, default Back) and, on Back, asks again. Novice gives the default, so both go round this question until the rig's timeout.
+
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
 OchmannInstall/Install DIGIOchmann, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

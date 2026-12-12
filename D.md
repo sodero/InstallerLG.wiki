@@ -71,7 +71,7 @@
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2190 | 2021-01-25 | 1.0 |
 | Device-Masher System - DMS v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Device-Masher System - DMS v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#device-masher-system-dms-v2-04-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Diavolo Backup Pro v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Diavolo Backup Pro v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#diavolo-backup-pro-v3-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Diavolo Backup Pro v3.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Diavolo Backup Pro v3.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Diavolo Backup v1.10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
