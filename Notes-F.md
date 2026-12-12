@@ -18,7 +18,7 @@ FAXX-Datatype/akDT_Install, InstallerLG 7c4dce4. Commodore's Installer ran the s
 
 ### <a name="util-dtype-faxx43x-novice"></a>FAXX43x · Novice
 
-faxx-Datatype/akDT_Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+faxx-Datatype/akDT_Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/faxx.datatype (14096 bytes ----rwed).
 
 ### <a name="game-think-fbn-soii-novice"></a>FBN-SoII · Novice
 

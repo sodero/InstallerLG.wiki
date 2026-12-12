@@ -14,7 +14,7 @@
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2483 | 2001-10-03 | 0.3 |
 | [F9DASM-1.80](http://aminet.net/dev/cross/F9DASM-1.80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2620 | 2020-11-30 | 1.80 |
 | [FAXX-dt](http://aminet.net/util/dtype/FAXX-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-dtype-faxx-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2531 | 1998-06-09 | Unknown |
-| [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-dtype-faxx43x-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2163 | 1997-10-01 | Unknown |
+| [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-F#util-dtype-faxx43x-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2163 | 1997-10-01 | Unknown |
 | [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-think-fbn-soii-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2546 | 1996-10-21 | 1 |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2304 | 1998-06-10 | Unknown |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-misc-fenstarter-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2315 | 1996-10-10 | Unknown |
