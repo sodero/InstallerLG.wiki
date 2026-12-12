@@ -76,6 +76,10 @@ Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Com
 
 Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="emplant-mac-emulation-lite-v1-0-novice"></a>Emplant MAC Emulation Lite v1.0 · Novice
+
+InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 128.".
+
 ### <a name="comm-net-envoy20patch1-novice"></a>Envoy20Patch1 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
