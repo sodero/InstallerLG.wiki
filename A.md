@@ -290,7 +290,7 @@
 | AsimCDFS v3.6 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v3.6b | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6b-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v3.6c | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6c-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AsimCDFS v3.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AsimCDFS v3.7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-7-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v3.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5029 | 2021-01-21 | 2.03 |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3714 | 2023-08-08 | 3.20 |
