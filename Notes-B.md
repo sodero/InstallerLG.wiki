@@ -60,6 +60,10 @@ Beam68/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different resu
 
 Beam68/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5696 -> 5696 bytes); changed System:Utilities/Beam68/Beam68.index.bak (content 5696 -> 5696 bytes); only in A System:Utilities/Beam68/Beam68.index.new (5696 bytes ----rwed).
 
+### <a name="beebase-1-0-novice"></a>BeeBase-1.0 · Novice
+
+BeeBase/Install-BeeBase, InstallerLG e0927c1. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-beebase-1-2-novice"></a>BeeBase-1.2 · Novice
 
 BeeBase/Install-BeeBase, InstallerLG 7c4dce4. Both end alike with nothing installed.
