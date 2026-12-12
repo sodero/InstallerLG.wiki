@@ -212,6 +212,10 @@ AWeb_APL_040/Install, InstallerLG de3896e. Both end alike with nothing installed
 
 AWeb_APL_060/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="accessx-v2-0-novice"></a>AccessX v2.0 · Novice
+
+AccessX-Installation, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/OTI (2860 bytes ----rwed); only in B System:Devs/DOSDrivers/CD1 (144 bytes ----rwed); only in B System:Devs/DOSDrivers/CD1.info (481 bytes ----rwed); only in B System:L/cdrom-Handler (21600 bytes ----rwed); changed System:S/startup-sequence (name case System:S/Startup-Sequence -> System:S/startup-sequence; content 1274 -> 417 bytes); only in B System:S/Startup-Sequence.AccessX (1274 bytes -s--rw-d). Commodore's log ends with "CHOICES: Incompatible type in line 136.".
+
 ### <a name="driver-print-amicanprint-novice"></a>AmiCanPrint · Novice
 
 AmiCanPrint/Install-AmiCanPrint, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
