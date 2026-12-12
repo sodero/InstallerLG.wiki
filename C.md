@@ -213,7 +213,7 @@
 | [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2086 | 2000-04-07 | Unknown |
 | [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2069 | 2000-04-07 | Unknown |
 | [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-cyberforce2hd-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2011 | 1998-02-23 | Unknown |
-| CyberGraphX v3 - BlizzardVisionPPC v2.8 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CyberGraphX v3 - BlizzardVisionPPC v2.8 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cybergraphx-v3-blizzardvisionppc-v2-8-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CyberGraphX v3 - CyberVisionPPC v2.8 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CyberGraphX3](http://aminet.net/driver/video/CyberGraphX3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybergraphx3-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9704 | 2008-12-05 | 41.22/r71 |
 | [CyberGraphX_4.3rc4](http://aminet.net/driver/video/CyberGraphX_4.3rc4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybergraphx_4-3rc4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8465 | 2008-12-05 | 42.7/r4 |
