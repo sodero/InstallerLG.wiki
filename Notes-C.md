@@ -74,7 +74,7 @@ CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installe
 
 ### <a name="cachecdfs-v2-0-novice"></a>CacheCDFS v2.0 · Novice
 
-Install-CDFS, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked ("Nothing to select!": the rig has no CD drive), under both Installers, until the rig's timeout.
 
 ### <a name="cachecdfs-v2-11-novice"></a>CacheCDFS v2.11 · Novice
 
