@@ -140,7 +140,7 @@
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1979 | 1995-02-03 | 1.0 (Initial Release) |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-coloursetter-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2504 | 1996-10-03 | Unknown |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2586 | 1997-04-09 | 1.1 |
-| Communications Unlimited v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Communications Unlimited v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2149 | 1997-12-24 | Unknown |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2356 | 2001-02-04 | 1.40 |
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2483 | 2025-05-17 | 1.1 |
