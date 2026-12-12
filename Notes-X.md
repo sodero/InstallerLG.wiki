@@ -10,7 +10,7 @@ xadopus1.2pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/
 
 ### <a name="biz-dbase-xbaze-7-3-novice"></a>XBaze-7.3 · Novice
 
-XBaze/Add-ons/OpenURL/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes).
+XBaze/Add-ons/OpenURL/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes). OpenURL.prefs is written by the OpenURL prefs program the script runs (line 105), not by the installer; 3 bytes near its end differ. Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="util-moni-xopa1_95-novice"></a>XOpa1_95 · Novice
 
