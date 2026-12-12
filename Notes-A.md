@@ -288,7 +288,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ### <a name="comm-net-aminetxduo-1-0-0-beta8-novice"></a>AmiNetXDuo-1.0.0-beta8 · Novice
 
-AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="comm-net-aminetxduo-1-0-0-rc1-novice"></a>AmiNetXDuo-1.0.0-rc1 · Novice
 
