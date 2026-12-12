@@ -167,7 +167,7 @@
 | CrossDOS 6 Professional v6.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-6-professional-v6-03-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CrossDOS 6 Professional v6.06 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-6-professional-v6-06-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CrossDOS 6 Professional v6.06 Patch | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-6-professional-v6-06-patch-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| CrossDOS 7 Gold v7.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CrossDOS 7 Gold v7.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-7-gold-v7-00-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CrossDOS 7 Gold v7.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CrossDOS 7 Gold v7.02 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CrossDOS 7 Gold v7.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
