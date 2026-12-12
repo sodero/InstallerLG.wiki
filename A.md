@@ -179,7 +179,7 @@
 | [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 382 | 2026-12-01 | 0.4 |
 | AmiHASS.OS3.0,2 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amihass-os3-0-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiHASS.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AmiHASS.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmiHASS.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amihass-os3-0-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1547 | 2026-12-04 | 2.4.0 |
 | AmiMAIL.OS3.2.3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amimatters-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1483 | 2026-11-27 | 2.3 |
