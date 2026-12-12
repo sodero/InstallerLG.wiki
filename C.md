@@ -81,7 +81,7 @@
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-print-canon31-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8175 | 1997-03-05 | Unknown |
 | CanonDisk v3.01 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| CanonDisk v3.50 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CanonDisk v3.50 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.95 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.97 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.98 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
