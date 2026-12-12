@@ -253,7 +253,7 @@
 | [AmigaPetMate0.8.3](http://aminet.net/gfx/edit/AmigaPetMate0.8.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 971 | 2026-03-30 | 0.8.3 |
 | AmigaVision Professional v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaVision Professional v2.04 1992 IMSATT Corp Disk 1 of 5 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| AmigaVision Professional v2.04 1992 IMSATT Corp Disk 5 of 5 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmigaVision Professional v2.04 1992 IMSATT Corp Disk 5 of 5 HD | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Amilopedia v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 290 | 2026-10-13 | 1.0 |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3094 | 2024-01-03 | 5.6.0 |
