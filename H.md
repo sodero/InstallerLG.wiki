@@ -86,7 +86,7 @@
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-misc-hexsee-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2569 | 2022-12-05 | 1.0.2 |
 | [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-misc-hexsee_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2320 | 2024-02-21 | 1.1 |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2529 | 1997-06-15 | V1R0 |
-| HiSoft BASIC v2.00 | FAIL<sup>[*](Notes-H#hisoft-basic-v2-00-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| HiSoft BASIC v2.00 | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | HiSoft BASIC v2.00 1994 HiSoft | FAIL<sup>[*](Notes-H#hisoft-basic-v2-00-1994-hisoft-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | HiSoft C++ v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | High Speed Pascal 2 v1.20 | FAIL<sup>[*](Notes-H#high-speed-pascal-2-v1-20-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

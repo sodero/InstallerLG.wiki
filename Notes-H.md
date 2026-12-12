@@ -52,10 +52,6 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 1928 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
-### <a name="hisoft-basic-v2-00-syntax"></a>HiSoft BASIC v2.00 · Syntax
-
-Install_HiSoft_Basic_2 line 141: unexpected SYM, expecting '(' or ')' at '@LQ'.
-
 ### <a name="hisoft-basic-v2-00-1994-hisoft-syntax"></a>HiSoft BASIC v2.00 1994 HiSoft · Syntax
 
 Install_HiSoft_Basic_2 line 141: unexpected SYM, expecting '(' or ')' at '@LQ'.
