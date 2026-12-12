@@ -4,7 +4,7 @@
 | [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#comm-misc-oc413pro-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2192 | 1998-03-08 | 4.13 pro 3.3.1998 |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2165 | 1999-09-25 | Olga v1.23 |
 | [ON](http://aminet.net/comm/irc/ON.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2339 | 2001-01-01 | Unknown |
-| [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-O#misc-emu-os4emu-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2531 | 2020-04-10 | 2.0 |
+| [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#misc-emu-os4emu-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2531 | 2020-04-10 | 2.0 |
 | [OS4Emu_1.8](http://aminet.net/misc/emu/OS4Emu_1.8.lha) | Unknown | Unknown | PASS<br><sub>2018-10-31</sub> | Unknown | | | Unknown |
 | Oberon v3.2 | FAIL<sup>[*](Notes-O#oberon-v3-2-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Oberon v3.2 1994 A L Disk 1 of 4 WB | FAIL<sup>[*](Notes-O#oberon-v3-2-1994-a-l-disk-1-of-4-wb-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
