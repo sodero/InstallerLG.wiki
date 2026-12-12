@@ -96,7 +96,7 @@
 | Emplant e586DX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Emplant e586DX v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Emplant e586DX v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v2-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Emplant e586DX v2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Emplant e586DX v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v2-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Emplant e586DX v2.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2167 | 2000-04-10 | Unknown |
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2303 | 1997-09-10 | Unknown |
