@@ -225,7 +225,7 @@
 | [DiskMimic](http://aminet.net/disk/misc/DiskMimic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3543 | 2021-06-30 | 1.0 |
 | [DiskProt12](http://aminet.net/util/crypt/DiskProt12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6713 | 1996-05-27 | Unknown |
 | DiskSalv 3 v12.10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| DiskSalv 3 v12.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiskSalv 3 v12.11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DiskSalv Four v13.6f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | DiskSalv v2 rev11.31 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-04</sub> | Unknown | 7077 | 2020-03-23 | 1.0 |
