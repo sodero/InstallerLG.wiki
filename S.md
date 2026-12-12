@@ -122,7 +122,7 @@
 | Schreibmaschine v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-dbase-scion508-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2750 | 1999-02-22 | 5.08 |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2083 | 1998-02-14 | 39.2 |
-| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2550 | 1997-02-14 | Unknown |
+| [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2550 | 1997-02-14 | Unknown |
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3519 | 2026-03-20 | 1.2 |
 | ScreamerNet v3.42b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2157 | 1994-10-25 | Unknown |
