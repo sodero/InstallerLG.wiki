@@ -20,7 +20,7 @@
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#biz-misc-elsdemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2142 | 1995-10-29 | Unknown |
 | ENLAN-DFS v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 2408 | 1997-04-02 | 2.30 |
-| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-E#util-wb-epagrwb-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2426 | 1997-06-25 | 1.3 |
+| [EPAGrWb](http://aminet.net/util/wb/EPAGrWb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-wb-epagrwb-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2426 | 1997-06-25 | 1.3 |
 | [EP_Dansk](http://aminet.net/mus/play/EP_Dansk.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2326 | 1998-04-21 | Unknown |
 | [EP_Deutsch](http://aminet.net/mus/play/EP_Deutsch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2429 | 1998-04-21 | Unknown |
 | [EP_Hrvatski](http://aminet.net/mus/play/EP_Hrvatski.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2371 | 1998-04-23 | Unknown |
