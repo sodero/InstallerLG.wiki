@@ -52,7 +52,7 @@
 | CacheCDFS v2.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-22</sub> | Unknown | 2187 | 1996-11-15 | 1.3 |
 | Caligari 24 v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Caligari 24 v3.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Caligari 24 v3.0a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Caligari Broadcast v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Caligari v2.1 (1991-12)(Octree Software) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Caligari v2.1 (1992-04)(Octree Software) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
