@@ -332,6 +332,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG e0927c1. Both finish (rc 0) but leave dif
 
 AmigaGPT/Install-AmigaGPT, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:AmigaGPT.info (content 564 -> 7586 bytes; protection ----rw-d -> ----rwed).
 
+### <a name="amigagpt_2-11-1-novice"></a>AmigaGPT_2.11.1 · Novice
+
+AmigaGPT/Install-AmigaGPT, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:AmigaGPT.info (content 564 -> 7586 bytes; protection ----rw-d -> ----rwed).
+
 ### <a name="driver-input-azerty-nf-novice"></a>Azerty-NF · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/Keymaps/f-nf.info (content 2330 -> 2326 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
