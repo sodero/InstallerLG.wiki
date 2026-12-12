@@ -386,7 +386,7 @@ Install line 35: the closing quote of the last (message) text is escaped, so the
 
 ### <a name="dev-misc-spatch-i386-aros-novice"></a>spatch.i386-aros · Novice
 
-SPatch/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/spatch (8936 bytes ----rwed). Both refuse the script now: since InstallerLG f78988b a string that is never closed is a syntax error, as in the parser of Commodore's Installer 43.3 (see the Syntax note), so neither installs anything. Counted as PASS (the user's decision, 2026-12-12).
+SPatch/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/spatch (8936 bytes ----rwed). Both refuse the script now: since InstallerLG f78988b a string that is never closed is a syntax error, as in the parser of Commodore's Installer 43.3 (see the Syntax note), so neither installs anything. N/A: no installer script of the package can run (the user's decision, 2026-12-12).
 
 ### <a name="driver-media-sq101105-novice"></a>sq101105 · Novice
 
