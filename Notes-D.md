@@ -46,7 +46,7 @@ Install Diavolo, InstallerLG e0927c1. Both finish (rc 0) but leave different res
 
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
-OchmannInstall/Install DIGIOchmann, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+OchmannInstall/Install DIGIOchmann, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="misc-edu-ditodev-novice"></a>DITOdev · Novice
 
