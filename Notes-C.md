@@ -8,6 +8,10 @@ Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installe
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, default "CD0:", and leaves only when (getdevice) finds that device; otherwise it shows a (message) "No valid device name..." and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for volume CD0: (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
 
+### <a name="cd-write-v1-3-novice"></a>CD-Write v1.3 · Novice
+
+Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, default "CD0:", and leaves only when (getdevice) finds that device; otherwise it shows a (message) "No valid device name..." and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for volume CD0: (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
+
 ### <a name="gfx-misc-cd3008-novice"></a>CD3008 · Novice
 
 ModemUpdate_CanDo/InstallPatch, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
