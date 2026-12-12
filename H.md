@@ -50,7 +50,7 @@
 | [HWP_RapaGUI](http://aminet.net/dev/hwood/HWP_RapaGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 10815 | 2024-09-11 | 2.2a |
 | HWP_RapaGUI_2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | HWP_RapaGUI_2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 8447 | 2020-09-28 | 1.1 |
+| [HWP_RebelSDL](http://aminet.net/dev/hwood/HWP_RebelSDL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 8447 | 2020-09-28 | 1.1 |
 | [HWP_SID](http://aminet.net/dev/hwood/HWP_SID.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7919 | 2024-09-21 | 2.0 |
 | [HWP_SQLite3](http://aminet.net/dev/hwood/HWP_SQLite3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-21</sub> | Unknown | 8997 | 2017-04-02 | 1.2 |
 | [HWP_SVG](http://aminet.net/dev/hwood/HWP_SVG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 988 | 2026-05-25 | 1.4 |
