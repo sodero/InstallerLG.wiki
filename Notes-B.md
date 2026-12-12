@@ -120,6 +120,10 @@ Install_English, InstallerLG 0092bb1. Both end alike and leave the same results.
 
 BrowserII_v3_09/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Libs/RexxDosSupport.library (8636 bytes ----rwed); changed System:WBStartup/BrowserII.info (content 1754 -> 1752 bytes). Cause: RexxDosSupport.library has no version string; Commodore's Installer 43.3 reads version 2.1 from the library's RTF_AUTOINIT table and copies it, InstallerLG 0092bb1 read none and skipped it (fixed in InstallerLG 580915b, which reads it the same way). The icon: line 334 deletes the tool type CX_POPUP=NO with (settooltype "CX_POPUP=NO"); Commodore's Installer 43.3 mishandles a tool type found by its whole text and deletes the icon's last tool type, DONOTWAIT, instead; InstallerLG deletes CX_POPUP=NO. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
 
+### <a name="burnit-v1-07-novice"></a>BurnIt v1.07 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="game-patch-bbagafix-novice"></a>bbagafix · Novice
 
 BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
