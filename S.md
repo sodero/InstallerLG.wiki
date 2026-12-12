@@ -453,7 +453,7 @@
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2122 | 2005-02-18 | 2.0 |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2409 | 1997-05-17 | Unknown |
 | [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2500 | 2008-11-24 | 52.1 |
-| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#gfx-show-svouxformats-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2192 | 1997-10-07 | Unknown |
+| [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-show-svouxformats-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2192 | 1997-10-07 | Unknown |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2250 | 1998-02-23 | Unknown |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2292 | 1998-07-09 | Unknown |
 | [sylpheed](http://aminet.net/comm/mail/sylpheed.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-sylpheed-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2309 | 2023-08-13 | 3.7.0 |
