@@ -296,7 +296,7 @@ AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing 
 
 ### <a name="comm-net-aminetxduo-1-0-0-rc3-novice"></a>AmiNetXDuo-1.0.0-rc3 · Novice
 
-AmiNetXDuo/Install-AmiNetXDuo, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="comm-net-aminetxduo-1-0-0-rc7-novice"></a>AmiNetXDuo-1.0.0-rc7 · Novice
 
