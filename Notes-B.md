@@ -124,6 +124,10 @@ BrowserII_v3_09/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but l
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="burnit-v1-20-novice"></a>BurnIt v1.20 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="game-patch-bbagafix-novice"></a>bbagafix · Novice
 
 BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

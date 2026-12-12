@@ -89,7 +89,7 @@
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8870 | 1996-12-30 | 1.0 |
 | BurnIt v1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | BurnIt v1.07 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-07-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| BurnIt v1.20 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| BurnIt v1.20 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-20-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | BurnIt v1.21 (1997-04-08)(DnS)(SW-R) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | BurnIt v1.21 (demo) (1997-04-08)(DnS)(SW) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 7952 | 1998-12-13 | 2.20 |
