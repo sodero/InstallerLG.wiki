@@ -84,7 +84,7 @@
 | CanonDisk v3.50 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.95 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.97 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| CanonDisk v3.98 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CanonDisk v3.98 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.99 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CanonDisk398d](http://aminet.net/driver/print/CanonDisk398d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8437 | 1998-12-09 | 3.98d |
 | [CanonSt216Up](http://aminet.net/driver/print/CanonSt216Up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-print-canonst216up-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 8462 | 1998-03-14 | Unknown |
