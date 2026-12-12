@@ -116,6 +116,10 @@ Install_English, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
 Install_English, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="brilliance-v2-0-199x-cr-skid-row-disk-1-of-3-novice"></a>Brilliance v2.0 199x - cr Skid Row Disk 1 of 3 · Novice
+
+Both stop at the same point and leave the same results (the same 6 files and drawers, alike in both): the script asks with (askdisk) for "Brilliance Disk 2", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+
 ### <a name="util-dir-browserii-novice"></a>BrowserII · Novice
 
 BrowserII_v3_09/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Libs/RexxDosSupport.library (8636 bytes ----rwed); changed System:WBStartup/BrowserII.info (content 1754 -> 1752 bytes). Cause: RexxDosSupport.library has no version string; Commodore's Installer 43.3 reads version 2.1 from the library's RTF_AUTOINIT table and copies it, InstallerLG 0092bb1 read none and skipped it (fixed in InstallerLG 580915b, which reads it the same way). The icon: line 334 deletes the tool type CX_POPUP=NO with (settooltype "CX_POPUP=NO"); Commodore's Installer 43.3 mishandles a tool type found by its whole text and deletes the icon's last tool type, DONOTWAIT, instead; InstallerLG deletes CX_POPUP=NO. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
