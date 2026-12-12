@@ -84,6 +84,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:CanDoReadMe.info (content 1287 -> 1283 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Picasso96.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Vim.info (content 744 -> 740 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="cando-v3-0-novice"></a>CanDo v3.0 · Novice
+
+Install, InstallerLG e0927c1. Both end alike and leave the same results.
+
 ### <a name="gfx-edit-candypro103b-novice"></a>CandyPro103b · Novice
 
 Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
