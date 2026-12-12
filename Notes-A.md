@@ -22,7 +22,7 @@ A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installe
 
 ### <a name="a4091-scsi-controller-install-disk-commodore-1993-novice"></a>A4091 SCSI Controller Install Disk Commodore 1993 · Novice
 
-A4091Setup/A4091Setup, InstallerLG de3896e. Both end alike with nothing installed.
+A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installed.
 
 ### <a name="game-patch-ab3dtrainer-novice"></a>AB3DTrainer · Novice
 
