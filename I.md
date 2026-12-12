@@ -67,7 +67,7 @@
 | IdentifyUsr.OS3.45.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2216 | 1997-04-25 | 1.3 |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-edit-imengv3-41p1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2050 | 2000-05-17 | Unknown |
-| [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | PASS<sup>[*](Notes-I#gfx-edit-imengv3-41p2-syntax)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2044 | 2000-05-17 | Unknown |
+| [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | PASS<sup>[*](Notes-I#gfx-edit-imengv3-41p2-syntax)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#gfx-edit-imengv3-41p2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2044 | 2000-05-17 | Unknown |
 | Image Studio v2.0.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Image2PDF_26 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Image2PDF_27 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
