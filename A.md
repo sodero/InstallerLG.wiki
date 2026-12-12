@@ -135,7 +135,7 @@
 | [AT](http://aminet.net/util/time/AT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8674 | 2000-01-03 | 1.1b |
 | [AUSH_v317](http://aminet.net/util/shell/AUSH_v317.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8447 | 1994-11-01 | Unknown |
 | [AVT.adf](http://aminet.net/comm/misc/AVT.adf) | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | 3102 | 2008-06-10 | 5.50 |
-| [AWeb_APL34_full_020](http://aminet.net/comm/www/AWeb_APL34_full_020.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3533 | 2020-07-25 | 3.4APL |
+| [AWeb_APL34_full_020](http://aminet.net/comm/www/AWeb_APL34_full_020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_apl34_full_020-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 3533 | 2020-07-25 | 3.4APL |
 | [AWeb_APL34_full_030](http://aminet.net/comm/www/AWeb_APL34_full_030.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2933 | 2020-07-25 | 3.4APL |
 | [AWeb_APL34_full_040](http://aminet.net/comm/www/AWeb_APL34_full_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_apl34_full_040-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3130 | 2020-07-25 | 3.4APL |
 | [AWeb_APL34_full_060](http://aminet.net/comm/www/AWeb_APL34_full_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_apl34_full_060-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2902 | 2020-07-25 | 3.4APL |
