@@ -224,6 +224,10 @@ Install Accounts, InstallerLG de3896e. Both finish (rc 0) but leave different re
 
 Install AlphaSound, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.".
 
+### <a name="ami-back-tools-v1-05-novice"></a>Ami-Back Tools v1.05 · Novice
+
+Install ABTools, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/Assign (content 6272 -> 6272 bytes); changed System:C/Copy (content 8632 -> 8632 bytes); only in B RAM:Clipboards (dir ----rwed); only in B RAM:Disk.info (728 bytes ----rw-d); only in B RAM:T (dir ----rwed).
+
 ### <a name="driver-print-amicanprint-novice"></a>AmiCanPrint · Novice
 
 AmiCanPrint/Install-AmiCanPrint, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
