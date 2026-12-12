@@ -10,7 +10,7 @@ MAB_Patch104/Install-Patch, InstallerLG 0092bb1. Both end alike with nothing ins
 
 ### <a name="dev-mui-mcc-install-novice"></a>MCC-Install · Novice
 
-MCC-Install/MCC-Install, InstallerLG 2e47acd. Both end alike with nothing installed.
+MCC-Install/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mcc_bbalance-novice"></a>MCC_BBalance · Novice
 
