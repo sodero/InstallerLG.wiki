@@ -43,7 +43,7 @@
 | [HWP_OggVorbis](http://aminet.net/dev/hwood/HWP_OggVorbis.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9485 | 2026-05-03 | 2.0 |
 | [HWP_PCX](http://aminet.net/dev/hwood/HWP_PCX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8580 | 2023-05-22 | 1.2 |
 | [HWP_PDF](http://aminet.net/dev/hwood/HWP_PDF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1739 | 2026-03-22 | 2.0 |
-| [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 4016 | 2024-10-01 | 2.1 |
+| [HWP_Pangomonium](http://aminet.net/dev/hwood/HWP_Pangomonium.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 4016 | 2024-10-01 | 2.1 |
 | [HWP_Plananarama](http://aminet.net/dev/hwood/HWP_Plananarama.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8497 | 2023-12-11 | 2.2 |
 | [HWP_Planarama](http://aminet.net/dev/hwood/HWP_Planarama.lha) | Unknown | Unknown | PASS<br><sub>2018-10-21</sub> | Unknown | | | Unknown |
 | [HWP_Polybios](http://aminet.net/dev/hwood/HWP_Polybios.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 8706 | 2020-12-08 | 1.3 |
