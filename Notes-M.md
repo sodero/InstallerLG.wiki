@@ -316,7 +316,7 @@ MP3-2-HTML/Install_Deutsch, InstallerLG d4ad6bc. Both end alike with nothing ins
 
 ### <a name="util-cdity-mplspatch_1_85-syntax"></a>mplspatch_1_85 · Syntax
 
-Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on.
+Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on. The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="comm-mebbs-mqwkid100-novice"></a>mqwkid100 · Novice
 
