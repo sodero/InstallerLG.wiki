@@ -70,10 +70,6 @@ Two disks; the script, PP_Locale/InstallPPaint, is on disk 2 (PPaint_2). Install
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:PPaint/Brushes/Patterns.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:PPaint/Pictures.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:PPaint/PPaint_Prefs.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:PPaint/PPaint_Tools.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:PPaint/Rexx.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
-### <a name="biz-dbase-phonemaster-novice"></a>Phonemaster · Novice
-
-Broken beyond the scope of this table.
-
 ### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
