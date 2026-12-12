@@ -96,8 +96,6 @@ Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with
 
 ### <a name="util-boot-tragicwb-1-3-novice"></a>TragicWB-1.3 · Novice
 
-Double application name in (startup).
-
 Install_TragicWB, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
 
 ### <a name="util-wb-trashman-novice"></a>Trashman · Novice
