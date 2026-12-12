@@ -204,6 +204,10 @@ dirscanner2.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Loca
 
 InstallOpus, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B assign Dopus_Install: Rig:pkg.
 
+### <a name="directory-opus-v5-5-1996-gp-software-novice"></a>Directory Opus v5.5 (1996)(GP Software) · Novice
+
+InstallOpus, InstallerLG e0927c1. Both end alike with nothing installed.
+
 ### <a name="game-shoot-doom64-novice"></a>Doom64 · Novice
 
 Doom64/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
