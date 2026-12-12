@@ -280,7 +280,7 @@
 | ArtioDactyl Block Editor v3.057D | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#artiodactyl-block-editor-v3-057d-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v2.0 (1993-09-01)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v2-0-1993-09-01-asimware-innovations-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v2.0 (1993-12-02)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v2-0-1993-12-02-asimware-innovations-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AsimCDFS v2.0 (1994-03-11)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AsimCDFS v2.0 (1994-03-11)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v2-0-1994-03-11-asimware-innovations-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AsimCDFS v2.0 (1994-03-30)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AsimCDFS v2.0 (1994-07-11)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AsimCDFS v2.0 (1994-10-27)(Asimware Innovations) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
