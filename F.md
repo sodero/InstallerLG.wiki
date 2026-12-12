@@ -109,7 +109,7 @@
 | Final Copy II r1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-copy-ii-r1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Copy II r1 1992 SoftWood Disk 2 of 3 program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Copy v1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Final Data r1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Final Data r1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Data r1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Data r2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Data r3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
