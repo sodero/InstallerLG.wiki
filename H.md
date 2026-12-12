@@ -148,7 +148,7 @@
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 1861 | 1998-11-19 | Unknown |
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-hyper-hsc-source-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1852 | 1998-09-24 | Unknown |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2116 | 1998-09-24 | 0.917 |
-| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hsdisk1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2174 | 1995-04-16 | Unknown |
+| [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hsdisk1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2174 | 1995-04-16 | Unknown |
 | [hserv](http://aminet.net/comm/www/hserv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2853 | 2006-02-03 | 35.0 |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-edit-html-php-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2385 | 2002-04-15 | 3.6 |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1984 | 1996-10-31 | Unknown |
