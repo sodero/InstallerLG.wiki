@@ -82,7 +82,7 @@ Install, InstallerLG 9493985. Both stop at the same point and leave the same res
 
 ### <a name="cachecdfs-v2-5-novice"></a>CacheCDFS v2.5 · Novice
 
-Install-CDFS, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked ("Nothing to select!": the rig has no CD drive), under both Installers, until the rig's timeout.
 
 ### <a name="cachecdfs-v2-7-novice"></a>CacheCDFS v2.7 · Novice
 

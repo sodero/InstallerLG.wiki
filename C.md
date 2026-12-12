@@ -48,7 +48,7 @@
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2256 | 2002-11-06 | 2.2 (03.11.02) |
 | CacheCDFS v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | CacheCDFS v2.11 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-11-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| CacheCDFS v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| CacheCDFS v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-5-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | CacheCDFS v2.7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-7-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-22</sub> | Unknown | 2187 | 1996-11-15 | 1.3 |
 | Caligari 24 v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
