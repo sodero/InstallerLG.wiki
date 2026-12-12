@@ -230,7 +230,7 @@ installdemo, InstallerLG 0092bb1. The script copies into System:Camouflage/patt,
 
 ### <a name="util-conv-cbmconvert-i386-aros-novice"></a>cbmconvert.i386-aros · Novice
 
-CBMConvert/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/cbmconvert (61376 bytes ----rwed); only in B System:C/disk2zip (9972 bytes ----rwed); only in B System:C/zip2disk (9348 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.".
+CBMConvert/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/cbmconvert (61376 bytes ----rwed); only in B System:C/disk2zip (9972 bytes ----rwed); only in B System:C/zip2disk (9348 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.". Cause: line 29 copies with (dest (tackon #source @destination)), and #source is never set. Commodore's Installer 43.3 stops there ("TACKON: String argument expected") and installs nothing more; InstallerLG takes the unset variable as "" and installs into C:, as the script means. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="util-dopus-cdda_mpeg_op5-novice"></a>cdda_mpeg_op5 · Novice
 
