@@ -312,6 +312,10 @@ Both stop at the same point with nothing installed. The update asks for the Cybe
 
 CS-Install/CS-Install.english, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. Its procedure SelectLHAProgram repeats (askfile (default "LhA")) in (while l ...) until (exists lhaProgram), and at NOVICE (askfile) returns "LhA" without asking, which does not exist in the script's drawer. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Before it both asked for the volume Games (the default (askdir) path), which the rig cancelled. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-191954-pkg-commodore and 20261210-192637-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="cybervision64-install-disk-v1-31-novice"></a>CyberVision64 Install Disk v1.31 · Novice
+
+Install-ENG, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:CyberVision64/Driver (dir ----rwed); only in A System:CyberVision64/Driver.info (564 bytes ----rw-d). Commodore's log ends with "COPYFILES: Problem with source file/drawer "DF0:Treiber" in line 108.".
+
 ### <a name="driver-video-cybervisionppc_install-novice"></a>CyberVisionPPC_install · Novice
 
 Commodore's Installer 43.3 hangs: after the bootlogo choice it has installed Devs/Monitors/CVisionPPC, Libs/cgxbootpic.library and Libs/cgxsystem.library, the same files as InstallerLG, and then the Amiga stops answering the rig, in two runs. Judged on InstallerLG alone (the user's rule for Commodore hangs, 2026-12-10): it answers 24 questions and ends with "Installation complete", having installed the monitor driver, Prefs/CGXMode, Env-Archive/CyberGraphX/SUPERGELS and Tools/showcgxconfig, which is what the script sets out to do. InstallerLG's first run stalled on the rig too and was run again; the rerun counts.
