@@ -14,7 +14,7 @@ MCC-Install/MCC-Install, InstallerLG 2e47acd. Both end alike with nothing instal
 
 ### <a name="dev-mui-mcc_bbalance-novice"></a>MCC_BBalance · Novice
 
-MCC_BetterBalance/MCC-Install, InstallerLG de3896e. Both end alike with nothing installed.
+MCC_BetterBalance/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mcc_thebar-26-22-novice"></a>MCC_TheBar-26.22 · Novice
 
