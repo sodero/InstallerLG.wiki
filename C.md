@@ -224,7 +224,7 @@
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2398 | 1996-07-26 | Unknown |
 | CyberVision64 Install Disk v1.31 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cybervision64-install-disk-v1-31-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CyberVision64 Install Disk v1.36 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| CyberVision64 Install Disk v1.37 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CyberVision64 Install Disk v1.37 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CyberVision64 Install Disk v1.62 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CyberVision64_3D_install](http://aminet.net/driver/video/CyberVision64_3D_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 9266 | 1998-02-26 | Unknown |
 | [CyberVisionPPC_install](http://aminet.net/driver/video/CyberVisionPPC_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybervisionppc_install-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8294 | 2008-12-05 | 41.19/r70a |
