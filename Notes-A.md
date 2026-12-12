@@ -108,6 +108,12 @@ rsys/rsys13.install, InstallerLG 7c4dce4. Commodore's Installer ran the script w
 
 Both stop at the same point with nothing installed. The script asks with (askdisk) for the disk "ARTIKELFinder", which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the run times out (100 s).
 
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): artikelfinder/install-afinder, installer/installer1.24/install-test. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, artikelfinder/install-afinder: Unknown. Not judged: Commodore's Installer: TIMEOUT pkg-commodore after 100s: Rig:run did not finish.
+
+Part 2 of 2, installer/installer1.24/install-test: FAIL. installer/installer1.24/install-test, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="misc-amag-am9503_2-novice"></a>AM9503_2 · Novice
 
 CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "drivers/adpro/CyBERgraphics" in line 777.".
