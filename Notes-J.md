@@ -10,7 +10,7 @@ janimator1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Local
 
 ### <a name="text-edit-jasspa-memacs-novice"></a>jasspa-memacs · Novice
 
-JASSPA-MEmacs-20091011/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
+JASSPA-MEmacs-20091011/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
 ### <a name="util-dtype-jng_dt-novice"></a>jng_dt · Novice
 
