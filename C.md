@@ -39,7 +39,7 @@
 | [CManager](http://aminet.net/comm/misc/CManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanager-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4875 | 2006-02-03 | 34.2 |
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanager_old-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2640 | 2006-02-03 | 30.0 |
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2274 | 2001-08-17 | 1.0 |
-| CNet Pro v3.03 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CNet Pro v3.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CNet Pro v3.05c | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-c-cprfix-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2324 | 2000-05-14 | 1.1 (13.05.00) |
 | [CP](http://aminet.net/misc/kids/CP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8207 | 1998-04-19 | Unknown |
