@@ -70,7 +70,7 @@
 | CanDo v2.51 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-51-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | | | Unknown |
 | CanDo v2.511 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-511-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CanDo v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v3-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| CanDo v3.0 1994-11 Inovatronics Disk 1 of 4 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CanDo v3.0 1994-11 Inovatronics Disk 1 of 4 HD | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v3-0-1994-11-inovatronics-disk-1-of-4-hd-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [Canal_Calc](http://aminet.net/misc/misc/Canal_Calc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1917 | 1999-05-24 | 3.12 |
 | [CandyPro103b](http://aminet.net/gfx/edit/CandyPro103b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-edit-candypro103b-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7752 | 2000-09-11 | Unknown |
 | [CandyProDemo](http://aminet.net/gfx/edit/CandyProDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-edit-candyprodemo-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8601 | 1998-12-03 | Unknown |
