@@ -316,10 +316,6 @@ INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="amigagpt_2-11-12-novice"></a>AmigaGPT_2.11.12 · Novice
-
-AmigaGPT/Install-AmigaGPT, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:AmigaGPT.info (content 564 -> 7586 bytes; protection ----rw-d -> ----rwed).
-
 ### <a name="amigagpt_2-11-2-novice"></a>AmigaGPT_2.11.2 · Novice
 
 AmigaGPT/Install-AmigaGPT, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:AmigaGPT.info (content 564 -> 7586 bytes; protection ----rw-d -> ----rwed).
