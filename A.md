@@ -379,7 +379,7 @@
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-amidisk_2-02-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 10987 | 2008-12-22 | 2.02 |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 11554 | 1997-02-20 | V3R2 |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-31</sub> | Unknown | 6661 | 2020-03-23 | 1.0 |
-| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiftp-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 20785 | 2006-04-02 | 1.843 |
+| [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiftp-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 20785 | 2006-04-02 | 1.843 |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 6215 | 2020-12-20 | 0.96 |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 8499 | 1998-02-02 | Unknown |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 3561 | 2006-07-21 | 2.52 |

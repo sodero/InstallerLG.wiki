@@ -400,7 +400,7 @@ AmiDisk/Install, InstallerLG d6bb9f9. Both end alike with nothing installed.
 
 ### <a name="comm-tcp-amiftp-novice"></a>AmiFTP · Novice
 
-AmiFTP/Install_AmiFTP, InstallerLG de3896e. Both end alike and leave the same results.
+AmiFTP/Install_AmiFTP, InstallerLG 5f12afb. Both end alike and leave the same results.
 
 ### <a name="comm-net-amiphone1-92-novice"></a>AmiPhone1.92 · Novice
 
