@@ -110,7 +110,7 @@
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 7246 | 2001-01-29 | 1.0a |
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3215 | 1995-01-19 | Unknown |
 | Cinemorph v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cinemorph-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Cinemorph v1.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Cinemorph v1.01 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cinemorph-v1-01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-edit-civpatcher2-1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9067 | 1996-10-04 | Unknown |
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 34688 | 1997-06-14 | Unknown |
 | [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-classact4-1pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2568 | 2001-06-05 | 1.0 |
