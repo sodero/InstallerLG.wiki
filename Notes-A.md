@@ -316,10 +316,6 @@ INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="amigagpt_2-9-0-novice"></a>AmigaGPT_2.9.0 · Novice
-
-AmigaGPT/Install-AmigaGPT, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:AmigaGPT.info (content 564 -> 7586 bytes; protection ----rw-d -> ----rwed).
-
 ### <a name="amigakonto-2-2-novice"></a>AmigaKonto 2.2 · Novice
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
