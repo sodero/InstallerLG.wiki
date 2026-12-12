@@ -174,7 +174,7 @@ Execute/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Com
 
 ### <a name="util-misc-executive-novice"></a>Executive · Novice
 
-Executive_V2.10/Install, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Executive/DashboardPrefs/Icon (content 612 -> 612 bytes). Earlier finding (InstallerLG 0092bb1): Under investigation: DashboardPrefs/Icon is an icon: the script has the archive's RAM:Tool set its default tool (line 1084) and then renames Icon.info to Icon (line 1093). Why the two differ needs both files.
+Executive_V2.10/Install, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Executive/DashboardPrefs/Icon (content 612 -> 612 bytes). Cause: DashboardPrefs/Icon is written by the package's own tool, which the script runs to set the icon's default tool before it renames the icon, not by the installer. Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="util-sys-extrainfo-novice"></a>ExtraInfo · Novice
 

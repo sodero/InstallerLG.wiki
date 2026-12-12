@@ -131,7 +131,7 @@
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2937 | 2026-11-13 | 1.2 |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-sys-execute_101nol-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2165 | 1996-06-13 | Unknown |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2264 | 1996-06-13 | Unknown |
-| [Executive](http://aminet.net/util/misc/Executive.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-E#util-misc-executive-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 6318 | 1997-03-31 | 2.10 |
+| [Executive](http://aminet.net/util/misc/Executive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-misc-executive-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 6318 | 1997-03-31 | 2.10 |
 | [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2063 | 1994-08-11 | Unknown |
 | [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2394 | 1998-12-31 | 4.60 |
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2554 | 2000-03-07 | 5.00 |
