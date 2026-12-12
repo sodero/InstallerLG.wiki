@@ -212,6 +212,10 @@ InstallOpus, InstallerLG e0927c1. Both end alike with nothing installed.
 
 InstallOpus, InstallerLG e0927c1. Both end alike with nothing installed.
 
+### <a name="directory-opus-v5-5-magellan-update-novice"></a>Directory Opus v5.5 Magellan Update · Novice
+
+Install_Opus_Magellan, InstallerLG e0927c1. Both end alike with nothing installed.
+
 ### <a name="game-shoot-doom64-novice"></a>Doom64 · Novice
 
 Doom64/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
