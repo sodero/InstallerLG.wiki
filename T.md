@@ -173,7 +173,7 @@
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2191 | 1995-05-30 | Unknown |
 | [telnet](http://aminet.net/comm/tcp/telnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3197 | 2005-07-30 | 1.3 |
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-telser140-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 5272 | 1996-03-20 | Unknown |
-| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | FAIL<sup>[*](Notes-T#comm-term-term_47a_pch-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2013 | 1996-11-17 | Unknown |
+| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | PASS<sup>[*](Notes-T#comm-term-term_47a_pch-syntax)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2030 | 1996-11-17 | Unknown |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-term-term_47b_pch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1983 | 1997-01-05 | Unknown |
 | [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-term-term_47c_pch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2027 | 1997-02-25 | Unknown |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2373 | 1995-03-21 | Unknown |
