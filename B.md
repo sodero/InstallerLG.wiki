@@ -114,7 +114,7 @@
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 8495 | 1998-03-16 | 1.25 |
 | [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#comm-tcp-bitskim-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 410 | 2026-12-01 | 0.3 |
 | bitskim.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#bitskim-os3-0-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| bitskim.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| bitskim.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#bitskim-os3-0-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [blitz](http://aminet.net/dev/lib/blitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#dev-lib-blitz-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 12686 | 2005-05-01 | 0.8 |
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7735 | 2015-03-27 | 43.1 (05.02.1998) |
 | [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 384 | 2026-12-01 | 1.0.0 |
