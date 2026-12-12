@@ -304,6 +304,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="amitcp-ip-v4-2-novice"></a>AmiTCP-IP v4.2 · Novice
+
+Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="dev-e-amigae_cubicide_addon-novice"></a>AmigaE_CubicIDE_Addon · Novice
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

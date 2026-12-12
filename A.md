@@ -218,7 +218,7 @@
 | AmiTCP v4.22 1994 NSDi cr NetGods Disk 1 of 2 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmiTCP-IP Pro v4.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amitcp-ip-pro-v4-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiTCP-IP v4.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| AmiTCP-IP v4.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmiTCP-IP v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amitcp-ip-v4-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6015 | 2018-08-10 | 1.05 |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2416 | 2020-12-11 | 1.4 |
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3280 | 2026-03-21 | 1.1 |
