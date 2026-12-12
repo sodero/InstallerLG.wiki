@@ -134,10 +134,6 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
-### <a name="high-speed-pascal-v1-20-1994-hisoft-disk-1-of-2-syntax"></a>high speed pascal v1.20 1994 hisoft disk 1 of 2 · Syntax
-
-Install_HighSpeed_Pascal line 131: unexpected SYM, expecting '(' or ')' at '@KB'.
-
 ### <a name="util-dopus-hotlist_module-novice"></a>hotlist_module · Novice
 
 hotlist_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
