@@ -38,7 +38,7 @@
 | [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-B#util-wb-beam68-0-2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 268 | 2026-11-15 | 0.2 |
 | Beam68.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-B#beam68-os3-0-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Beam68.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-B#beam68-os3-0-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Beam68.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Beam68.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-B#beam68-os3-0-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Beam68.OS3.0.6 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9701 | 1999-02-08 | v2.55 |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9076 | 1999-02-08 | v2.55 |
