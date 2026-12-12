@@ -214,7 +214,7 @@
 | Directory Opus v5.5 Magellan Update | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#directory-opus-v5-5-magellan-update-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Directory Opus v5.61 Magellan Update | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#directory-opus-v5-61-magellan-update-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [Disectv20b](http://aminet.net/dev/debug/Disectv20b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8109 | 1995-11-13 | Unknown |
-| DiskExpander v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DiskExpander v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 2324 | 1997-12-24 | Unknown |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5964 | 1995-01-05 | Unknown |
 | [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 5982 | 1995-10-13 | Unknown |
