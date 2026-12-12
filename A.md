@@ -237,7 +237,7 @@
 | AmigaGPT_2.11.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.11.12 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.11.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AmigaGPT_2.12.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-12-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| AmigaGPT_2.12.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.13.2 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-13-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.16.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-16-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.3.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-3-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
