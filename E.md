@@ -144,7 +144,7 @@
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-sys-extrainfo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2256 | 1995-08-17 | Unknown |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2910 | 2005-09-10 | 2.1 |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#text-misc-enote1-4pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1962 | 2001-05-28 | 1.0 |
-| eTeacher angielski | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| eTeacher angielski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-edu-eteacherde-upd-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1791 | 1999-02-16 | Release 2 |
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-edu-eteacherpl5-50-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1703 | 1999-07-30 | 5.50 |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-21</sub> | Unknown | 2342 | 2003-05-18 | 1.10 |
