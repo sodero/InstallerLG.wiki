@@ -392,6 +392,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG e0927c1. Both finish (rc 0) but leave dif
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:ArtExpression.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:ArtExpression/BME.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="art-expression-v1-04-novice"></a>Art Expression v1.04 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:ArtExpression.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:ArtExpression/BME.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="driver-input-azerty-nf-novice"></a>Azerty-NF · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/Keymaps/f-nf.info (content 2330 -> 2326 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
