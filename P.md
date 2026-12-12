@@ -22,7 +22,7 @@
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 3050 | 2002-03-31 | 43.14a |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2145 | 1995-02-05 | Unknown |
 | PCx - The Professional x86 Emulator v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2441 | 1996-01-10 | 1.2b |
+| [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2441 | 1996-01-10 | 1.2b |
 | [PDFDatatype](http://aminet.net/util/dtype/PDFDatatype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 901 | 2026-11-27 | 1.12 |
 | [PDFPrinter](http://aminet.net/driver/print/PDFPrinter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1021 | 2026-09-28 | 1.3 |
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2071 | 1995-01-09 | Unknown |
