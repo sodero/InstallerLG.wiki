@@ -243,7 +243,7 @@
 | [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-metainstall16a-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1927 | 1996-06-16 | 1.6a |
 | [MetaViewItaCat](http://aminet.net/gfx/conv/MetaViewItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-10</sub> | Unknown | 2345 | 2020-03-09 | 1.0 |
 | [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 2539 | 2000-06-10 | 2.9 |
-| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-www-metalweb401-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3780 | 2000-04-22 | 4.0 |
+| [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-www-metalweb401-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 3780 | 2000-04-22 | 4.0 |
 | [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-cze-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2358 | 2000-04-22 | 3.2b |
 | [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-deu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4524 | 2000-04-22 | 3.2b |
 | [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-hrv-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2376 | 2000-04-22 | 3.2b |
