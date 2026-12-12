@@ -310,7 +310,7 @@ frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing 
 
 ### <a name="text-print-ftree0-3-syntax"></a>ftree0.3 · Syntax
 
-install-ftree line 153: missing ')' at the end of line 151, (set execrel ...).
+install-ftree line 153: missing ')' at the end of line 151, (set execrel ...). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="text-print-ftree0-3-novice"></a>ftree0.3 · Novice
 
