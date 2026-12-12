@@ -124,6 +124,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 UnInstall_HDPP line 27: (delete "FONTS:HDPP.font") is closed before its options, leaving a ')' too many.
 
+### <a name="util-boot-hdpp20-novice"></a>hdpp20 · Novice
+
+HDPP2.0/Install_HDPP, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Tools/HDPP/" in line 24.".
+
 ### <a name="game-data-heretic2_ger-novice"></a>heretic2_ger · Novice
 
 Heretic2_Deutsch_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.

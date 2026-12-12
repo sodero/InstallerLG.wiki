@@ -132,7 +132,7 @@
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1841 | 1999-11-18 | Unknown |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1986 | 1996-06-08 | 2.01 |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2143 | 1994-05-06 | Unknown |
-| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | FAIL<sup>[*](Notes-H#util-boot-hdpp20-syntax)</sup><br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2136 | 2000-08-29 | 2.0 (03-02-1999) |
+| [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | FAIL<sup>[*](Notes-H#util-boot-hdpp20-syntax)</sup><br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-boot-hdpp20-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2136 | 2000-08-29 | 2.0 (03-02-1999) |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-data-heretic2_ger-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2394 | 2003-03-23 | Unknown |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dtype-hguide_hdtc-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2533 | 1998-06-02 | 40.20 |
 | high speed pascal v1.20 1994 hisoft disk 1 of 2 | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | | | Unknown |
