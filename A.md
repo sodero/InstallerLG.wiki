@@ -542,7 +542,7 @@
 | [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akjfif-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 18861 | 2008-12-31 | 45.95 |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akljpg-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 13353 | 2007-08-06 | 45.70 |
 | [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9793 | 1998-03-04 | Unknown |
-| [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aknail-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 11856 | 2007-08-06 | 45.70 |
+| [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aknail-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 11856 | 2007-08-06 | 45.70 |
 | [akPNG-dt](http://aminet.net/util/dtype/akPNG-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akpng-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 19561 | 2008-12-31 | 45.95 |
 | [akSGX-dt](http://aminet.net/util/dtype/akSGX-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aksgx-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9125 | 2009-04-07 | 45.92 |
 | [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aksvg-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 12759 | 2008-03-19 | 45.91 |
