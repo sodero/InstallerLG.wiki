@@ -100,7 +100,7 @@
 | Emplant e586DX v2.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v2-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [EnalTrisDemo](http://aminet.net/util/misc/EnalTrisDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2167 | 2000-04-10 | Unknown |
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2303 | 1997-09-10 | Unknown |
-| Enigma II Project | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Enigma II Project | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#enigma-ii-project-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [Envman](http://aminet.net/util/wb/Envman.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2270 | 1996-12-22 | Unknown |
 | [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-net-envoy20patch1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2274 | 1995-04-21 | Unknown |
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-net-envoy3_1update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2644 | 2004-02-08 | Unknown |
