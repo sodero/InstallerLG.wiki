@@ -34,7 +34,7 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 ### <a name="comm-irc-kuangeleven3gm-novice"></a>KuangEleven3Gm · Novice
 
-Kuang Eleven 3/Install Kuang Eleven, InstallerLG 7c4dce4. Both end alike with nothing installed.
+Kuang Eleven 3/Install Kuang Eleven, InstallerLG 45635d4. Both end alike with nothing installed.
 
 ### <a name="util-cdity-kcx25a_ok-novice"></a>kcx25a_ok · Novice
 
