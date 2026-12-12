@@ -194,7 +194,7 @@
 | [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-03-29</sub> | Unknown | 8203 | 2019-03-19 | 8.0 |
 | [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw90-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 5956 | 2021-04-14 | 9.0 |
 | [CubicIDE_HW91](http://aminet.net/dev/hwood/CubicIDE_HW91.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw91-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4517 | 2022-05-09 | 9.1 |
-| [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cutnpaste34-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 8204 | 1999-09-10 | Unknown |
+| [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cutnpaste34-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 8204 | 1999-09-10 | Unknown |
 | [CxPX](http://aminet.net/util/cdity/CxPX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2319 | 1997-06-06 | 1.0 |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2470 | 1997-03-21 | Unknown |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3765 | 1998-01-23 | 1.12 |
