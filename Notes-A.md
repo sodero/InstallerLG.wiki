@@ -374,6 +374,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
 
+### <a name="asimcdfs-v2-0-1994-10-27-asimware-innovations-novice"></a>AsimCDFS v2.0 (1994-10-27)(Asimware Innovations) · Novice
+
+Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
+
 ### <a name="driver-input-azerty-nf-novice"></a>Azerty-NF · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/Keymaps/f-nf.info (content 2330 -> 2326 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
