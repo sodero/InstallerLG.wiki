@@ -18,7 +18,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ### <a name="a4091-scsi-controller-install-disk-novice"></a>A4091 SCSI Controller Install Disk · Novice
 
-A4091Setup/A4091Setup, InstallerLG de3896e. Both end alike with nothing installed.
+A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installed.
 
 ### <a name="a4091-scsi-controller-install-disk-commodore-1993-novice"></a>A4091 SCSI Controller Install Disk Commodore 1993 · Novice
 
