@@ -606,7 +606,7 @@ AminetRctInstall, InstallerLG 2e47acd. Both end alike with nothing installed. Co
 
 ### <a name="misc-emu-amithlonupdate-novice"></a>AmithlonUpdate · Novice
 
-AmithlonUpdate/AmithlonUpdate.install, InstallerLG 0092bb1. Both end alike with nothing installed.
+AmithlonUpdate/AmithlonUpdate.install, InstallerLG 45635d4. Both end alike with nothing installed.
 
 ### <a name="comm-net-amitory10-novice"></a>Amitory10 · Novice
 
