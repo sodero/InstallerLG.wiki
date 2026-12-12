@@ -9,7 +9,7 @@
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 2342 | 1999-03-24 | 2.00E |
 | [CBAdress200](http://aminet.net/biz/dbase/CBAdress200.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 2792 | 1999-03-24 | 2.00 |
 | [CD-Server103](http://aminet.net/comm/amiex/CD-Server103.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-11</sub> | Unknown | 8027 | 1995-08-19 | Unknown |
-| CD-Write v1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CD-Write v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cd-write-v1-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CD-Write v1.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-misc-cd3008-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2676 | 1996-05-28 | Unknown |
 | CD32-Emulator | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cd32-emulator-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
