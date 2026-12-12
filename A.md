@@ -121,7 +121,7 @@
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 17028 | 2003-01-01 | V1.48 |
 | ASM-One v1.15 (1993-03-11)(The Flame Arrows) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-15-1993-03-11-the-flame-arrows-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | ASM-One v1.15 (1993-03-13)(The Flame Arrows) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-15-1993-03-13-the-flame-arrows-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| ASM-One v1.20 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ASM-One v1.20 | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#asm-one-v1-20-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | ASM-One v1.25 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ASM-One v1.29 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2843 | 1995-07-06 | Unknown |
