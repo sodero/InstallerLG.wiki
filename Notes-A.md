@@ -312,6 +312,10 @@ Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. 
 
 Install_ACS, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Fonts/helvetica.font (content 1564 -> 1564 bytes); only in A System:Fonts/narrow.font (264 bytes ----rwed).
 
+### <a name="amiga-envoy-3-novice"></a>Amiga Envoy 3 · Novice
+
+INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="dev-e-amigae_cubicide_addon-novice"></a>AmigaE_CubicIDE_Addon · Novice
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
