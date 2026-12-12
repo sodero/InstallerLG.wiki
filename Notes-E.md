@@ -28,6 +28,10 @@ A2410Driver/Install/Install_EGSA2410, InstallerLG de3896e. Both finish (rc 0) bu
 
 Both stop at the same point with nothing installed. The script asks with (askdisk) for the master program disk "EasyLedgers_Demo", which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the run times out (100 s).
 
+### <a name="enlan-dfs-v2-0-novice"></a>ENLAN-DFS v2.0 · Novice
+
+Both stop at the same point and leave the same results (nothing installed): the script runs Diskcopy, which waits in its Shell for Return to copy from DF0:, until the rig's timeout.
+
 ### <a name="util-wb-epagrwb-novice"></a>EPAGrWb · Novice
 
 EPAGrWb/Install, InstallerLG 9493985. Both end alike and leave the same results.
