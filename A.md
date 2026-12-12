@@ -145,7 +145,7 @@
 | AccuPoint - WACOM Edition v37.20 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 530 | 2026-08-30 | 1.0 |
 | Alpha Accounts v1.1 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#alpha-accounts-v1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Alpha Sound v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Alpha Sound v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#alpha-sound-v1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5062 | 2020-12-11 | 4.4 |
 | [AmbianceMC](http://aminet.net/mus/play/AmbianceMC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 875 | 2026-11-26 | 0.9.7 |
 | AmbianceMC.OS3.0.9.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
