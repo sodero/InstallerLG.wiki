@@ -222,7 +222,7 @@ DWaRFx-TNG/InstallDFX, InstallerLG 7c4dce4. Both end alike with nothing installe
 
 ### <a name="util-conv-d64-i386-aros-novice"></a>d64.i386-aros · Novice
 
-D64/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/d64 (10872 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.".
+D64/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/d64 (10872 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.". Cause: line 29 copies with (dest (tackon #source @destination)), and #source is never set. Commodore's Installer 43.3 stops there ("TACKON: String argument expected") and installs nothing more; InstallerLG takes the unset variable as "" and installs into C:, as the script means. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="comm-bbs-dcn_lv10-novice"></a>dCN_LV10 · Novice
 
