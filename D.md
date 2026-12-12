@@ -19,7 +19,7 @@
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-ddaemonkey-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2490 | 2004-02-22 | Unknown |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 654 | 2026-10-07 | Unknown |
 | DFAddress v2.104 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| DMS Intuition Interface v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DMS Intuition Interface v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dms-intuition-interface-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DOSBox_AGA_074010 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | DOSBox_AGA_074011 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | DOSBox_AGA_074012 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
