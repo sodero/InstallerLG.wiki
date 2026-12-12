@@ -182,7 +182,7 @@
 | [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondgfx1_1-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2313 | 1996-05-21 | Unknown |
 | [DiamondPref1.3](http://aminet.net/game/misc/DiamondPref1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondpref1-3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2303 | 1995-07-09 | Unknown |
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondsfx1_2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2268 | 1996-05-21 | Unknown |
-| [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2286 | 1995-06-06 | Unknown |
+| [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondtools17-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2286 | 1995-06-06 | Unknown |
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3004 | 1998-04-14 | Unknown |
 | DigiLab v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DigiLab v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
