@@ -162,7 +162,7 @@
 | [AmiAirPrintItaCat](http://aminet.net/driver/print/AmiAirPrintItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 524 | 2026-09-26 | 1.2 |
 | AmiAtlas Pro - Germany Special | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiatlas-pro-germany-special-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiAtlas Pro - Switzerland | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiatlas-pro-switzerland-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AmiAtlas Pro v2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmiAtlas Pro v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiatlas-pro-v2-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiAtlas v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [AmiBlocks-AmiCC23-free](http://aminet.net/dev/c/AmiBlocks-AmiCC23-free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1051 | 2026-08-14 | 1.0 |
 | [AmiCanPrint](http://aminet.net/driver/print/AmiCanPrint.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#driver-print-amicanprint-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 158 | 2026-12-01 | 0.1 |
