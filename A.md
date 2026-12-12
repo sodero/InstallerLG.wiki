@@ -224,7 +224,7 @@
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3280 | 2026-03-21 | 1.1 |
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 340 | 2026-11-20 | 0.11 |
 | AmiVCS.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Amiga Client Software for Novell NetWare v1.4 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amiga-client-software-for-novell-netware-v1-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| Amiga Client Software for Novell NetWare v1.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Amiga Envoy 3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiga-envoy-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Amiga-Cluster v2.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 424 | 2026-10-15 | 3.5 |
