@@ -312,6 +312,10 @@ Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. 
 
 INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="amiga-cluster-v2-00-novice"></a>Amiga-Cluster v2.00 · Novice
+
+Cluster Install, InstallerLG 9493985. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:C/RexxCluster.info (content 1274 -> 1270 bytes; known: the same icon but for an empty tool-type list or the order of its tool types; protection ----rw-d -> ----rwed); changed Work:Editor.info (protection ----rw-d -> ----rwed). Not counted, known differences (the user, 2026-12-08): Work:Icons/cl.prog.info (content 1274 -> 1270 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:Icons/Dir.info (content 632 -> 628 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="dev-e-amigae_cubicide_addon-novice"></a>AmigaE_CubicIDE_Addon · Novice
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
