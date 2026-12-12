@@ -120,6 +120,10 @@ MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install m
 
 TCP-IP-Master.dir/Install_Master_D, InstallerLG d6bb9f9. PASS by design. With no AmiTCP: or Inet: assign the askdir default is "", so the script works in its own drawer, finds its own tcp-ip-master there and runs its "old version" branch. Lines 99-101 are (message ... (tackon AmIRCdir "TCP-IP-Master")), and AmIRCdir is never set. Commodore's Installer 43.3 stops there with "TACKON: String argument expected in line 100."; InstallerLG takes the unset variable and goes on, so only it copies the old tcp-ip-master to TCP-IP-Master1.771 (with its icon) and puts icons/TCP-IP-Master.info over TCP-IP-Master.info. Then it stops at line 115 with "Could not create directory 'TCP-IP-Master'", as the file tcp-ip-master is in the way. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). As in SkandalfoCDP.
 
+### <a name="misc-math-mathscript32-novice"></a>MathScript32 · Novice
+
+Both stop at the same point and leave the same results: the script's P_ReplaceInit loops (until (= #leave 1)) around an (askdir) for the FinalWriter drawer, and leaves only when that drawer holds FWFiles/init.ps; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives @default-dest, which holds no FinalWriter, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+
 ### <a name="comm-maxs-maxmanagerdemo-novice"></a>MaxManagerDemo · Novice
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
