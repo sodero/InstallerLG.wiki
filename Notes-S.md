@@ -52,10 +52,6 @@ Wave-GL_PPC/Wave-Script, InstallerLG de3896e. Both end alike with nothing instal
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
 
-### <a name="biz-dbase-sqlman-novice"></a>SQLMan · Novice
-
-SQLMan/Install_SQLMan, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:SQLMan/Examples.info (content 564 -> 11420 bytes).
-
 ### <a name="driver-print-st210-novice"></a>ST210 · Novice
 
 Studio_Update_V2.10b/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 179.".
