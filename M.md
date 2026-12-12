@@ -341,7 +341,7 @@
 | [mSQL-20101-upd](http://aminet.net/biz/dbase/mSQL-20101-upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#biz-dbase-msql-20101-upd-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2371 | 1999-06-10 | 2.0.10.1 |
 | [mULTI-cHECK](http://aminet.net/comm/amiex/mULTI-cHECK.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 2027 | 1996-02-10 | Unknown |
 | [mackbd](http://aminet.net/driver/input/mackbd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-16</sub> | Unknown | 7756 | 2006-03-25 | 2.0 |
-| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-M#util-arc-mads1_5-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2652 | 1997-09-13 | Unknown |
+| [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-arc-mads1_5-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2652 | 1997-09-13 | Unknown |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-madtvhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2045 | 1998-08-19 | Unknown |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-net-magplip38-1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 3553 | 1998-06-02 | 38.1 |
 | [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2673 | 1996-12-18 | Unknown |
