@@ -36,7 +36,7 @@
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_morph3d_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2812 | 1998-06-12 | 1.0 |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#util-libs-sm_olympic_68k-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2385 | 1998-06-12 | 1.0 |
 | [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_olympic_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2739 | 1998-06-12 | 1.0 |
-| [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#util-libs-sm_wave_68k-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2395 | 1998-06-12 | 1.0 |
+| [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_wave_68k-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2395 | 1998-06-12 | 1.0 |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_wave_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2780 | 1998-06-12 | 1.0 |
 | [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2065 | 1995-06-07 | Unknown |
 | [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-03</sub> | Unknown | 1851 | 1996-01-10 | Unknown |
