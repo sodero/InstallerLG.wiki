@@ -229,7 +229,7 @@
 | Amiga-Cluster v2.00 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amiga-cluster-v2-00-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmigaBackupItaCat](http://aminet.net/disk/bakup/AmigaBackupItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 424 | 2026-10-15 | 3.5 |
 | AmigaCash Professional v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AmigaCash Professional v1.0 1994-08-30 Individual Software Solutions Disk 2 of 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmigaCash Professional v1.0 1994-08-30 Individual Software Solutions Disk 2 of 2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amigacash-professional-v1-0-1994-08-30-individual-software-solutions-disk-2-of-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-e-amigae_cubicide_addon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 292 | 2026-10-25 | 1.0 |
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 16728 | 2026-10-07 | 3.4.0 |
 | AmigaGPT_2.10.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |

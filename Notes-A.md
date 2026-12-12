@@ -318,6 +318,10 @@ INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's
 
 Cluster Install, InstallerLG 9493985. Both finish (rc 0) and install the same files; the one difference counted: changed Work:Editor.info (protection ----rw-d -> ----rwed; A: Commodore's Installer 43.3, B: InstallerLG). Cause: the script copies the editor with (copyfiles (pattern "Editor") (infos)) from the first disk, where Editor.info is ----rwed, then runs (tooltype (dest ... "Editor") (swapcolors)) on it. Both icons end with the source's content (the same icon as on the disk), but Commodore's Installer 43.3 writes the icon back as a new file, which loses its e bit; InstallerLG keeps the copied file's protection. The same as GlobalTrash, which the user counted as PASS (a bug in 43.3, 2026-12-09); this row waits for a decision.
 
+### <a name="amigacash-professional-v1-0-1994-08-30-individual-software-solutions-disk-2-of-2-novice"></a>AmigaCash Professional v1.0 1994-08-30 Individual Software Solutions Disk 2 of 2 · Novice
+
+Both stop at the same point and leave the same results (the same 7 files and drawers, alike in both): the script asks with (askdisk) for disk 1 of the program set, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+
 ### <a name="dev-e-amigae_cubicide_addon-novice"></a>AmigaE_CubicIDE_Addon · Novice
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
