@@ -222,7 +222,7 @@
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2684 | 1998-01-23 | 1.4 |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-role-cyberspc-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2268 | 1996-04-20 | Unknown |
 | [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2398 | 1996-07-26 | Unknown |
-| CyberVision64 Install Disk v1.31 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-C#cybervision64-install-disk-v1-31-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| CyberVision64 Install Disk v1.31 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cybervision64-install-disk-v1-31-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CyberVision64 Install Disk v1.36 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CyberVision64 Install Disk v1.37 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CyberVision64 Install Disk v1.62 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

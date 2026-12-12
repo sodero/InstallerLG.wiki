@@ -322,7 +322,7 @@ CS-Install/CS-Install.english, InstallerLG 7c4dce4. Both Installers stop at the 
 
 ### <a name="cybervision64-install-disk-v1-31-novice"></a>CyberVision64 Install Disk v1.31 · Novice
 
-Install-ENG, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:CyberVision64/Driver (dir ----rwed); only in A System:CyberVision64/Driver.info (564 bytes ----rw-d). Commodore's log ends with "COPYFILES: Problem with source file/drawer "DF0:Treiber" in line 108.".
+Install-ENG, InstallerLG 306566d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DF0:Treiber" in line 108.".
 
 ### <a name="driver-video-cybervisionppc_install-novice"></a>CyberVisionPPC_install · Novice
 
