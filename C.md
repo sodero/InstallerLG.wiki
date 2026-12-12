@@ -182,7 +182,7 @@
 | [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3479 | 1999-05-30 | Unknown |
 | [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3136 | 1998-01-22 | Unknown |
 | CrossMAC v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossmac-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| CrossMAC v1.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| CrossMAC v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossmac-v1-04-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | CrossMAC v1.05 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3420 | 1995-02-15 | Unknown |
 | [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3412 | 1995-10-23 | Unknown |
