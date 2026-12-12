@@ -130,7 +130,7 @@ HotHelp 3, InstallerLG de3896e. Both end alike with nothing installed. Commodore
 
 ### <a name="amospro-aga-extension-v1-00-build-312-novice"></a>AMOSPro AGA Extension v1.00 build 312 · Novice
 
-Install_AGA, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="anim-workshop-v1-00-novice"></a>ANIM Workshop v1.00 · Novice
 
