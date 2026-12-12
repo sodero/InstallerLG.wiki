@@ -146,7 +146,7 @@ ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed
 
 ### <a name="aplayer-accessibleplayer-v2-10-novice"></a>APlayer - AccessiblePlayer v2.10 · Novice
 
-APlayer/HDInstall, InstallerLG de3896e. Both end alike with nothing installed.
+APlayer/HDInstall, InstallerLG e0927c1. Both end alike with nothing installed.
 
 ### <a name="util-arc-archandler2_0c-novice"></a>ARCHandler2_0c · Novice
 
