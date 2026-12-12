@@ -16,7 +16,7 @@ REDFiX/Install_REDFiX, InstallerLG 0092bb1. Both end alike with nothing installe
 
 ### <a name="comm-bbs-rpgbbsd1-novice"></a>RPGBBSD1 · Novice
 
-InstallerScript, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.".
+InstallerScript, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.".
 
 ### <a name="game-patch-rtinstall-novice"></a>RTInstall · Novice
 
