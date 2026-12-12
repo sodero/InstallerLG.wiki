@@ -76,6 +76,10 @@ BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG de3896e. Both end alike with nothi
 
 blackirc1.1pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BlackIRC.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BlackIRC.catalog (6424 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="blacks-editor-v1-01-novice"></a>Blacks Editor v1.01 · Novice
+
+BED/LocalizationKit/Install, InstallerLG e0927c1. Both end alike with nothing installed.
+
 ### <a name="driver-video-blizzardvision_install-novice"></a>BlizzardVision_install · Novice
 
 cgxv3_install, InstallerLG de3896e. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.

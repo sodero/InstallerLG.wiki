@@ -54,7 +54,7 @@
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 7982 | 1996-07-23 | 2.0 |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-irc-blackirc1-1pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2373 | 2001-04-17 | 1.0 |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 2456 | 1997-12-05 | Unknown |
-| Blacks Editor v1.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Blacks Editor v1.01 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#blacks-editor-v1-01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10721 | 1997-12-04 | 1.1a |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7551 | 1993-08-17 | Unknown |
 | Blitz Support Suite v2.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
