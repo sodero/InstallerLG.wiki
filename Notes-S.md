@@ -40,7 +40,7 @@ Morph-GL_PPC/Morph3D-Script, InstallerLG de3896e. Both end alike with nothing in
 
 ### <a name="util-libs-sm_olympic_68k-novice"></a>SM_Olympic_68k · Novice
 
-Olympic-GL_68K/Olympic-Script, InstallerLG de3896e. InstallerLG fails with a Software Failure requester (another one than the (effect) crash; see the screens of run 20261211-112400-pkg-installerlg) and does not finish; Commodore's Installer 43.3 finishes (rc 0).
+Both stop at the same point and leave the same results (the same 5 files, alike in both): at its end the script runs the Olympic demo it installed (with (execute)), which stops with a Software Failure, error #8000000B (a line-F trap, as from an FPU instruction; the rig's 68030 has no FPU), under both Installers, until the rig's timeout.
 
 ### <a name="util-libs-sm_olympic_ppc-novice"></a>SM_Olympic_PPC · Novice
 
