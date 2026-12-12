@@ -38,7 +38,7 @@
 | [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 479 | 2026-12-11 | 5.107 |
 | DOpus5_i386-aros.5.105 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 571 | 2026-12-11 | 5.107 |
-| DOpus5_mos.5.105 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DOpus5_mos.5.105 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 1134 | 2026-12-11 | 5.107 |
 | [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 674 | 2026-12-11 | 5.107 |
 | DOpus5_os3-68000.5.105 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
