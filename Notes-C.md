@@ -124,6 +124,10 @@ CHATWizard/CHATWizard-Install, InstallerLG 33c19ec. Both end alike with nothing 
 
 CheatCodes/.Install/Cruise/Install-English, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cruise1:" in line 41.".
 
+### <a name="cinemorph-v1-0-novice"></a>Cinemorph v1.0 · Novice
+
+Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
+
 ### <a name="game-edit-civpatcher2-1-novice"></a>CivPatcher2.1 · Novice
 
 CivPatcher2/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): RAM:T/CivPatcher2/Civil.2.info (content 546 -> 546 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
