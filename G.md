@@ -33,7 +33,7 @@
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-28</sub> | Unknown | 2405 | 1996-01-21 | Unknown |
 | GPFax v2.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | GPFax v2.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8728 | 2001-06-23 | Unknown |
+| [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-actio-gs-fullgame01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 8728 | 2001-06-23 | Unknown |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-gs510-install-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2692 | 1998-11-09 | Unknown |
 | [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2479 | 2020-03-04 | 1.1 |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2100 | 1994-05-17 | Unknown |

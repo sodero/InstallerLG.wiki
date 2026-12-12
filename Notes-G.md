@@ -32,6 +32,18 @@ envHEX15/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 gngrabber1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "GiambyNetGrabber.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GiambyNetGrabber.catalog (4772 bytes ----rwed); only in B System:Locale/Catalogs/Polski/HTTP_Downloader.catalog (1372 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-actio-gs-fullgame01-novice"></a>GS-FullGame01 · Novice
+
+This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Install/AHI/Install AHI, Install/MUI/Install-MUI, Install/Picasso96/InstallPicasso96, Install/RTGmaster/Install_Rtgmaster. The cell is PASS only when every one is PASS.
+
+Part 1 of 4, Install/AHI/Install AHI: PASS. Both end alike and leave the same results.
+
+Part 2 of 4, Install/MUI/Install-MUI: PASS. Both end alike and leave the same results.
+
+Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Both end alike and leave the same results.
+
+Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Both end alike and leave the same results.
+
 ### <a name="text-dtp-gs510-install-novice"></a>GS510-Install · Novice
 
 Install_Ghost/Install_GS510, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
