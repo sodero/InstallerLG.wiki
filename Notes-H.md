@@ -54,7 +54,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
-HollywoodPlayer/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
+Both stop at the same point and leave the same results (1 change, alike in both): at its end the script starts the Hollywood Player on its sample presentation, whose "Hollywood Startup" window (Run, Cancel) waits under both Installers, until the rig's timeout.
 
 ### <a name="comm-misc-homebank_sk-novice"></a>Homebank_SK · Novice
 
