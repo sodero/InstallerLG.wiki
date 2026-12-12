@@ -400,7 +400,7 @@ AmiComSys/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 Source dir is the same as choice file.
 
-AmiDisk/Install, InstallerLG d6bb9f9. Both end alike with nothing installed.
+AmiDisk/Install, InstallerLG e0927c1. Both end alike with nothing installed.
 
 ### <a name="comm-tcp-amiftp-novice"></a>AmiFTP · Novice
 
