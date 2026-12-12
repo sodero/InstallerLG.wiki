@@ -72,6 +72,10 @@ Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A:
 
 Install-CDFS, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="cachecdfs-v2-7-novice"></a>CacheCDFS v2.7 · Novice
+
+Install-TandemCD, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="cando-v2-51-novice"></a>CanDo v2.51 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:CanDoReadMe.info (content 1287 -> 1283 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Picasso96.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Vim.info (content 744 -> 740 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
