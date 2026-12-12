@@ -10,7 +10,7 @@ UFOInstall/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 ### <a name="comm-ums-ums109_1-novice"></a>UMS109_1 · Novice
 
-Install-UMS, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.".
+Install-UMS, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.".
 
 ### <a name="comm-ums-ums11_6_beta-novice"></a>UMS11_6_beta · Novice
 

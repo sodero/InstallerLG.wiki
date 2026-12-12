@@ -5,7 +5,7 @@
 | [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-patch-ufoquicksav-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2162 | 2003-08-03 | Unknown |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2352 | 1998-04-14 | 1.2 |
 | [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2327 | 2000-01-09 | 1.3beta6 |
-| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-ums109_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1886 | 1994-08-03 | Unknown |
+| [UMS109_1](http://aminet.net/comm/ums/UMS109_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-ums109_1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1886 | 1994-08-03 | Unknown |
 | [UMS11_6_beta](http://aminet.net/comm/ums/UMS11_6_beta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-ums11_6_beta-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1887 | 1995-08-04 | Unknown |
 | [UMS11_9_beta](http://aminet.net/comm/ums/UMS11_9_beta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-ums11_9_beta-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2178 | 1999-06-13 | 11.9 |
 | [UNPacker21](http://aminet.net/util/arc/UNPacker21.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 3679 | 1997-05-21 | 2.1 |
