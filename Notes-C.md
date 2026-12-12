@@ -344,6 +344,20 @@ Install_Calculus, InstallerLG 0092bb1. Both end alike and leave the same results
 
 installdemo, InstallerLG 0092bb1. The script copies into System:Camouflage/patt, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "p1" in line 175.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Camouflage/patt (dir ----rwed); only in B System:Camouflage/patt/p1 (2560 bytes ----rwed); only in B System:Camouflage/patt/p10 (2560 bytes ----rwed); only in B System:Camouflage/patt/p11 (2560 bytes ----rwed); only in B System:Camouflage/patt/p12 (2560 bytes ----rwed); only in B System:Camouflage/patt/p13 (2560 bytes ----rwed); only in B System:Camouflage/patt/p2 (2560 bytes ----rwed); only in B System:Camouflage/patt/p3 (2560 bytes ----rwed); only in B System:Camouflage/patt/p4 (2560 bytes ----rwed); only in B System:Camouflage/patt/p5 (2560 bytes ----rwed); only in B System:Camouflage/patt/p6 (2560 bytes ----rwed); only in B System:Camouflage/patt/p7 (2560 bytes ----rwed); only in B System:Camouflage/patt/p8 (2560 bytes ----rwed); only in B System:Camouflage/patt/p9 (2560 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="dev-e-capus2-novice"></a>capus2 · Novice
+
+This package has several install scripts and none is the main one: each of its 5 scripts runs on its own (the user, 2026-12-12): capus2/3DView/Executables/Install-3DView, capus2/ClickCx/Executables/Install-ClickCx, capus2/CxXref/Executables/Install-CxXref, capus2/WhatView/Executables/Install-WhatView, capus2/ZiqBoom!/Executables/Install-ZiqBoom!. The cell is PASS only when every one is PASS.
+
+Part 1 of 5, capus2/3DView/Executables/Install-3DView: PASS. Both end alike and leave the same results.
+
+Part 2 of 5, capus2/ClickCx/Executables/Install-ClickCx: PASS. Both end alike and leave the same results.
+
+Part 3 of 5, capus2/CxXref/Executables/Install-CxXref: PASS. Both end alike and leave the same results.
+
+Part 4 of 5, capus2/WhatView/Executables/Install-WhatView: PASS. Both end alike and leave the same results.
+
+Part 5 of 5, capus2/ZiqBoom!/Executables/Install-ZiqBoom!: PASS. Both end alike and leave the same results.
+
 ### <a name="util-conv-cbmconvert-i386-aros-novice"></a>cbmconvert.i386-aros · Novice
 
 CBMConvert/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/cbmconvert (61376 bytes ----rwed); only in B System:C/disk2zip (9972 bytes ----rwed); only in B System:C/zip2disk (9348 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.". Cause: line 29 copies with (dest (tackon #source @destination)), and #source is never set. Commodore's Installer 43.3 stops there ("TACKON: String argument expected") and installs nothing more; InstallerLG takes the unset variable as "" and installs into C:, as the script means. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
