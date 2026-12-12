@@ -259,7 +259,7 @@
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3094 | 2024-01-03 | 5.6.0 |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3060 | 2024-03-02 | Unknown |
 | [Amix570](http://aminet.net/comm/amiex/Amix570.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 204 | 2026-12-06 | 5.7.0 |
-| AnCoS v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AnCoS v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ancos-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Anim Workshop v2.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ApAssist.adf](http://aminet.net/text/hyper/ApAssist.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6910 | 2008-06-10 | Unknown |
 | Archos Overdrive-CD OverCD v10.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

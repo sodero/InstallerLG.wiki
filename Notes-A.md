@@ -396,6 +396,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG e0927c1. Both finish (rc 0) but leave dif
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="ancos-v1-0-novice"></a>AnCoS v1.0 · Novice
+
+Installation/AnCoS_Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="art-expression-v1-0-novice"></a>Art Expression v1.0 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:ArtExpression.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:ArtExpression/BME.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
