@@ -159,7 +159,7 @@
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2053 | 2021-04-11 | 1.0 |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2004 | 1996-04-09 | 1.3 |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2599 | 2000-02-08 | Unknown |
-| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2273 | 2002-02-08 | Unknown |
+| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2273 | 2002-02-08 | Unknown |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1753 | 2002-02-25 | 1.1 |
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 1978 | 1996-08-17 | Unknown |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2330 | 1997-11-10 | Unknown |
