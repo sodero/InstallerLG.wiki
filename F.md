@@ -230,7 +230,7 @@
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4436 | 2007-03-24 | 1.3 |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-e-frumsplugs11-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2137 | 1996-11-25 | 1.1 |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2354 | 1995-06-16 | Unknown |
-| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | PASS<sup>[*](Notes-F#text-print-ftree0-3-syntax)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-F#text-print-ftree0-3-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6213 | 1994-11-16 | Unknown |
+| [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | PASS<sup>[*](Notes-F#text-print-ftree0-3-syntax)</sup><br><sub>2026-12-12</sub> | N/A<sup>[*](Notes-F#text-print-ftree0-3-novice)</sup> | N/A | N/A | 6213 | 1994-11-16 | Unknown |
 | [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int5-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 5999 | 1995-06-08 | Unknown |
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int6-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 5987 | 1995-06-16 | Unknown |
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int7-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6314 | 1995-07-06 | Unknown |
