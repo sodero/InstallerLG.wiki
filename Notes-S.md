@@ -414,7 +414,7 @@ Install-StoneTracker, InstallerLG 0092bb1. Both end alike with nothing installed
 
 ### <a name="biz-misc-stp96pch-novice"></a>stp96pch · Novice
 
-install, InstallerLG 0092bb1. Both end alike with nothing installed.
+install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
 ### <a name="comm-www-strangemos-novice"></a>strangeMOS · Novice
 
