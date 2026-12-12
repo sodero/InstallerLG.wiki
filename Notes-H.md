@@ -52,10 +52,6 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 1928 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
-### <a name="high-speed-pascal-2-v1-20-syntax"></a>High Speed Pascal 2 v1.20 · Syntax
-
-Install_HighSpeed_Pascal line 131: unexpected SYM, expecting '(' or ')' at '@KB'.
-
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
 HollywoodPlayer/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
