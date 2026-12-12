@@ -94,7 +94,7 @@ libjpeg-8b/Install-OS4, InstallerLG de3896e. Both end alike with nothing install
 
 ### <a name="dev-lib-libsps-novice"></a>libsps · Novice
 
-sps/Install, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:sps.info (content 564 -> 35249 bytes; protection ----rw-d -> ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "sps_exception.cpp" in line 106.". Earlier finding (InstallerLG 0092bb1): Under investigation: the askdir defaults on sdk: do not exist on the test machine, so the script installs into its own drawer (the dest "/sps", line 97, is pkg:sps itself). Commodore's Installer 43.3 stops copying sps_exception.cpp onto itself (line 106); InstallerLG goes on. The only difference is pkg:sps.info: in A the default drawer icon of (makedir (infos)) at line 102, in B a 35249-byte icon like the archive's include/sps.info (35233 bytes), which line 74 copies into pkg:sps. Where InstallerLG takes it from is not found yet.
+sps/Install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "sps_exception.cpp" in line 106.".
 
 ### <a name="dev-lib-libtre-novice"></a>libtre · Novice
 

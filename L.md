@@ -116,7 +116,7 @@
 | [libiconv_so](http://aminet.net/dev/lib/libiconv_so.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libiconv_so-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2539 | 2010-09-17 | 1.13.1 |
 | [libjpeg8](http://aminet.net/dev/lib/libjpeg8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libjpeg8-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2538 | 2010-09-17 | 8b |
 | [librarymaker](http://aminet.net/dev/c/librarymaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2487 | 2004-01-25 | 1.0 |
-| [libsps](http://aminet.net/dev/lib/libsps.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-L#dev-lib-libsps-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2727 | 2006-09-12 | 1.0 |
+| [libsps](http://aminet.net/dev/lib/libsps.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libsps-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2727 | 2006-09-12 | 1.0 |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3107 | 2010-03-22 | 3.8.2 |
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libtre-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2577 | 2012-10-13 | 0.8.0 |
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2766 | 2013-05-13 | 0.1.6 |
