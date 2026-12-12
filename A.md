@@ -127,7 +127,7 @@
 | [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2843 | 1995-07-06 | Unknown |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3314 | 1996-11-22 | 3.1 |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-misc-aspellgui-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 7408 | 1996-03-14 | Unknown |
-| [ASpell](http://aminet.net/text/misc/ASpell.lha) | FAIL<sup>[*](Notes-A#text-misc-aspell-syntax)</sup><br><sub>2026-12-06</sub> | Unknown<sup>[*](Notes-A#text-misc-aspell-novice)</sup> | Unknown | Unknown | 7831 | 1996-05-12 | Unknown |
+| [ASpell](http://aminet.net/text/misc/ASpell.lha) | PASS<sup>[*](Notes-A#text-misc-aspell-syntax)</sup><br><sub>2026-12-12</sub> | Unknown<sup>[*](Notes-A#text-misc-aspell-novice)</sup> | Unknown | Unknown | 7845 | 1996-05-12 | Unknown |
 | [AStart41](http://aminet.net/util/boot/AStart41.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2295 | 1998-03-08 | 4.1 |
 | [ASuperLottoPPC](http://aminet.net/misc/misc/ASuperLottoPPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-misc-asuperlottoppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6896 | 2001-12-17 | 0.94 |
 | [ASwarmII2_0](http://aminet.net/util/blank/ASwarmII2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7500 | 1994-02-06 | Unknown |
