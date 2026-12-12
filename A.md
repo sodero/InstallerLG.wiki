@@ -160,7 +160,7 @@
 | Ami-Back v2.0f.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ami-back-v2-0f-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiAirPrint](http://aminet.net/driver/print/AmiAirPrint.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 653 | 2026-08-28 | 1.2 |
 | [AmiAirPrintItaCat](http://aminet.net/driver/print/AmiAirPrintItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 524 | 2026-09-26 | 1.2 |
-| AmiAtlas Pro - Germany Special | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmiAtlas Pro - Germany Special | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiatlas-pro-germany-special-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiAtlas Pro - Switzerland | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmiAtlas Pro v2.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | AmiAtlas v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

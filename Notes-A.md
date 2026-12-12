@@ -232,6 +232,10 @@ Install ABTools, InstallerLG de3896e. Both finish (rc 0) but leave different res
 
 Install Ami-Back, InstallerLG de3896e. Commodore's Installer ran the script with line 107: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="amiatlas-pro-germany-special-novice"></a>AmiAtlas Pro - Germany Special · Novice
+
+HDInstall, InstallerLG de3896e. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="driver-print-amicanprint-novice"></a>AmiCanPrint · Novice
 
 AmiCanPrint/Install-AmiCanPrint, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
