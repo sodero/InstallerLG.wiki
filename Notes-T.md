@@ -98,15 +98,7 @@ Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with
 
 Double application name in (startup).
 
-Install_TragicWB, InstallerLG d4ad6bc. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/TragicWB (1764 bytes ----rwed); only in B System:Locale/Help/english/.info (564 bytes ----rw-d); only in B System:Locale/Help/english/TragicWB.guide (8992 bytes ----rwed); only in B System:Locale/Help/english/TragicWB.guide.info (1658 bytes ----rwed). Commodore's log ends with "Interpreter: Executing non-function in line 10.". Cause: Line 10, (if (= @user-level 0) (fail "...This script does not run in Novice mode.")), calls (fail), which no Installer has. Commodore's Installer 43.3 stops there with "Interpreter: Executing non-function in line 10." (on its screen), which is how the script refuses Novice mode, and installs nothing. InstallerLG, not in strict mode, takes a call of a name it does not know as a format-string call (h_gosub_fmt; fail is not set, so it gives "") and goes on without a word: at Novice it installs what the script means to refuse.
-
-Install_TragicWB, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/TragicWB (1764 bytes ----rwed); only in B System:Locale/Help/english/.info (564 bytes ----rw-d); only in B System:Locale/Help/english/TragicWB.guide (8992 bytes ----rwed); only in B System:Locale/Help/english/TragicWB.guide.info (1658 bytes ----rwed). Commodore's log ends with "Interpreter: Executing non-function in line 10.".
-
-Install_TragicWB, InstallerLG 40c3fbf. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
-
-Install_TragicWB, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
-
-Install_TragicWB, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
+Install_TragicWB, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
 
 ### <a name="util-wb-trashman-novice"></a>Trashman · Novice
 
