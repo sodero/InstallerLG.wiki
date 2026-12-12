@@ -226,7 +226,7 @@ Install Accounts, InstallerLG e0927c1. Both finish (rc 0) but leave different re
 
 ### <a name="alpha-sound-v1-1-novice"></a>Alpha Sound v1.1 · Novice
 
-Install AlphaSound, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.".
+Install AlphaSound, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.".
 
 ### <a name="ami-back-tools-v1-05-novice"></a>Ami-Back Tools v1.05 · Novice
 
