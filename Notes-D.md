@@ -356,6 +356,10 @@ dfb/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodo
 
 DMA/Install, InstallerLG 570290d. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="dopus422-novice"></a>dopus422 · Novice
+
+InstallOpus, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:.info (564 bytes ----rw-d); only in B System:C/DOpus_Disk (27620 bytes ----rwed); only in B System:C/DOpus_Icon (11592 bytes --p-rwed); only in B System:C/DOpus_Print (21956 bytes ----rwed); only in B System:C/DOpusRT (5080 bytes ----rwed); only in B System:ConfigOpus (135968 bytes ----rwed); only in B System:ConfigOpus.info (1718 bytes ----rw-d); only in B System:DirectoryOpus (273256 bytes ----rwed); only in B System:DirectoryOpus.info (1722 bytes ----rw-d); only in B System:Libs/DOpus.Library (63476 bytes ----rwed); only in B System:Libs/InovaMusic.Library (34208 bytes ----rwed); only in B System:Libs/PowerPacker.Library (6036 bytes ----rwed); only in B System:S/ConfigOpus.HLP (40508 bytes ----rwed); only in B System:S/DirectoryOpus.HLP (29553 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 504.".
+
 ### <a name="game-patch-dragonwarshd-novice"></a>dragonwarshd · Novice
 
 DragonWars/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "dragon.wars.1:" in line 98.".
