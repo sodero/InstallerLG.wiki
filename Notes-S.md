@@ -100,6 +100,8 @@ Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's
 
 S:User-Startup differs in the line (startup "Safe" (command ("%s%s%s%s%ld" (tackon dirk safename) PAR1 PAR2 PAR3 PAR4))) adds (line 164). PAR4 is (set PAR4 "") at the start and stays the empty string when the C:MOUNT question is answered No, so "%ld" gets a string. Commodore's Installer 43.3 prints the string's address: "C:Safe1075362322" (0x4018BA12); InstallerLG prints 0: "C:Safe0". The same in two runs of each.
 
+PASS by design (the user's decision 2026-12-12): "%ld" given a string has no defined value; Commodore's Installer 43.3 prints the string's address, which differs from run to run of a different system, InstallerLG prints 0.
+
 ### <a name="comm-www-savepage-novice"></a>SavePage · Novice
 
 SavePage/Install SavePage, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:SavePage/Plugins (dir ----rwed); only in B pkg:SavePage/Plugins.info (564 bytes ----rw-d); only in B pkg:SavePage/Plugins/SavePage.awebrx (13704 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx.info (1873 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme (537 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme.info (1430 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "Install SavePage" doesn't exist in line 174.".
