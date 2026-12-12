@@ -7,7 +7,7 @@
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-19</sub> | Unknown | 2481 | 1994-12-01 | 1.0c |
 | Zeus BBS v0.145 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Zeus BBS v0.145 1995 - Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-Z#comm-bbs-zeus_bbs_release_1-7-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2373 | 2025-04-21 | 1.71 |
+| [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2373 | 2025-04-21 | 1.71 |
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3375 | 2022-12-23 | 1.36 |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2118 | 1999-01-02 | 2.66 |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2800 | 2001-01-22 | 2.39 |

@@ -4,10 +4,6 @@ Notes for the [Z](Z) table.
 
 ZJTools/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
-### <a name="comm-bbs-zeus_bbs_release_1-7-novice"></a>Zeus_BBS_release_1.7 · Novice
-
-RELEASE_1.7/Install_Zeus, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:S/user-startup (content 1825 -> 1784 bytes).
-
 ### <a name="util-libs-zune68-novice"></a>Zune68 · Novice
 
 Zune68/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes).
