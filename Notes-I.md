@@ -108,6 +108,24 @@ Install, InstallerLG de3896e. Line 8 is (effect "center" 'horizontal' $00222222 
 
 Install line 252: Undefined function, at the top level so always executed at 'swing'. (+1 more)
 
+### <a name="util-sys-installerng-novice"></a>InstallerNG · Novice
+
+This package has several install scripts and none is the main one: each of its 7 scripts runs on its own (the user, 2026-12-12): InstallerNG/examples/descent.installer, InstallerNG/examples/functionplugin.installer, InstallerNG/examples/iconpos.installer, InstallerNG/examples/math.installer, InstallerNG/examples/properties.installer, InstallerNG/examples/stringformat.installer, InstallerNG/examples/sysinfo.installer. The cell is PASS only when every one is PASS.
+
+Part 1 of 7, InstallerNG/examples/descent.installer: PASS. InstallerNG/examples/descent.installer, InstallerLG 45635d4. Both end alike with nothing installed.
+
+Part 2 of 7, InstallerNG/examples/functionplugin.installer: PASS. InstallerNG/examples/functionplugin.installer, InstallerLG 45635d4. Both end alike with nothing installed.
+
+Part 3 of 7, InstallerNG/examples/iconpos.installer: PASS. InstallerNG/examples/iconpos.installer, InstallerLG 45635d4. Both end alike with nothing installed.
+
+Part 4 of 7, InstallerNG/examples/math.installer: PASS. InstallerNG/examples/math.installer, InstallerLG 45635d4. Both end alike with nothing installed.
+
+Part 5 of 7, InstallerNG/examples/properties.installer: PASS. InstallerNG/examples/properties.installer, InstallerLG 45635d4. Both end alike with nothing installed.
+
+Part 6 of 7, InstallerNG/examples/stringformat.installer: PASS. InstallerNG/examples/stringformat.installer, InstallerLG 45635d4. Both end alike with nothing installed.
+
+Part 7 of 7, InstallerNG/examples/sysinfo.installer: PASS. InstallerNG/examples/sysinfo.installer, InstallerLG 45635d4. Both end alike with nothing installed.
+
 ### <a name="util-sys-installer-novice"></a>Installer · Novice
 
 Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/installer (content 109956 -> 325668 bytes); only in B System:C/Installer_Classic (109956 bytes ----rwed); only in B System:Tools/Installer.info (14065 bytes ----rwed). Cause, most likely: the script uses (back (retrace)) and (trace), e.g. line 238, (MESSAGE #bad-installer2 (BACK (RETRACE)) (ALL)), shown because @installer-author is not "Guido Mersmann". Commodore's Installer 43.3 does not have (back), (trace) or (retrace), which came with later Installers, so it stops at the first; InstallerLG has them and installs. Counted as PASS (the user's decision, 2026-12-12).
