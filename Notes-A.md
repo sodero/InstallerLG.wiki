@@ -654,6 +654,8 @@ MAPatch28-%3e29/Patch.install, InstallerLG 2e47acd. Both end alike with nothing 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="comm-tcp-aswpop12a-novice"></a>aswpop12a · Novice
 
 Installer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:aswpop" in line 32.".
