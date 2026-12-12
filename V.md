@@ -96,7 +96,7 @@
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2278 | 1999-12-13 | 1.1 |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2745 | 1997-08-20 | 1.1 |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2507 | 1997-08-20 | 1.1 |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5895 | 1997-12-24 | Unknown |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 5895 | 1997-12-24 | Unknown |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2573 | 1995-02-14 | Unknown |
 | VirusChecker v6.45 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2373 | 1995-03-05 | Unknown |
