@@ -77,7 +77,7 @@
 | [CandyProUpdate](http://aminet.net/gfx/edit/CandyProUpdate.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-edit-candyproupdate-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7633 | 1998-11-25 | Unknown |
 | [Cannon2Cheater](http://aminet.net/game/patch/Cannon2Cheater.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-cannon2cheater-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6934 | 1997-05-15 | Unknown |
 | Canon Driver Disk v2.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Canon Driver Disk v3.40 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Canon Driver Disk v3.40 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [Canon31](http://aminet.net/driver/print/Canon31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-print-canon31-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8175 | 1997-03-05 | Unknown |
 | CanonDisk v3.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | CanonDisk v3.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
