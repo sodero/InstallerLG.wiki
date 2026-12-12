@@ -616,7 +616,7 @@ AmIndex/Install, InstallerLG 7c4dce4. The script copies into System:Locale/Catal
 
 ### <a name="comm-irc-amirc-novice"></a>amirc · Novice
 
-AmIRC_35/Install_AmIRC, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 346.".
+AmIRC_35/Install_AmIRC, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 346.".
 
 ### <a name="comm-irc-amirsay-novice"></a>amirsay · Novice
 
