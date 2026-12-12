@@ -52,10 +52,6 @@ HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commo
 
 Both stop at the same point and leave the same results (the same 16 files and drawers, alike in both): the script runs DMS TRANSLATE, which waits in its window for Return, until the rig's timeout.
 
-### <a name="diavolo-backup-pro-v3-4-novice"></a>Diavolo Backup Pro v3.4 · Novice
-
-Install Diavolo, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B Work:Diavolo (dir ----rwed).
-
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
 OchmannInstall/Install DIGIOchmann, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
