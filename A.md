@@ -234,7 +234,7 @@
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 16728 | 2026-10-07 | 3.4.0 |
 | AmigaGPT_2.10.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.11.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AmigaGPT_2.11.1 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-11-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| AmigaGPT_2.11.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.11.12 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-11-12-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.11.2 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-11-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmigaGPT_2.12.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#amigagpt_2-12-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
