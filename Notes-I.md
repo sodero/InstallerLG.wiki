@@ -14,7 +14,7 @@ ICS/Install-ICS, InstallerLG 45635d4. Both end alike and leave the same results.
 
 ### <a name="driver-other-ics-novice"></a>ICS · Novice
 
-ICS/Install-ICS, InstallerLG de3896e. Both end alike and leave the same results.
+ICS/Install-ICS, InstallerLG 45635d4. Both end alike and leave the same results.
 
 ### <a name="util-wb-iicopier2-0pl-novice"></a>IICopier2.0PL · Novice
 
