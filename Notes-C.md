@@ -76,6 +76,10 @@ Install-CDFS, InstallerLG e0927c1. Both end alike with nothing installed. Commod
 
 Install-TandemCD, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="caligari-broadcast-v3-1-novice"></a>Caligari Broadcast v3.1 · Novice
+
+Both stop at the same point and leave the same results (the same 360 files and drawers, alike in both): both stay at the step "Unpacking archive of Caligari Sample Objects": the program the script runs to unpack does not return, until the rig's timeout.
+
 ### <a name="cando-v2-51-novice"></a>CanDo v2.51 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:CanDoReadMe.info (content 1287 -> 1283 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Picasso96.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Vim.info (content 744 -> 740 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
