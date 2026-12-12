@@ -298,10 +298,6 @@ Install-TuneUp3, InstallerLG 0092bb1. Both end alike with nothing installed. Com
 
 3.0iupdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="comm-mail-pine3-93_base-novice"></a>pine3.93_base · Novice
-
-(startup) second argument.
-
 ### <a name="util-dtype-pinfo_hdtc-novice"></a>pinfo_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
