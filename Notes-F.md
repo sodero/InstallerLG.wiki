@@ -224,6 +224,10 @@ WB_1.3.3_Update/WB_1.3_Update, InstallerLG e0927c1. Both end alike with nothing 
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="final-data-r1-1-novice"></a>Final Data r1.1 · Novice
+
+HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-wb-finalexe-novice"></a>FinalExe · Novice
 
 FinalExecute/Installation-Script, InstallerLG 570290d. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FinalExecute.info (content 2022 -> 2022 bytes). Cause: the script deletes the tool types CX_PRIORITY, CX_ENVHOTKEY, MAXLASTINPUTS, DTLEVEL and HELPFILE from the icon and then sets them again (lines 402-442). The icon is a NewIcon (Icons/FinalExecute_NI.info): its two images are the tool types IM1=... and IM2=... after the line "*** DON'T EDIT THE FOLLOWING LINES!! ***". Commodore's Installer 43.3 deletes a tool type by moving the icon's last tool type into its place, so for MAXLASTINPUTS and DTLEVEL the last two IM2= lines move up before that line, out of the image; InstallerLG removes them and keeps the order. Both icons have the same tool types, in another order. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
