@@ -2,7 +2,7 @@
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
 | [KC1.0](http://aminet.net/game/role/KC1.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2077 | 2000-01-07 | 1.0 |
 | [KC](http://aminet.net/game/role/KC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2225 | 2001-10-21 | 2.0 |
-| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-K#comm-bbs-kfcdprov25-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1843 | 1996-05-09 | 2.5 |
+| [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#comm-bbs-kfcdprov25-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1843 | 1996-05-09 | 2.5 |
 | [KFrac50](http://aminet.net/gfx/fract/KFrac50.lha) | FAIL<sup>[*](Notes-K#gfx-fract-kfrac50-syntax)</sup><br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#gfx-fract-kfrac50-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2118 | 1996-08-27 | Unknown |
 | [KRSNAke](http://aminet.net/game/wb/KRSNAke.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2471 | 1996-03-08 | Unknown |
 | [KVICEr1](http://aminet.net/misc/emu/KVICEr1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 663 | 2026-10-10 | 1.0 |
