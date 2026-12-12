@@ -54,7 +54,7 @@ InstallAEP line 197: unterminated string in (tackon). The parser of the Commodor
 
 ### <a name="dev-basic-aep-novice"></a>AEP · Novice
 
-AEP/InstallAEP, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10. Both refuse the script: the parser of Commodore's Installer 43.3 rejects it too (see the Syntax note), so neither installs anything; only the return codes differ. Counted as PASS (the user's decision, 2026-12-12).
+AEP/InstallAEP, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10. Both refuse the script: the parser of Commodore's Installer 43.3 rejects it too (see the Syntax note), so neither installs anything; only the return codes differ. N/A: no installer script of the package can run (the user's decision, 2026-12-12).
 
 ### <a name="comm-net-aexplorer_update-novice"></a>AExplorer_Update · Novice
 
