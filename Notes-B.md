@@ -128,6 +128,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="burnit-v1-21-1997-04-08-dns-sw-r-novice"></a>BurnIt v1.21 (1997-04-08)(DnS)(SW-R) · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="game-patch-bbagafix-novice"></a>bbagafix · Novice
 
 BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
