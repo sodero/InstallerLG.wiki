@@ -228,6 +228,10 @@ Install AlphaSound, InstallerLG de3896e. Both end alike with nothing installed. 
 
 Install ABTools, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/Assign (content 6272 -> 6272 bytes); changed System:C/Copy (content 8632 -> 8632 bytes); only in B RAM:Clipboards (dir ----rwed); only in B RAM:Disk.info (728 bytes ----rw-d); only in B RAM:T (dir ----rwed).
 
+### <a name="ami-back-v2-0f-1-novice"></a>Ami-Back v2.0f.1 · Novice
+
+Install Ami-Back, InstallerLG de3896e. Commodore's Installer ran the script with line 107: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="driver-print-amicanprint-novice"></a>AmiCanPrint · Novice
 
 AmiCanPrint/Install-AmiCanPrint, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
