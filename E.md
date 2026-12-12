@@ -113,7 +113,7 @@
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2128 | 1996-06-27 | Unknown |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2136 | 1995-08-21 | 1.0 |
 | Essence Vol 1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#essence-vol-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Essence Vol 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Essence Vol 2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#essence-vol-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [Etale](http://aminet.net/text/show/Etale.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 8668 | 1989-10-20 | Unknown |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2154 | 1998-04-29 | 1.0 |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2122 | 1996-12-27 | Unknown |
