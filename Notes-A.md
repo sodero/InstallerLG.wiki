@@ -648,7 +648,7 @@ Apache-1.3.33_php5/Install_Apache, InstallerLG 45635d4. Both end alike with noth
 
 ### <a name="comm-tcp-apache_1-3-34_os4-novice"></a>Apache_1.3.34_OS4 · Novice
 
-Apache-1.3.34_php5/Install_Apache, InstallerLG de3896e. Both end alike with nothing installed.
+Apache-1.3.34_php5/Install_Apache, InstallerLG 45635d4. Both end alike with nothing installed.
 
 ### <a name="misc-sci-aquasim1_0-novice"></a>AquaSim1_0 · Novice
 

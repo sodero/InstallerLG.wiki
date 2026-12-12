@@ -462,7 +462,7 @@
 | [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 11709 | 2001-07-19 | Unknown |
 | [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 7578 | 1995-06-27 | Unknown |
 | [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-apache_1-3-33_os4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 14172 | 2005-09-07 | 1.3.33 |
-| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-apache_1-3-34_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3100 | 2006-01-19 | 1.3.34 |
+| [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-apache_1-3-34_os4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 3100 | 2006-01-19 | 1.3.34 |
 | [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 12611 | 2000-04-10 | 2.2 |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8150 | 1996-01-30 | Unknown |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7345 | 1997-03-11 | 0.78a |
