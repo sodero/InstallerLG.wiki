@@ -426,7 +426,7 @@ UXFormats/Install_UXFormats, InstallerLG de3896e. Both finish (rc 0) but leave d
 
 ### <a name="comm-mail-sylpheed-novice"></a>sylpheed · Novice
 
-Sylpheed-3.7.0/Install, InstallerLG de3896e. Both end alike with nothing installed.
+Sylpheed-3.7.0/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
 ### <a name="comm-bbs-systeminfo1_2-novice"></a>systeminfo1_2 · Novice
 
