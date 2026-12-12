@@ -54,7 +54,7 @@
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 9885 | 1997-06-24 | Unknown |
 | [AFile_v403](http://aminet.net/biz/dbase/AFile_v403.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 10126 | 1995-06-20 | Unknown |
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 8809 | 1997-05-23 | Unknown |
-| [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9889 | 1997-11-18 | 2.0 |
+| [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 9889 | 1997-11-18 | 2.0 |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9966 | 1997-12-10 | 2.1 |
 | [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 10410 | 1997-12-30 | 2.2 |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8085 | 1993-12-20 | Unknown |
