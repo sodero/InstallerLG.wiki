@@ -107,7 +107,7 @@
 | [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2330 | 2002-10-13 | 1.4 |
 | [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dna2hd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2139 | 1997-12-11 | 0.50 |
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4303 | 1997-04-20 | Unknown |
-| [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 22600 | 2001-07-01 | 4.16 |
+| [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 22600 | 2001-07-01 | 4.16 |
 | [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511ita-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2142 | 1995-09-07 | Unknown |
 | [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511nl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2008 | 1995-07-18 | Unknown |
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511norsk-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2044 | 1995-07-18 | Unknown |
