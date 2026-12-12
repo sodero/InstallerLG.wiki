@@ -561,7 +561,7 @@
 | [amindex](http://aminet.net/util/misc/amindex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-misc-amindex-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3057 | 1998-10-21 | Unknown |
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 10170 | 1998-10-20 | 1.24 |
 | [amirc](http://aminet.net/comm/irc/amirc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-irc-amirc-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 13869 | 2000-06-26 | 3.5 |
-| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2993 | 1998-01-23 | 2.0 |
+| [amirc_real](http://aminet.net/comm/tcp/amirc_real.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2993 | 1998-01-23 | 2.0 |
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-irc-amirsay-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9132 | 2002-05-25 | 6.0 (11.02.2002) |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-c-amis_c-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8822 | 1997-04-08 | 1.21 |
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 13816 | 1997-04-11 | 0.55 |
