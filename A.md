@@ -170,7 +170,7 @@
 | [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 409 | 2026-11-20 | 0.11 |
 | AmiCloud.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [AmiDevIDE](http://aminet.net/dev/misc/AmiDevIDE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 373 | 2026-11-20 | 0.6 |
-| AmiDevIDE.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmiDevIDE.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiDrop](http://aminet.net/comm/net/AmiDrop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 786 | 2026-09-07 | 1.2 |
 | [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 645 | 2026-09-02 | 1.1 |
 | AmiExpress Professional v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
