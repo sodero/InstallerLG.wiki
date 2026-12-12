@@ -69,7 +69,7 @@
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-amos-easylife110_p1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2802 | 1995-04-01 | Unknown |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-c-easyrexxsource-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2164 | 1996-10-05 | Unknown |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2166 | 1996-07-30 | 1.0 |
-| Edge v1.704 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Edge v1.704 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Edge v1.721 (1994-01-31)(Inovatronics)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Edge v1.721 (1994-02-01)(Inovatronics) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-22</sub> | Unknown | 2189 | 2020-04-24 | 2.0 |
