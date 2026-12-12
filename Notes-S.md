@@ -100,7 +100,7 @@ Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's
 
 S:User-Startup differs in the line (startup "Safe" (command ("%s%s%s%s%ld" (tackon dirk safename) PAR1 PAR2 PAR3 PAR4))) adds (line 164). PAR4 is (set PAR4 "") at the start and stays the empty string when the C:MOUNT question is answered No, so "%ld" gets a string. Commodore's Installer 43.3 prints the string's address: "C:Safe1075362322" (0x4018BA12); InstallerLG prints 0: "C:Safe0". The same in two runs of each.
 
-PASS by design (the user's decision 2026-12-12): "%ld" given a string has no defined value; Commodore's Installer 43.3 prints the string's address, which differs from run to run of a different system, InstallerLG prints 0.
+PASS by design (the user's decision 2026-12-12): "%ld" given a string has no defined value; Commodore's Installer 43.3 prints the string's address, an address that depends on where the string happens to be in memory, InstallerLG prints 0.
 
 ### <a name="comm-www-savepage-novice"></a>SavePage · Novice
 
