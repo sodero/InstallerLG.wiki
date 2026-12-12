@@ -175,7 +175,7 @@
 | [Detris](http://aminet.net/game/wb/Detris.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2908 | 2002-06-02 | 3.2beta3 |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2914 | 2021-01-25 | 1.3 |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#mus-misc-deverb10-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2148 | 1995-11-05 | Unknown |
-| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2376 | 1995-02-13 | Unknown |
+| [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2376 | 1995-02-13 | Unknown |
 | [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2842 | 1999-01-30 | 2.9 |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3266 | 1997-12-27 | 1.4 |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondedit1_6-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2333 | 1999-01-30 | Unknown |
