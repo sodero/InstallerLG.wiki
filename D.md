@@ -319,7 +319,7 @@
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3212 | 1997-10-01 | 2.403 |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dragonwarshd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2062 | 1998-06-10 | Unknown |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3163 | 2022-11-03 | 53.9 |
-| [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-term-dreamterm150-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7535 | 1996-04-28 | 1.50 |
+| [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 7535 | 1996-04-28 | 1.50 |
 | [dring](http://aminet.net/comm/misc/dring.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2571 | 2000-01-24 | 1.12 |
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101110-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2083 | 1997-01-14 | Unknown |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2061 | 1997-05-11 | Unknown |
