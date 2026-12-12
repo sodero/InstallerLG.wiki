@@ -262,7 +262,7 @@ AmiCanScan/Install-AmiCanScan, InstallerLG de3896e. Both end alike with nothing 
 
 ### <a name="amihass-os3-0-2-novice"></a>AmiHASS.OS3.0,2 · Novice
 
-AmiHASS/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/AmiHASS-Service.log (content 84 -> 84 bytes).
+AmiHASS/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/AmiHASS-Service.log (content 84 -> 84 bytes). Cause: RAM:T/AmiHASS-Service.log is written by the package's service program, which the script runs; each line starts with the time, which differs. Counted as PASS (the user's decision, 2026-12-12).
 
 ### <a name="amihass-os3-0-3-novice"></a>AmiHASS.OS3.0.3 · Novice
 
