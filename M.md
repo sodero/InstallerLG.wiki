@@ -276,7 +276,7 @@
 | [ModUtils1_27](http://aminet.net/mus/misc/ModUtils1_27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2163 | 1996-02-07 | release 1.27 including ModPlay 2 |
 | [ModePro](http://aminet.net/util/cdity/ModePro.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 8336 | 2001-01-16 | Unknown |
 | [Monalisa10b](http://aminet.net/comm/net/Monalisa10b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2251 | 1994-07-28 | Unknown |
-| Money Matters v3.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Money Matters v3.01 | PASS<br><sub>2026-12-10</sub> | N/A<sup>[*](Notes-M#money-matters-v3-01-novice)</sup> | Unknown | Unknown | | | Unknown |
 | Money Matters v4.02 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Money Matters v4.02 1996 Digita HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Money101b](http://aminet.net/biz/misc/Money101b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-13</sub> | Unknown | 2132 | 1997-08-24 | Unknown |
