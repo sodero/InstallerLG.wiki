@@ -152,7 +152,7 @@
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2292 | 1994-01-27 | Unknown |
 | [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 368 | 2026-12-09 | 0.56 |
 | edgesnap.OS4-MorphOS.0.64 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| edgesnap.OS4.0.55 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| edgesnap.OS4.0.55 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [edgesnap.aarch64-aros](http://aminet.net/util/cdity/edgesnap.aarch64-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-aarch64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 368 | 2026-12-09 | 0.56 |
 | edgesnap.aarch64-aros.0.53 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | edgesnap.aarch64-aros.0.54 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
