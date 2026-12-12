@@ -224,6 +224,10 @@ Install-FinalCalc, InstallerLG 9493985. Both end alike and leave the same result
 
 WB_1.3.3_Update/WB_1.3_Update, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="final-copy-ii-r1-1992-softwood-disk-2-of-3-program-novice"></a>Final Copy II r1 1992 SoftWood Disk 2 of 3 program · Novice
+
+Both stop at the same point and leave the same results (the same 21 files and drawers, alike in both): the script asks with (askdisk) for "FCSystem_2.0", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+
 ### <a name="final-data-r1-novice"></a>Final Data r1 · Novice
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.

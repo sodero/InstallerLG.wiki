@@ -107,7 +107,7 @@
 | Final Calc 19xx - cr Trini Disk 1 of 4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-calc-19xx-cr-trini-disk-1-of-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Calc v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Copy II r1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-copy-ii-r1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Final Copy II r1 1992 SoftWood Disk 2 of 3 program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Final Copy II r1 1992 SoftWood Disk 2 of 3 program | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-copy-ii-r1-1992-softwood-disk-2-of-3-program-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Copy v1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Data r1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Data r1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
