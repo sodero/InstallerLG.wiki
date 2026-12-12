@@ -1,5 +1,9 @@
 Notes for the [V](V) table.
 
+### <a name="driver-other-variousr-novice"></a>VarIOUsr · Novice
+
+Install VarIO, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-edu-verbesregpch13-novice"></a>VerbesRegPch13 · Novice
 
 Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.

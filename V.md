@@ -13,7 +13,7 @@
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2035 | 1995-11-03 | Unknown |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2505 | 1997-11-10 | 3.0 |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2036 | 1996-02-10 | Unknown |
-| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2801 | 2002-12-15 | 37.20 |
+| [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#driver-other-variousr-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2801 | 2002-12-15 | 37.20 |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2514 | 1996-08-30 | Unknown |
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1937 | 1995-05-12 | Unknown |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#misc-edu-verbesregpch13-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2014 | 1996-03-27 | Unknown |
