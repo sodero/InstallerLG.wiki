@@ -537,7 +537,7 @@
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 11901 | 2005-12-30 | 7.2 |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 10395 | 2002-06-16 | Unknown |
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 13166 | 2008-12-31 | 4.6 |
-| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akfaxx-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 12781 | 2007-08-06 | 45.65 |
+| [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akfaxx-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 12781 | 2007-08-06 | 45.65 |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akgif-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 17836 | 2008-12-31 | 45.95 |
 | [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akjfif-dt-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 18861 | 2008-12-31 | 45.95 |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akljpg-dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 13353 | 2007-08-06 | 45.70 |
