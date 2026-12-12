@@ -57,7 +57,7 @@
 | Blacks Editor v1.01 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#blacks-editor-v1-01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10721 | 1997-12-04 | 1.1a |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7551 | 1993-08-17 | Unknown |
-| Blitz Support Suite v2.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Blitz Support Suite v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#blitz-support-suite-v2-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-11-04</sub> | Unknown | 9217 | 1997-05-28 | 2.30 |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 9165 | 1997-03-15 | 1.12 |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#driver-video-blizzardvision_install-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 10127 | 2008-12-05 | 41.19/r70a |
