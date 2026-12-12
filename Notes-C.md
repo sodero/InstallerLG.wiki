@@ -8,6 +8,10 @@ Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installe
 
 ModemUpdate_CanDo/InstallPatch, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="cd32-emulator-novice"></a>CD32-Emulator · Novice
+
+CD32/Make HD Startup, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-misc-cdg001-novice"></a>CDG001 · Novice
 
 Debug_Update/InstallPatch, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
