@@ -248,6 +248,10 @@ HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="final-writer-1996-softwood-disk-1-of-9-novice"></a>Final Writer 1996 Softwood Disk 1 of 9 · Novice
+
+Both stop at the same point and leave the same results (the same 83 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for "Disk 8", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+
 ### <a name="final-writer-97-1997-05-softwood-de-novice"></a>Final Writer 97 (1997-05)(SoftWood)(DE) · Novice
 
 Both stop at the same point and leave the same results (the same 112 files and drawers, alike in both): the script asks with (askdisk) for "Diskette 3", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.

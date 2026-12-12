@@ -113,7 +113,7 @@
 | Final Data r1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Data r2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Data r3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| Final Writer 1996 Softwood Disk 1 of 9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Final Writer 1996 Softwood Disk 1 of 9 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-1996-softwood-disk-1-of-9-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Final Writer 19xx - Disk 1 of 9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Writer 97 (1997-03)(SoftWood)(US) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Final Writer 97 (1997-05)(SoftWood)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-97-1997-05-softwood-de-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
