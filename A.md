@@ -141,7 +141,7 @@
 | [AWeb_APL34_full_060](http://aminet.net/comm/www/AWeb_APL34_full_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_apl34_full_060-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2902 | 2020-07-25 | 3.4APL |
 | [AWeb_APL34_full_MOS](http://aminet.net/comm/www/AWeb_APL34_full_MOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2614 | 2020-07-25 | 3.4APL |
 | [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4063 | 2023-05-03 | 2.20 |
-| AccessX v2.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#accessx-v2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| AccessX v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#accessx-v2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AccuPoint - WACOM Edition v37.20 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 530 | 2026-08-30 | 1.0 |
 | Alpha Accounts v1.1 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-A#alpha-accounts-v1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
