@@ -253,7 +253,7 @@
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2412 | 2002-03-11 | 0.91 |
 | DosControl v4.0 | PASS<sup>[*](Notes-D#doscontrol-v4-0-syntax)</sup><br><sub>2026-12-12</sub> | N/A | N/A | N/A | | | Unknown |
 | DosControl v5.0f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| DosControl v5.1c | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| DosControl v5.1c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DosControl v5.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | DosControl v6.0m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-doscontrol60-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4673 | 2001-06-03 | 6.0m |
