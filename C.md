@@ -271,7 +271,7 @@
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cgxv42_r1-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8524 | 1999-03-17 | Unknown |
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7352 | 1997-08-12 | 1.24 (revised and bugs free) |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 6934 | 1996-10-04 | 1.5 |
-| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2570 | 2001-09-09 | 3.741 |
+| [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2570 | 2001-09-09 | 3.741 |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-edit-civhack-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9561 | 1999-04-12 | Unknown |
 | [civman](http://aminet.net/game/patch/civman.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2060 | 1994-06-03 | Unknown |
 | [clamiga](http://aminet.net/dev/basic/clamiga.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 917 | 2026-08-12 | 0.6 |
