@@ -300,6 +300,8 @@ Install dCN!ViewLog v1.o, InstallerLG 2e47acd. Both end alike with nothing insta
 
 (copyfiles (source #sourcedir) (dest #destdir) ...) (line 122) copies to FAME:Doors, and the rig has no FAME: (the FAME BBS). Both Installers put up "Please insert volume FAME", which the rig answers with Cancel. Commodore's Installer 43.3 takes the Cancel as a failed copy and stops with an error (rc 20): "COPYFILES: Couldn't create directory 'FAME:Doors' in line 122". InstallerLG puts the requester up again after the Cancel; after the second Cancel the Amiga stops answering the rig (RigCtl, no screen after that), and the run times out (100 s). The same on 7c4dce4 and de3896e.
 
+dCN!mULTiTOP/Install dCN!mULTiTOP, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 122.".
+
 ### <a name="comm-bbs-dcn_z20-novice"></a>dCN_Z20 · Novice
 
 dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 102.".
