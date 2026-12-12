@@ -176,6 +176,10 @@ Install, InstallerLG de3896e. Both end alike and leave the same results. Commodo
 
 gb_mac/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gb_mac_ISO-8859-15" in line 5.".
 
+### <a name="dev-gcc-gcc270-readme-novice"></a>gcc270-readme · Novice
+
+Both stop at the same point and leave the same results (nothing installed): the script's SelectLHAProgram loops until an (askfile) names a file that exists. At Novice the askfile is not shown and gives its default "LhA", which does not exist relative to the script's drawer, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+
 ### <a name="text-dtp-ghostscriptinstaller-novice"></a>ghostscriptinstaller · Novice
 
 GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Ghostscript (dir ----rwed); changed System:S/user-startup (content 1276 -> 1473 bytes); only in B assign gs870: System:Ghostscript; only in B assign gs: System:Ghostscript. Cause, most likely: the script uses (back (retrace)) and (trace), e.g. line 297, (MESSAGE #bad-installer2 (BACK (RETRACE)) (ALL)), shown because @installer-author is not "Guido Mersmann". Commodore's Installer 43.3 does not have (back), (trace) or (retrace), which came with later Installers, so it stops at the first; InstallerLG has them and installs. Counted as PASS (the user's decision, 2026-12-12).

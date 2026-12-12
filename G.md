@@ -117,7 +117,7 @@
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-other-gagedrv_demo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2610 | 1994-09-22 | Unknown |
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2269 | 1998-03-16 | 3.0.2 |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-input-gb_mac-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 8307 | 2006-03-19 | 1.1a |
-| [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8997 | 1995-09-02 | Unknown |
+| [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gcc-gcc270-readme-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 8997 | 1995-09-02 | Unknown |
 | [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 8492 | 1993-03-19 | Unknown |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 6644 | 2017-05-12 | 1.4 |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 3174 | 1998-03-16 | 4.16 |
