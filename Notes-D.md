@@ -12,6 +12,10 @@ dcn!msgscan/INSTALL, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 Both stop at the same point with the same files (apart from the case of some icon names, which the rig does not count: Dev.Guide.info and Dev.GUIDE.info). During the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the run times out (100 s).
 
+### <a name="dctv-v1-1b-novice"></a>DCTV v1.1b · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:DCTV/DCTV.info (content 1158 -> 1154 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
 ### <a name="comm-misc-ddaemonkey-novice"></a>DDaemonKey · Novice
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
