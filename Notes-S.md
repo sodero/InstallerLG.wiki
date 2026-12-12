@@ -18,7 +18,13 @@ sgrab1.18pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/C
 
 ### <a name="comm-fido-shelter275-novice"></a>SHELTER275 · Novice
 
-Install-RFH, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.".
+This package has several install scripts and none is the main one: each of its 3 scripts runs on its own (the user, 2026-12-12): Install-GenMailer, Install-RFH, XPRS/Install-XPRS. The cell is PASS only when every one is PASS.
+
+Part 1 of 3, Install-GenMailer: PASS. Install-GenMailer, InstallerLG 45635d4. Both end alike and leave the same results.
+
+Part 2 of 3, Install-RFH: PASS. Install-RFH, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.".
+
+Part 3 of 3, XPRS/Install-XPRS: PASS. Both end alike and leave the same results.
 
 ### <a name="comm-tcp-smsmastermui-novice"></a>SMSMasterMUI · Novice
 
