@@ -102,7 +102,7 @@
 | Lupa.OS3.1.1.11 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-L#lupa-os3-1-1-11-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Lupa.OS3.1.1.6 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-6-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Lupa.OS3.1.1.7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-7-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Lupa.OS3.1.1.9 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-L#lupa-os3-1-1-9-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
+| Lupa.OS3.1.1.9 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-9-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2107 | 2002-08-06 | 1.1 |
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7781 | 2022-05-01 | 1.01 |
 | [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2321 | 1994-09-16 | Unknown |
