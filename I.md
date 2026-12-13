@@ -81,7 +81,7 @@
 | Image2PDF_OS3_2.8 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Image2PDF_OS3_FPU](http://aminet.net/util/conv/Image2PDF_OS3_FPU.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1872 | 2026-12-04 | 2.12 |
 | [Image2PDF_OS4](http://aminet.net/util/conv/Image2PDF_OS4.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2952 | 2026-12-04 | 2.12 |
-| Image2PDF_OS4_2.8 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Image2PDF_OS4_2.8 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | ImageDesk v1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ImageDesk v1.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ImageDesk304](http://aminet.net/gfx/misc/ImageDesk304.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2375 | 1996-06-17 | Unknown |
