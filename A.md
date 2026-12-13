@@ -529,7 +529,7 @@
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-advlite20beta5-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9583 | 2000-05-11 | 2.0 |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9572 | 1999-11-28 | 2.0 |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 9924 | 2000-07-05 | 2.0 |
-| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-advlite20b8-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9722 | 2000-10-04 | 2.0 |
+| [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 9722 | 2000-10-04 | 2.0 |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-21</sub> | Unknown | 10462 | 1998-01-26 | Unknown |
 | [afind](http://aminet.net/util/misc/afind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-misc-afind-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 11998 | 2003-04-27 | Unknown |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9487 | 1994-07-25 | Unknown |
