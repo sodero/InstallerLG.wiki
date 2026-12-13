@@ -124,7 +124,7 @@
 | Final Writer r4 (1995-08)(SoftWood)(US) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-r4-1995-08-softwood-us-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Final Writer r5.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-r5-03-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Final Writer r5.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-r5-05-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Final Writer v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Final Writer v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-v2-1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Final Writer v2.1 Sample Fonts | PASS<br><sub>2026-12-10</sub> | Unknown<sup>[*](Notes-F#final-writer-v2-1-sample-fonts-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Final Writer v2.B | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-wb-finalexe-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2225 | 1997-10-02 | Unknown |
