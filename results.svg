@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="246" viewBox="0 0 780 246" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-13 01:49</title>
-<desc id="d">Novice: 2,942 PASS, 4 FAIL, 1 N/A, 1,933 Unknown. Average: 854 PASS, 1 FAIL, 0 N/A, 4,025 Unknown. Expert: 0 PASS, 0 FAIL, 0 N/A, 4,880 Unknown. 16 tests/h (up from 10), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-13 01:49.</desc>
+<title id="t">Test results, 2026-12-13 01:51</title>
+<desc id="d">Novice: 2,942 PASS, 4 FAIL, 1 N/A, 1,933 Unknown. Average: 854 PASS, 1 FAIL, 0 N/A, 4,025 Unknown. Expert: 0 PASS, 0 FAIL, 0 N/A, 4,880 Unknown. 17 tests/h (up from 10), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-13 01:50.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -19,12 +19,12 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="245" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-13 01:49</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-13 01:51</text>
 <polygon points="750.5,26.8 759.5,26.8 755.0,34.2" class="FAIL"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,34.2 639.5,34.2 635.0,26.8" class="PASS"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">16</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">17</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="90" r="7" class="PASS"/>
 <path d="M466.5 90.2 L469.0 92.7 L473.5 87.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>

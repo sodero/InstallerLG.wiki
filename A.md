@@ -531,7 +531,7 @@
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 9924 | 2000-07-05 | 2.0 |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 9722 | 2000-10-04 | 2.0 |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-21</sub> | Unknown | 10462 | 1998-01-26 | Unknown |
-| [afind](http://aminet.net/util/misc/afind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-misc-afind-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 11998 | 2003-04-27 | Unknown |
+| [afind](http://aminet.net/util/misc/afind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 11998 | 2003-04-27 | Unknown |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9487 | 1994-07-25 | Unknown |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 25082 | 2008-12-04 | 4.18 |
 | [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 11901 | 2005-12-30 | 7.2 |
