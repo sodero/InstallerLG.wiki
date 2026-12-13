@@ -454,6 +454,10 @@ Both stop at the same point with nothing installed. The update asks for the Cybe
 
 CivHackV4/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CivHack" in line 74.".
 
+### <a name="dev-basic-clamiga-novice"></a>clamiga · Novice
+
+Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources); it runs from where it is unpacked. Its clamiga-0.6.0/lib/quicklisp-install.lisp is a Lisp source, loaded inside clamiga to fetch Quicklisp, not an installer script. N/A (the user's decision, 2026-12-13), as clamiga 0.11.0 and amilisp.
+
 ### <a name="dev-lang-clamiga-novice"></a>clamiga · Novice
 
 Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources). On 43.3 the test machine ran clamiga-0.11.0/lib/quicklisp-install.lisp, a Lisp source, under both Installers: Commodore's parser refused it, InstallerLG installed nothing. N/A (the user's decision, 2026-12-13).
