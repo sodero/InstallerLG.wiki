@@ -188,6 +188,10 @@ Install-CINEMA-HD, InstallerLG 7373e1d. Both end alike with nothing installed. C
 
 Install-CINEMA-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="maxoncad-v2-5-novice"></a>MaxonCAD v2.5 · Novice
+
+Install_MCA2.5, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Beispiele/.info (98 bytes ----rwed); only in A Work:Rahmen/.info (68 bytes ----rwed).
+
 ### <a name="disk-cdrom-megasearch101-novice"></a>MegaSearch101 · Novice
 
 MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
