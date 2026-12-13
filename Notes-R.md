@@ -50,6 +50,10 @@ Install, InstallerLG 0092bb1. Both end alike and leave the same results.
 
 Ref3install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 979 bytes). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 284.".
 
+### <a name="reflections-v3-06-novice"></a>Reflections v3.06 · Novice
+
+Ref3install, InstallerLG 3de4d57. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 987 bytes). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 224.".
+
 ### <a name="gfx-3d-reflections4de-novice"></a>Reflections4De · Novice
 
 Ref4Demo/Ref4_Demo-Installation, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REF4_Demo:AMIGA/lhex" in line 129.".
