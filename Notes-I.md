@@ -142,6 +142,10 @@ Part 6 of 7, InstallerNG/examples/stringformat.installer: PASS. InstallerNG/exam
 
 Part 7 of 7, InstallerNG/examples/sysinfo.installer: PASS. InstallerNG/examples/sysinfo.installer, InstallerLG 45635d4. Both end alike with nothing installed.
 
+### <a name="interbase-pro-novice"></a>InterBase Pro · Novice
+
+Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="dev-obero-interfaces3_6-novice"></a>Interfaces3_6 · Novice
 
 compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
