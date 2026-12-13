@@ -28,7 +28,7 @@
 | [PDPro1_0b](http://aminet.net/util/pack/PDPro1_0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2071 | 1995-01-09 | Unknown |
 | [PED-PhrCmp](http://aminet.net/text/edit/PED-PhrCmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-edit-ped-phrcmp-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2168 | 1996-07-08 | 1.2 |
 | PEGGER v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pegger-v1-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| PEGGER v2.06 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-P#pegger-v2-06-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
+| PEGGER v2.06 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pegger-v2-06-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [PEInstaller](http://aminet.net/comm/thor/PEInstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-thor-peinstaller-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6871 | 1996-11-21 | Unknown |
 | [PFS2_4142](http://aminet.net/disk/misc/PFS2_4142.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-misc-pfs2_4142-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2226 | 1998-11-17 | Unknown |
 | [PFS3_5153](http://aminet.net/disk/misc/PFS3_5153.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-misc-pfs3_5153-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3964 | 1999-11-20 | Unknown |
