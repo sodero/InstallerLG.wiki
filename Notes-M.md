@@ -164,6 +164,10 @@ Both stop at the same point and leave the same results: the script's P_ReplaceIn
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="maxon-c-light-v3-00-0-novice"></a>Maxon C++ Light v3.00.0 · Novice
+
+INSTALL-MaxonC++-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DDX:MCPP" in line 252.".
+
 ### <a name="disk-cdrom-megasearch101-novice"></a>MegaSearch101 · Novice
 
 MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
