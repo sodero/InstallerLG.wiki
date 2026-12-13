@@ -318,7 +318,7 @@ Not judged: the run of 2026-12-13 17:1x started A and B from different systems (
 
 ### <a name="music-x-v2-0-novice"></a>Music-X v2.0 · Novice
 
-Install Music-X, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Devs/DOSDrivers/VNC (270 bytes ----rwed); only in B System:Devs/DOSDrivers/VNC.info (2431 bytes ----rwed); only in B System:Devs/DOSDrivers/VNR (262 bytes ----rwed); only in B System:Devs/DOSDrivers/VNR.info (2431 bytes ----rwed); changed System:S/user-startup (content 896 -> 1868 bytes); only in B System:S/user-startup.off (509 bytes ----rwed); only in B RAM:Disk.info (728 bytes ----rw-d); only in B assign Vim: Work:Vim/runtime; only in A assign PIPE: RAM CON RAW SER; only in A assign PAR: PRT DH0 DF0 CC0; and 7 more.
+Not judged: the run of 2026-12-13 17:1x started A and B from different systems (the rig's test copy of AmigaOS 3.9 was being changed); its FAIL is withdrawn and the row is queued for a rerun.
 
 ### <a name="util-wb-mymenu-novice"></a>MyMenu · Novice
 
