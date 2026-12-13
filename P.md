@@ -160,7 +160,7 @@
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-15</sub> | Unknown | 2158 | 1995-10-31 | V1.0 |
 | Power Player v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8277 | 1997-12-24 | Unknown |
-| PowerCache v37.104 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PowerCache v37.104 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2114 | 1999-02-02 | 1.31 |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2680 | 1993-09-24 | Unknown |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2041 | 1996-11-17 | Unknown |
