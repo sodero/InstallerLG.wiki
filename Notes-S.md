@@ -256,6 +256,10 @@ Sound isn't supported.
 
 Smartindent/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
+### <a name="sound-probe-v1-76-novice"></a>Sound Probe v1.76 · Novice
+
+Install-Soundprobe, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Soundprobe/Samples/TangRhapsody.IFF (514316 bytes ----rwed).
+
 ### <a name="comm-www-southtyrolanim-novice"></a>SouthTyrolAnim · Novice
 
 SouthTyrolAnim/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
