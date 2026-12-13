@@ -167,7 +167,7 @@
 | [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2125 | 1999-10-14 | V1.01a |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 4180 | 1999-03-19 | Unknown |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3503 | 1994-02-11 | Unknown |
-| PowerTablet Driver for Genius Newsketch v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PowerTablet Driver for Genius Newsketch v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0d | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
