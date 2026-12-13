@@ -116,7 +116,7 @@
 | Photogenics v1.1 rev 1.177 Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Photogenics v1.1a rev 1.179 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Photogenics v1.2 rev 1.252 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Photogenics v1.2a rev 1.307 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Photogenics v1.2a rev 1.307 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Photogenics v2.0a rev 1.338 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PicBoot-Prefs](http://aminet.net/gfx/misc/PicBoot-Prefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2154 | 1995-11-12 | Unknown |
 | [PicConvert](http://aminet.net/gfx/conv/PicConvert.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2920 | 1997-05-26 | Unknown |
