@@ -86,7 +86,7 @@ InstallerFX/Examples/InstallerFX Example, InstallerLG 0092bb1. Commodore's Insta
 
 ### <a name="util-sys-installerlg-i386-aros-novice"></a>InstallerLG.i386-aros · Novice
 
-Install, InstallerLG de3896e. Line 8 is (effect "center" 'horizontal' $00222222 $00eeeeee): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 8." (on the screen: its log has no line yet) and installs nothing. InstallerLG runs it and the rest of the script and installs (changed System:C/installer (content 109956 -> 686924 bytes)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+Install, InstallerLG 7373e1d. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-m68kamigaos-novice"></a>InstallerLG.m68kamigaos · Novice
 
