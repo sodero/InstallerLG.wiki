@@ -337,7 +337,7 @@
 | [ps3d](http://aminet.net/text/dtp/ps3d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-ps3d-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1863 | 2023-05-08 | Unknown |
 | [psxport-user](http://aminet.net/driver/input/psxport-user.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2317 | 2021-07-06 | 2.1 |
 | [pt14l](http://aminet.net/text/tex/pt14l.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2246 | 1996-02-07 | Unknown |
-| ptable.OS3.v20261115 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ptable.OS3.v20261115 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | ptable.v20261115.OS3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ptable.v20261127](http://aminet.net/util/libs/ptable.v20261127.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 157 | 2026-11-27 | 20261127 |
 | [ptplay_tnplug](http://aminet.net/mus/play/ptplay_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-play-ptplay_tnplug-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2564 | 2012-08-06 | 1.4 |
