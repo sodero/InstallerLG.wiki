@@ -555,7 +555,7 @@
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-06</sub> | Unknown | 9500 | 1998-06-24 | 0.7 |
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10148 | 2000-01-02 | 1.86 |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiconnect-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 11894 | 1995-12-17 | Unknown |
-| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 10085 | 2001-12-30 | 2.2 |
+| [amigancp](http://aminet.net/comm/misc/amigancp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 10085 | 2001-12-30 | 2.2 |
 | [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 8367 | 2000-07-06 | 1.71 |
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6889 | 1995-04-01 | Unknown |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-misc-amindex-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3057 | 1998-10-21 | Unknown |
