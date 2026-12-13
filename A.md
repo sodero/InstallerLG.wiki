@@ -190,7 +190,7 @@
 | [AmiNotis](http://aminet.net/util/wb/AmiNotis.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 205 | 2026-12-01 | 0.2 |
 | AmiNotis.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 403 | 2026-11-20 | 0.11 |
-| AmiOwnCloud.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AmiOwnCloud.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiowncloud-os3-0-10-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#comm-net-amirocket-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 822 | 2026-12-01 | 0.3 |
 | AmiRocket.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amirocket-os3-0-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiRocket.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amirocket-os3-0-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
