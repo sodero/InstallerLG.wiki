@@ -92,6 +92,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both stop at the same point and leave the same results (the same 360 files and drawers, alike in both): both stay at the step that unpacks the sample objects: the program the script runs to unpack does not return, until the rig's timeout.
 
+### <a name="caligari-v2-1-1992-04-octree-software-novice"></a>Caligari v2.1 (1992-04)(Octree Software) · Novice
+
+2.0_Install, InstallerLG 7373e1d. Both stop at the same request: the script asks for a newly formatted floppy under a name of its own, which the rig cannot give (Commodore's asks again after Proceed, InstallerLG waits in Retry/Skip/Abort); both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
+
 ### <a name="caligari-v2-4-19xx-aga-disk-1-of-3-hd-novice"></a>Caligari v2.4 19xx - AGA Disk 1 of 3 HD · Novice
 
 Both stop at the same point and leave the same results (the same 13 files and drawers, alike in both): the script asks with (askdisk) for a program disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
