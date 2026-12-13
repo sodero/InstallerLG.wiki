@@ -438,6 +438,10 @@ MP3-2-HTML/Install_English, InstallerLG d4ad6bc. Both end alike with nothing ins
 
 MP3-2-HTML/Install_Deutsch, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 20.".
 
+### <a name="util-cdity-mpls_v1_4_demo-novice"></a>mpls_v1_4_demo · Novice
+
+MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG e467770. Both end alike and leave the same results.
+
 ### <a name="util-cdity-mplspatch_1_85-syntax"></a>mplspatch_1_85 · Syntax
 
 Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on. The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
