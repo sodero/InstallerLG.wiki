@@ -158,6 +158,10 @@ Install InterSpread, InstallerLG 7373e1d. Both end alike with nothing installed.
 
 Install InterTalk, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="intertalk-v1-04-novice"></a>InterTalk v1.04 · Novice
+
+INSTALL INTERTALK, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.".
+
 ### <a name="dev-obero-interfaces3_6-novice"></a>Interfaces3_6 · Novice
 
 compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
