@@ -46,7 +46,7 @@ BFAv2.0/Mod.install, InstallerLG 5ceeee5. The script copies into Work:Data, a dr
 
 ### <a name="game-data-fs_bforsol-novice"></a>FS_BForSol · Novice
 
-BattleForSol/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000): (effect) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/BattleForSol.fsm (42492 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/BattleForSol.guide (1688 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
+BattleForSol/Mod.install, InstallerLG 5ceeee5. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/BattleForSol.fsm (42492 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/BattleForSol.guide (1688 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
 ### <a name="game-data-fs_black_h-novice"></a>FS_Black_H · Novice
 
