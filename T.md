@@ -142,7 +142,7 @@
 | [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2397 | 1998-02-06 | 1.5 |
 | [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2304 | 1997-06-03 | Unknown |
 | Twist v1.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Twist2 v2.08 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Twist2 v2.08 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Twist2 v2.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Twist3 v3.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2457 | 1995-07-13 | Unknown |
