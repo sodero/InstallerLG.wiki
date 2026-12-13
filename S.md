@@ -174,7 +174,7 @@
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-12</sub> | Unknown | 3924 | 2001-01-08 | 3.32 |
 | Siegfried AWAC v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Siegfried AWAC v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Siegfried Alpha v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Siegfried Alpha v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Siegfried Antivirus Professional v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Siegfried Antivirus Professional v1.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Siegfried Antivirus Professional v1.4 1995-08-03 Siegfried Soft DE de-en | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
