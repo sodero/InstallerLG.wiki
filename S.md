@@ -119,7 +119,7 @@
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2225 | 2000-02-24 | 1.0.0 |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-18</sub> | Unknown | 2179 | 1994-04-27 | Unknown |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-strat-schlachtfeld-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2364 | 1999-02-01 | 2 |
-| Schreibmaschine v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Schreibmaschine v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-dbase-scion508-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2750 | 1999-02-22 | 5.08 |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2083 | 1998-02-14 | 39.2 |
 | [ScionsPreview2](http://aminet.net/game/demo/ScionsPreview2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2550 | 1997-02-14 | Unknown |
