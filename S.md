@@ -50,7 +50,7 @@
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 1844 | 1995-10-24 | Unknown |
 | [SOpt](http://aminet.net/dev/basic/SOpt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2478 | 1997-09-17 | 2.28 |
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2378 | 1998-02-21 | 1.01 |
-| SPIMasterBus Installer v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| SPIMasterBus Installer v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | SPIMasterBus Installer v1.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2410 | 1997-08-16 | Unknown |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-splaylib31-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2357 | 1994-12-02 | Unknown |
