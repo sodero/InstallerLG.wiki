@@ -172,6 +172,10 @@ INSTALL-MaxonC++-HD, InstallerLG 7373e1d. Both end alike with nothing installed.
 
 INSTALL-MaxonC++, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/rct.library (88292 bytes ----rwed); only in B System:S/.info (2811 bytes ----rwed); only in B System:S/MaxonC++.config (859 bytes ----rwed); only in B System:S/rctfiler.conf (582 bytes ----rwed); changed System:S/user-startup (content 1868 -> 1954 bytes); only in B Work:MCPP/AREXX (dir ----rwed); only in B Work:MCPP/AREXX.info (2811 bytes ----rwed); only in B Work:MCPP/AREXX/CmdShell.ed (1781 bytes ----rwed); only in B Work:MCPP/AREXX/loadall.ed (497 bytes ----rwed); only in B Work:MCPP/AREXX/StripCom.ed (96 bytes ----rwed); and 586 more. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 160.".
 
+### <a name="maxon-cinema-4d-professional-v2-1-demo-1995-maxon-computer-novice"></a>Maxon Cinema 4D Professional v2.1 (demo) (1995)(MAXON Computer) · Novice
+
+Install-Cinema4D-Demo, InstallerLG 7373e1d. Commodore's Installer ran the script with line 97: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="disk-cdrom-megasearch101-novice"></a>MegaSearch101 · Novice
 
 MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
