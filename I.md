@@ -158,7 +158,7 @@
 | [Installer](http://aminet.net/util/misc/Installer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 12990 | 2007-03-24 | 43.3 |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 13115 | 2011-06-03 | 1.37 |
 | InterBase Pro | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#interbase-pro-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| InterBase v1.02 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| InterBase v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#interbase-v1-02-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | InterBase v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InterChange Plus v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InterSpread Pro v1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
