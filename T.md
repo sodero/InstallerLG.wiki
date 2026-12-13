@@ -61,7 +61,7 @@
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#biz-dbase-telexpress2xs-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2741 | 2005-12-13 | Unknown |
 | [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2041 | 1994-08-30 | Unknown |
 | TeleGazeta v1.39 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-39-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| TeleGazeta v1.57 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| TeleGazeta v1.57 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-57-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | TeleGazeta v1.59 beta | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | TeleGazeta v2.04 test | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2327 | 2003-11-09 | 1.0 |
