@@ -317,7 +317,7 @@
 | Multi File Zoo Randomizer | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#multi-file-zoo-randomizer-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Multi Icons v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2024 | 1996-10-04 | Unknown |
-| MultiConnect v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MultiConnect v1.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-M#multiconnect-v1-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | MultiLayer v1.730 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MultiPred-Demo](http://aminet.net/misc/misc/MultiPred-Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1909 | 1994-11-30 | 1.1 |
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 5875 | 2011-04-30 | 1.71 |
