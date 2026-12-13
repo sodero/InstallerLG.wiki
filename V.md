@@ -30,7 +30,7 @@
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2475 | 1999-07-06 | 3.69.1 |
 | [Viaduct_FR](http://aminet.net/misc/emu/Viaduct_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 871 | 2026-03-30 | 1.5 |
 | Video Backup System v3.0 (1994-09-07)(Lyppens Software Productions)(PAL) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Video Backup System v3.0 (1995-01-22)(Lyppens Software Productions)(PAL) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Video Backup System v3.0 (1995-01-22)(Lyppens Software Productions)(PAL) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Video Backup System v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Video Toaster v4.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Video Toaster v4.3 Bundle Pack | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
