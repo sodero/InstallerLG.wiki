@@ -64,6 +64,10 @@ ImageStudioPch/InstallPatch, InstallerLG d4ad6bc. Both end alike with nothing in
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ImageStudio_1:" in line 72.".
 
+### <a name="infonexus-v2-2-novice"></a>Infonexus v2.2 · Novice
+
+Install-InfoNexus, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:InfoNexus/InfoNexus.info (content 2470 -> 2474 bytes).
+
 ### <a name="util-dopus-install-o55cd-novice"></a>Install-O55CD · Novice
 
 InstallOpus/InstallOpus, InstallerLG 0812e2e. Both end alike with nothing installed.
