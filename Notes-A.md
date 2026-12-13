@@ -418,6 +418,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
 
+### <a name="asimcdfs-v2-0-1994-03-30-asimware-innovations-novice"></a>AsimCDFS v2.0 (1994-03-30)(Asimware Innovations) · Novice
+
+Install-AsimCDFS, InstallerLG 7373e1d. Both stop at the same point: the script asks whether to use the package's SCSI inquiry tool to find the CD-ROM drive, and with the tool's window open over it the question waits; both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
+
 ### <a name="asimcdfs-v2-0-1994-07-11-asimware-innovations-novice"></a>AsimCDFS v2.0 (1994-07-11)(Asimware Innovations) · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
