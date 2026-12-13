@@ -10,7 +10,7 @@
 | [SCANdalItaCat](http://aminet.net/driver/other/SCANdalItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2107 | 2025-05-17 | 1.0 |
 | SCSI Tool Disk v1.3 (1995-05)(Phase 5)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | SCSI Tool Disk v1.3 (1996-04)(Phase 5)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| SCSI Tool Disk v2.2b (1997-01-10)(Phase 5)(DE)(de-en) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| SCSI Tool Disk v2.2b (1997-01-10)(Phase 5)(DE)(de-en) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | SCSI Tool Disk v2.2b (1997-01-17)(Phase 5)(DE)(de-en) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | SCSI Tool Disk v2.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3032 | 2026-11-11 | 1.1 |
