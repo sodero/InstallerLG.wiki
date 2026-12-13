@@ -94,6 +94,10 @@ NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing
 
 NovaDock/Install-NovaDock, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="novadock-os3-0-6-novice"></a>novadock.OS3.0.6 · Novice
+
+NovaDock/Install, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:NovaDock/Themes/MacModern/Images/BackdropLeft.iff (722 bytes ----rwed).
+
 ### <a name="util-dtype-nsbmp_dt-novice"></a>nsbmp_dt · Novice
 
 nsbmp_dt/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
