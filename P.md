@@ -109,7 +109,7 @@
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2420 | 1997-04-14 | 5.57 |
 | [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 412 | 2026-05-01 | 47.1 |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-show-photofolio1_2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2252 | 1999-10-14 | Unknown |
-| PhotoWorkX v1.71 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PhotoWorkX v1.71 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-photocraft_m68k_1-0_rc2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 673 | 2026-11-02 | Unknown |
 | Photogenics v1.0 rev 1.161 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Photogenics v1.1 rev 1.177 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
