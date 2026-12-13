@@ -219,7 +219,7 @@
 | [fpc-3.2.2-ppc-amiga](http://aminet.net/dev/lang/fpc-3.2.2-ppc-amiga.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2859 | 2021-05-23 | 3.2.2 |
 | [fpc-3.2.2-ppc-morphos](http://aminet.net/dev/lang/fpc-3.2.2-ppc-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2837 | 2021-05-23 | 3.2.2 |
 | [fpc-install.3.2.m68k](http://aminet.net/dev/lang/fpc-install.3.2.m68k.lha) | Unknown | Unknown | PASS<br><sub>2020-06-29</sub> | Unknown | | | Unknown |
-| fpc-install.3.2.m68k_320 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| fpc-install.3.2.m68k_320 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | Unknown | Unknown | PASS<br><sub>2020-06-29</sub> | Unknown | | | Unknown |
 | fpc-install.3.2.ppc-ami_320 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | Unknown | Unknown | PASS<br><sub>2019-12-27</sub> | Unknown | | | Unknown |
