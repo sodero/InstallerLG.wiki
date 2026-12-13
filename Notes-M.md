@@ -276,6 +276,10 @@ zOOrANDOMIZER Install, InstallerLG e467770. Both end alike and leave the same re
 
 MultiConnect-Install, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:MultiConnect/Bretter/Amiga/AnonymBrett/Daten (content 43 -> 43 bytes); changed System:MultiConnect/Bretter/Amiga/AnonymBrett/Informationen (content 114 -> 114 bytes); changed System:MultiConnect/Bretter/Amiga/AnonymBrett/Inhalt/16.08.1989-13·23·04 (content 592 -> 592 bytes); changed System:MultiConnect/Bretter/Amiga/Batch (content 44 -> 44 bytes); changed System:MultiConnect/Bretter/Amiga/BrettImageDemo/Daten (content 42 -> 42 bytes); changed System:MultiConnect/Bretter/Amiga/BrettImageDemo/Informationen (content 158 -> 158 bytes); changed System:MultiConnect/Bretter/Amiga/BrettImageDemo/Inhalt/16.08.1989-13·22·29 (content 592 -> 592 bytes); changed System:MultiConnect/Bretter/Amiga/Hardware/Batch (content 48 -> 48 bytes); changed System:MultiConnect/Bretter/Amiga/Hardware/Daten (content 42 -> 42 bytes); changed System:MultiConnect/Bretter/Amiga/Hardware/Informationen (content 114 -> 114 bytes); and 29 more.
 
+### <a name="multilayer-v1-730-novice"></a>MultiLayer v1.730 · Novice
+
+Install-MultiLayer, InstallerLG e467770. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 55.".
+
 ### <a name="util-wb-mymenu-novice"></a>MyMenu · Novice
 
 MyMenu.Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
