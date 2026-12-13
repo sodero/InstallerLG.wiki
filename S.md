@@ -103,7 +103,7 @@
 | Scala MPEG Decoder MD100 EX | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Scala Multimedia MM200 v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Scala Multimedia MM300 (1993)(Scala AS) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-multimedia-mm300-1993-scala-as-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Scala Multimedia MM300 (1993)(Scala AS)(NO) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Scala Multimedia MM300 (1993)(Scala AS)(NO) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-multimedia-mm300-1993-scala-as-no-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Scala Multimedia MM400 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2147 | 2003-02-23 | 3.1 |
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 5302 | 2000-04-19 | 1.2b |
