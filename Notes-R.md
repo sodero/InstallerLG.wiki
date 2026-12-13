@@ -48,7 +48,7 @@ Install, InstallerLG 0092bb1. Both end alike and leave the same results.
 
 ### <a name="reflections-v3-05-novice"></a>Reflections v3.05 · Novice
 
-Ref3install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 979 bytes). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 284.".
+Ref3install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 979 bytes). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 284.". Cause: the script's last step, a (textfile) that appends the REF3: assign to S:user-startup, has (confirm) with a variable the script never sets; Commodore's Installer stops there before writing, InstallerLG takes the unset value, appends the assign and finishes. Everything else is the same. An unset variable where Commodore's Installer wants a value: PASS by design (the user's decisions, 2026-12-08, 2026-12-12 and 2026-12-13).
 
 ### <a name="reflections-v3-06-novice"></a>Reflections v3.06 · Novice
 
