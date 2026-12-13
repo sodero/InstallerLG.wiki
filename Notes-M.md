@@ -284,6 +284,10 @@ Install-MultiLayer, InstallerLG e467770. Commodore's Installer ran the script wi
 
 Install.MultitudinousV4.0, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 1868 -> 896 bytes); only in A RAM:Disk.info (728 bytes ----rw-d); only in A assign Vim: Work:Vim/runtime; only in A assign KRAW: KCON PIPE RAM CON; only in A assign RAW: SER PAR PRT DH0; only in A assign DF0: CC0 DH1 DH2 DH3; only in A assign DH4: ; only in B assign PIPE: RAM CON RAW SER; only in B assign PAR: PRT DH0 DF0 CC0; only in B assign DH1: DH2 DH3 DH4.
 
+### <a name="music-x-v2-0-novice"></a>Music-X v2.0 · Novice
+
+Install Music-X, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Devs/DOSDrivers/VNC (270 bytes ----rwed); only in B System:Devs/DOSDrivers/VNC.info (2431 bytes ----rwed); only in B System:Devs/DOSDrivers/VNR (262 bytes ----rwed); only in B System:Devs/DOSDrivers/VNR.info (2431 bytes ----rwed); changed System:S/user-startup (content 896 -> 1868 bytes); only in B System:S/user-startup.off (509 bytes ----rwed); only in B RAM:Disk.info (728 bytes ----rw-d); only in B assign Vim: Work:Vim/runtime; only in A assign PIPE: RAM CON RAW SER; only in A assign PAR: PRT DH0 DF0 CC0; and 7 more.
+
 ### <a name="util-wb-mymenu-novice"></a>MyMenu · Novice
 
 MyMenu.Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
