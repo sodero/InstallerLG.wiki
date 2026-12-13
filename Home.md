@@ -15,11 +15,11 @@ A * after a result links to a note about it, on the letter's notes page. Novice,
 
 ## How tests are run
 
-Each package is installed twice on an emulated Amiga, once with Commodore's Installer 43.3 and once with InstallerLG, starting from the same clean system both times. Then the two results are compared. The tests run unattended, and nobody clicks anything by hand.
+Each package is installed twice on an emulated Amiga, once with Commodore's Installer 44.10 (43.3 before 2026-12-13) and once with InstallerLG, starting from the same clean system both times. Then the two results are compared. The tests run unattended, and nobody clicks anything by hand.
 
 ### The machine
 
-* [FS-UAE](https://fs-uae.net) emulating an A1200 with a 68030, 2 MB chip RAM, 64 MB Zorro III RAM and a Picasso96 graphics board, Kickstart 3.1 (40.68) and Workbench 3.1, with MUI and the usual libraries installed.
+* [FS-UAE](https://fs-uae.net) emulating an A1200 with a 68030, 2 MB chip RAM, 64 MB Zorro III RAM and a Picasso96 graphics board, Kickstart 3.1 (40.68) and AmigaOS 3.9 (Workbench 3.1 before 2026-12-13), with MUI and the usual libraries installed.
 * The hard disks are copies of a working system: System:, Work: and a volume of the test itself. Every run gets fresh copies, so no run sees what an earlier one did.
 * The emulator runs in warp mode, with its window hidden.
 
@@ -37,8 +37,8 @@ Each package is installed twice on an emulated Amiga, once with Commodore's Inst
       Installer <script> APPNAME <name> MINUSER NOVICE DEFUSER NOVICE LOGFILE <log> NOPRETEND
 
   APPNAME comes from the script icon's tool types, or else from the package's name. At Average and Expert, MINUSER and DEFUSER are AVERAGE or EXPERT.
-* InstallerLG is a build of the commit named in each result's note. Commodore's Installer is version 43.3.
-* 43.3 ignores `(set @user-level N)`, which some scripts use to show their questions. Commodore's run therefore gets a copy of the script with `(user N)` in its place, so both Installers ask the same questions. The rewritten script is left out of the comparison.
+* InstallerLG is a build of the commit named in each result's note. Commodore's Installer is version 44.10 on AmigaOS 3.9; results from before 2026-12-13 were run with 43.3 on Workbench 3.1, and each note names the version.
+* 43.3 ignores `(set @user-level N)`, which some scripts use to show their questions. Commodore's run therefore gets a copy of the script with `(user N)` in its place, so both Installers ask the same questions; the rig does the same for 44.10. The rewritten script is left out of the comparison.
 
 ### Answering the dialogs
 
@@ -58,6 +58,7 @@ Some differences are not counted, because they are not the script's doing:
 * Commodore's log file in RAM:.
 * An icon whose tool types differ only in order or by an empty list.
 * A difference in the case of a name alone.
+* The rig's own run script, which AmigaDOS copies to T: and a script that copies all of T: takes along.
 
 ### What the results mean
 
@@ -66,8 +67,8 @@ Some differences are not counted, because they are not the script's doing:
   * Both end alike with nothing installed.
   * Both stop at the same point (the same disk request, or the same program waiting for its user) with the same files on disk.
   * Commodore's Installer hangs or crashes, and InstallerLG's run alone looks right.
-  * The script uses an Installer 44 function that 43.3 lacks, and InstallerLG goes on.
-  * InstallerLG creates a destination drawer that 43.3 fails on.
+  * On 43.3: the script uses an Installer 44 function that 43.3 lacks, and InstallerLG goes on. Such rows are rerun on 44.10, which has them.
+  * InstallerLG creates a destination drawer that Commodore's Installer fails on.
 * **FAIL**: the results differ, or InstallerLG fails where Commodore's doesn't. The note lists every difference, and what was on the screen if an Installer stopped.
 * **Unknown**: not run yet, or no result that could be judged.
 
