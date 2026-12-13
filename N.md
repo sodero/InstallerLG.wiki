@@ -61,7 +61,7 @@
 | netsurf_310 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | netsurf_38 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-netsurf_os3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 12235 | 2024-01-06 | 3.11 BETA |
-| netsurf_os3_039beta | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| netsurf_os3_039beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | netsurf_os3_310beta | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-mail-newnet-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2118 | 1997-07-04 | V1.20 (27-Jun-97 17:00) |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2064 | 2000-11-11 | 1.3 |
