@@ -126,10 +126,6 @@ PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG 7c4dce4. Both end alike with 
 
 Picasso96Install/InstallPicasso96, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
-### <a name="pisarz-v3-0-novice"></a>Pisarz v3.0 · Novice
-
-InstalacjaHD, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Dokumenty (dir ----rwed); only in A Work:Dokumenty/OdAutora.doc (5074 bytes ----rwed); only in A Work:Rysunki (dir ----rwed); only in A Work:Rysunki/BUSINES (dir ----rwed); only in A Work:Rysunki/BUSINES/AUCTION.LBM (5624 bytes ----rwed); only in A Work:Rysunki/BUSINES/BEN.LBM (5816 bytes ----rwed); only in A Work:Rysunki/BUSINES/CABINETS.LBM (3546 bytes ----rwed); only in A Work:Rysunki/BUSINES/CALCULAT.LBM (518 bytes ----rwed); only in A Work:Rysunki/BUSINES/CALCULTR.LBM (10264 bytes ----rwed); only in A Work:Rysunki/BUSINES/DAVEDESK.LBM (5836 bytes ----rwed); and 116 more.
-
 ### <a name="disk-cdrom-playcdda_norsk-novice"></a>PlayCDDA_Norsk · Novice
 
 playcdda_norsk/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
