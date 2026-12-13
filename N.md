@@ -3,7 +3,7 @@
 | [NG-nfs-handler](http://aminet.net/comm/net/NG-nfs-handler.lha) | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 263 | 2026-12-10 | 1.2.4 |
 | [NIRemapFix](http://aminet.net/util/wb/NIRemapFix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2125 | 1997-11-24 | 0.0 |
 | [NNTPSpool](http://aminet.net/comm/news/NNTPSpool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-news-nntpspool-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 6248 | 1996-09-04 | 1.0 |
-| NOG2 - No Guru 2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| NOG2 - No Guru 2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-ns4navbar4ib-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2443 | 1998-09-14 | 1.0 |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8382 | 1998-07-14 | 43.20 |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2516 | 1997-07-05 | 1.90 |
