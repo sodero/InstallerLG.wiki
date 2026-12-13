@@ -150,6 +150,10 @@ Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. C
 
 Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="interspread-pro-v1-00-novice"></a>InterSpread Pro v1.00 · Novice
+
+Install InterSpread, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="dev-obero-interfaces3_6-novice"></a>Interfaces3_6 · Novice
 
 compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
