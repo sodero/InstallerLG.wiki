@@ -66,7 +66,7 @@ FarAway-Multi/Mod.install, InstallerLG 5ceeee5. The script copies into Work:Data
 
 ### <a name="game-data-fs_lprototype-novice"></a>FS_LPrototype · Novice
 
-LaserPrototype/Mod.install, InstallerLG d4ad6bc. Line 60 is (effect "center" "radial" $000000 $000000), a function of Installer 44 that Commodore's Installer 43.3 does not have: it stops there with "Interpreter: Executing non-function in line 60." and installs nothing. InstallerLG runs the effect and the rest of the script and installs (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/LaserPrototype.fsm (26813 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/LaserPrototype.guide (1521 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+LaserPrototype/Mod.install, InstallerLG 7373e1d. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/LaserPrototype.fsm (26813 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/LaserPrototype.guide (1521 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
 ### <a name="game-data-fs_lilith2-novice"></a>FS_Lilith2 · Novice
 
