@@ -10,7 +10,7 @@
 | PC-Task v3.00 r1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | PC-Task v3.10 r2.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | PC-Task v3.10 r2.00 Updater | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| PC-Task v4.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PC-Task v4.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [PC-TaskPatch31](http://aminet.net/misc/emu/PC-TaskPatch31.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2694 | 1995-03-27 | Unknown |
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2701 | 1997-02-22 | Unknown |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2688 | 1997-05-13 | Unknown |
