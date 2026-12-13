@@ -298,7 +298,7 @@
 | Morph Plus | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 2968 | 1995-01-18 | Unknown |
 | [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2171 | 1996-01-05 | Unknown |
-| MovieGuide Pro v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MovieGuide Pro v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#movieguide-pro-v1-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | MovieGuide Pro v1.02 - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | MovieGuide Pro v1.1 - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | MovieGuide Pro v2.0 - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
