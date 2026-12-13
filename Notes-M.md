@@ -268,6 +268,10 @@ INSTALL2_0, InstallerLG e467770. Commodore's Installer ran the script with line 
 
 MuMu/Install MuMu, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="multi-file-zoo-randomizer-novice"></a>Multi File Zoo Randomizer · Novice
+
+zOOrANDOMIZER Install, InstallerLG e467770. Both end alike and leave the same results. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 28.".
+
 ### <a name="util-wb-mymenu-novice"></a>MyMenu · Novice
 
 MyMenu.Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".

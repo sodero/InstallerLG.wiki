@@ -314,7 +314,7 @@
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-26</sub> | Unknown | 2303 | 1996-04-03 | Unknown |
 | Multi Fax Professional v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Multi Fax Professional v4.0 1995 TKR Disk 1 of 3 WB | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Multi File Zoo Randomizer | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Multi File Zoo Randomizer | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#multi-file-zoo-randomizer-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Multi Icons v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MultiConcept](http://aminet.net/util/wb/MultiConcept.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2024 | 1996-10-04 | Unknown |
 | MultiConnect v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
