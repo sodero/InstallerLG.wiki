@@ -223,7 +223,7 @@
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2536 | 2000-01-22 | 1.1 |
 | Sound Probe v1.72 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Sound Probe v1.76 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Sound Probe v2.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Sound Probe v2.11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2140 | 1997-04-26 | Unknown |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-19</sub> | Unknown | 2796 | 2020-03-18 | 1.2 |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 3758 | 1997-07-09 | Unknown |
