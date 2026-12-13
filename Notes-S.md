@@ -316,6 +316,10 @@ stormamiga_lib-V42_10/HD-Installer_script, InstallerLG d4ad6bc. Both end alike w
 
 Mui-Class-Lib/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "StormC:Include/TWiClasses" in line 294.".
 
+### <a name="stormdj-os3-1-0-novice"></a>StormDJ.OS3.1.0 · Novice
+
+Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="game-board-strategoprefs-novice"></a>StrategoPrefs · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Stratego/PrefsDocs/StrategoPrefs.guide.info (content 1816 -> 1812 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
