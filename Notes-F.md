@@ -298,7 +298,7 @@ HDInstallering, InstallerLG 7373e1d. Commodore's Installer ran the script with l
 
 ### <a name="final-writer-v2-1-sample-fonts-novice"></a>Final Writer v2.1 Sample Fonts · Novice
 
-Not judged: Install_Fonts_to_HD, InstallerLG 7373e1d. Commodore's Installer 44.10 (AmigaOS 3.9) rejects the script as it reads it ("Unterminated string or comment on line 10": a prompt string holding a quote) and installs nothing; InstallerLG reads it and installs the Type1 fonts into Work:Type1. Not a comparison of two installs: whether the row is N/A or InstallerLG is less strict here is for the InstallerLG review.
+Install_Fonts_to_HD, InstallerLG 7373e1d. Commodore's Installer 44.10 (AmigaOS 3.9) refuses the script before it runs ("Unterminated string or comment on line 10": a string that runs over a line end; 43.3 the same) and installs nothing. InstallerLG accepts such a string on purpose (the user, 2026-12-13) and installs the Type1 fonts into Work:Type1. PASS by the user's decision (2026-12-13).
 
 ### <a name="util-wb-finalexe-novice"></a>FinalExe · Novice
 
