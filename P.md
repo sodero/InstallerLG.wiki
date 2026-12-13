@@ -142,7 +142,7 @@
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2861 | 2001-08-05 | 3.2 |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2185 | 1998-09-15 | 1.0907 |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2271 | 1998-11-11 | 1.1029 |
-| PlaySID v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| PlaySID v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2230 | 1998-04-06 | 3.35 |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2084 | 1998-04-06 | 3.35 |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2051 | 1997-12-24 | 1.0 |
