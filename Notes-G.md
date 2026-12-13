@@ -198,7 +198,7 @@ GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing install
 
 ### <a name="biz-misc-golembetademo-average"></a>golembetademo · Average
 
-Embedded (choices) in (prompt).
+Was FAIL (2020-07-30): InstallerLG then refused a (choices) embedded in (prompt). Fixed in InstallerLG 28d9774 (2026-12-06): an option nested in another applies to the command around it, as in Commodore's Installer. The archive is gone from Aminet, so it can't be rerun. Unknown (the user's decision, 2026-12-13).
 
 ### <a name="game-role-graal2a-novice"></a>graal2a · Novice
 
