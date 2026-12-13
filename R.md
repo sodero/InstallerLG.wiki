@@ -51,7 +51,7 @@
 | [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1835 | 2002-08-04 | 1.0 |
 | [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2425 | 2021-01-19 | 1.5 |
 | Reflections v3.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#reflections-v3-05-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Reflections v3.06 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-R#reflections-v3-06-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
+| Reflections v3.06 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#reflections-v3-06-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-reflections4de-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2437 | 1996-12-06 | v4 |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 1877 | 1996-11-20 | Unknown |
 | [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2198 | 1996-06-24 | Unknown |
