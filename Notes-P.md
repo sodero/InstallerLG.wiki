@@ -16,6 +16,10 @@ PuzzleBOBS_TIME.lev/Install_level, InstallerLG 0812e2e. Both end alike with noth
 
 PC2Am/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="pcx-the-professional-x86-emulator-v1-0-novice"></a>PCx - The Professional x86 Emulator v1.0 · Novice
+
+InstallerScript, InstallerLG e467770. Both end alike and leave the same results.
+
 ### <a name="text-edit-ped-phrcmp-novice"></a>PED-PhrCmp · Novice
 
 ped-phrasecomp/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
