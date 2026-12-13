@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
-| J4th1of3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| J4th1of3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-J#j4th1of3-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [JFIFdt44](http://aminet.net/util/dtype/JFIFdt44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7135 | 2026-11-05 | 44.19 |
 | [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2459 | 2016-01-24 | 1.13 |
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2156 | 1996-05-29 | Unknown |

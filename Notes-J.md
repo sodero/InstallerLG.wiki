@@ -1,5 +1,9 @@
 Notes for the [J](J) table.
 
+### <a name="j4th1of3-novice"></a>J4th1of3 · Novice
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
+
 ### <a name="comm-fido-js_toss102b-novice"></a>JS_Toss102b · Novice
 
 js_tosser/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JS_Toss" in line 210.".
