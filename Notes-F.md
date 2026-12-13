@@ -284,6 +284,10 @@ HDInstall, InstallerLG 7373e1d. Commodore's Installer ran the script with line 8
 
 Both stop at the same point and leave the same results (the same 86 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for the ninth disk, which this row's disks (1 and 8) do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="final-writer-r5-03-novice"></a>Final Writer r5.03 · Novice
+
+HDInstall, InstallerLG 7373e1d. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="final-writer-v2-1-sample-fonts-novice"></a>Final Writer v2.1 Sample Fonts · Novice
 
 Not judged: Install_Fonts_to_HD, InstallerLG 7373e1d. Commodore's Installer 44.10 (AmigaOS 3.9) rejects the script as it reads it ("Unterminated string or comment on line 10": a prompt string holding a quote) and installs nothing; InstallerLG reads it and installs the Type1 fonts into Work:Type1. Not a comparison of two installs: whether the row is N/A or InstallerLG is less strict here is for the InstallerLG review.
