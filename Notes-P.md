@@ -28,6 +28,10 @@ ped-phrasecomp/Install, InstallerLG d4ad6bc. Both end alike with nothing install
 
 Install PEGGER, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:PEGGER/CJPEG_CueList1 (content 51200 -> 51200 bytes); changed Work:PEGGER/CJPEG_CueList2 (content 51200 -> 51200 bytes); changed Work:PEGGER/DJPEG_CueList1 (content 51200 -> 51200 bytes); changed Work:PEGGER/DJPEG_CueList2 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGER.info (content 3194 -> 3208 bytes); changed Work:PEGGER/PEGGERError1 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERError2 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERSnoop1 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERSnoop2 (content 51200 -> 51200 bytes).
 
+### <a name="pegger-v2-06-novice"></a>PEGGER v2.06 · Novice
+
+Install PEGGER, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:PEGGER/CJPEG_CueList1 (content 51200 -> 51200 bytes); changed Work:PEGGER/CJPEG_CueList2 (content 51200 -> 51200 bytes); changed Work:PEGGER/DJPEG_CueList1 (content 51200 -> 51200 bytes); changed Work:PEGGER/DJPEG_CueList2 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGER.info (content 3231 -> 3245 bytes); changed Work:PEGGER/PEGGERError1 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERError2 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERSnoop1 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERSnoop2 (content 51200 -> 51200 bytes).
+
 ### <a name="comm-thor-peinstaller-novice"></a>PEInstaller · Novice
 
 ProcessEvents13.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
