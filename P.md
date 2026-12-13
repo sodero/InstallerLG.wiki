@@ -207,7 +207,7 @@
 | Professional Page v4.1 Update 1993 Gold Disk update disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-misc-profipacket-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2229 | 1999-06-29 | 0.26 |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2147 | 1994-03-09 | 1.14 beta |
-| Proper Grammer 2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Proper Grammer 2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Protext v6.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Protext v6.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Protext v6.11 1993 Arnor Disk 1 of 4 Program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
