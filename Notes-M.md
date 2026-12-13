@@ -260,6 +260,10 @@ minerva-update/Install, InstallerLG 7c4dce4. Both Installers stop at the same po
 
 MM Hard Disk Install. Nothing to compare at Novice. Commodore's Installer 43.3 rejects the script as it reads it (a (prompt) given to (working): "parameter outside of statement"), so it installs nothing at any level. InstallerLG accepts it, but at Novice the script can't finish: it loops until the install drawer is confirmed, and its confirming questions have no 'yes' default and aren't shown at Novice, so they always answer no (the test machine, 2026-12-12). N/A at Novice (the user's decision, 2026-12-12); at Average and Expert the questions are shown.
 
+### <a name="movieguide-v3-0-novice"></a>MovieGuide v3.0 · Novice
+
+INSTALL2_0, InstallerLG e467770. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-misc-mumu10-novice"></a>MuMu10 · Novice
 
 MuMu/Install MuMu, InstallerLG d4ad6bc. Both end alike with nothing installed.
