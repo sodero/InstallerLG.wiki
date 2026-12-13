@@ -110,7 +110,7 @@
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 1863 | 1994-09-25 | Unknown |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 1887 | 1995-05-18 | Unknown |
 | [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 478 | 2026-12-09 | 2.11.7 |
-| Trasfondo.OS3.2.9.13 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Trasfondo.OS3.2.9.13 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Trasfondo.OS3.2.9.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1823 | 1995-09-11 | Unknown |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1743 | 1995-02-04 | Unknown |
