@@ -28,6 +28,10 @@ MCP133b1/MCP-Install.english, InstallerLG 7c4dce4. Both finish (rc 0) but leave 
 
 MIMEhandlerII/MIMEhandlerII.install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
+### <a name="comm-mail-ml-support-novice"></a>ML-Support · Novice
+
+ML-Support/ML-Support.install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: (while (= #H_module 0) (set #H_Module (askoptions ... (default 0)))) repeats while the answer is 0, and Novice takes the default 0 every time (Commodore's shows "Working on installation...", InstallerLG its welcome page). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
+
 ### <a name="dev-gui-mpgui5xs-novice"></a>MPGui5xs · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.".

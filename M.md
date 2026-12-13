@@ -70,7 +70,7 @@
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2322 | 1996-05-19 | Unknown |
 | [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-mimehandlerii-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1951 | 1999-05-03 | 1.0 |
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2119 | 1995-05-16 | Unknown |
-| [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2148 | 2000-09-06 | Unknown |
+| [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-ml-support-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2148 | 2000-09-06 | Unknown |
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2256 | 2000-11-22 | 0.70beta |
 | [MLogBook_lt](http://aminet.net/comm/misc/MLogBook_lt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2189 | 2000-11-22 | 0.70beta |
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2056 | 1994-10-13 | 1.0 |
