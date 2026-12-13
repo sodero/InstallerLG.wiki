@@ -27,7 +27,7 @@
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-13</sub> | Unknown | 10306 | 2018-02-20 | 1.2 |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10894 | 2026-05-25 | 1.4 |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 12124 | 2026-10-19 | 1.7 |
-| HWP_AVCodec_1.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| HWP_AVCodec_1.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9918 | 2026-05-11 | 1.2 |
 | [HWP_FLIC](http://aminet.net/dev/hwood/HWP_FLIC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3634 | 2023-05-22 | 1.2 |
 | [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-18</sub> | Unknown | 9712 | 2015-07-31 | 1.1 |
