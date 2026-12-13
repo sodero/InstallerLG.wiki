@@ -164,7 +164,7 @@ Install.english, InstallerLG e467770. Commodore's Installer ran the script with 
 
 ### <a name="protracker-v3-33-novice"></a>ProTracker v3.33 · Novice
 
-Install.english, InstallerLG e467770. Commodore's Installer ran the script with line 8: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Music (dir ----rwed); only in A System:Music/ProTracker (dir ----rwed); only in A System:Music/ProTracker.info (2811 bytes ----rwed); only in A System:Music/ProTracker/modules (dir ----rwed); only in A System:Music/ProTracker/modules.info (2811 bytes ----rwed); only in A System:Music/ProTracker/modules/mod.Emax (16728 bytes ----rwed); only in A System:Music/ProTracker/ProTracker.guide (174119 bytes ----rwed); only in A System:Music/ProTracker/ProTracker.guide.info (1396 bytes ----rw-d); only in A System:Music/ProTracker/Protracker333.guide (21424 bytes ----rwed); only in A System:Music/ProTracker/Protracker333.guide.info (1396 bytes ----rw-d); and 61 more.
+Install.english, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 8: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
 ### <a name="protracker-v3-55-novice"></a>ProTracker v3.55 · Novice
 

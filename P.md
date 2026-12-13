@@ -190,7 +190,7 @@
 | [ProPassWord](http://aminet.net/util/misc/ProPassWord.lha) | FAIL<sup>[*](Notes-P#util-misc-propassword-syntax)</sup><br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-propassword-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2105 | 1999-09-20 | Unknown |
 | [ProRen](http://aminet.net/gfx/misc/ProRen.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 1937 | 1997-12-21 | ProRen V2.02 |
 | ProTracker v3.32 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#protracker-v3-32-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| ProTracker v3.33 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-P#protracker-v3-33-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
+| ProTracker v3.33 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#protracker-v3-33-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | ProTracker v3.50 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ProTracker v3.55 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#protracker-v3-55-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | ProTracker v3.58 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#protracker-v3-58-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
