@@ -314,7 +314,7 @@ Install-MultiLayer, InstallerLG e467770. Commodore's Installer ran the script wi
 
 ### <a name="multitudinous-v4-0-novice"></a>Multitudinous v4.0 · Novice
 
-Install.MultitudinousV4.0, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 1868 -> 896 bytes); only in A RAM:Disk.info (728 bytes ----rw-d); only in A assign Vim: Work:Vim/runtime; only in A assign KRAW: KCON PIPE RAM CON; only in A assign RAW: SER PAR PRT DH0; only in A assign DF0: CC0 DH1 DH2 DH3; only in A assign DH4: ; only in B assign PIPE: RAM CON RAW SER; only in B assign PAR: PRT DH0 DF0 CC0; only in B assign DH1: DH2 DH3 DH4.
+Not judged: the run of 2026-12-13 17:1x started A and B from different systems (the rig's test copy of AmigaOS 3.9 was being changed); its FAIL is withdrawn and the row is queued for a rerun.
 
 ### <a name="music-x-v2-0-novice"></a>Music-X v2.0 · Novice
 
