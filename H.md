@@ -91,7 +91,7 @@
 | HiSoft C++ v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | High Speed Pascal 2 v1.20 | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Hiper Slownik - Angielsko-Polski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Hiper Slownik - Polsko-Angielski | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Hiper Slownik - Polsko-Angielski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Hisoft C v4.0 1997 Hisoft Disk 1 of 7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2244 | 2000-04-20 | 1.6r |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2364 | 1998-05-18 | 1.6 |
