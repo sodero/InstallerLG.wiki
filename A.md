@@ -48,7 +48,7 @@
 | AFS - Ami-FileSafe Pro v2.2 Rev 15.7 (1995-08-16)(Fourth Level Developments) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#afs-ami-filesafe-pro-v2-2-rev-15-7-1995-08-16-fourth-level-developments-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AFS - Ami-FileSafe Pro v2.2 Rev 15.7 (1995-08-18)(Fourth Level Developments)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#afs-ami-filesafe-pro-v2-2-rev-15-7-1995-08-18-fourth-level-developments-de-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AFS - Ami-FileSafe Pro v2.2 Rev 15.9 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#afs-ami-filesafe-pro-v2-2-rev-15-9-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| AFS - Ami-FileSafe Pro v2.4 Rev 16.15 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| AFS - Ami-FileSafe Pro v2.4 Rev 16.15 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#afs-ami-filesafe-pro-v2-4-rev-16-15-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | AFS - Ami-FileSafe User v2.2 Rev 15.7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#afs-ami-filesafe-user-v2-2-rev-15-7-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AFS - Ami-FileSafe User v2.2 Rev 15.9 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#afs-ami-filesafe-user-v2-2-rev-15-9-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AFSUndele1.6](http://aminet.net/disk/salv/AFSUndele1.6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 9885 | 1997-06-24 | Unknown |
