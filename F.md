@@ -141,7 +141,7 @@
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-role-flare_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2927 | 2011-12-24 | 0.15 |
 | [FlashMandelNG_OS4](http://aminet.net/gfx/fract/FlashMandelNG_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 10537 | 2026-10-19 | 5.5 (19/10/2026) |
 | FlashMandelNG_OS4_5.3-30-dec-2024 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| FlashMandelNG_OS4_5.4_27-jul-2025 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| FlashMandelNG_OS4_5.4_27-jul-2025 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7073 | 2002-01-27 | 1.0 |
 | [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<sup>[*](Notes-F#gfx-fract-flashmandelwos-average)</sup><br><sub>2020-07-20</sub> | Unknown | 7811 | 2004-03-01 | 2.5 (15.02.2004) |
 | [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#pix-theme-flatpapillon_skin_1-4-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1073 | 2026-09-07 | 1.4 (2026-09-06) |
