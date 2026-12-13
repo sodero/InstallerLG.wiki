@@ -227,7 +227,7 @@
 | [MegaBook32](http://aminet.net/biz/dbase/MegaBook32.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
 | [MegaCD](http://aminet.net/util/dir/MegaCD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2287 | 1997-03-30 | 1.2 |
 | [MegaSearch101](http://aminet.net/disk/cdrom/MegaSearch101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#disk-cdrom-megasearch101-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1468 | 1997-12-24 | Unknown |
-| MegaloSound v1.35 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MegaloSound v1.35 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | MegaloSound v1.37 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | MegaloSound v1.39 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2107 | 1997-06-20 | Unknown |
