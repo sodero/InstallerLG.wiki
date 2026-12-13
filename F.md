@@ -59,7 +59,7 @@
 | [FS_soc01](http://aminet.net/game/data/FS_soc01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_soc01-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2220 | 2003-02-07 | Unknown |
 | [FS_startrekmod](http://aminet.net/game/data/FS_startrekmod.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_startrekmod-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2230 | 2003-02-07 | Unknown |
 | [FS_starwarsmod](http://aminet.net/game/data/FS_starwarsmod.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_starwarsmod-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2259 | 2003-02-07 | Unknown |
-| [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_ugep1m03-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2202 | 2003-02-07 | Unknown |
+| [FS_ugep1m03](http://aminet.net/game/data/FS_ugep1m03.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_ugep1m03-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2202 | 2003-02-07 | Unknown |
 | [FS_wk_100b](http://aminet.net/game/data/FS_wk_100b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_wk_100b-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2222 | 2003-02-07 | Unknown |
 | [FSv00b](http://aminet.net/dev/e/FSv00b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2133 | 1996-07-20 | Unknown |
 | [FTPMount-1.0](http://aminet.net/comm/tcp/FTPMount-1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3027 | 1996-04-13 | 1.0 |
