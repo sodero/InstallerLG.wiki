@@ -112,6 +112,10 @@ SavePage/Install SavePage, InstallerLG e0927c1. Both finish (rc 0) but leave dif
 
 Both stop at the same point and change nothing (the user, 2026-12-13: both stop at the same point = PASS). Commodore's Installer 44.10 refuses the script before it runs (Can't use statement/parameter/function as data item, line 673: back, new in 44.10, used as a name). InstallerLG e467770 and Installer 43.3, which runs the script, both time out at 200 s at Novice with nothing written: the script's destination prompt repeats until the answer is a drawer, at Novice it takes the default Work:, a volume, and its message is not shown at that level, so the loop never ends. Average or Expert would let the user pick a drawer.
 
+### <a name="scala-infochannel-ic500-v51-27-novice"></a>Scala InfoChannel IC500 v51.27 · Novice
+
+Both stop at the same point and change nothing (the user, 2026-12-13: both stop at the same point = PASS). Commodore's Installer 44.10 refuses the script before it runs (Can't use statement/parameter/function as data item, line 705: back, new in 44.10, used as a name). InstallerLG e467770 and Installer 43.3, which runs the script, both time out at 200 s at Novice with nothing written: the script's destination prompt repeats until the answer is a drawer, at Novice it takes the default Work:, a volume, and its message is not shown at that level, so the loop never ends. Average or Expert would let the user pick a drawer.
+
 ### <a name="util-wb-scalos_informa-novice"></a>Scalos_Informa · Novice
 
 Scalos_Info/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Information.module" in line 57.".
