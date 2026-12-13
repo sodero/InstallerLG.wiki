@@ -131,7 +131,7 @@
 | InstallerLG.i386-aros_010_alpha_20180928 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InstallerLG.i386-aros_010alpha34 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [InstallerLG.m68kamigaos](http://aminet.net/util/sys/InstallerLG.m68kamigaos.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-m68kamigaos-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 159 | 2026-12-02 | 1.0.6 |
-| [InstallerLG.ppc-amigaos](http://aminet.net/util/sys/InstallerLG.ppc-amigaos.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-ppc-amigaos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2437 | 2026-12-02 | 1.0.6 |
+| [InstallerLG.ppc-amigaos](http://aminet.net/util/sys/InstallerLG.ppc-amigaos.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-ppc-amigaos-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2437 | 2026-12-02 | 1.0.6 |
 | [InstallerLG.ppc-morphos](http://aminet.net/util/sys/InstallerLG.ppc-morphos.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-ppc-morphos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 5840 | 2026-12-02 | 1.0.6 |
 | InstallerLG.ppc-morphos_0.1.0-alpha.36 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InstallerLG.ppc-morphos_0.1.0-alpha.37 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
