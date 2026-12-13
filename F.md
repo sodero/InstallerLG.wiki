@@ -27,7 +27,7 @@
 | [FResample](http://aminet.net/util/libs/FResample.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2426 | 2021-08-05 | 2.0 |
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_25thyear-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2315 | 2003-02-07 | Unknown |
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_acsacrifice-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2261 | 2003-02-07 | Unknown |
-| [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_bfav2-0-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2244 | 2003-02-07 | Unknown |
+| [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_bfav2-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2244 | 2003-02-07 | Unknown |
 | [FS_BForSol](http://aminet.net/game/data/FS_BForSol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_bforsol-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2250 | 2003-02-07 | Unknown |
 | [FS_Black_H](http://aminet.net/game/data/FS_Black_H.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_black_h-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2266 | 2003-02-07 | Unknown |
 | [FS_DDaunting](http://aminet.net/game/data/FS_DDaunting.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_ddaunting-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2264 | 2003-02-07 | Unknown |
