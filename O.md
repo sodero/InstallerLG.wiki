@@ -13,7 +13,7 @@
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2606 | 1996-11-20 | Unknown |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 2278 | 1998-04-12 | Unknown |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2471 | 1996-11-26 | 1.0 |
-| OctaMED SoundStudio v1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| OctaMED SoundStudio v1.00 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-O#octamed-soundstudio-v1-00-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | OctaMED SoundStudio v1.00 1996 RBF Software Disk 1 of 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [OctoControlSpeak](http://aminet.net/comm/misc/OctoControlSpeak.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 891 | 2026-07-21 | 0.4 |
 | [OctoControlSpeak_EN](http://aminet.net/comm/misc/OctoControlSpeak_EN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 629 | 2026-07-21 | 0.4 |
