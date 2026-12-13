@@ -36,6 +36,10 @@ ML-Support/ML-Support.install, InstallerLG 7373e1d. Both stop at the same point,
 
 install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
 
+### <a name="mmv8_disk_1-novice"></a>MMV8_Disk_1 · Novice
+
+install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
+
 ### <a name="dev-gui-mpgui5xs-novice"></a>MPGui5xs · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.".
