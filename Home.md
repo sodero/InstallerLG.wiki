@@ -15,7 +15,7 @@ A * after a result links to a note about it, on the letter's notes page. Novice,
 
 ## How tests are run
 
-Each package is installed twice on an emulated Amiga, once with Commodore's Installer and once with InstallerLG, starting from the same clean system both times. Then the two results are compared. The tests run unattended, and nobody clicks anything by hand.
+Each package is installed twice on an emulated Amiga, once with Commodore's Installer and once with InstallerLG, starting from the same clean system both times. Then the two results are compared. The tests run unattended.
 
 ### The machine
 
