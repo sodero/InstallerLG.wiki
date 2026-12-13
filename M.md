@@ -323,7 +323,7 @@
 | [MultiRen](http://aminet.net/util/misc/MultiRen.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 5875 | 2011-04-30 | 1.71 |
 | [MultiTrackRSV2](http://aminet.net/mus/edit/MultiTrackRSV2.lha) | Unknown | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | | | Unknown |
 | [MultiUser18ext](http://aminet.net/util/misc/MultiUser18ext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2385 | 1996-03-14 | Unknown |
-| Multitudinous v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Multitudinous v4.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-M#multitudinous-v4-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Music-X v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2262 | 1999-06-17 | Unknown |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2031 | 1994-02-21 | Unknown |
