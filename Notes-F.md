@@ -268,6 +268,10 @@ Both stop at the same point and leave the same results (the same 112 files and d
 
 Both stop at the same point and leave the same results (the same 55 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for "Disk 2", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="final-writer-r4-1995-08-softwood-us-novice"></a>Final Writer r4 (1995-08)(SoftWood)(US) · Novice
+
+Both stop at the same point and leave the same results (the same 86 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for "Disk 9", which this row's disks (1 and 8) do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+
 ### <a name="util-wb-finalexe-novice"></a>FinalExe · Novice
 
 FinalExecute/Installation-Script, InstallerLG 570290d. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/FinalExecute.info (content 2022 -> 2022 bytes). Cause: the script deletes the tool types CX_PRIORITY, CX_ENVHOTKEY, MAXLASTINPUTS, DTLEVEL and HELPFILE from the icon and then sets them again (lines 402-442). The icon is a NewIcon (Icons/FinalExecute_NI.info): its two images are the tool types IM1=... and IM2=... after the line "*** DON'T EDIT THE FOLLOWING LINES!! ***". Commodore's Installer 43.3 deletes a tool type by moving the icon's last tool type into its place, so for MAXLASTINPUTS and DTLEVEL the last two IM2= lines move up before that line, out of the image; InstallerLG removes them and keeps the order. Both icons have the same tool types, in another order. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
