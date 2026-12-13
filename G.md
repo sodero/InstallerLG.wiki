@@ -104,7 +104,7 @@
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-28</sub> | Unknown | 2149 | 1994-05-19 | Unknown |
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | PASS<sup>[*](Notes-G#biz-misc-golem-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-G#biz-misc-golem-novice)</sup> | N/A | N/A | 1972 | 2023-02-02 | 1.4 |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2636 | 1998-01-09 | Unknown |
-| Graphics Workbench v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Graphics Workbench v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-cnet-greed2_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1893 | 1995-12-21 | Unknown |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-05</sub> | Unknown | 2616 | 1999-01-23 | 1.12 |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-08-10</sub> | Unknown | 4472 | 2019-06-28 | 2.18 |
