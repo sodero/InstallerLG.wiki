@@ -234,7 +234,7 @@
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4721 | 1999-02-04 | Unknown |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2299 | 1999-01-22 | 0.2 |
 | [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2548 | 2020-11-12 | 0.3 |
-| Distant Suns v4.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Distant Suns v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#distant-suns-v4-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Distant Suns v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2283 | 1997-02-26 | 3.0 |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2279 | 1997-02-27 | 3.0a |
