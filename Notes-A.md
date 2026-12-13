@@ -496,7 +496,7 @@ AmiCygnix-Tools/Install, InstallerLG de3896e. Both end alike with nothing instal
 
 ### <a name="dev-lang-amilisp-novice"></a>amilisp · Novice
 
-amilisp-0.12.0/lib/quicklisp-install.lisp, InstallerLG de3896e. Both end alike with nothing installed.
+Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources). On 43.3 the test machine ran amilisp-0.12.0/lib/quicklisp-install.lisp, a Lisp source, under both Installers: Commodore's parser refused it, InstallerLG installed nothing. N/A (the user's decision, 2026-12-13).
 
 ### <a name="util-dir-arbor-novice"></a>arbor · Novice
 
