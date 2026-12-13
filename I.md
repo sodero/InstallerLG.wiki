@@ -94,7 +94,7 @@
 | ImageFX v2.6.2106 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ImageMaster RT v1.50b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ImageMaster v9.20 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| ImageStudio v2.3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ImageStudio v2.3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-conv-imagestudiopch-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2154 | 1995-05-26 | Unknown |
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-conv-imagestudio_1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4792 | 1995-11-21 | Unknown |
 | Imagine v3.0 (1994)(Impulse) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
