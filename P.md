@@ -158,7 +158,7 @@
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2112 | 1995-04-06 | Unknown |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 5312 | 2004-01-04 | 2.2 (30-Dec-03) |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-15</sub> | Unknown | 2158 | 1995-10-31 | V1.0 |
-| Power Player v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Power Player v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8277 | 1997-12-24 | Unknown |
 | PowerCache v37.104 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2114 | 1999-02-02 | 1.31 |
