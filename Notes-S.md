@@ -280,6 +280,10 @@ SpamFryerYAM/Install, InstallerLG 0092bb1. Both end alike with nothing installed
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="spectrapaint-v1-2-upgrade-disk-novice"></a>SpectraPaint v1.2 - Upgrade Disk · Novice
+
+SPaint1.2_install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="biz-spread-staram_plan881-novice"></a>StarAm_Plan881 · Novice
 
 StarAm Plan/Installieren, InstallerLG 994aa38. Both end alike with nothing installed.
