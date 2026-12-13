@@ -88,6 +88,10 @@ Install-JPEG, InstallerLG e467770. Both end alike with nothing installed. Commod
 
 Install-PPD, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="pagestream-3-truetype-font-engine-novice"></a>PageStream 3 - TrueType Font Engine · Novice
+
+Install-TrueType, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="personal-paint-v6-4-1995-cloanto-novice"></a>Personal Paint v6.4 (1995)(Cloanto) · Novice
 
 Two disks; the script, PP_Locale/InstallPPaint, is on disk 2 (PPaint_2). InstallerLG stops at the end with the script's (onerror) message (the script's own error text), where Commodore's Installer 43.3 completes. The last step is a (run) of the system's FixFonts: Commodore's run rewrites the system's .font files there (FixFonts ran), InstallerLG's leaves them untouched, and the rest of what both installed is the same. So the error is at that (run).
