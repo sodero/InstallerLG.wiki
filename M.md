@@ -176,7 +176,7 @@
 | Master Virus Killer Professional The v3.1378 1993-12-06 BAYS Ste | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Master Virus Killer Professional, The v3.1378 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-master1_772-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2211 | 1996-06-02 | Unknown |
-| MasterISO v1.26 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| MasterISO v1.26 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | MasterISO v1.29 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | MasterISO v2.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2186 | 1997-11-22 | 2.0 (13.11.1997) |
