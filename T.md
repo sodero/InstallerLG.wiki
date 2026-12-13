@@ -55,7 +55,7 @@
 | [TalkBoard.adf](http://aminet.net/mus/misc/TalkBoard.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2765 | 2008-06-10 | Unknown |
 | [Tango](http://aminet.net/comm/tcp/Tango.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tango-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4857 | 2002-03-03 | Unknown |
 | [TankMouse](http://aminet.net/driver/input/TankMouse.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5166 | 2025-04-06 | 0.3 |
-| TapeWorm-FS v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| TapeWorm-FS v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#tapeworm-fs-v1-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [TaskForce](http://aminet.net/game/think/TaskForce.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2459 | 2000-04-07 | 0.39 (28.11.99) |
 | [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2536 | 2001-12-30 | 2.59 |
 | [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#biz-dbase-telexpress2xs-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2741 | 2005-12-13 | Unknown |
