@@ -585,7 +585,7 @@
 | [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-wb-arcanoid27-28-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8943 | 1997-04-09 | 2.8 |
 | [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-wb-arcanoid28-29-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 9019 | 1997-05-15 | 2.9 |
 | [arcanoid](http://aminet.net/game/wb/arcanoid.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 10049 | 1998-08-09 | 2.9a |
-| [as3_si](http://aminet.net/game/think/as3_si.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2198 | 1997-05-21 | Unknown |
+| [as3_si](http://aminet.net/game/think/as3_si.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-think-as3_si-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2198 | 1997-05-21 | Unknown |
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-ascii_hdtc-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 8195 | 1998-02-17 | 40.6 |
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2999 | 1998-03-04 | 2.0 |
 | [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 13694 | 1995-07-14 | Unknown |
