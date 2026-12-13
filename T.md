@@ -214,7 +214,7 @@
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2194 | 1994-12-20 | Unknown |
 | [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 468 | 2026-12-09 | 0.12.1 |
 | tucanstudio-amiga.OS3.0.11.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| tucanstudio-amiga.OS3.0.11.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| tucanstudio-amiga.OS3.0.11.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | tucanstudio-amiga.OS3.0.11.2 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 192 | 2026-12-09 | 0.12.1 |
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-play-tunenet_xmp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3230 | 2010-09-18 | 3.2 (XMP 3.2.0) |
