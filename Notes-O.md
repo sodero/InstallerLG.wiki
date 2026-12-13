@@ -18,7 +18,7 @@ Install-Oberon line 21: Symbol name expected, at the top level so always execute
 
 ### <a name="octamed-soundstudio-v1-00-novice"></a>OctaMED SoundStudio v1.00 · Novice
 
-HD_Install, InstallerLG e467770. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 1868 -> 896 bytes); only in A RAM:Disk.info (728 bytes ----rw-d); only in A assign Vim: Work:Vim/runtime; only in A assign KRAW: KCON PIPE RAM CON; only in A assign RAW: SER PAR PRT DH0; only in A assign DF0: CC0 DH1 DH2 DH3; only in A assign DH4: DH5; only in B assign PIPE: RAM CON RAW SER; only in B assign PAR: PRT DH0 DF0 CC0; only in B assign DH1: DH2 DH3 DH4 DH5. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OctaMED_Soundstudio2:Rexx" in line 158.".
+Not judged: the run of 2026-12-13 17:1x started A and B from different systems (the rig's test copy of AmigaOS 3.9 was being changed); its FAIL is withdrawn and the row is queued for a rerun.
 
 ### <a name="text-misc-oneline-novice"></a>OneLine · Novice
 
