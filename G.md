@@ -67,7 +67,7 @@
 | [GeoWorld-Upd12](http://aminet.net/misc/edu/GeoWorld-Upd12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd12-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1761 | 2000-11-14 | Unknown |
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd13-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1734 | 2002-01-27 | Unknown |
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-28</sub> | Unknown | 1868 | 1997-12-30 | Unknown |
-| Geografia | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Geografia | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1854 | 1998-11-07 | 1.6 |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd03-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1833 | 1998-03-29 | Unknown |
 | [German](http://aminet.net/text/misc/German.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2274 | 1996-05-03 | 1.1 |
