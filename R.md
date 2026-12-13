@@ -101,7 +101,7 @@
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 1853 | 1995-02-06 | Unknown |
 | [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 2715 | 2025-09-25 | V1.20 Release 1 |
 | [RetroArchCores_Inst_3x](http://aminet.net/misc/emu/RetroArchCores_Inst_3x.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2779 | 2025-08-06 | V1.21 Beta 12 |
-| RetroArchCores_Inst_3x_v.21beta10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| RetroArchCores_Inst_3x_v.21beta10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2726 | 2025-09-27 | V1.20 Release 1.1 |
 | RetroArchWos_1.21r1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#dev-c-revco10-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2260 | 1994-04-04 | Unknown |
