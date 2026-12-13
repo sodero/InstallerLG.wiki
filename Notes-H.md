@@ -58,7 +58,7 @@ Install_HiSoft_Basic_2, InstallerLG 7373e1d. The script sets variables of its ow
 
 ### <a name="high-speed-pascal-2-v1-20-novice"></a>High Speed Pascal 2 v1.20 · Novice
 
-Install_HighSpeed_Pascal, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/HSPascal (dir ----rwed); only in B System:Prefs/Env-Archive/HSPascal.info (628 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_cfg.info (839 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_pas.info (467 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_prefs.info (839 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_project.info (467 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_tool.info (822 bytes ----rw-d); changed System:S/user-startup (content 1868 -> 1966 bytes); only in B Work:HSPascal (dir ----rwed); only in B Work:HSPascal.info (2811 bytes ----rwed); and 150 more. Commodore's log ends with "SET: Can't change a reserved name in line 27.".
+Install_HighSpeed_Pascal, InstallerLG 7373e1d. The script sets variables of its own whose names start with @. Commodore's Installer 44.10 (43.3 the same) stops at one of them with "SET: Can't change a reserved name" (line 27) and installs nothing; InstallerLG accepts such names and installs everything. Counted as PASS: InstallerLG is less strict here on purpose (the user's decision, 2026-12-13).
 
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
