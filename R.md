@@ -92,7 +92,7 @@
 | ReportPlus-OS4_80 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | ReportPlus-OS4_802 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | ReportPlus-OS4_803 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| ReportPlus71 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| ReportPlus71 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 13984 | 2026-11-03 | 8.72 |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 22850 | 2026-10-31 | 8.72 |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 4348 | 2003-10-12 | Unknown |
