@@ -287,7 +287,7 @@
 | [Monitorkiller](http://aminet.net/util/wb/Monitorkiller.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 2342 | 1996-11-10 | 1.4 |
 | [Monsoon090](http://aminet.net/comm/mail/Monsoon090.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1937 | 1998-04-28 | Unknown |
 | Montage 24 AGA | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#montage-24-aga-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Montage Postscript Module | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Montage Postscript Module | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#montage-postscript-module-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Montage v1.02 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2061 | 1995-11-10 | Unknown |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2331 | 2015-06-26 | 1.0 |

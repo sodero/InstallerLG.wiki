@@ -268,6 +268,10 @@ MM Hard Disk Install. Nothing to compare at Novice. Commodore's Installer 43.3 r
 
 Install-Montage24, InstallerLG e467770. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="montage-postscript-module-novice"></a>Montage Postscript Module · Novice
+
+Install-PSModule, InstallerLG e467770. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="movieguide-v3-0-novice"></a>MovieGuide v3.0 · Novice
 
 INSTALL2_0, InstallerLG e467770. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
