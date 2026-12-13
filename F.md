@@ -188,7 +188,7 @@
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_develop-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1913 | 1996-07-08 | Unknown |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_install-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2002 | 1996-07-08 | Unknown |
 | fat95.v20261115.OS3.20261115 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| fat95.v20261127.OS3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| fat95.v20261127.OS3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 198 | 2026-12-02 | 20261201 |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7572 | 1998-11-25 | 1.8 |
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7799 | 2001-09-14 | 3.4 |
