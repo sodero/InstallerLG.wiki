@@ -41,13 +41,13 @@
 | [ui125](http://aminet.net/util/misc/ui125.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2754 | 1997-01-09 | Unknown |
 | [ukacd](http://aminet.net/text/misc/ukacd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-misc-ukacd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2332 | 1996-05-03 | Unknown |
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2681 | 2005-11-24 | Unknown |
-| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 1996 | 1994-05-19 | Unknown |
+| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 1998 | 1994-05-19 | Unknown |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-umsrfc1_0-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1815 | 1999-02-22 | 1.0 |
 | [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-umsrfc-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1863 | 1996-03-25 | 0.12 |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-umszco-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1801 | 1998-04-12 | 1.4 |
 | [uninstall1_61](http://aminet.net/util/wb/uninstall1_61.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2427 | 1999-07-20 | Unknown |
-| [uninstall](http://aminet.net/util/rexx/uninstall.lha) | Unknown<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 2210 | 1994-12-08 | Unknown |
-| [unipad](http://aminet.net/driver/input/unipad.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-U#driver-input-unipad-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 80 | 2026-12-07 | 0.12 |
+| [uninstall](http://aminet.net/util/rexx/uninstall.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 2212 | 1994-12-08 | Unknown |
+| [unipad](http://aminet.net/driver/input/unipad.lha) | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-U#driver-input-unipad-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 90 | 2026-12-07 | 0.12 |
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-gag-univ_ag-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1708 | 1998-12-10 | 1.0 |
 | [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-gag-univ_apl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1687 | 1998-12-11 | 1.0 |
 | [unlzx-2.16.i386-aros](http://aminet.net/util/arc/unlzx-2.16.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2427 | 2021-02-01 | 2.16 |
