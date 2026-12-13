@@ -92,6 +92,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 Vim7-AmigaOS4/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="dev-e-visualed-novice"></a>visualed · Novice
+
+Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: after copying Tools/LHA to RAM:, its DestMenu procedure repeats (askdir (default @default-dest)) while @dest equals (pathonly @dest), and the Novice answer, the default volume, is its own pathonly. Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
+
 ### <a name="util-dtype-vtx_dt-novice"></a>vtx_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/CPT-ASCII.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/CPT.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Teletext.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Videotex.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
