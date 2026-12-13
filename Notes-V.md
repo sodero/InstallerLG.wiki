@@ -36,6 +36,10 @@ ViewTool/Install/Install-Script, InstallerLG de3896e. Both end alike with nothin
 
 Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
 
+### <a name="vim_8-0-mos_801427-novice"></a>Vim_8.0-mos_801427 · Novice
+
+Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
+
 ### <a name="comm-misc-viperdaemon-novice"></a>ViperDaemon · Novice
 
 ViperDaemon-Install/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
