@@ -80,7 +80,7 @@
 | [LumiGram_OS4](http://aminet.net/comm/net/LumiGram_OS4.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 830 | 2026-12-06 | 0.5 |
 | LumiGram_OS4.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | LumiGram_OS4.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| LumiGram_OS4.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| LumiGram_OS4.0.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [LumiILBM](http://aminet.net/util/dtype/LumiILBM.lha) | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 50 | 2026-12-11 | 47.1 |
 | [LumiJPEG](http://aminet.net/util/dtype/LumiJPEG.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 90 | 2026-12-09 | 50.1 |
 | [LumiJXL](http://aminet.net/util/dtype/LumiJXL.lha) | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 210 | 2026-12-11 | 47.1 |
