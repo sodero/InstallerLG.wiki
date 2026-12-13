@@ -131,7 +131,7 @@
 | FinalFax95 & FinalWriter Patch for 68030 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | FinalWrapper v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [FindPlus](http://aminet.net/util/dir/FindPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 546 | 2026-11-15 | 1.1.2 |
-| FindPlus.OS3.1.1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| FindPlus.OS3.1.1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | FindPlus.OS3.1.1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2410 | 1997-08-10 | Unknown |
 | Firma v6.1E | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
