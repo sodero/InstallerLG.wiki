@@ -122,7 +122,7 @@
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2244 | 1997-01-05 | Unknown |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2239 | 1999-12-10 | Unknown |
 | Euro Uebersetzer v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-os-euro-update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 5426 | 2021-11-13 | Unknown |
+| [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-os-euro-update-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 5426 | 2021-11-13 | Unknown |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2069 | 1998-12-13 | 1.20 |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2251 | 1998-12-09 | Unknown |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6271 | 1999-04-04 | 1.1 |
