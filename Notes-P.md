@@ -174,6 +174,10 @@ Install.engl, InstallerLG 3de4d57. Commodore's Installer ran the script with lin
 
 protracker358/Install.engl, InstallerLG 3de4d57. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="professional-page-v4-1-update-novice"></a>Professional Page v4.1 Update · Novice
+
+PPage4.1 Upgrade, InstallerLG 3de4d57. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-misc-profipacket-novice"></a>ProfiPacket · Novice
 
 ProfiPacket/Install_HD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:ProfiPacket/Data/users.dat (content 678 -> 678 bytes); changed System:ProfiPacket/Data/users.idx (content 32 -> 32 bytes). Cause: the only differences are users.dat and users.idx, which the package's ConvertUsers writes: the script runs it on users.dat (line 547). Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
