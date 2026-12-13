@@ -209,7 +209,7 @@
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fmt132-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1882 | 2000-02-08 | V1.32 |
 | [format171](http://aminet.net/util/sys/format171.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2380 | 1998-02-28 | Unknown |
 | [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2267 | 1995-02-01 | Unknown |
-| fpc-3.2.0a-i386-aros | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| fpc-3.2.0a-i386-aros | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#fpc-3-2-0a-i386-aros-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | fpc-3.2.0a-m68k-amiga | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | fpc-3.2.0a-ppc-amiga | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | fpc-3.2.0a-ppc-morphos | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
