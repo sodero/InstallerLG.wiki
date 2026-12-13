@@ -223,7 +223,7 @@
 | [fpc-install.3.2.ppc-ami](http://aminet.net/dev/lang/fpc-install.3.2.ppc-ami.lha) | Unknown | Unknown | PASS<br><sub>2020-06-29</sub> | Unknown | | | Unknown |
 | fpc-install.3.2.ppc-ami_320 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | Unknown | Unknown | PASS<br><sub>2019-12-27</sub> | Unknown | | | Unknown |
-| fpc-install.3.2.ppc-mos_320 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| fpc-install.3.2.ppc-mos_320 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2562 | 2006-02-03 | 13.2 |
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2818 | 2006-02-03 | 13.2 |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2470 | 2001-12-17 | 3.1 |
