@@ -90,6 +90,10 @@ ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG 40c3fbf. Both end alike with
 
 NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.".
 
+### <a name="novadock-os3-0-1-novice"></a>novadock.OS3.0.1 · Novice
+
+NovaDock/Install-NovaDock, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dtype-nsbmp_dt-novice"></a>nsbmp_dt · Novice
 
 nsbmp_dt/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
