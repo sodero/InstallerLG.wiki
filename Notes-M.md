@@ -24,10 +24,6 @@ MCC_TheBar/Install-MCC, InstallerLG 0092bb1. Both end alike with nothing install
 
 MCP133b1/MCP-Install.english, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: T:fred/data is the output of the Info command that the test script runs, which lists the free space of RAM: among others; that depends on the memory each installer uses, not on what it installs. Counted as PASS (the user's decision, 2026-12-12).
 
-### <a name="util-cdity-mcxprefs-novice"></a>MCXPrefs · Novice
-
-MCXPrefs/Install_MCXPrefs, InstallerLG 5f12afb. Line 4 is (trace): (trace) is a function of Installer 44 that Commodore's Installer 43.3 does not have, so it stops there with "Interpreter: Executing non-function in line 4." and installs nothing. InstallerLG runs it and the rest of the script and installs (only in B System:L/WBStart-Handler (2628 bytes ----rwed); only in B System:Locale/Help/english/.info (564 bytes ----rw-d); only in B System:Locale/Help/english/mcxprefs.guide (57312 bytes ----rwed); only in B System:Locale/Help/english/mcxprefs.guide.info (2714 bytes ----rwed); only in B System:Prefs/.info (564 bytes ----rw-d); only in B System:Prefs/MCXPrefs (163844 bytes ----rwed); only in B System:Prefs/MCXPrefs.info (1697 bytes ----rw-d)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07 for (effect), 2026-12-08 for the other Installer 44 functions).
-
 ### <a name="comm-mail-mimehandlerii-novice"></a>MIMEhandlerII · Novice
 
 MIMEhandlerII/MIMEhandlerII.install, InstallerLG 0812e2e. Both end alike with nothing installed.
