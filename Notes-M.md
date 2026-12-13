@@ -144,6 +144,10 @@ Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with not
 
 MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install mode in a (while (= 1 1)) loop that ends only on its last choice; at NOVICE (askchoice) takes the default, a full install, every time, so both Installers install again and again until the timeout (400 s), each in the middle of the same copy. Same files on disk. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="maple-v-r3-novice"></a>Maple V r3 · Novice
+
+Install_MapleVR3, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="master-virus-killer-professional-the-v3-1378-1993-12-06-bays-ste-novice"></a>Master Virus Killer Professional The v3.1378 1993-12-06 BAYS Ste · Novice
 
 Install_MVK3, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/PPmore (7316 bytes --p-rwed); only in B System:C/PPshow (4544 bytes ----rwed); only in B System:C/VDC (6404 bytes ----rwed); only in B System:C/VDC.info (219 bytes ----rw-d); only in B System:Libs/MVK.library (22168 bytes ----rw-d); only in B System:Libs/powerpacker.library (8392 bytes ----rwed); only in B System:Libs/req.library (18012 bytes ----rwed); only in B System:S/MVK_Signatures.dat (24448 bytes ----rwed); only in B System:S/MVK_Vectors.cfg (915 bytes ----rwed); only in B Work:MVK3 (dir ----rwed); and 15 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 33.".
