@@ -151,7 +151,7 @@
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-patch-flyinhighpatch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2651 | 2005-07-30 | Unknown |
 | FolioworX Player | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3260 | 1996-06-10 | 1.3 |
-| FontDesigner v2.28 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| FontDesigner v2.28 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Forge - Texture Designer | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Forge - Texture Designer v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2032 | 1998-10-14 | 1.2 |
