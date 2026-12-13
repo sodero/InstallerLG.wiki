@@ -526,7 +526,7 @@
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 10442 | 2003-04-01 | 1.031 |
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-play-adplug_tnplug-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 10765 | 2012-09-17 | 1.8 |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7580 | 1996-07-10 | Unknown |
-| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-advlite20beta5-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9583 | 2000-05-11 | 2.0 |
+| [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 9583 | 2000-05-11 | 2.0 |
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9572 | 1999-11-28 | 2.0 |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 9924 | 2000-07-05 | 2.0 |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 9722 | 2000-10-04 | 2.0 |
