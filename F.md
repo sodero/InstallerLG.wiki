@@ -214,7 +214,7 @@
 | fpc-3.2.0a-ppc-amiga | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | fpc-3.2.0a-ppc-morphos | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [fpc-3.2.2-arm-aros](http://aminet.net/dev/lang/fpc-3.2.2-arm-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-lang-fpc-3-2-2-arm-aros-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2663 | 2021-05-23 | 3.2.2 |
-| [fpc-3.2.2-i386-aros](http://aminet.net/dev/lang/fpc-3.2.2-i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3042 | 2021-05-23 | 3.2.2 |
+| [fpc-3.2.2-i386-aros](http://aminet.net/dev/lang/fpc-3.2.2-i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-lang-fpc-3-2-2-i386-aros-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 3042 | 2021-05-23 | 3.2.2 |
 | [fpc-3.2.2-m68k-amiga](http://aminet.net/dev/lang/fpc-3.2.2-m68k-amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3359 | 2021-05-23 | 3.2.2 |
 | [fpc-3.2.2-ppc-amiga](http://aminet.net/dev/lang/fpc-3.2.2-ppc-amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 2859 | 2021-05-23 | 3.2.2 |
 | [fpc-3.2.2-ppc-morphos](http://aminet.net/dev/lang/fpc-3.2.2-ppc-morphos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 2837 | 2021-05-23 | 3.2.2 |
