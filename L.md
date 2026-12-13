@@ -57,7 +57,7 @@
 | [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2293 | 1996-06-06 | Unknown |
 | [Login](http://aminet.net/comm/irc/Login.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1904 | 2002-11-06 | Unknown |
 | [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 678 | 2026-12-07 | 1.6 (06.12.2026) |
-| Lorraine.MorphOS.1.5-14112026 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Lorraine.MorphOS.1.5-14112026 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2563 | 2000-06-10 | Unknown |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2012 | 1997-05-21 | v1.04 |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1916 | 2000-10-10 | 1.1 (10.2000) |
