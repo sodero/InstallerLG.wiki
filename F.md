@@ -149,7 +149,7 @@
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-misc-flexy-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2847 | 2004-06-06 | 1.4 |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 7692 | 2008-09-26 | 1.00 |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-patch-flyinhighpatch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2651 | 2005-07-30 | Unknown |
-| FolioworX Player | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| FolioworX Player | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3260 | 1996-06-10 | 1.3 |
 | FontDesigner v2.28 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Forge - Texture Designer | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
