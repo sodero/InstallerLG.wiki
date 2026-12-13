@@ -48,7 +48,7 @@
 | [FS_SWUO2](http://aminet.net/game/data/FS_SWUO2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_swuo2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2209 | 2003-02-07 | Unknown |
 | [FS_SWUO](http://aminet.net/game/data/FS_SWUO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_swuo-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2216 | 2003-02-07 | Unknown |
 | [FS_SlaserCamp](http://aminet.net/game/data/FS_SlaserCamp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_slasercamp-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2213 | 2003-02-07 | Unknown |
-| [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_w_p_legacy-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2214 | 2003-02-07 | Unknown |
+| [FS_W_P_Legacy](http://aminet.net/game/data/FS_W_P_Legacy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_w_p_legacy-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2214 | 2003-02-07 | Unknown |
 | [FS_admnt10](http://aminet.net/game/data/FS_admnt10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_admnt10-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2236 | 2003-02-07 | Unknown |
 | [FS_alliance](http://aminet.net/game/data/FS_alliance.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2276 | 2003-02-07 | Unknown |
 | [FS_attack-1](http://aminet.net/game/data/FS_attack-1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_attack-1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2248 | 2003-02-07 | Unknown |
