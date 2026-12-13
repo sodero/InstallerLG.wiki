@@ -34,7 +34,7 @@
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2400 | 1999-09-06 | 1.5 |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 7592 | 1995-01-18 | 2.0 |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-edit-lem2leved210rg-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2628 | 1998-10-28 | V2.1 (04-May-98) |
-| Leto v2.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Leto v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 2270 | 1997-01-05 | 1.0 DEMO |
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 2121 | 1997-10-13 | 1.49 |
 | [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-misc-lib-install-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2395 | 1997-12-14 | 43.0 |
