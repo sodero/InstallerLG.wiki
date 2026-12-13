@@ -52,6 +52,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 1928 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="high-speed-pascal-2-v1-20-novice"></a>High Speed Pascal 2 v1.20 · Novice
+
+Install_HighSpeed_Pascal, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/HSPascal (dir ----rwed); only in B System:Prefs/Env-Archive/HSPascal.info (628 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_cfg.info (839 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_pas.info (467 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_prefs.info (839 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_project.info (467 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_tool.info (822 bytes ----rw-d); changed System:S/user-startup (content 1868 -> 1966 bytes); only in B Work:HSPascal (dir ----rwed); only in B Work:HSPascal.info (2811 bytes ----rwed); and 150 more. Commodore's log ends with "SET: Can't change a reserved name in line 27.".
+
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
 Both stop at the same point and leave the same results (1 change, alike in both): at its end the script starts the Hollywood Player on its sample presentation, whose "Hollywood Startup" window (Run, Cancel) waits under both Installers, until the rig's timeout.
