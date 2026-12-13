@@ -132,7 +132,7 @@
 | [PickTag25](http://aminet.net/comm/mail/PickTag25.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2015 | 1996-09-07 | Unknown |
 | [PictDT43](http://aminet.net/util/dtype/PictDT43.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3573 | 1997-12-01 | Unknown |
 | [PindranoGeo](http://aminet.net/misc/edu/PindranoGeo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1897 | 1997-08-20 | 1.2 |
-| Pisarz v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Pisarz v3.0 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-P#pisarz-v3-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Pixel 3D Professional v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2540 | 2004-04-12 | 4.3 - freeware |
 | [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 326 | 2026-11-30 | 2.0 |
