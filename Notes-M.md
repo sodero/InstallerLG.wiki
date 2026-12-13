@@ -168,6 +168,10 @@ MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike wi
 
 INSTALL-MaxonC++-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DDX:MCPP" in line 252.".
 
+### <a name="maxon-c-v1-01-6-novice"></a>Maxon C++ v1.01.6 · Novice
+
+INSTALL-MaxonC++, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/rct.library (88292 bytes ----rwed); only in B System:S/.info (2811 bytes ----rwed); only in B System:S/MaxonC++.config (859 bytes ----rwed); only in B System:S/rctfiler.conf (582 bytes ----rwed); changed System:S/user-startup (content 1868 -> 1954 bytes); only in B Work:MCPP/AREXX (dir ----rwed); only in B Work:MCPP/AREXX.info (2811 bytes ----rwed); only in B Work:MCPP/AREXX/CmdShell.ed (1781 bytes ----rwed); only in B Work:MCPP/AREXX/loadall.ed (497 bytes ----rwed); only in B Work:MCPP/AREXX/StripCom.ed (96 bytes ----rwed); and 586 more. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 160.".
+
 ### <a name="disk-cdrom-megasearch101-novice"></a>MegaSearch101 · Novice
 
 MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
