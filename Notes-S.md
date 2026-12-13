@@ -108,6 +108,10 @@ PASS by design (the user's decision 2026-12-12): "%ld" given a string has no def
 
 SavePage/Install SavePage, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:SavePage/Plugins (dir ----rwed); only in B pkg:SavePage/Plugins.info (564 bytes ----rw-d); only in B pkg:SavePage/Plugins/SavePage.awebrx (13704 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx.info (1873 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme (537 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme.info (1430 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "Install SavePage" doesn't exist in line 174.". Cause: with no AWeb drawer the script's destination is the relative drawer Plugins, which doesn't exist. Commodore's Installer 43.3 fails on a (copyfiles) with (choices) to a relative destination that doesn't exist, with a message naming the script's own file (an absolute destination works: the test machine's probes); InstallerLG makes the drawer and copies the files. Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="scala-infochannel-ic400-v48-3-novice"></a>Scala InfoChannel IC400 v48.3 · Novice
+
+Both stop at the same point and change nothing (the user, 2026-12-13: both stop at the same point = PASS). Commodore's Installer 44.10 refuses the script before it runs (Can't use statement/parameter/function as data item, line 673: back, new in 44.10, used as a name). InstallerLG e467770 and Installer 43.3, which runs the script, both time out at 200 s at Novice with nothing written: the script's destination prompt repeats until the answer is a drawer, at Novice it takes the default Work:, a volume, and its message is not shown at that level, so the loop never ends. Average or Expert would let the user pick a drawer.
+
 ### <a name="util-wb-scalos_informa-novice"></a>Scalos_Informa · Novice
 
 Scalos_Info/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Information.module" in line 57.".
