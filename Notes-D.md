@@ -44,6 +44,10 @@ Install-Patch.dt line 228: a backslash stands alone outside a string, which the 
 
 Both stop at the same point and leave the same results (nothing installed): the script asks with (askdisk) for the original program's first install disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="deluxe-paint-v-v5-0-novice"></a>Deluxe Paint V v5.0 · Novice
+
+Install-DeluxePaintV, InstallerLG 7373e1d. Both end alike and leave the same results.
+
 ### <a name="demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice"></a>Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program · Novice
 
 HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Dm_data:" in line 49.".
