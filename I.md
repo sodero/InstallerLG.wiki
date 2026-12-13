@@ -151,7 +151,7 @@
 | InstallerLG.src_20181229 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InstallerLG.src_20190920 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | InstallerLG.src_20191112 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| InstallerLG.src_20200728 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| InstallerLG.src_20200728 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#installerlg-src_20200728-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [InstallerLG.x86_64-aros](http://aminet.net/util/sys/InstallerLG.x86_64-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-x86_64-aros-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 1121 | 2026-12-02 | 1.0.6 |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | FAIL<sup>[*](Notes-I#util-sys-installerng-syntax)</sup><br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-sys-installerng-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 12421 | 2001-02-22 | 1.5 pre, Feb 20, 2001 |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2955 | 1999-12-02 | 37.2 |
