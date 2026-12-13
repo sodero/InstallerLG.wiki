@@ -147,7 +147,7 @@
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2084 | 1998-04-06 | 3.35 |
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2051 | 1997-12-24 | 1.0 |
 | [Plumage](http://aminet.net/util/wb/Plumage.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 194 | 2026-12-04 | 0.49 (preview) |
-| Plumage.OS3.0.48-preview | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Plumage.OS3.0.48-preview | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Plumage_68k_0.50](http://aminet.net/util/wb/Plumage_68k_0.50.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 113 | 2026-12-06 | 0.50 (preview) |
 | [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2579 | 1995-05-23 | Unknown |
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2245 | 1995-07-06 | Unknown |
