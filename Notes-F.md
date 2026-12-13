@@ -284,6 +284,10 @@ FinalExecute/Installation-Script, InstallerLG 570290d. Both finish (rc 0) but le
 
 Install FinalWriter-030, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="finalwrapper-v3-0-novice"></a>FinalWrapper v3.0 · Novice
+
+Install, InstallerLG 9493985. Both end alike with nothing installed.
+
 ### <a name="game-role-flare_os4-novice"></a>Flare_OS4 · Novice
 
 flare-0.15/Install, InstallerLG de3896e. Both end alike with nothing installed.
