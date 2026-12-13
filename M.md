@@ -140,7 +140,7 @@
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2266 | 1995-03-27 | Unknown |
 | [MagellanIIPL](http://aminet.net/util/dopus/MagellanIIPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-dopus-magellaniipl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1971 | 2001-05-15 | 1.01 |
 | Magic Expansion v1.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#magic-expansion-v1-3-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Magic Workbench Extras Volume 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Magic Workbench Extras Volume 2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#magic-workbench-extras-volume-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magic2morph-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 506 | 2026-05-16 | 1.0 |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magica2024_1_1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2167 | 1994-11-30 | 1.1 |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 4159 | 1998-12-08 | 40.7 |
