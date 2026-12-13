@@ -160,7 +160,7 @@
 | edgesnap.i386-aros.0.53 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#edgesnap-i386-aros-0-53-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | edgesnap.i386-aros.0.54 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#edgesnap-i386-aros-0-54-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | edgesnap.m68k-amigaos.0.53beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| edgesnap.m68k-amigaos.0.54beta | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| edgesnap.m68k-amigaos.0.54beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | edgesnap.m68k-amigaos.OS3.0.51-beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-x86_64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 801 | 2026-12-09 | 0.56 |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | PASS<br><sub>2026-12-09</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 3236 | 2008-12-06 | 6.0.1 |
