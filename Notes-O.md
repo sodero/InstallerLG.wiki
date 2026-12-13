@@ -20,6 +20,10 @@ Install-Oberon line 21: Symbol name expected, at the top level so always execute
 
 Not judged: the run of 2026-12-13 17:1x started A and B from different systems (the rig's test copy of AmigaOS 3.9 was being changed); its FAIL is withdrawn and the row is queued for a rerun.
 
+### <a name="octamed-soundstudio-v1-00-1996-rbf-software-disk-1-of-2-novice"></a>OctaMED SoundStudio v1.00 1996 RBF Software Disk 1 of 2 · Novice
+
+HD_Install, Commodore's Installer 44.10 and InstallerLG e467770. Both stop at the same point: after the same 23 changes, each asks for the set's second disk, which this entry does not include, and waits (200 s). The compare finds no difference on disk.
+
 ### <a name="text-misc-oneline-novice"></a>OneLine · Novice
 
 OneLine/Install_OneLine, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:OneLine/Fonts/" in line 69.".
