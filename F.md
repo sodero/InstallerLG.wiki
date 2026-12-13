@@ -152,7 +152,7 @@
 | FolioworX Player | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3260 | 1996-06-10 | 1.3 |
 | FontDesigner v2.28 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| Forge - Texture Designer | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Forge - Texture Designer | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Forge - Texture Designer v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2032 | 1998-10-14 | 1.2 |
 | [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2340 | 1996-12-04 | 1.0 german |
