@@ -118,7 +118,7 @@
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-trekkie-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2340 | 2000-08-31 | Unknown |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2286 | 2002-11-06 | 1.25 |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2714 | 1995-09-24 | Unknown |
-| Trueprint v1.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Trueprint v1.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4175 | 2026-10-31 | 1.5 |
 | [TuneFinderMUI](http://aminet.net/comm/misc/TuneFinderMUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3915 | 2026-10-31 | 1.0-beta |
 | TuneFinderMUI_0.1beta | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
