@@ -81,7 +81,7 @@
 | novadock.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | novadock.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | novadock.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| novadock.OS3.0.6 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-N#novadock-os3-0-6-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
+| novadock.OS3.0.6 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [nsbmp_dt](http://aminet.net/util/dtype/nsbmp_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#util-dtype-nsbmp_dt-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2593 | 2010-11-22 | 1.3 |
 | [nspark](http://aminet.net/util/arc/nspark.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2434 | 2021-02-04 | 1.7.8b2 |
 | [nspark.i386-aros](http://aminet.net/util/arc/nspark.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2434 | 2021-02-04 | 1.7.8b2 |
