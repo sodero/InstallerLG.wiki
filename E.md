@@ -60,7 +60,7 @@
 | [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-easyplugins-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2189 | 1998-05-26 | Unknown |
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2284 | 1998-09-08 | 1.40 |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2107 | 1997-05-20 | 2.28 |
-| [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1977 | 1997-05-20 | 2.28 |
+| [EasyPrint_Pch](http://aminet.net/gfx/misc/EasyPrint_Pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-misc-easyprint_pch-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 1977 | 1997-05-20 | 2.28 |
 | [EasyRCS13](http://aminet.net/dev/misc/EasyRCS13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-misc-easyrcs13-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2361 | 1996-10-04 | Unknown |
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-misc-easyrexxv30-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2552 | 1995-12-04 | Unknown |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-misc-easyrexxv32-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2842 | 1995-12-09 | Unknown |
