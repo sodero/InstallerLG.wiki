@@ -166,6 +166,10 @@ TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing inst
 
 INSTALL-MaxonTWIST-HD, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MuchMore" in line 167.".
 
+### <a name="twist3-v3-00-novice"></a>Twist3 v3.00 · Novice
+
+Install MaxonTWIST, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "TWIST3" in line 170.".
+
 ### <a name="biz-dbase-twst207221-novice"></a>Twst207221 · Novice
 
 UpdateTwist2, InstallerLG de3896e. Both end alike with nothing installed.
