@@ -98,7 +98,7 @@
 | Personal Paint v6.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Personal Paint v6.1 (1994)(Cloanto) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Personal Paint v6.1 (1994)(Cloanto)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Personal Paint v6.3 (1994)(Cloanto) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Personal Paint v6.3 (1994)(Cloanto) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#personal-paint-v6-3-1994-cloanto-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Personal Paint v6.3 (1994)(Cloanto)(IT) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Personal Paint v6.4 (1995)(Cloanto) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#personal-paint-v6-4-1995-cloanto-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Personal Paint v6.4 (1995)(Cloanto)(M3) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
