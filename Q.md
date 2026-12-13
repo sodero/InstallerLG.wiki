@@ -21,7 +21,7 @@
 | [QSendFile1.00B](http://aminet.net/comm/net/QSendFile1.00B.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#comm-net-qsendfile1-00b-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2264 | 1997-06-17 | 1.00B |
 | [QuadraComp](http://aminet.net/mus/edit/QuadraComp.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 3246 | 1994-11-16 | Unknown |
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#game-data-quake_fin-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2270 | 2000-06-04 | 1.0 |
-| Quarterback v5.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Quarterback v5.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Quarterback v6.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 1955 | 1998-05-16 | Unknown |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2537 | 1994-07-30 | Unknown |
