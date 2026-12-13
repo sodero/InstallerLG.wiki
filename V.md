@@ -45,7 +45,7 @@
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#gfx-show-viewtool-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2333 | 1998-04-06 | 0.97 |
 | [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2348 | 1998-03-17 | 1.3a |
 | [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | Unknown | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | | | Unknown |
-| Vim_8.0-i386-aros_801427 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Vim_8.0-i386-aros_801427 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vim_8-0-i386-aros_801427-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | Unknown | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | | | Unknown |
 | Vim_8.0-mos_801427 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Vim_8.1-i386-aros](http://aminet.net/text/edit/Vim_8.1-i386-aros.lha) | Unknown | Unknown | PASS<br><sub>2018-09-19</sub> | Unknown | | | Unknown |
