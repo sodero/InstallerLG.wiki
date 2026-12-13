@@ -18,7 +18,7 @@ EDPatchDiskEng/Install_ElasticDreams, InstallerLG de3896e. Both end alike with n
 
 ### <a name="egs-spectrum-software-110-24-v6-5-novice"></a>EGS Spectrum Software 110-24 v6.5 · Novice
 
-Both stop at the same point and leave the same results (the same 294 files and drawers, alike in both): the script asks with (askdisk) for "EGS-Disk3", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 294 files and drawers, alike in both): the script asks with (askdisk) for the set's third disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="driver-video-egsa2410classi-novice"></a>EGSA2410Classi · Novice
 
@@ -174,11 +174,11 @@ lexikon/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
 ### <a name="essence-vol-1-novice"></a>Essence Vol 1 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script loops (while (= notfound 1)) around an (askdir) for the drawer where Imagine (or Forge) is installed, and leaves when the program is there or when an (askbool), "are you sure?", with no default, says yes. At Novice neither question is shown: the askdir gives its default, which holds no Imagine on the rig, and the askbool 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+Both stop at the same point and leave the same results (nothing installed): the script loops (while (= notfound 1)) around an (askdir) for the drawer where Imagine (or Forge) is installed, and leaves when the program is there or when an (askbool) asking to confirm that drawer anyway, with no default, says yes. At Novice neither question is shown: the askdir gives its default, which holds no Imagine on the rig, and the askbool 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
 ### <a name="essence-vol-2-novice"></a>Essence Vol 2 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): as in Essence Vol 1, the script loops (while (= notfound 1)) around an (askdir) for the drawer where Imagine (or Forge) is installed, and leaves when the program is there or when an (askbool), "are you sure?", with no default, says yes. At Novice neither question is shown: the askdir gives its default, which holds no Imagine on the rig, and the askbool 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+Both stop at the same point and leave the same results (nothing installed): as in Essence Vol 1, the script loops (while (= notfound 1)) around an (askdir) for the drawer where Imagine (or Forge) is installed, and leaves when the program is there or when an (askbool) asking to confirm that drawer anyway, with no default, says yes. At Novice neither question is shown: the askdir gives its default, which holds no Imagine on the rig, and the askbool 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
 ### <a name="misc-os-euro-update-novice"></a>Euro-Update · Novice
 

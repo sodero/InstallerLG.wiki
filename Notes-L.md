@@ -58,7 +58,7 @@ Lib-Install/Lib-Install, InstallerLG 5f12afb. Both end alike with nothing instal
 
 ### <a name="lightrave-v3-1-novice"></a>LightRAVE v3.1 · Novice
 
-install-lightrave, InstallerLG 9493985. Both stop at the same point with nothing installed: the script asks with (askdisk) for the disk "Lightrave", which the package's disk set does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+install-lightrave, InstallerLG 9493985. Both stop at the same point with nothing installed: the script asks with (askdisk) for the program's own disk, which the package's disk set does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="util-misc-ling-novice"></a>Ling · Novice
 

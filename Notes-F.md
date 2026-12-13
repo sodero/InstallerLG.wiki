@@ -230,7 +230,7 @@ WB_1.3.3_Update/WB_1.3_Update, InstallerLG e0927c1. Both end alike with nothing 
 
 ### <a name="final-copy-ii-r1-1992-softwood-disk-2-of-3-program-novice"></a>Final Copy II r1 1992 SoftWood Disk 2 of 3 program · Novice
 
-Both stop at the same point and leave the same results (the same 21 files and drawers, alike in both): the script asks with (askdisk) for "FCSystem_2.0", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 21 files and drawers, alike in both): the script asks with (askdisk) for the program's system disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="final-data-r1-novice"></a>Final Data r1 · Novice
 
@@ -250,27 +250,27 @@ HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8
 
 ### <a name="final-writer-1996-softwood-disk-1-of-9-novice"></a>Final Writer 1996 Softwood Disk 1 of 9 · Novice
 
-Both stop at the same point and leave the same results (the same 83 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for "Disk 8", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 83 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for the eighth disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="final-writer-19xx-disk-1-of-9-novice"></a>Final Writer 19xx - Disk 1 of 9 · Novice
 
-Both stop at the same point and leave the same results (the same 83 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for "Disk 8", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 83 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for the eighth disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="final-writer-97-1997-03-softwood-us-novice"></a>Final Writer 97 (1997-03)(SoftWood)(US) · Novice
 
-Both stop at the same point and leave the same results (the same 56 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for "Disk 2", which this row's disks (1, 5, 8 and 9) do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 56 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for the second disk, which this row's disks (1, 5, 8 and 9) do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="final-writer-97-1997-05-softwood-de-novice"></a>Final Writer 97 (1997-05)(SoftWood)(DE) · Novice
 
-Both stop at the same point and leave the same results (the same 112 files and drawers, alike in both): the script asks with (askdisk) for "Diskette 3", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 112 files and drawers, alike in both): the script asks with (askdisk) for the third disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="final-writer-r1-novice"></a>Final Writer r1 · Novice
 
-Both stop at the same point and leave the same results (the same 55 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for "Disk 2", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 55 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for the second disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="final-writer-r4-1995-08-softwood-us-novice"></a>Final Writer r4 (1995-08)(SoftWood)(US) · Novice
 
-Both stop at the same point and leave the same results (the same 86 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for "Disk 9", which this row's disks (1 and 8) do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 86 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for the ninth disk, which this row's disks (1 and 8) do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="util-wb-finalexe-novice"></a>FinalExe · Novice
 

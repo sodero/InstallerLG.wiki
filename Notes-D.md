@@ -34,7 +34,7 @@ Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's
 
 ### <a name="dv-lab-digital-video-laboratory-v0-79-novice"></a>DV Lab - Digital Video Laboratory v0.79 · Novice
 
-Both stop at the same point and leave the same results: as in ASDG's CygnusEd script, it loops (while (<> continueOn 1)) around its drawer question and an (askbool) "... will be installed in the following directory: ... Is this correct?" with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+Both stop at the same point and leave the same results: as in ASDG's CygnusEd script, it loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
 ### <a name="deluxe-paint-iv-v4-61-update-syntax"></a>Deluxe Paint IV v4.61 Update · Syntax
 
@@ -42,7 +42,7 @@ Install-Patch.dt line 228: a backslash stands alone outside a string, which the 
 
 ### <a name="deluxe-paint-iv-v4-61-update-novice"></a>Deluxe Paint IV v4.61 Update · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script asks with (askdisk) for "DPaintIV Install Disk 1", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (nothing installed): the script asks with (askdisk) for the original program's first install disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice"></a>Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program · Novice
 
@@ -54,15 +54,15 @@ Both stop at the same point and leave the same results (the same 16 files and dr
 
 ### <a name="diavolo-backup-pro-v3-0-novice"></a>Diavolo Backup Pro v3.0 · Novice
 
-Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) "Please insert the disk to be formatted into drive DF0!" (Format, Back, default Back) and, on Back, asks again. Novice gives the default, so both go round this question until the rig's timeout.
+Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) asking for a disk to format in the first floppy drive (Format, Back, default Back) and, on Back, asks again. Novice gives the default, so both go round this question until the rig's timeout.
 
-Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) "Please insert the disk to be formatted into drive DF0!" (Format, Back, default Back) and asks again after Back. The rig answers with the default, so both go round this question until the rig's timeout.
+Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) asking for a disk to format in the first floppy drive (Format, Back, default Back) and asks again after Back. The rig answers with the default, so both go round this question until the rig's timeout.
 
 ### <a name="diavolo-backup-pro-v3-2-novice"></a>Diavolo Backup Pro v3.2 · Novice
 
-Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) "Please insert the disk to be formatted into drive DF0!" (Format, Back, default Back) and, on Back, asks again. Novice gives the default, so both go round this question until the rig's timeout.
+Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) asking for a disk to format in the first floppy drive (Format, Back, default Back) and, on Back, asks again. Novice gives the default, so both go round this question until the rig's timeout.
 
-Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) "Please insert the disk to be formatted into drive DF0!" (Format, Back, default Back) and asks again after Back. The rig answers with the default, so both go round this question until the rig's timeout.
+Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) asking for a disk to format in the first floppy drive (Format, Back, default Back) and asks again after Back. The rig answers with the default, so both go round this question until the rig's timeout.
 
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 

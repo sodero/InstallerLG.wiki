@@ -6,11 +6,11 @@ Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installe
 
 ### <a name="cd-write-v1-2-novice"></a>CD-Write v1.2 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, default "CD0:", and leaves only when (getdevice) finds that device; otherwise it shows a (message) "No valid device name..." and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for volume CD0: (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
+Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, its default the usual name of a first CD drive, and leaves only when (getdevice) finds that device; otherwise it shows a (message) that no such device is mounted and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for that volume (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
 
 ### <a name="cd-write-v1-3-novice"></a>CD-Write v1.3 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, default "CD0:", and leaves only when (getdevice) finds that device; otherwise it shows a (message) "No valid device name..." and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for volume CD0: (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
+Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, its default the usual name of a first CD drive, and leaves only when (getdevice) finds that device; otherwise it shows a (message) that no such device is mounted and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for that volume (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
 
 ### <a name="gfx-misc-cd3008-novice"></a>CD3008 · Novice
 
@@ -74,27 +74,27 @@ CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installe
 
 ### <a name="cachecdfs-v2-0-novice"></a>CacheCDFS v2.0 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked ("Nothing to select!": the rig has no CD drive), under both Installers, until the rig's timeout.
+Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked (it finds none to offer: the rig has no CD drive), under both Installers, until the rig's timeout.
 
 ### <a name="cachecdfs-v2-11-novice"></a>CacheCDFS v2.11 · Novice
 
-Install, InstallerLG 9493985. Both stop at the same point and leave the same results: System:C/IDEfix, LoadIDE and MountIDE, alike in both. The script then runs FindCD, CacheCDFS's own program, which waits in its window for a CD device to be picked ("Nothing to select!": the rig has no CD drive) until the rig's timeout, under both Installers. The earlier FAIL (e0927c1) came from the rig: its template for the system requester's Cancel pressed FindCD's Cancel, which it no longer does.
+Install, InstallerLG 9493985. Both stop at the same point and leave the same results: System:C/IDEfix, LoadIDE and MountIDE, alike in both. The script then runs FindCD, CacheCDFS's own program, which waits in its window for a CD device to be picked (it finds none to offer: the rig has no CD drive) until the rig's timeout, under both Installers. The earlier FAIL (e0927c1) came from the rig: its template for the system requester's Cancel pressed FindCD's Cancel, which it no longer does.
 
 ### <a name="cachecdfs-v2-5-novice"></a>CacheCDFS v2.5 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked ("Nothing to select!": the rig has no CD drive), under both Installers, until the rig's timeout.
+Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked (it finds none to offer: the rig has no CD drive), under both Installers, until the rig's timeout.
 
 ### <a name="cachecdfs-v2-7-novice"></a>CacheCDFS v2.7 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked ("Nothing to select!": the rig has no CD drive), under both Installers, until the rig's timeout.
+Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked (it finds none to offer: the rig has no CD drive), under both Installers, until the rig's timeout.
 
 ### <a name="caligari-broadcast-v3-1-novice"></a>Caligari Broadcast v3.1 · Novice
 
-Both stop at the same point and leave the same results (the same 360 files and drawers, alike in both): both stay at the step "Unpacking archive of Caligari Sample Objects": the program the script runs to unpack does not return, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 360 files and drawers, alike in both): both stay at the step that unpacks the sample objects: the program the script runs to unpack does not return, until the rig's timeout.
 
 ### <a name="caligari-v2-4-19xx-aga-disk-1-of-3-hd-novice"></a>Caligari v2.4 19xx - AGA Disk 1 of 3 HD · Novice
 
-Both stop at the same point and leave the same results (the same 13 files and drawers, alike in both): the script asks with (askdisk) for "Caligari24 disk 1", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Both stop at the same point and leave the same results (the same 13 files and drawers, alike in both): the script asks with (askdisk) for a program disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="cando-v2-01-1992-09-inovatronics-novice"></a>CanDo v2.01 (1992-09)(Inovatronics) · Novice
 
@@ -122,7 +122,7 @@ Install, InstallerLG e0927c1. Both end alike and leave the same results.
 
 ### <a name="cando-v3-0-1994-11-inovatronics-disk-1-of-4-hd-novice"></a>CanDo v3.0 1994-11 Inovatronics Disk 1 of 4 HD · Novice
 
-Install, InstallerLG 9493985. Both stop at the same point and leave the same results: the 342 files and drawers from the first disk, alike in both. At 60% the script asks with (askdisk) for CanDo's "Disk 2", which this row does not have (it is disk 1 of 4; the other disks are rows of their own). Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
+Install, InstallerLG 9493985. Both stop at the same point and leave the same results: the 342 files and drawers from the first disk, alike in both. At 60% the script asks with (askdisk) for CanDo's second disk, which this row does not have (it is disk 1 of 4; the other disks are rows of their own). Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
 ### <a name="gfx-edit-candypro103b-novice"></a>CandyPro103b · Novice
 
@@ -374,11 +374,11 @@ cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the s
 
 ### <a name="cygnused-professional-3-5-novice"></a>CygnusED Professional 3.5 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) "... will be installed in the following directory: ... Is this correct?" with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
 ### <a name="cygnused-professional-v3-5-novice"></a>CygnusEd Professional v3.5 · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) "... will be installed in the following directory: ... Is this correct?" with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
 ### <a name="cygnused-professional-v4-2-novice"></a>CygnusEd Professional v4.2 · Novice
 
@@ -386,7 +386,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ### <a name="cygnused-professional-v4-2-1997-asdg-hd-novice"></a>CygnusEd Professional v4.2 1997 ASDG HD · Novice
 
-Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) "... will be installed in the following directory: ... Is this correct?" with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
+Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
 ### <a name="text-misc-czech-novice"></a>Czech · Novice
 
