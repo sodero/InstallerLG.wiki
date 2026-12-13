@@ -158,6 +158,10 @@ ProPassWord/Install_PPW, InstallerLG de3896e. Both end alike with nothing instal
 
 Install.english, InstallerLG e467770. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="protracker-v3-33-novice"></a>ProTracker v3.33 · Novice
+
+Install.english, InstallerLG e467770. Commodore's Installer ran the script with line 8: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Music (dir ----rwed); only in A System:Music/ProTracker (dir ----rwed); only in A System:Music/ProTracker.info (2811 bytes ----rwed); only in A System:Music/ProTracker/modules (dir ----rwed); only in A System:Music/ProTracker/modules.info (2811 bytes ----rwed); only in A System:Music/ProTracker/modules/mod.Emax (16728 bytes ----rwed); only in A System:Music/ProTracker/ProTracker.guide (174119 bytes ----rwed); only in A System:Music/ProTracker/ProTracker.guide.info (1396 bytes ----rw-d); only in A System:Music/ProTracker/Protracker333.guide (21424 bytes ----rwed); only in A System:Music/ProTracker/Protracker333.guide.info (1396 bytes ----rw-d); and 61 more.
+
 ### <a name="comm-misc-profipacket-novice"></a>ProfiPacket · Novice
 
 ProfiPacket/Install_HD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:ProfiPacket/Data/users.dat (content 678 -> 678 bytes); changed System:ProfiPacket/Data/users.idx (content 32 -> 32 bytes). Cause: the only differences are users.dat and users.idx, which the package's ConvertUsers writes: the script runs it on users.dat (line 547). Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
