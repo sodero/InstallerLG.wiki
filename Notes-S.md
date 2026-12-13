@@ -324,6 +324,10 @@ Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="stormdj-os3-1-2-novice"></a>StormDJ.OS3.1.2 · Novice
+
+Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="game-board-strategoprefs-novice"></a>StrategoPrefs · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Stratego/PrefsDocs/StrategoPrefs.guide.info (content 1816 -> 1812 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
