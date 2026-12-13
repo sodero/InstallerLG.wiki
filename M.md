@@ -134,7 +134,7 @@
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-show-mavi1-0t1a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2350 | 1998-02-09 | 1.0A |
 | [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2293 | 1998-05-04 | 2.1 |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2884 | 1999-04-16 | 40.4 |
-| Macro68 v3.165 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
+| Macro68 v3.165 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2884 | 1998-12-21 | 2.6 |
 | [Maestix](http://aminet.net/driver/audio/Maestix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#driver-audio-maestix-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7474 | 2021-10-24 | 42.00 |
 | [MagIconSort16](http://aminet.net/util/wb/MagIconSort16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2266 | 1995-03-27 | Unknown |
