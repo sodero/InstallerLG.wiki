@@ -28,6 +28,8 @@ ped-phrasecomp/Install, InstallerLG d4ad6bc. Both end alike with nothing install
 
 Install PEGGER, Commodore's Installer 44.10 and InstallerLG 3de4d57. The icon Work:PEGGER/PEGGER.info is the same now (3de4d57 keeps one DONOTWAIT, as 44.10 does). The only differences are eight 51200-byte data files (CJPEG_CueList1..2, DJPEG_CueList1..2, PEGGERError1..2, PEGGERSnoop1..2), written by PeggerCreate, which the script runs: files written by a program the script runs, not by the Installer, count as PASS (the user's decision, 2026-12-12).
 
+Install PEGGER, Commodore's Installer 44.10 and InstallerLG 3de4d57. The icon Work:PEGGER/PEGGER.info is the same now (3de4d57 keeps one DONOTWAIT, as 44.10 does). The only differences are eight 51200-byte data files (CJPEG_CueList1..2, DJPEG_CueList1..2, PEGGERError1..2, PEGGERSnoop1..2), written by PeggerCreate, which the script runs, not by the Installer. Counted as PASS: files written by a program the script runs (the user's decision of 2026-12-12).
+
 ### <a name="pegger-v2-06-novice"></a>PEGGER v2.06 · Novice
 
 Install PEGGER, Commodore's Installer 44.10 and InstallerLG 3de4d57. The icon Work:PEGGER/PEGGER.info is the same now (3de4d57 keeps one DONOTWAIT, as 44.10 does). The only differences are eight 51200-byte data files (CJPEG_CueList1..2, DJPEG_CueList1..2, PEGGERError1..2, PEGGERSnoop1..2), written by PeggerCreate, which the script runs: files written by a program the script runs, not by the Installer, count as PASS (the user's decision, 2026-12-12).
