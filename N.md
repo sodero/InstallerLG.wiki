@@ -77,7 +77,7 @@
 | [nomarch-1.4.i386-aros](http://aminet.net/util/arc/nomarch-1.4.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2340 | 2021-02-03 | 1.4 |
 | [novadock](http://aminet.net/util/wb/novadock.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1126 | 2026-12-01 | 0.7 |
 | novadock.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| novadock.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| novadock.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | novadock.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | novadock.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | novadock.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
