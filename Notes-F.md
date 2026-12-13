@@ -328,10 +328,6 @@ FullPalette/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 funfont2.3/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "Amirc:" in line 33.".
 
-### <a name="fusion-v3-2-novice"></a>Fusion v3.2 · Novice
-
-InstallerScript, InstallerLG 5ceeee5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:FUSION/Video_Drivers/Command-0-T1 (content 138 -> 139 bytes).
-
 ### <a name="game-edit-f1gp-sav-novice"></a>f1gp-sav · Novice
 
 F1GP-SaveEd/HD_Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
