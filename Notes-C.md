@@ -542,6 +542,10 @@ clidt/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. C
 
 Clipboard/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clipboard.module" in line 149.".
 
+### <a name="comm-cnet-cnmp_10b-novice"></a>cnmp_10b · Novice
+
+CNMP/install_cnmp, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cnmp.o" in line 31.".
+
 ### <a name="util-dopus-compare_module-novice"></a>compare_module · Novice
 
 compare_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
