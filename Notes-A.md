@@ -558,6 +558,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AlgoMusic/Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="comm-ambos-ambos-update-novice"></a>AmBoS-Update · Novice
+
+AmBoS-Install/AmBoS-Update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Backup:2.98k" in line 783.".
+
 ### <a name="disk-bakup-amiback20ptchi-novice"></a>AmiBack20PtchI · Novice
 
 ab_install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 105: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back:Libs2.0/AmigaGuide.library" in line 62.".
