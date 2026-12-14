@@ -228,7 +228,7 @@
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | 2796 | 2020-03-18 | 1.2 |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 3758 | 1997-07-09 | Unknown |
 | [SoundBox_FR](http://aminet.net/mus/misc/SoundBox_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2171 | 2020-12-11 | 0.12 |
-| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-31</sub> | Unknown | 2628 | 2020-03-25 | 1.0 |
+| [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-31</sub> | Unknown | 2628 | 2020-03-25 | 1.0 |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2750 | 1997-05-12 | Unknown |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2063 | 1996-08-10 | 1.1 |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2415 | 1997-06-06 | 1.2 |
