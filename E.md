@@ -73,7 +73,7 @@
 | Edge v1.721 (1994-01-31)(Inovatronics)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Edge v1.721 (1994-02-01)(Inovatronics) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 2189 | 2020-04-24 | 2.0 |
-| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 2555 | 2007-10-17 | 1.1 |
+| [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 2555 | 2007-10-17 | 1.1 |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3095 | 1998-03-27 | Unknown |
 | [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3073 | 1998-03-27 | Unknown |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2194 | 1997-05-06 | Unknown |
