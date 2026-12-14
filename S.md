@@ -26,7 +26,7 @@
 | SIGMAth v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 2750 | 2003-11-16 | 1.0.1 |
 | [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2669 | 2021-01-06 | 1.0 |
-| [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 9765 | 2017-05-18 | 1.5 |
+| [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 9765 | 2017-05-18 | 1.5 |
 | [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2486 | 2000-11-17 | 1.0.8pre |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-smsmastermui-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2394 | 2000-08-18 | 1.0pre |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2028 | 1996-04-03 | 1.45 |
