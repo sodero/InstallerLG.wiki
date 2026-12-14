@@ -232,7 +232,7 @@
 | MegaloSound v1.39 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [MenDes_v19a](http://aminet.net/util/wb/MenDes_v19a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2107 | 1997-06-20 | Unknown |
 | [Menu-Lzx_Lha](http://aminet.net/util/arc/Menu-Lzx_Lha.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 3813 | 2000-02-21 | Menu-Lzx&Lha 5.0 |
-| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2403 | 1995-11-26 | Unknown |
+| [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2403 | 1995-11-26 | Unknown |
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2337 | 1995-10-13 | Unknown |
 | Merlin Install | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Merlin Install v1.36 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
