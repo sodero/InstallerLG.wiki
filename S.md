@@ -329,7 +329,7 @@
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown |
 | Super DMS v2.001 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Super Play v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 3.0 |
+| [SuperDuper-3.0](http://aminet.net/disk/misc/SuperDuper-3.0.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 3.0 |
 | [SuperPass21](http://aminet.net/util/boot/SuperPass21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [SuperPlayLib31](http://aminet.net/mus/play/SuperPlayLib31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-superplaylib31-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [SuperToto_New](http://aminet.net/misc/misc/SuperToto_New.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | SuperToto_New Demo Version 1.8 |
