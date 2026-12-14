@@ -393,7 +393,7 @@
 | [moktarhd](http://aminet.net/game/patch/moktarhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-moktarhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1953 | 1998-04-13 | Unknown |
 | [monkey2hd](http://aminet.net/game/patch/monkey2hd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-monkey2hd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2206 | 1998-02-25 | Unknown |
 | [monkeyhd](http://aminet.net/game/patch/monkeyhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-monkeyhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2342 | 1998-02-17 | Unknown |
-| [mowersim](http://aminet.net/game/misc/mowersim.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-M#game-misc-mowersim-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2759 | 1998-03-17 | 1.0 (als.library 6.12) |
+| [mowersim](http://aminet.net/game/misc/mowersim.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-misc-mowersim-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2759 | 1998-03-17 | 1.0 (als.library 6.12) |
 | [mp32html](http://aminet.net/mus/misc/mp32html.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#mus-misc-mp32html-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2159 | 2002-05-05 | 3.0.20 |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#mus-misc-mp32html_deu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2044 | 2002-04-21 | Unknown |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 2315 | 2000-05-17 | Unknown |
