@@ -64,6 +64,10 @@ xdm/Install_xDM, InstallerLG 65fa058. The only differences are icons for a (copy
 
 xfile/Install-XFile, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "XFile" in line 78.".
 
+### <a name="mus-play-xmp-novice"></a>xmp · Novice
+
+xmp-3.9/Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-pack-xpkl2xz-novice"></a>xpkL2XZ · Novice
 
 xpkL2XZ/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
