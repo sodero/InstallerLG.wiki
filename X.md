@@ -7,7 +7,7 @@
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-dopus-xadopus1-2pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2206 | 2001-09-14 | 1.0 |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#biz-dbase-xbaze-7-3-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3180 | 2005-04-29 | 7.3.1 (27.04.2005) |
 | [XES](http://aminet.net/text/edit/XES.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2478 | 1995-08-26 | Unknown |
-| [XIT](http://aminet.net/util/pack/XIT.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-19</sub> | Unknown | 2159 | 1997-02-05 | 1.0 |
+| [XIT](http://aminet.net/util/pack/XIT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-pack-xit-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 2159 | 1997-02-05 | 1.0 |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2117 | 1997-12-01 | V1.24a |
 | [XModule34](http://aminet.net/mus/edit/XModule34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2928 | 1995-06-21 | Unknown |
 | [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 695 | 2026-07-21 | 1.0 |
