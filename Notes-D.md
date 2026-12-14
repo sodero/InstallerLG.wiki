@@ -168,6 +168,10 @@ PCH56x/Opus_Patch56x-562, InstallerLG 75ed5d2. Both end alike with nothing insta
 
 PCH581/Opus_Patch580-581, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 127.".
 
+### <a name="util-dopus-dopuspatch8182c-novice"></a>DOpusPatch8182C · Novice
+
+PCH582/Opus_Patch581-582, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.".
+
 ### <a name="util-dopus-dopusxfd-novice"></a>DOpusXFD · Novice
 
 DOpusXFD/Install_DOpusXFD, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOpusXFD" in line 11.".
