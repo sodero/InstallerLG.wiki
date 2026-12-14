@@ -48,6 +48,10 @@ Warhammer/HD_Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same 
 
 WarpOS/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/powerpc.library (153248 bytes ----rwed); only in B System:Libs/Warp3DPPC.library (11380 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed).
 
+### <a name="util-misc-wastedtime-novice"></a>WastedTime · Novice
+
+WastedTime2.0/Install/Install_script, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-tcp-webftp_demo-novice"></a>WebFTP_DEMO · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".

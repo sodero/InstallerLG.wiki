@@ -38,7 +38,7 @@
 | [WarpWB21](http://aminet.net/util/wb/WarpWB21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2540 | 1999-08-18 | Unknown |
 | [WarpWebPdt](http://aminet.net/util/dtype/WarpWebPdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 4717 | 2024-01-12 | 45.5 |
 | [WarriorsInn12.dms](http://aminet.net/demo/mag/WarriorsInn12.dms) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 1990 | 1994-11-10 | Unknown |
-| [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2515 | 1996-04-25 | 2.0 |
+| [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-misc-wastedtime-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2515 | 1996-04-25 | 2.0 |
 | WaveLink v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | WaveMaker v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2400 | 1997-08-09 | Unknown |
