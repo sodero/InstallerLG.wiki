@@ -100,7 +100,7 @@
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1929 | 1997-07-11 | 2.50 |
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6403 | 1997-03-12 | Unknown |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | Unknown | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | | | Unknown |
-| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 2666 | 2020-04-17 | 1.1 |
+| [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-libs-fileiditacat-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 2666 | 2020-04-17 | 1.1 |
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2488 | 1996-03-29 | Unknown |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-time-filofaxpro_v15-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2035 | 1997-07-02 | Unknown |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-mail-filter-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2256 | 1998-02-10 | 1.5 |
