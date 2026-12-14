@@ -4,7 +4,7 @@
 | [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2517 | 2001-03-13 | Unknown |
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1774 | 1998-04-03 | Unknown |
 | [VDTerminal](http://aminet.net/comm/tcp/VDTerminal.lha) | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 165 | 2026-12-01 | 0.4 |
-| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2974 | 1997-07-01 | Unknown |
+| [VFloppy_v14](http://aminet.net/util/wb/VFloppy_v14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2974 | 1997-07-01 | Unknown |
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2009 | 1997-05-21 | 1.3 |
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2280 | 1995-09-09 | Unknown |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 7459 | 2016-04-29 | V3 B100 |
