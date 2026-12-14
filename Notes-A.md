@@ -578,6 +578,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Install-AXsh, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-think-a_sweeper_1-05-novice"></a>A_Sweeper_1.05 · Novice
+
+A_SweepDir_1.05/A_Sweeper_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "HD1:A_Sweeper" in line 60.".
+
 ### <a name="dev-basic-aceimage-novice"></a>AceImage · Novice
 
 ACEimage/InstallACEimage, InstallerLG 2e47acd. Both end alike with nothing installed.
