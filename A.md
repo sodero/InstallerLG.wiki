@@ -56,7 +56,7 @@
 | [AFiloFaxPro28](http://aminet.net/util/time/AFiloFaxPro28.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 8809 | 1997-05-23 | Unknown |
 | [AGA-Morph-V2.0](http://aminet.net/gfx/edit/AGA-Morph-V2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 9889 | 1997-11-18 | 2.0 |
 | [AGA-Morph-V2.1](http://aminet.net/gfx/edit/AGA-Morph-V2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 9966 | 1997-12-10 | 2.1 |
-| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 10410 | 1997-12-30 | 2.2 |
+| [AGA-Morph-V2.2](http://aminet.net/gfx/edit/AGA-Morph-V2.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-edit-aga-morph-v2-2-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 10410 | 1997-12-30 | 2.2 |
 | [AGASoftware2_3](http://aminet.net/misc/misc/AGASoftware2_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8085 | 1993-12-20 | Unknown |
 | [AGASoftware4_2](http://aminet.net/misc/misc/AGASoftware4_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 8082 | 1993-12-20 | Unknown |
 | [AGPrefs](http://aminet.net/text/hyper/AGPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9214 | 1995-03-19 | 36.89 |
