@@ -269,7 +269,7 @@
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-minerva_v2_0-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2016 | 1998-03-02 | Unknown |
 | [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 843 | 2026-09-06 | 1.3.3 |
 | [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 551 | 2026-10-10 | 1.1.1 |
-| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-26</sub> | Unknown | 2291 | 1994-07-01 | Unknown |
+| [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | 2291 | 1994-07-01 | Unknown |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2372 | 1996-07-17 | 1.11 |
 | Miser Print v1.14 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [MiserPrint1_17](http://aminet.net/text/print/MiserPrint1_17.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 1745 | 1995-11-12 | Unknown |
