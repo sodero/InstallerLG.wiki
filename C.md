@@ -157,7 +157,7 @@
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-19</sub> | Unknown | 7528 | 1997-07-09 | Unknown |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-19</sub> | Unknown | 7688 | 1998-05-03 | 1.32 |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7444 | 1997-11-21 | 1.2 |
-| [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2184 | 1999-07-12 | 2.93 |
+| [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2184 | 1999-07-12 | 2.93 |
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2313 | 1996-05-24 | Unknown |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2211 | 1999-05-22 | 2.92 |
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-2play-crazy_speedway-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2165 | 1998-06-09 | 1.0 |
