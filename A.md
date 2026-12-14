@@ -565,7 +565,7 @@
 | [amirsay](http://aminet.net/comm/irc/amirsay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-irc-amirsay-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9132 | 2002-05-25 | 6.0 (11.02.2002) |
 | [amis_c](http://aminet.net/dev/c/amis_c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-c-amis_c-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8822 | 1997-04-08 | 1.21 |
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 13816 | 1997-04-11 | 0.55 |
-| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-09</sub> | Unknown | 11047 | 2009-01-31 | 0.12 |
+| [amisounded](http://aminet.net/mus/edit/amisounded.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-09</sub> | Unknown | 11047 | 2009-01-31 | 0.12 |
 | [ampop140](http://aminet.net/comm/misc/ampop140.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-misc-ampop140-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2720 | 1999-07-19 | 1.40 |
 | [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 8310 | 2009-01-22 | 0.2 |
 | [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7922 | 2008-11-06 | 0.1 |
