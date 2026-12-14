@@ -36,7 +36,7 @@
 | [PFSSalv2_FR](http://aminet.net/disk/salv/PFSSalv2_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5796 | 2020-12-18 | 1.0 |
 | [PGPAmi26ui](http://aminet.net/util/crypt/PGPAmi26ui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3015 | 1994-11-05 | Unknown |
 | [PGPgoesMUI104](http://aminet.net/util/crypt/PGPgoesMUI104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2516 | 1997-02-05 | Unknown |
-| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2491 | 1997-12-06 | Unknown |
+| [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 2491 | 1997-12-06 | Unknown |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3id1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2169 | 1996-05-30 | Unknown |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgsunifilter22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2141 | 2001-11-17 | 2.2LE |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_compupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2068 | 1998-07-08 | Unknown |
