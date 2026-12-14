@@ -76,7 +76,7 @@
 | Wordworth v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v3.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v3.1SE | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
-| Wordworth v4SE (1995)(Digita) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Wordworth v4SE (1995)(Digita) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | Wordworth v4SE (1995)(Digita)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v7.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
