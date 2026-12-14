@@ -29,7 +29,7 @@
 | [TPP500](http://aminet.net/text/tex/TPP500.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-tex-tpp500-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1918 | 1994-01-10 | Unknown |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dc110p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2070 | 1997-04-02 | Unknown |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-mdl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2036 | 1998-01-26 | 1.0 |
-| [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2222 | 1995-11-14 | Unknown |
+| [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2222 | 1995-11-14 | Unknown |
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3016 | 2023-05-14 | 2.0 |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2099 | 1995-03-13 | Unknown |
 | [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2039 | 1995-03-13 | Unknown |
