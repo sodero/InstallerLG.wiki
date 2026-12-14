@@ -97,7 +97,7 @@
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2429 | 1997-09-14 | Unknown |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2219 | 1997-09-14 | Unknown |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2661 | 1995-06-06 | Unknown |
-| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-09-29</sub> | Unknown | 8921 | 1997-03-06 | Unknown |
+| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-fract-chaospro-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-29</sub> | Unknown | 8921 | 1997-03-06 | Unknown |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-19</sub> | Unknown | 8727 | 2003-07-20 | 2.0b |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-18</sub> | Unknown | 4357 | 2002-01-08 | 1.98 |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-bbs-chatwizard20-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2009 | 1996-08-24 | Unknown |
