@@ -33,7 +33,7 @@
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2244 | 1997-10-14 | Unknown |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 1959 | 1997-10-04 | Unknown |
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#text-dtp-rashumon3demo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2177 | 1994-06-09 | 2.92 (1994.3.12) |
-| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2618 | 1995-07-06 | Unknown |
+| [RattyFont](http://aminet.net/text/bfont/RattyFont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#text-bfont-rattyfont-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2618 | 1995-07-06 | Unknown |
 | [RaveScope](http://aminet.net/mus/misc/RaveScope.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2149 | 1998-09-24 | 1.2 |
 | [RawStartup1_01](http://aminet.net/util/boot/RawStartup1_01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2019 | 1996-12-23 | 1.01 |
 | [ReCatItPro_PL](http://aminet.net/dev/misc/ReCatItPro_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#dev-misc-recatitpro_pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2349 | 2001-05-24 | 1.0 |
