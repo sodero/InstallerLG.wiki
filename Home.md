@@ -3,7 +3,7 @@
 ![Test results: PASS, FAIL and Unknown per user level, tests per hour, the success rate and the latest results](results.svg)
 
 
-The primary source of installers is [Aminet](https://aminet.net). The list is updated daily. New packages with installers are added and replaced archives are tested again. Each letter page, 0–9, A .. Z, has one row per package:
+The primary source of installers is [Aminet](https://aminet.net). The list is updated daily. New packages with installers are added and replaced archives are tested again. Each letter page, 0–9, A .. Z, has one row per package. A result is ✅ PASS, ❌ FAIL, ➖ N/A or ❔ Unknown:
 
 * **Syntax**: `Installer <script> SYNTAX`: the installer scripts are parsed, nothing is executed. PASS if every installer script in the package parses, FAIL if one of them has a syntax error, Unknown if not tested or not testable. A script with a syntax error that Commodore's Installer rejects too counts as PASS, with a note naming its version: neither installer can run it, and InstallerLG agrees. The date is that of the last syntax test.
 * **Novice**, **Average**, **Expert**: a full run of the installer at that user level, on an emulated A1200, once with Commodore's Installer and once with InstallerLG, from the same clean system. Commodore's Installer is 44.10 (AmigaOS 3.9) since 2026-12-13, 43.3 (AmigaOS 3.1) before; each note names the version. PASS means both ran to the end and left the same result on disk, FAIL that the results differ or InstallerLG failed where Commodore's did not, Unknown if not tested yet, N/A if the package can't be installed at all: every installer script has a syntax error that Commodore's Installer 44.10 rejects too (see the Syntax note), or, in one column only, if nothing can be compared at that level (its note says why). The date is that of the run. [How the tests are run](#how-the-execution-tests-are-run).
@@ -60,15 +60,15 @@ Some differences are not counted, because they are not the script's doing:
 
 ### What the results mean
 
-* **PASS**: both Installers ran to the end and left the same files, protection bits, comments and assigns. A note explains anything worth knowing, such as a volume request that was cancelled.
-* **PASS** also covers these cases, each with a note saying which applies:
+* ✅ **PASS**: both Installers ran to the end and left the same files, protection bits, comments and assigns. A note explains anything worth knowing, such as a volume request that was cancelled.
+* ✅ **PASS** also covers these cases, each with a note saying which applies:
   * Both end alike with nothing installed.
   * Both stop at the same point (the same disk request, or the same program waiting for its user) with the same files on disk.
   * Commodore's Installer hangs or crashes, and InstallerLG's run alone looks right.
   * On 43.3: the script uses an Installer 44 function that 43.3 lacks, and InstallerLG goes on. Such rows are rerun on 44.10, which has them.
   * InstallerLG creates a destination drawer that Commodore's Installer fails on.
-* **FAIL**: the results differ, or InstallerLG fails where Commodore's doesn't. The note lists every difference, and what was on the screen if an Installer stopped.
-* **Unknown**: not run yet, or no result that could be judged.
+* ❌ **FAIL**: the results differ, or InstallerLG fails where Commodore's doesn't. The note lists every difference, and what was on the screen if an Installer stopped.
+* ❔ **Unknown**: not run yet, or no result that could be judged.
 
 The date in a cell is the day of the run. The note and the commit that wrote the result name the script, the InstallerLG commit and the runs.
 
