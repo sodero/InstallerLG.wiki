@@ -155,7 +155,7 @@
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2023 | 2005-05-28 | 1.0 |
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2055 | 1998-07-09 | 1.1 |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1997 | 1998-07-09 | 1.1 |
-| [Shania](http://aminet.net/util/wb/Shania.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2175 | 1999-05-02 | Unknown |
+| [Shania](http://aminet.net/util/wb/Shania.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2175 | 1999-05-02 | Unknown |
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2053 | 2021-04-11 | 1.0 |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2004 | 1996-04-09 | 1.3 |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2599 | 2000-02-08 | Unknown |
