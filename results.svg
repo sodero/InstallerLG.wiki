@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-14 20:50</title>
-<desc id="d">Novice: 4,345 PASS, 1 FAIL, 13 N/A, 525 Unknown. Average: 862 PASS, 0 FAIL, 9 N/A, 4,013 Unknown. Expert: 0 PASS, 0 FAIL, 9 N/A, 4,875 Unknown. 22 tests/h (down from 23), success rate 99.9% (up from 100.0%), 1 hour to 2026-12-14 20:46. Latest results: TrashMngr095 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 20:46; A2386 PC Bridgeboard Install Disk A2000-A3000 Commodore 1992 (version Unknown, Unknown), Average, PASS, 2026-12-14 20:44; A2386 PC Bridgeboard Install Disk (version Unknown, Unknown), Average, PASS, 2026-12-14 20:41; A1200Atapi_Ita (version 1.72, m68k-amigaos), Average, PASS, 2026-12-14 20:37; A09-1.45 (version 1.45, m68k-amigaos &gt;= 3.0; ppc-amigaos &gt;= 4.0; i386-aros), Average, PASS, 2026-12-14 20:34; EdSpellV1.0 (version 1.0, Unknown), Novice, PASS, 2026-12-14 20:33; AmiSSL-v5-OS3 (version 5.27, Unknown), Novice, PASS, 2026-12-14 20:27; vokabi2 (version 1.0, Unknown), Novice, PASS, 2026-12-14 20:25; 7zip (version 26.06, Unknown), Average, PASS, 2026-12-14 20:21; AmiMAIL (version 2.5.0, Unknown), Novice, PASS, 2026-12-14 20:16.</desc>
+<desc id="d">Novice: 4,346 PASS, 1 FAIL, 13 N/A, 524 Unknown. Average: 862 PASS, 0 FAIL, 9 N/A, 4,013 Unknown. Expert: 0 PASS, 0 FAIL, 9 N/A, 4,875 Unknown. 22 tests/h (down from 24), success rate 99.9% (up from 100.0%), 1 hour to 2026-12-14 20:46. Latest results: TrashMngr095 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 20:46; A2386 PC Bridgeboard Install Disk A2000-A3000 Commodore 1992 (version Unknown, Unknown), Average, PASS, 2026-12-14 20:44; A2386 PC Bridgeboard Install Disk (version Unknown, Unknown), Average, PASS, 2026-12-14 20:41; A1200Atapi_Ita (version 1.72, m68k-amigaos), Average, PASS, 2026-12-14 20:37; A09-1.45 (version 1.45, m68k-amigaos &gt;= 3.0; ppc-amigaos &gt;= 4.0; i386-aros), Average, PASS, 2026-12-14 20:34; EdSpellV1.0 (version 1.0, Unknown), Novice, PASS, 2026-12-14 20:33; AmiSSL-v5-OS3 (version 5.27, Unknown), Novice, PASS, 2026-12-14 20:27; vokabi2 (version 1.0, Unknown), Novice, PASS, 2026-12-14 20:25; 7zip (version 26.06, Unknown), Average, PASS, 2026-12-14 20:21; AmiMAIL (version 2.5.0, Unknown), Novice, PASS, 2026-12-14 20:16.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -42,15 +42,15 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="295.0" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="295.1" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">89%</text>
-<rect x="397.0" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="401.0" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="405.0" y="120" width="36.0" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,345</text>
+<rect x="397.1" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="401.1" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="405.1" y="120" width="35.9" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,346</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">1</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">525</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">524</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="59.5" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">18%</text>

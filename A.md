@@ -63,7 +63,7 @@
 | [AHP_2.2](http://aminet.net/comm/misc/AHP_2.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-misc-ahp_2-2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 10003 | 1996-08-27 | Unknown |
 | [AHelp15](http://aminet.net/util/cdity/AHelp15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-cdity-ahelp15-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 9112 | 2000-01-04 | Unknown |
 | [AHelp_Polski](http://aminet.net/util/cdity/AHelp_Polski.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-cdity-ahelp_polski-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8914 | 2002-07-13 | Unknown |
-| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 13179 | 2003-09-14 | 0.24 |
+| [AImonc](http://aminet.net/comm/tcp/AImonc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-aimonc-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 13179 | 2003-09-14 | 0.24 |
 | [AKCC](http://aminet.net/util/cli/AKCC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 11077 | 2008-09-15 | 6.8 (13.9.2008) |
 | [ALockUtils](http://aminet.net/util/misc/ALockUtils.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 4210 | 1996-09-18 | 1.1 |
 | [AM9211_2](http://aminet.net/misc/amag/AM9211_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-amag-am9211_2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 6816 | 1992-12-03 | Unknown |
