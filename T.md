@@ -195,7 +195,7 @@
 | [translator42](http://aminet.net/util/libs/translator42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5629 | 1995-06-30 | Unknown |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2951 | 1995-08-26 | Unknown |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2217 | 1996-10-14 | Unknown |
-| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2528 | 1997-04-15 | Unknown |
+| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2528 | 1997-04-15 | Unknown |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2431 | 1995-01-30 | Unknown |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dd1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1989 | 1996-07-13 | Unknown |
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dn3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1970 | 1996-09-03 | Unknown |
