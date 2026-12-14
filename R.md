@@ -10,7 +10,7 @@
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2007 | 1996-06-18 | 2.22 |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2066 | 1996-08-31 | 1.0 |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 1915 | 1995-04-28 | Unknown |
-| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2818 | 2001-07-27 | 44.3 |
+| [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2818 | 2001-07-27 | 44.3 |
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2908 | 2002-03-31 | 43.16a |
 | [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6726 | 1994-10-17 | Unknown |
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1960 | 1995-04-27 | Unknown |
