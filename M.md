@@ -113,7 +113,7 @@
 | [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 277 | 2026-12-06 | 9.2.1470 |
 | [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-ppc-morphos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 272 | 2026-12-06 | 9.2.1470 |
 | [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-x86_64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 205 | 2026-12-06 | 9.2.1470 |
-| [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-18</sub> | Unknown | 2854 | 1997-11-13 | 1.62 (28.10.97) |
+| [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#biz-misc-muibank1-62-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | 2854 | 1997-11-13 | 1.62 (28.10.97) |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-sys-muiexchangepl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2080 | 2001-02-23 | 1.0 |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2004 | 1994-04-17 | Unknown |
 | [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2163 | 2001-05-28 | 3.04 (26.05.2001) |

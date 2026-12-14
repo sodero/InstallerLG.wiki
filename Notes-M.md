@@ -132,6 +132,10 @@ MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different res
 
 MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Vim.info (content 564 -> 2548 bytes; protection ----rw-d -> ----rwed). Cause: the package's drawer icon, MUI-Vim.info, is a PNG icon (AROS, MorphOS), which the rig's AmigaOS 3.1 icon.library can't read; after the copy with (infos), Commodore's Installer 43.3 finds no icon it can read for Work:Vim and writes the default drawer icon over it, InstallerLG keeps the package's icon. A package for another platform; counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="biz-misc-muibank1-62-novice"></a>MUIBank1-62 · Novice
+
+MUIBank1.62/Installation, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/MUIBank.68020" in line 146.".
+
 ### <a name="util-sys-muiexchangepl-novice"></a>MUIExchangePL · Novice
 
 muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
