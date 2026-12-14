@@ -194,7 +194,7 @@ Tools/MFS/MFS-install, InstallerLG 43e727d. Both end alike and leave the same re
 
 ### <a name="disk-salv-afsundele1-6-novice"></a>AFSUndele1.6 · Novice
 
-MUI-AFS-UndeleteV1.6/Installation-Script, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/MUI AFS-UndeleteV1.6/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/MUI AFS-UndeleteV1.6/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+MUI-AFS-UndeleteV1.6/Installation-Script, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/MUI AFS-UndeleteV1.6/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/MUI AFS-UndeleteV1.6/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="gfx-edit-aga-morph-v2-2-novice"></a>AGA-Morph-V2.2 · Novice
 

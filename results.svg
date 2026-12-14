@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 00:05</title>
-<desc id="d">Novice: 4,400 PASS, 2 FAIL, 13 N/A, 475 Unknown. Average: 910 PASS, 0 FAIL, 12 N/A, 3,968 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,878 Unknown. 17 tests/h (down from 31), success rate 99.9% (down from 100%), 1 hour to 2026-12-14 23:58. Latest results: Lex_Demo (version 1.0 DEMO, m68k-amigaos), Novice, PASS, 2026-12-14 23:58; ICSItaCat (version 1.0, generic), Novice, PASS, 2026-12-14 23:52; HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-14 23:50; FTransD_2.1a (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; JLE (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; AM9505_4b (version Unknown, Unknown), Average, PASS, 2026-12-14 23:45; egs71-disk1 (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:44; Date_Time (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:39; AM9503_6a (version Unknown, Unknown), Average, PASS, 2026-12-14 23:38; DataSATPro (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:37.</desc>
+<desc id="d">Novice: 4,400 PASS, 2 FAIL, 13 N/A, 475 Unknown. Average: 910 PASS, 0 FAIL, 12 N/A, 3,968 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,878 Unknown. 18 tests/h (down from 31), success rate 99.9% (down from 100%), 1 hour to 2026-12-14 23:58. Latest results: Lex_Demo (version 1.0 DEMO, m68k-amigaos), Novice, PASS, 2026-12-14 23:58; ICSItaCat (version 1.0, generic), Novice, PASS, 2026-12-14 23:52; HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-14 23:50; FTransD_2.1a (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; JLE (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; AM9505_4b (version Unknown, Unknown), Average, PASS, 2026-12-14 23:45; egs71-disk1 (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:44; Date_Time (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:39; AM9503_6a (version Unknown, Unknown), Average, PASS, 2026-12-14 23:38; DataSATPro (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:37.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -27,7 +27,7 @@
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">17</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">18</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
