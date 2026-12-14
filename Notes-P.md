@@ -56,6 +56,10 @@ Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the messag
 
 PageStream_Filter/Install-Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-edit-pgs_compupd-novice"></a>PGS_CompUpd · Novice
+
+CompanionUpd/Update_Companion, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-pgs_comp-novice"></a>PGS_Comp · Novice
 
 Companion_Release/InstallMe, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.".

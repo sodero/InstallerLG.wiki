@@ -39,7 +39,7 @@
 | [PGPgoesMUI20](http://aminet.net/util/crypt/PGPgoesMUI20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2491 | 1997-12-06 | Unknown |
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3id1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2169 | 1996-05-30 | Unknown |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgsunifilter22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2141 | 2001-11-17 | 2.2LE |
-| [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2068 | 1998-07-08 | Unknown |
+| [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_compupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2068 | 1998-07-08 | Unknown |
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_comp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2052 | 1998-06-09 | Unknown |
 | PLATOTerm v0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-15</sub> | Unknown | 1966 | 1996-04-06 | Unknown |
