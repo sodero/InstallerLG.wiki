@@ -54,7 +54,7 @@
 | Reflections v3.06 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#reflections-v3-06-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Reflections4De](http://aminet.net/gfx/3d/Reflections4De.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-reflections4de-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2437 | 1996-12-06 | v4 |
 | [Reflex10](http://aminet.net/comm/fido/Reflex10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1877 | 1996-11-20 | Unknown |
-| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2198 | 1996-06-24 | Unknown |
+| [Remind1.71](http://aminet.net/util/cdity/Remind1.71.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2198 | 1996-06-24 | Unknown |
 | [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2114 | 1993-04-19 | Unknown |
 | [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 229 | 2026-11-09 | 1.1 |
 | [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 913 | 2026-03-21 | 1.0 |
