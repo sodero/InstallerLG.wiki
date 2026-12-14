@@ -145,7 +145,7 @@
 | PlaySID v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2230 | 1998-04-06 | 3.35 |
 | [Plotter3D_Upd](http://aminet.net/gfx/3d/Plotter3D_Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2084 | 1998-04-06 | 3.35 |
-| [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2051 | 1997-12-24 | 1.0 |
+| [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-cdrom-plugged-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 2051 | 1997-12-24 | 1.0 |
 | [Plumage](http://aminet.net/util/wb/Plumage.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 194 | 2026-12-04 | 0.49 (preview) |
 | Plumage.OS3.0.48-preview | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Plumage_68k_0.50](http://aminet.net/util/wb/Plumage_68k_0.50.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 130 | 2026-12-06 | 0.50 (preview) |

@@ -166,6 +166,10 @@ playcdda_norsk/Install, InstallerLG d4ad6bc. Both end alike with nothing install
 
 PlayGUI/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "PlayGUI:" in line 31.".
 
+### <a name="disk-cdrom-plugged-novice"></a>Plugged · Novice
+
+Plugged/Install_Plugged, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Plugged.guide" in line 53.".
+
 ### <a name="util-wb-pointereyes4-4-novice"></a>PointerEyes4.4 · Novice
 
 PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PointerEyes.guide" in line 95.".
