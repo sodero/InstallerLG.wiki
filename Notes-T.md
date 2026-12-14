@@ -68,6 +68,10 @@ tview1.3.10pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale
 
 the guide's askdir default is AmigaGuide:, which the rig does not have; the "Please insert volume AmigaGuide" requester is answered with Cancel. Both install C:Tag and stop with an error on the guide's copyfiles in line 42 (Commodore's Installer 43.3: "Couldn't copy file Tag.guide"; InstallerLG: "Could not create directory 'AmigaGuide:'"); same results.
 
+### <a name="comm-misc-tagomiga-novice"></a>TagoMiga · Novice
+
+Tag-o-Miga/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:Tag-o-Miga" in line 36.".
+
 ### <a name="comm-tcp-tango-novice"></a>Tango · Novice
 
 tango/Install_Tango, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Samba:Tango" in line 8.".
