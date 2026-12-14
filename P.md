@@ -164,7 +164,7 @@
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2114 | 1999-02-02 | 1.31 |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2680 | 1993-09-24 | Unknown |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-hyper-powerguide-upd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2041 | 1996-11-17 | Unknown |
-| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2125 | 1999-10-14 | V1.01a |
+| [PowerPalette](http://aminet.net/util/cdity/PowerPalette.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2125 | 1999-10-14 | V1.01a |
 | [PowerPlayer](http://aminet.net/mus/play/PowerPlayer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 4180 | 1999-03-19 | Unknown |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3503 | 1994-02-11 | Unknown |
 | PowerTablet Driver for Genius Newsketch v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
