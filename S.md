@@ -255,7 +255,7 @@
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.1 |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.3 |
-| [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 1.7.5 |
+| [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.7.5 |
 | Star Driver Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-spread-staram_plan881-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.31 |
 | [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.31 |
