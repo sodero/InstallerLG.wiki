@@ -44,6 +44,10 @@ RAM:T/Warden.log differs in content (same size): Warden, started by the script, 
 
 Warhammer/HD_Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Warhammer:Warhammer" in line 126.".
 
+### <a name="util-libs-warposemu-novice"></a>WarpOSEmu · Novice
+
+WarpOS/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/powerpc.library (153248 bytes ----rwed); only in B System:Libs/Warp3DPPC.library (11380 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed).
+
 ### <a name="comm-tcp-webftp_demo-novice"></a>WebFTP_DEMO · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".

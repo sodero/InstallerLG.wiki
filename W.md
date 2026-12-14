@@ -25,7 +25,7 @@
 | [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 6462 | 2020-05-10 | 45.8 |
 | [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6078 | 2023-05-21 | 45.12 |
 | [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 10029 | 2022-10-09 | 45.17 |
-| [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 4292 | 2009-03-16 | 16.41 |
+| [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-W#util-libs-warposemu-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 4292 | 2009-03-16 | 16.41 |
 | [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 4455 | 2020-05-10 | 45.6 |
 | [WarpPNGdt](http://aminet.net/util/dtype/WarpPNGdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 12364 | 2023-05-09 | 45.27 |
 | [WarpPSDdt](http://aminet.net/util/dtype/WarpPSDdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5970 | 2021-10-28 | 45.7 |
