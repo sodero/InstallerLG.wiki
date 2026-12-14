@@ -95,7 +95,7 @@
 | ToolsDaemon v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 12048 | 1994-01-31 | Unknown |
 | [ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2779 | 2021-07-26 | 1.11 |
-| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 1821 | 1996-11-10 | 1.0 |
+| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-ambos-topgun-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 1821 | 1996-11-10 | 1.0 |
 | [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2704 | 1998-03-05 | V1.1 |
 | [TossWord](http://aminet.net/game/think/TossWord.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 2158 | 1997-06-23 | 1.19 |
 | [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#misc-misc-tottogolppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1906 | 2001-12-17 | 2.94 |

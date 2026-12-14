@@ -146,6 +146,10 @@ ToolManager/Install/Install_ToolManager, InstallerLG 75ed5d2. Both end alike and
 
 ToolPaket01/MaReg_V1.1/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicRequest.mdRexx" in line 69.".
 
+### <a name="comm-ambos-topgun-novice"></a>TopGun · Novice
+
+TopGun_Install/Install_TopGun, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Externe/TopGun" in line 39.".
+
 ### <a name="misc-misc-tottogolppc-novice"></a>TottogolPPC · Novice
 
 Tottogol/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
