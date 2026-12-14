@@ -124,7 +124,7 @@
 | [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopuspatch6265-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2243 | 1997-11-15 | Unknown |
 | [DOpusPatch6566](http://aminet.net/util/dopus/DOpusPatch6566.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopuspatch6566-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2606 | 2008-05-23 | Unknown |
 | [DOpusPatch6x62](http://aminet.net/util/dopus/DOpusPatch6x62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopuspatch6x62-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2440 | 1997-10-20 | Unknown |
-| [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3110 | 2008-05-18 | Unknown |
+| [DOpusPatch8081C](http://aminet.net/util/dopus/DOpusPatch8081C.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopuspatch8081c-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3110 | 2008-05-18 | Unknown |
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3043 | 2008-05-18 | Unknown |
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopusxfd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2287 | 1996-09-11 | Unknown |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2071 | 1998-10-14 | Unknown |
