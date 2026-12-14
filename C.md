@@ -159,7 +159,7 @@
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7444 | 1997-11-21 | 1.2 |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2184 | 1999-07-12 | 2.93 |
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2313 | 1996-05-24 | Unknown |
-| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2211 | 1999-05-22 | 2.92 |
+| [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2211 | 1999-05-22 | 2.92 |
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-2play-crazy_speedway-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2165 | 1998-06-09 | 1.0 |
 | [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-jump-crosscountry-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4186 | 1998-06-04 | 1.0 |
 | CrossDOS 6 Professional v6.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-6-professional-v6-00-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
