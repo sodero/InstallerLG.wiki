@@ -404,7 +404,7 @@
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-amislatesource-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9561 | 2001-03-10 | Unknown |
 | [AmiStart](http://aminet.net/util/wb/AmiStart.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 7235 | 2003-03-08 | 0.64 |
 | [AmiStart_PL](http://aminet.net/util/wb/AmiStart_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-wb-amistart_pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2711 | 2003-01-25 | Unknown |
-| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-19</sub> | Unknown | 6987 | 2001-12-17 | 0.94 |
+| [AmiSuperLotto](http://aminet.net/misc/misc/AmiSuperLotto.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-misc-amisuperlotto-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 6987 | 2001-12-17 | 0.94 |
 | [AmiTALK155](http://aminet.net/comm/tcp/AmiTALK155.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amitalk155-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2441 | 1995-06-10 | Unknown |
 | [AmiTCP-bin-22](http://aminet.net/comm/tcp/AmiTCP-bin-22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amitcp-bin-22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4664 | 1993-11-22 | Release 2.2 |
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amitcp-bin-30b2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 16119 | 2012-08-01 | 3.0b2 |

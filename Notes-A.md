@@ -676,6 +676,10 @@ AmiSlate-Source/Install/Install_AmiSlate, InstallerLG d4ad6bc. Both end alike wi
 
 AmiStart_063PL/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-misc-amisuperlotto-novice"></a>AmiSuperLotto · Novice
+
+AmiSuperLotto/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
+
 ### <a name="comm-tcp-amitalk155-novice"></a>AmiTALK155 · Novice
 
 AmiTALK/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "talk" in line 29.".
