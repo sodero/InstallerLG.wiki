@@ -148,6 +148,10 @@ Part 2 of 2, V42Printer/V42PrinterInstall: PASS. Both end alike and leave the sa
 
 Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="mus-midi-amidi-novice"></a>AMidi · Novice
+
+AMidi/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="text-edit-ansi-draw_v097-novice"></a>ANSI-Draw_v097 · Novice
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

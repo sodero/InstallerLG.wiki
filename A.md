@@ -93,7 +93,7 @@
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 11492 | 2000-04-09 | 50.11a |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 11482 | 2000-08-07 | 51.4 |
 | [AMarquee](http://aminet.net/comm/net/AMarquee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 13221 | 2002-05-05 | 54.0 |
-| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 9504 | 2008-02-06 | 1.05 |
+| [AMidi](http://aminet.net/mus/midi/AMidi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-midi-amidi-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 9504 | 2008-02-06 | 1.05 |
 | [AModPlay](http://aminet.net/mus/play/AModPlay.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 10472 | 1998-02-16 | V1.60 |
 | ANIM Workshop v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | ANIM Workshop v1.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
