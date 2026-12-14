@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
-| [CA36](http://aminet.net/util/wb/CA36.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5235 | 1998-04-06 | Unknown |
+| [CA36](http://aminet.net/util/wb/CA36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 5235 | 1998-04-06 | Unknown |
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8826 | 1999-04-02 | Unknown |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2715 | 1998-05-15 | Unknown |
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-ca_deutsch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2589 | 1999-01-03 | 3.61 |
