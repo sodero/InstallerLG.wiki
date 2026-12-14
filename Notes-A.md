@@ -96,6 +96,10 @@ AudioEvolution/InstallAudioEvolution, InstallerLG 43e727d. Both end alike and le
 
 AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="gfx-arteff-ae2_patch3-average"></a>AE2_Patch3 · Average
+
+AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="dev-basic-aep-syntax"></a>AEP · Syntax
 
 InstallAEP line 197: unterminated string in (tackon). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).

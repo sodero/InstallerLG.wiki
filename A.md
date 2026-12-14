@@ -38,7 +38,7 @@
 | AE PowerEffects for ArtEffect | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ae-powereffects-for-arteffect-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | AE PowerPC-Effects for ArtEffect v2.x | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ae-powerpc-effects-for-arteffect-v2-x-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#mus-misc-ae-2-0517-average)</sup><br><sub>2026-12-14</sub> | Unknown | v2.0517 |
-| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-arteff-ae2_patch3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
+| [AE2_Patch3](http://aminet.net/gfx/arteff/AE2_Patch3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-arteff-ae2_patch3-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#gfx-arteff-ae2_patch3-average)</sup><br><sub>2026-12-14</sub> | Unknown | 1.0 |
 | [AEMail230](http://aminet.net/comm/mail/AEMail230.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2.30 |
 | [AEP](http://aminet.net/dev/basic/AEP.lha) | PASS<sup>[*](Notes-A#dev-basic-aep-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-A#dev-basic-aep-novice)</sup> | N/A | N/A | 1.0 |
 | [AExplorer_Update](http://aminet.net/comm/net/AExplorer_Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aexplorer_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 10.0.0.0 |
