@@ -110,7 +110,7 @@
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-scalos_informa-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2166 | 2001-10-07 | 3.0b (12.09.2001) |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-scalos_pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2115 | 2003-04-26 | Unknown |
 | [Scalos_Rename](http://aminet.net/util/wb/Scalos_Rename.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-scalos_rename-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2077 | 2001-10-07 | 40.7 (27.09.2001) |
-| [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 1901 | 1997-04-09 | 1.3 |
+| [ScanCenter](http://aminet.net/gfx/misc/ScanCenter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 1901 | 1997-04-09 | 1.3 |
 | [ScanQuix5ItaCat](http://aminet.net/driver/other/ScanQuix5ItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3244 | 2026-11-23 | 1.2b |
 | [ScanTek4_6](http://aminet.net/driver/other/ScanTek4_6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2633 | 2002-02-08 | 4.6 |
 | [ScanTrax](http://aminet.net/driver/other/ScanTrax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-other-scantrax-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2627 | 1999-04-01 | 2.2 |
