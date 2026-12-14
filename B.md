@@ -11,7 +11,7 @@
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 9249 | 1995-09-24 | Unknown |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7524 | 1995-09-07 | Unknown |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-amiex-bk-ss153-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8058 | 1996-08-21 | Unknown |
-| [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 8218 | 1997-12-24 | 1.5 |
+| [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 8218 | 1997-12-24 | 1.5 |
 | [BOGL](http://aminet.net/util/blank/BOGL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-blank-bogl-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6889 | 1999-01-10 | BOGL blanker v1.0, Blank output |
 | [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2595 | 1996-04-28 | v1.21 (Unregistered) |
 | [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-misc-bprefs1-31iso-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2653 | 2001-09-14 | 1.0 |
