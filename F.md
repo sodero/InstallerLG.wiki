@@ -73,7 +73,7 @@
 | [FW30int-030pch](http://aminet.net/text/fwrit/FW30int-030pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int-030pch-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 6009 | 1995-01-17 | Unknown |
 | [FWCalendar](http://aminet.net/util/rexx/FWCalendar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-rexx-fwcalendar-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2779 | 2002-07-25 | Unknown |
 | [FWPch030](http://aminet.net/text/fwrit/FWPch030.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fwpch030-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1787 | 1994-05-20 | Unknown |
-| [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2033 | 2000-07-20 | 3 |
+| [FW_AllInOne](http://aminet.net/text/fwrit/FW_AllInOne.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 2033 | 2000-07-20 | 3 |
 | [FX111](http://aminet.net/util/wb/FX111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2447 | 1996-07-18 | 1.11 (12.7.96) |
 | [FactsItaCat](http://aminet.net/comm/tcp/FactsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3046 | 2022-01-26 | 1.2 |
 | [Fairies](http://aminet.net/util/blank/Fairies.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8112 | 2007-08-22 | 1.0 |
