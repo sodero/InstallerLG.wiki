@@ -452,7 +452,7 @@
 | [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10004 | 1997-05-26 | Unknown |
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-ppaint-animgif_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8292 | 1997-07-23 | Unknown |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8442 | 1998-01-30 | Unknown |
-| [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 8690 | 1999-08-02 | Unknown |
+| [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 8690 | 1999-08-02 | Unknown |
 | [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 14244 | 2006-05-26 | 1.00 |
 | [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 7070 | 2001-11-19 | 0.32 (05 Oct 2001) |
 | [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-blitz-antydresiarz0s-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 11113 | 2001-07-19 | Unknown |
