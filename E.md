@@ -53,7 +53,7 @@
 | EaglePlayer v1.52 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | EaglePlayer v1.52b | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 8631 | 2020-07-13 | Unknown |
-| [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 3394 | 2011-10-25 | 1.9 |
+| [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 3394 | 2011-10-25 | 1.9 |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-22</sub> | Unknown | 7678 | 1996-10-14 | Unknown |
 | EasyLedgers 2 rev C1.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#easyledgers-2-rev-c1-05-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | EasyLife v1.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#easylife-v1-10-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
