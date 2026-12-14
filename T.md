@@ -103,7 +103,7 @@
 | [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-22</sub> | Unknown | 2039 | 1998-03-29 | Unknown |
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1980 | 1997-08-09 | 1.2 |
 | [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2240 | 1997-08-18 | 1.3 |
-| [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2293 | 1997-05-15 | 3.107 |
+| [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-misc-traindriver3-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2293 | 1997-05-15 | 3.107 |
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1836 | 1999-10-15 | Unknown |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 2305 | 2020-03-13 | 1.0 |
 | TrapFAX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
