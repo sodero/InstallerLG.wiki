@@ -292,6 +292,10 @@ HD-Installation, InstallerLG 43e727d. Both end alike with nothing installed.
 
 HotHelp 3, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HotHelpInstall2_1:Tools/LhA" in line 315.".
 
+### <a name="misc-amag-am9509_6a-average"></a>AM9509_6a · Average
+
+HotHelp 3, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HotHelpInstall2_1:Tools/LhA" in line 315.".
+
 ### <a name="misc-amag-am9512_4b-novice"></a>AM9512_4b · Novice
 
 This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): LJ4Boost/LJ4Boost-Install, V42Printer/V42PrinterInstall. The cell is PASS only when every one is PASS.
