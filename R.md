@@ -106,7 +106,7 @@
 | RetroArchWos_1.21r1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#dev-c-revco10-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2260 | 1994-04-04 | Unknown |
 | Rexecute | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2247 | 2003-11-09 | 1.1 |
+| [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2247 | 2003-11-09 | 1.1 |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2092 | 1997-10-25 | 2.14 |
 | [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-net-rexxnet-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2418 | 1996-07-24 | 1.3 |
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3251 | 1994-08-31 | Unknown |
