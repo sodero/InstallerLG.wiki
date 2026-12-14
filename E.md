@@ -147,7 +147,7 @@
 | eTeacher angielski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-edu-eteacherde-upd-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1791 | 1999-02-16 | Release 2 |
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-edu-eteacherpl5-50-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1703 | 1999-07-30 | 5.50 |
-| [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-21</sub> | Unknown | 2342 | 2003-05-18 | 1.10 |
+| [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-21</sub> | Unknown | 2342 | 2003-05-18 | 1.10 |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#driver-net-eb920-sanaii-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9738 | 1996-10-29 | 1.23 (7.1.93) |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2292 | 1994-01-27 | Unknown |
 | [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 389 | 2026-12-14 | 0.6 |
