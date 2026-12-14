@@ -372,6 +372,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 DragonDaemon107-Install/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-wb-dropit-novice"></a>DropIt · Novice
+
+DropIt!/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
 ### <a name="game-patch-dune_greek-novice"></a>Dune_Greek · Novice
 
 Dune_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
