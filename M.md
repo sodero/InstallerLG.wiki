@@ -327,7 +327,7 @@
 | Music-X v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#music-x-v2-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2262 | 1999-06-17 | Unknown |
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2031 | 1994-02-21 | Unknown |
-| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2158 | 1999-10-13 | Unknown |
+| [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2158 | 1999-10-13 | Unknown |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-mymenu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2573 | 1998-03-08 | V1.0 |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2833 | 2003-01-01 | 0.5 |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 5000 | 2021-10-27 | v1.07 |
