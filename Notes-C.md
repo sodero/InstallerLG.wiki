@@ -272,6 +272,10 @@ ColonizationPL/Instaluj Colonization PL, InstallerLG 75ed5d2. Both end alike wit
 
 ColourSetter/Install_ColourSetter, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ColourSetter" in line 36.".
 
+### <a name="disk-cdrom-compactplayer-novice"></a>CompactPlayer · Novice
+
+CompactPlayer/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4056 -> 20052 bytes).
+
 ### <a name="comm-misc-connect-novice"></a>Connect · Novice
 
 Connect/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
