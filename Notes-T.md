@@ -16,6 +16,10 @@ VoiceShell/Final/Install, InstallerLG 0092bb1. Both end alike and leave the same
 
 Boards/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.".
 
+### <a name="comm-cnet-tboards20f-novice"></a>TBoards20f · Novice
+
+Boards/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.".
+
 ### <a name="comm-tcp-tcphelp120nolb-novice"></a>TCPHelp120NoLb · Novice
 
 amitcphelperv1.20/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "I cannot find the HOME: assign...", shown again after each Proceed (the test machine has no AmiTCP). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-153058-pkg-commodore and 20261210-153241-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
