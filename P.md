@@ -244,7 +244,7 @@
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 2695 | 2008-11-13 | 3.2 |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-pdreamhd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2352 | 1997-12-12 | Unknown |
 | [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 3278 | 2002-08-04 | 5.7.1 |
-| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2643 | 1997-03-14 | Unknown |
+| [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2643 | 1997-03-14 | Unknown |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2074 | 1995-12-29 | Unknown |
 | [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs30a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1873 | 2023-05-08 | Unknown |
 | [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs30f-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2411 | 1995-02-15 | Unknown |
