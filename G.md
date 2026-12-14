@@ -30,7 +30,7 @@
 | [GMS-1.1.85](http://aminet.net/comm/fido/GMS-1.1.85.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2213 | 1996-12-18 | 1.1.85 |
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-www-gngrabber1-0pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2452 | 2001-03-24 | 1.0 |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2561 | 1999-01-10 | 0.42 |
-| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-28</sub> | Unknown | 2405 | 1996-01-21 | Unknown |
+| [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | 2405 | 1996-01-21 | Unknown |
 | GPFax v2.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | GPFax v2.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-actio-gs-fullgame01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 8728 | 2001-06-23 | Unknown |
