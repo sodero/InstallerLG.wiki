@@ -112,7 +112,7 @@
 | [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-24</sub> | Unknown | 3005 | 1997-09-19 | 1.11Demo |
 | [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4262 | 1994-07-12 | Unknown |
 | [ARead](http://aminet.net/text/show/ARead.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-show-aread-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9470 | 1998-04-12 | V2.1 |
-| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | 2681 | 2020-04-04 | 1.0 |
+| [ARexxPortItaCat](http://aminet.net/dev/misc/ARexxPortItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-10</sub> | Unknown | 2681 | 2020-04-04 | 1.0 |
 | [AS3Images](http://aminet.net/game/data/AS3Images.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-data-as3images-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3055 | 1996-11-16 | Unknown |
 | [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-data-as3levels-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2975 | 1996-11-16 | Unknown |
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8436 | 1997-06-10 | Unknown |
