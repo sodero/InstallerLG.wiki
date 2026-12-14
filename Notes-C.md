@@ -489,3 +489,7 @@ cp4_update/Uninstall, InstallerLG 2e47acd. Both end alike with nothing installed
 ### <a name="comm-tcp-cp6-novice"></a>cp6 · Novice
 
 install.tis, InstallerLG 7c4dce4. Both end alike with nothing installed.
+
+### <a name="game-misc-cyberg12-novice"></a>cyberg12 · Novice
+
+install_HD, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Cybergames/Clipboards (dir ----rwed); only in B System:Cybergames/ENV (dir ----rwed); only in B System:Cybergames/ENV/CDDA.info (2809 bytes ----rwed); only in B System:Cybergames/ENV/deficons.prefs (3164 bytes ----rwed); only in B System:Cybergames/ENV/Kickstart (5 bytes ----rwed); only in B System:Cybergames/ENV/Language (7 bytes ----rwed); only in B System:Cybergames/ENV/mui (dir ----rwed); only in B System:Cybergames/ENV/mui/VIM.1.prefs (54 bytes ----rw-d); only in B System:Cybergames/ENV/Picasso96 (dir ----rwed); only in B System:Cybergames/ENV/Picasso96/AmigaVideo (5 bytes ----rwed); and 95 more. Commodore's log ends with "COPYFILES: Couldn't copy file "install.log" in line 62.".
