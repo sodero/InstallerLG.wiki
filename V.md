@@ -127,7 +127,7 @@
 | [v2eth](http://aminet.net/driver/net/v2eth.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 373 | 2026-10-01 | 1.0 |
 | [vahunz](http://aminet.net/dev/misc/vahunz.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2531 | 2001-04-26 | Unknown |
 | [vbcc_bin_amigaos68k](http://aminet.net/dev/c/vbcc_bin_amigaos68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6171 | 2025-09-28 | 0.9h patch2 |
-| vbcc_bin_amigaos68k_09f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| vbcc_bin_amigaos68k_09f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | vbcc_bin_amigaos68k_09g | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 4205 | 2025-09-28 | 0.9h patch2 |
 | vbcc_bin_amigaosppc_09f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
