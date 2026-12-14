@@ -280,6 +280,10 @@ Scion508/InstallScion, InstallerLG 0092bb1. Commodore's Installer ran the script
 
 ScreenMaster/ScreenMaster.install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-cdity-screenselect-novice"></a>ScreenSelect · Novice
+
+ScreenSelect/ScreenSelect.Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/suomi (dir ----rwed); only in B System:Locale/suomi/.info (2811 bytes ----rwed); only in B System:Locale/suomi/screenselect.catalog (2876 bytes ----rwed); only in B System:Locale/svenska (dir ----rwed); only in B System:Locale/svenska/.info (2811 bytes ----rwed); only in B System:Locale/svenska/screenselect.catalog (2718 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "screenselect.catalog" in line 296.".
+
 ### <a name="morphos-storage-net-id-1715242-average"></a>SDL 2 · Average
 
 Fixed failure (getversion).
