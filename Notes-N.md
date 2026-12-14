@@ -64,6 +64,10 @@ Install, InstallerLG 0092bb1. The script copies into System:Devs/networks, a dra
 
 2.3/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "AmiTCP:" in line 40.".
 
+### <a name="dev-lib-neon-novice"></a>neon · Novice
+
+neon-0.29.6/Install-OS4, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
+
 ### <a name="comm-tcp-netinput37-3-novice"></a>netinput37.3 · Novice
 
 NetInput/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "netinputd" in line 109.".
