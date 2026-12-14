@@ -145,7 +145,7 @@
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2356 | 2001-02-04 | 1.40 |
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2483 | 2025-05-17 | 1.1 |
 | Composite Studio v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2462 | 1995-07-07 | Unknown |
+| [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2462 | 1995-07-07 | Unknown |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2282 | 2000-01-04 | 5.2 beta 4 |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-connect-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2870 | 1999-10-15 | 1.1 |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2585 | 1997-03-31 | 1.2 |
