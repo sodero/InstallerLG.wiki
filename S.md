@@ -61,7 +61,7 @@
 | [ST210](http://aminet.net/driver/print/ST210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-st210-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6380 | 1996-01-15 | 2.10b |
 | [ST25th-Patch](http://aminet.net/game/patch/ST25th-Patch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-patch-st25th-patch-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 312 | 2026-10-03 | 1.2 |
 | STFax Professional v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#stfax-professional-v3-1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2429 | 1998-05-02 | 3.2b |
+| [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax3032bupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2429 | 1998-05-02 | 3.2b |
 | [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2581 | 1998-07-08 | 3.3b |
 | [STFax3034Upd](http://aminet.net/comm/misc/STFax3034Upd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2411 | 1998-08-19 | 3.4 |
 | [STFax3035Upd](http://aminet.net/comm/misc/STFax3035Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax3035upd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2248 | 1998-10-13 | 3.5 |
