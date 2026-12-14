@@ -62,6 +62,10 @@ SN_Bulletins/Install_Bulletins, InstallerLG 75ed5d2. Both end alike and leave th
 
 SN_CallStats/Install_CallStats, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:CallStats" in line 31.".
 
+### <a name="comm-cnet-sn_dmn10-novice"></a>SN_DMn10 · Novice
+
+SN_DoorMenu/Install_DoorMenu, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:DoorMenu" in line 22.".
+
 ### <a name="mus-play-splaylib31-novice"></a>SPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
