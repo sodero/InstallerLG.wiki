@@ -110,7 +110,7 @@
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2506 | 2021-11-05 | 1.2 |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-dtype-binarydt_39-11-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8472 | 1995-04-13 | Unknown |
 | [binstall](http://aminet.net/util/wb/binstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-wb-binstall-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2481 | 1999-04-22 | Unknown |
-| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-08</sub> | Unknown | 2304 | 1997-03-18 | Unknown |
+| [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-08</sub> | Unknown | 2304 | 1997-03-18 | Unknown |
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 8499 | 1998-03-16 | 1.25 |
 | [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#comm-tcp-bitskim-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 410 | 2026-12-01 | 0.3 |
 | bitskim.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#bitskim-os3-0-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
