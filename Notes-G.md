@@ -28,6 +28,10 @@ ged-phrasecomp/Install, InstallerLG 2e47acd. Both end alike with nothing install
 
 envHEX15/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="game-shoot-glquaker200-novice"></a>GLQuakeR200 · Novice
+
+GLQuakeR200/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-gngrabber1-0pl-novice"></a>GNGrabber1.0PL · Novice
 
 gngrabber1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "GiambyNetGrabber.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GiambyNetGrabber.catalog (4772 bytes ----rwed); only in B System:Locale/Catalogs/Polski/HTTP_Downloader.catalog (1372 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
