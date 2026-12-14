@@ -368,6 +368,10 @@ Studio_Update_V2.16c/Install-StudioUpdate, InstallerLG de3896e. Both end alike a
 
 superplay-lib/Install_Libs.script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
 
+### <a name="gfx-misc-svii-1-novice"></a>SvII-1 · Novice
+
+SViewII/Install_SViewII, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed).
+
 ### <a name="util-blank-swazblanker240-novice"></a>SwazBlanker240 · Novice
 
 SwazBlanker/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:SwazBlanker/SwazBlanker.info (content 4075 -> 4091 bytes). Cause: line 722 deletes the tool type DONOTWAIT with (settooltype "DONOTWAIT"), and the icon has a bare DONOTWAIT. Commodore's Installer 43.3 mishandles a tool type found by its whole text and deletes the icon's last tool type, "(Icon by Osma Ahvenlampi)", instead (4075 bytes); InstallerLG deletes DONOTWAIT (4091 bytes), as for BrowserII. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
