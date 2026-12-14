@@ -270,6 +270,10 @@ PureBasic_Update1.43/Install, InstallerLG 0092bb1. Both end alike with nothing i
 
 PureBasic_Update_2.33/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="dev-basic-purebasic-novice"></a>PureBasic · Novice
+
+PureBasic/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PureBasic.info" in line 135.".
+
 ### <a name="dev-basic-purebasic_upd2-novice"></a>PureBasic_Upd2 · Novice
 
 PureBasic_Update_2.32/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
