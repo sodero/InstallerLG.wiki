@@ -87,7 +87,7 @@
 | [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 473 | 2026-11-16 | 1.0 |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 4482 | 1996-06-03 | Unknown |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2997 | 2008-03-13 | 0.57 R1 |
-| Toaster Toolkit 4000 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-T#toaster-toolkit-4000-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
+| Toaster Toolkit 4000 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#toaster-toolkit-4000-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | ToasterFX | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 8543 | 1998-06-02 | 3.1 |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-ambos-toolpaket_01-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2055 | 1996-08-17 | 1.0 |
