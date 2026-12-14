@@ -109,7 +109,7 @@
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 2326 | 2020-04-12 | 1.0 |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6508 | 1996-03-09 | Unknown |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2102 | 1997-02-23 | v1.24 |
-| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2386 | 2006-04-20 | 1.0 |
+| [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 2386 | 2006-04-20 | 1.0 |
 | Infonexus v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2604 | 1997-08-16 | 1.8c |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-dopus-install-o55cd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2078 | 1996-10-03 | Unknown |
