@@ -74,7 +74,7 @@
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2166 | 1996-06-15 | Unknown |
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2778 | 1993-11-22 | Unknown |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2774 | 2001-11-06 | 1.2 |
-| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2414 | 1994-03-08 | Unknown |
+| [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2414 | 1994-03-08 | Unknown |
 | BootUte v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-virus-bootx_v5-23-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7928 | 1993-01-13 | Unknown |
 | [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 7921 | 1996-04-30 | Unknown |
