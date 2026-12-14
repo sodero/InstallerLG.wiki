@@ -423,7 +423,7 @@
 | [muimiamipanel](http://aminet.net/comm/tcp/muimiamipanel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muimiamipanel-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2790 | 2002-06-16 | Unknown |
 | [muinlmiamipane](http://aminet.net/comm/tcp/muinlmiamipane.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muinlmiamipane-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2239 | 2002-06-16 | Unknown |
 | [muinlpanel](http://aminet.net/comm/tcp/muinlpanel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muinlpanel-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2599 | 2006-02-03 | 12.3 |
-| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2793 | 2006-02-03 | 12.8 |
+| [muipanelMOS](http://aminet.net/comm/tcp/muipanelMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muipanelmos-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2793 | 2006-02-03 | 12.8 |
 | [muipanel](http://aminet.net/comm/tcp/muipanel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-muipanel-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2990 | 2006-02-03 | 12.8 |
 | [muipiccatalog](http://aminet.net/text/dtp/muipiccatalog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#text-dtp-muipiccatalog-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2358 | 2005-07-10 | 4.07 |
 | [muita](http://aminet.net/comm/bbs/muita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-bbs-muita-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1837 | 1993-09-16 | Unknown |
