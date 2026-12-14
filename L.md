@@ -54,7 +54,7 @@
 | [Localizer1.41](http://aminet.net/dev/misc/Localizer1.41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2531 | 2002-11-09 | 1.41 |
 | [LockEye](http://aminet.net/util/boot/LockEye.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2056 | 2003-01-26 | 1.0 |
 | [LockupV4.3](http://aminet.net/util/misc/LockupV4.3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2221 | 1997-04-27 | 4.3 |
-| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2293 | 1996-06-06 | Unknown |
+| [LogicSim11](http://aminet.net/misc/sci/LogicSim11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 2293 | 1996-06-06 | Unknown |
 | [Login](http://aminet.net/comm/irc/Login.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1904 | 2002-11-06 | Unknown |
 | [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 708 | 2026-12-07 | 1.6 (06.12.2026) |
 | Lorraine.MorphOS.1.5-14112026 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
