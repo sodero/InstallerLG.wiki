@@ -8,6 +8,10 @@ V-Kart_1.3/Install_V-Kart, InstallerLG 65fa058. The only differences are icons f
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
 
+### <a name="misc-math-valcalc-novice"></a>ValCalc · Novice
+
+ValCalc/InstallValCalc, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ValCalc" in line 52.".
+
 ### <a name="driver-other-variousr-novice"></a>VarIOUsr · Novice
 
 Install VarIO, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
