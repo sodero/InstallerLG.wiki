@@ -25,7 +25,7 @@
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2124 | 1999-12-19 | 2.19 |
 | [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2612 | 1997-06-06 | 1.1 |
 | Vertex v2.01.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2153 | 1993-07-10 | Unknown |
+| [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#gfx-3d-vertex2-0_demo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2153 | 1993-07-10 | Unknown |
 | [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 14619 | 2026-11-08 | 3.110 |
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2475 | 1999-07-06 | 3.69.1 |
 | [Viaduct_FR](http://aminet.net/misc/emu/Viaduct_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 871 | 2026-03-30 | 1.5 |
