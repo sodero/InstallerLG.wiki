@@ -290,7 +290,7 @@
 | Montage Postscript Module | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#montage-postscript-module-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Montage v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#montage-v1-02-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2061 | 1995-11-10 | Unknown |
-| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2331 | 2015-06-26 | 1.0 |
+| [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2331 | 2015-06-26 | 1.0 |
 | [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 232 | 2026-12-04 | 0.4 |
 | [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 277 | 2026-12-04 | 0.4 |
 | Moonlight-Amiga.OS3.0.3.38 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
