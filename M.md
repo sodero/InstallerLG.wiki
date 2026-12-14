@@ -30,7 +30,7 @@
 | [MCC_Mailtext](http://aminet.net/dev/mui/MCC_Mailtext.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 4131 | 1998-07-29 | 3.1 (26.7.98) |
 | [MCC_MathString](http://aminet.net/dev/mui/MCC_MathString.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 2659 | 1996-09-11 | 1.5 |
 | [MCC_MimeEditor](http://aminet.net/dev/mui/MCC_MimeEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 2899 | 1998-10-06 | 1.4 (22-Sep-98) |
-| [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-22</sub> | Unknown | 2652 | 2006-02-03 | 20.1 |
+| [MCC_MiniMailer](http://aminet.net/dev/mui/MCC_MiniMailer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-22</sub> | Unknown | 2652 | 2006-02-03 | 20.1 |
 | [MCC_MonthNavi](http://aminet.net/dev/mui/MCC_MonthNavi.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-11-01</sub> | Unknown | 2407 | 2000-06-22 | 16.8 |
 | [MCC_NList-0.124](http://aminet.net/dev/mui/MCC_NList-0.124.lha) | Unknown | Unknown | PASS<br><sub>2018-10-20</sub> | Unknown | | | Unknown |
 | [MCC_NList-0.128](http://aminet.net/dev/mui/MCC_NList-0.128.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10683 | 2021-09-01 | 0.128 |
