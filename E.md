@@ -186,6 +186,6 @@
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#disk-misc-exfatfs-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 53.2 |
-| [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.4.3 |
+| [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.4.3 |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | Release4 |
 | [ezhome](http://aminet.net/misc/misc/ezhome.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 1.0 |
