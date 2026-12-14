@@ -36,7 +36,7 @@
 | Video Toaster v4.3 Bundle Pack | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2351 | 1996-05-09 | 2.0 |
 | VideoBackupSystem | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 2430 | 1995-05-29 | Unknown |
+| [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#biz-dbase-videomaxe446-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 2430 | 1995-05-29 | Unknown |
 | [VideoText](http://aminet.net/driver/other/VideoText.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#driver-other-videotext-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2956 | 1998-06-01 | 5.41+ |
 | [VieIII](http://aminet.net/game/misc/VieIII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2865 | 2020-12-12 | 0.19 |
 | [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#biz-dbase-viewcsv-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3445 | 2014-03-09 | 1.3 |
