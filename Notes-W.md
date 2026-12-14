@@ -36,6 +36,10 @@ WangiPad/Install_WangiPad, InstallerLG 7f58a2b. Both finish (rc 0) but leave dif
 
 RAM:T/Warden.log differs in content (same size): Warden, started by the script, writes it as it runs, and two runs of Commodore's Installer differ the same way. Apart from that, same results apart from known differences, not counted (the user, 2026-12-08): two Warden.guide.info icons that differ only by an empty tool-type list.
 
+### <a name="game-role-warhammer-novice"></a>Warhammer · Novice
+
+Warhammer/HD_Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Warhammer:Warhammer" in line 126.".
+
 ### <a name="comm-tcp-webftp_demo-novice"></a>WebFTP_DEMO · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".
