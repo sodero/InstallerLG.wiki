@@ -315,7 +315,7 @@
 | [ppmtoscr](http://aminet.net/gfx/conv/ppmtoscr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2112 | 1998-08-12 | 2.1 |
 | [ppmtoscr](http://aminet.net/gfx/pbm/ppmtoscr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 6499 | 2008-06-29 | 3.5 |
 | [ppoint29](http://aminet.net/comm/bbs/ppoint29.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-bbs-ppoint29-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1863 | 1997-04-16 | Unknown |
-| [preferences](http://aminet.net/util/libs/preferences.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2620 | 2000-08-24 | 39.7 |
+| [preferences](http://aminet.net/util/libs/preferences.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2620 | 2000-08-24 | 39.7 |
 | [printfrac](http://aminet.net/gfx/fract/printfrac.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2083 | 1996-02-06 | Unknown |
 | [prism2](http://aminet.net/driver/net/prism2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 23819 | 2008-02-10 | 1.7 |
 | [prism2v2](http://aminet.net/driver/net/prism2v2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#driver-net-prism2v2-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 25178 | 2025-03-05 | 2.9 |
