@@ -1018,6 +1018,10 @@ ADoc/InstallADoc, InstallerLG d6bb9f9. Both end alike and leave the same results
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="util-blank-adshdemo-novice"></a>adshdemo · Novice
+
+ADDemo/Install1/Install ADash, InstallerLG 65fa058. Both end alike and leave the same results.
+
 ### <a name="util-dtype-akfaxx-dt-novice"></a>akFAXX-dt · Novice
 
 akFAXX-Datatype/akDT_Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
