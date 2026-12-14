@@ -93,7 +93,7 @@
 | [CatalogerV271](http://aminet.net/disk/misc/CatalogerV271.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 4618 | 1997-12-24 | Unknown |
 | [Catapults](http://aminet.net/game/2play/Catapults.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2179 | 1995-03-31 | 1.00 |
 | [CatchDisk1.20](http://aminet.net/util/cdity/CatchDisk1.20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3203 | 1994-05-13 | Unknown |
-| [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2697 | 1996-11-10 | cd2guide V0.2 |
+| [Cd2guide](http://aminet.net/util/misc/Cd2guide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2697 | 1996-11-10 | cd2guide V0.2 |
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2429 | 1997-09-14 | Unknown |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2219 | 1997-09-14 | Unknown |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2661 | 1995-06-06 | Unknown |
