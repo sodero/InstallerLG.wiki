@@ -3,7 +3,7 @@
 | [H2_Big_Data](http://aminet.net/game/shoot/H2_Big_Data.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6394 | 2024-04-29 | 1.2.0 |
 | [HArbiter1.12](http://aminet.net/game/misc/HArbiter1.12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2106 | 1998-11-23 | 1.12 |
 | [HDEnv14](http://aminet.net/util/boot/HDEnv14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-boot-hdenv14-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2322 | 1996-04-11 | Unknown |
-| [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2132 | 1995-06-25 | Unknown |
+| [HDFreQ38_092](http://aminet.net/mus/misc/HDFreQ38_092.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2132 | 1995-06-25 | Unknown |
 | [HD-Rec](http://aminet.net/mus/edit/HD-Rec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#mus-edit-hd-rec-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3208 | 2020-09-07 | 0.10 beta |
 | [HF1](http://aminet.net/game/2play/HF1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-2play-hf1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2200 | 1995-09-03 | Unknown |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2782 | 1996-10-04 | Unknown |
