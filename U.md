@@ -54,7 +54,7 @@
 | [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 496 | 2026-11-20 | Unknown |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-upl121-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2070 | 1997-03-31 | Unknown |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-upl12-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2113 | 1997-03-25 | Unknown |
-| [urltext](http://aminet.net/dev/mui/urltext.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 2330 | 2002-02-08 | 15.4 |
+| [urltext](http://aminet.net/dev/mui/urltext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 2330 | 2002-02-08 | 15.4 |
 | [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2600 | 1996-04-09 | Unknown |
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-usered13-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2125 | 1998-07-29 | V1.30 |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-mebbs-userid201-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1735 | 1995-06-20 | Unknown |
