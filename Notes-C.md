@@ -16,6 +16,10 @@ Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installe
 
 CBAdressEinstall/InstallCBAdress, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 3: (set @user-level 0) -> (user 0); line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "CBSoft:" in line 38.".
 
+### <a name="biz-dbase-cbadress200-novice"></a>CBAdress200 · Novice
+
+CBAdressinstall/InstallCBAdress, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 3: (set @user-level 0) -> (user 0); line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "CBSoft:" in line 38.".
+
 ### <a name="cd-write-v1-2-novice"></a>CD-Write v1.2 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, its default the usual name of a first CD drive, and leaves only when (getdevice) finds that device; otherwise it shows a (message) that no such device is mounted and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for that volume (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
