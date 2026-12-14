@@ -94,7 +94,7 @@
 | [GloomReforged](http://aminet.net/game/shoot/GloomReforged.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2263 | 2026-10-19 | 2.5.0 |
 | [GloomTrainer](http://aminet.net/game/patch/GloomTrainer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-patch-gloomtrainer-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2726 | 2020-05-18 | Unknown |
 | [Glosstask](http://aminet.net/misc/edu/Glosstask.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 1719 | 1997-01-17 | Unknown |
-| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2299 | 1997-11-10 | 1.6 |
+| [Gmpgui](http://aminet.net/mus/midi/Gmpgui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 2299 | 1997-11-10 | 1.6 |
 | [GnuChessBin](http://aminet.net/game/board/GnuChessBin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2700 | 1995-08-15 | Unknown |
 | [GnuChessDiffs](http://aminet.net/game/board/GnuChessDiffs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2620 | 1995-08-15 | Unknown |
 | [GoFetchFTP](http://aminet.net/comm/net/GoFetchFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2282 | 1999-11-05 | 0.95b |
