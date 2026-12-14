@@ -54,7 +54,7 @@
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_68020-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8250 | 2000-06-04 | Unknown |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_680x0_in-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 5778 | 1999-07-18 | Unknown |
 | [PPAGE4-41UPDT](http://aminet.net/text/dtp/PPAGE4-41UPDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-ppage4-41updt-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2103 | 2020-09-23 | Unknown |
-| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 2447 | 2016-01-17 | 2.0 Beta |
+| [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 2447 | 2016-01-17 | 2.0 Beta |
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1978 | 1993-05-14 | Unknown |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2409 | 1996-04-04 | Unknown |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2124 | 2000-09-11 | 3.0 |
