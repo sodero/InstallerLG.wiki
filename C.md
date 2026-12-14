@@ -35,7 +35,7 @@
 | [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cgraphx225u-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 10033 | 1999-04-10 | Unknown |
 | [CL5-Demo543](http://aminet.net/comm/bbs/CL5-Demo543.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-bbs-cl5-demo543-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2020 | 1996-02-27 | Unknown |
 | [CL51_Demo](http://aminet.net/comm/bbs/CL51_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-bbs-cl51_demo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2187 | 1998-01-07 | Unknown |
-| [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-09-16</sub> | Unknown | 3313 | 2006-02-03 | 34.3 |
+| [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanagermos-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2019-09-16</sub> | Unknown | 3313 | 2006-02-03 | 34.3 |
 | [CManager](http://aminet.net/comm/misc/CManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanager-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4875 | 2006-02-03 | 34.2 |
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanager_old-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2640 | 2006-02-03 | 30.0 |
 | [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2274 | 2001-08-17 | 1.0 |
