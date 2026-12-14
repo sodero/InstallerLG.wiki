@@ -384,7 +384,7 @@
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 8499 | 1998-02-02 | Unknown |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 3561 | 2006-07-21 | 2.52 |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 5493 | 2020-12-20 | 3.2 |
-| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 11046 | 2001-04-29 | 3.5 |
+| [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 11046 | 2001-04-29 | 3.5 |
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 5743 | 2020-12-20 | 0.91 |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 4171 | 2006-07-24 | 0.12 |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | 6826 | 2020-04-05 | 1.02 |
