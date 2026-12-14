@@ -168,6 +168,10 @@ ANSIshell/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. C
 
 OnlineStatus_Install/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-ambos-ap_developer-novice"></a>AP_Developer · Novice
+
+bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="aplayer-accessibleplayer-v2-10-novice"></a>APlayer - AccessiblePlayer v2.10 · Novice
 
 APlayer/HDInstall, InstallerLG e0927c1. Both end alike with nothing installed.
