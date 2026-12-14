@@ -562,6 +562,10 @@ cp4_update/Uninstall, InstallerLG 2e47acd. Both end alike with nothing installed
 
 install.tis, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="util-cli-ctask11-novice"></a>ctask11 · Novice
+
+CronTask/Install/Install CronTask, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/.info (2811 bytes ----rwed); changed System:Prefs/CronPrefs.info (content 982 -> 991 bytes); changed System:Prefs/CronTask.guide.eng.info (content 1937 -> 1941 bytes); only in A System:WBStartup/.info (2811 bytes ----rwed); changed System:WBStartup/CronTask.info (content 936 -> 927 bytes); changed RAM:Un-Install CronTask (content 888 -> 881 bytes).
+
 ### <a name="game-misc-cyberg12-novice"></a>cyberg12 · Novice
 
 install_HD, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Cybergames/Clipboards (dir ----rwed); only in B System:Cybergames/ENV (dir ----rwed); only in B System:Cybergames/ENV/CDDA.info (2809 bytes ----rwed); only in B System:Cybergames/ENV/deficons.prefs (3164 bytes ----rwed); only in B System:Cybergames/ENV/Kickstart (5 bytes ----rwed); only in B System:Cybergames/ENV/Language (7 bytes ----rwed); only in B System:Cybergames/ENV/mui (dir ----rwed); only in B System:Cybergames/ENV/mui/VIM.1.prefs (54 bytes ----rw-d); only in B System:Cybergames/ENV/Picasso96 (dir ----rwed); only in B System:Cybergames/ENV/Picasso96/AmigaVideo (5 bytes ----rwed); and 95 more. Commodore's log ends with "COPYFILES: Couldn't copy file "install.log" in line 62.". Cause: at Novice the script copies all of RAM: (the askdir default for its source drawer). RAM:install.log was a file Commodore's Installer made for itself during its run (not the rig's log, which goes to Rig:install.log for both; not in RAM: during InstallerLG's run, and gone after Commodore's), so Commodore stops on its own file; InstallerLG copies RAM: as the script says and goes on (the four assigns in S:user-startup). PASS (set by the user 2026-12-14).

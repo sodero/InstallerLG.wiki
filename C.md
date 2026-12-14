@@ -295,7 +295,7 @@
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cp6-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2549 | 1996-05-14 | Unknown |
 | [cprofilerppc](http://aminet.net/dev/c/cprofilerppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2402 | 2005-02-18 | 2.0 |
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3178 | 1996-08-16 | Unknown |
-| [ctask11](http://aminet.net/util/cli/ctask11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2309 | 1994-10-27 | Unknown |
+| [ctask11](http://aminet.net/util/cli/ctask11.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-C#util-cli-ctask11-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 2309 | 1994-10-27 | Unknown |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 2311 | 1998-03-16 | 1.9.16 |
 | [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-misc-cyberg12-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 4983 | 1995-11-16 | Unknown |
 | [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8061 | 1998-02-26 | 39.12 |
