@@ -584,6 +584,10 @@ AmiDisk/Install, InstallerLG e0927c1. Both end alike with nothing installed.
 
 AmiFTP/Install_AmiFTP, InstallerLG 5f12afb. Both end alike and leave the same results.
 
+### <a name="disk-bakup-amipc_1_26-novice"></a>AmiPC_1_26 · Novice
+
+AmiPC_BiBack_v1.26_DEMO/Version 68020+/Install_68020+, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="comm-net-amiphone1-92-novice"></a>AmiPhone1.92 · Novice
 
 AmiPhone/Install_AmiPhone, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

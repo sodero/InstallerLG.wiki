@@ -388,7 +388,7 @@
 | [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 5743 | 2020-12-20 | 0.91 |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 4171 | 2006-07-24 | 0.12 |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | 6826 | 2020-04-05 | 1.02 |
-| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9348 | 1997-05-01 | 1.26 (DEMO) |
+| [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#disk-bakup-amipc_1_26-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 9348 | 1997-05-01 | 1.26 (DEMO) |
 | [AmiPhone1.92](http://aminet.net/comm/net/AmiPhone1.92.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amiphone1-92-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 10407 | 1996-07-09 | 1.92 |
 | [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 10213 | 1996-12-29 | 1.0 |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5964 | 1998-03-14 | 1.93 |
