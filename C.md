@@ -102,7 +102,7 @@
 | [Charon](http://aminet.net/comm/net/Charon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-18</sub> | Unknown | 4357 | 2002-01-08 | 1.98 |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-bbs-chatwizard20-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2009 | 1996-08-24 | Unknown |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2829 | 1996-06-23 | Unknown |
-| [Cheat](http://aminet.net/game/hint/Cheat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7244 | 1996-06-05 | Unknown |
+| [Cheat](http://aminet.net/game/hint/Cheat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 7244 | 1996-06-05 | Unknown |
 | [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-hint-cheatscodes-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2587 | 1996-09-03 | Unknown |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2515 | 2000-03-27 | 1.7 |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2115 | 2000-11-24 | 0.53 (21-11-2000) |
