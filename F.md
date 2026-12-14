@@ -159,7 +159,7 @@
 | FrameMachine v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | FrameMachine v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#misc-sci-framsticks-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2250 | 1998-09-26 | 1.02 |
-| [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-10</sub> | Unknown | 2567 | 2020-03-10 | 1.0 |
+| [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-10</sub> | Unknown | 2567 | 2020-03-10 | 1.0 |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-demo-freespacedemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3429 | 2001-12-15 | Unknown |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2262 | 2000-11-08 | Unknown |
 | [Freedom](http://aminet.net/util/libs/Freedom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2769 | 1998-07-18 | 0.8 |
