@@ -129,7 +129,7 @@
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-screenmaster-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2051 | 1995-12-13 | 1.0 |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2217 | 1997-06-06 | 1.1 |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-cdity-screenselect-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2100 | 1994-02-03 | Unknown |
-| [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2045 | 1998-11-19 | Unknown |
+| [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2045 | 1998-11-19 | Unknown |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2118 | 1998-03-29 | Unknown |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2981 | 1997-04-11 | 3.2 |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2345 | 1997-01-06 | 1.2 |
