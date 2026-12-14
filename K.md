@@ -13,7 +13,7 @@
 | [Kens-Labyrinth](http://aminet.net/game/shoot/Kens-Labyrinth.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-shoot-kens-labyrinth-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 765 | 2026-10-01 | 4.4.0 |
 | [KeyReq](http://aminet.net/util/boot/KeyReq.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2029 | 1998-02-05 | 0.6 |
 | [KgServer](http://aminet.net/comm/tcp/KgServer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2396 | 1999-10-14 | 1.1 |
-| [Kickdown](http://aminet.net/text/edit/Kickdown.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 553 | 2026-11-14 | 1.2 |
+| [Kickdown](http://aminet.net/text/edit/Kickdown.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 553 | 2026-11-14 | 1.2 |
 | [KidHTML1_26](http://aminet.net/comm/www/KidHTML1_26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2402 | 2001-04-23 | v1.26 |
 | [KingFisher226](http://aminet.net/biz/dbase/KingFisher226.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#biz-dbase-kingfisher226-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2380 | 1997-05-21 | 2.26 |
 | [KingFisher2db](http://aminet.net/biz/dbase/KingFisher2db.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#biz-dbase-kingfisher2db-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2489 | 1997-05-21 | 2.26 |
