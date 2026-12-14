@@ -121,7 +121,7 @@
 | [Romanikquiz](http://aminet.net/game/think/Romanikquiz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2679 | 1996-04-28 | Unknown |
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2030 | 1995-01-29 | 1.1 |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2260 | 1999-04-13 | Pre V1.0 |
-| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2187 | 1999-05-15 | V1.0 |
+| [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2187 | 1999-05-15 | V1.0 |
 | [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2040 | 1996-11-26 | 3.1 |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-wb-runner12-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2064 | 1998-12-21 | Unknown |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-dir-rushpch2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1882 | 1994-01-25 | Unknown |
