@@ -127,7 +127,7 @@
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2553 | 1997-06-25 | Unknown |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-webworld-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2786 | 2000-05-28 | 5.2 |
 | [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2019 | 1997-08-26 | Unknown |
-| [wet](http://aminet.net/util/wb/wet.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-28</sub> | Unknown | 11142 | 2019-03-04 | 6.7 |
+| [wet](http://aminet.net/util/wb/wet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-28</sub> | Unknown | 11142 | 2019-03-04 | 6.7 |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-wb-wet_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6424 | 2022-07-14 | 6.9 |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#gfx-3d-wfmhcybergfx-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2170 | 1997-05-03 | Unknown |
 | [whool](http://aminet.net/game/shoot/whool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2469 | 1998-02-05 | Unknown |
