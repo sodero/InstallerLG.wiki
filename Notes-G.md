@@ -144,6 +144,10 @@ geoworld_update13/Install, InstallerLG 7c4dce4. Both end alike with nothing inst
 
 GeoWorld_Upd03/Install_V1.04_English, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="text-misc-german-novice"></a>German · Novice
+
+Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="biz-misc-gestion2-novice"></a>Gestion2 · Novice
 
 installe, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Gestion2000:Gestion_2000" in line 34.".
