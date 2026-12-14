@@ -24,7 +24,7 @@
 | [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2845 | 1998-08-01 | Unknown |
 | [Background](http://aminet.net/util/wb/Background.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2642 | 1996-08-17 | Unknown |
 | [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8229 | 1997-02-15 | v3.20 |
-| [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2370 | 1998-09-29 | Unknown |
+| [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-think-ballmasterupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2370 | 1998-09-29 | Unknown |
 | [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9180 | 1997-02-02 | Unknown |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 9148 | 1997-10-11 | Unknown |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2201 | 1997-04-16 | 3.4 (29-Mar-97) |
