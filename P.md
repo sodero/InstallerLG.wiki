@@ -58,7 +58,7 @@
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1978 | 1993-05-14 | Unknown |
 | [PPMS_18](http://aminet.net/dev/misc/PPMS_18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2409 | 1996-04-04 | Unknown |
 | [PPS](http://aminet.net/util/boot/PPS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2124 | 2000-09-11 | 3.0 |
-| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 4142 | 1994-02-21 | Unknown |
+| [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 4142 | 1994-02-21 | Unknown |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 2958 | 2017-08-31 | 6.18 |
 | [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-ppaint7_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7615 | 1999-06-15 | Unknown |
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2037 | 1996-10-28 | 1.2 |
