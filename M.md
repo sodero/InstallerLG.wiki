@@ -217,7 +217,7 @@
 | [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 2439 | 1996-06-14 | Unknown |
 | [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2179 | 1995-02-14 | Unknown |
 | [MaxonTWIST2_D](http://aminet.net/biz/dbase/MaxonTWIST2_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 2198 | 1996-06-14 | Unknown |
-| [McF51](http://aminet.net/biz/dbase/McF51.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 2392 | 1997-12-01 | 5.1 |
+| [McF51](http://aminet.net/biz/dbase/McF51.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-10</sub> | Unknown | 2392 | 1997-12-01 | 5.1 |
 | [MeMeter](http://aminet.net/util/moni/MeMeter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2497 | 1996-12-18 | Unknown |
 | MediaMAGIC | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | MediaPoint v3.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
