@@ -41,7 +41,7 @@
 | [VieIII](http://aminet.net/game/misc/VieIII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2865 | 2020-12-12 | 0.19 |
 | [ViewCSV](http://aminet.net/biz/dbase/ViewCSV.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#biz-dbase-viewcsv-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3445 | 2014-03-09 | 1.3 |
 | [ViewDiz-extras](http://aminet.net/util/arc/ViewDiz-extras.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2337 | 1998-10-25 | 1.0 |
-| [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-03</sub> | Unknown | 2349 | 2000-02-03 | 1.00 |
+| [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-03</sub> | Unknown | 2349 | 2000-02-03 | 1.00 |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#gfx-show-viewtool-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2333 | 1998-04-06 | 0.97 |
 | [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2348 | 1998-03-17 | 1.3a |
 | [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | Unknown | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | | | Unknown |
