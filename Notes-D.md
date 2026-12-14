@@ -152,6 +152,10 @@ Instalar, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore'
 
 opus56sv/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopuspatch6265-novice"></a>DOpusPatch6265 · Novice
+
+pch565/Opus_Patch562-565, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 136.".
+
 ### <a name="util-dopus-dopusxfd-novice"></a>DOpusXFD · Novice
 
 DOpusXFD/Install_DOpusXFD, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOpusXFD" in line 11.".
