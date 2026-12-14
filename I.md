@@ -35,7 +35,7 @@
 | [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2734 | 2002-12-15 | 37.20 |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-3d-iopeditor-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2031 | 1996-04-24 | Unknown |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-28</sub> | Unknown | 2509 | 2008-01-16 | 1.0 |
-| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2120 | 1998-07-09 | 1.1 |
+| [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 2120 | 1998-07-09 | 1.1 |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2849 | 1999-08-27 | 2.0 |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 4065 | 2001-10-13 | Unknown |
 | [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-strat-it2000_st-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3421 | 2001-10-13 | Unknown |
