@@ -171,7 +171,7 @@
 | [ShowConfigEnh](http://aminet.net/util/sys/ShowConfigEnh.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-sys-showconfigenh-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2317 | 1996-04-17 | 2.0 |
 | [ShowDVI1](http://aminet.net/text/tex/ShowDVI1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-tex-showdvi1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1843 | 1996-08-31 | Unknown |
 | [ShutAll_1.01](http://aminet.net/util/cdity/ShutAll_1.01.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2134 | 1996-11-04 | 1.01 |
-| [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-12</sub> | Unknown | 3924 | 2001-01-08 | 3.32 |
+| [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-12</sub> | Unknown | 3924 | 2001-01-08 | 3.32 |
 | Siegfried AWAC v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Siegfried AWAC v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Siegfried Alpha v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
