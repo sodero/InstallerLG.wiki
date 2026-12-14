@@ -605,3 +605,7 @@ MVMail_install, InstallerLG 0092bb1. Both end alike with nothing installed. Comm
 ### <a name="mus-edit-my_sfx_toolbar-novice"></a>my_sfx_toolbar · Novice
 
 MySFXToolbar/Install_MySFXToolbar, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="util-cli-mykinf-novice"></a>mykinf · Novice
+
+inf25/Install Inf, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 70.".
