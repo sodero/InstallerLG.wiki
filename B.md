@@ -120,7 +120,7 @@
 | [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 384 | 2026-12-01 | 1.0.0 |
 | [blockquest-minigl](http://aminet.net/game/misc/blockquest-minigl.lha) | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 134 | 2026-12-11 | 1.1.0 |
 | [blockquest-mos-tinygl](http://aminet.net/game/misc/blockquest-mos-tinygl.lha) | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 98 | 2026-12-11 | 1.1.0 |
-| [bluepol](http://aminet.net/misc/math/bluepol.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 7802 | 1999-04-02 | Unknown |
+| [bluepol](http://aminet.net/misc/math/bluepol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#misc-math-bluepol-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 7802 | 1999-04-02 | Unknown |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2022 | 1997-05-16 | 1.0ß |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7928 | 1996-10-10 | Unknown |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7885 | 2008-12-18 | 0.2 |
