@@ -134,7 +134,7 @@
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2981 | 1997-04-11 | 3.2 |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2345 | 1997-01-06 | 1.2 |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2001 | 1997-12-24 | Unknown |
-| [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2207 | 1995-06-28 | 2.0 |
+| [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 2207 | 1995-06-28 | 2.0 |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2442 | 1997-03-28 | Unknown |
 | [Scsi_ListV1.5](http://aminet.net/disk/misc/Scsi_ListV1.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2508 | 1996-11-18 | 1.5 |
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 7739 | 2026-09-04 | 1.6.0.06 |
