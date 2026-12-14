@@ -34,7 +34,7 @@
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8520 | 1997-08-09 | Unknown |
 | ADPro v2.1.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [ADProRunner1_8](http://aminet.net/gfx/misc/ADProRunner1_8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-adprorunner1_8-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 10732 | 1995-12-15 | Unknown |
-| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-26</sub> | Unknown | 10182 | 1999-07-23 | v1.41 |
+| [ADV141](http://aminet.net/dev/misc/ADV141.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | 10182 | 1999-07-23 | v1.41 |
 | AE PowerEffects for ArtEffect | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ae-powereffects-for-arteffect-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AE PowerPC-Effects for ArtEffect v2.x | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ae-powerpc-effects-for-arteffect-v2-x-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AE.2.0517](http://aminet.net/mus/misc/AE.2.0517.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9827 | 1999-05-23 | v2.0517 |
