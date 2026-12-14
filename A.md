@@ -103,7 +103,7 @@
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-aponlinestatus-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 7546 | 1998-02-27 | 1.0 |
 | [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 7726 | 1997-05-05 | Unknown |
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-ap_developer-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 7354 | 1997-12-01 | 1.0 |
-| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 7403 | 1997-11-25 | 0.6 |
+| [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-ap_updownload-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 7403 | 1997-11-25 | 0.6 |
 | APlayer - AccessiblePlayer v2.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#aplayer-accessibleplayer-v2-10-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2378 | 1996-05-18 | 1.3 |
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-03</sub> | Unknown | 8735 | 1996-10-04 | Unknown |
