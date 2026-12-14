@@ -162,7 +162,7 @@
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2273 | 2002-02-08 | Unknown |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1753 | 2002-02-25 | 1.1 |
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 1978 | 1996-08-17 | Unknown |
-| [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2330 | 1997-11-10 | Unknown |
+| [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-arc-shortqtg-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2330 | 1997-11-10 | Unknown |
 | [ShortQtv14](http://aminet.net/util/arc/ShortQtv14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2434 | 1996-06-26 | 1.4 |
 | [Show1.0](http://aminet.net/util/misc/Show1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2508 | 1994-12-09 | Unknown |
 | [Show2.11.6ISO](http://aminet.net/gfx/show/Show2.11.6ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-show-show2-11-6iso-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2113 | 2001-09-09 | 1.0 |
