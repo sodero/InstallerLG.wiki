@@ -491,7 +491,7 @@
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-wb-assignlist-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2539 | 1996-04-16 | 1.51 |
 | [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2395 | 1993-08-04 | Unknown |
 | [AssignZItaCat](http://aminet.net/util/cdity/AssignZItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5781 | 2026-11-11 | 1.2 |
-| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 8138 | 1997-01-10 | Unknown |
+| [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 8138 | 1997-01-10 | Unknown |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2761 | 1997-05-17 | 0.5 |
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2827 | 1997-08-18 | 1.0 |
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 7671 | 1993-08-27 | Unknown |
