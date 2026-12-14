@@ -86,7 +86,7 @@
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2176 | 1999-04-13 | 1.0 |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2127 | 1998-09-22 | 1.0 |
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2080 | 1998-10-21 | 2.1 |
-| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 3472 | 2007-10-10 | 1.1 |
+| [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-3d-paperbox-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 3472 | 2007-10-10 | 1.1 |
 | ParBENCH - ParNET & SerNET Installation Scripts Disk v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ParBENCH - ParNET Installation Scripts Disk v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | ParBENCH - ParNET Installation Scripts Disk v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
