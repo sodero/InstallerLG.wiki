@@ -56,6 +56,10 @@ UcodeGlyphs8/Install-UcodeGlyphs8, InstallerLG 0092bb1. Both end alike with noth
 
 UcodeGlyphs9/Install-UcodeGlyphs9, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-show-ucodetopaz8-novice"></a>UcodeTopaz8 · Novice
+
+UcodeTopaz8/Install-UcodeTopaz8, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-patch-umuttarlalari-novice"></a>UmutTarlalari · Novice
 
 UmutTarlalari Install/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

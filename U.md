@@ -18,7 +18,7 @@
 | [UcodeGlyphs7](http://aminet.net/text/show/UcodeGlyphs7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphs7-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1967 | 2002-04-24 | Unknown |
 | [UcodeGlyphs8](http://aminet.net/text/show/UcodeGlyphs8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphs8-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2072 | 2002-04-24 | Unknown |
 | [UcodeGlyphs9](http://aminet.net/text/show/UcodeGlyphs9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodeglyphs9-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1983 | 2002-04-24 | Unknown |
-| [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2471 | 2011-10-06 | 0.01 (02-Oct-2011) |
+| [UcodeTopaz8](http://aminet.net/text/show/UcodeTopaz8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-show-ucodetopaz8-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 2471 | 2011-10-06 | 0.01 (02-Oct-2011) |
 | [Ucode](http://aminet.net/text/show/Ucode.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2022-05-16</sub> | Unknown | 2727 | 2002-03-24 | Unknown |
 | [UmutTarlalari](http://aminet.net/game/patch/UmutTarlalari.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-patch-umuttarlalari-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 151 | 2026-11-24 | 1.0 |
 | [UnRAR_FR](http://aminet.net/util/arc/UnRAR_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2537 | 2020-12-11 | 5.90 |
