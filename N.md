@@ -46,7 +46,7 @@
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2094 | 1996-12-04 | 0.815 german |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#text-misc-norwegian-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2031 | 1996-05-03 | 1.1 |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 3538 | 2005-03-23 | 2.3a |
-| [Noughts](http://aminet.net/game/think/Noughts.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 2123 | 1998-07-25 | Unknown |
+| [Noughts](http://aminet.net/game/think/Noughts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 2123 | 1998-07-25 | Unknown |
 | Nucleus Menu Designer v1.0a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Nucleus Menu Designer v1.1a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2155 | 1997-07-09 | 0.5 |
