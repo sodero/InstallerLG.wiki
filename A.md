@@ -394,7 +394,7 @@
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5964 | 1998-03-14 | 1.93 |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 3682 | 2007-07-10 | 1.6 |
 | [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9592 | 2001-01-31 | 1.0 |
-| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 8734 | 2000-05-29 | 2.1 |
+| [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 8734 | 2000-05-29 | 2.1 |
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | Unknown | Unknown | PASS<br><sub>2020-04-06</sub> | Unknown | | | Unknown |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2069 | 1996-07-07 | 1.1 |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2055 | 1997-11-10 | 2.1 |
