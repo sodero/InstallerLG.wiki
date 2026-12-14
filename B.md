@@ -1,7 +1,7 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
 | [BAH](http://aminet.net/text/edit/BAH.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#text-edit-bah-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9025 | 1999-09-08 | 3.6 |
-| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7779 | 1997-12-28 | 1.3a (1.1) |
+| [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase13apch1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 7779 | 1997-12-28 | 1.3a (1.1) |
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8015 | 1998-02-06 | Unknown |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7816 | 1998-02-06 | Unknown |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7835 | 1998-02-06 | Unknown |
