@@ -132,7 +132,7 @@
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2045 | 1998-11-19 | Unknown |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2118 | 1998-03-29 | Unknown |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2981 | 1997-04-11 | 3.2 |
-| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2345 | 1997-01-06 | 1.2 |
+| [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2345 | 1997-01-06 | 1.2 |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2001 | 1997-12-24 | Unknown |
 | [ScriptMaker20](http://aminet.net/util/misc/ScriptMaker20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2207 | 1995-06-28 | 2.0 |
 | [Script_dt](http://aminet.net/util/dtype/Script_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2442 | 1997-03-28 | Unknown |
