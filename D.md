@@ -311,7 +311,7 @@
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2161 | 1993-07-27 | Unknown |
 | [dma043](http://aminet.net/game/role/dma043.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-role-dma043-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2281 | 1995-06-30 | Unknown |
 | [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 2619 | 2026-09-25 | 1.0.7b (beta-test version) |
-| [dmhd](http://aminet.net/game/patch/dmhd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2118 | 1999-07-15 | Unknown |
+| [dmhd](http://aminet.net/game/patch/dmhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dmhd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2118 | 1999-07-15 | Unknown |
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2214 | 2020-11-19 | 40.40 (31.5.2002) |
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2115 | 1996-09-03 | 1.0 |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 7236 | 2007-04-29 | 1.5.12-1 |
