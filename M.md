@@ -186,7 +186,7 @@
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1878 | 1997-06-25 | 1.1 |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-blank-matrixstorm-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 374 | 2026-10-10 | 0.1 |
 | MaxDOS v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 2226 | 1997-12-24 | Unknown |
+| [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 2226 | 1997-12-24 | Unknown |
 | [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-maxs-maxmanagerdemo-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1858 | 1996-04-25 | Unknown |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 1899 | 1997-05-17 | Unknown |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2566 | 1998-06-02 | Unknown |
