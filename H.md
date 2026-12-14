@@ -152,7 +152,7 @@
 | [hserv](http://aminet.net/comm/www/hserv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2853 | 2006-02-03 | 35.0 |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-edit-html-php-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2385 | 2002-04-15 | 3.6 |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1984 | 1996-10-31 | Unknown |
-| [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 585 | 2026-10-18 | 1.2 |
+| [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 585 | 2026-10-18 | 1.2 |
 | [html_hdtc](http://aminet.net/util/dtype/html_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dtype-html_hdtc-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2475 | 1997-12-10 | 40.8 |
 | [htmlcat](http://aminet.net/gfx/misc/htmlcat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1914 | 1997-09-05 | 2.10 |
 | [httphandler](http://aminet.net/comm/www/httphandler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3906 | 2022-06-03 | 1.11 |
