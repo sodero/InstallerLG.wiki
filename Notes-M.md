@@ -20,6 +20,10 @@ MAB_Patch104/Install-Patch, InstallerLG 0092bb1. Both end alike with nothing ins
 
 MCC-Install/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
+### <a name="dev-mui-mccicon_1_1-novice"></a>MCCIcon_1_1 · Novice
+
+MCC_Icon/MCC_Icon_Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:System/MUI/Developer (dir ----rwed); only in B System:System/MUI/Developer/Autodocs (dir ----rwed); only in B System:System/MUI/Developer/Autodocs.info (2811 bytes ----rwed); only in B System:System/MUI/Developer/Autodocs/MCC_Icon.doc (4167 bytes ----rwed); only in B System:System/MUI/Developer/C (dir ----rwed); only in B System:System/MUI/Developer/C/Examples (dir ----rwed); only in B System:System/MUI/Developer/C/Examples.info (2811 bytes ----rwed); only in B System:System/MUI/Developer/C/Examples/Icon-Demo.c (2364 bytes ----rwed); only in B System:System/MUI/Developer/C/Include (dir ----rwed); only in B System:System/MUI/Developer/C/Include/MUI (dir ----rwed); and 2 more.
+
 ### <a name="dev-mui-mcc_bbalance-novice"></a>MCC_BBalance · Novice
 
 MCC_BetterBalance/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing installed.

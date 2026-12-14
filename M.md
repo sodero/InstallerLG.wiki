@@ -9,7 +9,7 @@
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1833 | 1995-10-03 | Unknown |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 1914 | 1997-03-01 | 1.22 |
 | [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc-install-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 9438 | 2000-04-02 | 43.36 |
-| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 9098 | 1996-09-07 | Unknown |
+| [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-M#dev-mui-mccicon_1_1-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 9098 | 1996-09-07 | Unknown |
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc_bbalance-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 10684 | 1998-06-20 | 11.2 |
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-22</sub> | Unknown | 9762 | 2006-02-03 | 22.0 |
 | [MCC_BetterBala](http://aminet.net/dev/mui/MCC_BetterBala.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 8853 | 1998-06-09 | 11.1 |
