@@ -178,6 +178,10 @@ INSTALL-MaxonTWIST-HD, InstallerLG 75ed5d2. Both end alike with nothing installe
 
 Install MaxonTWIST, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "TWIST3" in line 170.".
 
+### <a name="biz-dbase-twst203221-novice"></a>Twst203221 · Novice
+
+UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-twst207221-novice"></a>Twst207221 · Novice
 
 UpdateTwist2, InstallerLG de3896e. Both end alike with nothing installed.

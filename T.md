@@ -145,7 +145,7 @@
 | Twist2 v2.08 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Twist2 v2.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Twist3 v3.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#twist3-v3-00-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2457 | 1995-07-13 | Unknown |
+| [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst203221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2457 | 1995-07-13 | Unknown |
 | [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2428 | 1995-07-13 | Unknown |
 | [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2399 | 1995-07-13 | Unknown |
 | [Twst207221](http://aminet.net/biz/dbase/Twst207221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst207221-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2397 | 1995-07-13 | Unknown |
