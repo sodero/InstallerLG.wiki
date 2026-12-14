@@ -107,7 +107,7 @@
 | [Lyra3Tool](http://aminet.net/driver/input/Lyra3Tool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7781 | 2022-05-01 | 1.01 |
 | [lastalert2](http://aminet.net/util/moni/lastalert2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2321 | 1994-09-16 | Unknown |
 | [lazymines](http://aminet.net/game/think/lazymines.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2458 | 1998-12-19 | 3.2 |
-| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 2343 | 2016-08-18 | 3.2 |
+| [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 2343 | 2016-08-18 | 3.2 |
 | [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2072 | 1996-06-06 | Unknown |
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-misc-lexicon-multi-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1907 | 2000-06-21 | 1.5 |
 | [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2262 | 1997-02-27 | 2.0 |
