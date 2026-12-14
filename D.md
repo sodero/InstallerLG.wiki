@@ -229,7 +229,7 @@
 | DiskSalv 3 v12.11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DiskSalv Four v13.6f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DiskSalv v2 rev11.31 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-04</sub> | Unknown | 7077 | 2020-03-23 | 1.0 |
+| [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | Unknown | 7077 | 2020-03-23 | 1.0 |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-04</sub> | Unknown | 18112 | 2014-02-08 | 4 (13.6) |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 4284 | 1997-04-09 | Unknown |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4721 | 1999-02-04 | Unknown |
