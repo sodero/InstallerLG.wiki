@@ -26,7 +26,7 @@
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-14</sub> | ✅<br><sub>2020-03-20</sub> | ❔ | Unknown |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-14</sub> | ✅<br><sub>2020-08-21</sub> | ❔ | Unknown |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ✅<br><sub>2026-12-06</sub> | ✅<sup>[*](Notes-A#comm-net-acs_hlplugin-novice)</sup><br><sub>2026-12-09</sub> | ❔ | ❔ | 1.2 |
-| [ACal12](http://aminet.net/util/time/ACal12.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-08</sub> | ❔ | ❔ | 1.2 |
+| [ACal12](http://aminet.net/util/time/ACal12.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-14</sub> | ❔ | 1.2 |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-09</sub> | ❔ | ❔ | Version 1.2 |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | ✅<br><sub>2026-12-06</sub> | ✅<sup>[*](Notes-A#dev-misc-adhelp10-novice)</sup><br><sub>2026-12-14</sub> | ❔ | ❔ | Unknown |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-14</sub> | ✅<br><sub>2020-03-20</sub> | ❔ | Unknown |
