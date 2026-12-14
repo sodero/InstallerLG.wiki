@@ -17,7 +17,7 @@
 | CDBoot v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7860 | 1998-06-04 | Unknown |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7564 | 2002-03-24 | Unknown |
-| [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7499 | 2003-01-09 | 1.0 |
+| [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdcat30pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 7499 | 2003-01-09 | 1.0 |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8301 | 1999-02-22 | Unknown |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-03</sub> | Unknown | 2530 | 2020-03-03 | 1.0 |
 | [CDG001](http://aminet.net/gfx/misc/CDG001.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-misc-cdg001-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2654 | 1996-05-28 | Unknown |
