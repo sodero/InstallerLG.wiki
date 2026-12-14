@@ -298,7 +298,7 @@ EdgeSnap/Install.script, InstallerLG e0927c1. Both end alike with nothing instal
 
 ### <a name="util-cdity-edgesnap-x86_64-aros-novice"></a>edgesnap.x86_64-aros · Novice
 
-EdgeSnap/Install.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+EdgeSnap/Install.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="gfx-ifx-efxp161-novice"></a>efxp161 · Novice
 
