@@ -8,6 +8,10 @@ bah3.6/Install.script, InstallerLG d4ad6bc. Both end alike with nothing installe
 
 BBase13a_pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="biz-misc-bbase_020_pch-novice"></a>BBase_020_pch · Novice
+
+BBase13a_020pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-amiex-bk-ss153-novice"></a>BK-SS153 · Novice
 
 SysdudeSend/Install_SysdudeSend, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BBS:Commands/BBS.CMD" in line 242.".
