@@ -375,7 +375,7 @@
 | [scr2gif.i386-aros](http://aminet.net/gfx/conv/scr2gif.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2161 | 2020-11-04 | 1.1 |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3455 | 2008-07-03 | 1.5 |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | 2146 | 1998-12-16 | Unknown |
-| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2233 | 1995-04-05 | Unknown |
+| [scrwiz11](http://aminet.net/util/cdity/scrwiz11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2233 | 1995-04-05 | Unknown |
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2123 | 1999-03-21 | 1.0 |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2622 | 2002-05-24 | 2.18 beta |
 | [select18](http://aminet.net/util/cli/select18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2186 | 1997-07-29 | 1.8 |
