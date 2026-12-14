@@ -416,10 +416,6 @@ INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
 fback-dist/Install_Fback, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 0) -> (user 0); line 25: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
-### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff999-hqmm-novice"></a>ff999-HQMM · Novice
-
-HQMM/Install_with_Installer, InstallerLG 43e727d. Both end alike and leave the same results.
-
 ### <a name="game-role-flare_os4_0_19-novice"></a>flare_os4_0_19 · Novice
 
 flare-0.19/Install, InstallerLG de3896e. Both end alike with nothing installed.

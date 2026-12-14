@@ -28,6 +28,10 @@ HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. C
 
 HP-Cheat, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SD" in line 54.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff999-hqmm-novice"></a>HQMM-ff999 · Novice
+
+HQMM/Install_with_Installer, InstallerLG 43e727d. Both end alike and leave the same results.
+
 ### <a name="comm-mail-htmlread-novice"></a>HTMLread · Novice
 
 HTMLreadINSTALL/Install, InstallerLG de3896e. Commodore's Installer ran the script with line 7: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "UnInstall" in line 114.".
