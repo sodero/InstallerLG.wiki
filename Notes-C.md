@@ -1,5 +1,9 @@
 Notes for the [C](C) table.
 
+### <a name="util-wb-ca_deutsch-novice"></a>CA_Deutsch · Novice
+
+ca_3.6/Install-Deutsch, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 144.".
+
 ### <a name="util-wb-ca_nederlands-novice"></a>CA_Nederlands · Novice
 
 Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 121.".

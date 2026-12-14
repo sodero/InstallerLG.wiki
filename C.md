@@ -3,7 +3,7 @@
 | [CA36](http://aminet.net/util/wb/CA36.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5235 | 1998-04-06 | Unknown |
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8826 | 1999-04-02 | Unknown |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2715 | 1998-05-15 | Unknown |
-| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2589 | 1999-01-03 | 3.61 |
+| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-ca_deutsch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2589 | 1999-01-03 | 3.61 |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2517 | 1997-11-16 | Unknown |
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-ca_nederlands-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2393 | 1997-12-22 | Unknown |
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 2342 | 1999-03-24 | 2.00E |
