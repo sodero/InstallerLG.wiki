@@ -14,7 +14,7 @@ Zune68/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different resu
 
 ### <a name="zune68-os3-20261122b5-novice"></a>Zune68.OS3.20261122b5 · Novice
 
-Zune68/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes).
+Zune68/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes). The script's own protocol, Install.log, has one more line under InstallerLG (the 54 bytes): the script notes that muimaster.library stays in memory. InstallerLG is a MUI program and has the library open; Commodore's Installer doesn't use MUI. The same difference as the Aminet Zune68 row. Counted as PASS (the user's decision, 2026-12-12; set by the user 2026-12-14).
 
 ### <a name="dev-lib-zlib125-novice"></a>zlib125 · Novice
 
