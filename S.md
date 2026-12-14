@@ -213,7 +213,7 @@
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2423 | 1996-12-05 | 2.0.2 (01.12.96) |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-edit-smartindent-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2058 | 1997-12-16 | 37.6 beta |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2020 | 1996-05-12 | 2.2 |
-| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2535 | 2002-01-05 | Unknown |
+| [SmileFonts](http://aminet.net/text/bfont/SmileFonts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 2535 | 2002-01-05 | Unknown |
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2891 | 2000-12-17 | V1.0 |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4278 | 2000-04-19 | 1.1 |
 | Soft-Cat v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
