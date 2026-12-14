@@ -466,7 +466,7 @@
 | [Apdf_common](http://aminet.net/gfx/show/Apdf_common.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 12611 | 2000-04-10 | 2.2 |
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8150 | 1996-01-30 | Unknown |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7345 | 1997-03-11 | 0.78a |
-| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 6589 | 1995-12-27 | 1.1 |
+| [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 6589 | 1995-12-27 | 1.1 |
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-sci-aquasim1_0-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7706 | 1995-05-19 | Unknown |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 14327 | 2007-01-04 | 1.23 |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dopus-arcdir-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9350 | 1997-06-05 | Unknown |
