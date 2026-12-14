@@ -25,7 +25,7 @@
 | [ICookie_RT](http://aminet.net/util/misc/ICookie_RT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2101 | 1996-02-10 | 1.1 (08.02.95) |
 | IDEfix v104.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [IDEfix97](http://aminet.net/driver/media/IDEfix97.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 40997 | 1999-10-31 | 3.5 |
-| [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3625 | 1997-12-29 | 1.02 |
+| [IDEfxCD32G](http://aminet.net/misc/emu/IDEfxCD32G.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3625 | 1997-12-29 | 1.02 |
 | [IDerPrefs](http://aminet.net/util/wb/IDerPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2193 | 1998-05-12 | 2.0a |
 | [IFX](http://aminet.net/util/cdity/IFX.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2556 | 1998-02-27 | 2.38 |
 | [IFX_Big](http://aminet.net/util/cdity/IFX_Big.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2259 | 1997-06-25 | Unknown |
