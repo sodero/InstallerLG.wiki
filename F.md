@@ -8,7 +8,7 @@
 | [F1GP-Ed](http://aminet.net/game/edit/F1GP-Ed.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-edit-f1gp-ed-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 10711 | 2010-11-04 | 3.44 |
 | [F1GP-Ed_Upd340](http://aminet.net/game/edit/F1GP-Ed_Upd340.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-edit-f1gp-ed_upd340-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 8826 | 1998-12-08 | Unknown |
 | [F1GP-Ed_Upd341](http://aminet.net/game/edit/F1GP-Ed_Upd341.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-edit-f1gp-ed_upd341-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 8850 | 1998-12-08 | Unknown |
-| [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8926 | 1999-04-19 | Unknown |
+| [F1GP-Ed_Upd342](http://aminet.net/game/edit/F1GP-Ed_Upd342.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-edit-f1gp-ed_upd342-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 8926 | 1999-04-19 | Unknown |
 | [F1GP-Ed_Upd343](http://aminet.net/game/edit/F1GP-Ed_Upd343.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8849 | 1999-04-19 | Unknown |
 | [F1GP-SaveEd](http://aminet.net/game/edit/F1GP-SaveEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-edit-f1gp-saveed-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 8996 | 1997-10-23 | 1.1 |
 | [F1db](http://aminet.net/biz/dbase/F1db.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2483 | 2001-10-03 | 0.3 |
