@@ -420,7 +420,7 @@
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwin222rupd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7691 | 1995-12-07 | Unknown |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwinsasc216-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7498 | 1995-09-12 | Unknown |
 | [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 7545 | 2010-11-13 | 1.0 |
-| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 10099 | 2004-02-15 | Unknown |
+| [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-10</sub> | Unknown | 10099 | 2004-02-15 | Unknown |
 | [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7177 | 1999-03-24 | Version 1.3 |
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8719 | 1995-12-03 | Unknown |
 | [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6445 | 1994-12-09 | Unknown |
