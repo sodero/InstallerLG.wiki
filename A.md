@@ -594,7 +594,7 @@
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-aswpop12a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2390 | 1996-06-02 | Unknown |
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 10542 | 2020-06-24 | 1.6 |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-patch-atlantishd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7629 | 1998-02-17 | 1.0 |
-| [autorun3](http://aminet.net/disk/misc/autorun3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 9918 | 1998-10-21 | Unknown |
+| [autorun3](http://aminet.net/disk/misc/autorun3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 9918 | 1998-10-21 | Unknown |
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 10046 | 1997-10-07 | 2.0 |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7836 | 1997-08-22 | Unknown |
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 6783 | 2026-08-01 | 4.1 |
