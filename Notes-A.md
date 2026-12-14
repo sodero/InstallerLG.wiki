@@ -826,6 +826,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Aurora_Install:Libs" in line 75.".
 
+### <a name="comm-bbs-autosend-novice"></a>AutoSend · Novice
+
+AutoSend/Installation, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.".
+
 ### <a name="util-arc-abfdik40-novice"></a>abfdik40 · Novice
 
 abfdikv4.0/required_pd_progs/dms2.04/Install DMS, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Device Masher International:Libs/reqtools.library" in line 36.".
