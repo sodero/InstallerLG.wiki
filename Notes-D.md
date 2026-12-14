@@ -336,6 +336,10 @@ Doom/Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script
 
 Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="game-edit-doopsidemo-novice"></a>DoopsiDemo · Novice
+
+DoopsiInstall, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 16: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-dopus-dopus511d-novice"></a>Dopus511D · Novice
 
 Update_Dopus511, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

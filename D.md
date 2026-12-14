@@ -248,7 +248,7 @@
 | [Doom64](http://aminet.net/game/shoot/Doom64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-shoot-doom64-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 280 | 2026-11-29 | 1.0 |
 | [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-misc-doomgate08r3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2259 | 1998-04-06 | 0.8r3 |
 | [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-misc-doomgate08r3a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2224 | 1998-04-08 | Unknown |
-| [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-09-30</sub> | Unknown | 8784 | 1996-07-10 | 1.20 |
+| [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-edit-doopsidemo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-30</sub> | Unknown | 8784 | 1996-07-10 | 1.20 |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511d-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2237 | 1995-07-09 | Unknown |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2677 | 1995-06-24 | Unknown |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2412 | 2002-03-11 | 0.91 |
