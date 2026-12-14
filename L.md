@@ -44,7 +44,7 @@
 | LightRAVE v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lightrave-v3-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2145 | 1997-01-04 | 1.2 |
 | LightWave v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2327 | 2000-03-22 | V1.0 |
+| [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2327 | 2000-03-22 | V1.0 |
 | [Ling](http://aminet.net/util/misc/Ling.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-misc-ling-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2642 | 2006-02-03 | 1.5 |
 | [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2691 | 2000-02-04 | 2.0 |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2361 | 1997-12-08 | 6 |
