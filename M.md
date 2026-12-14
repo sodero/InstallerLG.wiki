@@ -91,7 +91,7 @@
 | [MPGui5xs](http://aminet.net/dev/gui/MPGui5xs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-gui-mpgui5xs-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2280 | 1997-03-24 | 5.5 |
 | [MPImage7x](http://aminet.net/gfx/conv/MPImage7x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2146 | 1997-03-24 | 7.5 |
 | [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-conv-mpimage7xs-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2410 | 1997-03-24 | 7.5 |
-| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2775 | 2002-11-18 | 8.2 |
+| [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-M#gfx-conv-mpimage82-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2775 | 2002-11-18 | 8.2 |
 | [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-conv-mpimage82s-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2457 | 2002-11-13 | 8.2 |
 | [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2023 | 1997-03-24 | 4.8 |
 | [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-mpmorph4xs-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2043 | 1997-03-24 | 4.8 |

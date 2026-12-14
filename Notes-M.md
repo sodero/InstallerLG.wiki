@@ -92,6 +92,10 @@ Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's
 
 Install-MPImage, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 176.".
 
+### <a name="gfx-conv-mpimage82-novice"></a>MPImage82 · Novice
+
+Install-MPImage, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/MPImage.library (94076 bytes ----rwed).
+
 ### <a name="gfx-conv-mpimage82s-novice"></a>MPImage82s · Novice
 
 Install-MPImage, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 211.".
