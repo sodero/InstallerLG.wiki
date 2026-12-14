@@ -36,7 +36,7 @@
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-edit-lem2leved210rg-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2628 | 1998-10-28 | V2.1 (04-May-98) |
 | Leto v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-10</sub> | Unknown | 2270 | 1997-01-05 | 1.0 DEMO |
-| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 2121 | 1997-10-13 | 1.49 |
+| [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 2121 | 1997-10-13 | 1.49 |
 | [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-misc-lib-install-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2395 | 1997-12-14 | 43.0 |
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-data-liga05-06-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2655 | 2006-04-13 | April 2006 |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-data-liga2002-03-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2219 | 2003-02-01 | 31-01-2003 |
