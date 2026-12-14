@@ -22,7 +22,7 @@
 | [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | ✅<br><sub>2026-12-06</sub> | ✅<sup>[*](Notes-A#game-patch-ab3dtrainer-novice)</sup><br><sub>2026-12-08</sub> | ✅<sup>[*](Notes-A#game-patch-ab3dtrainer-average)</sup><br><sub>2026-12-14</sub> | ❔ | Unknown |
 | [ABBS340_999](http://aminet.net/comm/bbs/ABBS340_999.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-12</sub> | ✅<br><sub>2026-12-14</sub> | ❔ | 3.4 |
 | [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-12</sub> | ✅<br><sub>2026-12-14</sub> | ❔ | 3.4.2 |
-| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-09</sub> | ❔ | ❔ | Unknown |
+| [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-14</sub> | ❔ | Unknown |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-14</sub> | ✅<br><sub>2020-03-20</sub> | ❔ | Unknown |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-14</sub> | ✅<br><sub>2020-08-21</sub> | ❔ | Unknown |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | ✅<br><sub>2026-12-06</sub> | ✅<sup>[*](Notes-A#comm-net-acs_hlplugin-novice)</sup><br><sub>2026-12-09</sub> | ❔ | ❔ | 1.2 |
