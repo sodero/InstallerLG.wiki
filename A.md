@@ -478,7 +478,7 @@
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-arteff-artconvert1-6p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 6506 | 2001-04-17 | 1.0 |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 6662 | 1998-08-28 | 2.6 |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3121 | 2000-08-22 | 4.0 |
-| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 10307 | 1998-09-03 | 1.20 |
+| [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 10307 | 1998-09-03 | 1.20 |
 | [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artproup32-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7499 | 2000-05-31 | 3.2 |
 | [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artstudiodemo1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7259 | 1997-01-10 | Unknown |
 | [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artstudiodemo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7346 | 1996-10-13 | Unknown |
