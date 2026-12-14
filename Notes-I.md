@@ -128,10 +128,6 @@ InstallerLG-0.1.0-alpha.50/dist/InstallerLG installer, InstallerLG 7373e1d. Both
 
 Install, InstallerLG 7373e1d. Both end alike with nothing installed.
 
-### <a name="util-sys-installerng-syntax"></a>InstallerNG · Syntax
-
-Install line 252: Undefined function, at the top level so always executed at 'swing'. (+1 more)
-
 ### <a name="util-sys-installerng-novice"></a>InstallerNG · Novice
 
 This package has several install scripts and none is the main one: each of its 7 scripts runs on its own (the user, 2026-12-12): InstallerNG/examples/descent.installer, InstallerNG/examples/functionplugin.installer, InstallerNG/examples/iconpos.installer, InstallerNG/examples/math.installer, InstallerNG/examples/properties.installer, InstallerNG/examples/stringformat.installer, InstallerNG/examples/sysinfo.installer. The cell is PASS only when every one is PASS.
