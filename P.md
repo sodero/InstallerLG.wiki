@@ -42,7 +42,7 @@
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_compupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2068 | 1998-07-08 | Unknown |
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_comp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2052 | 1998-06-09 | Unknown |
 | PLATOTerm v0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-15</sub> | Unknown | 1966 | 1996-04-06 | Unknown |
+| [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-amiex-plog-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | 1966 | 1996-04-06 | Unknown |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2134 | 1997-05-25 | Unknown |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-misc-pmu-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1852 | 1999-02-15 | freeware ,demo only, but you can |
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2600 | 1999-06-15 | 2.92 |
