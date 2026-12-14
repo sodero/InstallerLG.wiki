@@ -153,7 +153,7 @@
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2245 | 1995-07-06 | Unknown |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-03</sub> | Unknown | 2176 | 2020-03-03 | 1.0 |
 | [PointerEyes](http://aminet.net/util/wb/PointerEyes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2363 | 2020-11-08 | 1.2 |
-| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2084 | 1996-01-27 | Unknown |
+| [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-wb-pointereyes4-4-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2084 | 1996-01-27 | Unknown |
 | [PolarClock](http://aminet.net/util/time/PolarClock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 249 | 2026-11-11 | 0.12.6 |
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2112 | 1995-04-06 | Unknown |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 5312 | 2004-01-04 | 2.2 (30-Dec-03) |
