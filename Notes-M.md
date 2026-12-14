@@ -220,6 +220,10 @@ Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with not
 
 MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install mode in a (while (= 1 1)) loop that ends only on its last choice; at NOVICE (askchoice) takes the default, a full install, every time, so both Installers install again and again until the timeout (400 s), each in the middle of the same copy. Same files on disk. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="biz-misc-majorbank-novice"></a>MajorBank · Novice
+
+MajorBank/Install_MajorBank, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 417: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4752 -> 20052 bytes).
+
 ### <a name="maple-v-r3-novice"></a>Maple V r3 · Novice
 
 Install_MapleVR3, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
