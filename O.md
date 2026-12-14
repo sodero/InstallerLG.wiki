@@ -23,7 +23,7 @@
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1985 | 1994-03-03 | Unknown |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#text-misc-oneline-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1989 | 2002-05-09 | 1.3.3 |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-18</sub> | Unknown | 2290 | 2006-01-01 | 1.4.4 beta |
-| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 2336 | 2000-03-24 | 2.1 |
+| [OnyxBase](http://aminet.net/biz/dbase/OnyxBase.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 2336 | 2000-03-24 | 2.1 |
 | [Opaque2.4](http://aminet.net/util/cdity/Opaque2.4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-03</sub> | Unknown | 2600 | 1997-05-21 | 2.4 |
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-25</sub> | Unknown | 5406 | 2018-01-18 | 7.18 |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#util-dopus-opusftp-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2106 | 1995-08-15 | Unknown |
