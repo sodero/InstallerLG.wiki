@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-15 00:48</title>
-<desc id="d">Novice: 4,408 PASS, 2 FAIL, 13 N/A, 473 Unknown. Average: 925 PASS, 0 FAIL, 12 N/A, 3,959 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,884 Unknown. 23 tests/h (down from 27), success rate 99.9% (down from 100%), 1 hour to 2026-12-15 00:45. Latest results: drawing_dt (version 53.9, ppc-amigaos &gt;= 4.0.0), Novice, PASS, 2026-12-15 00:45; HWP_hURL_2.0 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:45; AM9512_4b (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 00:41; HWP_hURL_11 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:38; AM9512_2 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 00:35; HWP_hURL_10 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:32; AM9509_6a (version Unknown, Unknown), Average, PASS, 2026-12-15 00:31; HWP_SQLite3 (version 1.2, Unknown), Novice, PASS, 2026-12-15 00:27; HWP_RapaGUI_2.2 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:23; GALer21 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:16.</desc>
+<title id="t">Test results, 2026-12-15 00:49</title>
+<desc id="d">Novice: 4,409 PASS, 2 FAIL, 13 N/A, 472 Unknown. Average: 925 PASS, 0 FAIL, 12 N/A, 3,959 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,884 Unknown. 23 tests/h (down from 28), success rate 99.9% (down from 100%), 1 hour to 2026-12-15 00:45. Latest results: drawing_dt (version 53.9, ppc-amigaos &gt;= 4.0.0), Novice, PASS, 2026-12-15 00:45; HWP_hURL_2.0 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:45; AM9512_4b (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 00:41; HWP_hURL_11 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:38; AM9512_2 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 00:35; HWP_hURL_10 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:32; AM9509_6a (version Unknown, Unknown), Average, PASS, 2026-12-15 00:31; HWP_SQLite3 (version 1.2, Unknown), Novice, PASS, 2026-12-15 00:27; HWP_RapaGUI_2.2 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:23; GALer21 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:16.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,7 +21,7 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="521" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-15 00:48</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-15 00:49</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,26.8 759.5,26.8 755.0,34.2" class="FAIL"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
@@ -42,15 +42,15 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="298.6" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="298.7" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">90%</text>
-<rect x="400.6" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="404.6" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="408.6" y="120" width="32.4" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,408</text>
+<rect x="400.7" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="404.7" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="408.7" y="120" width="32.3" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,409</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">473</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">472</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="63.7" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>

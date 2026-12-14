@@ -550,6 +550,10 @@ cnetdemo/InstallCNet_Dist, InstallerLG 7c4dce4. Both end alike and leave the sam
 
 CNMP/install_cnmp, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cnmp.o" in line 31.".
 
+### <a name="dev-gui-colorfield-novice"></a>colorfield · Novice
+
+ColorField/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dopus-compare_module-novice"></a>compare_module · Novice
 
 compare_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
