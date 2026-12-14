@@ -123,7 +123,7 @@
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 4.16 |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4.9 |
-| [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
+| [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront11-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-ghostscriptinstaller-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.13 |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.10 |

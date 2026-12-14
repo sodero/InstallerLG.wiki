@@ -216,6 +216,10 @@ gb_mac/Install, InstallerLG de3896e. Both end alike with nothing installed. Comm
 
 Both stop at the same point and leave the same results (nothing installed): the script's SelectLHAProgram loops until an (askfile) names a file that exists. At Novice the askfile is not shown and gives its default "LhA", which does not exist relative to the script's drawer, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="dev-gui-gfront11-novice"></a>gfront11 · Novice
+
+GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="text-dtp-ghostscriptinstaller-novice"></a>ghostscriptinstaller · Novice
 
 GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Ghostscript (dir ----rwed); changed System:S/user-startup (content 1276 -> 1473 bytes); only in B assign gs870: System:Ghostscript; only in B assign gs: System:Ghostscript. Cause, most likely: the script uses (back (retrace)) and (trace), e.g. line 297, (MESSAGE #bad-installer2 (BACK (RETRACE)) (ALL)), shown because @installer-author is not "Guido Mersmann". Commodore's Installer 43.3 does not have (back), (trace) or (retrace), which came with later Installers, so it stops at the first; InstallerLG has them and installs. Counted as PASS (the user's decision, 2026-12-12).
