@@ -40,7 +40,7 @@
 | [WarriorsInn12.dms](http://aminet.net/demo/mag/WarriorsInn12.dms) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 1990 | 1994-11-10 | Unknown |
 | [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2515 | 1996-04-25 | 2.0 |
 | WaveLink v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
-| WaveMaker v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| WaveMaker v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2400 | 1997-08-09 | Unknown |
 | [WebChat](http://aminet.net/util/rexx/WebChat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2146 | 1997-11-10 | 1.0beta |
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-webftp_demo-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2502 | 1998-07-19 | v1.315 |
