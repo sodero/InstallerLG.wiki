@@ -24,7 +24,7 @@
 | [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 298 | 2026-11-08 | 3.4.2 |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 11456 | 1995-02-14 | Unknown |
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-20</sub> | Unknown | 12111 | 1996-07-30 | Unknown |
-| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 11073 | 1998-07-29 | Unknown |
+| [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 11073 | 1998-07-29 | Unknown |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-acs_hlplugin-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 11752 | 2003-06-02 | 1.2 |
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9556 | 1995-11-16 | 1.2 |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8263 | 1998-12-01 | Version 1.2 |
