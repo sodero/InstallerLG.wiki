@@ -31,7 +31,7 @@
 | [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1922 | 2023-02-11 | 3.0 |
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2345 | 1996-03-24 | 1.0 |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-role-legendelvesupd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2132 | 1999-09-06 | 1.5 |
-| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2400 | 1999-09-06 | 1.5 |
+| [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 2400 | 1999-09-06 | 1.5 |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 7596 | 1995-01-18 | 2.0 |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-edit-lem2leved210rg-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2628 | 1998-10-28 | V2.1 (04-May-98) |
 | Leto v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
