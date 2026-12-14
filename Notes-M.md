@@ -222,7 +222,7 @@ MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install m
 
 ### <a name="biz-misc-majorbank-novice"></a>MajorBank · Novice
 
-MajorBank/Install_MajorBank, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 417: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4752 -> 20052 bytes).
+MajorBank/Install_MajorBank, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 417: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4752 -> 20052 bytes). Cause: 44.10's (copylib) put the package's older string.gadget (41.15, 4,752 bytes) over the rig's own (45.7, 20,052 bytes; its version in the RomTag's ID string, no "$VER:"), with a plain "Copy file" in its log; 44.10's own (getversion) reads 45.7 from the rig's file, as InstallerLG does, which keeps the rig's file. Counted as PASS: a version bug of Commodore's Installer 44.10, which reads a version it can't find as 0; InstallerLG reads it and keeps the newer file, which is what (copylib) is for (set by the user 2026-12-14).
 
 ### <a name="maple-v-r3-novice"></a>Maple V r3 · Novice
 
