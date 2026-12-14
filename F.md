@@ -20,7 +20,7 @@
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-misc-fenstarter-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2315 | 1996-10-10 | Unknown |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1927 | 1998-08-07 | 2.3 |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2179 | 1996-09-12 | Unknown |
-| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2807 | 2007-04-01 | Unknown |
+| [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 2807 | 2007-04-01 | Unknown |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2622 | 2001-04-08 | 1.25 |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3264 | 2001-04-08 | 1.25 |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-frequest-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1894 | 1996-12-07 | Unknown |
