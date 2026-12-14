@@ -144,6 +144,10 @@ opus56norsk/Install Norsk, InstallerLG 7c4dce4. Both end alike with nothing inst
 
 opus56pl/Zainstaluj, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus56spa-novice"></a>DOpus56SPA · Novice
+
+Instalar, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dopus-dopus56sv-novice"></a>DOpus56SV · Novice
 
 opus56sv/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
