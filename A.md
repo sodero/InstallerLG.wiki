@@ -520,7 +520,7 @@
 | [actors](http://aminet.net/misc/imdb/actors.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 11573 | 2004-01-11 | Unknown |
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 13409 | 1995-08-22 | Unknown |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 10646 | 1994-12-10 | Unknown |
-| [addressbook](http://aminet.net/biz/dbase/addressbook.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-28</sub> | Unknown | 11458 | 1994-05-24 | Unknown |
+| [addressbook](http://aminet.net/biz/dbase/addressbook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | 11458 | 1994-05-24 | Unknown |
 | [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8833 | 1995-11-08 | Unknown |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-hyper-adoc-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9377 | 1998-01-26 | Unknown |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 10442 | 2003-04-01 | 1.031 |
