@@ -340,7 +340,7 @@
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1696 | 1999-07-02 | Unknown |
 | [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1671 | 1998-08-24 | Unknown |
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-misc-sviv-1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2075 | 2002-07-25 | Unknown |
-| [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1915 | 2002-07-25 | Unknown |
+| [SvIV-6](http://aminet.net/gfx/misc/SvIV-6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1915 | 2002-07-25 | Unknown |
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2147 | 2007-12-17 | Unknown |
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-18</sub> | Unknown | 2447 | 2002-03-11 | 1.0 |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-blank-swazblanker240-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2006 | 1996-01-02 | Unknown |
