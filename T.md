@@ -15,7 +15,7 @@
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcpip-master15-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2709 | 1996-01-21 | Unknown |
 | [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2045 | 1999-09-01 | 2c (Almost ready for Release) |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4204 | 1998-05-11 | 1.0 |
-| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2601 | 1996-08-21 | 2.12 |
+| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2601 | 1996-08-21 | 2.12 |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2308 | 1997-09-16 | Unknown |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | 2474 | 2007-01-01 | 2.3 |
 | [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tguestbook-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 3961 | 1997-07-04 | Unknown |
