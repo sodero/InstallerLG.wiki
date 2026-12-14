@@ -218,7 +218,7 @@
 | DiskExpander v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DiskFull_v15](http://aminet.net/disk/misc/DiskFull_v15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 2324 | 1997-12-24 | Unknown |
 | [DiskLabelV1.8](http://aminet.net/text/print/DiskLabelV1.8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5964 | 1995-01-05 | Unknown |
-| [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 5982 | 1995-10-13 | Unknown |
+| [DiskLabelV1.9](http://aminet.net/text/print/DiskLabelV1.9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 5982 | 1995-10-13 | Unknown |
 | [DiskLibrarian](http://aminet.net/disk/misc/DiskLibrarian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2420 | 2002-09-01 | V1.0 |
 | DiskMAGIC v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | DiskMAGIC v2.96 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
