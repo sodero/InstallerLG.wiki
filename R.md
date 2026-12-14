@@ -140,7 +140,7 @@
 | [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-raystorm_exam-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2289 | 1999-05-11 | Unknown |
 | [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-raystorm_patch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2024 | 1998-10-25 | Unknown |
 | [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2388 | 1999-05-11 | Unknown |
-| [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-09-09</sub> | Unknown | 6519 | 2002-11-24 | Unknown |
+| [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2019-09-09</sub> | Unknown | 6519 | 2002-11-24 | Unknown |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2251 | 1999-05-20 | Unknown |
 | [rebound](http://aminet.net/game/actio/rebound.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2712 | 1997-04-24 | Unknown |
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-refdemo1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2027 | 1996-03-07 | Unknown |
