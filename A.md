@@ -81,7 +81,7 @@
 | [AM9506_4b](http://aminet.net/misc/amag/AM9506_4b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-amag-am9506_4b-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1643 | 1995-06-02 | Unknown |
 | [AM9508_2](http://aminet.net/misc/amag/AM9508_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1709 | 1995-09-02 | Unknown |
 | [AM9509_2](http://aminet.net/misc/amag/AM9509_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1733 | 1995-09-17 | Unknown |
-| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1712 | 1995-09-17 | Unknown |
+| [AM9509_3b](http://aminet.net/misc/amag/AM9509_3b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1712 | 1995-09-17 | Unknown |
 | [AM9509_4a](http://aminet.net/misc/amag/AM9509_4a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1705 | 1995-09-17 | Unknown |
 | [AM9509_4b](http://aminet.net/misc/amag/AM9509_4b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1738 | 1995-09-17 | Unknown |
 | [AM9509_6a](http://aminet.net/misc/amag/AM9509_6a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-amag-am9509_6a-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1734 | 1995-09-17 | Unknown |
