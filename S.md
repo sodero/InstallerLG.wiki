@@ -433,7 +433,7 @@
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq101105-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2804 | 1995-02-10 | Unknown |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq102105-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2745 | 1995-02-10 | Unknown |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq105107-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3128 | 1995-03-28 | Unknown |
-| [srec](http://aminet.net/gfx/misc/srec.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-09</sub> | Unknown | 3862 | 2016-11-17 | 2.6 |
+| [srec](http://aminet.net/gfx/misc/srec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-09</sub> | Unknown | 3862 | 2016-11-17 | 2.6 |
 | [ssh2fs.i386-aros](http://aminet.net/disk/misc/ssh2fs.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1977 | 2023-06-30 | 53.1 |
 | [ssh2fs.m68k-amigaos](http://aminet.net/disk/misc/ssh2fs.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2267 | 2023-06-30 | 53.1 |
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 16838 | 1998-04-06 | Unknown |
