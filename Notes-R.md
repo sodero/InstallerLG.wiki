@@ -22,6 +22,10 @@ REDFiX/Install_REDFiX, InstallerLG 0092bb1. Both end alike with nothing installe
 
 Install-RFH, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.".
 
+### <a name="comm-ambos-rkarclist-novice"></a>RKArcList · Novice
+
+FMS-Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
+
 ### <a name="comm-bbs-rpgbbsd1-novice"></a>RPGBBSD1 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.".

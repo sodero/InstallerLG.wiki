@@ -14,7 +14,7 @@
 | [RGFX-DT](http://aminet.net/util/dtype/RGFX-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2908 | 2002-03-31 | 43.16a |
 | [RIPCOMMF21](http://aminet.net/comm/term/RIPCOMMF21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6726 | 1994-10-17 | Unknown |
 | [RIPGRAF](http://aminet.net/comm/bbs/RIPGRAF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1960 | 1995-04-27 | Unknown |
-| [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-15</sub> | Unknown | 1915 | 1996-01-20 | 2.1 |
+| [RKArcList](http://aminet.net/comm/ambos/RKArcList.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-ambos-rkarclist-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | 1915 | 1996-01-20 | 2.1 |
 | [RO_V127](http://aminet.net/util/dir/RO_V127.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 3164 | 2011-11-30 | 1.27 |
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2025 | 1997-02-20 | 1.25 |
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-bbs-rpgbbsd1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2023 | 1996-11-14 | 2.7 final |
