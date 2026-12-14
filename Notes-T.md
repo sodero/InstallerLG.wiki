@@ -154,6 +154,10 @@ TopGun_Install/Install_TopGun, InstallerLG 75ed5d2. Both end alike with nothing 
 
 Tottogol/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
 
+### <a name="misc-misc-tottogol-novice"></a>Tottogol · Novice
+
+Tottogol/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
+
 ### <a name="util-boot-tragicwb-1-2-novice"></a>TragicWB-1.2 · Novice
 
 Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with line 93: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
