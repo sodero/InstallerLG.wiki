@@ -114,7 +114,7 @@
 | [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 11673 | 2021-09-20 | 1.04ß |
 | [Virus_CheckerP](http://aminet.net/util/virus/Virus_CheckerP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-virus-virus_checkerp-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1815 | 2001-03-24 | 1.1 |
 | [Virus_ChkII_PL](http://aminet.net/util/virus/Virus_ChkII_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-virus-virus_chkii_pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1793 | 2001-03-10 | 1.0 |
-| [Visage](http://aminet.net/gfx/show/Visage.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 8220 | 1998-11-03 | 39.22 |
+| [Visage](http://aminet.net/gfx/show/Visage.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 8220 | 1998-11-03 | 39.22 |
 | [VisageItaCat](http://aminet.net/gfx/show/VisageItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 458 | 2026-10-13 | 39.20 |
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#gfx-ifx-visionfx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2116 | 1999-08-23 | Unknown |
 | Vista Pro v3.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vista-pro-v3-05-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
