@@ -233,7 +233,7 @@
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2063 | 1996-08-10 | 1.1 |
 | [SoundPlayer](http://aminet.net/mus/play/SoundPlayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2415 | 1997-06-06 | 1.2 |
 | [SouthTyrolAnim](http://aminet.net/comm/www/SouthTyrolAnim.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-www-southtyrolanim-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2428 | 1997-12-21 | Unknown |
-| [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2481 | 2013-09-09 | 6.21 |
+| [SpamFryerPatch](http://aminet.net/comm/mail/SpamFryerPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-spamfryerpatch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2481 | 2013-09-09 | 6.21 |
 | [SpamFryerSMRX](http://aminet.net/comm/mail/SpamFryerSMRX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-spamfryersmrx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2530 | 2013-09-09 | 6.21 |
 | [SpamFryerTHOR](http://aminet.net/comm/mail/SpamFryerTHOR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-spamfryerthor-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2446 | 2013-09-09 | 6.21 |
 | [SpamFryerYAM](http://aminet.net/comm/mail/SpamFryerYAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-spamfryeryam-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2614 | 2013-09-09 | 6.21 |
