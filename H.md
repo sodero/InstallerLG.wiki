@@ -31,7 +31,7 @@
 | [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9918 | 2026-05-11 | 1.2 |
 | [HWP_FLIC](http://aminet.net/dev/hwood/HWP_FLIC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3634 | 2023-05-22 | 1.2 |
 | [HWP_FLICAnim](http://aminet.net/dev/hwood/HWP_FLICAnim.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2018-10-18</sub> | Unknown | 9712 | 2015-07-31 | 1.1 |
-| [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-18</sub> | Unknown | 10496 | 2017-05-23 | 1.1 |
+| [HWP_GLGalore](http://aminet.net/dev/hwood/HWP_GLGalore.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2018-10-18</sub> | Unknown | 10496 | 2017-05-23 | 1.1 |
 | [HWP_HTTPStreamer](http://aminet.net/dev/hwood/HWP_HTTPStreamer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9844 | 2026-07-13 | 2.1 |
 | [HWP_Iconic](http://aminet.net/dev/hwood/HWP_Iconic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4754 | 2026-05-25 | 1.1 |
 | [HWP_JPEG2000](http://aminet.net/dev/hwood/HWP_JPEG2000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9432 | 2023-05-22 | 1.2 |
