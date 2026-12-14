@@ -188,4 +188,4 @@
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 2221 | 2015-12-26 | 53.2 |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 2335 | 2002-04-28 | 0.4.3 |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 2514 | 2016-03-13 | Release4 |
-| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 2397 | 2016-03-13 | 1.0 |
+| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 2397 | 2016-03-13 | 1.0 |
