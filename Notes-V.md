@@ -176,6 +176,10 @@ Version/Install, InstallerLG 65fa058. Both end alike with nothing installed. Com
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="text-font-viewfont-novice"></a>viewfont · Novice
+
+Viewfonts2/Install_VF2, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Viewfonts2" in line 82.".
+
 ### <a name="text-edit-vim-bin-novice"></a>vim-bin · Novice
 
 Vim7-AmigaOS4/Install, InstallerLG de3896e. Both end alike with nothing installed.
