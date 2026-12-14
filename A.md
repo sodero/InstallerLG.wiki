@@ -505,7 +505,7 @@
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2023-03-12</sub> | Unknown | 7963 | 1997-02-24 | 1.55 |
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2540 | 1995-09-18 | Unknown |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2457 | 1999-04-04 | v1.31 |
-| [Ax](http://aminet.net/biz/dbase/Ax.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-22</sub> | Unknown | 2407 | 1997-10-04 | 1.02 |
+| [Ax](http://aminet.net/biz/dbase/Ax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-22</sub> | Unknown | 2407 | 1997-10-04 | 1.02 |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 11389 | 1995-05-02 | Unknown |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 12797 | 1999-08-23 | Unknown |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-28</sub> | Unknown | 15193 | 1997-01-06 | Unknown |
