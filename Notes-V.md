@@ -100,6 +100,10 @@ vbcc_bin_warpos/Install, InstallerLG 75ed5d2. Both end alike with nothing instal
 
 vbcc_target_m68k-amigaos/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="vbcc_target_m68k-amigaos-novice"></a>vbcc_target_m68k-amigaos · Novice
+
+vbcc_target_m68k-amigaos/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_m68k-kick13-novice"></a>vbcc_target_m68k-kick13 · Novice
 
 vbcc_target_m68k-kick13/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
