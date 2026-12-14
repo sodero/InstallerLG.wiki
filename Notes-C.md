@@ -564,7 +564,7 @@ install.tis, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 ### <a name="util-cli-ctask11-novice"></a>ctask11 · Novice
 
-CronTask/Install/Install CronTask, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/.info (2811 bytes ----rwed); changed System:Prefs/CronPrefs.info (content 982 -> 991 bytes); changed System:Prefs/CronTask.guide.eng.info (content 1937 -> 1941 bytes); only in A System:WBStartup/.info (2811 bytes ----rwed); changed System:WBStartup/CronTask.info (content 936 -> 927 bytes); changed RAM:Un-Install CronTask (content 888 -> 881 bytes).
+CronTask/Install/Install CronTask, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info; System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="game-misc-cyberg12-novice"></a>cyberg12 · Novice
 
