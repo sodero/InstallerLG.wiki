@@ -292,6 +292,10 @@ Doom/Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script
 
 Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus511d-novice"></a>Dopus511D · Novice
+
+Update_Dopus511, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="doscontrol-v4-0-syntax"></a>DosControl v4.0 · Syntax
 
 Install_DosControl is not a text file: after a four-letter header it is binary data, packed or encrypted, so it can't be parsed as it is stored. The parser of the Commodore Installer 43.3 rejects the script too ("unexpected character" on line 2), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
