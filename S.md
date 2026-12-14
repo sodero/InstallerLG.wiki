@@ -402,7 +402,7 @@
 | [side12](http://aminet.net/game/think/side12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2315 | 1996-10-10 | Unknown |
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1922 | 1998-04-04 | Unknown |
 | [silver_1](http://aminet.net/game/role/silver_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-role-silver_1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2422 | 1997-10-29 | 0.29 (23.10.97) |
-| [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 4460 | 2000-02-23 | 1.2 |
+| [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 4460 | 2000-02-23 | 1.2 |
 | [size10](http://aminet.net/util/sys/size10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2249 | 1994-11-18 | Unknown |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2410 | 1996-01-23 | 37.51 |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smail2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1981 | 1993-12-02 | Unknown |
