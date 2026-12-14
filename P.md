@@ -225,7 +225,7 @@
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-demo-puzzlebobs_dem-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2024 | 2002-01-03 | Unknown |
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2639 | 1999-10-30 | Unknown |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2783 | 2000-10-15 | Unknown |
-| [Python20](http://aminet.net/dev/lang/Python20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-28</sub> | Unknown | 4078 | 2000-10-31 | Unknown |
+| [Python20](http://aminet.net/dev/lang/Python20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | 4078 | 2000-10-31 | Unknown |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3504 | 2006-05-29 | 1.4 |
 | [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-bbs-p_hc19f-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1936 | 2000-01-16 | Unknown |
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2677 | 1996-02-06 | 1.02 |
