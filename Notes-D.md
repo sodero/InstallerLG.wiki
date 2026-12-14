@@ -124,6 +124,10 @@ opus55it/Installa, InstallerLG 2e47acd. Both end alike with nothing installed. C
 
 Opus55SV/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus565spa-novice"></a>DOpus565SPA · Novice
+
+Dopus565SPA/Instalar, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dopus-dopus56magyar-novice"></a>DOpus56Magyar · Novice
 
 DOpus565_magyar/Install_Magellan_magyar, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

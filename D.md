@@ -114,7 +114,7 @@
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511norsk-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2044 | 1995-07-18 | Unknown |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus55it-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2060 | 1997-02-23 | Unknown |
 | [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus55sv-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2072 | 1996-10-14 | Unknown |
-| [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2029 | 1997-09-16 | Unknown |
+| [DOpus565SPA](http://aminet.net/util/dopus/DOpus565SPA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus565spa-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2029 | 1997-09-16 | Unknown |
 | [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus56magyar-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2122 | 1997-10-20 | Unknown |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus56nl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1973 | 1997-10-20 | Unknown |
 | [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus56norsk-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2060 | 1997-10-27 | Unknown |
