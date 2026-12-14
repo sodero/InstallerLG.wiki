@@ -29,7 +29,7 @@
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3806 | 1999-03-24 | 2.2 |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10260 | 1999-08-09 | Unknown |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-data-cfnc-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4977 | 2008-08-30 | 1.0 |
-| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 6686 | 2000-03-04 | 1.25 |
+| [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 6686 | 2000-03-04 | 1.25 |
 | [CGraphX223u](http://aminet.net/driver/video/CGraphX223u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cgraphx223u-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9694 | 1997-03-09 | Unknown |
 | [CGraphX224u](http://aminet.net/driver/video/CGraphX224u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cgraphx224u-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 10414 | 1999-04-10 | Unknown |
 | [CGraphX225u](http://aminet.net/driver/video/CGraphX225u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cgraphx225u-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 10033 | 1999-04-10 | Unknown |
