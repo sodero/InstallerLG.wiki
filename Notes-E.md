@@ -355,3 +355,7 @@ Event!/Install Event!, InstallerLG 75ed5d2. Both finish (rc 0) but leave differe
 ### <a name="comm-bbs-ex121kdemo-novice"></a>ex121kdemo · Novice
 
 Work:EXCELBBS/SystemData differs in content (same size). Two runs of Commodore's Installer differ the same way: a program the script runs writes it, not the Installer.
+
+### <a name="disk-misc-exfatfs-novice"></a>exfatfs · Novice
+
+exfatfs-53.15/Install, InstallerLG 75ed5d2. The script copies into System:Documentation, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "exfatfs_relnotes" in line 17.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Documentation (dir ----rwed); only in B System:Documentation/ReleaseNotes (dir ----rwed); only in B System:Documentation/ReleaseNotes/exfatfs_relnotes (2656 bytes ----rw-d)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
