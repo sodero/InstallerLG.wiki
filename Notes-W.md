@@ -88,6 +88,10 @@ WorldsOfLegend/Install, InstallerLG 7c4dce4. Both end alike with nothing install
 
 WookieChat2.11_MOS_Installer/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:ARexx_Scripts (dir ----rwed); only in B System:ARexx_Scripts.info (2811 bytes ----rwed); only in B System:ARexx_Scripts/all_functions_test.rexx (1549 bytes ----rwed); only in B System:ARexx_Scripts/colours_test.rexx (221 bytes ----rwed); only in B System:Bonus (dir ----rwed); only in B System:Bonus.info (2811 bytes ----rwed); only in B System:Bonus/big_WookieChat_icon.info (73174 bytes ----rwed); only in B System:Bonus/MasonIcons (dir ----rwed); only in B System:Bonus/MasonIcons.info (6206 bytes ----rwed); only in B System:Bonus/MasonIcons/masonicons.info (77906 bytes ----rwed); and 156 more.
 
+### <a name="comm-irc-wookiechat2-11_os3-novice"></a>WookieChat2.11_OS3 · Novice
+
+WookieChat2.11_OS3_Installer/Install, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-patch-wormsshell-novice"></a>WormsShell · Novice
 
 Install_WormsShell, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Insert Worms disk 1", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-162459-pkg-commodore and 20261210-162702-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
