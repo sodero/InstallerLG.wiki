@@ -299,7 +299,7 @@
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-maxs-dfbv13-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 6406 | 1997-03-21 | Unknown |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-24</sub> | Unknown | 7580 | 1995-06-27 | Unknown |
 | [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3878 | 1997-09-18 | 3.15 |
-| [dilusr](http://aminet.net/util/misc/dilusr.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 3447 | 2008-11-09 | 1.50 |
+| [dilusr](http://aminet.net/util/misc/dilusr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 3447 | 2008-11-09 | 1.50 |
 | [dirtree.i386-aros](http://aminet.net/util/cli/dirtree.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2046 | 2021-01-19 | 40.8 |
 | [dis8080.i386-aros](http://aminet.net/dev/cross/dis8080.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2243 | 2022-01-29 | 2022 |
 | [dis8080_OS4](http://aminet.net/dev/cross/dis8080_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2301 | 2022-01-29 | 2022 |
