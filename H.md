@@ -103,7 +103,7 @@
 | [HomeBank](http://aminet.net/biz/misc/HomeBank.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-18</sub> | Unknown | 3968 | 2005-04-26 | 3.1 |
 | [Homebank_SK](http://aminet.net/comm/misc/Homebank_SK.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-misc-homebank_sk-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2386 | 2002-01-05 | 4.4 (release 0) |
 | [Homer15](http://aminet.net/util/wb/Homer15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2334 | 1996-05-15 | 1.5 |
-| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2195 | 1998-11-24 | Unknown |
+| [HostJunkey101](http://aminet.net/comm/tcp/HostJunkey101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2195 | 1998-11-24 | Unknown |
 | HotHelp v3.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Hothelp 3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Hothelp 3.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
