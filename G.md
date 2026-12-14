@@ -109,7 +109,7 @@
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-05</sub> | Unknown | 2616 | 1999-01-23 | 1.12 |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-08-10</sub> | Unknown | 4472 | 2019-06-28 | 2.18 |
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2552 | 2002-03-11 | 1.0 |
-| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-09-29</sub> | Unknown | 2084 | 2000-07-05 | Unknown |
+| [GuessStress](http://aminet.net/game/think/GuessStress.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-29</sub> | Unknown | 2084 | 2000-07-05 | Unknown |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2358 | 2001-09-14 | 1.0 |
 | [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 1906 | 1998-12-13 | 1.0 |
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 1894 | 1998-10-31 | 1.01 |
