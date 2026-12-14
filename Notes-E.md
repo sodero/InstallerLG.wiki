@@ -44,6 +44,10 @@ EPAGrWb/Install, InstallerLG 9493985. Both end alike and leave the same results.
 
 Dansk/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="mus-play-ep_deutsch-novice"></a>EP_Deutsch · Novice
+
+Deutsch/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-time-ezcron-novice"></a>EZCron · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:EZCron.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
