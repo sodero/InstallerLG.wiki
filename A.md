@@ -432,7 +432,7 @@
 | [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9874 | 1999-10-17 | 1.4 |
 | [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 10433 | 2005-02-14 | V2.7 |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7984 | 1997-07-02 | Unknown |
-| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7457 | 1998-06-09 | 5.20 |
+| [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 7457 | 1998-06-09 | 5.20 |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 10367 | 1994-01-29 | Unknown |
 | [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 14087 | 2001-12-03 | 4.00 (02.12.2001) |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 7901 | 1997-10-03 | Unknown |
