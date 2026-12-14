@@ -18,7 +18,7 @@
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-misc-bprefs1-31pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2668 | 2001-09-14 | 1.01 |
 | [BWS_Scalos](http://aminet.net/util/wb/BWS_Scalos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-wb-bws_scalos-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2667 | 2002-05-25 | Unknown |
 | [BX5.23b](http://aminet.net/util/virus/BX5.23b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-virus-bx5-23b-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7538 | 1994-07-14 | Unknown |
-| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-16</sub> | Unknown | 9768 | 2004-03-23 | 2.0 |
+| [BackMan](http://aminet.net/disk/bakup/BackMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-16</sub> | Unknown | 9768 | 2004-03-23 | 2.0 |
 | [Backbone2_main](http://aminet.net/dev/misc/Backbone2_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2708 | 1998-05-28 | Unknown |
 | [Backbone_Full](http://aminet.net/dev/misc/Backbone_Full.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6094 | 1998-08-01 | Unknown |
 | [Backbone_main](http://aminet.net/dev/misc/Backbone_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2845 | 1998-08-01 | Unknown |
