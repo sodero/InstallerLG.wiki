@@ -27,7 +27,7 @@
 | [EP_Italian](http://aminet.net/mus/play/EP_Italian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_italian-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2360 | 1998-04-23 | Unknown |
 | [EP_Magyar](http://aminet.net/mus/play/EP_Magyar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_magyar-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2402 | 1998-04-23 | Unknown |
 | [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_nederlands-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2345 | 1998-04-23 | Unknown |
-| [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2346 | 2000-10-29 | Unknown |
+| [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_norsk-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2346 | 2000-10-29 | Unknown |
 | [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2211 | 2002-04-28 | 2 |
 | [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2256 | 1998-04-23 | Unknown |
 | [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2225 | 1998-04-23 | Unknown |
