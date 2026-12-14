@@ -18,7 +18,7 @@
 | [Verbes1_4](http://aminet.net/misc/edu/Verbes1_4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1937 | 1995-05-12 | Unknown |
 | [VerbesRegPch13](http://aminet.net/misc/edu/VerbesRegPch13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#misc-edu-verbesregpch13-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2014 | 1996-03-27 | Unknown |
 | [Verbes](http://aminet.net/misc/edu/Verbes.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2374 | 1996-03-09 | 1.7 |
-| [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2426 | 1997-10-13 | 1.1 |
+| [Vermone2](http://aminet.net/game/actio/Vermone2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2426 | 1997-10-13 | 1.1 |
 | [VersCheckGUI](http://aminet.net/util/cli/VersCheckGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2162 | 2000-01-12 | 1.7a |
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 2316 | 2000-03-27 | 2.20.2a |
 | [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | PASS<sup>[*](Notes-V#util-cli-verscheck-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-V#util-cli-verscheck-novice)</sup> | N/A | N/A | 2256 | 1999-12-16 | 2.19 |
