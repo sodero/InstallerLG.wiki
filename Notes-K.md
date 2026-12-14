@@ -20,6 +20,10 @@ Install_KFracPlus.script line 19: Undefined function, at the top level so always
 
 KFracPlus/Install_KFracPlus.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 19.".
 
+### <a name="game-wb-krsnake-novice"></a>KRSNAke · Novice
+
+KRSNAke/Install KRSNAke, InstallerLG 75ed5d2. Both end alike and leave the same results.
+
 ### <a name="game-shoot-kens-labyrinth-novice"></a>Kens-Labyrinth · Novice
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
