@@ -29,7 +29,7 @@
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9556 | 1995-11-16 | 1.2 |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8263 | 1998-12-01 | Version 1.2 |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9869 | 1994-06-16 | Unknown |
-| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-20</sub> | Unknown | 10675 | 1998-10-13 | Unknown |
+| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-20</sub> | Unknown | 10675 | 1998-10-13 | Unknown |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-mail-admail-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9412 | 1995-12-24 | Unknown |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8520 | 1997-08-09 | Unknown |
 | ADPro v2.1.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
