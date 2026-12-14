@@ -2,7 +2,7 @@ Notes for the [0–9](0–9) table.
 
 ### <a name="comm-misc-2b_haracz-novice"></a>2b_Haracz · Novice
 
-Haracz/Install/Install.script, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Haracz/Install/Install.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="disk-misc-2b_hfmountermu-novice"></a>2b_HfMounterMu · Novice
 
