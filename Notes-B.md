@@ -128,6 +128,10 @@ BlocNotes/Install, InstallerLG 7c4dce4. Both end alike and leave the same result
 
 bookcon1.4pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BookCon.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BookCon.catalog (3690 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-www-bookcon-novice"></a>BookCon · Novice
+
+bookcon1.4b/Language_install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="util-boot-bootcontroller-novice"></a>BootController · Novice
 
 the guide's askdir default is Guides:, which the rig does not have; the rig answers the "Please insert volume Guides" requester with Cancel. Both Installers install C:BootController (68020 version) and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's Installer 43.3 says "COPYFILES: Couldn't copy file BootController.guide in line 40" (where the call starts), InstallerLG "Line 43: Could not create directory 'Guides:'" (where it ends), and InstallerLG raised the volume requester 6 times to Commodore's 2.
