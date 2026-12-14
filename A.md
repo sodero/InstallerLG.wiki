@@ -348,7 +348,7 @@
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 11111 | 1996-08-10 | 4.1 |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-20</sub> | Unknown | 12159 | 1998-03-21 | 1.0 |
 | [Adom_020](http://aminet.net/game/role/Adom_020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-28</sub> | Unknown | 10418 | 1998-09-08 | 0.9.9 Gamma 10 68020 |
-| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-28</sub> | Unknown | 10348 | 1998-09-08 | 0.9.9 Gamma 10 68040 |
+| [Adom_040](http://aminet.net/game/role/Adom_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-28</sub> | Unknown | 10348 | 1998-09-08 | 0.9.9 Gamma 10 68040 |
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-28</sub> | Unknown | 9539 | 2002-11-24 | 1.1.1 PPC |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8132 | 1997-08-18 | 1.10 |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-28</sub> | Unknown | 8788 | 2019-06-28 | 4.8 |
