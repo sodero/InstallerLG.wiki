@@ -58,7 +58,7 @@
 | [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 3309 | 2000-02-08 | 1.0 beta, 04.02.2000 |
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 2116 | 1995-04-01 | Unknown |
 | [MCF4AmIRC](http://aminet.net/comm/irc/MCF4AmIRC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-26</sub> | Unknown | 2334 | 1996-12-28 | 4.13 (26.12.96) |
-| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 2361 | 1998-03-17 | Unknown |
+| [MCF_Buttons](http://aminet.net/comm/irc/MCF_Buttons.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 2361 | 1998-03-17 | Unknown |
 | [MCP130](http://aminet.net/util/cdity/MCP130.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6798 | 1997-09-18 | Unknown |
 | [MCP133b1](http://aminet.net/util/cdity/MCP133b1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-cdity-mcp133b1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4752 | 2021-11-08 | 1.33ß1 |
 | [MCPPReload](http://aminet.net/util/misc/MCPPReload.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 2182 | 1999-01-15 | 0.5 |
