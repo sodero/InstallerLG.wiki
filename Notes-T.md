@@ -126,6 +126,10 @@ Install_TragicWB, InstallerLG 9493985. Both end alike with nothing installed. Co
 
 td3/Install-HD, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TD2:Routes" in line 95.".
 
+### <a name="util-moni-trasfondo-novice"></a>Trasfondo · Novice
+
+Trasfondo/Instalar, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed ENV:Trasfondo.registro (content 45 -> 45 bytes).
+
 ### <a name="util-wb-trashman-novice"></a>Trashman · Novice
 
 Trashman/Install-Trashman, InstallerLG d6bb9f9. PASS by design. Lines 53-55 are (if (= @language "italiano") ( )), an empty block. Commodore's Installer 43.3 refuses the script before it runs ("Unable to compile script. ERROR: empty clause not allowed on line 54") and installs nothing; InstallerLG accepts the empty block and runs the script to the end: Trashman with its icon, guides and catalog sources into SYS:Utilities, and the catalogs into LOCALE: (norsk into System:Locale; italiano and polski into System:System/MUI/Locale, the only directory of the multi-assign that has those drawers). InstallerLG lets an empty block pass when @strict is off, on purpose (decision 2026-12-06).
