@@ -8,7 +8,7 @@
 | [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-15</sub> | Unknown | 10682 | 1996-01-20 | 1.3 DEMO |
 | [A09-1.45](http://aminet.net/dev/cross/A09-1.45.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7639 | 2020-11-30 | 1.45 |
 | [A1200Atapi_Ita](http://aminet.net/driver/media/A1200Atapi_Ita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 11771 | 1997-12-24 | 1.72 |
-| [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-14</sub> | Unknown | 7190 | 2020-10-13 | 1.0 |
+| [A1200PlusNetworkDriver](http://aminet.net/driver/net/A1200PlusNetworkDriver.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-14</sub> | Unknown | 7190 | 2020-10-13 | 1.0 |
 | A2386 PC Bridgeboard Install Disk | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | A2386 PC Bridgeboard Install Disk A2000-A3000 Commodore 1992 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | A4091 SCSI Controller Install Disk | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#a4091-scsi-controller-install-disk-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
