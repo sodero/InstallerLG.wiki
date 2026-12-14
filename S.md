@@ -220,7 +220,7 @@
 | [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3720 | 2001-11-01 | Unknown |
 | [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4449 | 2025-04-21 | 40.7.1 |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
-| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2536 | 2000-01-22 | 1.1 |
+| [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 2536 | 2000-01-22 | 1.1 |
 | Sound Probe v1.72 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Sound Probe v1.76 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sound-probe-v1-76-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Sound Probe v2.11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
