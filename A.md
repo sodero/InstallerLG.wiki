@@ -380,7 +380,7 @@
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | V3R2 |
 | [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-31</sub> | Unknown | 1.0 |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiftp-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.843 |
-| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.96 |
+| [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.96 |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | Unknown |
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 2.52 |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 3.2 |
