@@ -45,7 +45,7 @@
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-amiex-plog-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | 1966 | 1996-04-06 | Unknown |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2134 | 1997-05-25 | Unknown |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-misc-pmu-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1852 | 1999-02-15 | freeware ,demo only, but you can |
-| [PManager](http://aminet.net/dev/misc/PManager.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2600 | 1999-06-15 | 2.92 |
+| [PManager](http://aminet.net/dev/misc/PManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-misc-pmanager-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 2600 | 1999-06-15 | 2.92 |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2190 | 2002-11-06 | Unknown |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3658 | 1997-10-27 | Unknown |
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2313 | 1997-12-06 | 3.02c (30-Nov-1997) |

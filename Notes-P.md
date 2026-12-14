@@ -76,6 +76,10 @@ PLog/AmiTCP-Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 Install.PMU, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="dev-misc-pmanager-novice"></a>PManager · Novice
+
+PManager_Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
+
 ### <a name="gfx-ppaint-pp71b_68020-novice"></a>PP71B_68020 · Novice
 
 PP71B_68020/Install, InstallerLG 994aa38. Both end alike with nothing installed.
