@@ -51,7 +51,7 @@
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#driver-other-betascan3_pl-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9366 | 2003-03-23 | 1.0 |
 | [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 7540 | 1997-10-16 | Unknown |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 9107 | 2010-12-23 | 2.0 |
-| [BigTime](http://aminet.net/util/time/BigTime.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 7982 | 1996-07-23 | 2.0 |
+| [BigTime](http://aminet.net/util/time/BigTime.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 7982 | 1996-07-23 | 2.0 |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-irc-blackirc1-1pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2373 | 2001-04-17 | 1.0 |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-17</sub> | Unknown | 2456 | 1997-12-05 | Unknown |
 | Blacks Editor v1.01 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#blacks-editor-v1-01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
