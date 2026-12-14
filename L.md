@@ -130,7 +130,7 @@
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1999 | 1996-12-07 | Unknown |
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 2259 | 2001-04-26 | Unknown |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1905 | 2001-07-02 | 2.3 |
-| [ltris](http://aminet.net/game/think/ltris.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 747 | 2006-05-07 | 1.0.11 |
+| [ltris](http://aminet.net/game/think/ltris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-think-ltris-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 747 | 2006-05-07 | 1.0.11 |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2819 | 2010-06-03 | 5.0 |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3070 | 2001-02-10 | 4.0 |
 | [Lupe](http://aminet.net/util/wb/Lupe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3487 | 2022-10-16 | 2.1 |
