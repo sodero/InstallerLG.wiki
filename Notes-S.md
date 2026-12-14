@@ -74,6 +74,10 @@ Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-misc-stfax3033bupd-novice"></a>STFax3033bUpd · Novice
+
+Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="comm-misc-stfax3035upd-novice"></a>STFax3035Upd · Novice
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
