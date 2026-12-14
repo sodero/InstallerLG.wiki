@@ -293,7 +293,7 @@
 | [deepdt](http://aminet.net/util/dtype/deepdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8358 | 2005-02-18 | 44.2 |
 | [deu](http://aminet.net/game/shoot/deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-shoot-deu-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2807 | 1998-05-13 | 5.20.3 |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2456 | 1997-12-24 | Unknown |
-| [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-13</sub> | Unknown | 2539 | 1997-03-25 | 37.3 |
+| [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-13</sub> | Unknown | 2539 | 1997-03-25 | 37.3 |
 | [devedie](http://aminet.net/gfx/show/devedie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-show-devedie-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2476 | 2006-12-13 | 1.1.3 |
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dtype-dfadt-391-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 8125 | 1995-05-02 | Unknown |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-maxs-dfbv13-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 6406 | 1997-03-21 | Unknown |
