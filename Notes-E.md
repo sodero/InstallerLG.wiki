@@ -4,6 +4,10 @@ Notes for the [E](E) table.
 
 E-DEVeloper/Install/Install_E-DEV_english, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "E-DEVeloper.info" in line 35.".
 
+### <a name="game-patch-e2140mp_060102-novice"></a>E2140MP_060102 · Novice
+
+E2140MP_060102/English, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-patch-e2140_english_020401-novice"></a>E2140_English_020401 · Novice
 
 E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

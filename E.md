@@ -3,7 +3,7 @@
 | [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-e-develop1_0pd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2487 | 1996-03-06 | Unknown |
 | [E-UAEReactionItaCat](http://aminet.net/misc/emu/E-UAEReactionItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 243 | 2026-11-09 | 1.0 |
 | [E-UAEReactionItaCat](http://aminet.net/util/misc/E-UAEReactionItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 256 | 2026-10-31 | 2.0 |
-| [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2258 | 2018-06-27 | 06.01.02 |
+| [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#game-patch-e2140mp_060102-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2258 | 2018-06-27 | 06.01.02 |
 | [E2140_English_020401](http://aminet.net/game/patch/E2140_English_020401.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#game-patch-e2140_english_020401-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2332 | 2018-06-27 | 02.04.01 |
 | [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 7549 | 1994-12-09 | Unknown |
 | [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2090 | 1994-08-26 | Unknown |
