@@ -416,7 +416,7 @@
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-12-26</sub> | Unknown | 7509 | 2010-04-23 | V1.4 |
 | [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-08</sub> | Unknown | 9866 | 1996-04-30 | Unknown |
 | [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwin222dupd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7434 | 1995-12-07 | Unknown |
-| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 7976 | 1995-12-07 | Unknown |
+| [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 7976 | 1995-12-07 | Unknown |
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwin222rupd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7691 | 1995-12-07 | Unknown |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwinsasc216-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7498 | 1995-09-12 | Unknown |
 | [Amicygnix_FR](http://aminet.net/misc/x11/Amicygnix_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 7545 | 2010-11-13 | 1.0 |
