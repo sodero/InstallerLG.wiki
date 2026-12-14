@@ -24,7 +24,7 @@
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-tex-latex-hilfe-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 5835 | 1994-10-13 | Unknown |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1771 | 1996-07-21 | Unknown |
 | [LaleSavascilari](http://aminet.net/game/patch/LaleSavascilari.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-patch-lalesavascilari-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 155 | 2026-11-24 | 1.0 |
-| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 1838 | 1998-10-03 | 0.13 |
+| [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-math-laplacebase-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 1838 | 1998-10-03 | 0.13 |
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-math-laplacefix-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1852 | 1998-10-31 | 0.13 |
 | [Latin](http://aminet.net/text/misc/Latin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-misc-latin-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2065 | 1996-05-03 | 1.1 |
 | [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 2364 | 1996-03-29 | Unknown |
