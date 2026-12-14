@@ -209,7 +209,7 @@
 | [SlowBoot](http://aminet.net/util/boot/SlowBoot.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2107 | 1996-02-07 | 1.23 |
 | [SmartFractl13a](http://aminet.net/gfx/fract/SmartFractl13a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2265 | 1995-05-11 | Unknown |
 | [SmartInfoItaCat](http://aminet.net/disk/misc/SmartInfoItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 2961 | 2020-03-20 | 1.1 |
-| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<sup>[*](Notes-S#disk-misc-smartinfo-average)</sup><br><sub>2020-07-20</sub> | Unknown | 2890 | 2000-01-03 | 1.04 |
+| [SmartInfo](http://aminet.net/disk/misc/SmartInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#disk-misc-smartinfo-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-S#disk-misc-smartinfo-average)</sup><br><sub>2020-07-20</sub> | Unknown | 2890 | 2000-01-03 | 1.04 |
 | [Smartass_bin](http://aminet.net/util/misc/Smartass_bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2423 | 1996-12-05 | 2.0.2 (01.12.96) |
 | [Smartindent](http://aminet.net/text/edit/Smartindent.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-edit-smartindent-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2058 | 1997-12-16 | 37.6 beta |
 | [Smarty22](http://aminet.net/util/dir/Smarty22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2020 | 1996-05-12 | 2.2 |

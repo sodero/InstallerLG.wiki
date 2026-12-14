@@ -388,6 +388,10 @@ SkyWall2_0/Installation, InstallerLG 7c4dce4. The script installs into Prometheu
 
 SlotMachine1_5/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SkyTools:SlotMachine" in line 26.".
 
+### <a name="disk-misc-smartinfo-novice"></a>SmartInfo · Novice
+
+SmartInfo/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SmartInfo" in line 34.".
+
 ### <a name="disk-misc-smartinfo-average"></a>SmartInfo · Average
 
 Sound isn't supported.
