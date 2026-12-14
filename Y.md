@@ -1,24 +1,24 @@
-| Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
-| :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
-| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#misc-emu-yag_genesis-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3236 | 2001-05-28 | 1.0 |
-| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7634 | 1999-01-10 | 1.3.5 |
-| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8117 | 1999-07-12 | 2.0 (Release 2) |
-| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6958 | 2014-04-19 | 2.9p1 |
-| [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6780 | 2014-04-19 | 2.9p1 |
-| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6801 | 2014-04-19 | 2.9p1 |
-| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8437 | 2014-04-19 | 2.9p1 |
-| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7110 | 2014-04-19 | 2.9p1 |
-| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 7043 | 2014-04-19 | 2.9p1 |
-| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2410 | 2001-04-18 | 1.0 |
-| [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-tcp-ygm2-7pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2509 | 2002-07-13 | 1.0 |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2807 | 2002-05-11 | 2.7 |
-| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2873 | 1999-03-19 | Unknown |
-| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2978 | 1996-04-30 | Unknown |
-| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#game-misc-yatzy2000-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 2407 | 2001-03-01 | 1.0 |
-| [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 2359 | 1995-06-17 | 1.4 |
-| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2805 | 1999-05-30 | Unknown |
-| [yahzee](http://aminet.net/game/think/yahzee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2364 | 1998-07-25 | 2.4 |
-| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 2535 | 2016-08-18 | 2.4 |
-| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-yam-yamexpansion-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7037 | 1999-12-14 | Unknown |
-| [yp](http://aminet.net/gfx/show/yp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2993 | 1998-08-27 | Unknown |
-| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-mail-yuadmin-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2211 | 1996-09-11 | v1.0 |
+| Installer | Syntax            | Novice               | Average | Expert  | Version |
+| :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
+| [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#misc-emu-yag_genesis-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.3.5 |
+| [YAM20](http://aminet.net/comm/yam/YAM20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.0 (Release 2) |
+| [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
+| [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
+| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
+| [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.9p1 |
+| [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
+| [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
+| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.0 |
+| [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-tcp-ygm2-7pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.7 |
+| [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [Yak212](http://aminet.net/util/cdity/Yak212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#game-misc-yatzy2000-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 1.0 |
+| [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 1.4 |
+| [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [yahzee](http://aminet.net/game/think/yahzee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.4 |
+| [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 2.4 |
+| [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-yam-yamexpansion-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [yp](http://aminet.net/gfx/show/yp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | Unknown |
+| [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-mail-yuadmin-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | v1.0 |
