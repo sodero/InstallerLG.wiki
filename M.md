@@ -383,7 +383,7 @@
 | [mi23](http://aminet.net/text/show/mi23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 8112 | 1994-12-17 | Unknown |
 | [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6513 | 1997-09-21 | 1.16 |
 | [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2146 | 1995-07-27 | Unknown |
-| [mirror](http://aminet.net/util/cli/mirror.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2207 | 2001-05-20 | Unknown |
+| [mirror](http://aminet.net/util/cli/mirror.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2207 | 2001-05-20 | Unknown |
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4164 | 1996-10-24 | Unknown |
 | [mlink132](http://aminet.net/comm/net/mlink132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2823 | 1995-04-30 | Unknown |
 | [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1946 | 2000-02-02 | 0.9a |
