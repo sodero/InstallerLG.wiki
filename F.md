@@ -133,7 +133,7 @@
 | [FindPlus](http://aminet.net/util/dir/FindPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 546 | 2026-11-15 | 1.1.2 |
 | FindPlus.OS3.1.1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | FindPlus.OS3.1.1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2410 | 1997-08-10 | Unknown |
+| [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2410 | 1997-08-10 | Unknown |
 | Firma v6.1E | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Fitz](http://aminet.net/comm/tcp/Fitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1502 | 2026-11-03 | 2.3 |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2291 | 2002-05-25 | 2.0 (30.08.2001) |
