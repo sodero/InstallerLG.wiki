@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-14 22:19</title>
-<desc id="d">Novice: 4,362 PASS, 0 FAIL, 13 N/A, 509 Unknown. Average: 885 PASS, 1 FAIL, 12 N/A, 3,986 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,872 Unknown. 16 tests/h (down from 25), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-14 22:17. Latest results: AFM3 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 22:17; AE.2.0517 (version v2.0517, m68k-amigaos), Average, PASS, 2026-12-14 22:06; raystorm_020 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 22:03; ADPro v2.1.5 (version Unknown, Unknown), Average, PASS, 2026-12-14 21:55; Q2_Modpack3 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:55; ADPCM_Package (version Unknown, Unknown), Average, PASS, 2026-12-14 21:52; CatalogerV271 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:48; ACheatBoxLight (version Version 1.2, Unknown), Average, PASS, 2026-12-14 21:42; MagicClockV1.1 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:39; ACal12 (version 1.2, Unknown), Average, PASS, 2026-12-14 21:39.</desc>
+<desc id="d">Novice: 4,362 PASS, 0 FAIL, 13 N/A, 509 Unknown. Average: 886 PASS, 1 FAIL, 12 N/A, 3,985 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,872 Unknown. 17 tests/h (down from 25), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-14 22:17. Latest results: AFM3 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 22:17; AE.2.0517 (version v2.0517, m68k-amigaos), Average, PASS, 2026-12-14 22:06; raystorm_020 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 22:03; ADPro v2.1.5 (version Unknown, Unknown), Average, PASS, 2026-12-14 21:55; Q2_Modpack3 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:55; ADPCM_Package (version Unknown, Unknown), Average, PASS, 2026-12-14 21:52; CatalogerV271 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:48; ACheatBoxLight (version Version 1.2, Unknown), Average, PASS, 2026-12-14 21:42; MagicClockV1.1 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:39; ACal12 (version 1.2, Unknown), Average, PASS, 2026-12-14 21:39.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -27,7 +27,7 @@
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">16</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">17</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -51,16 +51,16 @@
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
 <text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">509</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
-<rect x="100.0" y="164" width="60.7" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="164" width="60.8" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">18%</text>
-<rect x="162.7" y="164" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="166.7" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="170.7" y="164" width="270.3" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="178.7" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">82%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">885</text>
+<rect x="162.8" y="164" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="166.8" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="170.8" y="164" width="270.2" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="178.8" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">82%</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">886</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">1</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,986</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,985</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
