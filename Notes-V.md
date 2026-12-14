@@ -76,6 +76,10 @@ Voimariini/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. 
 
 vbcc_bin_powerup/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="vbcc_bin_powerup_09f-novice"></a>vbcc_bin_powerup_09f · Novice
+
+vbcc_bin_powerup/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_bin_warpos-novice"></a>vbcc_bin_warpos · Novice
 
 vbcc_bin_warpos/Install, InstallerLG de3896e. Both end alike with nothing installed.
