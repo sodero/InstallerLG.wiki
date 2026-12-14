@@ -374,7 +374,7 @@
 | [meridian](http://aminet.net/util/cdity/meridian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 3779 | 2009-03-24 | 3.11 |
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-misc-messplus-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2549 | 1998-08-08 | 1.0 : voice messaging only (FAX |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3181 | 1999-04-30 | 3.0 |
-| [mewandel](http://aminet.net/util/cdity/mewandel.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2138 | 1999-06-21 | 2.4 |
+| [mewandel](http://aminet.net/util/cdity/mewandel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-cdity-mewandel-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2138 | 1999-06-21 | 2.4 |
 | [mexch127](http://aminet.net/util/cdity/mexch127.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-cdity-mexch127-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2287 | 1997-10-08 | V1.27 |
 | [mfs21](http://aminet.net/disk/misc/mfs21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#disk-misc-mfs21-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2760 | 1995-06-25 | Unknown |
 | [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-mftp1_34-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2744 | 1996-04-02 | 1.34 |
