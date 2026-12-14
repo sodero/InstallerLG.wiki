@@ -37,7 +37,7 @@
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2160 | 1999-04-19 | 2.0 |
 | [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2337 | 1995-06-28 | Unknown |
 | [EVBerrugueteLanguages](http://aminet.net/gfx/show/EVBerrugueteLanguages.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2516 | 2007-09-23 | 1.0 |
-| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2902 | 2007-05-03 | Berruguete |
+| [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2902 | 2007-05-03 | Berruguete |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2547 | 2007-04-04 | 1.00 |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2830 | 2007-02-16 | GoyaSE |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2415 | 2006-11-12 | Goya |
