@@ -136,7 +136,7 @@
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-data-heretic2_ger-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2394 | 2003-03-23 | Unknown |
 | [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dtype-hguide_hdtc-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2533 | 1998-06-02 | 40.20 |
 | high speed pascal v1.20 1994 hisoft disk 1 of 2 | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-08</sub> | Unknown | 4840 | 2007-12-01 | 1.3 |
+| [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#mus-play-hivelyplay-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-08</sub> | Unknown | 4840 | 2007-12-01 | 1.3 |
 | [hivelyreplay.i386-aros](http://aminet.net/mus/play/hivelyreplay.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2169 | 2021-01-27 | 0.2 |
 | [hlink2](http://aminet.net/util/cli/hlink2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2266 | 1996-01-25 | Unknown |
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2182 | 1997-02-20 | Homer v1.5P (Patched) |
