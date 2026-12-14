@@ -598,6 +598,10 @@ Action/Install Action, InstallerLG d4ad6bc. PASS by design. At NOVICE line 57 co
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:activity.info (content 883 -> 883 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="text-misc-afrikaans-novice"></a>Afrikaans · Novice
+
+Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="mus-misc-algomusic2_4u-novice"></a>AlgoMusic2_4u · Novice
 
 AlgoMusic/Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
