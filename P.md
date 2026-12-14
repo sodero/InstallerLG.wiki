@@ -49,7 +49,7 @@
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2190 | 2002-11-06 | Unknown |
 | [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3658 | 1997-10-27 | Unknown |
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2313 | 1997-12-06 | 3.02c (30-Nov-1997) |
-| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2490 | 1997-12-06 | 3.02c (30-Nov-1997) |
+| [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2490 | 1997-12-06 | 3.02c (30-Nov-1997) |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2398 | 1997-12-06 | 3.02c (30-Nov-1997) |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_68020-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8250 | 2000-06-04 | Unknown |
 | [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_680x0_in-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 5778 | 1999-07-18 | Unknown |
