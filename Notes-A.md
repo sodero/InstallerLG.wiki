@@ -934,6 +934,10 @@ ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothin
 
 ArtStudioProDisk/Install_ArtStudio, InstallerLG de3896e. Both end alike and leave the same results.
 
+### <a name="gfx-misc-artstudioupd-novice"></a>ArtStudioUpd · Novice
+
+ArtStudioPatch/Install_ArtStudio, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="util-wb-assignlist-novice"></a>AssignList · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
