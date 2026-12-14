@@ -444,7 +444,7 @@
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-amos-amosmultienv11-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2195 | 1994-03-22 | Unknown |
 | [Amplifier2.21P](http://aminet.net/mus/play/Amplifier2.21P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-play-amplifier2-21p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3916 | 2001-03-30 | 1.0 |
 | [Amplifier2.33P](http://aminet.net/mus/play/Amplifier2.33P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-play-amplifier2-33p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3871 | 2001-11-11 | 1.0 |
-| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 3005 | 2001-04-02 | 0.8a |
+| [Amster-main](http://aminet.net/comm/tcp/Amster-main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 3005 | 2001-04-02 | 0.8a |
 | [Amster](http://aminet.net/comm/tcp/Amster.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2522 | 2000-08-01 | 0.7a |
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8932 | 1995-08-15 | 330.5 |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 8781 | 1995-08-15 | 330.5 |
