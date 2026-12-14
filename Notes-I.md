@@ -226,6 +226,10 @@ imdb3_5/MDB-Install, InstallerLG 7c4dce4. Both Installers stop at the same point
 
 ImperiumHD/Install_Imperium, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Imperium disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-113351-pkg-commodore and 20261210-113736-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="comm-mebbs-infoid100-novice"></a>infoid100 · Novice
+
+InfoID/Install_InfoID, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "InfoID" in line 17.".
+
 ### <a name="driver-print-ipp_dev-novice"></a>ipp_dev · Novice
 
 ipp_dev_r1/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Devs/ipp.device (253028 bytes ----rwed). Cause: (copylib) of Devs/ipp.device to DEVS: (line 8), an AmigaOS 4 file (PowerPC ELF) without a "$VER: " string. Commodore's Installer 43.3, AmigaOS 3 only, can't read its version, counts it as 0 and so installs nothing where no ipp.device is; InstallerLG reads the version from the file's RomTag and installs it. InstallerLG reads the versions of AmigaOS 4, AROS and MorphOS files on purpose (decision 2026-12-07). Counted as PASS (the user's decision, 2026-12-12).
