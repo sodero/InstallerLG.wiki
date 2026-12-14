@@ -216,7 +216,7 @@ ProGuideList/Install_PGL, InstallerLG 7c4dce4. Both end alike and leave the same
 
 ### <a name="util-misc-propassword-syntax"></a>ProPassWord · Syntax
 
-Install_PPW line 15: invalid option (force) in (delete), meant as (optional "force"); the Commodore Installer stops there too, at run time ("Executing non-function").
+Install_PPW line 15: (force) stands at the top level, outside the statement it belongs to, so it is a call of an unknown function, always executed. Commodore's Installer 44.10 stops there too when run ("Executing non-function in line 15", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
 
 ### <a name="util-misc-propassword-novice"></a>ProPassWord · Novice
 

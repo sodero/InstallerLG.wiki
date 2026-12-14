@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-14 21:51</title>
-<desc id="d">Novice: 4,361 PASS, 0 FAIL, 13 N/A, 510 Unknown. Average: 880 PASS, 1 FAIL, 11 N/A, 3,992 Unknown. Expert: 0 PASS, 0 FAIL, 11 N/A, 4,873 Unknown. 19 tests/h (down from 35), success rate 99.9% (up from 100.0%), 1 hour to 2026-12-14 21:48. Latest results: CatalogerV271 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:48; MagicClockV1.1 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:39; ACal12 (version 1.2, m68k-amigaos), Average, PASS, 2026-12-14 21:39; GCBPlaner400 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:33; ABank_11 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 21:33; blockquest-mos-tinygl (version 1.1.0, ppc-morphos), Novice, PASS, 2026-12-14 21:31; ABBS342_999 (version 3.4.2, m68k-amigaos), Average, PASS, 2026-12-14 21:28; blockquest-minigl (version 1.1.0, m68k-amigaos &gt;= 3.0), Novice, PASS, 2026-12-14 21:28; ABBS340_999 (version 3.4, m68k-amigaos), Average, PASS, 2026-12-14 21:23; AB3DTrainer (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 21:16.</desc>
+<desc id="d">Novice: 4,361 PASS, 0 FAIL, 13 N/A, 510 Unknown. Average: 880 PASS, 1 FAIL, 12 N/A, 3,991 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,872 Unknown. 19 tests/h (down from 35), success rate 99.9% (up from 100.0%), 1 hour to 2026-12-14 21:48. Latest results: CatalogerV271 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:48; MagicClockV1.1 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:39; ACal12 (version 1.2, m68k-amigaos), Average, PASS, 2026-12-14 21:39; GCBPlaner400 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:33; ABank_11 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 21:33; blockquest-mos-tinygl (version 1.1.0, ppc-morphos), Novice, PASS, 2026-12-14 21:31; ABBS342_999 (version 3.4.2, m68k-amigaos), Average, PASS, 2026-12-14 21:28; blockquest-minigl (version 1.1.0, m68k-amigaos &gt;= 3.0), Novice, PASS, 2026-12-14 21:28; ABBS340_999 (version 3.4, m68k-amigaos), Average, PASS, 2026-12-14 21:23; AB3DTrainer (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 21:16.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -59,16 +59,16 @@
 <text x="178.4" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">82%</text>
 <text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">880</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">1</text>
-<text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">11</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,992</text>
+<text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">12</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,991</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="112.0" y="226.5" font-size="12" font-weight="600" class="num on-UNKNOWN">>99%</text>
 <text x="520" y="226.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="593" y="226.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="663" y="226.5" font-size="13" text-anchor="end" class="num ink">11</text>
-<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">4,873</text>
+<text x="663" y="226.5" font-size="13" text-anchor="end" class="num ink">12</text>
+<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">4,872</text>
 <line x1="20" y1="258.5" x2="760" y2="258.5" class="rule"/>
 <text x="20.0" y="288" font-size="12" class="ink2">Result</text>
 <text x="123.3" y="288" font-size="12" class="ink2">Package</text>
