@@ -32,6 +32,10 @@ MultiView/deutsch/Install MultiView, InstallerLG 65fa058. Both end alike with no
 
 HD_Install, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Musical_Sensation:Musical_Sensation/Music" in line 98.".
 
+### <a name="demo-aga-3ad_mus2-dms-average"></a>3ad_mus2.dms · Average
+
+HD_Install, InstallerLG 65fa058. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-4dv292s-novice"></a>4Dv292s · Novice
 
 4D-Demo/4D-BBS Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "4D-BBS_Install:BBS" in line 145.".
