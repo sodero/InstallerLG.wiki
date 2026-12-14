@@ -260,7 +260,7 @@
 | [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 4623 | 2000-04-22 | 2.21 |
 | [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2296 | 2004-01-13 | Unknown |
 | [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2351 | 2004-01-13 | Unknown |
-| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-08</sub> | Unknown | 2279 | 1997-09-10 | Unknown |
+| [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-08</sub> | Unknown | 2279 | 1997-09-10 | Unknown |
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 2431 | 2003-08-17 | Unknown |
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2928 | 1997-11-10 | 1.2 |
 | [MimePrefsItaCat](http://aminet.net/comm/misc/MimePrefsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 245 | 2026-11-23 | 1.0 |
