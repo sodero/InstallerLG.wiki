@@ -25,7 +25,7 @@
 | [CDVDFS](http://aminet.net/disk/cdrom/CDVDFS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdvdfs-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 6078 | 2008-06-17 | 1.4 |
 | [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdvdfs-1-10-amigaos-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2258 | 2025-01-01 | 1.10 (31.12.2024) |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cd_mm_opus5-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7673 | 1996-04-15 | Unknown |
-| [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-24</sub> | Unknown | 2284 | 1996-10-29 | Unknown |
+| [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-24</sub> | Unknown | 2284 | 1996-10-29 | Unknown |
 | [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3806 | 1999-03-24 | 2.2 |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 10260 | 1999-08-09 | Unknown |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-data-cfnc-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4977 | 2008-08-30 | 1.0 |
