@@ -91,7 +91,7 @@
 | ToasterFX | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 8543 | 1998-06-02 | 3.1 |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-ambos-toolpaket_01-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2055 | 1996-08-17 | 1.0 |
-| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2268 | 1997-06-06 | 1.4 |
+| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2268 | 1997-06-06 | 1.4 |
 | ToolsDaemon v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 12048 | 1994-01-31 | Unknown |
 | [ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2779 | 2021-07-26 | 1.11 |
