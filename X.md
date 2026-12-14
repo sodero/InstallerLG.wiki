@@ -2,7 +2,7 @@
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
 | [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 4318 | 1999-02-04 | Unknown |
 | X-CAD 2000 v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| X-DVE v3.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| X-DVE v3.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-X#x-dve-v3-10-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-dopus-xadopus1-2iso-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2278 | 2001-09-14 | 1.0 |
 | [XADOpus1.2PL](http://aminet.net/util/dopus/XADOpus1.2PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-dopus-xadopus1-2pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2206 | 2001-09-14 | 1.0 |
 | [XBaze-7.3](http://aminet.net/biz/dbase/XBaze-7.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#biz-dbase-xbaze-7-3-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3180 | 2005-04-29 | 7.3.1 (27.04.2005) |
