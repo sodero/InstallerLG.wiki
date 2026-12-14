@@ -18,7 +18,7 @@ PuzzleBOBS_TIME.lev/Install_level, InstallerLG 0812e2e. Both end alike with noth
 
 ### <a name="comm-misc-pc2am308-novice"></a>PC2Am308 · Novice
 
-PC2Am/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+PC2Am/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
 ### <a name="pcx-the-professional-x86-emulator-v1-0-novice"></a>PCx - The Professional x86 Emulator v1.0 · Novice
 
