@@ -200,6 +200,10 @@ GolemInstall/Rozpakuj, InstallerLG de3896e. Commodore's Installer 43.3 finishes 
 
 Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-hyper-guidetotex-novice"></a>GuideToTeX · Novice
+
+GuideToTeX/Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.".
+
 ### <a name="driver-other-gagedrv_demo-novice"></a>gagedrv_demo · Novice
 
 Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.".
