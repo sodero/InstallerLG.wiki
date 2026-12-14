@@ -71,7 +71,7 @@
 | [ngnfs.aarch64-aros](http://aminet.net/comm/net/ngnfs.aarch64-aros.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 149 | 2026-12-10 | 1.2.4 |
 | [ngnfs.i386-aros](http://aminet.net/comm/net/ngnfs.i386-aros.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 143 | 2026-12-10 | 1.2.4 |
 | [ngnfs.x86_64-aros](http://aminet.net/comm/net/ngnfs.x86_64-aros.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 142 | 2026-12-10 | 1.2.4 |
-| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-29</sub> | Unknown | 1901 | 1994-10-25 | Unknown |
+| [nlv103](http://aminet.net/comm/fido/nlv103.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-29</sub> | Unknown | 1901 | 1994-10-25 | Unknown |
 | [nlw_source](http://aminet.net/dev/amos/nlw_source.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2475 | 2002-06-26 | 2.81 |
 | [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#util-misc-nlwinner-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2503 | 2002-04-15 | 3.0beta |
 | [nomarch-1.4.i386-aros](http://aminet.net/util/arc/nomarch-1.4.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2340 | 2021-02-03 | 1.4 |
