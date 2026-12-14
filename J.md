@@ -6,7 +6,7 @@
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2156 | 1996-05-29 | Unknown |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2201 | 2001-12-30 | Unknown |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3771 | 2001-07-27 | 46.4 |
-| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 4765 | 2002-03-31 | 43.6a |
+| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 4765 | 2002-03-31 | 43.6a |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3727 | 2009-11-29 | 1.7a |
 | [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2492 | 2021-12-17 | 1.2 |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#comm-fido-js_toss102b-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1976 | 1995-10-18 | Unknown |
