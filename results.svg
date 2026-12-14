@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 00:02</title>
-<desc id="d">Novice: 4,393 PASS, 1 FAIL, 13 N/A, 478 Unknown. Average: 910 PASS, 0 FAIL, 12 N/A, 3,963 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,873 Unknown. 14 tests/h (down from 27), success rate 99.9% (down from 100%), 1 hour to 2026-12-14 23:52. Latest results: ICSItaCat (version 1.0, generic), Novice, PASS, 2026-12-14 23:52; HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-14 23:50; FTransD_2.1a (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 23:47; JLE (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; AM9505_4b (version Unknown, Unknown), Average, PASS, 2026-12-14 23:45; Date_Time (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:39; AM9503_6a (version Unknown, Unknown), Average, PASS, 2026-12-14 23:38; DataSATPro (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:37; AM9410_6 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:31; AM9410_2 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:28.</desc>
+<desc id="d">Novice: 4,394 PASS, 1 FAIL, 13 N/A, 477 Unknown. Average: 910 PASS, 0 FAIL, 12 N/A, 3,963 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,873 Unknown. 14 tests/h (down from 27), success rate 99.9% (down from 100%), 1 hour to 2026-12-14 23:52. Latest results: ICSItaCat (version 1.0, generic), Novice, PASS, 2026-12-14 23:52; HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-14 23:50; FTransD_2.1a (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 23:47; JLE (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; AM9505_4b (version Unknown, Unknown), Average, PASS, 2026-12-14 23:45; Date_Time (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:39; AM9503_6a (version Unknown, Unknown), Average, PASS, 2026-12-14 23:38; DataSATPro (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:37; AM9410_6 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:31; AM9410_2 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:28.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -42,15 +42,15 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="298.2" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="298.3" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">90%</text>
-<rect x="400.2" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="404.2" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="408.2" y="120" width="32.8" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,393</text>
+<rect x="400.3" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="404.3" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="408.3" y="120" width="32.7" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,394</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">1</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">478</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">477</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="62.8" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>

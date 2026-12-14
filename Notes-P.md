@@ -24,6 +24,10 @@ PC2Am/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commo
 
 InstallerScript, InstallerLG e467770. Both end alike and leave the same results.
 
+### <a name="util-pack-pdpro1_0b-novice"></a>PDPro1_0b · Novice
+
+PDPro/Install/Workbench2.1+/Install.Installer, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="text-edit-ped-phrcmp-novice"></a>PED-PhrCmp · Novice
 
 ped-phrasecomp/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
