@@ -36,7 +36,7 @@
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-blitz-newlibraryset-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2464 | 1998-07-17 | 1.10 |
 | [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1964 | 2023-05-03 | 1.3 |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5989 | 1995-10-03 | Unknown |
-| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 2602 | 2007-09-03 | 1.00 |
+| [NewPointers](http://aminet.net/util/wb/NewPointers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 2602 | 2007-09-03 | 1.00 |
 | [NewTool26](http://aminet.net/util/wb/NewTool26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2062 | 1994-03-23 | Unknown |
 | [NewsCoaster_FR](http://aminet.net/comm/news/NewsCoaster_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5037 | 2022-09-09 | 2.0 |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-08</sub> | Unknown | 8897 | 2011-01-12 | 1.64p1 |
