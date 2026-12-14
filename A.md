@@ -176,7 +176,7 @@
 | AmiExpress Professional v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmiGemini](http://aminet.net/comm/net/AmiGemini.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8566 | 2024-02-20 | 0.11 |
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 786 | 2026-08-31 | 1.12 |
-| [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | PASS<br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-A#util-wb-amihass-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 382 | 2026-12-01 | 0.4 |
+| [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#util-wb-amihass-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 382 | 2026-12-01 | 0.4 |
 | AmiHASS.OS3.0,2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amihass-os3-0-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiHASS.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AmiHASS.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amihass-os3-0-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
