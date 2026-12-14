@@ -48,7 +48,7 @@
 | [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-28</sub> | Unknown | 3202 | 2019-03-07 | 29.5 |
 | [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | Unknown | Unknown | PASS<br><sub>2018-10-21</sub> | Unknown | | | Unknown |
 | [MCC_TheBar-26.22](http://aminet.net/dev/mui/MCC_TheBar-26.22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc_thebar-26-22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7800 | 2021-09-01 | 26.22 |
-| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 2546 | 1997-12-28 | 12.5 |
+| [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 2546 | 1997-12-28 | 12.5 |
 | [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-09-29</sub> | Unknown | 2515 | 1997-12-28 | 12.1 |
 | [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 2547 | 1997-12-28 | 12.5 |
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-08</sub> | Unknown | 3141 | 2000-07-03 | 15.8 |
