@@ -14,7 +14,7 @@
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-moni-xopa1_95-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2457 | 1998-10-20 | Unknown |
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-moni-xopa1_96-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3312 | 2000-01-28 | Unknown |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2468 | 1995-11-25 | Unknown |
-| [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-19</sub> | Unknown | 2409 | 1995-05-19 | Unknown |
+| [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 2409 | 1995-05-19 | Unknown |
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3592 | 2000-04-13 | 1.8 |
 | [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1871 | 1996-03-25 | Unknown |
 | XenoLink z4 v1.90 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
