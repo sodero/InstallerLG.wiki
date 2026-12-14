@@ -147,7 +147,7 @@
 | [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-09</sub> | ❔ | ❔ | Unknown |
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | ✅<br><sub>2026-12-06</sub> | ✅<sup>[*](Notes-M#misc-misc-magicbnsv1-02-novice)</sup><br><sub>2026-12-12</sub> | ❔ | ❔ | Unknown |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-10</sub> | ❔ | ❔ | Unknown |
-| [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ✅<br><sub>2026-12-06</sub> | ❔ | ❔ | ❔ | Unknown |
+| [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | ✅<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | ❔ | ❔ | Unknown |
 | [MagicMenu_3.1](http://aminet.net/util/wb/MagicMenu_3.1.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-10</sub> | ❔ | ❔ | 3.1 |
 | [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | ✅<br><sub>2026-12-06</sub> | ✅<sup>[*](Notes-M#util-wb-magicmenu_si-novice)</sup><br><sub>2026-12-12</sub> | ❔ | ❔ | Unknown |
 | [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-14</sub> | ✅<br><sub>2020-07-20</sub> | ❔ | 1.4 |
