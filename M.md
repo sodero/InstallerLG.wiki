@@ -22,7 +22,7 @@
 | [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | 4833 | 1998-01-05 | Unknown |
 | [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | 8184 | 1998-01-05 | Unknown |
 | [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-01-24</sub> | Unknown | 18784 | 2000-10-18 | 19.2 |
-| [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-31</sub> | Unknown | 4614 | 1997-09-14 | 14.8 |
+| [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2018-10-31</sub> | Unknown | 4614 | 1997-09-14 | 14.8 |
 | [MCC_HotkeyString](http://aminet.net/dev/mui/MCC_HotkeyString.lha) | Unknown | Unknown | PASS<br><sub>2019-04-13</sub> | Unknown | | | Unknown |
 | [MCC_ImageButto](http://aminet.net/dev/mui/MCC_ImageButto.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2376 | 1997-07-15 | 11.2 |
 | [MCC_ImgButton](http://aminet.net/dev/mui/MCC_ImgButton.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 3942 | 1998-08-20 | 11.4 |
