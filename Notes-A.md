@@ -1078,6 +1078,10 @@ AmIRSay/Install_AmIRSay, InstallerLG d4ad6bc. Both end alike with nothing instal
 
 AMIS_C/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-amis_html-novice"></a>amis_html · Novice
+
+AMIS_HTML/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-misc-ampop140-novice"></a>ampop140 · Novice
 
 AMIPopUp/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PrepMail" in line 256.".
