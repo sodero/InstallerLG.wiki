@@ -413,7 +413,7 @@
 | [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3225 | 2006-05-20 | 1.05 |
 | [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-S#comm-net-smbconnect-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 180 | 2026-12-01 | 0.1 |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_aul11-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-29</sub> | Unknown | 1855 | 1995-10-24 | Unknown |
-| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2023-01-28</sub> | Unknown | 1822 | 1995-10-24 | Unknown |
+| [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_nut23-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2023-01-28</sub> | Unknown | 1822 | 1995-10-24 | Unknown |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2023-01-28</sub> | Unknown | 1862 | 1995-10-24 | Unknown |
 | [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_xft12-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1846 | 1995-10-24 | Unknown |
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-socklink100-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2413 | 1995-09-02 | Unknown |
