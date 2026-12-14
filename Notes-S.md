@@ -74,6 +74,10 @@ SN_LogFig/Install_LogFig, InstallerLG 75ed5d2. Both end alike and leave the same
 
 SN_MegaMail/Install_MegaMail, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_MegaMail" in line 24.".
 
+### <a name="comm-cnet-sn_mrc11-novice"></a>SN_MRc11 · Novice
+
+SN_MaintRec/Install_MaintRec, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_Info.readme" in line 31.".
+
 ### <a name="mus-play-splaylib31-novice"></a>SPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
