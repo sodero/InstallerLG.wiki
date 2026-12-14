@@ -359,7 +359,7 @@
 | [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8298 | 1994-03-09 | Unknown |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 9712 | 1998-08-21 | Unknown |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-misc-algomusic2_4u-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 8869 | 1998-08-21 | Unknown |
-| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 11091 | 2003-02-02 | 1.37 |
+| [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 11091 | 2003-02-02 | 1.37 |
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 10271 | 1997-01-26 | Unknown |
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8927 | 2001-08-01 | 2.98 |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-ambos-update-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 8599 | 2001-07-29 | AmBoS 2.98 |
