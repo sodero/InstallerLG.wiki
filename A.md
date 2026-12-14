@@ -318,7 +318,7 @@
 | [amisync](http://aminet.net/comm/net/amisync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1031 | 2026-10-23 | 0.10.5 |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 323 | 2026-09-07 | 0.8.1 |
 | [arbor](http://aminet.net/util/dir/arbor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-arbor-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 792 | 2026-08-30 | 4.4 |
-| [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4974 | 2021-01-21 | 2.03 |
+| [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4974 | 2021-01-21 | 2.03 |
 | [atop](http://aminet.net/util/moni/atop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 734 | 2026-10-09 | 1.0.1 |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 11636 | 2026-07-30 | 4.1 |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 7640 | 1999-08-18 | 1.00 |
