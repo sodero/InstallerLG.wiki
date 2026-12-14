@@ -100,7 +100,7 @@
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2573 | 1995-02-14 | Unknown |
 | VirusChecker v6.45 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2373 | 1995-03-05 | Unknown |
-| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 3254 | 2003-11-24 | 2.31 |
+| [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 3254 | 2003-11-24 | 2.31 |
 | VirusScanner v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | VirusScanner v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | VirusWorkshop v5.8 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
