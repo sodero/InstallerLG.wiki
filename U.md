@@ -24,7 +24,7 @@
 | [UnRAR_FR](http://aminet.net/util/arc/UnRAR_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2537 | 2020-12-11 | 5.90 |
 | [UniView](http://aminet.net/util/sys/UniView.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2608 | 1998-02-17 | 40.4 |
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2564 | 1997-06-06 | 1.8 |
-| [UpBR](http://aminet.net/util/wb/UpBR.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2431 | 1999-09-10 | 1.6 |
+| [UpBR](http://aminet.net/util/wb/UpBR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#util-wb-upbr-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2431 | 1999-09-10 | 1.6 |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2490 | 2000-07-05 | Unknown |
 | [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2146 | 1996-09-02 | V2.0 DEMO |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#util-wb-updatenicon1-0-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2310 | 1998-07-17 | 1.0 |
