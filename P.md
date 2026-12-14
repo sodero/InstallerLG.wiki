@@ -139,7 +139,7 @@
 | PixooLib.OS3.1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1977 | 1995-12-06 | Unknown |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-cdrom-playcdda_norsk-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2049 | 1997-12-24 | Unknown |
-| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2861 | 2001-08-05 | 3.2 |
+| [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-play-playgui-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2861 | 2001-08-05 | 3.2 |
 | [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2185 | 1998-09-15 | 1.0907 |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2271 | 1998-11-11 | 1.1029 |
 | PlaySID v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
