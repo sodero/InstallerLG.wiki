@@ -119,7 +119,7 @@
 | [VisionFX](http://aminet.net/gfx/ifx/VisionFX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#gfx-ifx-visionfx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2116 | 1999-08-23 | Unknown |
 | Vista Pro v3.05 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-V#vista-pro-v3-05-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [VisualPrefs](http://aminet.net/util/wb/VisualPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 13245 | 2001-10-21 | 1.5k |
-| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2283 | 2000-12-26 | Unknown |
+| [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2283 | 2000-12-26 | Unknown |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2286 | 1998-11-18 | 2.4 |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2715 | 1996-05-03 | 1.33 |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-hyper-voimariini-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1936 | 1999-07-04 | 1.08 |
