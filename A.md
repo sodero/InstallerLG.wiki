@@ -19,7 +19,7 @@
 | [AAText](http://aminet.net/util/wb/AAText.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | 1800 | 2026-11-15 | 0.47 |
 | AAText.OS3.0.45 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | | | Unknown |
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | 12109 | 1997-02-07 | 3.0 (29.1.1997) |
-| [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-patch-ab3dtrainer-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 9195 | 2020-05-17 | Unknown |
+| [AB3DTrainer](http://aminet.net/game/patch/AB3DTrainer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-patch-ab3dtrainer-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#game-patch-ab3dtrainer-average)</sup><br><sub>2026-12-14</sub> | Unknown | 9195 | 2020-05-17 | Unknown |
 | [ABBS340_999](http://aminet.net/comm/bbs/ABBS340_999.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 299 | 2026-11-03 | 3.4 |
 | [ABBS342_999](http://aminet.net/comm/bbs/ABBS342_999.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 298 | 2026-11-08 | 3.4.2 |
 | [ABank_11](http://aminet.net/biz/misc/ABank_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 11456 | 1995-02-14 | Unknown |

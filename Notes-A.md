@@ -48,6 +48,10 @@ A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installe
 
 AB3DTrainer/AB3DTrainer/Install_AB3DTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-ab3dtrainer-average"></a>AB3DTrainer · Average
+
+AB3DTrainer/AB3DTrainer/Install_AB3DTrainer, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-net-acs_hlplugin-novice"></a>ACS_HLPlugin · Novice
 
 ACS_HLPlugin/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
