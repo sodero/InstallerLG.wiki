@@ -77,7 +77,7 @@
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2414 | 1994-03-08 | Unknown |
 | BootUte v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-virus-bootx_v5-23-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7928 | 1993-01-13 | Unknown |
-| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 7921 | 1996-04-30 | Unknown |
+| [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-breathless060-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 7921 | 1996-04-30 | Unknown |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-breathless1_1f-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 8021 | 1996-03-04 | Unknown |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-breathless1_1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7570 | 1996-02-10 | Unknown |
 | Brief Deluxe II v1.12 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#brief-deluxe-ii-v1-12-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
