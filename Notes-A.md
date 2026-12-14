@@ -700,6 +700,10 @@ AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the sam
 
 AmiTCP-41-to-42-pch/Patch_AmiTCP_4.1, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-term-amitel310-novice"></a>AmiTEL310 · Novice
+
+AmiTEL.install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-x11-amiwin222dupd-novice"></a>AmiWin222dUpd · Novice
 
 Install_AmiWinUpd, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
