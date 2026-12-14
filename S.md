@@ -240,7 +240,7 @@
 | [SpanishAccent](http://aminet.net/util/libs/SpanishAccent.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2551 | 1995-11-03 | Unknown |
 | [Spanish](http://aminet.net/text/misc/Spanish.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-misc-spanish-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1975 | 1996-05-03 | 1.1 |
 | SpectraPaint v1.2 - Upgrade Disk | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#spectrapaint-v1-2-upgrade-disk-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2077 | 1997-01-06 | Unknown |
+| [SpeedBreak](http://aminet.net/game/2play/SpeedBreak.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-2play-speedbreak-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 2077 | 1997-01-06 | Unknown |
 | Speedup v3.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Speedup v4.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Speedup v5.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
