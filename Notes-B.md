@@ -24,6 +24,10 @@ BBase13a_040pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing ins
 
 BBase13a_060pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-misc-bflocalizer-novice"></a>BFLocalizer · Novice
+
+BFLocalizer/Examples/Bridgeboard/Suomi/PCPrefs_patch, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="comm-amiex-bk-ss153-novice"></a>BK-SS153 · Novice
 
 SysdudeSend/Install_SysdudeSend, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BBS:Commands/BBS.CMD" in line 242.".
