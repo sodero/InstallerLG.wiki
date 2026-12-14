@@ -88,7 +88,7 @@
 | [AM9512_2](http://aminet.net/misc/amag/AM9512_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [AM9512_4b](http://aminet.net/misc/amag/AM9512_4b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-amag-am9512_4b-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | AMOSPro AGA Extension v1.00 build 312 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amospro-aga-extension-v1-00-build-312-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown |
+| [AMOSlist-1998-11](http://aminet.net/dev/amos/AMOSlist-1998-11.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [AMS9601_1b](http://aminet.net/misc/amag/AMS9601_1b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [AMarquee50](http://aminet.net/comm/net/AMarquee50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 50.11a |
 | [AMarquee51](http://aminet.net/comm/net/AMarquee51.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 51.4 |
