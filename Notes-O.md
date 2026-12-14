@@ -14,7 +14,7 @@ Install-Oberon lines 15-21: one (set) of several names and values, with a stray 
 
 ### <a name="oberon-v3-2-1994-a-l-disk-1-of-4-wb-syntax"></a>Oberon v3.2 1994 A L Disk 1 of 4 WB · Syntax
 
-Install-Oberon line 21: Symbol name expected, at the top level so always executed at 'cat'.
+Install-Oberon lines 15-21: one (set) of several names and values, with a stray character after its first name, so the names and values are out of step and a value stands where a name must be; InstallerLG rejects the statement (it reports line 21). Commodore's Installer 44.10 stops at the same statement when run ("SET: Symbol name expected in line 16", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
 
 ### <a name="octamed-soundstudio-v1-00-novice"></a>OctaMED SoundStudio v1.00 · Novice
 
