@@ -24,6 +24,10 @@ MCC-Install/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing instal
 
 MCC_BetterBalance/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_speedbarmos-novice"></a>MCC_SpeedBarMOS · Novice
+
+MCC_SpeedBar/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SpeedBar.mcc" in line 33.".
+
 ### <a name="dev-mui-mcc_thebar-26-22-novice"></a>MCC_TheBar-26.22 · Novice
 
 MCC_TheBar/Install-MCC, InstallerLG 0092bb1. Both end alike with nothing installed.
