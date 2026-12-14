@@ -108,7 +108,7 @@
 | VirusWorkshop v6.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | VirusWorkshop v6.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | VirusWorkshop v6.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
-| VirusWorkshop v6.6 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| VirusWorkshop v6.6 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | VirusWorkshop v6.7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | VirusWorkshop v6.7 (1997-09-28)(Tristar & Red Sector inc) | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [VirusZ](http://aminet.net/util/virus/VirusZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 11673 | 2021-09-20 | 1.04ß |
