@@ -366,7 +366,7 @@
 | [s3host](http://aminet.net/comm/misc/s3host.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [sFilter](http://aminet.net/gfx/edit/sFilter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-edit-sfilter-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [sacds_cd35](http://aminet.net/util/misc/sacds_cd35.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
-| [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown |
+| [sacds_cd40](http://aminet.net/util/misc/sacds_cd40.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [savvyppc](http://aminet.net/comm/net/savvyppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.7 |
 | [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-sc655pch-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-sc6_3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
