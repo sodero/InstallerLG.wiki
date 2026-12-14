@@ -518,6 +518,10 @@ Dtr!Drop/Install_Dtr!Drop, InstallerLG d4ad6bc. Both end alike with nothing inst
 
 DUDemo_Install/DUDemo-Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:DUDemo.info" in line 55.".
 
+### <a name="gfx-show-dvplayer-demo-novice"></a>dvplayer-demo · Novice
+
+DvPlayer/DvPlayer_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dir-dw21pch-novice"></a>dw21pch · Novice
 
 DW_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
