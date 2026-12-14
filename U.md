@@ -58,5 +58,5 @@
 | [urouhack17](http://aminet.net/util/wb/urouhack17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2600 | 1996-04-09 | Unknown |
 | [usered13](http://aminet.net/comm/bbs/usered13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-usered13-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2125 | 1998-07-29 | V1.30 |
 | [userid201](http://aminet.net/comm/mebbs/userid201.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-mebbs-userid201-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1735 | 1995-06-20 | Unknown |
-| [utgv1](http://aminet.net/game/role/utgv1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-28</sub> | Unknown | 2193 | 1993-08-04 | Unknown |
+| [utgv1](http://aminet.net/game/role/utgv1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-role-utgv1-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-28</sub> | Unknown | 2193 | 1993-08-04 | Unknown |
 | [uzemicz1](http://aminet.net/game/board/uzemicz1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-board-uzemicz1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2222 | 1999-01-14 | Unknown |
