@@ -111,7 +111,7 @@
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2552 | 2002-03-11 | 1.0 |
 | [GuessStress](http://aminet.net/game/think/GuessStress.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-29</sub> | Unknown | 2084 | 2000-07-05 | Unknown |
 | [Gui4Doom_MUI_P](http://aminet.net/game/shoot/Gui4Doom_MUI_P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2358 | 2001-09-14 | 1.0 |
-| [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 1906 | 1998-12-13 | 1.0 |
+| [GuideMission](http://aminet.net/text/hyper/GuideMission.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 1906 | 1998-12-13 | 1.0 |
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 1894 | 1998-10-31 | 1.01 |
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2740 | 1997-11-10 | 1.77 |
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-other-gagedrv_demo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2610 | 1994-09-22 | Unknown |
