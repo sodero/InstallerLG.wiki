@@ -28,7 +28,7 @@
 | [Rainboot2_8](http://aminet.net/util/boot/Rainboot2_8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2057 | 2000-02-05 | Unknown |
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2312 | 2000-05-03 | Unknown |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2857 | 2000-09-11 | Unknown |
-| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2257 | 1998-04-07 | 2.0 |
+| [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2257 | 1998-04-07 | 2.0 |
 | [RalePitz](http://aminet.net/game/think/RalePitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2198 | 1995-10-20 | Unknown |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2244 | 1997-10-14 | Unknown |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 1959 | 1997-10-04 | Unknown |
