@@ -51,7 +51,7 @@
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2408 | 1996-10-23 | 40.2 |
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 2417 | 2000-01-07 | Unknown |
 | [IconDeluxe2_0](http://aminet.net/gfx/edit/IconDeluxe2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2019-06-12</sub> | Unknown | 3996 | 1996-07-25 | Unknown |
-| [IconLink](http://aminet.net/util/wb/IconLink.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2871 | 2003-03-09 | Unknown |
+| [IconLink](http://aminet.net/util/wb/IconLink.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 2871 | 2003-03-09 | Unknown |
 | [IconManager](http://aminet.net/util/wb/IconManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2375 | 1994-05-28 | Unknown |
 | [IconMaster](http://aminet.net/util/wb/IconMaster.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 3272 | 2001-04-04 | 1.1 |
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2109 | 1999-06-30 | 1.1 |
