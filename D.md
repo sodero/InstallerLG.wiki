@@ -233,7 +233,7 @@
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | Unknown | 18112 | 2014-02-08 | 4 (13.6) |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 4284 | 1997-04-09 | Unknown |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4721 | 1999-02-04 | Unknown |
-| [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2299 | 1999-01-22 | 0.2 |
+| [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2299 | 1999-01-22 | 0.2 |
 | [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2548 | 2020-11-12 | 0.3 |
 | Distant Suns v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#distant-suns-v4-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Distant Suns v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
