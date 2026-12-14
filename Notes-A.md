@@ -776,6 +776,10 @@ Install_AmiSlate, InstallerLG 7c4dce4. Commodore's Installer 43.3 does not finis
 
 AmiSlate-Source/Install/Install_AmiSlate, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmiSlate" in line 31.".
 
+### <a name="util-wb-amistart-novice"></a>AmiStart · Novice
+
+AmiStart.install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="util-wb-amistart_pl-novice"></a>AmiStart_PL · Novice
 
 AmiStart_063PL/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
