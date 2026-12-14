@@ -72,6 +72,10 @@ Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
 
 klondike_update/Klondike_Update_Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 18.".
 
+### <a name="game-think-klondikeadpt25-novice"></a>klondikeadpt25 · Novice
+
+Klondike_ADPTools_v2.5/Install/Install_Klondike_ADPTools, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="mus-play-klystrack_tnplug-novice"></a>klystrack_tnplug · Novice
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_Klystrack.tnplug there; same results (the rig compares the package drawer too).
