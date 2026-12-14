@@ -34,7 +34,7 @@
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2099 | 1995-03-13 | Unknown |
 | [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2039 | 1995-03-13 | Unknown |
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8062 | 1997-12-24 | Unknown |
-| [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 2556 | 2020-04-01 | 1.0 |
+| [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 2556 | 2020-04-01 | 1.0 |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2891 | 2002-01-05 | 3.19 |
 | TURBOPrint Professional v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | TURBOPrint Professional v4.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
