@@ -279,7 +279,7 @@
 | [classaction](http://aminet.net/util/wb/classaction.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-classaction-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 4073 | 2002-05-05 | 4.40 |
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dtype-clidt_39-4-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8144 | 1997-04-06 | 39.4 |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-clipboard-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 7971 | 2002-11-06 | Unknown |
-| [clipper](http://aminet.net/util/wb/clipper.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2794 | 2000-04-10 | 5.6 (09/04/2000) |
+| [clipper](http://aminet.net/util/wb/clipper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 2794 | 2000-04-10 | 5.6 (09/04/2000) |
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2319 | 1994-11-11 | Unknown |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2091 | 1997-10-05 | Unknown |
 | [cnet5demo](http://aminet.net/comm/cnet/cnet5demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2342 | 1999-03-24 | Unknown |
