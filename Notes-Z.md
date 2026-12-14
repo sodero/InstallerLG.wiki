@@ -1,5 +1,9 @@
 Notes for the [Z](Z) table.
 
+### <a name="disk-misc-z100-novice"></a>Z100 · Novice
+
+Z100/Install, InstallerLG 65fa058. Both end alike with nothing installed.
+
 ### <a name="disk-misc-zjtool12-novice"></a>ZJTool12 · Novice
 
 ZJTools/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.

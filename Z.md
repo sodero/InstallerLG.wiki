@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
-| [Z100](http://aminet.net/disk/misc/Z100.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 3209 | 1998-07-18 | 1.5 |
+| [Z100](http://aminet.net/disk/misc/Z100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#disk-misc-z100-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 3209 | 1998-07-18 | 1.5 |
 | [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#disk-misc-zjtool12-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2824 | 1997-02-14 | Unknown |
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2096 | 1995-10-20 | Unknown |
 | [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2149 | 2024-04-30 | 1.0.0 |
