@@ -105,7 +105,7 @@
 | Scala Multimedia MM300 (1993)(Scala AS) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-multimedia-mm300-1993-scala-as-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Scala Multimedia MM300 (1993)(Scala AS)(NO) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-multimedia-mm300-1993-scala-as-no-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Scala Multimedia MM400 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-multimedia-mm400-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2147 | 2003-02-23 | 3.1 |
+| [Scalos-OPM](http://aminet.net/util/wb/Scalos-OPM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-scalos-opm-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2147 | 2003-02-23 | 3.1 |
 | [Scalos](http://aminet.net/util/wb/Scalos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 5302 | 2000-04-19 | 1.2b |
 | [Scalos_Informa](http://aminet.net/util/wb/Scalos_Informa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-scalos_informa-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2166 | 2001-10-07 | 3.0b (12.09.2001) |
 | [Scalos_PL](http://aminet.net/util/wb/Scalos_PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2115 | 2003-04-26 | Unknown |
