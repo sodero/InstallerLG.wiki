@@ -425,7 +425,7 @@
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8719 | 1995-12-03 | Unknown |
 | [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 6445 | 1994-12-09 | Unknown |
 | [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9895 | 2004-04-18 | 1.0 |
-| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-22</sub> | Unknown | 2504 | 2020-04-19 | 0.9 |
+| [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 2504 | 2020-04-19 | 0.9 |
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-mail-amigasmail3-29-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7870 | 1997-05-06 | Unknown |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 10962 | 1997-09-28 | Unknown |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 10207 | 1997-10-13 | 1.3 |
