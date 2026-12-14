@@ -151,7 +151,7 @@
 | easytag | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#driver-net-eb920-sanaii-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.23 (7.1.93) |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.6 |
+| [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 0.6 |
 | edgesnap.OS4-MorphOS.0.64 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | edgesnap.OS4.0.55 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [edgesnap.aarch64-aros](http://aminet.net/util/cdity/edgesnap.aarch64-aros.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-aarch64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 0.6 |
