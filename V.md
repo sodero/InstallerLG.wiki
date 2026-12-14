@@ -23,7 +23,7 @@
 | [VersCheckV2](http://aminet.net/util/cli/VersCheckV2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 2316 | 2000-03-27 | 2.20.2a |
 | [VersCheck](http://aminet.net/util/cli/VersCheck.lha) | PASS<sup>[*](Notes-V#util-cli-verscheck-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-V#util-cli-verscheck-novice)</sup> | N/A | N/A | 2256 | 1999-12-16 | 2.19 |
 | [VersCv2Fix1](http://aminet.net/util/cli/VersCv2Fix1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2124 | 1999-12-19 | 2.19 |
-| [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2612 | 1997-06-06 | 1.1 |
+| [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2612 | 1997-06-06 | 1.1 |
 | Vertex v2.01.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2153 | 1993-07-10 | Unknown |
 | [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 14619 | 2026-11-08 | 3.110 |
