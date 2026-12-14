@@ -36,6 +36,10 @@ LW4UP060 Install/Install-LW4UP060, InstallerLG 7c4dce4. Both end alike with noth
 
 LW4UP Install/Install-LW4UP, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-tex-latex-hilfe-novice"></a>LaTeX-Hilfe · Novice
+
+LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.".
+
 ### <a name="game-patch-lalesavascilari-novice"></a>LaleSavascilari · Novice
 
 LaleSavascilari Install/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
