@@ -314,7 +314,7 @@
 | [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-tools-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.7 |
 | [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.9.0 |
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.9.1 |
-| [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown<br><sub>2026-12-14</sub> | N/A<sup>[*](Notes-A#dev-lang-amilisp-novice)</sup> | Unknown | Unknown | 0.12.0 |
+| [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown<br><sub>2026-12-15</sub> | N/A<sup>[*](Notes-A#dev-lang-amilisp-novice)</sup> | Unknown | Unknown | 0.12.0 |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.10.5 |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.8.1 |
 | [arbor](http://aminet.net/util/dir/arbor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-arbor-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4.4 |
