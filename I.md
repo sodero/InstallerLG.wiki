@@ -175,7 +175,7 @@
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2321 | 1997-06-06 | 1.6 |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 2080 | 1999-08-31 | Unknown |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2434 | 1998-12-14 | 2.12 |
-| [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2237 | 2000-10-29 | 1.14 |
+| [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-I#dev-misc-istar-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 2237 | 2000-10-29 | 1.14 |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2250 | 1996-11-11 | 2.5a |
 | [Ital299](http://aminet.net/text/misc/Ital299.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2044 | 1999-12-14 | Unknown |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2253 | 2001-08-05 | Unknown |

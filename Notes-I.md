@@ -178,6 +178,10 @@ compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodo
 
 IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="dev-misc-istar-novice"></a>Istar · Novice
+
+Istar/Install_Istar, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/iff.library (3160 bytes ----rwed); changed System:S/user-startup (content 896 -> 975 bytes); only in B Work:Istar/_svl.html (194 bytes ----rwed); only in B Work:Istar/Docs (dir ----rwed); only in B Work:Istar/Docs.info (2811 bytes ----rwed); only in B Work:Istar/Docs/bugs.html (27571 bytes ----rwed); only in B Work:Istar/Docs/driving.html (31052 bytes ----rwed); only in B Work:Istar/Docs/dyndocs.html (7180 bytes ----rwed); only in B Work:Istar/Docs/history.html (48927 bytes ----rwed); only in B Work:Istar/Docs/index.html (5519 bytes ----rwed); and 76 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 52.".
+
 ### <a name="driver-other-i2chost-novice"></a>i2cHost · Novice
 
 i2cHost/Install, InstallerLG de3896e. Both end alike with nothing installed.
