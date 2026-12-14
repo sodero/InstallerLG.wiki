@@ -121,7 +121,7 @@
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 69969 | 1996-05-13 | 43.3 |
 | [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 3243 | 1996-12-07 | Unknown |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-installerfx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2564 | 1997-10-05 | Unknown |
-| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-27</sub> | Unknown | 2423 | 2019-02-13 | 1.1 |
+| [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-27</sub> | Unknown | 2423 | 2019-02-13 | 1.1 |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-02-19</sub> | Unknown | 4163 | 2018-11-16 | 1.5 |
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2483 | 1996-01-30 | 1.23 |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-i386-aros-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 5613 | 2026-12-02 | 1.0.6 |
