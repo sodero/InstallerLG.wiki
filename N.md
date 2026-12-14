@@ -32,7 +32,7 @@
 | [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2408 | 1995-10-10 | Unknown |
 | [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2560 | 2003-10-18 | 1.89c RC7 (16.10.03) |
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 21393 | 1999-06-23 | Unknown |
-| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4357 | 2001-09-23 | Unknown |
+| [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#util-wb-newinstaller17-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 4357 | 2001-09-23 | Unknown |
 | [NewLibrarySet](http://aminet.net/dev/blitz/NewLibrarySet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-blitz-newlibraryset-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2464 | 1998-07-17 | 1.10 |
 | [NewMasterMind_FR](http://aminet.net/game/wb/NewMasterMind_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1964 | 2023-05-03 | 1.3 |
 | [NewMode_V39](http://aminet.net/util/cdity/NewMode_V39.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5989 | 1995-10-03 | Unknown |
