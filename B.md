@@ -64,7 +64,7 @@
 | [BlocNotes39](http://aminet.net/util/cdity/BlocNotes39.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-cdity-blocnotes39-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7743 | 1996-05-24 | Unknown |
 | [BloodBath10](http://aminet.net/game/shoot/BloodBath10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3140 | 1997-01-04 | 1.0 |
 | [BoardsLib](http://aminet.net/util/libs/BoardsLib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 20889 | 2025-06-09 | 3.122 |
-| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2411 | 1997-07-29 | 1.34 |
+| [BobClip](http://aminet.net/dev/amos/BobClip.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2411 | 1997-07-29 | 1.34 |
 | [BoingCast](http://aminet.net/mus/misc/BoingCast.lha) | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 175 | 2026-12-12 | 1.1.0 |
 | [BookCon1.4PL](http://aminet.net/comm/www/BookCon1.4PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-www-bookcon1-4pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2401 | 2001-04-02 | 1.0 |
 | [BookCon](http://aminet.net/comm/www/BookCon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 2652 | 1998-12-09 | 1.4b |
