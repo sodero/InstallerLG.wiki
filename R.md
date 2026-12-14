@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
-| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 2488 | 2020-04-13 | 1.0 |
+| [RADManagerItaCat](http://aminet.net/disk/misc/RADManagerItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 2488 | 2020-04-13 | 1.0 |
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2789 | 2000-09-05 | Unknown |
 | [RCON](http://aminet.net/util/shell/RCON.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-shell-rcon-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2197 | 1994-04-03 | 1.4 |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#disk-salv-rdbsalv-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8830 | 1997-12-24 | 1.1 |
