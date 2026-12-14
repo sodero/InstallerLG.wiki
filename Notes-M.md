@@ -204,6 +204,10 @@ mb/Install MagicBoard, InstallerLG 9493985. Both end alike with nothing installe
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until (exists #dest)) around an (askdir) whose default is "HELP:slovensko/". At Novice the askdir is not shown and gives that default, which does not exist, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="comm-mail-magicreader-novice"></a>MagicReader · Novice
+
+MagicReader/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Norsk (N/A)" in line 97.".
+
 ### <a name="util-dopus-magnum_opus31a-novice"></a>Magnum_Opus31a · Novice
 
 Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
