@@ -126,7 +126,7 @@
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2069 | 1998-12-13 | 1.20 |
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2251 | 1998-12-09 | Unknown |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6271 | 1999-04-04 | 1.1 |
-| [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2214 | 1995-02-07 | Unknown |
+| [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-cdity-exchangev200-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2214 | 1995-02-07 | Unknown |
 | [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3134 | 1997-04-22 | 40.2 |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2937 | 2026-11-13 | 1.2 |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-sys-execute_101nol-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2165 | 1996-06-13 | Unknown |
