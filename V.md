@@ -93,7 +93,7 @@
 | Vim_9.1-x86_64-aros_9.1.1869 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [Vinci26](http://aminet.net/text/show/Vinci26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2204 | 1997-05-05 | Unknown |
 | [ViperDaemon](http://aminet.net/comm/misc/ViperDaemon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#comm-misc-viperdaemon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2398 | 1999-09-23 | 1.0 |
-| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2278 | 1999-12-13 | 1.1 |
+| [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2278 | 1999-12-13 | 1.1 |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2745 | 1997-08-20 | 1.1 |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2507 | 1997-08-20 | 1.1 |
 | [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 5895 | 1997-12-24 | Unknown |
