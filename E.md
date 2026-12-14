@@ -176,7 +176,7 @@
 | [envSOF21](http://aminet.net/text/edit/envSOF21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#text-edit-envsof21-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2189 | 2000-01-11 | 2.1 |
 | [envWRD44_itali](http://aminet.net/text/edit/envWRD44_itali.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#text-edit-envwrd44_itali-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2043 | 1997-09-15 | 4.4 |
 | [envWRD_ital](http://aminet.net/text/edit/envWRD_ital.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#text-edit-envwrd_ital-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2006 | 1997-09-15 | 4.4 |
-| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2718 | 2006-08-18 | 50.18 |
+| [epistula_install](http://aminet.net/comm/net/epistula_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-net-epistula_install-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2718 | 2006-08-18 | 50.18 |
 | [escape](http://aminet.net/game/think/escape.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-09</sub> | Unknown | 3124 | 2005-04-20 | beta2 |
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 10110 | 2019-01-27 | 2.01 |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 2406 | 2006-02-02 | 1.2 |

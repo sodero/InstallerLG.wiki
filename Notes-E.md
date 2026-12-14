@@ -332,6 +332,10 @@ envWRD44/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
 envWRD44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="comm-net-epistula_install-novice"></a>epistula_install · Novice
+
+Epistula Install/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Internet:Epistula" in line 24.".
+
 ### <a name="comm-bbs-ex121kdemo-novice"></a>ex121kdemo · Novice
 
 Work:EXCELBBS/SystemData differs in content (same size). Two runs of Commodore's Installer differ the same way: a program the script runs writes it, not the Installer.
