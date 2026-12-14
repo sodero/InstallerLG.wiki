@@ -11,7 +11,7 @@
 | [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2492 | 2021-12-17 | 1.2 |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#comm-fido-js_toss102b-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1976 | 1995-10-18 | Unknown |
 | [Jinxchoice08](http://aminet.net/util/boot/Jinxchoice08.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1982 | 1998-10-20 | 0.8 |
-| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2235 | 1997-04-19 | 1.0 |
+| [Join2Stereo](http://aminet.net/mus/edit/Join2Stereo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 2235 | 1997-04-19 | 1.0 |
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1887 | 1997-01-19 | 4.6 |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3813 | 1993-08-22 | Unknown |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-19</sub> | Unknown | 2705 | 2020-03-17 | 1.1 |
