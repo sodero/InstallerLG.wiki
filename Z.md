@@ -26,5 +26,5 @@
 | [zmakebas.i386-aros](http://aminet.net/util/conv/zmakebas.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2183 | 2022-02-13 | 1.6.1 |
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#comm-mail-zmime1_5-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2316 | 1997-02-11 | Unknown |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2918 | 1997-04-02 | Unknown |
-| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 4088 | 2008-06-28 | 4.0 |
+| [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 4088 | 2008-06-28 | 4.0 |
 | [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#mus-play-zxssk_tnplug-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2609 | 2012-09-09 | 1.1 |
