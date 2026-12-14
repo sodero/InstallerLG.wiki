@@ -126,7 +126,7 @@
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-mebbs-lineid100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 6431 | 1995-06-20 | Unknown |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 7190 | 2008-01-03 | 1.6 |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-misc-loto-francais-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1905 | 1999-02-09 | freeware,demo only, but you can |
-| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-24</sub> | Unknown | 2240 | 1997-11-17 | 1.0 |
+| [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-24</sub> | Unknown | 2240 | 1997-11-17 | 1.0 |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1999 | 1996-12-07 | Unknown |
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 2259 | 2001-04-26 | Unknown |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1905 | 2001-07-02 | 2.3 |
