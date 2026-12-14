@@ -24,7 +24,7 @@
 | [NetPrinter_FR](http://aminet.net/comm/tcp/NetPrinter_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2446 | 2020-12-11 | 1.15.1 |
 | [Netface](http://aminet.net/comm/misc/Netface.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-misc-netface-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2169 | 1997-07-21 | Unknown |
 | NetworkPC v3.8 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#networkpc-v3-8-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-31</sub> | Unknown | 2542 | 2020-03-29 | 1.0 |
+| [NetworkSnooperItaCat](http://aminet.net/comm/tcp/NetworkSnooperItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-31</sub> | Unknown | 2542 | 2020-03-29 | 1.0 |
 | [NeverMind](http://aminet.net/game/think/NeverMind.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2127 | 1998-04-03 | 0.99ß |
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2240 | 1997-05-05 | Unknown |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-blitz-newcommandset-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2523 | 1999-06-13 | 1.90 |
