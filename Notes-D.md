@@ -494,6 +494,10 @@ InstallOpus, InstallerLG 45635d4. Both finish (rc 0) but leave different results
 
 DragonWars/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "dragon.wars.1:" in line 98.".
 
+### <a name="util-dtype-drawingdt-novice"></a>drawingdt · Novice
+
+DrawingDT/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-misc-dring-novice"></a>dring · Novice
 
 Install_DRing, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "dring" in line 48.".
