@@ -494,7 +494,7 @@
 | [AssignZ](http://aminet.net/util/cdity/AssignZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 8138 | 1997-01-10 | Unknown |
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2761 | 1997-05-17 | 0.5 |
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2827 | 1997-08-18 | 1.0 |
-| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 7671 | 1993-08-27 | Unknown |
+| [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 7671 | 1993-08-27 | Unknown |
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3870 | 2005-09-25 | 1.4 |
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 11194 | 1997-12-24 | 3.00 |
 | [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 2449 | 1997-05-03 | 1.1 |
