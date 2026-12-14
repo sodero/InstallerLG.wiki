@@ -171,7 +171,7 @@
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0d | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2721 | 1997-12-21 | 0.8 |
+| [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2721 | 1997-12-21 | 0.8 |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-tcp-powerweb-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2395 | 1998-03-17 | 2.00 |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-powerwindowsup-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2229 | 1997-07-24 | 1.1.1 |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2345 | 1996-08-21 | Unknown |
