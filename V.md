@@ -137,7 +137,7 @@
 | vbcc_bin_morphos_09g | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [vbcc_bin_powerup](http://aminet.net/dev/c/vbcc_bin_powerup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_bin_powerup-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3716 | 2022-04-17 | 0.9h patch 2 |
 | vbcc_bin_powerup_09f | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vbcc_bin_powerup_09f-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
-| vbcc_bin_powerup_09g | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| vbcc_bin_powerup_09g | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vbcc_bin_powerup_09g-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_bin_warpos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3741 | 2022-04-17 | 0.9h patch 2 |
 | vbcc_bin_warpos_09f | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | vbcc_bin_warpos_09g | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
