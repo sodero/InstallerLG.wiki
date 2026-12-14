@@ -160,6 +160,10 @@ amodplay/Install, InstallerLG 75ed5d2. Both end alike and leave the same results
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-ansishll-novice"></a>ANSIshll · Novice
+
+ANSIshell/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/ANSIshell" in line 5.".
+
 ### <a name="aplayer-accessibleplayer-v2-10-novice"></a>APlayer - AccessiblePlayer v2.10 · Novice
 
 APlayer/HDInstall, InstallerLG e0927c1. Both end alike with nothing installed.
