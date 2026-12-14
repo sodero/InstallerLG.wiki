@@ -8,7 +8,7 @@
 | [HF1](http://aminet.net/game/2play/HF1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-2play-hf1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2200 | 1995-09-03 | Unknown |
 | [HFM2_2](http://aminet.net/disk/misc/HFM2_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2782 | 1996-10-04 | Unknown |
 | [HIT1_0](http://aminet.net/game/wb/HIT1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-wb-hit1_0-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2350 | 1997-09-23 | Unknown |
-| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2200 | 2000-06-15 | 1.0 |
+| [HJSplit_GUI](http://aminet.net/util/misc/HJSplit_GUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 2200 | 2000-06-15 | 1.0 |
 | [HLHandler110](http://aminet.net/comm/www/HLHandler110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-www-hlhandler110-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2547 | 1997-03-31 | HotListHandler 1.10 (30-Mar-97) |
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-maxs-hmax200e-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1755 | 1996-08-03 | 2.00 |
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2053 | 1996-08-02 | Unknown |
