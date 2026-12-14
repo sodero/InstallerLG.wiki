@@ -102,6 +102,10 @@ V1.0/Install, InstallerLG 0092bb1. The script copies into System:Radder, a drawe
 
 Install_Examples, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="gfx-3d-raystorm_patch-novice"></a>raystorm_patch · Novice
+
+raystorm_2.22/Patch, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:raystorm.library" in line 117.".
+
 ### <a name="gfx-3d-refdemo1-novice"></a>refdemo1 · Novice
 
 Ref3install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.".
