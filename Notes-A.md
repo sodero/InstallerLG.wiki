@@ -198,7 +198,7 @@ MUI-AFS-UndeleteV1.6/Installation-Script, InstallerLG 43e727d. The only differen
 
 ### <a name="gfx-edit-aga-morph-v2-2-novice"></a>AGA-Morph-V2.2 · Novice
 
-AGA-Morph-V2.2/Install, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info; RAM:T/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed); only in A RAM:T/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+AGA-Morph-V2.2/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info; RAM:T/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed); only in A RAM:T/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="comm-misc-ahp_2-2-novice"></a>AHP_2.2 · Novice
 
