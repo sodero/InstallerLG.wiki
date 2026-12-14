@@ -138,6 +138,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="misc-sci-petitchimiste-novice"></a>PetitChimiste · Novice
+
+PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
