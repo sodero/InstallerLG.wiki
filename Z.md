@@ -13,7 +13,7 @@
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2800 | 2001-01-22 | 2.39 |
 | [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-29</sub> | Unknown | 2460 | 2018-06-10 | 1.1a |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#util-libs-zune68-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1572 | 2026-11-27 | 2026.11.26 - Beta 6 |
-| Zune68.OS3.2026-11-18beta4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Zune68.OS3.2026-11-18beta4 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-Z#zune68-os3-2026-11-18beta4-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | Zune68.OS3.20261122b5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Zune68.OS3.2026116-beta3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [z802tzx.i386-aros](http://aminet.net/util/conv/z802tzx.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1930 | 2021-10-27 | 1.1 |
