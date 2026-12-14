@@ -370,7 +370,7 @@
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 9187 | 1997-02-06 | Unknown |
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#disk-bakup-amiback20ptchi-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 8882 | 1995-01-26 | Unknown |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-board-amiboard_v1_0-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9480 | 1994-03-29 | Unknown |
-| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-03</sub> | Unknown | 11116 | 2000-01-19 | 3.20 |
+| [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-03</sub> | Unknown | 11116 | 2000-01-19 | 3.20 |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-edit-amicad_2-27-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 10774 | 2008-11-29 | 2.27 |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-edit-amicad_2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 10774 | 2008-11-29 | 2.27 |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 16725 | 1997-12-24 | Unknown |
