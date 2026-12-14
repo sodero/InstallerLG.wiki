@@ -83,7 +83,7 @@
 | [MMonitor_PL](http://aminet.net/comm/tcp/MMonitor_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2137 | 2001-08-18 | 1.0 |
 | [MOOS](http://aminet.net/util/rexx/MOOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 2422 | 1997-03-27 | Unknown |
 | [MOSNet-Base](http://aminet.net/comm/tcp/MOSNet-Base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-mosnet-base-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2852 | 2006-06-12 | 1.2 |
-| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2644 | 2006-06-12 | 0.2 |
+| [MOSNet-Server](http://aminet.net/comm/tcp/MOSNet-Server.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-mosnet-server-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2644 | 2006-06-12 | 0.2 |
 | [MOSNet-Usergroup](http://aminet.net/comm/tcp/MOSNet-Usergroup.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2810 | 2006-03-02 | 4.6 |
 | [MOS_CDPlayer](http://aminet.net/disk/cdrom/MOS_CDPlayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-03</sub> | Unknown | 3077 | 2005-02-20 | Unknown |
 | [MP3TEDv29](http://aminet.net/mus/misc/MP3TEDv29.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2151 | 2000-03-02 | v2.9 |

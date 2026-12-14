@@ -72,6 +72,10 @@ install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodor
 
 MOSNet-Base/Install_MOSNet, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-tcp-mosnet-server-novice"></a>MOSNet-Server · Novice
+
+MOSNet-Server/Install_Server, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="dev-gui-mpgui5xs-novice"></a>MPGui5xs · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.".
