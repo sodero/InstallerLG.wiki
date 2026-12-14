@@ -44,7 +44,7 @@
 | [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2400 | 1997-08-09 | Unknown |
 | [WebChat](http://aminet.net/util/rexx/WebChat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2146 | 1997-11-10 | 1.0beta |
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-webftp_demo-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2502 | 1998-07-19 | v1.315 |
-| [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 1974 | 1996-03-31 | 1.1 |
+| [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1974 | 1996-03-31 | 1.1 |
 | [WebPDatatype](http://aminet.net/util/dtype/WebPDatatype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 345 | 2026-10-01 | 45.1 |
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2593 | 1997-02-17 | Unknown |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-webvision22a-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2705 | 1999-10-17 | Unknown |
