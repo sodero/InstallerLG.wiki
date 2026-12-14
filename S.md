@@ -254,7 +254,7 @@
 | Squirrel Zip Tools v1.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#squirrel-zip-tools-v1-5-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1905 | 1998-04-29 | 1.1 |
 | [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1968 | 1998-04-29 | 1.1 |
-| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2762 | 2001-09-09 | 1.3 |
+| [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 2762 | 2001-09-09 | 1.3 |
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 3490 | 2021-11-08 | 1.7.5 |
 | Star Driver Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-spread-staram_plan881-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7923 | 2006-12-13 | 2.31 |
