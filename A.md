@@ -508,7 +508,7 @@
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-22</sub> | Unknown | 2407 | 1997-10-04 | 1.02 |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 11389 | 1995-05-02 | Unknown |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 12797 | 1999-08-23 | Unknown |
-| [abacus220](http://aminet.net/game/board/abacus220.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-28</sub> | Unknown | 15193 | 1997-01-06 | Unknown |
+| [abacus220](http://aminet.net/game/board/abacus220.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | 15193 | 1997-01-06 | Unknown |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-arc-abfdik40-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 11171 | 1996-08-17 | 4.0 |
 | [abtoolspch102](http://aminet.net/disk/bakup/abtoolspch102.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#disk-bakup-abtoolspch102-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 10206 | 1993-04-10 | Unknown |
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#disk-bakup-abtoolspch104-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 10310 | 1994-06-22 | Unknown |
