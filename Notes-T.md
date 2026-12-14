@@ -182,6 +182,10 @@ Install MaxonTWIST, InstallerLG 75ed5d2. Both end alike and leave the same resul
 
 UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="biz-dbase-twst204221-novice"></a>Twst204221 · Novice
+
+UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-twst207221-novice"></a>Twst207221 · Novice
 
 UpdateTwist2, InstallerLG de3896e. Both end alike with nothing installed.
