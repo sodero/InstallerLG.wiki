@@ -1,7 +1,7 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Downloads | Released   | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
 | [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-p96speed12_pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2084 | 2002-01-19 | 1.0 |
-| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-27</sub> | Unknown | 2303 | 2019-02-15 | 1.1 |
+| [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-27</sub> | Unknown | 2303 | 2019-02-15 | 1.1 |
 | [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 3430 | 1999-02-11 | 1.2 |
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3023 | 1997-07-29 | Unknown |
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-demo-pbdemoup01-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2051 | 2002-03-24 | Unknown |
