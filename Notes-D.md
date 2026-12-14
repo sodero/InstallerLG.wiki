@@ -272,6 +272,10 @@ Install_Opus_Magellan, InstallerLG e0927c1. Both end alike with nothing installe
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: it sets @default-dest to "" and repeats (askdir (default @default-dest)) while the answer is "", so every Proceed gives "" and the question comes back (seven times on each side). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
 
+### <a name="comm-misc-dodizv3_0a_pch-novice"></a>DoDIZv3_0a_pch · Novice
+
+Update_DoDIZv3, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-shoot-doom64-novice"></a>Doom64 · Novice
 
 Doom64/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
