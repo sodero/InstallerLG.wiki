@@ -20,6 +20,10 @@ installer data/Mods Installer Pack 2, InstallerLG 7c4dce4. Both end alike with n
 
 installer data/Mods Installer Pack 3, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="mus-misc-qmaster-novice"></a>QMaster · Novice
+
+QMaster/QMInstall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "QMaster" in line 48.".
+
 ### <a name="comm-net-qsendfile1-00b-novice"></a>QSendFile1.00B · Novice
 
 QSendFile/Install_SendFile, InstallerLG e90b872. Both end alike and leave the same results.
