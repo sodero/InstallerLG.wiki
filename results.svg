@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="246" viewBox="0 0 780 246" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-14 11:03</title>
-<desc id="d">Novice: 3,787 PASS, 3 FAIL, 13 N/A, 1,081 Unknown. Average: 854 PASS, 0 FAIL, 9 N/A, 4,021 Unknown. Expert: 0 PASS, 0 FAIL, 9 N/A, 4,875 Unknown. 75 tests/h (up from 70), success rate 99.9% (down from 100.0%), 1 hour to 2026-12-14 11:02.</desc>
+<desc id="d">Novice: 3,788 PASS, 3 FAIL, 13 N/A, 1,080 Unknown. Average: 854 PASS, 0 FAIL, 9 N/A, 4,021 Unknown. Expert: 0 PASS, 0 FAIL, 9 N/A, 4,875 Unknown. 75 tests/h (up from 69), success rate 99.9% (down from 100.0%), 1 hour to 2026-12-14 11:02.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -45,10 +45,10 @@
 <rect x="362.9" y="110" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="366.9" y="110" width="74.1" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="374.9" y="128.5" font-size="12" font-weight="600" class="num on-UNKNOWN">22%</text>
-<text x="520" y="128.5" font-size="13" text-anchor="end" class="num ink">3,787</text>
+<text x="520" y="128.5" font-size="13" text-anchor="end" class="num ink">3,788</text>
 <text x="593" y="128.5" font-size="13" text-anchor="end" class="num ink">3</text>
 <text x="663" y="128.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="128.5" font-size="13" text-anchor="end" class="num ink">1,081</text>
+<text x="760" y="128.5" font-size="13" text-anchor="end" class="num ink">1,080</text>
 <text x="20" y="172.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="154" width="58.9" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="172.5" font-size="12" font-weight="600" class="num on-PASS">17%</text>
