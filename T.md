@@ -81,7 +81,7 @@
 | [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 1930 | 1996-01-15 | Unknown |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2314 | 1998-02-25 | 1.0 |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-13</sub> | Unknown | 2359 | 1998-02-25 | 1.0 |
-| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2297 | 1996-06-20 | Unknown |
+| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-timeconnect-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2297 | 1996-06-20 | Unknown |
 | [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-time-timee1_1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1949 | 1994-09-17 | Unknown |
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-time-timeguardian-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1966 | 1995-01-25 | Unknown |
 | [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 473 | 2026-11-16 | 1.0 |

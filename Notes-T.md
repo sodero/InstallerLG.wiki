@@ -120,6 +120,10 @@ Textloader83/Install_TextloaderHD, InstallerLG 65fa058. The only differences are
 
 THORdeutsch/InstallLocales, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-timeconnect-novice"></a>TimeConnect · Novice
+
+TC/Install/Install_TC, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TC" in line 297.".
+
 ### <a name="util-time-timee1_1-novice"></a>TimeE1_1 · Novice
 
 TimeEvent_1.1/Install/Installer.script, InstallerLG 0092bb1. Both end alike with nothing installed.
