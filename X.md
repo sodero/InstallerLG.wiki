@@ -29,7 +29,7 @@
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 3496 | 2014-04-07 | 53.1 |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_lha-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 10420 | 2011-02-08 | 1.16 |
 | [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_libarchive-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3218 | 2019-06-21 | 3.3 |
-| xad_libarchive_31 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| xad_libarchive_31 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 20560 | 2012-02-12 | 2.5 |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xfd-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4033 | 2014-08-26 | 1.2 |
 | [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xz-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3941 | 2012-01-27 | 1.2 |
