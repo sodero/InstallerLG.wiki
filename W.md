@@ -103,7 +103,7 @@
 | [Wzonka-Lad](http://aminet.net/misc/emu/Wzonka-Lad.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5279 | 2026-12-02 | 1.20.00 |
 | Wzonka-Lad.OS3.1.10.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | Wzonka-Lad.OS3.1.11.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
-| Wzonka-Lad.OS3.1.12.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Wzonka-Lad.OS3.1.12.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | [warwall1_2](http://aminet.net/comm/bbs/warwall1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-warwall1_2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2001 | 1999-10-28 | Unknown |
 | [wavdt41](http://aminet.net/util/dtype/wavdt41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3433 | 2001-03-24 | Unknown |
 | [wavpack_lib](http://aminet.net/util/libs/wavpack_lib.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-28</sub> | Unknown | 2770 | 2018-09-17 | 53.1 |
