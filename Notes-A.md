@@ -786,6 +786,10 @@ Apache-1.3.33_php5/Install_Apache, InstallerLG 45635d4. Both end alike with noth
 
 Apache-1.3.34_php5/Install_Apache, InstallerLG 45635d4. Both end alike with nothing installed.
 
+### <a name="gfx-show-apdf_common-novice"></a>Apdf_common · Novice
+
+Apdf/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="misc-sci-aquasim1_0-novice"></a>AquaSim1_0 · Novice
 
 InstallAquaSim/AquaSimInstaller, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). Cause: the only differences are the aquarium file and RAM:T/TempAquarium, which the package's TouchAquarium writes: the script runs it on RAM:AQUASIM/Aquaria/SamplAquarium.aqm (line 83) before copying the drawer. Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
