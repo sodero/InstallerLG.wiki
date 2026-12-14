@@ -249,7 +249,7 @@
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2730 | 1998-09-06 | Unknown |
 | Squirrel Jaz Tools v1.53 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Squirrel SCSI Installer v1.07 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#squirrel-scsi-installer-v1-07-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
-| Squirrel SCSI Installer v1.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Squirrel SCSI Installer v1.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#squirrel-scsi-installer-v1-10-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | Squirrel SCSI Interface v1.12 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Squirrel Zip Tools v1.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1905 | 1998-04-29 | 1.1 |
