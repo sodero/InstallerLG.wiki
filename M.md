@@ -2,7 +2,7 @@
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
 | [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2178 | 1997-11-28 | 5.73 (18.11.97) |
 | [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2384 | 1999-06-20 | 5.78 (25.05.99) |
-| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2108 | 1998-03-25 | 5.76 (24.03.98) |
+| [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-m2iupd76-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2108 | 1998-03-25 | 5.76 (24.03.98) |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2092 | 1999-06-20 | 5.78 (25.05.99) |
 | [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-mabpatch103fix-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2135 | 2002-07-07 | Unknown |
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-mabpatch104-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2077 | 2002-06-23 | Unknown |
