@@ -126,7 +126,7 @@
 | [ScoutItaCat](http://aminet.net/util/moni/ScoutItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3519 | 2026-03-20 | 1.2 |
 | ScreamerNet v3.42b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2157 | 1994-10-25 | Unknown |
-| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2051 | 1995-12-13 | 1.0 |
+| [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-screenmaster-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2051 | 1995-12-13 | 1.0 |
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2217 | 1997-06-06 | 1.1 |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2100 | 1994-02-03 | Unknown |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2045 | 1998-11-19 | Unknown |
