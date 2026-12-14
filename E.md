@@ -29,7 +29,7 @@
 | [EP_Nederlands](http://aminet.net/mus/play/EP_Nederlands.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_nederlands-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2345 | 1998-04-23 | Unknown |
 | [EP_Norsk](http://aminet.net/mus/play/EP_Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_norsk-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2346 | 2000-10-29 | Unknown |
 | [EP_Polski](http://aminet.net/mus/play/EP_Polski.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_polski-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2211 | 2002-04-28 | 2 |
-| [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2256 | 1998-04-23 | Unknown |
+| [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_russian-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2256 | 1998-04-23 | Unknown |
 | [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2225 | 1998-04-23 | Unknown |
 | ES3000 AMIGA Image Receiver Utility v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 2564 | 1996-09-01 | Unknown |
