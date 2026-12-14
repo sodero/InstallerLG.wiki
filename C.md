@@ -149,7 +149,7 @@
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2282 | 2000-01-04 | 5.2 beta 4 |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-connect-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2870 | 1999-10-15 | 1.1 |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2585 | 1997-03-31 | 1.2 |
-| [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 8148 | 1997-06-06 | 1.3 |
+| [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 8148 | 1997-06-06 | 1.3 |
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-sys-convert35icon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2848 | 2000-04-07 | 44.6a |
 | [Convert](http://aminet.net/util/app/Convert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 7004 | 1995-09-11 | Unknown |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2671 | 2001-09-14 | 1.0 |
