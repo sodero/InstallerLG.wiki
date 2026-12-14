@@ -84,6 +84,10 @@ PPage4.1 Upgrade, InstallerLG 75ed5d2. Both end alike with nothing installed. Co
 
 PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
+### <a name="gfx-misc-pvkat-novice"></a>PVKat · Novice
+
+PVKat/PVKat-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-pack-packit119-novice"></a>PackIt119 · Novice
 
 PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same results.

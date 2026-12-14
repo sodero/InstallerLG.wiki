@@ -64,7 +64,7 @@
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2037 | 1996-10-28 | 1.2 |
 | [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1886 | 1997-12-12 | 1.11 |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2129 | 1997-07-02 | 1.45 |
-| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 1925 | 1997-03-17 | Unknown |
+| [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-misc-pvkat-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 1925 | 1997-03-17 | Unknown |
 | [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2155 | 1997-08-20 | 0.5 |
 | [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-pack-packit119-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2104 | 1995-05-06 | Unknown |
 | PageMonster v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
