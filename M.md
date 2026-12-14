@@ -380,7 +380,7 @@
 | [mftp1_34](http://aminet.net/comm/tcp/mftp1_34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-mftp1_34-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2744 | 1996-04-02 | 1.34 |
 | [mhi_MASPro](http://aminet.net/driver/audio/mhi_MASPro.lha) | Unknown | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | | | Unknown |
 | [mhi_MASStd](http://aminet.net/mus/play/mhi_MASStd.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
-| [mi23](http://aminet.net/text/show/mi23.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8112 | 1994-12-17 | Unknown |
+| [mi23](http://aminet.net/text/show/mi23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 8112 | 1994-12-17 | Unknown |
 | [microdot1_16](http://aminet.net/comm/uucp/microdot1_16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6513 | 1997-09-21 | 1.16 |
 | [mima-2.1](http://aminet.net/comm/misc/mima-2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2146 | 1995-07-27 | Unknown |
 | [mirror](http://aminet.net/util/cli/mirror.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2207 | 2001-05-20 | Unknown |
