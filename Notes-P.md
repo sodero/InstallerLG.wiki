@@ -474,6 +474,10 @@ pnmview_grf/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script w
 
 Populous/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Populous:" in line 275.".
 
+### <a name="comm-irc-popupmagic-novice"></a>popupmagic · Novice
+
+Install-Popupmagic, InstallerLG 65fa058. Commodore's Installer ran the script with line 4: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="misc-os-posinstall-novice"></a>posinstall · Novice
 
 pOS_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request for the installation CD "p.OS-PreRelease:", a CD the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-005950-pkg-commodore and 20261210-010355-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
