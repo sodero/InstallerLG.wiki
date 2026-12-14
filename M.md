@@ -143,7 +143,7 @@
 | Magic Workbench Extras Volume 2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#magic-workbench-extras-volume-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magic2morph-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 506 | 2026-05-16 | 1.0 |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magica2024_1_1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2167 | 1994-11-30 | 1.1 |
-| [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 4159 | 1998-12-08 | 40.7 |
+| [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 4159 | 1998-12-08 | 40.7 |
 | [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2092 | 1997-12-24 | Unknown |
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-misc-magicbnsv1-02-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1942 | 1998-03-25 | Unknown |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2877 | 1995-12-24 | Unknown |
