@@ -385,7 +385,7 @@
 | [AmiMSX252](http://aminet.net/misc/emu/AmiMSX252.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 2.52 |
 | [AmiMSX](http://aminet.net/misc/emu/AmiMSX.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 3.2 |
 | [AmiMUD](http://aminet.net/comm/net/AmiMUD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 3.5 |
-| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.91 |
+| [AmiMasterGear](http://aminet.net/misc/emu/AmiMasterGear.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.91 |
 | [AmiNES](http://aminet.net/misc/emu/AmiNES.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 0.12 |
 | [AmiPCBItaCat](http://aminet.net/misc/sci/AmiPCBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-10</sub> | Unknown | 1.02 |
 | [AmiPC_1_26](http://aminet.net/disk/bakup/AmiPC_1_26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#disk-bakup-amipc_1_26-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.26 (DEMO) |
