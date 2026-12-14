@@ -351,7 +351,7 @@
 | [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2900 | 1999-05-26 | Unknown |
 | [SymBase](http://aminet.net/dev/amos/SymBase.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2627 | 2005-12-14 | 0.94 |
 | [SysInspector14](http://aminet.net/util/moni/SysInspector14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 3890 | 1998-02-14 | Unknown |
-| [SysLog](http://aminet.net/util/moni/SysLog.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2532 | 1996-10-29 | 1.20 |
+| [SysLog](http://aminet.net/util/moni/SysLog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 2532 | 1996-10-29 | 1.20 |
 | [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2288 | 1996-10-05 | Unknown |
 | [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3113 | 2001-05-05 | Unknown |
 | [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-27</sub> | Unknown | 2549 | 2019-02-22 | 1.1 |
