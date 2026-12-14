@@ -6,7 +6,7 @@
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-tafiletagger-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2148 | 1995-12-07 | TAFileTagger 1.1.6 |
 | [TB-303](http://aminet.net/mus/misc/TB-303.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2431 | 1997-12-12 | Unknown |
 | [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
-| [TB4.0](http://aminet.net/biz/dbase/TB4.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2411 | 1998-03-09 | 4.0 |
+| [TB4.0](http://aminet.net/biz/dbase/TB4.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2411 | 1998-03-09 | 4.0 |
 | [TBSource](http://aminet.net/dev/asm/TBSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#dev-asm-tbsource-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2496 | 1993-11-18 | Unknown |
 | [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 1873 | 1996-09-11 | Unknown |
 | [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 1882 | 1996-09-11 | Unknown |
