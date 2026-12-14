@@ -320,6 +320,7 @@
 | [arbor](http://aminet.net/util/dir/arbor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-arbor-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4.4 |
 | [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.03 |
 | [atop](http://aminet.net/util/moni/atop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0.1 |
+| audacious | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.1 |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.00 |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-dtp-aw-filter11-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
