@@ -102,6 +102,10 @@ STIMP_noise/Install, InstallerLG 0092bb1. Commodore's Installer ran the script w
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SVConvert.dopus5" in line 31.".
 
+### <a name="gfx-misc-sview5-68k-novice"></a>SView5-68k · Novice
+
+SView5/Install_SView5, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Libs/exifdata.library (137032 bytes ----rwed); only in A System:Libs/install_log_file (13551 bytes ----rwed); only in A System:Libs/install_log_file.info (528 bytes ----rwed); only in A System:Libs/iptcdata.library (34336 bytes ----rwed); only in A System:Libs/sv5drivers (dir ----rwed); only in A System:Libs/sv5drivers/AGA.sv5driver (7464 bytes ----rwed); only in A System:Libs/sv5drivers/CgxOverlay.sv5driver (6520 bytes ----rwed); only in A System:Libs/sv5drivers/CyberGraphics.sv5driver (7144 bytes ----rwed); only in A System:Libs/sv5drivers/ECS.sv5driver (7316 bytes ----rwed); only in A System:Libs/sv5drivers/EGS7.sv5driver (5920 bytes ----rwed); and 427 more.
+
 ### <a name="util-virus-safe-novice"></a>Safe · Novice
 
 S:User-Startup differs in the line (startup "Safe" (command ("%s%s%s%s%ld" (tackon dirk safename) PAR1 PAR2 PAR3 PAR4))) adds (line 164). PAR4 is (set PAR4 "") at the start and stays the empty string when the C:MOUNT question is answered No, so "%ld" gets a string. Commodore's Installer 43.3 prints the string's address: "C:Safe1075362322" (0x4018BA12); InstallerLG prints 0: "C:Safe0". The same in two runs of each.

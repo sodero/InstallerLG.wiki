@@ -85,7 +85,7 @@
 | [STIMP_geom](http://aminet.net/gfx/pbm/STIMP_geom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-pbm-stimp_geom-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 5957 | 1999-01-10 | V1.01 |
 | [STIMP_noise](http://aminet.net/gfx/pbm/STIMP_noise.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-pbm-stimp_noise-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6010 | 1999-01-10 | 1.04 |
 | [SVConvert15](http://aminet.net/util/dopus/SVConvert15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-dopus-svconvert15-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1951 | 2000-01-27 | Unknown |
-| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 5690 | 2009-04-08 | 2.70 (7.4.2009) |
+| [SView5-68k](http://aminet.net/gfx/misc/SView5-68k.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#gfx-misc-sview5-68k-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 5690 | 2009-04-08 | 2.70 (7.4.2009) |
 | [SWOSEd](http://aminet.net/game/edit/SWOSEd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2896 | 1999-04-23 | Unknown |
 | SWO_28_Amiga | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [SWSyncTool_FR](http://aminet.net/disk/bakup/SWSyncTool_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2394 | 2020-12-11 | 1.8 |
