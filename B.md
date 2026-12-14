@@ -128,5 +128,5 @@
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-boulderkithd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7361 | 1997-11-10 | Unknown |
 | [brdrlne1.dms](http://aminet.net/demo/sound/brdrlne1.dms) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-B#demo-sound-brdrlne1-dms-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 2594 | 1996-01-04 | Unknown |
 | [bs140](http://aminet.net/util/boot/bs140.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2266 | 1996-04-01 | Unknown |
-| [bud111](http://aminet.net/biz/misc/bud111.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 9575 | 1995-09-07 | Unknown |
+| [bud111](http://aminet.net/biz/misc/bud111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 9575 | 1995-09-07 | Unknown |
 | [bulder](http://aminet.net/game/misc/bulder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2992 | 1995-02-28 | Unknown |
