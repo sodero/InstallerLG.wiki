@@ -96,7 +96,7 @@
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 691 | 2026-10-12 | 1.4 |
 | [LumiWebP](http://aminet.net/util/dtype/LumiWebP.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 99 | 2026-12-09 | 50.1 |
 | [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-arc-lumizip-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 480 | 2026-10-18 | 1.0 |
-| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2120 | 1996-10-18 | 1.0 |
+| [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 2120 | 1996-10-18 | 1.0 |
 | [Lupa](http://aminet.net/util/cdity/Lupa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-cdity-lupa-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 588 | 2026-11-27 | 1.1.12 |
 | Lupa.OS3.1.1.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-10-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Lupa.OS3.1.1.11 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-11-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
