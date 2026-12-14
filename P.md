@@ -304,7 +304,7 @@
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 2098 | 1994-05-19 | Unknown |
 | [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2229 | 2020-12-25 | 50.2 |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-os-posinstall-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 7602 | 1997-09-02 | Unknown |
-| [powersdl](http://aminet.net/util/libs/powersdl.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 18684 | 2013-12-23 | 16.1 |
+| [powersdl](http://aminet.net/util/libs/powersdl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 18684 | 2013-12-23 | 16.1 |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7538 | 2006-06-26 | 6.0 |
 | [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 7766 | 2006-06-26 | 6.0 |
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7352 | 2006-06-26 | 6.0 |
