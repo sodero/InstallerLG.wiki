@@ -92,6 +92,10 @@ vbcc_bin_warpos/Install, InstallerLG de3896e. Both end alike with nothing instal
 
 vbcc_bin_warpos/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="vbcc_bin_warpos_09g-novice"></a>vbcc_bin_warpos_09g · Novice
+
+vbcc_bin_warpos/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_m68k-amiga-novice"></a>vbcc_target_m68k-amiga · Novice
 
 vbcc_target_m68k-amigaos/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
