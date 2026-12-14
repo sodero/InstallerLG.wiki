@@ -150,7 +150,7 @@
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2125 | 1995-08-14 | Unknown |
 | [MagicMenu_3.1](http://aminet.net/util/wb/MagicMenu_3.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 723 | 2026-08-15 | 3.1 |
 | [MagicMenu_SI](http://aminet.net/util/wb/MagicMenu_SI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magicmenu_si-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2083 | 1997-05-24 | Unknown |
-| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2149 | 2001-12-06 | 1.4 |
+| [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2149 | 2001-12-06 | 1.4 |
 | [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 2004 | 1998-09-18 | 0.46 |
 | [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2152 | 1995-12-16 | Unknown |
 | [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2278 | 1997-02-06 | Unknown |
