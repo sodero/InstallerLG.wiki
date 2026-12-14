@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 00:04</title>
-<desc id="d">Novice: 4,399 PASS, 2 FAIL, 13 N/A, 476 Unknown. Average: 910 PASS, 0 FAIL, 12 N/A, 3,968 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,878 Unknown. 15 tests/h (down from 34), success rate 99.9% (down from 100%), 1 hour to 2026-12-14 23:52. Latest results: ICSItaCat (version 1.0, generic), Novice, PASS, 2026-12-14 23:52; HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-14 23:50; FTransD_2.1a (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 23:47; JLE (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; AM9505_4b (version Unknown, Unknown), Average, PASS, 2026-12-14 23:45; egs71-disk1 (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:44; Date_Time (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:39; AM9503_6a (version Unknown, Unknown), Average, PASS, 2026-12-14 23:38; DataSATPro (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:37; AM9410_6 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:31.</desc>
+<desc id="d">Novice: 4,400 PASS, 2 FAIL, 13 N/A, 475 Unknown. Average: 910 PASS, 0 FAIL, 12 N/A, 3,968 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,878 Unknown. 15 tests/h (down from 31), success rate 99.9% (down from 100%), 1 hour to 2026-12-14 23:58. Latest results: Lex_Demo (version 1.0 DEMO, m68k-amigaos), Novice, PASS, 2026-12-14 23:58; ICSItaCat (version 1.0, generic), Novice, PASS, 2026-12-14 23:52; HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-14 23:50; FTransD_2.1a (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; JLE (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:47; AM9505_4b (version Unknown, Unknown), Average, PASS, 2026-12-14 23:45; egs71-disk1 (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:44; Date_Time (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:39; AM9503_6a (version Unknown, Unknown), Average, PASS, 2026-12-14 23:38; DataSATPro (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:37.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -42,15 +42,15 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="298.4" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="298.5" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">90%</text>
-<rect x="400.4" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="404.4" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="408.4" y="120" width="32.6" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,399</text>
+<rect x="400.5" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="404.5" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="408.5" y="120" width="32.5" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,400</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">476</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">475</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="62.7" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>
@@ -71,89 +71,89 @@
 <text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">4,878</text>
 <line x1="20" y1="258.5" x2="760" y2="258.5" class="rule"/>
 <text x="20.0" y="288" font-size="12" class="ink2">Result</text>
-<text x="128.0" y="288" font-size="12" class="ink2">Package</text>
-<text x="262.1" y="288" font-size="12" class="ink2">Version</text>
-<text x="361.3" y="288" font-size="12" class="ink2">Architecture</text>
-<text x="557.3" y="288" font-size="12" class="ink2">Level</text>
+<text x="126.6" y="288" font-size="12" class="ink2">Package</text>
+<text x="259.2" y="288" font-size="12" class="ink2">Version</text>
+<text x="364.3" y="288" font-size="12" class="ink2">Architecture</text>
+<text x="558.8" y="288" font-size="12" class="ink2">Level</text>
 <text x="656.6" y="288" font-size="12" class="ink2">Tested</text>
 <circle cx="27" cy="312" r="7" class="PASS"/>
 <path d="M23.5 312.2 L26 314.7 L30.5 309.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="316" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="316" font-size="12" class="latest ink">ICSItaCat</text>
-<text x="262.1" y="316" font-size="12" class="latest ink">1.0</text>
-<text x="361.3" y="316" font-size="12" class="latest ink">generic</text>
-<text x="557.3" y="316" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="316" font-size="12" class="num ink2">2026-12-14 23:52</text>
+<text x="126.6" y="316" font-size="12" class="latest ink">Lex_Demo</text>
+<text x="259.2" y="316" font-size="12" class="latest ink">1.0 DEMO</text>
+<text x="364.3" y="316" font-size="12" class="latest ink">m68k-amigaos</text>
+<text x="558.8" y="316" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="316" font-size="12" class="num ink2">2026-12-14 23:58</text>
 <circle cx="27" cy="332" r="7" class="PASS"/>
 <path d="M23.5 332.2 L26 334.7 L30.5 329.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="336" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="336" font-size="12" class="latest ink">HWP_SQLite3</text>
-<text x="262.1" y="336" font-size="12" class="latest ink">1.2</text>
-<text x="361.3" y="336" font-size="12" class="latest ink">m68k-amigaos; ppc-amig…</text>
-<text x="557.3" y="336" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="336" font-size="12" class="num ink2">2026-12-14 23:50</text>
+<text x="126.6" y="336" font-size="12" class="latest ink">ICSItaCat</text>
+<text x="259.2" y="336" font-size="12" class="latest ink">1.0</text>
+<text x="364.3" y="336" font-size="12" class="latest ink">generic</text>
+<text x="558.8" y="336" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="336" font-size="12" class="num ink2">2026-12-14 23:52</text>
 <circle cx="27" cy="352" r="7" class="PASS"/>
 <path d="M23.5 352.2 L26 354.7 L30.5 349.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="356" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="356" font-size="12" class="latest ink">FTransD_2.1a</text>
-<text x="262.1" y="356" font-size="12" class="latest ink2">Unknown</text>
-<text x="361.3" y="356" font-size="12" class="latest ink">m68k-amigaos</text>
-<text x="557.3" y="356" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="356" font-size="12" class="num ink2">2026-12-14 23:47</text>
+<text x="126.6" y="356" font-size="12" class="latest ink">HWP_SQLite3</text>
+<text x="259.2" y="356" font-size="12" class="latest ink">1.2</text>
+<text x="364.3" y="356" font-size="12" class="latest ink">m68k-amigaos; ppc-amig…</text>
+<text x="558.8" y="356" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="356" font-size="12" class="num ink2">2026-12-14 23:50</text>
 <circle cx="27" cy="372" r="7" class="PASS"/>
 <path d="M23.5 372.2 L26 374.7 L30.5 369.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="376" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="376" font-size="12" class="latest ink">JLE</text>
-<text x="262.1" y="376" font-size="12" class="latest ink2">Unknown</text>
-<text x="361.3" y="376" font-size="12" class="latest ink2">Unknown</text>
-<text x="557.3" y="376" font-size="12" class="latest ink">Novice</text>
+<text x="126.6" y="376" font-size="12" class="latest ink">FTransD_2.1a</text>
+<text x="259.2" y="376" font-size="12" class="latest ink2">Unknown</text>
+<text x="364.3" y="376" font-size="12" class="latest ink2">Unknown</text>
+<text x="558.8" y="376" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="376" font-size="12" class="num ink2">2026-12-14 23:47</text>
 <circle cx="27" cy="392" r="7" class="PASS"/>
 <path d="M23.5 392.2 L26 394.7 L30.5 389.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="396" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="396" font-size="12" class="latest ink">AM9505_4b</text>
-<text x="262.1" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="361.3" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="557.3" y="396" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-14 23:45</text>
+<text x="126.6" y="396" font-size="12" class="latest ink">JLE</text>
+<text x="259.2" y="396" font-size="12" class="latest ink2">Unknown</text>
+<text x="364.3" y="396" font-size="12" class="latest ink2">Unknown</text>
+<text x="558.8" y="396" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-14 23:47</text>
 <circle cx="27" cy="412" r="7" class="PASS"/>
 <path d="M23.5 412.2 L26 414.7 L30.5 409.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="416" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="416" font-size="12" class="latest ink">egs71-disk1</text>
-<text x="262.1" y="416" font-size="12" class="latest ink2">Unknown</text>
-<text x="361.3" y="416" font-size="12" class="latest ink2">Unknown</text>
-<text x="557.3" y="416" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-14 23:44</text>
+<text x="126.6" y="416" font-size="12" class="latest ink">AM9505_4b</text>
+<text x="259.2" y="416" font-size="12" class="latest ink2">Unknown</text>
+<text x="364.3" y="416" font-size="12" class="latest ink2">Unknown</text>
+<text x="558.8" y="416" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-14 23:45</text>
 <circle cx="27" cy="432" r="7" class="PASS"/>
 <path d="M23.5 432.2 L26 434.7 L30.5 429.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="436" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="436" font-size="12" class="latest ink">Date_Time</text>
-<text x="262.1" y="436" font-size="12" class="latest ink">1.0</text>
-<text x="361.3" y="436" font-size="12" class="latest ink2">Unknown</text>
-<text x="557.3" y="436" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-14 23:39</text>
+<text x="126.6" y="436" font-size="12" class="latest ink">egs71-disk1</text>
+<text x="259.2" y="436" font-size="12" class="latest ink2">Unknown</text>
+<text x="364.3" y="436" font-size="12" class="latest ink2">Unknown</text>
+<text x="558.8" y="436" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-14 23:44</text>
 <circle cx="27" cy="452" r="7" class="PASS"/>
 <path d="M23.5 452.2 L26 454.7 L30.5 449.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="456" font-size="12" class="latest ink">AM9503_6a</text>
-<text x="262.1" y="456" font-size="12" class="latest ink2">Unknown</text>
-<text x="361.3" y="456" font-size="12" class="latest ink2">Unknown</text>
-<text x="557.3" y="456" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-14 23:38</text>
+<text x="126.6" y="456" font-size="12" class="latest ink">Date_Time</text>
+<text x="259.2" y="456" font-size="12" class="latest ink">1.0</text>
+<text x="364.3" y="456" font-size="12" class="latest ink2">Unknown</text>
+<text x="558.8" y="456" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-14 23:39</text>
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="476" font-size="12" class="latest ink">DataSATPro</text>
-<text x="262.1" y="476" font-size="12" class="latest ink">1.0</text>
-<text x="361.3" y="476" font-size="12" class="latest ink2">Unknown</text>
-<text x="557.3" y="476" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-14 23:37</text>
+<text x="126.6" y="476" font-size="12" class="latest ink">AM9503_6a</text>
+<text x="259.2" y="476" font-size="12" class="latest ink2">Unknown</text>
+<text x="364.3" y="476" font-size="12" class="latest ink2">Unknown</text>
+<text x="558.8" y="476" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-14 23:38</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="128.0" y="496" font-size="12" class="latest ink">AM9410_6</text>
-<text x="262.1" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="361.3" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="557.3" y="496" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-14 23:31</text>
+<text x="126.6" y="496" font-size="12" class="latest ink">DataSATPro</text>
+<text x="259.2" y="496" font-size="12" class="latest ink">1.0</text>
+<text x="364.3" y="496" font-size="12" class="latest ink2">Unknown</text>
+<text x="558.8" y="496" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-14 23:37</text>
 </svg>

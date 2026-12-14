@@ -64,6 +64,10 @@ EricUpdate1.5/Install, InstallerLG 0812e2e. Both end alike with nothing installe
 
 L2Ed-Install/L2Ed-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="biz-dbase-lex_demo-novice"></a>Lex_Demo · Novice
+
+HD_Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LEXIKA:Lexika" in line 59.".
+
 ### <a name="dev-misc-lib-install-novice"></a>Lib-Install · Novice
 
 Lib-Install/Lib-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
