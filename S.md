@@ -359,7 +359,7 @@
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 3064 | 2015-03-27 | 4.31 |
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4516 | 2008-07-13 | 2.99 |
 | [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3891 | 1996-11-15 | Unknown |
-| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2409 | 2001-03-13 | Unknown |
+| [SystemReset](http://aminet.net/util/wb/SystemReset.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2409 | 2001-03-13 | Unknown |
 | [SystemSettings](http://aminet.net/util/wb/SystemSettings.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2375 | 2001-12-30 | 2.21 |
 | [SzenarionV2_05](http://aminet.net/game/role/SzenarionV2_05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2277 | 1996-09-04 | Unknown |
 | [s2m1_21](http://aminet.net/gfx/show/s2m1_21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2132 | 1997-04-27 | Unknown |
