@@ -374,7 +374,7 @@
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-edit-amicad_2-27-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 10774 | 2008-11-29 | 2.27 |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-edit-amicad_2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 10774 | 2008-11-29 | 2.27 |
 | [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 16725 | 1997-12-24 | Unknown |
-| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 10685 | 2005-09-13 | Unknown |
+| [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 10685 | 2005-09-13 | Unknown |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amicomsys-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 11857 | 2003-06-02 | 2.4 |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-amidisk_2-02-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 10987 | 2008-12-22 | 2.02 |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 11554 | 1997-02-20 | V3R2 |
