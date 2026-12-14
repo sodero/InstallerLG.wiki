@@ -52,6 +52,10 @@ MIMEhandlerII/MIMEhandlerII.install, InstallerLG 0812e2e. Both end alike with no
 
 ML-Support/ML-Support.install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: (while (= #H_module 0) (set #H_Module (askoptions ... (default 0)))) repeats while the answer is 0, and Novice takes the default 0 every time (Commodore's shows "Working on installation...", InstallerLG its welcome page). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
 
+### <a name="dev-debug-mms1_0-novice"></a>MMS1_0 · Novice
+
+MMS/MMS-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MMS.info" in line 46.".
+
 ### <a name="mmv8_302_disk_1-novice"></a>MMV8_302_Disk_1 · Novice
 
 install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
