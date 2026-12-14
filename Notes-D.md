@@ -32,6 +32,10 @@ DC-Update/Update-DC, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-shoot-df2_install-novice"></a>DF2_Install · Novice
+
+df2_install/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:Gamedata/Resource" in line 139.".
+
 ### <a name="dms-intuition-interface-v1-0-novice"></a>DMS Intuition Interface v1.0 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DMSII/DMSII" in line 85.".
