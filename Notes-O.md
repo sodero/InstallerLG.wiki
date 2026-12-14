@@ -28,6 +28,10 @@ HD_Install, Commodore's Installer 44.10 and InstallerLG e467770. Both stop at th
 
 OnF_Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OnFormV2.0:libs/Amos.library" in line 92.".
 
+### <a name="util-cdity-ongo-novice"></a>OnGo · Novice
+
+OnGo/Install-OnGo, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-misc-oneline-novice"></a>OneLine · Novice
 
 OneLine/Install_OneLine, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:OneLine/Fonts/" in line 69.".

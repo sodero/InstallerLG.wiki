@@ -19,7 +19,7 @@
 | [OctoControlSpeak_EN](http://aminet.net/comm/misc/OctoControlSpeak_EN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 629 | 2026-07-21 | 0.4 |
 | [Offset](http://aminet.net/dev/misc/Offset.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2230 | 1997-12-09 | 0.5 |
 | [OnForm_V20](http://aminet.net/biz/dbase/OnForm_V20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#biz-dbase-onform_v20-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | 2257 | 1996-03-01 | 2.0 |
-| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-03</sub> | Unknown | 2109 | 1996-11-13 | 2.6.1 |
+| [OnGo](http://aminet.net/util/cdity/OnGo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#util-cdity-ongo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-03</sub> | Unknown | 2109 | 1996-11-13 | 2.6.1 |
 | [OneFont_v1.1](http://aminet.net/util/cli/OneFont_v1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1985 | 1994-03-03 | Unknown |
 | [OneLine](http://aminet.net/text/misc/OneLine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#text-misc-oneline-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1989 | 2002-05-09 | 1.3.3 |
 | [OneLine_MUI](http://aminet.net/text/misc/OneLine_MUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-18</sub> | Unknown | 2290 | 2006-01-01 | 1.4.4 beta |
