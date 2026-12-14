@@ -2,7 +2,7 @@
 | :-------  | :---------------- | :------------------- | :------ | :------ | --------: | :--------- | :------ |
 | A-Max II v2.53 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#a-max-ii-v2-53-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#a-max-ii-v2-53-average)</sup><br><sub>2026-12-14</sub> | Unknown | | | Unknown |
 | A-Max II v2.56 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#a-max-ii-v2-56-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#a-max-ii-v2-56-average)</sup><br><sub>2026-12-14</sub> | Unknown | | | Unknown |
-| A-Max IV v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#a-max-iv-v4-0-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | | | Unknown |
+| A-Max IV v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#a-max-iv-v4-0-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#a-max-iv-v4-0-average)</sup><br><sub>2026-12-14</sub> | Unknown | | | Unknown |
 | A-Max IV v4.0 1993 ReadySoft WB emulator | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#a-max-iv-v4-0-1993-readysoft-wb-emulator-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | | | Unknown |
 | [A-Start09](http://aminet.net/util/wb/A-Start09.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-28</sub> | Unknown | 12052 | 1996-07-07 | Unknown |
 | [A-UA](http://aminet.net/comm/ambos/A-UA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-a-ua-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | 10682 | 1996-01-20 | 1.3 DEMO |
