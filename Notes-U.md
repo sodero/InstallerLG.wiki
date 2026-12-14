@@ -76,6 +76,10 @@ UpdateNewIcon_V1.0/Install, InstallerLG 0092bb1. Commodore's Installer ran the s
 
 UpdateNewIcon_V1.2/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="comm-www-urltools-novice"></a>UrlTools · Novice
+
+urltools/Install_UrlTools, InstallerLG 65fa058. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/UrlTools (dir ----rwed); only in B System:Fonts/UrlTools/8 (2440 bytes ----rwed).
+
 ### <a name="misc-emu-uae-app_015-novice"></a>uae-app_015 · Novice
 
 uae-app/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

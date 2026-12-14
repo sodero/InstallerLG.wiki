@@ -31,7 +31,7 @@
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#util-wb-updatenewicon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2531 | 1999-02-09 | 1.1 |
 | Upper Disk Tools v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Upper Disk Tools v1.01 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2505 | 1997-09-13 | UrlTools Version 1.00 |
+| [UrlTools](http://aminet.net/comm/www/UrlTools.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-U#comm-www-urltools-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 2505 | 1997-09-13 | UrlTools Version 1.00 |
 | [u64ctl](http://aminet.net/comm/misc/u64ctl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2253 | 2026-10-31 | 0.5.0 |
 | [uade](http://aminet.net/mus/play/uade.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-07</sub> | Unknown | 3509 | 2012-08-26 | 2.13r8 |
 | [uae-app_015](http://aminet.net/misc/emu/uae-app_015.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#misc-emu-uae-app_015-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3917 | 1999-04-26 | Unknown |
