@@ -34,7 +34,7 @@
 | [kesc](http://aminet.net/util/boot/kesc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 1.273 |
 | [kl3up](http://aminet.net/disk/cdrom/kl3up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#disk-cdrom-kl3up-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [klondikeadpt25](http://aminet.net/game/think/klondikeadpt25.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-think-klondikeadpt25-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2.5 |
-| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.0 |
+| [klondikeprefs](http://aminet.net/game/think/klondikeprefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-think-klondikeprefs-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | [klystrack_tnplug](http://aminet.net/mus/play/klystrack_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#mus-play-klystrack_tnplug-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.2 |
 | [kms20](http://aminet.net/comm/ums/kms20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown |
 | [ksmED](http://aminet.net/comm/irc/ksmED.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#comm-irc-ksmed-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2.2 (18.06.00) Final |
