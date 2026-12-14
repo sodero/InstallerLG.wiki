@@ -76,6 +76,10 @@ PP71B_68020/Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
 Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
+### <a name="text-dtp-ppage4-41updt-novice"></a>PPAGE4-41UPDT · Novice
+
+PPage4.1 Upgrade, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-ppaint-ppaint7_update-novice"></a>PPaint7_Update · Novice
 
 PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing installed.
