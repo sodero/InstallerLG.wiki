@@ -438,7 +438,7 @@
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 7901 | 1997-10-03 | Unknown |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2742 | 1996-04-09 | 1.0 |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-mail-aminetrct-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 7730 | 1998-07-18 | Unknown |
-| [AmisED](http://aminet.net/text/edit/AmisED.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 10866 | 2000-05-03 | 1.30 |
+| [AmisED](http://aminet.net/text/edit/AmisED.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 10866 | 2000-05-03 | 1.30 |
 | [AmithlonUpdate](http://aminet.net/misc/emu/AmithlonUpdate.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-emu-amithlonupdate-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 6825 | 2004-03-08 | Unknown |
 | [Amitory10](http://aminet.net/comm/net/Amitory10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amitory10-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 10632 | 1999-08-31 | Unknown |
 | [AmosMultiEnv11](http://aminet.net/dev/amos/AmosMultiEnv11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-amos-amosmultienv11-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2195 | 1994-03-22 | Unknown |
