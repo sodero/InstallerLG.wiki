@@ -127,7 +127,7 @@
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-dir-rushpch2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1882 | 1994-01-25 | Unknown |
 | [r](http://aminet.net/util/cli/r.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 4550 | 2009-03-29 | 3.11 |
 | [ra](http://aminet.net/util/libs/ra.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2655 | 2001-03-24 | Unknown |
-| [racer](http://aminet.net/game/race/racer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 8315 | 1997-02-21 | Unknown |
+| [racer](http://aminet.net/game/race/racer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 8315 | 1997-02-21 | Unknown |
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#game-race-racer_up-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 6616 | 1997-03-19 | Unknown |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1943 | 1998-12-22 | 2.0 |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-08</sub> | Unknown | 2436 | 1995-11-19 | Unknown |
