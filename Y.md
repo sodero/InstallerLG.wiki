@@ -20,5 +20,5 @@
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2364 | 1998-07-25 | 2.4 |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 2535 | 2016-08-18 | 2.4 |
 | [yamexpansion](http://aminet.net/comm/yam/yamexpansion.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-yam-yamexpansion-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7037 | 1999-12-14 | Unknown |
-| [yp](http://aminet.net/gfx/show/yp.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2993 | 1998-08-27 | Unknown |
+| [yp](http://aminet.net/gfx/show/yp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2993 | 1998-08-27 | Unknown |
 | [yuadmin](http://aminet.net/comm/mail/yuadmin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-mail-yuadmin-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2211 | 1996-09-11 | v1.0 |
