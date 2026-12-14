@@ -16,6 +16,10 @@ MultiView/Install MultiView, InstallerLG 65fa058. Both end alike with nothing in
 
 MultiView/Install, InstallerLG d6bb9f9. PASS by design. The package has no Prefs drawer, and line 1338 copies it with (copyfiles (source "Prefs/") (all) (optional nofail) ...). Commodore's Installer 43.3 stops there with "COPYFILES: Problem with source file/drawer "Prefs/"": it stops on every missing (source), with or without nofail (a probe on the rig). InstallerLG skips that copy, as nofail asks, and goes on, so only it copies MultiView.guide to Help: (only in B System:Locale/Help/MultiView.guide, the only difference). Then it stops at line 1374, where a copy without nofail misses Docs/english/MultiViewPrefs.guide (seen with d4ad6bc), an error Commodore's would stop on too. InstallerLG skips a missing (source) with nofail on purpose (decision 2026-12-08).
 
+### <a name="util-sys-2b_mv_os2-average"></a>2b_mv_os2 · Average
+
+MultiView/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Locale/Help/MultiView.guide (40385 bytes ----rwed).
+
 ### <a name="misc-sci-3d_stars-novice"></a>3D_Stars · Novice
 
 3DStars_Install/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:3DStars.info" in line 111.".
