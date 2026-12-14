@@ -13,7 +13,7 @@
 | [HMAX200e](http://aminet.net/comm/maxs/HMAX200e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-maxs-hmax200e-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1755 | 1996-08-03 | 2.00 |
 | [HP-Cheat](http://aminet.net/game/hint/HP-Cheat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2053 | 1996-08-02 | Unknown |
 | [HP_Control_ita](http://aminet.net/text/print/HP_Control_ita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1747 | 1996-06-24 | Unknown |
-| [HQMM](http://aminet.net/game/edit/HQMM.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2413 | 1994-06-02 | 1.14 |
+| [HQMM](http://aminet.net/game/edit/HQMM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 2413 | 1994-06-02 | 1.14 |
 | [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4068 | 2012-02-17 | 46.00 demo (24.09.11) |
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3865 | 2012-02-17 | 46.00 demo (24.09.11) |
 | [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3680 | 2012-02-17 | 46.00 demo (24.09.11) |
