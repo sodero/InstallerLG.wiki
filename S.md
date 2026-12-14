@@ -336,7 +336,7 @@
 | [SuperToto_New](http://aminet.net/util/misc/SuperToto_New.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2544 | 2001-01-31 | SuperToto_New Demo Version 1.9.3 |
 | Surf Squirrel Interface 2.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Surf Squirrel Interface v2.03 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#gfx-misc-svii-1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1764 | 1999-07-02 | Unknown |
+| [SvII-1](http://aminet.net/gfx/misc/SvII-1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-misc-svii-1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1764 | 1999-07-02 | Unknown |
 | [SvII-6](http://aminet.net/gfx/misc/SvII-6.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1696 | 1999-07-02 | Unknown |
 | [SvII-UX](http://aminet.net/gfx/misc/SvII-UX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1671 | 1998-08-24 | Unknown |
 | [SvIV-1](http://aminet.net/gfx/misc/SvIV-1.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-S#gfx-misc-sviv-1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2075 | 2002-07-25 | Unknown |
