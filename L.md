@@ -40,7 +40,7 @@
 | [Lib-Install](http://aminet.net/dev/misc/Lib-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-misc-lib-install-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2395 | 1997-12-14 | 43.0 |
 | [Liga05-06](http://aminet.net/game/data/Liga05-06.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-data-liga05-06-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2655 | 2006-04-13 | April 2006 |
 | [Liga2002-03](http://aminet.net/game/data/Liga2002-03.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-data-liga2002-03-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2219 | 2003-02-01 | 31-01-2003 |
-| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2209 | 2004-02-29 | 22-02-2003 |
+| [Liga2003-04](http://aminet.net/game/data/Liga2003-04.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-data-liga2003-04-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2209 | 2004-02-29 | 22-02-2003 |
 | LightRAVE v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lightrave-v3-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [LightSocket](http://aminet.net/gfx/3d/LightSocket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2145 | 1997-01-04 | 1.2 |
 | LightWave v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
