@@ -189,7 +189,7 @@
 | [SimpleFTP](http://aminet.net/comm/tcp/SimpleFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-simpleftp-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3834 | 2000-07-26 | 2.70 |
 | [SimpleFind3PL](http://aminet.net/util/dir/SimpleFind3PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-dir-simplefind3pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2004 | 2001-11-30 | 1.0 |
 | [SkandalfoCDP](http://aminet.net/disk/cdrom/SkandalfoCDP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#disk-cdrom-skandalfocdp-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2083 | 1997-12-24 | 1.7 |
-| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 2536 | 1998-10-21 | Unknown |
+| [Skimmer](http://aminet.net/util/misc/Skimmer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 2536 | 1998-10-21 | Unknown |
 | [SkinPatch](http://aminet.net/util/wb/SkinPatch.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 385 | 2026-12-07 | 1.5 |
 | SkinPatch.OS3.1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | SkinPatch.OS3.1.3 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
