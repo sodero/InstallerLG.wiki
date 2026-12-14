@@ -376,6 +376,10 @@ Both Installers stop at the same point with the same changes: the package's C/hU
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="text-edit-frexxed_v2a-novice"></a>FrexxEd_V2A · Novice
+
+frexxed/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:FrexxEd/bin.info (2811 bytes ----rwed); only in A Work:FrexxEd/Bin/.info (2811 bytes ----rwed); only in B Work:FrexxEd/FPL.info (2811 bytes ----rwed); only in A Work:FrexxEd/FPL/.info (2811 bytes ----rwed); changed Work:FrexxEd/Fred (protection --p-rwed -> --p-----); changed Work:FrexxEd/Freds (protection -s--rwed -> -s------); only in B Work:FrexxEd/icons.info (2811 bytes ----rwed); only in A Work:FrexxEd/icons/.info (2811 bytes ----rwed); only in B Work:FrexxEd/rexx.info (2811 bytes ----rwed); only in A Work:FrexxEd/Rexx/.info (2811 bytes ----rwed).
+
 ### <a name="util-wb-fullpalettehu-novice"></a>FullPaletteHU · Novice
 
 FullPalette/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FPPrefs" in line 241.".
