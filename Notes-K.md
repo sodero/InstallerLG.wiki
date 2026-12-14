@@ -44,6 +44,10 @@ KingFisher-Distribution/Install-KingFisher, InstallerLG 570290d. Both end alike 
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REKO01:" in line 47.".
 
+### <a name="biz-misc-konto-novice"></a>Konto · Novice
+
+konto/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="comm-irc-kuangeleven3gm-novice"></a>KuangEleven3Gm · Novice
 
 Kuang Eleven 3/Install Kuang Eleven, InstallerLG 45635d4. Both end alike with nothing installed.

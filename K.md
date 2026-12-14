@@ -25,7 +25,7 @@
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2813 | 1998-03-25 | 1.16 |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2191 | 1999-12-04 | 1.12 |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2304 | 2000-10-29 | 1.14 |
-| [Konto](http://aminet.net/biz/misc/Konto.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-18</sub> | Unknown | 2323 | 2000-06-28 | 3.1 |
+| [Konto](http://aminet.net/biz/misc/Konto.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#biz-misc-konto-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-18</sub> | Unknown | 2323 | 2000-06-28 | 3.1 |
 | [KuangEleven3Gm](http://aminet.net/comm/irc/KuangEleven3Gm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#comm-irc-kuangeleven3gm-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2503 | 1999-01-06 | 3.0 |
 | [kcx25a_ok](http://aminet.net/util/cdity/kcx25a_ok.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#util-cdity-kcx25a_ok-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2280 | 1993-07-03 | Unknown |
 | [keen4](http://aminet.net/game/jump/keen4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-jump-keen4-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 806 | 2026-10-01 | 0.1.0 |
