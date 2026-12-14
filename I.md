@@ -11,7 +11,7 @@
 | [IBrowse1.x-1.22-68020](http://aminet.net/comm/www/IBrowse1.x-1.22-68020.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2821 | 2017-09-10 | 1.22 |
 | [IBrowse112a-00](http://aminet.net/comm/www/IBrowse112a-00.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2295 | 1997-06-24 | 1.12a |
 | [IBrowse112a-20](http://aminet.net/comm/www/IBrowse112a-20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2331 | 1997-06-24 | 1.12a |
-| [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2432 | 2002-01-27 | 1.8 |
+| [IBrowse2.2PL](http://aminet.net/comm/www/IBrowse2.2PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#comm-www-ibrowse2-2pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2432 | 2002-01-27 | 1.8 |
 | IBrowse2.3-Documentation | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#ibrowse2-3-documentation-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-04-22</sub> | Unknown | | | Unknown |
 | [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2321 | 1998-04-07 | Unknown |
