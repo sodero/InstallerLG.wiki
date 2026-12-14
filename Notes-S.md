@@ -620,6 +620,10 @@ SMail/install-smail, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 smbconnect/Install-smbconnect, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-cnet-sn_aul11-novice"></a>sn_aul11 · Novice
+
+SN_AutoUL/Install_AutoUL, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_AutoUL" in line 24.".
+
 ### <a name="comm-cnet-sn_xft12-novice"></a>sn_xft12 · Novice
 
 SN_XFerTracker/Install_XFT, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_XFerTracker" in line 33.".
