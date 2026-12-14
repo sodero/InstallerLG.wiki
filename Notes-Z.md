@@ -12,6 +12,10 @@ Zune68/Install, InstallerLG de3896e. Both finish (rc 0) but leave different resu
 
 Zune68/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:System/MUI/Zune68/Install.log (content 13000 -> 13054 bytes).
 
+### <a name="zune68-os3-20261122b5-novice"></a>Zune68.OS3.20261122b5 · Novice
+
+Zune68/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes).
+
 ### <a name="dev-lib-zlib125-novice"></a>zlib125 · Novice
 
 zlib125/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
