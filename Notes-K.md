@@ -14,7 +14,7 @@ KFCDProV2.5/KFCDPro_Installer, InstallerLG de3896e. Both finish (rc 0) but leave
 
 ### <a name="gfx-fract-kfrac50-syntax"></a>KFrac50 · Syntax
 
-Install_KFracPlus.script line 19: Undefined function, at the top level so always executed at 'dirs'.
+Install_KFracPlus.script line 19: (dirs) stands at the top level, outside the (copyfiles) it belongs to, which is closed before it, so it is a call of an unknown function, always executed. Commodore's Installer 44.10 stops there too when run ("Executing non-function in line 19", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
 
 ### <a name="gfx-fract-kfrac50-novice"></a>KFrac50 · Novice
 
