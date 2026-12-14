@@ -26,7 +26,7 @@
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 1955 | 1998-05-16 | Unknown |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2537 | 1994-07-30 | Unknown |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#biz-dbase-quickfile_3-27-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2274 | 2001-05-20 | V3.27 |
-| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2986 | 2001-03-15 | 1.4a |
+| [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2986 | 2001-03-15 | 1.4a |
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-30</sub> | Unknown | 2295 | 1997-09-04 | 1.0 |
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2165 | 1995-09-03 | Unknown |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2410 | 1993-12-03 | Unknown |
