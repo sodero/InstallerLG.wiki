@@ -108,6 +108,10 @@ LumiFTP/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Com
 
 LumiGram/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="util-crypt-lumipass-novice"></a>LumiPass · Novice
+
+LumiPass/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
+
 ### <a name="comm-misc-lumiweather-novice"></a>LumiWeather · Novice
 
 LumiWeather/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
