@@ -9,7 +9,7 @@
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2280 | 1995-09-09 | Unknown |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 7459 | 2016-04-29 | V3 B100 |
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3905 | 1996-07-26 | Unknown |
-| [VS122](http://aminet.net/util/misc/VS122.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2645 | 1994-12-16 | Unknown |
+| [VS122](http://aminet.net/util/misc/VS122.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-misc-vs122-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 2645 | 1994-12-16 | Unknown |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2035 | 1995-11-03 | Unknown |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2505 | 1997-11-10 | 3.0 |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2036 | 1996-02-10 | Unknown |
