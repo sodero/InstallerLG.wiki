@@ -14,7 +14,7 @@
 | DCTV v1.1c | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dctv-v1-1c-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2640 | 2026-10-05 | 1.10 |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | Unknown | Unknown | PASS<br><sub>2020-02-05</sub> | Unknown | | | Unknown |
-| [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2258 | 1995-04-11 | Unknown |
+| [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-dcupdate1-2-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2258 | 1995-04-11 | Unknown |
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2065 | 1995-01-29 | Unknown |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-ddaemonkey-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2490 | 2004-02-22 | Unknown |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 654 | 2026-10-07 | Unknown |

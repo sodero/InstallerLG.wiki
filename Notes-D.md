@@ -24,6 +24,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:DCTV/DCTV.info (content 1158 -> 1154 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="game-misc-dcupdate1-2-novice"></a>DCUpdate1.2 · Novice
+
+DC-Update/Update-DC, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ddaemonkey-novice"></a>DDaemonKey · Novice
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
