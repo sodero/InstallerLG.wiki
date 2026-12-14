@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 00:33</title>
-<desc id="d">Novice: 4,405 PASS, 2 FAIL, 13 N/A, 476 Unknown. Average: 916 PASS, 0 FAIL, 12 N/A, 3,968 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,884 Unknown. 27 tests/h (up from 18), success rate 99.9% (down from 100%), 1 hour to 2026-12-15 00:27. Latest results: HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-15 00:27; HWP_RapaGUI_2.2 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:23; GALer21 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 00:16; AM9509_3b (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 00:13; FrexxEd_V2A (version 2.0, Unknown), Novice, FAIL, 2026-12-15 00:12; AM9509_2 (version Unknown, Unknown), Average, PASS, 2026-12-15 00:11; GCBPlaner400 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:08; AM9508_2 (version Unknown, Unknown), Average, PASS, 2026-12-15 00:04; Lex_Demo (version 1.0 DEMO, Unknown), Novice, PASS, 2026-12-14 23:58; kms20 (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:55.</desc>
+<desc id="d">Novice: 4,405 PASS, 2 FAIL, 13 N/A, 476 Unknown. Average: 917 PASS, 0 FAIL, 12 N/A, 3,967 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,884 Unknown. 27 tests/h (up from 19), success rate 99.9% (down from 100%), 1 hour to 2026-12-15 00:27. Latest results: HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-15 00:27; HWP_RapaGUI_2.2 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:23; GALer21 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 00:16; AM9509_3b (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 00:13; FrexxEd_V2A (version 2.0, Unknown), Novice, FAIL, 2026-12-15 00:12; AM9509_2 (version Unknown, Unknown), Average, PASS, 2026-12-15 00:11; GCBPlaner400 (version Unknown, Unknown), Novice, PASS, 2026-12-15 00:08; AM9508_2 (version Unknown, Unknown), Average, PASS, 2026-12-15 00:04; Lex_Demo (version 1.0 DEMO, Unknown), Novice, PASS, 2026-12-14 23:58; kms20 (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:55.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -52,15 +52,15 @@
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
 <text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">476</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
-<rect x="100.0" y="164" width="63.0" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="164" width="63.1" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>
-<rect x="165.0" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="169.0" y="164" width="272.0" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="177.0" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">81%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">916</text>
+<rect x="165.1" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="169.1" y="164" width="271.9" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="177.1" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">81%</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">917</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,968</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,967</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
