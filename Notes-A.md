@@ -204,6 +204,10 @@ Levels/Install, InstallerLG 0812e2e. The script copies into Work:Levels, a drawe
 
 ASCIITable/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="dev-asm-asm-one-novice"></a>ASM-One · Novice
+
+Install ASM-One V1.48, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="asm-one-v1-15-1993-03-11-the-flame-arrows-novice"></a>ASM-One v1.15 (1993-03-11)(The Flame Arrows) · Novice
 
 Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installed.
