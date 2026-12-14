@@ -173,7 +173,7 @@
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-dbase-intuidex22-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2457 | 1995-07-27 | Unknown |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 2175 | 2020-04-12 | 16.3 |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2321 | 1997-06-06 | 1.6 |
-| [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2080 | 1999-08-31 | Unknown |
+| [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 2080 | 1999-08-31 | Unknown |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2434 | 1998-12-14 | 2.12 |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 2237 | 2000-10-29 | 1.14 |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2250 | 1996-11-11 | 2.5a |
