@@ -144,7 +144,7 @@
 | [grepppc](http://aminet.net/text/misc/grepppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2156 | 2005-03-28 | 3.0 |
 | [gs2000AGAfix](http://aminet.net/game/patch/gs2000AGAfix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-patch-gs2000agafix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2474 | 2018-04-17 | 1.0 |
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2271 | 2005-02-18 | 2.3 |
-| [guardamy](http://aminet.net/comm/www/guardamy.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2871 | 2000-02-21 | Unknown |
+| [guardamy](http://aminet.net/comm/www/guardamy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 2871 | 2000-02-21 | Unknown |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2150 | 1996-06-13 | Unknown |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-guideformat-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2156 | 1997-01-18 | Unknown |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2132 | 1994-07-14 | Unknown |
