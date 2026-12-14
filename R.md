@@ -48,7 +48,7 @@
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2235 | 1996-10-14 | Unknown |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2126 | 1995-05-16 | Unknown |
 | [Reccoon-Eval](http://aminet.net/comm/bbs/Reccoon-Eval.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-bbs-reccoon-eval-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2079 | 1996-06-21 | 0.67 |
-| [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1835 | 2002-08-04 | 1.0 |
+| [RecoverDel1.2P](http://aminet.net/util/dopus/RecoverDel1.2P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-dopus-recoverdel1-2p-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1835 | 2002-08-04 | 1.0 |
 | [RedEthItaCat](http://aminet.net/comm/net/RedEthItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2425 | 2021-01-19 | 1.5 |
 | Reflections v3.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#reflections-v3-05-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Reflections v3.06 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#reflections-v3-06-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
