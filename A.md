@@ -364,7 +364,7 @@
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8927 | 2001-08-01 | 2.98 |
 | [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-ambos-update-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 8599 | 2001-07-29 | AmBoS 2.98 |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amftp191-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 17278 | 2000-09-19 | Unknown |
-| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-A#comm-tcp-amfinger1-5-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 12931 | 1998-04-12 | 1.5 |
+| [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amfinger1-5-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 12931 | 1998-04-12 | 1.5 |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 9182 | 1999-06-27 | 1.75 |
 | [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 2474 | 1997-09-17 | Unknown |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-term-amterm11-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 9187 | 1997-02-06 | Unknown |

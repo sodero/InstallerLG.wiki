@@ -616,7 +616,7 @@ AmFTP/Install_AmFTP, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 ### <a name="comm-tcp-amfinger1-5-novice"></a>AmFinger1.5 · Novice
 
-Install_AmFinger, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Rig:pkg.info (2811 bytes ----rwed). Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 178.".
+Install_AmFinger, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 178.".
 
 ### <a name="comm-term-amterm11-novice"></a>AmTerm11 · Novice
 
