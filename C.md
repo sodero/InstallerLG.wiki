@@ -43,7 +43,7 @@
 | CNet Pro v3.05c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-c-cprfix-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2324 | 2000-05-14 | 1.1 (13.05.00) |
 | [CP](http://aminet.net/misc/kids/CP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8207 | 1998-04-19 | Unknown |
-| [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 7758 | 2015-03-27 | 3.1 |
+| [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-media-cs-scsi-tools-31-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 7758 | 2015-03-27 | 3.1 |
 | [CV101](http://aminet.net/util/boot/CV101.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2106 | 1995-08-14 | 1.01 |
 | [CVert](http://aminet.net/comm/irc/CVert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2256 | 2002-11-06 | 2.2 (03.11.02) |
 | CacheCDFS v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
