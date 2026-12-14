@@ -236,6 +236,10 @@ GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing install
 
 Was FAIL (2020-07-30): InstallerLG then refused a (choices) embedded in (prompt). Fixed in InstallerLG 28d9774 (2026-12-06): an option nested in another applies to the command around it, as in Commodore's Installer. The archive is gone from Aminet, so it can't be rerun. Unknown (the user's decision, 2026-12-13).
 
+### <a name="util-misc-gpatch-novice"></a>gpatch · Novice
+
+GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="game-role-graal2a-novice"></a>graal2a · Novice
 
 HD_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert disk GRAAL 2.3 - Disk A:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-105629-pkg-commodore and 20261210-105811-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
