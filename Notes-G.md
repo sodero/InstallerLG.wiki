@@ -184,6 +184,10 @@ GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG d4ad6bc. Both end al
 
 GolDICE/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
 
+### <a name="text-edit-golddock-novice"></a>GoldDock · Novice
+
+GoldDock/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="biz-misc-golem-syntax"></a>Golem · Syntax
 
 Rozpakuj line 215: one ')' too many. The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
