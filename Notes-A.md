@@ -720,6 +720,10 @@ Install_AmiWinSASC, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.".
 
+### <a name="comm-tcp-aminetftp-novice"></a>AminetFTP · Novice
+
+AminetFTP/AminetFTPInstall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetFTP.yam" in line 79.".
+
 ### <a name="comm-mail-aminetrct-novice"></a>AminetRct · Novice
 
 AminetRctInstall, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetRct.yam" in line 60.".
