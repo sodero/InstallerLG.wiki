@@ -153,7 +153,7 @@
 | [MagicNumbers](http://aminet.net/game/think/MagicNumbers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2149 | 2001-12-06 | 1.4 |
 | [MagicReader](http://aminet.net/comm/mail/MagicReader.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-magicreader-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 2004 | 1998-09-18 | 0.46 |
 | [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2152 | 1995-12-16 | Unknown |
-| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2278 | 1997-02-06 | Unknown |
+| [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-magnificad12-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2278 | 1997-02-06 | Unknown |
 | [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-dopus-magnum_opus31a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2182 | 1998-12-04 | 3.1a |
 | [Magyar](http://aminet.net/util/sys/Magyar.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2672 | 1996-06-14 | 1.2 |
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2780 | 2001-10-27 | 1.2 (27.08.01) |
