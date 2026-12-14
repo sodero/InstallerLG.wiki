@@ -71,7 +71,7 @@
 | [Text](http://aminet.net/comm/irc/Text.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2446 | 2003-11-09 | 3.6 |
 | [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2062 | 1997-09-17 | 4.03 (10.09.97) |
 | [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-09-29</sub> | Unknown | 2451 | 2001-10-07 | 2.22b |
-| [Textloader](http://aminet.net/text/edit/Textloader.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-26</sub> | Unknown | 2598 | 2005-02-14 | Unknown |
+| [Textloader](http://aminet.net/text/edit/Textloader.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-edit-textloader-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | 2598 | 2005-02-14 | Unknown |
 | [Textra120](http://aminet.net/text/edit/Textra120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2300 | 2020-12-16 | 1.20 |
 | [Textra16](http://aminet.net/text/edit/Textra16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2284 | 1995-02-10 | Unknown |
 | [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2183 | 1995-05-08 | Unknown |
