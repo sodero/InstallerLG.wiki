@@ -15,7 +15,7 @@
 | A4091 SCSI Controller Install Disk Commodore 1993 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#a4091-scsi-controller-install-disk-commodore-1993-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [A4K_Atapi_Deu](http://aminet.net/driver/media/A4K_Atapi_Deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 10442 | 1997-12-24 | Unknown |
 | [A4K_Atapi_Ita](http://aminet.net/driver/media/A4K_Atapi_Ita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 10532 | 1997-12-24 | Unknown |
-| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-19</sub> | Unknown | 12256 | 1998-12-27 | 4.2 Release |
+| [AAA_MegaBook](http://aminet.net/biz/dbase/AAA_MegaBook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | 12256 | 1998-12-27 | 4.2 Release |
 | [AAText](http://aminet.net/util/wb/AAText.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1800 | 2026-11-15 | 0.47 |
 | AAText.OS3.0.45 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AA_30](http://aminet.net/biz/dbase/AA_30.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-19</sub> | Unknown | 12109 | 1997-02-07 | 3.0 (29.1.1997) |
