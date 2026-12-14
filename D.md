@@ -315,7 +315,7 @@
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2214 | 2020-11-19 | 40.40 (31.5.2002) |
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2115 | 1996-09-03 | 1.0 |
 | [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 7239 | 2007-04-29 | 1.5.12-1 |
-| [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 2845 | 1997-12-24 | Unknown |
+| [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 2845 | 1997-12-24 | Unknown |
 | dopus422 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dopus422-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3212 | 1997-10-01 | 2.403 |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dragonwarshd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2062 | 1998-06-10 | Unknown |
