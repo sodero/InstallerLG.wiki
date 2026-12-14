@@ -202,6 +202,10 @@ UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="biz-dbase-twst212221-novice"></a>Twst212221 · Novice
+
+UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-tyxx-novice"></a>TyxX · Novice
 
 TyxX1_1/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:TyxX" in line 26.".
