@@ -431,7 +431,7 @@
 | [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 2712 | 1999-11-28 | 1.1 |
 | [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 788 | 2006-11-26 | 1.3.2 |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2710 | 1994-01-05 | Unknown |
-| [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2529 | 1997-06-11 | Unknown |
+| [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2529 | 1997-06-11 | Unknown |
 | [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-bbs-mv-m132-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1839 | 1997-12-10 | 1.32 free |
 | [mw_demo](http://aminet.net/gfx/show/mw_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2116 | 1996-07-15 | Unknown |
 | [my_sfx_toolbar](http://aminet.net/mus/edit/my_sfx_toolbar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#mus-edit-my_sfx_toolbar-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2378 | 2005-03-14 | 1.0 |
