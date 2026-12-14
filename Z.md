@@ -21,7 +21,7 @@
 | [z_lib.m68k-amigaos](http://aminet.net/util/libs/z_lib.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2894 | 2023-06-30 | 2.1 |
 | [zapp_12](http://aminet.net/comm/bbs/zapp_12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2262 | 1999-08-12 | 1.2 |
 | [zbar](http://aminet.net/util/libs/zbar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3122 | 2012-04-10 | 1.1 (0.10) |
-| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 3284 | 2017-08-28 | 53.3 |
+| [zip_lib](http://aminet.net/util/libs/zip_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 3284 | 2017-08-28 | 53.3 |
 | [zlib125](http://aminet.net/dev/lib/zlib125.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#dev-lib-zlib125-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2765 | 2010-04-27 | 1.2.5 |
 | [zmakebas.i386-aros](http://aminet.net/util/conv/zmakebas.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2183 | 2022-02-13 | 1.6.1 |
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#comm-mail-zmime1_5-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2316 | 1997-02-11 | Unknown |
