@@ -72,7 +72,7 @@
 | [STFax31Upd](http://aminet.net/comm/misc/STFax31Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax31upd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2312 | 1998-01-22 | 3.1 |
 | [STFax32bUpd](http://aminet.net/comm/misc/STFax32bUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax32bupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2606 | 1998-05-02 | 3.2b |
 | [STFax33bUpd](http://aminet.net/comm/misc/STFax33bUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax33bupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2288 | 1998-07-08 | 3.3b |
-| [STFax34Upd](http://aminet.net/comm/misc/STFax34Upd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2356 | 1998-08-19 | 3.4 |
+| [STFax34Upd](http://aminet.net/comm/misc/STFax34Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax34upd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2356 | 1998-08-19 | 3.4 |
 | [STFax35Upd](http://aminet.net/comm/misc/STFax35Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax35upd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2285 | 1998-10-13 | 3.5 |
 | [STFax36Upd](http://aminet.net/comm/misc/STFax36Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax36upd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2365 | 1998-12-08 | 3.6 |
 | [STFax36bUpd](http://aminet.net/comm/misc/STFax36bUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2264 | 1998-12-12 | 3.6b |
