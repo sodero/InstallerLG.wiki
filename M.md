@@ -371,7 +371,7 @@
 | [meexchange](http://aminet.net/util/cdity/meexchange.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-cdity-meexchange-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2270 | 1999-06-20 | 3.0 |
 | [memake](http://aminet.net/dev/misc/memake.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-misc-memake-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2337 | 1997-02-01 | 2.0 |
 | [mereset](http://aminet.net/util/cdity/mereset.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2245 | 1999-06-20 | 3.2 |
-| [meridian](http://aminet.net/util/cdity/meridian.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-15</sub> | Unknown | 3779 | 2009-03-24 | 3.11 |
+| [meridian](http://aminet.net/util/cdity/meridian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 3779 | 2009-03-24 | 3.11 |
 | [messplus](http://aminet.net/comm/misc/messplus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-misc-messplus-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2549 | 1998-08-08 | 1.0 : voice messaging only (FAX |
 | [metalweb](http://aminet.net/comm/www/metalweb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3181 | 1999-04-30 | 3.0 |
 | [mewandel](http://aminet.net/util/cdity/mewandel.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2138 | 1999-06-21 | 2.4 |
