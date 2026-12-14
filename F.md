@@ -143,7 +143,7 @@
 | FlashMandelNG_OS4_5.3-30-dec-2024 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | FlashMandelNG_OS4_5.4_27-jul-2025 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [FlashMandelPL](http://aminet.net/gfx/fract/FlashMandelPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#gfx-fract-flashmandelpl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 7073 | 2002-01-27 | 1.0 |
-| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<sup>[*](Notes-F#gfx-fract-flashmandelwos-average)</sup><br><sub>2020-07-20</sub> | Unknown | 7811 | 2004-03-01 | 2.5 (15.02.2004) |
+| [FlashMandelWOS](http://aminet.net/gfx/fract/FlashMandelWOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-F#gfx-fract-flashmandelwos-average)</sup><br><sub>2020-07-20</sub> | Unknown | 7811 | 2004-03-01 | 2.5 (15.02.2004) |
 | [FlatPapillon_SKIN_1.4](http://aminet.net/pix/theme/FlatPapillon_SKIN_1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#pix-theme-flatpapillon_skin_1-4-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1073 | 2026-09-07 | 1.4 (2026-09-06) |
 | [FlexCat-2.18](http://aminet.net/dev/misc/FlexCat-2.18.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-25</sub> | Unknown | 3581 | 2016-04-28 | 2.18 |
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-misc-flexy-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2847 | 2004-06-06 | 1.4 |
