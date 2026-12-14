@@ -75,7 +75,7 @@
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2308 | 1999-09-16 | Unknown |
 | Wordworth v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v3.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
-| Wordworth v3.1SE | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | | | Unknown |
+| Wordworth v3.1SE | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
 | Wordworth v4SE (1995)(Digita) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v4SE (1995)(Digita)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Wordworth v5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
