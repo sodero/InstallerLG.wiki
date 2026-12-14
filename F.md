@@ -171,7 +171,7 @@
 | [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2386 | 2023-01-24 | 2.4 |
 | [Frogger-GUIItaCat](http://aminet.net/util/misc/Frogger-GUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 326 | 2026-11-09 | 1.0 |
 | [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2363 | 1996-09-17 | Unknown |
-| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 10006 | 1999-05-12 | 40.22 |
+| [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 10006 | 1999-05-12 | 40.22 |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-wb-fullpalettehu-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2123 | 2002-09-10 | Unknown |
 | Full_AmigaOS 3.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-irc-funfont2-3-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2285 | 1997-06-19 | 2.3 |
