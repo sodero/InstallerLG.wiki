@@ -152,6 +152,10 @@ Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodo
 
 AMidi/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="mus-play-amodplay-novice"></a>AModPlay · Novice
+
+amodplay/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AModPlay.guide" in line 136.".
+
 ### <a name="text-edit-ansi-draw_v097-novice"></a>ANSI-Draw_v097 · Novice
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
