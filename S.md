@@ -305,7 +305,7 @@
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3901 | 2015-06-03 | 3.1 |
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-board-strategoprefs-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2303 | 1998-03-21 | 1.9 |
 | [Streamer2ItaCat](http://aminet.net/comm/www/Streamer2ItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2537 | 2020-12-27 | 2.0 |
-| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 1998 | 1997-11-17 | 2.2 |
+| [StreamlineOS2](http://aminet.net/util/boot/StreamlineOS2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1998 | 1997-11-17 | 2.2 |
 | [StripFighterPatch](http://aminet.net/game/patch/StripFighterPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3363 | 2006-03-08 | 1.2 |
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-cdity-stroke-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2160 | 1998-08-01 | 1.2 |
 | Studio Printer Utility v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
