@@ -466,6 +466,10 @@ Naked 'nofail' and 'force'.
 
 MCDP/MCDP_Install, InstallerLG 0812e2e. Both finish (rc 0) and install the same files (MCDPlay with icon, panels, CDDB list and disk icons in SYS:Utilities, fonts in FONTS:) with the same protection bits. Only Commodore's Installer 43.3 writes System:Utilities/.info (564 bytes, ----rw-d): the destination is the askdir default "SYS:Utilities/" with a trailing slash and (infos), and Commodore's writes DEST.info, which is then Utilities/.info. InstallerLG strips the slash (src/file.c h_suffix), finds the existing SYS:Utilities.info and writes nothing (see ARTM2_04, LOCALE:HELP/).
 
+### <a name="comm-news-md2_14-novice"></a>md2_14 · Novice
+
+MicroDot-II-14/Install_MicroDot-II, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MicroDot21.4" in line 201.".
+
 ### <a name="comm-mail-md2v-novice"></a>md2v · Novice
 
 MD2V/Install_MD2V, InstallerLG 0092bb1. Both end alike with nothing installed.

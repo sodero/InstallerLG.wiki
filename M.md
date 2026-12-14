@@ -364,7 +364,7 @@
 | [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#disk-cdrom-mcdplay-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2619 | 1999-02-26 | Unknown |
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2209 | 1997-10-28 | Unknown |
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2858 | 1998-01-06 | Unknown |
-| [md2_14](http://aminet.net/comm/news/md2_14.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-09-15</sub> | Unknown | 6216 | 2019-04-21 | 1.4.4 |
+| [md2_14](http://aminet.net/comm/news/md2_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-news-md2_14-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2019-09-15</sub> | Unknown | 6216 | 2019-04-21 | 1.4.4 |
 | [md2v](http://aminet.net/comm/mail/md2v.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-md2v-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2026 | 2002-09-01 | 1.5 |
 | [meautostart](http://aminet.net/util/cdity/meautostart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-cdity-meautostart-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2291 | 1999-06-19 | 1.5 |
 | [medplayer_lib](http://aminet.net/util/libs/medplayer_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3272 | 2009-08-05 | 8.7 |
