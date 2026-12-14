@@ -20,6 +20,10 @@ Install VarIO, InstallerLG 9493985. Both end alike with nothing installed. Commo
 
 Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="misc-edu-verbes-novice"></a>Verbes · Novice
+
+Install_Verbes, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-cli-verscheck-syntax"></a>VersCheck · Syntax
 
 VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_release ...). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
