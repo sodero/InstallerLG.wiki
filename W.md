@@ -10,7 +10,7 @@
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-boot-wbstartupplus-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2619 | 1997-01-30 | Unknown |
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | PASS<sup>[*](Notes-W#misc-emu-whdlopener-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-W#misc-emu-whdlopener-novice)</sup> | N/A | N/A | 3689 | 2019-08-27 | 1.3 |
 | [WHDLoadMenu](http://aminet.net/util/misc/WHDLoadMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 7626 | 2024-03-10 | 1.9 |
-| [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 4919 | 2007-08-19 | 16.8 |
+| [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#dev-misc-whdload_dev-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 4919 | 2007-08-19 | 16.8 |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9647 | 2007-08-19 | 16.8 |
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2097 | 1995-04-23 | Unknown |
 | [WWBBS31](http://aminet.net/comm/bbs/WWBBS31.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2393 | 1995-07-24 | Unknown |

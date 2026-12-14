@@ -16,6 +16,10 @@ Install line 767: the (copyfiles) on line 677 is never closed; the parser of the
 
 It doesn't work with the original installer either but it doesn't complain and continues as if everything is SUCCESS. Fix sent to the developer. It will be fixed it in a later release. WHDLOpener/Install, InstallerLG de3896e. Commodore's Installer 43.3 finishes (rc 0); InstallerLG ends with Amiga rc 10. Both refuse the script: the parser of Commodore's Installer 43.3 rejects it too (see the Syntax note), so neither installs anything; only the return codes differ. N/A: no installer script of the package can run (the user's decision, 2026-12-12).
 
+### <a name="dev-misc-whdload_dev-novice"></a>WHDLoad_dev · Novice
+
+WHDLoad/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "whddump.i" in line 140.".
+
 ### <a name="comm-www-wwwworkbenchaw-novice"></a>WWWworkbenchAW · Novice
 
 WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
