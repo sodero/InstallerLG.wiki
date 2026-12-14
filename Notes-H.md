@@ -80,6 +80,10 @@ HB_4.40/HB.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 HunOpus/Install-HunOpus, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "HUNO-" in line 41.".
 
+### <a name="comm-mail-hurl-novice"></a>Hurl · Novice
+
+Hurl!/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "YAM:Rexx/" in line 53.".
+
 ### <a name="comm-bbs-hydrabbsu10-novice"></a>HydraBBSu10 · Novice
 
 HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran the script with line 41: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.

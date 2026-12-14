@@ -110,7 +110,7 @@
 | Humanoid v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HunOpus](http://aminet.net/util/dopus/HunOpus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dopus-hunopus-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2036 | 2000-08-25 | 0.1b |
 | [HuntnGather](http://aminet.net/util/dir/HuntnGather.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3356 | 2021-12-10 | 1.7.7 |
-| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-01</sub> | Unknown | 2161 | 1999-06-01 | 2.15 |
+| [Hurl](http://aminet.net/comm/mail/Hurl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-mail-hurl-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 2161 | 1999-06-01 | 2.15 |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2833 | 1999-08-18 | 1.10 |
 | [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu10-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1909 | 1999-08-18 | 1.10 |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu11-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1861 | 1999-09-01 | 1.11 |
