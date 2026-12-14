@@ -83,7 +83,7 @@
 | PageStream v2.2 Hot Links | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Pagesetter III v3.1 1992 Gold Disk Inc. AGA Disk 3 of 3 Install | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 2481 | 2000-07-03 | 1.8 |
-| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2176 | 1999-04-13 | 1.0 |
+| [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2176 | 1999-04-13 | 1.0 |
 | [PalomaFE](http://aminet.net/gfx/show/PalomaFE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2127 | 1998-09-22 | 1.0 |
 | [PalomaFEv2.1](http://aminet.net/gfx/show/PalomaFEv2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2080 | 1998-10-21 | 2.1 |
 | [PaperBox](http://aminet.net/gfx/3d/PaperBox.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 3472 | 2007-10-10 | 1.1 |
