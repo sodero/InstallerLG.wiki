@@ -582,6 +582,10 @@ Install-AXsh, InstallerLG 0092bb1. Both end alike with nothing installed. Commod
 
 A_SweepDir_1.05/A_Sweeper_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "HD1:A_Sweeper" in line 60.".
 
+### <a name="text-bfont-aberdeenfonts-novice"></a>AberdeenFonts · Novice
+
+DWFfont_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
+
 ### <a name="dev-basic-aceimage-novice"></a>AceImage · Novice
 
 ACEimage/InstallACEimage, InstallerLG 2e47acd. Both end alike with nothing installed.

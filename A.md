@@ -338,7 +338,7 @@
 | [AXsh1_32](http://aminet.net/util/shell/AXsh1_32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-shell-axsh1_32-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8097 | 1996-02-27 | Unknown |
 | [AZap_v240](http://aminet.net/disk/moni/AZap_v240.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9506 | 1997-12-24 | Unknown |
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-think-a_sweeper_1-05-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 2591 | 2001-01-09 | 1.05ß |
-| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 11635 | 1994-06-03 | Unknown |
+| [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-bfont-aberdeenfonts-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 11635 | 1994-06-03 | Unknown |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 7783 | 2001-10-03 | 1.20 |
 | [AceImage](http://aminet.net/dev/basic/AceImage.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-basic-aceimage-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 11386 | 1997-09-17 | Unknown |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9656 | 1993-07-29 | Unknown |
