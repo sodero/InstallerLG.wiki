@@ -396,7 +396,7 @@
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mebbs-shellid100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1756 | 1995-06-20 | Unknown |
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1960 | 1996-10-15 | Unknown |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-dopus-show_opus5-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1969 | 1996-08-16 | Unknown |
-| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 3460 | 2013-01-04 | 1.0 |
+| [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 3460 | 2013-01-04 | 1.0 |
 | [showurl](http://aminet.net/comm/www/showurl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2879 | 2001-03-24 | Unknown |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2082 | 1997-04-02 | 1.3 |
 | [side12](http://aminet.net/game/think/side12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2315 | 1996-10-10 | Unknown |
