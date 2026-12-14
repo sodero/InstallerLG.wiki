@@ -45,7 +45,7 @@
 | [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_lfg33-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | 1898 | 1995-10-24 | Unknown |
 | [SN_MMa11](http://aminet.net/comm/cnet/SN_MMa11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_mma11-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | 1827 | 1995-10-24 | Unknown |
 | [SN_MRc11](http://aminet.net/comm/cnet/SN_MRc11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_mrc11-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-03</sub> | Unknown | 1854 | 1996-01-10 | Unknown |
-| [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 1832 | 1995-12-20 | Unknown |
+| [SN_RFI10](http://aminet.net/comm/cnet/SN_RFI10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_rfi10-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | 1832 | 1995-12-20 | Unknown |
 | [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 1897 | 1995-12-20 | Unknown |
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 1844 | 1995-10-24 | Unknown |
 | [SOpt](http://aminet.net/dev/basic/SOpt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2478 | 1997-09-17 | 2.28 |
