@@ -324,7 +324,7 @@
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 7535 | 1996-04-28 | 1.50 |
 | [dring](http://aminet.net/comm/misc/dring.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2571 | 2000-01-24 | 1.12 |
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101110-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2083 | 1997-01-14 | Unknown |
-| [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2061 | 1997-05-11 | Unknown |
+| [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101111-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2061 | 1997-05-11 | Unknown |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2103 | 1997-01-14 | Unknown |
 | [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2051 | 1997-05-11 | Unknown |
 | [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2084 | 1997-05-11 | Unknown |
