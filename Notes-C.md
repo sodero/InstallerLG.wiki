@@ -196,6 +196,10 @@ CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG 5f12afb. Both end ali
 
 chaospro/InstallCP, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Anims.info" in line 57.".
 
+### <a name="text-font-charmap-novice"></a>CharMap · Novice
+
+CharMap/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-chatwizard20-novice"></a>ChatWizard20 · Novice
 
 CHATWizard/CHATWizard-Install, InstallerLG 33c19ec. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Extras/CHATWizard" in line 408.".
