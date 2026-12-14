@@ -96,7 +96,7 @@
 | [ReportPlusMOS](http://aminet.net/util/misc/ReportPlusMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 13984 | 2026-11-03 | 8.72 |
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 22850 | 2026-10-31 | 8.72 |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 4348 | 2003-10-12 | Unknown |
-| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-26</sub> | Unknown | 2810 | 1997-04-03 | 3.13 |
+| [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | 2810 | 1997-04-03 | 3.13 |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-libs-reqtoolsusr-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 18948 | 1997-02-25 | Unknown |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 1853 | 1995-02-06 | Unknown |
 | [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 2715 | 2025-09-25 | V1.20 Release 1 |
