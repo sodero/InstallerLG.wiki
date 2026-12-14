@@ -72,6 +72,10 @@ ADHelp10/Install ADHelp, InstallerLG 65fa058. Both end alike and leave the same 
 
 Install_ADMail, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "ADMail.config" in line 353.".
 
+### <a name="comm-mail-admail-average"></a>ADMail · Average
+
+Install_ADMail, InstallerLG 43e727d. Both end alike and leave the same results.
+
 ### <a name="gfx-misc-adprorunner1_8-novice"></a>ADProRunner1_8 · Novice
 
 ADProRunner/Install ADProRunner, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.".
