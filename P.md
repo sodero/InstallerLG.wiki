@@ -94,7 +94,7 @@
 | [ParNFS](http://aminet.net/comm/net/ParNFS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2604 | 1995-11-17 | Unknown |
 | [PaybackUpdate7](http://aminet.net/game/actio/PaybackUpdate7.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3758 | 2002-01-07 | Unknown |
 | [PcdGui](http://aminet.net/gfx/show/PcdGui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2126 | 1995-05-31 | Unknown |
-| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | 2287 | 2020-04-04 | 1.2 |
+| [PegaseItaCat](http://aminet.net/mus/misc/PegaseItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-10</sub> | Unknown | 2287 | 2020-04-04 | 1.2 |
 | Personal Paint v6.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Personal Paint v6.1 (1994)(Cloanto) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Personal Paint v6.1 (1994)(Cloanto)(DE) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
