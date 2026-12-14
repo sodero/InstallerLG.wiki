@@ -74,7 +74,7 @@
 | HWP_hURL_2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2275 | 1997-12-18 | 1.04 |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2487 | 1999-02-02 | 3.2 |
-| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 3504 | 2004-01-13 | 0.33 |
+| [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 3504 | 2004-01-13 | 0.33 |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-patch-hd_lion_v_m-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1938 | 2001-03-24 | Unknown |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2399 | 1997-05-04 | 2.057 |
 | [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2125 | 1994-09-27 | Unknown |
