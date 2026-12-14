@@ -9,7 +9,7 @@
 | Oberon v3.2 | FAIL<sup>[*](Notes-O#oberon-v3-2-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | Oberon v3.2 1994 A L Disk 1 of 4 WB | FAIL<sup>[*](Notes-O#oberon-v3-2-1994-a-l-disk-1-of-4-wb-syntax)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [ObjArc14usr](http://aminet.net/util/arc/ObjArc14usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2618 | 1995-02-11 | Unknown |
-| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 2632 | 1995-01-18 | Unknown |
+| [ObjectArchive](http://aminet.net/util/arc/ObjectArchive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 2632 | 1995-01-18 | Unknown |
 | [ObjectView210](http://aminet.net/util/misc/ObjectView210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2606 | 1996-11-20 | Unknown |
 | [OboyWorms](http://aminet.net/game/data/OboyWorms.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 2278 | 1998-04-12 | Unknown |
 | [ObtainPens](http://aminet.net/util/wb/ObtainPens.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2471 | 1996-11-26 | 1.0 |
