@@ -143,7 +143,7 @@
 | [Abacus_FR](http://aminet.net/game/board/Abacus_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4063 | 2023-05-03 | 2.20 |
 | AccessX v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#accessx-v2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | AccuPoint - WACOM Edition v37.20 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#accupoint-wacom-edition-v37-20-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 530 | 2026-08-30 | 1.0 |
+| [ActionTextEditor](http://aminet.net/dev/mui/ActionTextEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 530 | 2026-08-30 | 1.0 |
 | Alpha Accounts v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#alpha-accounts-v1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Alpha Sound v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#alpha-sound-v1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [AmIRC_FR](http://aminet.net/comm/irc/AmIRC_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5062 | 2020-12-11 | 4.4 |
