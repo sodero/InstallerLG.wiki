@@ -472,6 +472,10 @@ StartupControl_V2.33/Install english, InstallerLG d4ad6bc. Both end alike and le
 
 StartupManager12/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-misc-stellwerk-novice"></a>Stellwerk · Novice
+
+stellwerk/Stellwerk_Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-wb-stopmenuupd-novice"></a>StopMenuUpd · Novice
 
 StopMenuUpdate/Update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
