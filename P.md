@@ -105,7 +105,7 @@
 | Personal Paint v6.4 1995 Cloanto Disk 2 of 2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [PetitChimiste](http://aminet.net/misc/sci/PetitChimiste.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-sci-petitchimiste-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2238 | 1998-11-03 | 2.1 |
 | [PhoneCall22](http://aminet.net/comm/misc/PhoneCall22.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2154 | 1996-01-29 | Unknown |
-| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2352 | 1993-06-03 | Unknown |
+| [PhoneList](http://aminet.net/biz/dbase/PhoneList.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#biz-dbase-phonelist-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2352 | 1993-06-03 | Unknown |
 | [Phonemaster](http://aminet.net/biz/dbase/Phonemaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2420 | 1997-04-14 | 5.57 |
 | [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 412 | 2026-05-01 | 47.1 |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-show-photofolio1_2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2252 | 1999-10-14 | Unknown |

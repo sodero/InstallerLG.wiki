@@ -142,6 +142,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="biz-dbase-phonelist-novice"></a>PhoneList · Novice
+
+PhoneList/install-pl, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
