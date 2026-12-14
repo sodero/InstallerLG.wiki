@@ -296,7 +296,7 @@
 | [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2152 | 2022-12-05 | 53.2 |
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-dtype-pnm_dt-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2730 | 2007-04-07 | 1.2 |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-show-pnmview_grf-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2198 | 1999-01-09 | 1.19 |
-| [polyed2](http://aminet.net/text/edit/polyed2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2153 | 1995-06-08 | Unknown |
+| [polyed2](http://aminet.net/text/edit/polyed2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2153 | 1995-06-08 | Unknown |
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1952 | 1995-09-21 | 1.29 |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2115 | 1998-03-26 | 1.25 (07.01.98) |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-populoushd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2042 | 1998-11-03 | Unknown |
