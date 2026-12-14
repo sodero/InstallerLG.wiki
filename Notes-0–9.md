@@ -43,3 +43,7 @@ HD_Install, InstallerLG 65fa058. Both end alike with nothing installed.
 ### <a name="comm-bbs-4dv292s-average"></a>4Dv292s · Average
 
 4D-Demo/4D-BBS Install, InstallerLG 65fa058. Both end alike and leave the same results.
+
+### <a name="driver-other-68060systemdisk-average"></a>68060systemdisk · Average
+
+Install English, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:68060-Tools/Docs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:68060-Tools/Docs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
