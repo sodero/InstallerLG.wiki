@@ -76,6 +76,10 @@ Install_ADMail, InstallerLG 0092bb1. Both end alike and leave the same results. 
 
 ADProRunner/Install ADProRunner, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.".
 
+### <a name="gfx-misc-adprorunner1_8-average"></a>ADProRunner1_8 · Average
+
+ADProRunner/Install ADProRunner, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="ae-powereffects-for-arteffect-novice"></a>AE PowerEffects for ArtEffect · Novice
 
 Install-Script, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Alien.pss" in line 30.".
