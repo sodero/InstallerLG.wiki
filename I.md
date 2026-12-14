@@ -171,7 +171,7 @@
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2218 | 1997-12-24 | Unknown |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 2472 | 1996-06-03 | Unknown |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-dbase-intuidex22-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2457 | 1995-07-27 | Unknown |
-| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2175 | 2020-04-12 | 16.3 |
+| [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 2175 | 2020-04-12 | 16.3 |
 | [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2321 | 1997-06-06 | 1.6 |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2080 | 1999-08-31 | Unknown |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2434 | 1998-12-14 | 2.12 |
