@@ -140,6 +140,10 @@ AmigaFighterSkin/Installer, InstallerLG 43e727d. Both finish (rc 0) but leave di
 
 Tools/MFS/MFS-install, InstallerLG de3896e. Both end alike and leave the same results.
 
+### <a name="afs-ami-filesafe-pro-v2-1-rev-14-03-average"></a>AFS - Ami-FileSafe Pro v2.1 Rev 14.03 · Average
+
+Tools/MFS/MFS-install, InstallerLG 43e727d. Both end alike and leave the same results.
+
 ### <a name="afs-ami-filesafe-pro-v2-2-rev-15-7-1995-08-16-fourth-level-developments-novice"></a>AFS - Ami-FileSafe Pro v2.2 Rev 15.7 (1995-08-16)(Fourth Level Developments) · Novice
 
 Tools/MFS/MFS-install, InstallerLG de3896e. Both end alike and leave the same results.
