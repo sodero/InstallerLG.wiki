@@ -240,7 +240,7 @@
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2283 | 1997-02-26 | 3.0 |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0a_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2279 | 1997-02-27 | 3.0a |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0b_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2182 | 1997-03-21 | 3.0b |
-| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2969 | 1995-10-31 | 1.7 |
+| [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2969 | 1995-10-31 | 1.7 |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2023 | 1997-06-30 | 1.6 |
 | [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1892 | 1997-06-30 | 1.7 |
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 6672 | 2020-10-11 | 1.11 |
