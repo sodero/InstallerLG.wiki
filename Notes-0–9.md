@@ -26,7 +26,7 @@ MultiView/deutsch/Install MultiView, InstallerLG 65fa058. Both end alike with no
 
 ### <a name="misc-sci-3d_stars-novice"></a>3D_Stars · Novice
 
-3DStars_Install/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:3DStars.info" in line 111.".
+3DStars_Install/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:3DStars.info" in line 111.".
 
 ### <a name="demo-aga-3ad_mus2-dms-novice"></a>3ad_mus2.dms · Novice
 
