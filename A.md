@@ -325,7 +325,7 @@
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-dtp-aw-filter11-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8888 | 2001-06-05 | 1.0 |
 | [AW2.20-Demo](http://aminet.net/text/dtp/AW2.20-Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 8135 | 2000-08-22 | 2.20 |
 | [AW2.20-Patch](http://aminet.net/text/dtp/AW2.20-Patch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-dtp-aw2-20-patch-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7116 | 2001-01-15 | 2.2 |
-| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6792 | 2001-11-24 | 2.2 |
+| [AW22-polski](http://aminet.net/text/dtp/AW22-polski.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-dtp-aw22-polski-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 6792 | 2001-11-24 | 2.2 |
 | [AWEBmailtoYAM](http://aminet.net/comm/tcp/AWEBmailtoYAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-awebmailtoyam-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2395 | 1996-10-04 | 2 |
 | [AWEBmailtoYAM](http://aminet.net/comm/www/AWEBmailtoYAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-awebmailtoyam-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2509 | 1996-11-24 | 2.1 |
 | [AWNP_2-39](http://aminet.net/dev/misc/AWNP_2-39.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
