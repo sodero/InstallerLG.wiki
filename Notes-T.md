@@ -56,6 +56,10 @@ DComment1.10p/DComment.Install, InstallerLG d4ad6bc. Both end alike with nothing
 
 mEGA-DLC/INSTALL, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 19: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="gfx-misc-tv-logo-novice"></a>TV-Logo · Novice
+
+TV-Logo/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DF0:" in line 148.".
+
 ### <a name="comm-tcp-tview1-3-10pl-novice"></a>TView1.3.10PL · Novice
 
 tview1.3.10pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TView.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TView.catalog (2406 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
