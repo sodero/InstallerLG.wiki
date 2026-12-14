@@ -486,7 +486,7 @@
 | [ArtStudioPro](http://aminet.net/gfx/misc/ArtStudioPro.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 8137 | 1998-03-13 | Unknown |
 | [ArtStudioUpd](http://aminet.net/gfx/misc/ArtStudioUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7527 | 1997-01-09 | Unknown |
 | [ArtStudioV1.0](http://aminet.net/gfx/misc/ArtStudioV1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8171 | 1996-11-01 | Unknown |
-| [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 3453 | 2000-05-30 | Unknown |
+| [AslPrefs](http://aminet.net/util/wb/AslPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 3453 | 2000-05-30 | Unknown |
 | [Assampler](http://aminet.net/mus/edit/Assampler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9865 | 1999-09-11 | 00.99 |
 | [AssignList](http://aminet.net/util/wb/AssignList.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-wb-assignlist-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2539 | 1996-04-16 | 1.51 |
 | [AssignPrefs](http://aminet.net/util/boot/AssignPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2395 | 1993-08-04 | Unknown |
