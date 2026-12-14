@@ -380,7 +380,7 @@
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2622 | 2002-05-24 | 2.18 beta |
 | [select18](http://aminet.net/util/cli/select18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2186 | 1997-07-29 | 1.8 |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2325 | 2001-01-24 | 40.18 |
-| [setcmd](http://aminet.net/util/shell/setcmd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 2559 | 2020-04-08 | 1.1.0 |
+| [setcmd](http://aminet.net/util/shell/setcmd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-shell-setcmd-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 2559 | 2020-04-08 | 1.1.0 |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3778 | 2007-08-23 | 0.14c |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2063 | 1998-01-22 | 1.0 |
 | [sfmv](http://aminet.net/gfx/misc/sfmv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-misc-sfmv-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1880 | 1996-11-24 | Unknown |

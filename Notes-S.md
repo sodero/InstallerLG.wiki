@@ -588,6 +588,10 @@ Install_6.55_Patch, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 Install-6.3-Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please Insert Disk 1 of the SAS/C Development System", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-150838-pkg-commodore and 20261210-151020-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="util-shell-setcmd-novice"></a>setcmd · Novice
+
+setcmd/Install_SetCmd, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-sfmv-novice"></a>sfmv · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SFMV:" in line 51.".
