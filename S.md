@@ -259,7 +259,7 @@
 | Star Driver Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-spread-staram_plan881-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 7923 | 2006-12-13 | 2.31 |
 | [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6176 | 2006-12-13 | 2.31 |
-| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 2405 | 2000-12-09 | Unknown |
+| [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 2405 | 2000-12-09 | Unknown |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2967 | 2007-04-01 | Unknown |
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2022-08-20</sub> | Unknown | | | Unknown |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2263 | 1999-10-20 | Unknown |
