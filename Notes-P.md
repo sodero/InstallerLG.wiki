@@ -116,6 +116,10 @@ Install-WWfilter, InstallerLG e467770. Both end alike with nothing installed. Co
 
 PaperBox Setup/Setup, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="gfx-show-pcdgui-novice"></a>PcdGui · Novice
+
+Install PcdGui, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/ixemul.library (128592 bytes ----rwed); changed System:Libs/reqtools.library (content 46148 -> 43628 bytes); only in B System:Prefs/Env-Archive/PcdGui.Prefs (824 bytes ----rwed); only in B ENV:PcdGui.Prefs (824 bytes ----rwed); only in B pkg:hpcdtoppm.000 (84352 bytes ----rwed); only in B pkg:hpcdtoppm.020 (76324 bytes ----rwed); only in B pkg:PhotoCDAGA (32684 bytes ----rwed); only in B pkg:ppm2AGA.000 (28588 bytes ----rwed); only in B pkg:ppm2AGA.020 (26028 bytes ----rwed); only in B pkg:ppmto24 (5416 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "PcdGui" in line 17.".
+
 ### <a name="personal-paint-v6-3-1994-cloanto-novice"></a>Personal Paint v6.3 (1994)(Cloanto) · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
