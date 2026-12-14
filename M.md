@@ -116,7 +116,7 @@
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#biz-misc-muibank1-62-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | 2854 | 1997-11-13 | 1.62 (28.10.97) |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-sys-muiexchangepl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2080 | 2001-02-23 | 1.0 |
 | [MUIFFR12](http://aminet.net/comm/fido/MUIFFR12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2004 | 1994-04-17 | Unknown |
-| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2163 | 2001-05-28 | 3.04 (26.05.2001) |
+| [MUIFontCatalog](http://aminet.net/text/dtp/MUIFontCatalog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#text-dtp-muifontcatalog-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2163 | 2001-05-28 | 3.04 (26.05.2001) |
 | [MUIFuzzyShadow](http://aminet.net/text/dtp/MUIFuzzyShadow.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2130 | 2001-05-28 | 1.04 (26.05.2001) |
 | [MUIMapparium_FR](http://aminet.net/misc/sci/MUIMapparium_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2039 | 2020-12-11 | 0.8 |
 | [MUIRequestStr](http://aminet.net/util/batch/MUIRequestStr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2142 | 2000-05-19 | 0.4 |

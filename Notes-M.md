@@ -140,6 +140,10 @@ MUIBank1.62/Installation, InstallerLG 75ed5d2. Both end alike with nothing insta
 
 muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="text-dtp-muifontcatalog-novice"></a>MUIFontCatalog · Novice
+
+MUIFontCatalog/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFontCatalog" in line 75.".
+
 ### <a name="util-wb-muisearch1-3pl-novice"></a>MUISearch1.3PL · Novice
 
 muisearch1.3pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "MUISearch.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/MUISearch.catalog (1128 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
