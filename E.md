@@ -110,7 +110,7 @@
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-misc-epiclexikonpa-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1933 | 1997-12-14 | Unknown |
 | [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1989 | 1994-11-18 | Unknown |
 | Epson ES-600C Install | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| [EqEd](http://aminet.net/misc/math/EqEd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2128 | 1996-06-27 | Unknown |
+| [EqEd](http://aminet.net/misc/math/EqEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-math-eqed-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2128 | 1996-06-27 | Unknown |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2136 | 1995-08-21 | 1.0 |
 | Essence Vol 1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#essence-vol-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | Essence Vol 2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#essence-vol-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
