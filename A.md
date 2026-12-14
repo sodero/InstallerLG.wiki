@@ -456,7 +456,7 @@
 | [AnimsAWeb](http://aminet.net/comm/www/AnimsAWeb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 14244 | 2006-05-26 | 1.00 |
 | [Antiword032b2](http://aminet.net/text/misc/Antiword032b2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 7070 | 2001-11-19 | 0.32 (05 Oct 2001) |
 | [AntyDresiarz0s](http://aminet.net/dev/blitz/AntyDresiarz0s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-blitz-antydresiarz0s-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 11113 | 2001-07-19 | Unknown |
-| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 11385 | 2001-07-19 | Unknown |
+| [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-blitz-antydresiarz1s-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 11385 | 2001-07-19 | Unknown |
 | [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 11514 | 2001-07-19 | Unknown |
 | [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 11655 | 2001-07-19 | Unknown |
 | [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 11709 | 2001-07-19 | Unknown |

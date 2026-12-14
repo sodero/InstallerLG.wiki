@@ -698,6 +698,10 @@ AnimGIF_Update/Install, InstallerLG 570290d. Both end alike with nothing install
 
 AntyDresiarz0/AD0/Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz0:MUZYKA" in line 27.".
 
+### <a name="dev-blitz-antydresiarz1s-novice"></a>AntyDresiarz1s · Novice
+
+AntyDresiarz1/FULL_SOURCE_CODE/AntyDresiarz1-1/Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz1-1:MUZYKA" in line 38.".
+
 ### <a name="comm-www-apache_1-3-33_os4-novice"></a>Apache_1.3.33_OS4 · Novice
 
 Apache-1.3.33_php5/Install_Apache, InstallerLG 45635d4. Both end alike with nothing installed.
