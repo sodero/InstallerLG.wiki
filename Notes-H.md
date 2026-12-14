@@ -168,6 +168,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 hsc/hsc-Tschak, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-hyper-hsc-novice"></a>hsc · Novice
+
+hsc/hsc-Tschak, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:hsc.project (content 188 -> 188 bytes); changed Work:Makefile (content 805 -> 805 bytes).
+
 ### <a name="comm-bbs-hsdisk1-novice"></a>hsdisk1 · Novice
 
 InstallerScript, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
