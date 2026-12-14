@@ -173,7 +173,7 @@
 | Deluxe Music 2 | Unknown | Unknown | PASS<sup>[*](Notes-D#deluxe-music-2-average)</sup><br><sub>2019-11-11</sub> | Unknown | | | Unknown |
 | [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3379 | 2006-05-22 | 2.43 |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7860 | 2002-05-25 | Unknown |
-| [Detris](http://aminet.net/game/wb/Detris.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 2908 | 2002-06-02 | 3.2beta3 |
+| [Detris](http://aminet.net/game/wb/Detris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2908 | 2002-06-02 | 3.2beta3 |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2914 | 2021-01-25 | 1.3 |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#mus-misc-deverb10-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2148 | 1995-11-05 | Unknown |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2376 | 1995-02-13 | Unknown |
