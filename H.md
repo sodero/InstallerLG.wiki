@@ -123,7 +123,7 @@
 | [HydraBBSu6](http://aminet.net/comm/bbs/HydraBBSu6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu6-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1863 | 1999-07-31 | 1.06 |
 | [HydraBBSu7](http://aminet.net/comm/bbs/HydraBBSu7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu7-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1843 | 1999-08-06 | 1.07 |
 | [HydraBBSu8](http://aminet.net/comm/bbs/HydraBBSu8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu8-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1843 | 1999-08-09 | 1.08 |
-| [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2472 | 1996-01-18 | Unknown |
+| [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2472 | 1996-01-18 | Unknown |
 | HyperCache v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2502 | 1994-05-19 | Unknown |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-maxs-h_max_222-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1715 | 1997-05-25 | 2.22 |
