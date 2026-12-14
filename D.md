@@ -118,7 +118,7 @@
 | [DOpus56Magyar](http://aminet.net/util/dopus/DOpus56Magyar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus56magyar-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2122 | 1997-10-20 | Unknown |
 | [DOpus56NL](http://aminet.net/util/dopus/DOpus56NL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus56nl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1973 | 1997-10-20 | Unknown |
 | [DOpus56Norsk](http://aminet.net/util/dopus/DOpus56Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus56norsk-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2060 | 1997-10-27 | Unknown |
-| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2226 | 1997-10-20 | Unknown |
+| [DOpus56PL](http://aminet.net/util/dopus/DOpus56PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus56pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2226 | 1997-10-20 | Unknown |
 | [DOpus56SPA](http://aminet.net/util/dopus/DOpus56SPA.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2050 | 1997-10-20 | Unknown |
 | [DOpus56SV](http://aminet.net/util/dopus/DOpus56SV.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus56sv-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2032 | 1997-10-20 | Unknown |
 | [DOpusPatch6265](http://aminet.net/util/dopus/DOpusPatch6265.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2243 | 1997-11-15 | Unknown |
