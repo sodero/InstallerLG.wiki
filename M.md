@@ -132,7 +132,7 @@
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2175 | 1998-04-12 | Unknown |
 | MaVi Preview 1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mavi-preview-1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-show-mavi1-0t1a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2350 | 1998-02-09 | 1.0A |
-| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2293 | 1998-05-04 | 2.1 |
+| [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2293 | 1998-05-04 | 2.1 |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2884 | 1999-04-16 | 40.4 |
 | Macro68 v3.165 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Madhouse260](http://aminet.net/util/blank/Madhouse260.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2884 | 1998-12-21 | 2.6 |
