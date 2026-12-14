@@ -78,7 +78,7 @@
 | [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2322 | 1999-04-02 | 2.10 |
 | [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2358 | 1998-03-01 | 1.00 |
 | [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-thor-thorger2_4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2147 | 1997-01-05 | 2.4/2 |
-| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 1930 | 1996-01-15 | Unknown |
+| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 1930 | 1996-01-15 | Unknown |
 | [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2314 | 1998-02-25 | 1.0 |
 | [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-13</sub> | Unknown | 2359 | 1998-02-25 | 1.0 |
 | [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2297 | 1996-06-20 | Unknown |
