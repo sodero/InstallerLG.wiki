@@ -36,6 +36,10 @@ AB3DTrainer/AB3DTrainer/Install_AB3DTrainer, InstallerLG d4ad6bc. Both end alike
 
 ACS_HLPlugin/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="dev-misc-adhelp10-novice"></a>ADHelp10 · Novice
+
+ADHelp10/Install ADHelp, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gcc:man" in line 491.".
+
 ### <a name="comm-mail-admail-novice"></a>ADMail · Novice
 
 Install_ADMail, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "ADMail.config" in line 353.".
