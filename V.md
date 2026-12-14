@@ -163,6 +163,6 @@
 | [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 1851 | 2000-02-02 | 2.3b |
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1766 | 1997-06-08 | 1.0 |
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1813 | 1998-11-05 | Unknown |
-| [volchange](http://aminet.net/util/cdity/volchange.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2135 | 1999-08-27 | 1.10 |
+| [volchange](http://aminet.net/util/cdity/volchange.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2135 | 1999-08-27 | 1.10 |
 | [vscan31](http://aminet.net/util/virus/vscan31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2339 | 1995-11-05 | Unknown |
 | [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-dtype-vtx_dt-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3696 | 2020-06-29 | 1.6 |
