@@ -95,4 +95,4 @@
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-c-nuqneh-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2459 | 2005-02-22 | 1.0 |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2167 | 2001-09-14 | Unknown |
 | [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5103 | 2008-03-12 | 1.00 |
-| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 4280 | 2008-03-12 | 1.00 |
+| [nzbGet-morphos](http://aminet.net/comm/news/nzbGet-morphos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 4280 | 2008-03-12 | 1.00 |
