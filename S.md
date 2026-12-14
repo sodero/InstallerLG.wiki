@@ -421,7 +421,7 @@
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3895 | 2000-11-17 | 1.2 |
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2334 | 1995-01-05 | Unknown |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | Unknown | Unknown | Unknown | Unknown | | | Unknown |
-| [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2020 | 1998-12-04 | Unknown |
+| [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-sys-sort1_80-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2020 | 1998-12-04 | Unknown |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-thor-sortmail-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2126 | 1997-03-16 | 3.35 |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2524 | 1999-01-11 | Unknown |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-soundmonplay-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3156 | 2005-05-22 | 3.0 |

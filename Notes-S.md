@@ -440,6 +440,10 @@ socklink/socklink_install, InstallerLG 2e47acd. Both end alike with nothing inst
 
 SOCKS Proxy/Install SOCKS Proxy, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-sys-sort1_80-novice"></a>sort1_80 · Novice
+
+sort1.80e/English/Install_Sort, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "sort.guide" in line 99.".
+
 ### <a name="comm-thor-sortmail-novice"></a>sortmail · Novice
 
 sortmail/Install SortMail, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
