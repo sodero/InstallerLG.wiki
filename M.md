@@ -19,7 +19,7 @@
 | [MCC_Calendar](http://aminet.net/dev/mui/MCC_Calendar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 9319 | 2006-02-03 | 18.3 |
 | [MCC_CompactWin](http://aminet.net/dev/mui/MCC_CompactWin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 8244 | 1999-01-17 | 12.5 |
 | [MCC_DateString](http://aminet.net/dev/mui/MCC_DateString.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | 4872 | 1998-01-05 | Unknown |
-| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 4833 | 1998-01-05 | Unknown |
+| [MCC_DateText](http://aminet.net/dev/mui/MCC_DateText.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | 4833 | 1998-01-05 | Unknown |
 | [MCC_Date](http://aminet.net/dev/mui/MCC_Date.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 8184 | 1998-01-05 | Unknown |
 | [MCC_Guigfx](http://aminet.net/dev/mui/MCC_Guigfx.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-01-24</sub> | Unknown | 18784 | 2000-10-18 | 19.2 |
 | [MCC_HTMLtext](http://aminet.net/dev/mui/MCC_HTMLtext.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-31</sub> | Unknown | 4614 | 1997-09-14 | 14.8 |
