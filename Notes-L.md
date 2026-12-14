@@ -76,6 +76,10 @@ install-lightrave, InstallerLG 9493985. Both stop at the same point with nothing
 
 Ling/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 194.".
 
+### <a name="misc-misc-localepl_os39-novice"></a>LocalePL_OS39 · Novice
+
+LocalePL_OS3.9/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="mus-play-lumiamp-novice"></a>LumiAMP · Novice
 
 LumiAMP/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
