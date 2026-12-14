@@ -162,7 +162,7 @@
 | [FreeDBItaCat](http://aminet.net/comm/tcp/FreeDBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-10</sub> | Unknown | 2567 | 2020-03-10 | 1.0 |
 | [FreeSpaceDemo](http://aminet.net/game/demo/FreeSpaceDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-demo-freespacedemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3429 | 2001-12-15 | Unknown |
 | [FreedomC1.14](http://aminet.net/comm/net/FreedomC1.14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2262 | 2000-11-08 | Unknown |
-| [Freedom](http://aminet.net/util/libs/Freedom.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2769 | 1998-07-18 | 0.8 |
+| [Freedom](http://aminet.net/util/libs/Freedom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2769 | 1998-07-18 | 0.8 |
 | [French](http://aminet.net/text/misc/French.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-misc-french-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2144 | 1996-05-03 | 1.1 |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3105 | 1996-11-20 | 2.0 |
 | [FriendSh3ep1.0.1](http://aminet.net/comm/net/FriendSh3ep1.0.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 407 | 2026-08-24 | 1.0.1 |
