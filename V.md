@@ -149,7 +149,7 @@
 | [vbcc_target_ppc-powerup](http://aminet.net/dev/c/vbcc_target_ppc-powerup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_target_ppc-powerup-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3739 | 2020-12-02 | 0.9g |
 | [vbcc_target_ppc-warpos](http://aminet.net/dev/c/vbcc_target_ppc-warpos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_target_ppc-warpos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 3771 | 2020-12-02 | 0.9g |
 | [vc-2_2](http://aminet.net/driver/other/vc-2_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#driver-other-vc-2_2-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2940 | 1994-11-04 | Unknown |
-| [version](http://aminet.net/util/dopus/version.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2291 | 2002-11-05 | Unknown |
+| [version](http://aminet.net/util/dopus/version.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-dopus-version-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2291 | 2002-11-05 | Unknown |
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#mus-play-vgmstream_tnplug-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2541 | 2012-10-03 | 1.1 |
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2137 | 1996-02-29 | Unknown |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 2141 | 1998-12-01 | Unknown |

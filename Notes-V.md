@@ -168,6 +168,10 @@ vbcc_target_ppc-warpos/Install, InstallerLG de3896e. Both end alike with nothing
 
 Install_Software, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "vectorpar.h" in line 203.".
 
+### <a name="util-dopus-version-novice"></a>version · Novice
+
+Version/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "version.module" in line 149.".
+
 ### <a name="mus-play-vgmstream_tnplug-novice"></a>vgmstream_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
