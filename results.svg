@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-14 23:59</title>
-<desc id="d">Novice: 4,379 PASS, 0 FAIL, 13 N/A, 493 Unknown. Average: 910 PASS, 0 FAIL, 12 N/A, 3,963 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,873 Unknown. 12 tests/h (down from 27), success rate 100% (unchanged), 1 hour to 2026-12-14 23:52. Latest results: ICSItaCat (version 1.0, generic), Novice, PASS, 2026-12-14 23:52; HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-14 23:50; JLE (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 23:47; AM9505_4b (version Unknown, Unknown), Average, PASS, 2026-12-14 23:45; AM9503_6a (version Unknown, Unknown), Average, PASS, 2026-12-14 23:38; DataSATPro (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:37; AM9410_6 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:31; AM9410_2 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:28; ff999-HQMM (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:20; DOpus4NG_src (version 4.21, Unknown), Novice, PASS, 2026-12-14 23:10.</desc>
+<desc id="d">Novice: 4,380 PASS, 0 FAIL, 13 N/A, 492 Unknown. Average: 910 PASS, 0 FAIL, 12 N/A, 3,963 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,873 Unknown. 12 tests/h (down from 27), success rate 100% (unchanged), 1 hour to 2026-12-14 23:52. Latest results: ICSItaCat (version 1.0, generic), Novice, PASS, 2026-12-14 23:52; HWP_SQLite3 (version 1.2, m68k-amigaos; ppc-amigaos; ppc-morphos; i386-aros; ppc-warpup), Novice, PASS, 2026-12-14 23:50; JLE (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 23:47; AM9505_4b (version Unknown, Unknown), Average, PASS, 2026-12-14 23:45; AM9503_6a (version Unknown, Unknown), Average, PASS, 2026-12-14 23:38; DataSATPro (version 1.0, Unknown), Novice, PASS, 2026-12-14 23:37; AM9410_6 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:31; AM9410_2 (version Unknown, Unknown), Average, PASS, 2026-12-14 23:28; ff999-HQMM (version Unknown, Unknown), Novice, PASS, 2026-12-14 23:20; DOpus4NG_src (version 4.21, Unknown), Novice, PASS, 2026-12-14 23:10.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -42,14 +42,14 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="301.0" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="301.1" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">90%</text>
-<rect x="403.0" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="407.0" y="120" width="34.0" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,379</text>
+<rect x="403.1" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="407.1" y="120" width="33.9" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,380</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">493</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">492</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="62.8" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>
