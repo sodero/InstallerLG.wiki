@@ -39,3 +39,7 @@ HD_Install, InstallerLG 65fa058. Both end alike with nothing installed.
 ### <a name="comm-bbs-4dv292s-novice"></a>4Dv292s · Novice
 
 4D-Demo/4D-BBS Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "4D-BBS_Install:BBS" in line 145.".
+
+### <a name="comm-bbs-4dv292s-average"></a>4Dv292s · Average
+
+4D-Demo/4D-BBS Install, InstallerLG 65fa058. Both end alike and leave the same results.
