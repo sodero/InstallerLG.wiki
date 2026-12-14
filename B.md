@@ -28,7 +28,7 @@
 | [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9180 | 1997-02-02 | Unknown |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 9148 | 1997-10-11 | Unknown |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2201 | 1997-04-16 | 3.4 (29-Mar-97) |
-| [BarNone](http://aminet.net/util/wb/BarNone.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2629 | 1997-06-14 | 1.3 |
+| [BarNone](http://aminet.net/util/wb/BarNone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2629 | 1997-06-14 | 1.3 |
 | [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 9533 | 2016-09-13 | 2.00 |
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-demo-barkanoid2demo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 8826 | 2006-08-21 | Unknown |
 | [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-2play-battleduel1-7p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 7504 | 2001-03-20 | 1.2 |
