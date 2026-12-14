@@ -132,6 +132,10 @@ webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installe
 
 Webworld/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-bbs-werbemaker-novice"></a>werbemaker · Novice
+
+werbe-maker_Installer, InstallerLG 65fa058. Both end alike and leave the same results.
+
 ### <a name="util-wb-wet_update-novice"></a>wet_update · Novice
 
 Wet_update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
