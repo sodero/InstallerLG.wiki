@@ -5,7 +5,7 @@
 | [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2358 | 1999-05-23 | 1.4 |
 | [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-wb-wbinfo3-1pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2278 | 2002-01-27 | 1.0 |
 | [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-wb-wbperplexity16-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2428 | 2000-07-17 | Unknown |
-| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 2325 | 2000-05-17 | Unknown |
+| [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2325 | 2000-05-17 | Unknown |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 3174 | 2000-04-12 | Unknown |
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-boot-wbstartupplus-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2619 | 1997-01-30 | Unknown |
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | PASS<sup>[*](Notes-W#misc-emu-whdlopener-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-W#misc-emu-whdlopener-novice)</sup> | N/A | N/A | 3689 | 2019-08-27 | 1.3 |
