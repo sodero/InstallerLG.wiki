@@ -575,7 +575,7 @@
 | [amrss](http://aminet.net/comm/www/amrss.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 15344 | 2024-08-01 | 5.58 |
 | [ams](http://aminet.net/util/dtype/ams.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9094 | 1994-04-27 | Unknown |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amtalk-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2613 | 2011-07-07 | 2.3 |
-| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 6152 | 2011-07-07 | 2.4 |
+| [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amtelnet-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 6152 | 2011-07-07 | 2.4 |
 | [anes](http://aminet.net/misc/emu/anes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 6051 | 2026-07-11 | 1.25 |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3426 | 2003-06-22 | Unknown |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 7686 | 1998-04-18 | 1.0 |
