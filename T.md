@@ -48,7 +48,7 @@
 | [Tabs](http://aminet.net/comm/irc/Tabs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2381 | 2003-11-09 | 1.1 |
 | [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2426 | 1997-06-07 | 1.2 |
 | [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2159 | 1996-11-20 | 1.10 |
-| [Tachyon](http://aminet.net/comm/www/Tachyon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 644 | 2026-11-17 | 0.10.0-alfa |
+| [Tachyon](http://aminet.net/comm/www/Tachyon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 644 | 2026-11-17 | 0.10.0-alfa |
 | [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-tag11-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2039 | 1996-05-29 | 1.1 |
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-25</sub> | Unknown | 2390 | 1999-04-23 | 1.3 |
 | Take-2 V.1.7b | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | | | Unknown |
