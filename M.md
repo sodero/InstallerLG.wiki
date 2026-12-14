@@ -212,7 +212,7 @@
 | MaxonCAD v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [MaxonCINEMA3_D](http://aminet.net/gfx/3d/MaxonCINEMA3_D.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-26</sub> | Unknown | 2334 | 1996-06-16 | Unknown |
 | [MaxonMAGIC2_D](http://aminet.net/util/blank/MaxonMAGIC2_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 1896 | 1996-06-14 | Unknown |
-| [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 2304 | 1994-04-03 | 1.0 |
+| [MaxonMAGIC](http://aminet.net/util/misc/MaxonMAGIC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 2304 | 1994-04-03 | 1.0 |
 | [MaxonMMEDIA_D](http://aminet.net/gfx/misc/MaxonMMEDIA_D.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 1832 | 1996-06-14 | Unknown |
 | [MaxonTOOLS2_D](http://aminet.net/util/dir/MaxonTOOLS2_D.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 2439 | 1996-06-14 | Unknown |
 | [MaxonTOOLSDemo](http://aminet.net/util/dir/MaxonTOOLSDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2179 | 1995-02-14 | Unknown |
