@@ -39,7 +39,7 @@
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_wave_68k-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2395 | 1998-06-12 | 1.0 |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_wave_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2780 | 1998-06-12 | 1.0 |
 | [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2065 | 1995-06-07 | Unknown |
-| [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-03</sub> | Unknown | 1851 | 1996-01-10 | Unknown |
+| [SN_Bul21](http://aminet.net/comm/cnet/SN_Bul21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_bul21-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-03</sub> | Unknown | 1851 | 1996-01-10 | Unknown |
 | [SN_CSt11](http://aminet.net/comm/cnet/SN_CSt11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-03</sub> | Unknown | 1894 | 1996-01-10 | Unknown |
 | [SN_DMn10](http://aminet.net/comm/cnet/SN_DMn10.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 1865 | 1995-10-24 | Unknown |
 | [SN_LFg33](http://aminet.net/comm/cnet/SN_LFg33.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | 1898 | 1995-10-24 | Unknown |

@@ -54,6 +54,10 @@ Both stop at the same point and leave the same results (the same 5 files, alike 
 
 Wave-GL_PPC/Wave-Script, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="comm-cnet-sn_bul21-novice"></a>SN_Bul21 · Novice
+
+SN_Bulletins/Install_Bulletins, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:Bulls" in line 31.".
+
 ### <a name="mus-play-splaylib31-novice"></a>SPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
