@@ -279,7 +279,7 @@
 | Money Matters v3.01 | PASS<br><sub>2026-12-10</sub> | N/A<sup>[*](Notes-M#money-matters-v3-01-novice)</sup> | Unknown | Unknown | | | Unknown |
 | Money Matters v4.02 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Money Matters v4.02 1996 Digita HD | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-13</sub> | Unknown | 2132 | 1997-08-24 | Unknown |
+| [Money101b](http://aminet.net/biz/misc/Money101b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-13</sub> | Unknown | 2132 | 1997-08-24 | Unknown |
 | [Money97-101](http://aminet.net/biz/misc/Money97-101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2249 | 1997-08-22 | Unknown |
 | [MoneyManager](http://aminet.net/biz/misc/MoneyManager.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-14</sub> | Unknown | 2420 | 2000-03-25 | 1.1 Beta 1 |
 | [MonitorII](http://aminet.net/util/moni/MonitorII.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2473 | 1997-06-24 | 1.0 |
