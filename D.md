@@ -128,7 +128,7 @@
 | [DOpusPatch8182C](http://aminet.net/util/dopus/DOpusPatch8182C.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopuspatch8182c-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3043 | 2008-05-18 | Unknown |
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopusxfd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2287 | 1996-09-11 | Unknown |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2071 | 1998-10-14 | Unknown |
-| [DRemind](http://aminet.net/util/time/DRemind.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-07</sub> | Unknown | 3204 | 2009-02-03 | 1.72 (Prefs Ed v2.72) |
+| [DRemind](http://aminet.net/util/time/DRemind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 3204 | 2009-02-03 | 1.72 (Prefs Ed v2.72) |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2638 | 2026-11-11 | 1.1 |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2501 | 1996-11-24 | 4.0 |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3855 | 2001-11-06 | 0.94 |
