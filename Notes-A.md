@@ -602,6 +602,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/Keymaps/f-nf.info (content 2330 -> 2326 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="comm-www-aamp-novice"></a>aamp · Novice
+
+AAMP-native/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="ace_ftp-novice"></a>ace_ftp · Novice
 
 This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): ACE_FTP/prgs/astro/satpos/Install-SATPOS, ACE_FTP/prgs/misc/Cypher/Install-Cypher. The cell is PASS only when every one is PASS.
