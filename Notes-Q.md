@@ -32,6 +32,10 @@ QSendFile/Install_SendFile, InstallerLG e90b872. Both end alike and leave the sa
 
 Quake_FIN/Asenna, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="text-hyper-quickbrowser-novice"></a>QuickBrowser · Novice
+
+quickbrowser/install/English, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-quickfile_3-27-novice"></a>QuickFile_3.27 · Novice
 
 QuickFile/Installation, InstallerLG 0092bb1. Both end alike with nothing installed.

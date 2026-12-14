@@ -23,7 +23,7 @@
 | [Quake_FIN](http://aminet.net/game/data/Quake_FIN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#game-data-quake_fin-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2270 | 2000-06-04 | 1.0 |
 | Quarterback v5.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Quarterback v6.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
-| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 1955 | 1998-05-16 | Unknown |
+| [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#text-hyper-quickbrowser-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1955 | 1998-05-16 | Unknown |
 | [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2537 | 1994-07-30 | Unknown |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#biz-dbase-quickfile_3-27-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2274 | 2001-05-20 | V3.27 |
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2986 | 2001-03-15 | 1.4a |
