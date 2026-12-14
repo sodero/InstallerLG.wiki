@@ -129,7 +129,7 @@
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-maxs-h_max_222-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1715 | 1997-05-25 | 2.22 |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-ha3upgs1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2725 | 1997-02-19 | Unknown |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hardchecker1_8-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1844 | 1999-10-28 | Unknown |
-| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1841 | 1999-11-18 | Unknown |
+| [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hardchecker-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1841 | 1999-11-18 | Unknown |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1986 | 1996-06-08 | 2.01 |
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2143 | 1994-05-06 | Unknown |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | FAIL<sup>[*](Notes-H#util-boot-hdpp20-syntax)</sup><br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-boot-hdpp20-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2136 | 2000-08-29 | 2.0 (03-02-1999) |
