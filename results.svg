@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-14 22:17</title>
-<desc id="d">Novice: 4,361 PASS, 0 FAIL, 13 N/A, 510 Unknown. Average: 883 PASS, 1 FAIL, 12 N/A, 3,988 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,872 Unknown. 18 tests/h (down from 27), success rate 99.9% (down from 100%), 1 hour to 2026-12-14 22:06. Latest results: AE.2.0517 (version v2.0517, m68k-amigaos), Average, PASS, 2026-12-14 22:06; ADPro v2.1.5 (version Unknown, Unknown), Average, PASS, 2026-12-14 21:55; Q2_Modpack3 (version Unknown, ppc-amigaos =&gt; 4.1), Novice, PASS, 2026-12-14 21:55; ADPCM_Package (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 21:52; CatalogerV271 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:48; MagicClockV1.1 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:39; ACal12 (version 1.2, Unknown), Average, PASS, 2026-12-14 21:39; GCBPlaner400 (version Unknown, Unknown), Novice, PASS, 2026-12-14 21:33; ABank_11 (version Unknown, Unknown), Average, PASS, 2026-12-14 21:33; blockquest-mos-tinygl (version 1.1.0, Unknown), Novice, PASS, 2026-12-14 21:31.</desc>
+<desc id="d">Novice: 4,361 PASS, 0 FAIL, 13 N/A, 510 Unknown. Average: 883 PASS, 1 FAIL, 12 N/A, 3,988 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,872 Unknown. 18 tests/h (down from 27), success rate 99.9% (down from 100%), 1 hour to 2026-12-14 22:06. Latest results: AE.2.0517 (version v2.0517, m68k-amigaos), Average, PASS, 2026-12-14 22:06; ADPro v2.1.5 (version Unknown, Unknown), Average, PASS, 2026-12-14 21:55; Q2_Modpack3 (version Unknown, ppc-amigaos =&gt; 4.1), Novice, PASS, 2026-12-14 21:55; ADPCM_Package (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 21:52; CatalogerV271 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:48; MagicClockV1.1 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:39; ACal12 (version 1.2, m68k-amigaos), Average, PASS, 2026-12-14 21:39; GCBPlaner400 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-14 21:33; ABank_11 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-14 21:33; blockquest-mos-tinygl (version 1.1.0, ppc-morphos), Novice, PASS, 2026-12-14 21:31.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -113,7 +113,7 @@
 <text x="42" y="396" font-size="12" font-weight="600" class="latest ink">PASS</text>
 <text x="124.5" y="396" font-size="12" class="latest ink">CatalogerV271</text>
 <text x="305.5" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="401.3" y="396" font-size="12" class="latest ink2">Unknown</text>
+<text x="401.3" y="396" font-size="12" class="latest ink">m68k-amigaos</text>
 <text x="560.8" y="396" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="396" font-size="12" class="num ink2">2026-12-14 21:48</text>
 <circle cx="27" cy="412" r="7" class="PASS"/>
@@ -121,7 +121,7 @@
 <text x="42" y="416" font-size="12" font-weight="600" class="latest ink">PASS</text>
 <text x="124.5" y="416" font-size="12" class="latest ink">MagicClockV1.1</text>
 <text x="305.5" y="416" font-size="12" class="latest ink2">Unknown</text>
-<text x="401.3" y="416" font-size="12" class="latest ink2">Unknown</text>
+<text x="401.3" y="416" font-size="12" class="latest ink">m68k-amigaos</text>
 <text x="560.8" y="416" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="416" font-size="12" class="num ink2">2026-12-14 21:39</text>
 <circle cx="27" cy="432" r="7" class="PASS"/>
@@ -129,7 +129,7 @@
 <text x="42" y="436" font-size="12" font-weight="600" class="latest ink">PASS</text>
 <text x="124.5" y="436" font-size="12" class="latest ink">ACal12</text>
 <text x="305.5" y="436" font-size="12" class="latest ink">1.2</text>
-<text x="401.3" y="436" font-size="12" class="latest ink2">Unknown</text>
+<text x="401.3" y="436" font-size="12" class="latest ink">m68k-amigaos</text>
 <text x="560.8" y="436" font-size="12" class="latest ink">Average</text>
 <text x="656.6" y="436" font-size="12" class="num ink2">2026-12-14 21:39</text>
 <circle cx="27" cy="452" r="7" class="PASS"/>
@@ -137,7 +137,7 @@
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
 <text x="124.5" y="456" font-size="12" class="latest ink">GCBPlaner400</text>
 <text x="305.5" y="456" font-size="12" class="latest ink2">Unknown</text>
-<text x="401.3" y="456" font-size="12" class="latest ink2">Unknown</text>
+<text x="401.3" y="456" font-size="12" class="latest ink">m68k-amigaos</text>
 <text x="560.8" y="456" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="456" font-size="12" class="num ink2">2026-12-14 21:33</text>
 <circle cx="27" cy="472" r="7" class="PASS"/>
@@ -145,7 +145,7 @@
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
 <text x="124.5" y="476" font-size="12" class="latest ink">ABank_11</text>
 <text x="305.5" y="476" font-size="12" class="latest ink2">Unknown</text>
-<text x="401.3" y="476" font-size="12" class="latest ink2">Unknown</text>
+<text x="401.3" y="476" font-size="12" class="latest ink">m68k-amigaos</text>
 <text x="560.8" y="476" font-size="12" class="latest ink">Average</text>
 <text x="656.6" y="476" font-size="12" class="num ink2">2026-12-14 21:33</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
@@ -153,7 +153,7 @@
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
 <text x="124.5" y="496" font-size="12" class="latest ink">blockquest-mos-tinygl</text>
 <text x="305.5" y="496" font-size="12" class="latest ink">1.1.0</text>
-<text x="401.3" y="496" font-size="12" class="latest ink2">Unknown</text>
+<text x="401.3" y="496" font-size="12" class="latest ink">ppc-morphos</text>
 <text x="560.8" y="496" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="496" font-size="12" class="num ink2">2026-12-14 21:31</text>
 </svg>
