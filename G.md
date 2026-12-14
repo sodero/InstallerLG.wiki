@@ -10,7 +10,7 @@
 | [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-12</sub> | ❔ | ❔ | Unknown |
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-14</sub> | ✅<br><sub>2020-10-23</sub> | ❔ | Unknown |
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-12</sub> | ❔ | ❔ | Unknown |
-| [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ✅<br><sub>2026-12-06</sub> | ❔ | ❔ | ❔ | Unknown |
+| [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | ✅<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | ❔ | ❔ | Unknown |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | ✅<br><sub>2026-12-06</sub> | ✅<br><sub>2026-12-12</sub> | ❔ | ❔ | Unknown |
 | [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | ✅<br><sub>2026-12-14</sub> | ✅<br><sub>2026-12-11</sub> | ❔ | ❔ | 6.5.0b-20261207 |
 | [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | ✅<br><sub>2026-12-06</sub> | ✅<sup>[*](Notes-G#comm-mail-gdmail_1-4-novice)</sup><br><sub>2026-12-07</sub> | ❔ | ❔ | Unknown |
