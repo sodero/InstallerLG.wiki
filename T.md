@@ -113,7 +113,7 @@
 | Trasfondo.OS3.2.9.13 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | Trasfondo.OS3.2.9.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1823 | 1995-09-11 | Unknown |
-| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1743 | 1995-02-04 | Unknown |
+| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1743 | 1995-02-04 | Unknown |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-trashman-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2104 | 1996-12-05 | Unknown |
 | [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-trekkie-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2340 | 2000-08-31 | Unknown |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2286 | 2002-11-06 | 1.25 |
