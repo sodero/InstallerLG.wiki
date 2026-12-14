@@ -7,7 +7,7 @@
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-09</sub> | Unknown | 2295 | 2001-12-26 | Unknown |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-ifx-redfix-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1982 | 1999-12-24 | 1.5 (21.12.99) |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2083 | 1995-01-25 | Unknown |
-| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2007 | 1996-06-18 | 2.22 |
+| [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2007 | 1996-06-18 | 2.22 |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2066 | 1996-08-31 | 1.0 |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 1915 | 1995-04-28 | Unknown |
 | [RGFX-DT35](http://aminet.net/util/dtype/RGFX-DT35.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-03</sub> | Unknown | 2818 | 2001-07-27 | 44.3 |
