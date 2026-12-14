@@ -4,7 +4,7 @@
 | [RAWBInfo](http://aminet.net/util/sys/RAWBInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2789 | 2000-09-05 | Unknown |
 | [RCON](http://aminet.net/util/shell/RCON.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-shell-rcon-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2197 | 1994-04-03 | 1.4 |
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#disk-salv-rdbsalv-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8830 | 1997-12-24 | 1.1 |
-| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-09</sub> | Unknown | 2295 | 2001-12-26 | Unknown |
+| [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#biz-dbase-redd_txt-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-09</sub> | Unknown | 2295 | 2001-12-26 | Unknown |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-ifx-redfix-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1982 | 1999-12-24 | 1.5 (21.12.99) |
 | [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2083 | 1995-01-25 | Unknown |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2007 | 1996-06-18 | 2.22 |
