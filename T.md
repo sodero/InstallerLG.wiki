@@ -1,223 +1,223 @@
-| Installer | Syntax&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Novice&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Average&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Expert&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
+| Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| <sub>[T-Net](http://aminet.net/comm/misc/T-Net.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.3</sub> |
-| <sub>[T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#util-libs-t1engine2-0pl-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[TA1_26](http://aminet.net/comm/bbs/TA1_26.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.26</sub> |
-| <sub>[TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#comm-bbs-tafiletagger-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>TAFileTagger 1.1.6</sub> |
-| <sub>[TB-303](http://aminet.net/mus/misc/TB-303.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-08-16</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TB3.4](http://aminet.net/util/misc/TB3.4.lha)</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TB4.0](http://aminet.net/biz/dbase/TB4.0.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-08-16</sub> | <sub>Unknown</sub> | <sub>4.0</sub> |
-| <sub>[TBSource](http://aminet.net/dev/asm/TBSource.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#dev-asm-tbsource-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TBoards20](http://aminet.net/comm/cnet/TBoards20.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#comm-cnet-tboards20-novice)</sup> | <sub>PASS&nbsp;2020-03-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#comm-cnet-tboards20f-novice)</sup> | <sub>PASS&nbsp;2020-03-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#comm-tcp-tcphelp120nolb-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#comm-tcp-tcphelp120-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#comm-tcp-tcpip-master15-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2c (Almost ready for Release)</sub> |
-| <sub>[TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[TDS_212](http://aminet.net/dev/misc/TDS_212.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.12</sub> |
-| <sub>[TGM](http://aminet.net/util/wb/TGM.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TGest2free](http://aminet.net/biz/misc/TGest2free.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-03-18</sub> | <sub>Unknown</sub> | <sub>2.3</sub> |
-| <sub>[TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub><sup>[*](Notes-T#comm-tcp-tguestbook-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[THE2](http://aminet.net/util/wb/THE2.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-07-14</sub> | <sub>Unknown</sub> | <sub>2.2</sub> |
-| <sub>[THE](http://aminet.net/util/wb/THE.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#util-wb-the-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.4</sub> |
-| <sub>[TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#comm-fido-tlprefs12-novice)</sup> | <sub>PASS&nbsp;2020-03-16</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-02-21</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.3.1</sub> |
-| <sub>[TPP500](http://aminet.net/text/tex/TPP500.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#text-tex-tpp500-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#comm-bbs-trsi-dc110p-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#comm-bbs-trsi-mdl-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.0</sub> |
-| <sub>[TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-06-23</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>3.19</sub> |
-| <sub>TURBOPrint Professional v4.0</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TURBOPrint Professional v4.10</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TURBOPrint Professional v5.0</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TURBOPrint Professional v5.1</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TURBOPrint Professional v6.0</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TURBOPrint Professional v7.0</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TURBOPrint Professional v7.05</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#gfx-misc-tv-logo-novice)</sup> | <sub>PASS&nbsp;2020-08-16</sub> | <sub>Unknown</sub> | <sub>1.4</sub> |
-| <sub>[TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub><sup>[*](Notes-T#comm-tcp-tview1-3-10pl-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[Tabs](http://aminet.net/comm/irc/Tabs.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.1</sub> |
-| <sub>[Tabulator](http://aminet.net/dev/c/Tabulator.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-10-25</sub> | <sub>Unknown</sub> | <sub>1.2</sub> |
-| <sub>[TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.10</sub> |
-| <sub>[Tachyon](http://aminet.net/comm/www/Tachyon.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.10.0-alfa</sub> |
-| <sub>[Tag11](http://aminet.net/comm/bbs/Tag11.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub><sup>[*](Notes-T#comm-bbs-tag11-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.1</sub> |
-| <sub>[TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#comm-misc-tagomiga-novice)</sup> | <sub>PASS&nbsp;2020-10-25</sub> | <sub>Unknown</sub> | <sub>1.3</sub> |
-| <sub>Take-2 V.1.7b</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TalkBoard.adf](http://aminet.net/mus/misc/TalkBoard.adf)</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Tango](http://aminet.net/comm/tcp/Tango.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#comm-tcp-tango-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TankMouse](http://aminet.net/driver/input/TankMouse.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.3</sub> |
-| <sub>TapeWorm-FS v1.0</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub><sup>[*](Notes-T#tapeworm-fs-v1-0-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TaskForce](http://aminet.net/game/think/TaskForce.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-10-25</sub> | <sub>Unknown</sub> | <sub>0.39 (28.11.99)</sub> |
-| <sub>[TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-07-20</sub> | <sub>Unknown</sub> | <sub>2.59</sub> |
-| <sub>[TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha)</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#biz-dbase-telexpress2xs-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#util-cdity-telebase2-6-novice)</sup> | <sub>PASS&nbsp;2020-08-16</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TeleGazeta v1.39</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub><sup>[*](Notes-T#telegazeta-v1-39-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TeleGazeta v1.57</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub><sup>[*](Notes-T#telegazeta-v1-57-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TeleGazeta v1.59 beta</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub><sup>[*](Notes-T#telegazeta-v1-59-beta-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TeleGazeta v2.04 test</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub><sup>[*](Notes-T#telegazeta-v2-04-test-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Tellme](http://aminet.net/comm/irc/Tellme.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>Termite</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#disk-misc-testhd1-5iso-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub><sup>[*](Notes-T#disk-misc-testhd1-5pl-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[Text](http://aminet.net/comm/irc/Text.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>3.6</sub> |
-| <sub>[Textimages](http://aminet.net/gfx/edit/Textimages.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-10-04</sub> | <sub>Unknown</sub> | <sub>4.03 (10.09.97)</sub> |
-| <sub>[TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>Unknown</sub> | <sub>PASS&nbsp;2020-09-29</sub> | <sub>Unknown</sub> | <sub>2.22b</sub> |
-| <sub>[Textloader](http://aminet.net/text/edit/Textloader.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#text-edit-textloader-novice)</sup> | <sub>PASS&nbsp;2020-08-26</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Textra120](http://aminet.net/text/edit/Textra120.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.20</sub> |
-| <sub>[Textra16](http://aminet.net/text/edit/Textra16.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.10</sub> |
-| <sub>[TheBoss](http://aminet.net/util/wb/TheBoss.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-08-16</sub> | <sub>Unknown</sub> | <sub>1.00</sub> |
-| <sub>[ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub><sup>[*](Notes-T#comm-thor-thorger2_4-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.4/2</sub> |
-| <sub>[ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-03-16</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Tickle85](http://aminet.net/comm/misc/Tickle85.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[Tickle92](http://aminet.net/comm/misc/Tickle92.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-10-13</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#comm-misc-timeconnect-novice)</sup> | <sub>PASS&nbsp;2020-08-18</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#util-time-timee1_1-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-12</sub><sup>[*](Notes-T#util-time-timeguardian-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TinyDev](http://aminet.net/dev/misc/TinyDev.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-08-16</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.57 R1</sub> |
-| <sub>Toaster Toolkit 4000</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#toaster-toolkit-4000-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>ToasterFX</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#util-wb-toolmanagerbin-novice)</sup> | <sub>PASS&nbsp;2020-07-29</sub> | <sub>Unknown</sub> | <sub>3.1</sub> |
-| <sub>[ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#comm-ambos-toolpaket_01-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-10-04</sub> | <sub>Unknown</sub> | <sub>1.4</sub> |
-| <sub>ToolsDaemon v2.1</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.11</sub> |
-| <sub>[TopGun](http://aminet.net/comm/ambos/TopGun.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#comm-ambos-topgun-novice)</sup> | <sub>PASS&nbsp;2020-10-04</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[TopazPatch](http://aminet.net/util/wb/TopazPatch.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>V1.1</sub> |
-| <sub>[TossWord](http://aminet.net/game/think/TossWord.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-10-25</sub> | <sub>Unknown</sub> | <sub>1.19</sub> |
-| <sub>[TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#misc-misc-tottogolppc-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.94</sub> |
-| <sub>[Tottogol](http://aminet.net/misc/misc/Tottogol.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#misc-misc-tottogol-novice)</sup> | <sub>PASS&nbsp;2020-10-04</sub> | <sub>Unknown</sub> | <sub>2.94</sub> |
-| <sub>[TradWeb](http://aminet.net/util/cdity/TradWeb.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-10-22</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#util-boot-tragicwb-1-2-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.2</sub> |
-| <sub>[TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-12</sub><sup>[*](Notes-T#util-boot-tragicwb-1-3-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.3</sub> |
-| <sub>[TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#game-misc-traindriver3-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>3.107</sub> |
-| <sub>[TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-03-14</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>TrapFAX v1.1</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#comm-fido-traplistprefs-novice)</sup> | <sub>PASS&nbsp;2020-03-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#comm-fido-trapprefs1_4d-novice)</sup> | <sub>PASS&nbsp;2020-03-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Trasfondo](http://aminet.net/util/moni/Trasfondo.lha)</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#util-moni-trasfondo-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.11.7</sub> |
-| <sub>Trasfondo.OS3.2.9.13</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>Trasfondo.OS3.2.9.5</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TrashIt](http://aminet.net/util/app/TrashIt.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Trashman](http://aminet.net/util/wb/Trashman.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#util-wb-trashman-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Trekkie](http://aminet.net/biz/dbase/Trekkie.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#biz-dbase-trekkie-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Trigger](http://aminet.net/comm/irc/Trigger.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.25</sub> |
-| <sub>[TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>Trueprint v1.0.2</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.5</sub> |
-| <sub>[TuneFinderMUI](http://aminet.net/comm/misc/TuneFinderMUI.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0-beta</sub> |
-| <sub>TuneFinderMUI_0.1beta</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TuneFinderMUI_0.2beta</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TuneFinderMUI_0.6beta</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TuneFinderMUI_0.7beta</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#text-bfont-tupelo_fonts-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TurboCalc v3.5 (1995)(Scatztruhe)</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TurboCalc v3.5 (1995)(Schatztruhe)(DE)</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#biz-spread-turbocalc401-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#biz-spread-turbocalc402-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#biz-spread-turbocalc404-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#biz-spread-turbocalc405-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#biz-spread-turbocalc501-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#biz-spread-turbocalc502-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TurboText v2.0</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TurboText20](http://aminet.net/text/edit/TurboText20.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-10-25</sub> | <sub>Unknown</sub> | <sub>2.0</sub> |
-| <sub>[TurboTomatoDemo.adf](http://aminet.net/game/demo/TurboTomatoDemo.adf)</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.1.0</sub> |
-| <sub>[TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub><sup>[*](Notes-T#comm-bbs-turbotop11-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TurboVal](http://aminet.net/disk/cache/TurboVal.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-11-04</sub> | <sub>Unknown</sub> | <sub>2.5 (27.01.2002)</sub> |
-| <sub>[TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.5</sub> |
-| <sub>[Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>Twist v1.10</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub><sup>[*](Notes-T#twist-v1-10-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>Twist2 v2.08</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>Twist2 v2.11</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>Twist3 v3.00</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub><sup>[*](Notes-T#twist3-v3-00-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Twst203221](http://aminet.net/biz/dbase/Twst203221.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#biz-dbase-twst203221-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Twst204221](http://aminet.net/biz/dbase/Twst204221.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#biz-dbase-twst204221-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Twst205221](http://aminet.net/biz/dbase/Twst205221.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#biz-dbase-twst205221-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Twst207221](http://aminet.net/biz/dbase/Twst207221.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#biz-dbase-twst207221-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Twst208221](http://aminet.net/biz/dbase/Twst208221.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#biz-dbase-twst208221-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Twst211221](http://aminet.net/biz/dbase/Twst211221.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#biz-dbase-twst211221-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Twst212221](http://aminet.net/biz/dbase/Twst212221.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#biz-dbase-twst212221-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.8</sub> |
-| <sub>[Type1Engine](http://aminet.net/util/libs/Type1Engine.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>3.1</sub> |
-| <sub>TypeSmith v1.0</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TypeSmith v2.5</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TypeSmith v2.5b</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>TypeSmith v2.5b 1995-10 Relog HD</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[Typo](http://aminet.net/comm/irc/Typo.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.5</sub> |
-| <sub>[TyxX](http://aminet.net/comm/bbs/TyxX.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub><sup>[*](Notes-T#comm-bbs-tyxx-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.1</sub> |
-| <sub>[tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#driver-input-tabbycontrol-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[tangramhd](http://aminet.net/game/patch/tangramhd.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#game-patch-tangramhd-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[targadtype](http://aminet.net/util/dtype/targadtype.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[taskba62](http://aminet.net/util/wb/taskba62.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[taxSched12](http://aminet.net/util/time/taxSched12.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.11</sub> |
-| <sub>[teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#comm-bbs-teamail12pr-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha)</sub> | <sub>Unknown&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.32</sub> |
-| <sub>[teleterm11](http://aminet.net/comm/term/teleterm11.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[teleterm22](http://aminet.net/comm/term/teleterm22.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[telnet](http://aminet.net/comm/tcp/telnet.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.3</sub> |
-| <sub>[telser140](http://aminet.net/comm/tcp/telser140.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#comm-tcp-telser140-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha)</sub> | <sub>PASS&nbsp;2026-12-13</sub><sup>[*](Notes-T#comm-term-term_47a_pch-syntax)</sup> | <sub>N/A</sub> | <sub>N/A</sub> | <sub>N/A</sub> | <sub>Unknown</sub> |
-| <sub>[term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#comm-term-term_47b_pch-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#comm-term-term_47c_pch-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[termcomp13](http://aminet.net/comm/misc/termcomp13.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[tf102_de](http://aminet.net/mus/midi/tf102_de.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[thor26_main](http://aminet.net/comm/thor/thor26_main.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#comm-thor-thor26_main-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-07-15</sub> | <sub>Unknown</sub> | <sub>1.0</sub> |
-| <sub>[timberwolf](http://aminet.net/comm/www/timberwolf.lha)</sub> | <sub>Unknown&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>4.0.1.0182</sub> |
-| <sub>[timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>40.4</sub> |
-| <sub>[timepiece](http://aminet.net/util/wb/timepiece.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.4</sub> |
-| <sub>[titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>40.18</sub> |
-| <sub>[titleshadow](http://aminet.net/util/boot/titleshadow.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tmaker](http://aminet.net/misc/edu/tmaker.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2020-07-18</sub> | <sub>Unknown</sub> | <sub>0.04</sub> |
-| <sub>[tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>2.1</sub> |
-| <sub>[tp5-emb1.dms](http://aminet.net/demo/tp95/tp5-emb1.dms)</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>PASS&nbsp;2026-12-11</sub><sup>[*](Notes-T#demo-tp95-tp5-emb1-dms-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tpaint](http://aminet.net/gfx/edit/tpaint.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tracks2](http://aminet.net/mus/edit/tracks2.lha)</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[transacheat](http://aminet.net/game/edit/transacheat.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[translator42](http://aminet.net/util/libs/translator42.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tri14usr](http://aminet.net/util/libs/tri14usr.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[trms20e](http://aminet.net/comm/term/trms20e.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#comm-bbs-trsi-dd1-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#comm-bbs-trsi-dn3-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#comm-bbs-trsi-dw2-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha)</sub> | <sub>Unknown&nbsp;2026-12-14</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.2</sub> |
-| <sub>[trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#comm-misc-trsi-m34-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>3.4</sub> |
-| <sub>[trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#mus-misc-trsi-sam-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[trsivw69](http://aminet.net/util/virus/trsivw69.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>6.9 (24.03.1998)</sub> |
-| <sub>[trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.2b3</sub> |
-| <sub>[ts25a](http://aminet.net/text/font/ts25a.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub><sup>[*](Notes-T#text-font-ts25a-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[ts25b](http://aminet.net/text/font/ts25b.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#text-font-ts25b-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[ttflib](http://aminet.net/util/libs/ttflib.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-07</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.7.8</sub> |
-| <sub>[ttscanner](http://aminet.net/gfx/show/ttscanner.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-10</sub><sup>[*](Notes-T#gfx-show-ttscanner-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[ttviewer](http://aminet.net/gfx/show/ttviewer.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-14</sub><sup>[*](Notes-T#gfx-show-ttviewer-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[ttxdemo](http://aminet.net/text/edit/ttxdemo.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha)</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.12.1</sub> |
-| <sub>tucanstudio-amiga.OS3.0.11.0</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>tucanstudio-amiga.OS3.0.11.1</sub> | <sub>PASS&nbsp;2026-12-10</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>tucanstudio-amiga.OS3.0.11.2</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>PASS&nbsp;2026-12-13</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> |
-| <sub>[tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha)</sub> | <sub>PASS&nbsp;2026-12-14</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.12.1</sub> |
-| <sub>[tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub><sup>[*](Notes-T#mus-play-tunenet_xmp-novice)</sup> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>3.2 (XMP 3.2.0)</sub> |
-| <sub>[tv-prog](http://aminet.net/comm/misc/tv-prog.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-11</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>1.00</sub> |
-| <sub>[tv-prog](http://aminet.net/util/wb/tv-prog.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-09</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>0.82</sub> |
-| <sub>[txadreader](http://aminet.net/dev/misc/txadreader.lha)</sub> | <sub>PASS&nbsp;2026-12-06</sub> | <sub>PASS&nbsp;2026-12-08</sub> | <sub>Unknown</sub> | <sub>Unknown</sub> | <sub>4.03</sub> |
+| [T-Net](http://aminet.net/comm/misc/T-Net.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.3 |
+| [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-libs-t1engine2-0pl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
+| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.26 |
+| [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-tafiletagger-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | TAFileTagger 1.1.6 |
+| [TB-303](http://aminet.net/mus/misc/TB-303.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
+| [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | Unknown | Unknown | Unknown | Unknown | Unknown |
+| [TB4.0](http://aminet.net/biz/dbase/TB4.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 4.0 |
+| [TBSource](http://aminet.net/dev/asm/TBSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#dev-asm-tbsource-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [TBoards20](http://aminet.net/comm/cnet/TBoards20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-cnet-tboards20-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
+| [TBoards20f](http://aminet.net/comm/cnet/TBoards20f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-cnet-tboards20f-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
+| [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcphelp120nolb-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcphelp120-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcpip-master15-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2c (Almost ready for Release) |
+| [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.12 |
+| [TGM](http://aminet.net/util/wb/TGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | 2.3 |
+| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tguestbook-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [THE2](http://aminet.net/util/wb/THE2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 2.2 |
+| [THE](http://aminet.net/util/wb/THE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-the-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.4 |
+| [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-tlprefs12-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown |
+| [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-21</sub> | Unknown | Unknown |
+| [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.3.1 |
+| [TPP500](http://aminet.net/text/tex/TPP500.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-tex-tpp500-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dc110p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-mdl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.0 |
+| [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 1.0 |
+| [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.19 |
+| TURBOPrint Professional v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TURBOPrint Professional v4.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TURBOPrint Professional v5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TURBOPrint Professional v5.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TURBOPrint Professional v6.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TURBOPrint Professional v7.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TURBOPrint Professional v7.05 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-misc-tv-logo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.4 |
+| [TView1.3.10PL](http://aminet.net/comm/tcp/TView1.3.10PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tview1-3-10pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
+| [Tabs](http://aminet.net/comm/irc/Tabs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
+| [Tabulator](http://aminet.net/dev/c/Tabulator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1.2 |
+| [TabulaturEd](http://aminet.net/mus/misc/TabulaturEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.10 |
+| [Tachyon](http://aminet.net/comm/www/Tachyon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 0.10.0-alfa |
+| [Tag11](http://aminet.net/comm/bbs/Tag11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-tag11-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
+| [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-tagomiga-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1.3 |
+| Take-2 V.1.7b | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [TalkBoard.adf](http://aminet.net/mus/misc/TalkBoard.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [Tango](http://aminet.net/comm/tcp/Tango.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tango-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [TankMouse](http://aminet.net/driver/input/TankMouse.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.3 |
+| TapeWorm-FS v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#tapeworm-fs-v1-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [TaskForce](http://aminet.net/game/think/TaskForce.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 0.39 (28.11.99) |
+| [TaskiSMS](http://aminet.net/comm/tcp/TaskiSMS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2.59 |
+| [TelExpress2xs](http://aminet.net/biz/dbase/TelExpress2xs.lha) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#biz-dbase-telexpress2xs-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-cdity-telebase2-6-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
+| TeleGazeta v1.39 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-39-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TeleGazeta v1.57 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-57-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TeleGazeta v1.59 beta | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-59-beta-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TeleGazeta v2.04 test | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v2-04-test-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [Tellme](http://aminet.net/comm/irc/Tellme.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| Termite | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#disk-misc-testhd1-5iso-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#disk-misc-testhd1-5pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
+| [Text](http://aminet.net/comm/irc/Text.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3.6 |
+| [Textimages](http://aminet.net/gfx/edit/Textimages.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 4.03 (10.09.97) |
+| [TextloaderNG](http://aminet.net/util/wb/TextloaderNG.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-09-29</sub> | Unknown | 2.22b |
+| [Textloader](http://aminet.net/text/edit/Textloader.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-edit-textloader-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | Unknown |
+| [Textra120](http://aminet.net/text/edit/Textra120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.20 |
+| [Textra16](http://aminet.net/text/edit/Textra16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TextureStudio](http://aminet.net/gfx/3d/TextureStudio.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TheBossV2_10b](http://aminet.net/util/wb/TheBossV2_10b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2.10 |
+| [TheBoss](http://aminet.net/util/wb/TheBoss.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.00 |
+| [ThorGer2_4](http://aminet.net/comm/thor/ThorGer2_4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-thor-thorger2_4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2.4/2 |
+| [ThumbMail](http://aminet.net/comm/fido/ThumbMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown |
+| [Tickle85](http://aminet.net/comm/misc/Tickle85.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
+| [Tickle92](http://aminet.net/comm/misc/Tickle92.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-13</sub> | Unknown | 1.0 |
+| [TimeConnect](http://aminet.net/comm/misc/TimeConnect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-timeconnect-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown |
+| [TimeE1_1](http://aminet.net/util/time/TimeE1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-time-timee1_1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-time-timeguardian-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
+| [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
+| [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 0.57 R1 |
+| Toaster Toolkit 4000 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#toaster-toolkit-4000-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| ToasterFX | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-toolmanagerbin-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 3.1 |
+| [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-ambos-toolpaket_01-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
+| [ToolTypeEditor](http://aminet.net/util/sys/ToolTypeEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 1.4 |
+| ToolsDaemon v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [ToolsDaemon21a](http://aminet.net/util/boot/ToolsDaemon21a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [ToolsMenu_FR](http://aminet.net/util/cdity/ToolsMenu_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.11 |
+| [TopGun](http://aminet.net/comm/ambos/TopGun.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-ambos-topgun-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 1.0 |
+| [TopazPatch](http://aminet.net/util/wb/TopazPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | V1.1 |
+| [TossWord](http://aminet.net/game/think/TossWord.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1.19 |
+| [TottogolPPC](http://aminet.net/misc/misc/TottogolPPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#misc-misc-tottogolppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.94 |
+| [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#misc-misc-tottogol-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2.94 |
+| [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | Unknown |
+| [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
+| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.3 |
+| [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-misc-traindriver3-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.107 |
+| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | 1.0 |
+| TrapFAX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-traplistprefs-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
+| [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-trapprefs1_4d-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
+| [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-T#util-moni-trasfondo-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2.11.7 |
+| Trasfondo.OS3.2.9.13 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Trasfondo.OS3.2.9.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [TrashIt](http://aminet.net/util/app/TrashIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [Trashman](http://aminet.net/util/wb/Trashman.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-trashman-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-trekkie-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [Trigger](http://aminet.net/comm/irc/Trigger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.25 |
+| [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| Trueprint v1.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [TuneFinder](http://aminet.net/comm/misc/TuneFinder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.5 |
+| [TuneFinderMUI](http://aminet.net/comm/misc/TuneFinderMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0-beta |
+| TuneFinderMUI_0.1beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TuneFinderMUI_0.2beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TuneFinderMUI_0.6beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TuneFinderMUI_0.7beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-bfont-tupelo_fonts-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| TurboCalc v3.5 (1995)(Scatztruhe) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TurboCalc v3.5 (1995)(Schatztruhe)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc401-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc402-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TurboCalc404](http://aminet.net/biz/spread/TurboCalc404.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc404-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TurboCalc405](http://aminet.net/biz/spread/TurboCalc405.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc405-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TurboCalc501](http://aminet.net/biz/spread/TurboCalc501.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc501-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TurboCalc502](http://aminet.net/biz/spread/TurboCalc502.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc502-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| TurboText v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [TurboText20](http://aminet.net/text/edit/TurboText20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 2.0 |
+| [TurboTomatoDemo.adf](http://aminet.net/game/demo/TurboTomatoDemo.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1.0 |
+| [TurboTop11](http://aminet.net/comm/bbs/TurboTop11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-turbotop11-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [TurboVal](http://aminet.net/disk/cache/TurboVal.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-11-04</sub> | Unknown | 2.5 (27.01.2002) |
+| [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.5 |
+| [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| Twist v1.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#twist-v1-10-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Twist2 v2.08 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Twist2 v2.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Twist3 v3.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#twist3-v3-00-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst203221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst204221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst205221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [Twst207221](http://aminet.net/biz/dbase/Twst207221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst207221-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst208221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst211221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst212221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.8 |
+| [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.1 |
+| TypeSmith v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TypeSmith v2.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TypeSmith v2.5b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TypeSmith v2.5b 1995-10 Relog HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| [Typo](http://aminet.net/comm/irc/Typo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.5 |
+| [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-tyxx-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
+| [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#driver-input-tabbycontrol-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
+| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-patch-tangramhd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [targadtype](http://aminet.net/util/dtype/targadtype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [taskba62](http://aminet.net/util/wb/taskba62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [taxSched12](http://aminet.net/util/time/taxSched12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.11 |
+| [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-teamail12pr-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.32 |
+| [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [telnet](http://aminet.net/comm/tcp/telnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.3 |
+| [telser140](http://aminet.net/comm/tcp/telser140.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-telser140-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | PASS<sup>[*](Notes-T#comm-term-term_47a_pch-syntax)</sup><br><sub>2026-12-13</sub> | N/A | N/A | N/A | Unknown |
+| [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-term-term_47b_pch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-term-term_47c_pch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
+| [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-thor-thor26_main-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.0 |
+| [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 4.0.1.0182 |
+| [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 40.4 |
+| [timepiece](http://aminet.net/util/wb/timepiece.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.4 |
+| [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 40.18 |
+| [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [tmaker](http://aminet.net/misc/edu/tmaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-18</sub> | Unknown | 0.04 |
+| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.1 |
+| [tp5-emb1.dms](http://aminet.net/demo/tp95/tp5-emb1.dms) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#demo-tp95-tp5-emb1-dms-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [tracks2](http://aminet.net/mus/edit/tracks2.lha) | Unknown | Unknown | Unknown | Unknown | Unknown |
+| [transacheat](http://aminet.net/game/edit/transacheat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [translator42](http://aminet.net/util/libs/translator42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [trms20e](http://aminet.net/comm/term/trms20e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dd1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dn3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dw2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 1.2 |
+| [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-trsi-m34-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.4 |
+| [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-misc-trsi-sam-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 6.9 (24.03.1998) |
+| [trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.2b3 |
+| [ts25a](http://aminet.net/text/font/ts25a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-font-ts25a-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [ts25b](http://aminet.net/text/font/ts25b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-font-ts25b-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [ttflib](http://aminet.net/util/libs/ttflib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 0.7.8 |
+| [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-show-ttscanner-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-show-ttviewer-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.12.1 |
+| tucanstudio-amiga.OS3.0.11.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| tucanstudio-amiga.OS3.0.11.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| tucanstudio-amiga.OS3.0.11.2 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.12.1 |
+| [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-play-tunenet_xmp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.2 (XMP 3.2.0) |
+| [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.00 |
+| [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.82 |
+| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4.03 |

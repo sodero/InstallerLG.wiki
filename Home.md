@@ -9,7 +9,7 @@ The primary source of installers is [Aminet](https://aminet.net). The list is up
 * **Novice**, **Average**, **Expert**: a full run of the installer at that user level, on an emulated A1200, once with Commodore's Installer and once with InstallerLG, from the same clean system. Commodore's Installer is 44.10 (AmigaOS 3.9) since 2026-12-13, 43.3 (AmigaOS 3.1) before; each note names the version. PASS means both ran to the end and left the same result on disk, FAIL that the results differ or InstallerLG failed where Commodore's did not, Unknown if not tested yet, N/A if the package can't be installed at all: every installer script has a syntax error that Commodore's Installer 44.10 rejects too (see the Syntax note), or, in one column only, if nothing can be compared at that level (its note says why). The date is that of the run. [How the tests are run](#how-the-execution-tests-are-run).
 * **Version**: the package's version (the `Version:` field of its readme); Unknown when it can't be found.
 
-A * after a result's date links to a note about it, on the letter's notes page. Novice, Average and Expert go back to Unknown when the archive is replaced or its syntax test starts failing, since the old results no longer apply.
+A * after a result links to a note about it, on the letter's notes page. Novice, Average and Expert go back to Unknown when the archive is replaced or its syntax test starts failing, since the old results no longer apply.
 
 ## How tests are run
 
