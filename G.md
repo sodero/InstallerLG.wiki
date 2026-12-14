@@ -49,7 +49,7 @@
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2205 | 1999-03-19 | 1.3 |
 | GameSmith | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-G#gamesmith-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#biz-misc-gene1_1demo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2095 | 1994-09-26 | Unknown |
-| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 2032 | 1999-11-12 | Unknown |
+| [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-gedeiffel-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 2032 | 1999-11-12 | Unknown |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-gedinstaller-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2184 | 1999-01-30 | Unknown |
 | [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2351 | 1998-02-17 | Unknown |
 | [GeneticSpecies_Demo4](http://aminet.net/game/demo/GeneticSpecies_Demo4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-demo-geneticspecies_demo4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 3230 | 1998-06-09 | Unknown |
