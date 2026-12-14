@@ -86,7 +86,7 @@ WorldsOfLegend/Install, InstallerLG 7c4dce4. Both end alike with nothing install
 
 ### <a name="comm-irc-wookiechat2-11_mos-novice"></a>WookieChat2.11_MOS · Novice
 
-WookieChat2.11_MOS_Installer/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:ARexx_Scripts (dir ----rwed); only in B System:ARexx_Scripts.info (2811 bytes ----rwed); only in B System:ARexx_Scripts/all_functions_test.rexx (1549 bytes ----rwed); only in B System:ARexx_Scripts/colours_test.rexx (221 bytes ----rwed); only in B System:Bonus (dir ----rwed); only in B System:Bonus.info (2811 bytes ----rwed); only in B System:Bonus/big_WookieChat_icon.info (73174 bytes ----rwed); only in B System:Bonus/MasonIcons (dir ----rwed); only in B System:Bonus/MasonIcons.info (6206 bytes ----rwed); only in B System:Bonus/MasonIcons/masonicons.info (77906 bytes ----rwed); and 156 more.
+WookieChat2.11_MOS_Installer/Install, InstallerLG 65fa058. Commodore's Installer 44.10 stops at line 212, the (copylib) of the first MUI class (BetterString.mcc, version 11.15, which it reads right) to SYS:Classes/mui/, a drawer the rig does not have: "COPYFILES: Couldn't copy file "BetterString.mcc" in line 212" (Unable to locate a file or drawer), and installs nothing. InstallerLG makes the drawer and installs the program. With SYS:Classes/mui made first, Commodore's Installer installs the same files (the only other difference, System:.info, is the .info rule). Counted as PASS: InstallerLG creates a destination drawer that Commodore's Installer does not (the user's decision, 2026-12-07).
 
 ### <a name="comm-irc-wookiechat2-11_os3-novice"></a>WookieChat2.11_OS3 · Novice
 
