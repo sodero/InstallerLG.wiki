@@ -340,6 +340,10 @@ Epistula Install/Install, InstallerLG 75ed5d2. Both end alike with nothing insta
 
 Escape-beta2/Install_Escape, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="driver-net-etherbridge-novice"></a>etherbridge · Novice
+
+etherbridge-installation/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-bbs-ex121kdemo-novice"></a>ex121kdemo · Novice
 
 Work:EXCELBBS/SystemData differs in content (same size). Two runs of Commodore's Installer differ the same way: a program the script runs writes it, not the Installer.
