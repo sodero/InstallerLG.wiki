@@ -27,7 +27,7 @@
 | [LaplaceBase](http://aminet.net/misc/math/LaplaceBase.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-02</sub> | Unknown | 1838 | 1998-10-03 | 0.13 |
 | [LaplaceFix](http://aminet.net/misc/math/LaplaceFix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-math-laplacefix-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1852 | 1998-10-31 | 0.13 |
 | [Latin](http://aminet.net/text/misc/Latin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-misc-latin-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2065 | 1996-05-03 | 1.1 |
-| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2364 | 1996-03-29 | Unknown |
+| [LaunchPadV52](http://aminet.net/util/boot/LaunchPadV52.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 2364 | 1996-03-29 | Unknown |
 | [LazyMines_FR](http://aminet.net/game/think/LazyMines_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1922 | 2023-02-11 | 3.0 |
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2345 | 1996-03-24 | 1.0 |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-role-legendelvesupd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2132 | 1999-09-06 | 1.5 |
