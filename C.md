@@ -259,7 +259,7 @@
 | [cdp505](http://aminet.net/disk/misc/cdp505.lzh) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-misc-cdp505-lzh-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2061 | 2023-05-17 | Unknown |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-misc-cdp506-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3103 | 1993-06-13 | Unknown |
 | [cdplayer_lib](http://aminet.net/util/libs/cdplayer_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 9732 | 2012-07-24 | 52.7 |
-| [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-19</sub> | Unknown | 10472 | 2014-01-07 | 52.7 |
+| [cdplayer_lib_ahi](http://aminet.net/util/libs/cdplayer_lib_ahi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 10472 | 2014-01-07 | 52.7 |
 | [cdt_39.15](http://aminet.net/util/dtype/cdt_39.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dtype-cdt_39-15-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 8323 | 1995-11-29 | Unknown |
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cdxnetl_1b9-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2542 | 1996-08-15 | 1.00b9-fix4 |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-cdity-cdxsizer-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2419 | 1995-12-21 | 3.20b |
