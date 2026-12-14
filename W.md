@@ -66,7 +66,7 @@
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2292 | 1997-10-21 | Unknown |
 | [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 3881 | 2001-07-22 | 1.9 |
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 4144 | 2014-05-28 | 1.0 |
-| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2189 | 1994-05-12 | Unknown |
+| [WindowDaemon19](http://aminet.net/util/boot/WindowDaemon19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2189 | 1994-05-12 | Unknown |
 | [Wingnuts](http://aminet.net/game/actio/Wingnuts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2975 | 1998-04-27 | Unknown |
 | [WoL_HD](http://aminet.net/game/patch/WoL_HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-wol_hd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2137 | 1997-08-15 | Unknown |
 | [WookieChat2.11_MOS](http://aminet.net/comm/irc/WookieChat2.11_MOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 3939 | 2009-01-31 | 2.11 |
