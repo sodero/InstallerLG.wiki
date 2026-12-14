@@ -156,6 +156,10 @@ libjpeg-8b/Install-OS4, InstallerLG de3896e. Both end alike with nothing install
 
 sps/Install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "sps_exception.cpp" in line 106.".
 
+### <a name="dev-lib-libtiff-novice"></a>libtiff · Novice
+
+libtiff/Install-OS4, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
+
 ### <a name="dev-lib-libtre-novice"></a>libtre · Novice
 
 libtre/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
