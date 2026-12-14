@@ -38,7 +38,7 @@
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xadmaster060-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-07</sub> | Unknown | 9944 | 2003-12-07 | 12.1a |
 | [xaf](http://aminet.net/comm/xeno/xaf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xaf-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 6410 | 1995-07-06 | Unknown |
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xareafix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1789 | 1995-02-25 | Unknown |
-| [XDM20](http://aminet.net/util/arc/XDM20.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2021-09-15</sub> | Unknown | 4748 | 2001-05-15 | Unknown |
+| [XDM20](http://aminet.net/util/arc/XDM20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xdm20-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2021-09-15</sub> | Unknown | 4748 | 2001-05-15 | Unknown |
 | [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2619 | 1994-11-30 | Unknown |
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4007 | 2014-08-26 | 1.2a |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 20921 | 2003-10-18 | 1.38 / 39.15 |
