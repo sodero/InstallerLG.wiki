@@ -174,7 +174,7 @@
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2721 | 1997-12-21 | 0.8 |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-tcp-powerweb-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2395 | 1998-03-17 | 2.00 |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-powerwindowsup-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2229 | 1997-07-24 | 1.1.1 |
-| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2345 | 1996-08-21 | Unknown |
+| [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2345 | 1996-08-21 | Unknown |
 | [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4268 | 2000-01-22 | 2.1.911 |
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1922 | 1996-09-03 | Unknown |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8591 | 2020-10-21 | 6.37 |
