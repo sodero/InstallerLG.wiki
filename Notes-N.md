@@ -68,6 +68,10 @@ Install, InstallerLG 0092bb1. The script copies into System:Devs/networks, a dra
 
 neon-0.29.6/Install-OS4, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
 
+### <a name="comm-tcp-netinfo-novice"></a>netinfo · Novice
+
+NetInfo_211/Install_NetInfo, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:NetInfo-II.info (1233 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo (dir ----rwed); only in B pkg:NetInfo_211/NetInfo.info (2811 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo/NetInfo.2.11 (78712 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo/NetInfo.2.11.info (4542 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 227.".
+
 ### <a name="comm-tcp-netinput37-3-novice"></a>netinput37.3 · Novice
 
 NetInput/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "netinputd" in line 109.".

@@ -54,7 +54,7 @@
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2320 | 2003-01-01 | Unknown |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc23-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2214 | 2002-12-22 | Unknown |
 | [neon](http://aminet.net/dev/lib/neon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-lib-neon-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 2881 | 2012-04-07 | 0.29.6 |
-| [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-01</sub> | Unknown | 3656 | 2016-07-22 | 2.11 |
+| [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | PASS<br><sub>2026-12-06</sub> | FAIL<sup>[*](Notes-N#comm-tcp-netinfo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-01</sub> | Unknown | 3656 | 2016-07-22 | 2.11 |
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-netinput37-3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2578 | 1995-07-26 | Unknown |
 | [netsurf](http://aminet.net/comm/www/netsurf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-netsurf-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 18740 | 2024-01-04 | 3.11 |
 | netsurf_039 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#netsurf_039-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
