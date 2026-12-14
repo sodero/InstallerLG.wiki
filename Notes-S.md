@@ -572,6 +572,10 @@ SwazBlanker/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different
 
 SwazInfo/Install, InstallerLG 0092bb1. The script copies into ENV:matrix, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "SwazInfoApp.info" in line 197.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Prefs/Env-Archive/matrix (dir ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo (dir ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoApp.info (3613 bytes ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoX.info (3613 bytes ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoY.info (3613 bytes ----rwed); only in B ENV:matrix (dir ----rwed); only in B ENV:matrix/swazinfo (dir ----rwed); only in B ENV:matrix/swazinfo/SwazInfoApp.info (3613 bytes ----rwed); only in B ENV:matrix/swazinfo/SwazInfoX.info (3613 bytes ----rwed); only in B ENV:matrix/swazinfo/SwazInfoY.info (3613 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="text-misc-swedish-novice"></a>Swedish · Novice
+
+Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-sfilter-novice"></a>sFilter · Novice
 
 sFilter/install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "C4D:sFilter" in line 113.".

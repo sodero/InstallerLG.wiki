@@ -345,7 +345,7 @@
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-18</sub> | Unknown | 2447 | 2002-03-11 | 1.0 |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-blank-swazblanker240-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2006 | 1996-01-02 | Unknown |
 | [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-swazinfo18b-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4152 | 1995-06-18 | Unknown |
-| [Swedish](http://aminet.net/text/misc/Swedish.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 1955 | 1996-05-03 | 1.1 |
+| [Swedish](http://aminet.net/text/misc/Swedish.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-misc-swedish-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1955 | 1996-05-03 | 1.1 |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 2207 | 1999-02-08 | 1.02 |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 2281 | 1999-05-22 | Unknown |
 | [SwosEditorv152](http://aminet.net/game/edit/SwosEditorv152.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2900 | 1999-05-26 | Unknown |
