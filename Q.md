@@ -30,7 +30,7 @@
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-30</sub> | Unknown | 2295 | 1997-09-04 | 1.0 |
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2165 | 1995-09-03 | Unknown |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2410 | 1993-12-03 | Unknown |
-| [qdt](http://aminet.net/gfx/misc/qdt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 3028 | 2013-07-06 | 1.4 |
+| [qdt](http://aminet.net/gfx/misc/qdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#gfx-misc-qdt-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 3028 | 2013-07-06 | 1.4 |
 | [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2654 | 2002-08-18 | Unknown |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#dev-lib-qscintilla2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2903 | 2011-11-24 | 2.6 |
 | quarterback_src | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |

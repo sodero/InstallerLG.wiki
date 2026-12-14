@@ -40,6 +40,10 @@ quickbrowser/install/English, InstallerLG 75ed5d2. Both end alike with nothing i
 
 QuickFile/Installation, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="gfx-misc-qdt-novice"></a>qdt · Novice
+
+qtdtimage/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.".
+
 ### <a name="dev-lib-qscintilla2-novice"></a>qscintilla2 · Novice
 
 QScintilla-gpl-2.6/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Qt:lib/so-installer" in line 14.".
