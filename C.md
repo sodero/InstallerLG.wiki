@@ -119,7 +119,7 @@
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2688 | 1995-11-25 | Unknown |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2734 | 1997-04-13 | Unknown |
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-cdity-cliptool38_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2216 | 1995-01-04 | Unknown |
-| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2279 | 1995-04-15 | Unknown |
+| [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2279 | 1995-04-15 | Unknown |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2373 | 1997-01-28 | 1.01 |
 | [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-clipper_awnp-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2573 | 2000-04-07 | 4.4 (05/02/00) |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2044 | 1998-02-02 | 1.0 |
