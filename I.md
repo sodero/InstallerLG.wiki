@@ -57,7 +57,7 @@
 | [IconTool](http://aminet.net/util/wb/IconTool.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2109 | 1999-06-30 | 1.1 |
 | [IconV9](http://aminet.net/dev/lang/IconV9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 2543 | 1999-03-20 | 9.1 |
 | [Iconian2_98u](http://aminet.net/gfx/edit/Iconian2_98u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4960 | 1998-09-27 | Unknown |
-| [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | 2285 | 2020-03-31 | 3.2 |
+| [Id3tagLibGUIItaCat](http://aminet.net/mus/edit/Id3tagLibGUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-10</sub> | Unknown | 2285 | 2020-03-31 | 3.2 |
 | [IdB](http://aminet.net/gfx/misc/IdB.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2010 | 1996-09-12 | Unknown |
 | [IdentifyDev](http://aminet.net/util/libs/IdentifyDev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-libs-identifydev-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 6583 | 2026-11-26 | 45.2 |
 | [IdentifyLib_FR](http://aminet.net/util/libs/IdentifyLib_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5045 | 2025-09-11 | 45.1 |
