@@ -41,7 +41,7 @@
 | [NewsCoaster_FR](http://aminet.net/comm/news/NewsCoaster_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5037 | 2022-09-09 | 2.0 |
 | [NewsCoaster_MOS](http://aminet.net/comm/news/NewsCoaster_MOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-08</sub> | Unknown | 8897 | 2011-01-12 | 1.64p1 |
 | [NewsRogDemo](http://aminet.net/comm/news/NewsRogDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7456 | 1999-06-30 | 1.7b |
-| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-03</sub> | Unknown | 1924 | 1998-04-12 | Unknown |
+| [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-03</sub> | Unknown | 1924 | 1998-04-12 | Unknown |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | 2309 | 2020-04-15 | 1.0 |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2094 | 1996-12-04 | 0.815 german |
 | [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#text-misc-norwegian-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2031 | 1996-05-03 | 1.1 |
