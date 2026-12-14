@@ -3,7 +3,7 @@
 | D-Access v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#d-access-v2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2637 | 2000-10-24 | Unknown |
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8371 | 1999-05-22 | Unknown |
-| [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-02-21</sub> | Unknown | 2581 | 2020-02-10 | 1.0 |
+| [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-21</sub> | Unknown | 2581 | 2020-02-10 | 1.0 |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2098 | 2000-05-12 | 1.8.16 |
 | [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2285 | 2003-08-24 | 1.0 |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2060 | 1997-12-24 | Unknown |
