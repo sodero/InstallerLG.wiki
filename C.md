@@ -191,7 +191,7 @@
 | [CubicIDE_HW100](http://aminet.net/dev/hwood/CubicIDE_HW100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3965 | 2023-03-13 | 10.0 |
 | [CubicIDE_HW110](http://aminet.net/dev/hwood/CubicIDE_HW110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw110-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1528 | 2026-01-26 | 11.0 |
 | CubicIDE_HW71 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cubicide_hw71-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
-| [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-03-29</sub> | Unknown | 8203 | 2019-03-19 | 8.0 |
+| [CubicIDE_HW80](http://aminet.net/dev/hwood/CubicIDE_HW80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw80-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2019-03-29</sub> | Unknown | 8203 | 2019-03-19 | 8.0 |
 | [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw90-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 5956 | 2021-04-14 | 9.0 |
 | [CubicIDE_HW91](http://aminet.net/dev/hwood/CubicIDE_HW91.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw91-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4517 | 2022-05-09 | 9.1 |
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cutnpaste34-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 8204 | 1999-09-10 | Unknown |
