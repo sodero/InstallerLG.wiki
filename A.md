@@ -366,7 +366,7 @@
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 17278 | 2000-09-19 | Unknown |
 | [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 12931 | 1998-04-12 | 1.5 |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 9182 | 1999-06-27 | 1.75 |
-| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 2474 | 1997-09-17 | Unknown |
+| [AmTelnet-SPA](http://aminet.net/comm/tcp/AmTelnet-SPA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 2474 | 1997-09-17 | Unknown |
 | [AmTerm11](http://aminet.net/comm/term/AmTerm11.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | 9187 | 1997-02-06 | Unknown |
 | [AmiBack20PtchI](http://aminet.net/disk/bakup/AmiBack20PtchI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#disk-bakup-amiback20ptchi-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 8882 | 1995-01-26 | Unknown |
 | [AmiBoard_V1_0](http://aminet.net/game/board/AmiBoard_V1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-board-amiboard_v1_0-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 9480 | 1994-03-29 | Unknown |
