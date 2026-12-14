@@ -326,7 +326,7 @@
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101110-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2083 | 1997-01-14 | Unknown |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101111-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2061 | 1997-05-11 | Unknown |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds102110-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2103 | 1997-01-14 | Unknown |
-| [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2051 | 1997-05-11 | Unknown |
+| [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds102111-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2051 | 1997-05-11 | Unknown |
 | [ds110111](http://aminet.net/gfx/edit/ds110111.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2084 | 1997-05-11 | Unknown |
 | [ds11](http://aminet.net/biz/dbase/ds11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-ds11-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2404 | 1996-01-03 | Unknown |
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-ds1r2-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2398 | 1995-01-25 | Unknown |
