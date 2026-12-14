@@ -15,7 +15,7 @@
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2873 | 1999-03-19 | Unknown |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2978 | 1996-04-30 | Unknown |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-19</sub> | Unknown | 2407 | 2001-03-01 | 1.0 |
-| [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-19</sub> | Unknown | 2359 | 1995-06-17 | 1.4 |
+| [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 2359 | 1995-06-17 | 1.4 |
 | [yaJFIFdt](http://aminet.net/util/dtype/yaJFIFdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2805 | 1999-05-30 | Unknown |
 | [yahzee](http://aminet.net/game/think/yahzee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2364 | 1998-07-25 | 2.4 |
 | [yahzee_mos](http://aminet.net/game/think/yahzee_mos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 2535 | 2016-08-18 | 2.4 |
