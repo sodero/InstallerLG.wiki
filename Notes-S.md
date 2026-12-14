@@ -368,6 +368,10 @@ Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 SPaint1.2_install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="squirrel-scsi-installer-v1-07-novice"></a>Squirrel SCSI Installer v1.07 · Novice
+
+SCSI-Install, InstallerLG 75ed5d2. Both stop at the same point and leave the same results (the same 77 files and drawers, alike in both): after its copies the script starts the package's CD device preferences program, whose window waits for Save or Cancel, which the rig leaves alone, until the rig's timeout (200 s). Counted as PASS: both stop at the same point (the user, 2026-12-10).
+
 ### <a name="biz-spread-staram_plan881-novice"></a>StarAm_Plan881 · Novice
 
 StarAm Plan/Installieren, InstallerLG 994aa38. Both end alike with nothing installed.
