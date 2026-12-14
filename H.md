@@ -16,7 +16,7 @@
 | [HQMM](http://aminet.net/game/edit/HQMM.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2413 | 1994-06-02 | 1.14 |
 | [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4068 | 2012-02-17 | 46.00 demo (24.09.11) |
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3865 | 2012-02-17 | 46.00 demo (24.09.11) |
-| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3680 | 2012-02-17 | 46.00 demo (24.09.11) |
+| [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3680 | 2012-02-17 | 46.00 demo (24.09.11) |
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1903 | 1996-01-16 | Unknown |
 | [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2164 | 1998-08-01 | Unknown |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1834 | 1997-08-09 | Unknown |
