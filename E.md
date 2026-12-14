@@ -117,7 +117,7 @@
 | [Etale](http://aminet.net/text/show/Etale.lha) | Unknown<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | 8672 | 1989-10-20 | Unknown |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2154 | 1998-04-29 | 1.0 |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2122 | 1996-12-27 | Unknown |
-| [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2148 | 1997-01-05 | Unknown |
+| [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2148 | 1997-01-05 | Unknown |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2148 | 1996-12-21 | Unknown |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2244 | 1997-01-05 | Unknown |
 | [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-09</sub> | Unknown | 2239 | 1999-12-10 | Unknown |
