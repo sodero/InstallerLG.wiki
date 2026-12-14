@@ -149,7 +149,7 @@
 | [DateLib](http://aminet.net/util/libs/DateLib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 11633 | 2000-04-20 | 33.324 |
 | [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2320 | 2000-06-26 | 1.0 |
 | [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-daydreambbs-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2478 | 1997-02-28 | 1.28 |
-| [DccSend](http://aminet.net/comm/irc/DccSend.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-23</sub> | Unknown | 2362 | 2002-11-06 | Unknown |
+| [DccSend](http://aminet.net/comm/irc/DccSend.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 2362 | 2002-11-06 | Unknown |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-11</sub> | Unknown | 7276 | 1997-05-12 | Unknown |
 | [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2915 | 1998-06-04 | 1.3 |
 | [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4031 | 1999-10-19 | 1.4 |
