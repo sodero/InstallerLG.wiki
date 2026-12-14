@@ -148,7 +148,7 @@
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#mus-play-resid_tnplug-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2800 | 2012-09-25 | 1.2 |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 6607 | 1996-03-08 | Unknown |
 | [retgindx](http://aminet.net/misc/emu/retgindx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2423 | 1997-01-17 | Unknown |
-| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-23</sub> | Unknown | 3188 | 2019-02-14 | 2.3 |
+| [rexcat](http://aminet.net/util/rexx/rexcat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 3188 | 2019-02-14 | 2.3 |
 | [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#disk-cdrom-rexxcd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2096 | 1999-01-01 | 1.4 |
 | [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1978 | 2021-02-07 | 3.3 |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5067 | 2008-01-03 | 23.2 |
