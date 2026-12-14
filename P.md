@@ -15,7 +15,7 @@
 | [PC-TaskPatch41](http://aminet.net/misc/emu/PC-TaskPatch41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2701 | 1997-02-22 | Unknown |
 | [PC-TaskPatch42](http://aminet.net/misc/emu/PC-TaskPatch42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2688 | 1997-05-13 | Unknown |
 | [PC-TaskPatch43](http://aminet.net/misc/emu/PC-TaskPatch43.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2716 | 1997-10-19 | Unknown |
-| [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2874 | 1998-03-20 | Unknown |
+| [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2874 | 1998-03-20 | Unknown |
 | [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-misc-pc2am308-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 8050 | 1996-05-29 | Unknown |
 | [PCCardInfo](http://aminet.net/util/misc/PCCardInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2573 | 2024-12-24 | 1.2 |
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2788 | 2001-08-18 | 44.3 |
