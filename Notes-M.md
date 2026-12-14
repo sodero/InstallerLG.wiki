@@ -422,6 +422,10 @@ MonkeyIsland2Fix/Install_Monkey2, InstallerLG 7c4dce4. Both Installers stop at t
 
 MonkeyIslandHD/Install_Monkey, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Monkey Island disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-134013-pkg-commodore and 20261210-134156-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-misc-mowersim-novice"></a>mowersim · Novice
+
+ALS/Install ALS, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Help/english/ALS.guide (79705 bytes ----rwed); only in B System:Locale/Help/english/ALS.guide.info (659 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 48.".
+
 ### <a name="mus-misc-mp32html-novice"></a>mp32html · Novice
 
 MP3-2-HTML/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 19.".
