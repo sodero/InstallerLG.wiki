@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="246" viewBox="0 0 780 246" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-14 01:29</title>
-<desc id="d">Novice: 3,319 PASS, 1 FAIL, 13 N/A, 1,550 Unknown. Average: 854 PASS, 0 FAIL, 9 N/A, 4,020 Unknown. Expert: 0 PASS, 0 FAIL, 9 N/A, 4,874 Unknown. 17 tests/h (down from 24), success rate 99.9% (up from 100.0%), 1 hour to 2026-12-14 01:28.</desc>
+<title id="t">Test results, 2026-12-14 01:31</title>
+<desc id="d">Novice: 3,320 PASS, 1 FAIL, 13 N/A, 1,549 Unknown. Average: 854 PASS, 0 FAIL, 9 N/A, 4,020 Unknown. Expert: 0 PASS, 0 FAIL, 9 N/A, 4,874 Unknown. 17 tests/h (down from 23), success rate 99.9% (up from 100.0%), 1 hour to 2026-12-14 01:30.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -19,7 +19,7 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="245" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-14 01:29</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-14 01:31</text>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
@@ -45,10 +45,10 @@
 <rect x="330.7" y="110" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="334.7" y="110" width="106.3" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="342.7" y="128.5" font-size="12" font-weight="600" class="num on-UNKNOWN">32%</text>
-<text x="520" y="128.5" font-size="13" text-anchor="end" class="num ink">3,319</text>
+<text x="520" y="128.5" font-size="13" text-anchor="end" class="num ink">3,320</text>
 <text x="593" y="128.5" font-size="13" text-anchor="end" class="num ink">1</text>
 <text x="663" y="128.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="128.5" font-size="13" text-anchor="end" class="num ink">1,550</text>
+<text x="760" y="128.5" font-size="13" text-anchor="end" class="num ink">1,549</text>
 <text x="20" y="172.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="154" width="58.9" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="172.5" font-size="12" font-weight="600" class="num on-PASS">17%</text>
