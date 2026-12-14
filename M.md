@@ -53,7 +53,7 @@
 | [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 2547 | 1997-12-28 | 12.5 |
 | [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 3141 | 2000-07-03 | 15.8 |
 | [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 3141 | 1999-10-14 | 1.5 |
-| [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-22</sub> | Unknown | 3077 | 2006-02-03 | 19.7 |
+| [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc_urltextmos-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-22</sub> | Unknown | 3077 | 2006-02-03 | 19.7 |
 | [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 4689 | 2006-02-03 | 19.7 |
 | [MCC_Wheel](http://aminet.net/dev/mui/MCC_Wheel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 3309 | 2000-02-08 | 1.0 beta, 04.02.2000 |
 | [MCEd-1.2](http://aminet.net/text/edit/MCEd-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 2116 | 1995-04-01 | Unknown |

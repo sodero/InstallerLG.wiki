@@ -32,6 +32,10 @@ MCC_SpeedBar/Install, InstallerLG 75ed5d2. Both end alike with nothing installed
 
 MCC_TheBar/Install-MCC, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_urltextmos-novice"></a>MCC_UrltextMOS · Novice
+
+MCC_Urltext/Install, InstallerLG 75ed5d2. The script copies into System:Classes/MUI, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Urltext.mcc" in line 43.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Classes/MUI (dir ----rwed); only in B System:Classes/MUI/Urltext.mcc (20484 bytes ----rwed); only in B System:Classes/MUI/Urltext.mcp (24300 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="util-cdity-mcp133b1-novice"></a>MCP133b1 · Novice
 
 MCP133b1/MCP-Install.english, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: T:fred/data is the output of the Info command that the test script runs, which lists the free space of RAM: among others; that depends on the memory each installer uses, not on what it installs. Counted as PASS (the user's decision, 2026-12-12).
