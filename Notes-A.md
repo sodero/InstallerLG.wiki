@@ -164,6 +164,10 @@ ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed
 
 ANSIshell/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/ANSIshell" in line 5.".
 
+### <a name="comm-ambos-aponlinestatus-novice"></a>APOnlineStatus · Novice
+
+OnlineStatus_Install/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="aplayer-accessibleplayer-v2-10-novice"></a>APlayer - AccessiblePlayer v2.10 · Novice
 
 APlayer/HDInstall, InstallerLG e0927c1. Both end alike with nothing installed.
