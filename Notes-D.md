@@ -156,6 +156,10 @@ opus56sv/Installera, InstallerLG 0812e2e. Both end alike with nothing installed.
 
 pch565/Opus_Patch562-565, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 136.".
 
+### <a name="util-dopus-dopuspatch6566-novice"></a>DOpusPatch6566 · Novice
+
+PCH566/Opus_Patch565-566, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 145.".
+
 ### <a name="util-dopus-dopusxfd-novice"></a>DOpusXFD · Novice
 
 DOpusXFD/Install_DOpusXFD, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOpusXFD" in line 11.".
