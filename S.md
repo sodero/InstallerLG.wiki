@@ -17,7 +17,7 @@
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2863 | 1996-10-17 | Unknown |
 | [SCSISwitch](http://aminet.net/disk/misc/SCSISwitch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2316 | 1997-12-24 | 0.1 |
 | [SD3V13](http://aminet.net/disk/misc/SD3V13.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 4003 | 1995-01-18 | Unknown |
-| [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-09</sub> | Unknown | 3135 | 1999-12-13 | 2.2 (27/11/99) |
+| [SFSGui](http://aminet.net/disk/misc/SFSGui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 3135 | 1999-12-13 | 2.2 (27/11/99) |
 | [SGrab1.14PL](http://aminet.net/util/wb/SGrab1.14PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-sgrab1-14pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1985 | 2001-05-24 | 1.0 |
 | [SGrab1.18ISO](http://aminet.net/util/wb/SGrab1.18ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-sgrab1-18iso-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2004 | 2001-10-11 | 1.0 |
 | [SGrab1.18PL](http://aminet.net/util/wb/SGrab1.18PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-sgrab1-18pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2056 | 2001-10-11 | 1.0 |
