@@ -329,7 +329,7 @@
 | [MyFont](http://aminet.net/util/cli/MyFont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2031 | 1994-02-21 | Unknown |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2158 | 1999-10-13 | Unknown |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-mymenu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2573 | 1998-03-08 | V1.0 |
-| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | 2833 | 2003-01-01 | 0.5 |
+| [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2833 | 2003-01-01 | 0.5 |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 5000 | 2021-10-27 | v1.07 |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2054 | 1997-10-14 | Unknown |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 17891 | 2006-06-26 | 6.0 |
