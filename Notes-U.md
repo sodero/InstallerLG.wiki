@@ -127,3 +127,7 @@ User-Editor/INSTALL, InstallerLG 7c4dce4. Commodore's Installer ran the script w
 ### <a name="comm-mebbs-userid201-novice"></a>userid201 · Novice
 
 UserID/Install_UserID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:UserID" in line 228.".
+
+### <a name="game-board-uzemicz1-novice"></a>uzemicz1 · Novice
+
+Instalace, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Uzemi_A:Ramos" in line 29.".
