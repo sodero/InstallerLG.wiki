@@ -196,6 +196,10 @@ Full version. The Aminet archive lacks an installer
 
 Deverb1.0/InstallDeverb, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Deverb10.doc" in line 33.".
 
+### <a name="game-misc-diamondcavesii-novice"></a>DiamondCavesII · Novice
+
+Update, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondedit1_6-novice"></a>DiamondEdit1_6 · Novice
 
 Editor1.6/InstallEditor, InstallerLG d4ad6bc. Both end alike with nothing installed.
