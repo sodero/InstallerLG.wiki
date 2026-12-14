@@ -23,7 +23,7 @@
 | [THE](http://aminet.net/util/wb/THE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-the-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3177 | 2000-04-10 | 1.4 |
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3035 | 1996-05-21 | Unknown |
 | [TIFFView116](http://aminet.net/gfx/show/TIFFView116.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2195 | 1995-08-20 | Unknown |
-| [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-16</sub> | Unknown | 1936 | 1995-06-05 | Unknown |
+| [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-tlprefs12-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 1936 | 1995-06-05 | Unknown |
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-21</sub> | Unknown | 1903 | 1995-06-07 | Unknown |
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2245 | 1998-08-05 | 2.3.1 |
 | [TPP500](http://aminet.net/text/tex/TPP500.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-tex-tpp500-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1918 | 1994-01-10 | Unknown |
