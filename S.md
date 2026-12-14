@@ -117,7 +117,7 @@
 | [ScanWWW](http://aminet.net/comm/www/ScanWWW.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2443 | 1997-03-03 | V1.4 |
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 2317 | 1994-08-27 | Unknown |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2225 | 2000-02-24 | 1.0.0 |
-| [Sched120](http://aminet.net/biz/misc/Sched120.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-18</sub> | Unknown | 2179 | 1994-04-27 | Unknown |
+| [Sched120](http://aminet.net/biz/misc/Sched120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | 2179 | 1994-04-27 | Unknown |
 | [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-strat-schlachtfeld-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2364 | 1999-02-01 | 2 |
 | Schreibmaschine v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | | | Unknown |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-dbase-scion508-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2750 | 1999-02-22 | 5.08 |
