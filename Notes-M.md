@@ -572,7 +572,7 @@ MUI_BW.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing inst
 
 ### <a name="disk-cdrom-muicd-syntax"></a>muicd · Syntax
 
-Configure CD-ROM line 116: unterminated (if) in (set #language) swallows the following (select).
+Configure CD-ROM line 111 lacks a ')', so the (set #language ...) of line 108 runs on to line 196 and takes the (select #language ...) of line 116 as a variable name; InstallerLG rejects the statement ("Symbol name expected", reported at line 196, where it ends). Commodore's Installer 44.10 stops at the same statement when run ("SET: Symbol name expected in line 116", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
 
 ### <a name="disk-cdrom-muicd-novice"></a>muicd · Novice
 
