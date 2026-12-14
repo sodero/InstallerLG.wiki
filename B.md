@@ -4,7 +4,7 @@
 | [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase13apch1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 7779 | 1997-12-28 | 1.3a (1.1) |
 | [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_020_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 8015 | 1998-02-06 | Unknown |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_030_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 7816 | 1998-02-06 | Unknown |
-| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7835 | 1998-02-06 | Unknown |
+| [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_040_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 7835 | 1998-02-06 | Unknown |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7977 | 1998-02-09 | Unknown |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-05</sub> | Unknown | 7906 | 1996-01-27 | Unknown |
 | [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2618 | 2000-05-10 | 1.0 |
