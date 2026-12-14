@@ -18,7 +18,7 @@
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-net-netgat13-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2300 | 1996-10-10 | 1.3 |
 | [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-net-netgt13a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2224 | 1996-12-24 | 1.3a |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2853 | 2026-11-09 | 3.1 |
-| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-20</sub> | Unknown | 2234 | 2002-11-05 | 3.3 |
+| [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2234 | 2002-11-05 | 3.3 |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2069 | 1995-10-21 | 1.3 |
 | [NetPrinterItaCat](http://aminet.net/comm/tcp/NetPrinterItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2989 | 2026-11-13 | 1.2 |
 | [NetPrinter_FR](http://aminet.net/comm/tcp/NetPrinter_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2446 | 2020-12-11 | 1.15.1 |
