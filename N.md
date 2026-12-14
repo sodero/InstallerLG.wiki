@@ -7,7 +7,7 @@
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-ns4navbar4ib-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2443 | 1998-09-14 | 1.0 |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 8382 | 1998-07-14 | 43.20 |
 | [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2516 | 1997-07-05 | 1.90 |
-| [NameDay](http://aminet.net/util/misc/NameDay.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 2245 | 1999-08-09 | 0.3b |
+| [NameDay](http://aminet.net/util/misc/NameDay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2245 | 1999-08-09 | 0.3b |
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#game-patch-napalmpl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2135 | 2001-03-10 | 1.11 |
 | Nauka Jazdy | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [NeochromeDT](http://aminet.net/util/dtype/NeochromeDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2261 | 2003-12-18 | 1.1 |
