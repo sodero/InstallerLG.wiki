@@ -21,7 +21,7 @@
 | XenoLink z4 v1.90 1994-03 Xenomiga Technology Disk 1 of 2 cr Medellin | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | | | Unknown |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2125 | 1998-03-25 | 1.0 |
 | [XiPaint4-ITA](http://aminet.net/gfx/misc/XiPaint4-ITA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#gfx-misc-xipaint4-ita-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2026 | 1996-05-14 | Unknown |
-| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2103 | 1997-08-31 | 3.7 |
+| [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2103 | 1997-08-31 | 3.7 |
 | [xFX](http://aminet.net/util/arc/xFX.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 3635 | 1998-04-30 | 1.2 |
 | [xSysInfo](http://aminet.net/util/moni/xSysInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2334 | 2026-10-07 | 0.12.0 |
 | [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-01</sub> | Unknown | 14431 | 2017-10-29 | 2.8 |
