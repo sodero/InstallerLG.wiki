@@ -548,7 +548,7 @@
 | [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aksvg-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 12759 | 2008-03-19 | 45.91 |
 | [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aktiff-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 16999 | 2009-04-01 | 45.96 |
 | [als_lib](http://aminet.net/util/libs/als_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 12462 | 2000-01-16 | 6.33 |
-| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 8262 | 2004-01-04 | 1.001 |
+| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 8262 | 2004-01-04 | 1.001 |
 | [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8397 | 1994-09-29 | Unknown |
 | [amiag13](http://aminet.net/misc/kids/amiag13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7859 | 1998-03-10 | Unknown |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 7906 | 1998-03-10 | Unknown |
