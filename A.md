@@ -117,7 +117,7 @@
 | [AS3Levels](http://aminet.net/game/data/AS3Levels.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-data-as3levels-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2975 | 1996-11-16 | Unknown |
 | [ASAddOn](http://aminet.net/gfx/misc/ASAddOn.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8436 | 1997-06-10 | Unknown |
 | [ASCIITable2_00](http://aminet.net/util/cdity/ASCIITable2_00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-cdity-asciitable2_00-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 7703 | 1999-11-19 | 2.00 |
-| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 7898 | 1999-11-22 | 2.00 |
+| [ASCIITable](http://aminet.net/util/cdity/ASCIITable.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-cdity-asciitable-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 7898 | 1999-11-22 | 2.00 |
 | [ASM-One](http://aminet.net/dev/asm/ASM-One.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-asm-asm-one-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 17028 | 2003-01-01 | V1.48 |
 | ASM-One v1.15 (1993-03-11)(The Flame Arrows) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-15-1993-03-11-the-flame-arrows-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
 | ASM-One v1.15 (1993-03-13)(The Flame Arrows) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-15-1993-03-13-the-flame-arrows-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | | | Unknown |
