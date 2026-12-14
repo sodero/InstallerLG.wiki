@@ -8,6 +8,10 @@ INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="game-edit-f1gp-ed-novice"></a>F1GP-Ed · Novice
+
+F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
 ### <a name="game-edit-f1gp-saveed-novice"></a>F1GP-SaveEd · Novice
 
 F1GP-SaveEd/HD_Install, InstallerLG b1d5aa3. Both end alike with nothing installed.
