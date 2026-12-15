@@ -301,7 +301,7 @@
 | [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 0.5 |
 | [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 0.5 |
 | Moonlight-Amiga.OS3.0.3.38 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| Moonlight-Amiga.OS3.0.4 | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| Moonlight-Amiga.OS3.0.4 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-M#moonlight-amiga-os3-0-4-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | Morph Plus | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
