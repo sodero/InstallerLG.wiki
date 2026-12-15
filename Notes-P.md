@@ -514,6 +514,10 @@ Install-Popupmagic, InstallerLG 43e727d. Commodore's Installer ran the script wi
 
 pOS_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request for the installation CD "p.OS-PreRelease:", a CD the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-005950-pkg-commodore and 20261210-010355-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="powerpacker_library-novice"></a>powerpacker_library · Novice
+
+powerpacker_library/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-bbs-ppoint29-novice"></a>ppoint29 · Novice
 
 ProPoint/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
