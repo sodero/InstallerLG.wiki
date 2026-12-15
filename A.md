@@ -455,7 +455,7 @@
 | [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-12-26</sub> | Unknown | V1.4 |
 | [AmiVideo](http://aminet.net/biz/dbase/AmiVideo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-08</sub> | Unknown | Unknown |
-| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwin222dupd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [AmiWin222dUpd](http://aminet.net/misc/x11/AmiWin222dUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwin222dupd-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwin222dupd-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiWin222d](http://aminet.net/misc/x11/AmiWin222d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [AmiWin222rUpd](http://aminet.net/misc/x11/AmiWin222rUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwin222rupd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [AmiWinSASC216](http://aminet.net/misc/x11/AmiWinSASC216.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amiwinsasc216-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
