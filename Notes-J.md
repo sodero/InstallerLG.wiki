@@ -10,7 +10,7 @@ js_tosser/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. C
 
 ### <a name="whdload-de-games-jamespond2-novice"></a>JamesPond2 · Novice
 
-JamesPond2Install/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+JamesPond2Install/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
 ### <a name="util-wb-janimator1-0pl-novice"></a>jAnimator1.0PL · Novice
 
