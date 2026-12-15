@@ -680,7 +680,7 @@ AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing 
 
 ### <a name="util-wb-aminotis-average"></a>AmiNotis · Average
 
-AmiNotis/Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/AmiNotis/Boot (content 1 -> 1 bytes); only in B System:WBStartup/AmiNotisService (0 bytes ----rwed); only in B System:WBStartup/AmiNotisService.info (2726 bytes ----rwed); changed ENV:AmiNotis/Boot (content 1 -> 1 bytes).
+AmiNotis/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 ### <a name="aminotis-os3-0-1-average"></a>AmiNotis.OS3.0.1 · Average
 
