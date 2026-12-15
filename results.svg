@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-15 03:29</title>
-<desc id="d">Novice: 4,427 PASS, 2 FAIL, 13 N/A, 596 Unknown. Average: 962 PASS, 0 FAIL, 12 N/A, 4,064 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,026 Unknown. 16 tests/h (down from 18), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 03:28. Latest results: LumiBMP (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.6 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:18; AmbianceMC.OS3.0.9.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:14; MagicClockV1.1 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 03:12; AmbianceMC.OS3.0.9.2 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:10; AmbianceMC (version 0.9.7, m68k-amigaos &gt;= 3.1.0), Average, PASS, 2026-12-15 03:06; AmIRC_FR (version 4.4, Unknown), Average, PASS, 2026-12-15 03:02; ActionTextEditor (version 1.0, Unknown), Average, PASS, 2026-12-15 02:54; AccuPoint - WACOM Edition v37.20 (version Unknown, Unknown), Average, PASS, 2026-12-15 02:51.</desc>
+<title id="t">Test results, 2026-12-15 03:32</title>
+<desc id="d">Novice: 4,428 PASS, 2 FAIL, 13 N/A, 595 Unknown. Average: 962 PASS, 0 FAIL, 12 N/A, 4,064 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,026 Unknown. 15 tests/h (down from 19), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 03:31. Latest results: LumiGIF (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:31; LumiBMP (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.6 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:18; AmbianceMC.OS3.0.9.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:14; MagicClockV1.1 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 03:12; AmbianceMC.OS3.0.9.2 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:10; AmbianceMC (version 0.9.7, Unknown), Average, PASS, 2026-12-15 03:06; AmIRC_FR (version 4.4, Unknown), Average, PASS, 2026-12-15 03:02; ActionTextEditor (version 1.0, Unknown), Average, PASS, 2026-12-15 02:54.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,13 +21,13 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="521" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-15 03:29</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-15 03:32</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">16</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">15</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -47,10 +47,10 @@
 <rect x="393.4" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
 <rect x="397.4" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="401.4" y="120" width="39.6" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,427</text>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,428</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">596</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">595</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="64.3" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>
@@ -71,89 +71,89 @@
 <text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">5,026</text>
 <line x1="20" y1="258.5" x2="760" y2="258.5" class="rule"/>
 <text x="20.0" y="288" font-size="12" class="ink2">Result</text>
-<text x="113.3" y="288" font-size="12" class="ink2">Package</text>
-<text x="323.2" y="288" font-size="12" class="ink2">Version</text>
-<text x="407.7" y="288" font-size="12" class="ink2">Architecture</text>
-<text x="572.1" y="288" font-size="12" class="ink2">Level</text>
+<text x="124.5" y="288" font-size="12" class="ink2">Package</text>
+<text x="299.5" y="288" font-size="12" class="ink2">Version</text>
+<text x="395.2" y="288" font-size="12" class="ink2">Architecture</text>
+<text x="560.8" y="288" font-size="12" class="ink2">Level</text>
 <text x="656.6" y="288" font-size="12" class="ink2">Tested</text>
 <circle cx="27" cy="312" r="7" class="PASS"/>
 <path d="M23.5 312.2 L26 314.7 L30.5 309.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="316" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="316" font-size="12" class="latest ink">LumiBMP</text>
-<text x="323.2" y="316" font-size="12" class="latest ink">47.1</text>
-<text x="407.7" y="316" font-size="12" class="latest ink">m68k-amigaos &gt;= 3.5</text>
-<text x="572.1" y="316" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="316" font-size="12" class="num ink2">2026-12-15 03:28</text>
+<text x="124.5" y="316" font-size="12" class="latest ink">LumiGIF</text>
+<text x="299.5" y="316" font-size="12" class="latest ink">47.1</text>
+<text x="395.2" y="316" font-size="12" class="latest ink">m68k-amigaos &gt;= 3.5</text>
+<text x="560.8" y="316" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="316" font-size="12" class="num ink2">2026-12-15 03:31</text>
 <circle cx="27" cy="332" r="7" class="PASS"/>
 <path d="M23.5 332.2 L26 334.7 L30.5 329.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="336" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="336" font-size="12" class="latest ink">AmbianceMC.OS3.0.9.6</text>
-<text x="323.2" y="336" font-size="12" class="latest ink2">Unknown</text>
-<text x="407.7" y="336" font-size="12" class="latest ink2">Unknown</text>
-<text x="572.1" y="336" font-size="12" class="latest ink">Average</text>
+<text x="124.5" y="336" font-size="12" class="latest ink">LumiBMP</text>
+<text x="299.5" y="336" font-size="12" class="latest ink">47.1</text>
+<text x="395.2" y="336" font-size="12" class="latest ink">m68k-amigaos &gt;= 3.5</text>
+<text x="560.8" y="336" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="336" font-size="12" class="num ink2">2026-12-15 03:28</text>
 <circle cx="27" cy="352" r="7" class="PASS"/>
 <path d="M23.5 352.2 L26 354.7 L30.5 349.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="356" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="356" font-size="12" class="latest ink">AmbianceMC.OS3.0.9.5</text>
-<text x="323.2" y="356" font-size="12" class="latest ink2">Unknown</text>
-<text x="407.7" y="356" font-size="12" class="latest ink2">Unknown</text>
-<text x="572.1" y="356" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="356" font-size="12" class="num ink2">2026-12-15 03:18</text>
+<text x="124.5" y="356" font-size="12" class="latest ink">AmbianceMC.OS3.0.9.6</text>
+<text x="299.5" y="356" font-size="12" class="latest ink2">Unknown</text>
+<text x="395.2" y="356" font-size="12" class="latest ink2">Unknown</text>
+<text x="560.8" y="356" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="356" font-size="12" class="num ink2">2026-12-15 03:28</text>
 <circle cx="27" cy="372" r="7" class="PASS"/>
 <path d="M23.5 372.2 L26 374.7 L30.5 369.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="376" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="376" font-size="12" class="latest ink">AmbianceMC.OS3.0.9.4</text>
-<text x="323.2" y="376" font-size="12" class="latest ink2">Unknown</text>
-<text x="407.7" y="376" font-size="12" class="latest ink2">Unknown</text>
-<text x="572.1" y="376" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="376" font-size="12" class="num ink2">2026-12-15 03:14</text>
+<text x="124.5" y="376" font-size="12" class="latest ink">AmbianceMC.OS3.0.9.5</text>
+<text x="299.5" y="376" font-size="12" class="latest ink2">Unknown</text>
+<text x="395.2" y="376" font-size="12" class="latest ink2">Unknown</text>
+<text x="560.8" y="376" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="376" font-size="12" class="num ink2">2026-12-15 03:18</text>
 <circle cx="27" cy="392" r="7" class="PASS"/>
 <path d="M23.5 392.2 L26 394.7 L30.5 389.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="396" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="396" font-size="12" class="latest ink">MagicClockV1.1</text>
-<text x="323.2" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="407.7" y="396" font-size="12" class="latest ink">m68k-amigaos</text>
-<text x="572.1" y="396" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 03:12</text>
+<text x="124.5" y="396" font-size="12" class="latest ink">AmbianceMC.OS3.0.9.4</text>
+<text x="299.5" y="396" font-size="12" class="latest ink2">Unknown</text>
+<text x="395.2" y="396" font-size="12" class="latest ink2">Unknown</text>
+<text x="560.8" y="396" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 03:14</text>
 <circle cx="27" cy="412" r="7" class="PASS"/>
 <path d="M23.5 412.2 L26 414.7 L30.5 409.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="416" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="416" font-size="12" class="latest ink">AmbianceMC.OS3.0.9.2</text>
-<text x="323.2" y="416" font-size="12" class="latest ink2">Unknown</text>
-<text x="407.7" y="416" font-size="12" class="latest ink2">Unknown</text>
-<text x="572.1" y="416" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 03:10</text>
+<text x="124.5" y="416" font-size="12" class="latest ink">MagicClockV1.1</text>
+<text x="299.5" y="416" font-size="12" class="latest ink2">Unknown</text>
+<text x="395.2" y="416" font-size="12" class="latest ink">m68k-amigaos</text>
+<text x="560.8" y="416" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 03:12</text>
 <circle cx="27" cy="432" r="7" class="PASS"/>
 <path d="M23.5 432.2 L26 434.7 L30.5 429.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="436" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="436" font-size="12" class="latest ink">AmbianceMC</text>
-<text x="323.2" y="436" font-size="12" class="latest ink">0.9.7</text>
-<text x="407.7" y="436" font-size="12" class="latest ink">m68k-amigaos &gt;= 3.1.0</text>
-<text x="572.1" y="436" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 03:06</text>
+<text x="124.5" y="436" font-size="12" class="latest ink">AmbianceMC.OS3.0.9.2</text>
+<text x="299.5" y="436" font-size="12" class="latest ink2">Unknown</text>
+<text x="395.2" y="436" font-size="12" class="latest ink2">Unknown</text>
+<text x="560.8" y="436" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 03:10</text>
 <circle cx="27" cy="452" r="7" class="PASS"/>
 <path d="M23.5 452.2 L26 454.7 L30.5 449.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="456" font-size="12" class="latest ink">AmIRC_FR</text>
-<text x="323.2" y="456" font-size="12" class="latest ink">4.4</text>
-<text x="407.7" y="456" font-size="12" class="latest ink2">Unknown</text>
-<text x="572.1" y="456" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 03:02</text>
+<text x="124.5" y="456" font-size="12" class="latest ink">AmbianceMC</text>
+<text x="299.5" y="456" font-size="12" class="latest ink">0.9.7</text>
+<text x="395.2" y="456" font-size="12" class="latest ink2">Unknown</text>
+<text x="560.8" y="456" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 03:06</text>
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="476" font-size="12" class="latest ink">ActionTextEditor</text>
-<text x="323.2" y="476" font-size="12" class="latest ink">1.0</text>
-<text x="407.7" y="476" font-size="12" class="latest ink2">Unknown</text>
-<text x="572.1" y="476" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 02:54</text>
+<text x="124.5" y="476" font-size="12" class="latest ink">AmIRC_FR</text>
+<text x="299.5" y="476" font-size="12" class="latest ink">4.4</text>
+<text x="395.2" y="476" font-size="12" class="latest ink2">Unknown</text>
+<text x="560.8" y="476" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 03:02</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="113.3" y="496" font-size="12" class="latest ink">AccuPoint - WACOM Edition…</text>
-<text x="323.2" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="407.7" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="572.1" y="496" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 02:51</text>
+<text x="124.5" y="496" font-size="12" class="latest ink">ActionTextEditor</text>
+<text x="299.5" y="496" font-size="12" class="latest ink">1.0</text>
+<text x="395.2" y="496" font-size="12" class="latest ink2">Unknown</text>
+<text x="560.8" y="496" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 02:54</text>
 </svg>
