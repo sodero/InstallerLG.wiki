@@ -102,7 +102,7 @@
 | [GoPortscan](http://aminet.net/comm/net/GoPortscan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | 1.1 |
 | [GolDICE](http://aminet.net/dev/c/GolDICE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-c-goldice-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [GoldDock](http://aminet.net/text/edit/GoldDock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-golddock-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
-| [GoldED1-ff908](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff908/GoldED1.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| [GoldED1-ff908](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff908/GoldED1.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#ftp-funet-fi-pub-amiga-fish-901-1000-ff908-golded1-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | PASS<sup>[*](Notes-G#biz-misc-golem-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-G#biz-misc-golem-novice)</sup> | N/A | N/A | 1.4 |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | Graphics Workbench v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
