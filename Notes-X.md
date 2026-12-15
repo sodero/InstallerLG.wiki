@@ -44,6 +44,10 @@ XTrash/Install_XTrash, InstallerLG 43e727d. Both end alike with nothing installe
 
 XiPaint-Italiano/Installa traduzione, InstallerLG d4ad6bc. The script copies into Work:XiPaint40, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't create directory "Work:XiPaint40/languages" in line 14.", installing nothing there; InstallerLG creates the drawer and installs (only in B Work:XiPaint40 (dir ----rwed); only in B Work:XiPaint40/languages (dir ----rwed); only in B Work:XiPaint40/languages/Aiuto (46846 bytes ----rwed); only in B Work:XiPaint40/languages/Italiano (9111 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="x1ktemp-novice"></a>x1ktemp · Novice
+
+X1kTemp/Setup, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="util-arc-xad_lha-novice"></a>xad_lha · Novice
 
 xad_lha/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
