@@ -41,7 +41,7 @@
 | [ui125](http://aminet.net/util/misc/ui125.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ukacd](http://aminet.net/text/misc/ukacd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-misc-ukacd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown |
+| [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-umsrfc1_0-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [umsrfc](http://aminet.net/comm/ums/umsrfc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-umsrfc-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 0.12 |
 | [umszco](http://aminet.net/comm/ums/umszco.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-umszco-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.4 |
