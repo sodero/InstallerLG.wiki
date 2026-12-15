@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 11:53</title>
-<desc id="d">Novice: 4,519 PASS, 3 FAIL, 14 N/A, 518 Unknown. Average: 1,062 PASS, 4 FAIL, 14 N/A, 3,974 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 3 tests/h (down from 21), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 11:49. Latest results: AmigaGPT_2.8.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 11:49; ArtEffect v2.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 11:43; Art Department Professional v2.0.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:54; Archos Overdrive-CD OverCD v9.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:49; Archos Overdrive-CD OverCD v11.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:42; Archos Overdrive-CD OverCD v10.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:38; ApAssist.adf (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 10:34; Anim Workshop v2.01 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:30; AnCoS v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:26; Amix570 (version 5.7.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:22.</desc>
+<desc id="d">Novice: 4,520 PASS, 3 FAIL, 14 N/A, 517 Unknown. Average: 1,062 PASS, 4 FAIL, 14 N/A, 3,974 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 3 tests/h (down from 22), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 11:49. Latest results: AmigaGPT_2.8.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 11:49; ArtEffect v2.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 11:43; Art Department Professional v2.0.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:54; Archos Overdrive-CD OverCD v9.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:49; Archos Overdrive-CD OverCD v11.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:42; Archos Overdrive-CD OverCD v10.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:38; ApAssist.adf (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 10:34; Anim Workshop v2.01 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:30; AnCoS v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:26; Amix570 (version 5.7.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:22.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -47,10 +47,10 @@
 <rect x="398.7" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
 <rect x="402.7" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="406.7" y="120" width="34.3" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,519</text>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,520</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">3</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">518</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">517</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="70.4" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">21%</text>

@@ -460,6 +460,10 @@ FPC-3.2.2/fpc_install, InstallerLG 7373e1d. The script copies into System:Develo
 
 FPC-3.2.2/fpc_install, InstallerLG 7373e1d. The script copies into System:Development, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Sys:Development/FPC" in line 99.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Development (dir ----rwed); only in B System:Development.info (2811 bytes ----rwed); only in B System:Development/FPC (dir ----rwed); only in B System:Development/FPC.info (3001 bytes ----rwed); only in B System:Development/FPC/bin (dir ----rwed); only in B System:Development/FPC/bin/i386-aros (dir ----rwed); only in B System:Development/FPC/bin/i386-aros/fp (6690664 bytes ----rwed); only in B System:Development/FPC/bin/i386-aros/fp.ans (4515 bytes ----rwed); only in B System:Development/FPC/bin/i386-aros/fp.cfg (801 bytes ----rwed); only in B System:Development/FPC/bin/i386-aros/fp.ini (778 bytes ----rwed); and 1669 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="freeciv-sdl-novice"></a>freeciv-sdl · Novice
+
+freeciv-2.3.3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-freedbmos-novice"></a>freedbMOS · Novice
 
 FreeDBMOS/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 235.".
