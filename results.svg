@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-15 10:00</title>
-<desc id="d">Novice: 4,496 PASS, 2 FAIL, 13 N/A, 542 Unknown. Average: 1,049 PASS, 4 FAIL, 12 N/A, 3,988 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,041 Unknown. 22 tests/h (down from 23), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 09:56. Latest results: favapps (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:56; AmigaVision Professional v2.04 (version Unknown, Unknown), Average, PASS, 2026-12-15 09:54; AmigaPetMate0.8.3 (version 0.8.3, m68k-amigaos &gt;= 3.9), Average, PASS, 2026-12-15 09:51; arcedit (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:50; applogviewer (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:47; AmigaGPT_2.9.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 09:45; AmigaGPT_2.8.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 09:41; anotice_lite (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:39; AmigaGPT_2.7.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 09:32; amigaohm_spa (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:31.</desc>
+<title id="t">Test results, 2026-12-15 10:01</title>
+<desc id="d">Novice: 4,497 PASS, 2 FAIL, 13 N/A, 541 Unknown. Average: 1,049 PASS, 4 FAIL, 12 N/A, 3,988 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,041 Unknown. 22 tests/h (down from 24), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 09:56. Latest results: favapps (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:56; AmigaVision Professional v2.04 (version Unknown, Unknown), Average, PASS, 2026-12-15 09:54; AmigaPetMate0.8.3 (version 0.8.3, m68k-amigaos &gt;= 3.9), Average, PASS, 2026-12-15 09:51; arcedit (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:50; applogviewer (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:47; AmigaGPT_2.9.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 09:45; AmigaGPT_2.8.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 09:41; anotice_lite (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:39; AmigaGPT_2.7.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 09:32; amigaohm_spa (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:31.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,7 +21,7 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="521" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-15 10:00</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-15 10:01</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
@@ -47,10 +47,10 @@
 <rect x="397.1" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
 <rect x="401.1" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="405.1" y="120" width="35.9" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,496</text>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,497</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">542</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">541</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="69.5" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">21%</text>

@@ -958,6 +958,10 @@ aspell-el-0.50-3/Install, InstallerLG 43e727d. Both end alike with nothing insta
 
 aspell6-fi-0.7-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict_fra-novice"></a>aspell-dict_fra · Novice
+
+aspell-fr-0.50-3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-dtp-aw-filter11-novice"></a>AW-Filter11 · Novice
 
 AmigaWriter-Filter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
