@@ -1,6 +1,6 @@
 *This page is updated automatically with the results of automated tests. Manual edits may be overwritten.*
 
-![Test results: PASS, FAIL and Unknown per user level, tests per hour, the success rate and the latest results](results.svg)
+![Test results: PASS, FAIL and Unknown per user level, tests per hour and the success rate](results.svg)
 
 
 The primary source of installers is [Aminet](https://aminet.net). The list is updated daily. New packages with installers are added and replaced archives are tested again. Each letter page, 0–9, A .. Z, has one row per package. A result is PASS, FAIL, N/A or Unknown:
