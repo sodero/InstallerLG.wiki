@@ -174,7 +174,7 @@
 | AmiDevIDE.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiDrop](http://aminet.net/comm/net/AmiDrop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.2 |
 | [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.1 |
-| AmiExpress Professional v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| AmiExpress Professional v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiGemini](http://aminet.net/comm/net/AmiGemini.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.11 |
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.12 |
 | [AmiHASS](http://aminet.net/util/wb/AmiHASS.lha) | PASS<br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-A#util-wb-amihass-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 0.4 |
