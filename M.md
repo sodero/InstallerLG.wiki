@@ -342,7 +342,7 @@
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | v1.07 |
 | [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6.0 |
-| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 6.0 |
+| [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 6.0 |
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-maxs-mag-ch_11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [mFinger12](http://aminet.net/comm/tcp/mFinger12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [mNews1.4b_rel3](http://aminet.net/comm/news/mNews1.4b_rel3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-news-mnews1-4b_rel3-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
