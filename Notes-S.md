@@ -704,6 +704,10 @@ Spidersoft_Utilities/Install_Utils, InstallerLG 0092bb1. Both end alike with not
 
 StarDict-3.0.0r3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="stardockbig-novice"></a>stardockbig · Novice
+
+Theme Installer, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-print-stardriv-novice"></a>stardriv · Novice
 
 Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Star-Drivers:drivers/Star24Plus" in line 495.".
