@@ -102,7 +102,7 @@ WookieChat2.11_OS3_Installer/Install, InstallerLG 3705439. The only differences 
 
 ### <a name="workbench-v3-1-rev-40-42-1994-commodore-beta-novice"></a>Workbench v3.1 rev 40.42 (1994)(Commodore)(beta) · Novice
 
-Both stop at the same point and leave the same disk, PASS by the user's rule of 2026-12-10. On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
+Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
 
 ### <a name="game-patch-wormsshell-novice"></a>WormsShell · Novice
 
@@ -118,7 +118,7 @@ Install.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Comm
 
 ### <a name="wb31-install-novice"></a>wb31-install · Novice
 
-Both stop at the same point and leave the same disk, PASS by the user's rule of 2026-12-10. On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
+Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
 
 ### <a name="util-dtype-wbmp_dt-novice"></a>wbmp_dt · Novice
 
