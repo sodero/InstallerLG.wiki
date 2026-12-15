@@ -405,7 +405,7 @@
 | [mowersim](http://aminet.net/game/misc/mowersim.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-misc-mowersim-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 (als.library 6.12) |
 | [mp32html](http://aminet.net/mus/misc/mp32html.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#mus-misc-mp32html-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3.0.20 |
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#mus-misc-mp32html_deu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown |
+| [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2.1 |
 | [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 20.5 |
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2.3 |
