@@ -212,7 +212,7 @@ Install-Demo, InstallerLG 75ed5d2. Both end alike and leave the same results. Co
 
 ### <a name="whdload-de-games-powder-novice"></a>Powder · Novice
 
-PowderInstall/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+PowderInstall/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
 ### <a name="text-hyper-powerguide-upd-novice"></a>PowerGuide-Upd · Novice
 
