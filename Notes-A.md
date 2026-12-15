@@ -1102,6 +1102,10 @@ AmigaWriter-Filter/Install, InstallerLG 43e727d. Both end alike with nothing ins
 
 AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="text-dtp-aw2-20-patch-average"></a>AW2.20-Patch · Average
+
+AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-dtp-aw22-polski-novice"></a>AW22-polski · Novice
 
 AmigaWriter_PL/AmigaWriter_PL, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
