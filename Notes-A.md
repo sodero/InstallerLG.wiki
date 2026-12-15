@@ -914,6 +914,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 AssignPrefs/install assignprefs, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="autotrader-project-the-v1-0-average"></a>AutoTrader Project, The v1.0 · Average
+
+Trader-install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="driver-input-azerty-nf-novice"></a>Azerty-NF · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/Keymaps/f-nf.info (content 2330 -> 2326 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
