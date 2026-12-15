@@ -124,7 +124,7 @@
 | ASM-One v1.20 | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#asm-one-v1-20-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | ASM-One v1.25 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-25-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | ASM-One v1.29 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asm-one-v1-29-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [ASokoban24](http://aminet.net/game/think/ASokoban24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [ASokoban3](http://aminet.net/game/think/ASokoban3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 3.1 |
 | [ASpellGUI](http://aminet.net/text/misc/ASpellGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-misc-aspellgui-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [ASpell](http://aminet.net/text/misc/ASpell.lha) | PASS<sup>[*](Notes-A#text-misc-aspell-syntax)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#text-misc-aspell-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
