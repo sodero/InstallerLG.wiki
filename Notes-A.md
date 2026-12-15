@@ -754,6 +754,10 @@ INSTALL, InstallerLG 43e727d. Both end alike with nothing installed.
 
 Cluster Install, InstallerLG 9493985. Both finish (rc 0) and install the same files; the one difference counted: the protection of one icon in Work: (----rw-d -> ----rwed; A: Commodore's Installer 43.3, B: InstallerLG). Cause: the script copies a program and its icon from the first disk, where the icon is ----rwed, and then changes that icon with a (tooltype). Both icons end with the source's content (the same icon as on the disk), but Commodore's Installer 43.3 writes the icon back as a new file, which loses its e bit; InstallerLG keeps the copied file's protection. The same as GlobalTrash, which the user counted as PASS (a bug in 43.3, 2026-12-09). Counted as PASS: a bug in Commodore's Installer 43.3 (the user's decision, 2026-12-12).
 
+### <a name="amiga-cluster-v2-00-average"></a>Amiga-Cluster v2.00 · Average
+
+Cluster Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="amigacash-professional-v1-0-1994-08-30-individual-software-solutions-disk-2-of-2-novice"></a>AmigaCash Professional v1.0 1994-08-30 Individual Software Solutions Disk 2 of 2 · Novice
 
 Both stop at the same point and leave the same results (the same 7 files and drawers, alike in both): the script asks with (askdisk) for disk 1 of the program set, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
