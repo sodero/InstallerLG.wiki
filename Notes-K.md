@@ -78,7 +78,7 @@ Klondike_ADPTools_v2.5/Install/Install_Klondike_ADPTools, InstallerLG 43e727d. B
 
 ### <a name="game-think-klondikeprefs-novice"></a>klondikeprefs · Novice
 
-KlondikePrefs_v1.0/Install/Install_KlondikePrefs, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "KlondikePrefs" in line 97.".
+KlondikePrefs_v1.0/Install/Install_KlondikePrefs, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "KlondikePrefs" in line 97.".
 
 ### <a name="mus-play-klystrack_tnplug-novice"></a>klystrack_tnplug · Novice
 

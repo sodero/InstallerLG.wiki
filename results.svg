@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 03:38</title>
-<desc id="d">Novice: 4,429 PASS, 2 FAIL, 13 N/A, 594 Unknown. Average: 971 PASS, 1 FAIL, 12 N/A, 4,054 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,026 Unknown. 22 tests/h (down from 24), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-15 03:34. Latest results: Ami-Back Tools v1.00 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:34; LumiILBM (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:33; LumiGIF (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:31; Ami-Back Plus Tools (version Unknown, Unknown), Average, PASS, 2026-12-15 03:31; LumiBMP (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.6 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:18; AmbianceMC.OS3.0.9.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:14; MagicClockV1.1 (version Unknown, Unknown), Novice, PASS, 2026-12-15 03:12; AmbianceMC.OS3.0.9.2 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:10.</desc>
+<desc id="d">Novice: 4,429 PASS, 2 FAIL, 13 N/A, 594 Unknown. Average: 971 PASS, 1 FAIL, 12 N/A, 4,054 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,026 Unknown. 23 tests/h (down from 24), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-15 03:34. Latest results: Ami-Back Tools v1.00 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:34; LumiILBM (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:33; LumiGIF (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:31; Ami-Back Plus Tools (version Unknown, Unknown), Average, PASS, 2026-12-15 03:31; LumiBMP (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.6 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:18; AmbianceMC.OS3.0.9.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:14; MagicClockV1.1 (version Unknown, Unknown), Novice, PASS, 2026-12-15 03:12; AmbianceMC.OS3.0.9.2 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:10.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -27,7 +27,7 @@
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">22</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">23</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
