@@ -918,6 +918,10 @@ Nothing to install: a Common Lisp package without an installer script (the synta
 
 arbor/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="aspell-dict-nl-novice"></a>aspell-dict-nl · Novice
+
+aspell-nl-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-dtp-aw-filter11-novice"></a>AW-Filter11 · Novice
 
 AmigaWriter-Filter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
