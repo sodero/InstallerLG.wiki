@@ -116,6 +116,10 @@ XSane-0.999r2/Install, InstallerLG 43e727d. Both end alike with nothing installe
 
 xtr-adf/Install_Tracks, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-xeno-xuucp-novice"></a>xuucp · Novice
+
+uucp/XenolinkUUCP-Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 1304 bytes); only in B pkg:uucp/XenolinkUUCP/c (dir ----rwed); only in B pkg:uucp/XenolinkUUCP/c.info (2811 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/adj (15552 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/amiuufilter (17412 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/anymail (21812 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/batchnews (28028 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/bms (69060 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/checkuser (13560 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/compress (21888 bytes ----rwed); and 49 more.
+
 ### <a name="util-virus-xvslibrary-novice"></a>xvslibrary · Novice
 
 nice background
