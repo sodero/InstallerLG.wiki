@@ -12,6 +12,10 @@ YAMSync Install/Installation/Installconduit.script, InstallerLG 65fa058. Both en
 
 ygm2.7pl/Instalacja, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "ygm.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ygm.catalog (1198 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff912-yak-novice"></a>Yak-ff912 · Novice
+
+Yak/Installation/Install Yak, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-misc-yatzy2000-novice"></a>Yatzy2000 · Novice
 
 Yatzy2000/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Yatzy2000" in line 20.".
