@@ -1182,6 +1182,10 @@ DWFfont_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Com
 
 ACEimage/InstallACEimage, InstallerLG 2e47acd. Both end alike with nothing installed.
 
+### <a name="dev-basic-aceimage-average"></a>AceImage · Average
+
+ACEimage/InstallACEimage, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="util-misc-action-novice"></a>Action · Novice
 
 Action/Install Action, InstallerLG d4ad6bc. PASS by design. At NOVICE line 57 copies Action.guide into (askdir ... (default "")), which is the script's own drawer, so onto itself. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Action.guide""; InstallerLG leaves the file as it is and goes on, so only it installs the next steps, Libs:Gui.Library and Libs:FileID.library. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08).

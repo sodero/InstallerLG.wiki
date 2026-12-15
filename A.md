@@ -379,7 +379,7 @@
 | [A_Sweeper_1.05](http://aminet.net/game/think/A_Sweeper_1.05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-think-a_sweeper_1-05-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 1.05ß |
 | [AberdeenFonts](http://aminet.net/text/bfont/AberdeenFonts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-bfont-aberdeenfonts-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | Unknown |
 | [AccesDenide120](http://aminet.net/util/app/AccesDenide120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 1.20 |
-| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-basic-aceimage-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [AceImage](http://aminet.net/dev/basic/AceImage.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-basic-aceimage-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-A#dev-basic-aceimage-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [Action](http://aminet.net/util/misc/Action.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-misc-action-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [Activity](http://aminet.net/util/cdity/Activity.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-cdity-activity-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
