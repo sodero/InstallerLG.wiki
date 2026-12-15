@@ -609,6 +609,7 @@
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 2.0 |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4.1 |
+| avibe_coder | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [aview](http://aminet.net/util/misc/aview.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb-3-5-08-plugins-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 0.1 |
