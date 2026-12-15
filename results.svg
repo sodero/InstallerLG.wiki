@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-15 08:29</title>
-<desc id="d">Novice: 4,478 PASS, 2 FAIL, 13 N/A, 559 Unknown. Average: 1,027 PASS, 4 FAIL, 12 N/A, 4,009 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,040 Unknown. 12 tests/h (down from 17), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 08:28. Latest results: BootX-ff703 (version Unknown, Unknown), Novice, PASS, 2026-12-15 08:28; AmigaGPT (version 3.4.0, m68k-amigaos &gt;= 3.1; ppc-amigaos; ppc-morphos), Average, PASS, 2026-12-15 08:26; AmigaCash Professional v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:11; AmigaBackupItaCat (version 3.5, generic), Average, PASS, 2026-12-15 08:08; Amiga Client Software for Novell NetWare v1.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 07:57; AmiTranslateItaCat (version 1.1, generic), Average, PASS, 2026-12-15 07:53; AmiTradeCenter_FR (version 1.4, Unknown), Average, PASS, 2026-12-15 07:50; AmiTimeKeeper (version 1.05, Unknown), Average, PASS, 2026-12-15 07:47; raystorm_020 (version Unknown, Unknown), Novice, PASS, 2026-12-15 07:43; AmiTCP-IP v4.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 07:35.</desc>
+<title id="t">Test results, 2026-12-15 08:32</title>
+<desc id="d">Novice: 4,478 PASS, 2 FAIL, 13 N/A, 559 Unknown. Average: 1,027 PASS, 4 FAIL, 12 N/A, 4,009 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,040 Unknown. 13 tests/h (down from 17), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 08:28. Latest results: BootX-ff703 (version Unknown, Unknown), Novice, PASS, 2026-12-15 08:28; AmigaGPT (version 3.4.0, m68k-amigaos &gt;= 3.1; ppc-amigaos; ppc-morphos), Average, PASS, 2026-12-15 08:26; AmigaCash Professional v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:11; AmigaBackupItaCat (version 3.5, generic), Average, PASS, 2026-12-15 08:08; StormMesa_Demos5PPC (version Unknown, ppc-warpup), Novice, PASS, 2026-12-15 08:01; Amiga Client Software for Novell NetWare v1.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 07:57; AmiTranslateItaCat (version 1.1, Unknown), Average, PASS, 2026-12-15 07:53; AmiTradeCenter_FR (version 1.4, Unknown), Average, PASS, 2026-12-15 07:50; AmiTimeKeeper (version 1.05, Unknown), Average, PASS, 2026-12-15 07:47; raystorm_020 (version Unknown, Unknown), Novice, PASS, 2026-12-15 07:43.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,13 +21,13 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="521" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-15 08:29</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-15 08:32</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">12</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">13</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -112,49 +112,49 @@
 <circle cx="27" cy="392" r="7" class="PASS"/>
 <path d="M23.5 392.2 L26 394.7 L30.5 389.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="396" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="110.3" y="396" font-size="12" class="latest ink">Amiga Client Software for N…</text>
+<text x="110.3" y="396" font-size="12" class="latest ink">StormMesa_Demos5PPC</text>
 <text x="314.0" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="395.5" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="575.0" y="396" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 07:57</text>
+<text x="395.5" y="396" font-size="12" class="latest ink">ppc-warpup</text>
+<text x="575.0" y="396" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 08:01</text>
 <circle cx="27" cy="412" r="7" class="PASS"/>
 <path d="M23.5 412.2 L26 414.7 L30.5 409.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="416" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="110.3" y="416" font-size="12" class="latest ink">AmiTranslateItaCat</text>
-<text x="314.0" y="416" font-size="12" class="latest ink">1.1</text>
-<text x="395.5" y="416" font-size="12" class="latest ink">generic</text>
+<text x="110.3" y="416" font-size="12" class="latest ink">Amiga Client Software for N…</text>
+<text x="314.0" y="416" font-size="12" class="latest ink2">Unknown</text>
+<text x="395.5" y="416" font-size="12" class="latest ink2">Unknown</text>
 <text x="575.0" y="416" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 07:53</text>
+<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 07:57</text>
 <circle cx="27" cy="432" r="7" class="PASS"/>
 <path d="M23.5 432.2 L26 434.7 L30.5 429.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="436" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="110.3" y="436" font-size="12" class="latest ink">AmiTradeCenter_FR</text>
-<text x="314.0" y="436" font-size="12" class="latest ink">1.4</text>
+<text x="110.3" y="436" font-size="12" class="latest ink">AmiTranslateItaCat</text>
+<text x="314.0" y="436" font-size="12" class="latest ink">1.1</text>
 <text x="395.5" y="436" font-size="12" class="latest ink2">Unknown</text>
 <text x="575.0" y="436" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 07:50</text>
+<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 07:53</text>
 <circle cx="27" cy="452" r="7" class="PASS"/>
 <path d="M23.5 452.2 L26 454.7 L30.5 449.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="110.3" y="456" font-size="12" class="latest ink">AmiTimeKeeper</text>
-<text x="314.0" y="456" font-size="12" class="latest ink">1.05</text>
+<text x="110.3" y="456" font-size="12" class="latest ink">AmiTradeCenter_FR</text>
+<text x="314.0" y="456" font-size="12" class="latest ink">1.4</text>
 <text x="395.5" y="456" font-size="12" class="latest ink2">Unknown</text>
 <text x="575.0" y="456" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 07:47</text>
+<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 07:50</text>
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="110.3" y="476" font-size="12" class="latest ink">raystorm_020</text>
-<text x="314.0" y="476" font-size="12" class="latest ink2">Unknown</text>
+<text x="110.3" y="476" font-size="12" class="latest ink">AmiTimeKeeper</text>
+<text x="314.0" y="476" font-size="12" class="latest ink">1.05</text>
 <text x="395.5" y="476" font-size="12" class="latest ink2">Unknown</text>
-<text x="575.0" y="476" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 07:43</text>
+<text x="575.0" y="476" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 07:47</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="110.3" y="496" font-size="12" class="latest ink">AmiTCP-IP v4.1</text>
+<text x="110.3" y="496" font-size="12" class="latest ink">raystorm_020</text>
 <text x="314.0" y="496" font-size="12" class="latest ink2">Unknown</text>
 <text x="395.5" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="575.0" y="496" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 07:35</text>
+<text x="575.0" y="496" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 07:43</text>
 </svg>
