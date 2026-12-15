@@ -604,6 +604,10 @@ setcmd/Install_SetCmd, InstallerLG 75ed5d2. Both end alike with nothing installe
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SFMV:" in line 51.".
 
+### <a name="sftphandler-novice"></a>sftphandler · Novice
+
+SFTPHandler/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-mebbs-shellid100-novice"></a>shellid100 · Novice
 
 ShellID/Install_ShellID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.".
