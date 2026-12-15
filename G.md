@@ -128,6 +128,7 @@
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-ghostscriptinstaller-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.13 |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.10 |
+| gimp-beautify | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6.1.3 |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | Unknown | 6.4 |
 | [glUAE](http://aminet.net/misc/emu/glUAE.lha) | Unknown | Unknown | PASS<br><sub>2020-07-01</sub> | Unknown | Unknown |
