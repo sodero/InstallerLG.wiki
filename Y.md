@@ -13,6 +13,7 @@
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-tcp-ygm2-7pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.7 |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [Yak-ff912](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff912/Yak.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Yak212](http://aminet.net/util/cdity/Yak212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [Yatzy2000](http://aminet.net/game/misc/Yatzy2000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#game-misc-yatzy2000-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 1.0 |
 | [YourFault](http://aminet.net/util/boot/YourFault.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 1.4 |
