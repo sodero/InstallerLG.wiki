@@ -100,6 +100,10 @@ WookieChat2.11_MOS_Installer/Install, InstallerLG 65fa058. Commodore's Installer
 
 WookieChat2.11_OS3_Installer/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="wordworth-v3-0-novice"></a>Wordworth v3.0 · Novice
+
+PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). Run on InstallerLG 3705439 against Commodore's Installer 44.10: Commodore's Installer was reset at about 85%, while the script ran its own unpacking program (7 resets), and never reached the end. InstallerLG ran to the end (102 s). Both left the same 36 changes on System: and Work:, so Commodore's side had done its work there before the reset; RAM: and ENV: could not be compared after the reset.
+
 ### <a name="workbench-v3-1-rev-40-42-1994-commodore-beta-novice"></a>Workbench v3.1 rev 40.42 (1994)(Commodore)(beta) · Novice
 
 Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
