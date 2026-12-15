@@ -710,6 +710,10 @@ AmiRocket/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AmiRocket/Install, InstallerLG 9493985. Both end alike with nothing installed.
 
+### <a name="amirocket-os3-0-2-average"></a>AmiRocket.OS3.0.2 · Average
+
+AmiRocket/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="util-cdity-amisnip-novice"></a>AmiSnip · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
