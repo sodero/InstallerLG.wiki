@@ -1110,6 +1110,10 @@ AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG 43e727d. Both end alik
 
 AmigaWriter_PL/AmigaWriter_PL, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-aw22-polski-average"></a>AW22-polski · Average
+
+AmigaWriter_PL/AmigaWriter_PL, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-awebmailtoyam-novice"></a>AWEBmailtoYAM · Novice
 
 AWEBmailtoYAM/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

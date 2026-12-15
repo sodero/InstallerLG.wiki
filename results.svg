@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 17:25</title>
-<desc id="d">Novice: 4,556 PASS, 3 FAIL, 14 N/A, 481 Unknown. Average: 1,095 PASS, 6 FAIL, 14 N/A, 3,939 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 13 tests/h (unchanged), success rate 99.8% (up from 99.8%), 1 hour to 2026-12-15 17:19. Latest results: AlertPatch30 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 17:19; Acuario (version 1.75b, m68k-amigaos; ppc-amigaos; ppc-morphos), Average, PASS, 2026-12-15 17:13; simplesmbfsgui (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:12; simplehtml_dtc (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:10; SvIV-6 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 17:05; SvII-6 (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:03; AWeb (version 3.2DEMO, Unknown), Average, PASS, 2026-12-15 16:52; AWNP_2-54 (version 2.54 (31/01/2001), Unknown), Average, PASS, 2026-12-15 16:40; xsane (version Unknown, Unknown), Novice, PASS, 2026-12-15 16:33; AW2.20-Patch (version 2.2, Unknown), Average, PASS, 2026-12-15 16:26.</desc>
+<desc id="d">Novice: 4,556 PASS, 3 FAIL, 14 N/A, 481 Unknown. Average: 1,096 PASS, 6 FAIL, 14 N/A, 3,938 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 14 tests/h (up from 13), success rate 99.8% (up from 99.8%), 1 hour to 2026-12-15 17:19. Latest results: AlertPatch30 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 17:19; Acuario (version 1.75b, m68k-amigaos; ppc-amigaos; ppc-morphos), Average, PASS, 2026-12-15 17:13; simplesmbfsgui (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:12; simplehtml_dtc (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:10; SvIV-6 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 17:05; SvII-6 (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:03; AWeb (version 3.2DEMO, Unknown), Average, PASS, 2026-12-15 16:52; AWNP_2-54 (version 2.54 (31/01/2001), Unknown), Average, PASS, 2026-12-15 16:40; xsane (version Unknown, Unknown), Novice, PASS, 2026-12-15 16:33; AW22-polski (version 2.2, Unknown), Average, PASS, 2026-12-15 16:28.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -26,8 +26,8 @@
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.8%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
-<rect x="630.5" y="29.5" width="9.0" height="2" rx="1" class="NA"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">13</text>
+<polygon points="630.5,34.2 639.5,34.2 635.0,26.8" class="PASS"/>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">14</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -58,10 +58,10 @@
 <rect x="178.6" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="182.6" y="164" width="258.4" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="190.6" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">78%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,095</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,096</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">6</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,939</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,938</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
@@ -152,9 +152,9 @@
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="115.8" y="496" font-size="12" class="latest ink">AW2.20-Patch</text>
+<text x="115.8" y="496" font-size="12" class="latest ink">AW22-polski</text>
 <text x="240.4" y="496" font-size="12" class="latest ink">2.2</text>
 <text x="385.9" y="496" font-size="12" class="latest ink2">Unknown</text>
 <text x="569.6" y="496" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 16:26</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 16:28</text>
 </svg>
