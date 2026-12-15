@@ -183,7 +183,7 @@
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6.0 |
 | [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 6.0 |
 | [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6.0 |
-| [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 6.0 |
+| [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 6.0 |
 | [iGame](http://aminet.net/util/misc/iGame.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | v2.6.1 |
 | [iGame-v2.1](http://aminet.net/util/misc/iGame-v2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.1 |
 | [icdb](http://aminet.net/biz/dbase/icdb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-dbase-icdb-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | V1.35 (2/97) |
