@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 19:24</title>
-<desc id="d">Novice: 4,571 PASS, 2 FAIL, 15 N/A, 477 Unknown. Average: 1,127 PASS, 2 FAIL, 14 N/A, 3,922 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,051 Unknown. 22 tests/h (down from 27), success rate 99.9% (up from 99.8%), 1 hour to 2026-12-15 18:30. Latest results: AmiSearchII.1 (version 2.1, m68k-amigaos), Average, PASS, 2026-12-15 18:30; AmiSearch11 (version 1.1, m68k-amigaos), Average, PASS, 2026-12-15 18:27; AmiReadMeGen (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 18:24; vbcc_libs (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:19; AmiPodder (version 1.6, Unknown), Average, PASS, 2026-12-15 18:17; uget (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:16; ufraw (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:11; AmiPhoneMiami (version 1.0, Unknown), Average, PASS, 2026-12-15 18:11; AmiPC_1_26 (version 1.26 (DEMO), Unknown), Average, PASS, 2026-12-15 18:05; TDS_212 (version 2.12, Unknown), Novice, PASS, 2026-12-15 18:05.</desc>
+<desc id="d">Novice: 4,571 PASS, 2 FAIL, 15 N/A, 477 Unknown. Average: 1,128 PASS, 2 FAIL, 14 N/A, 3,921 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,051 Unknown. 23 tests/h (down from 27), success rate 99.9% (up from 99.8%), 1 hour to 2026-12-15 18:30. Latest results: AmiSearchII.1 (version 2.1, m68k-amigaos), Average, PASS, 2026-12-15 18:30; AmiSearch11 (version 1.1, m68k-amigaos), Average, PASS, 2026-12-15 18:27; AmiReadMeGen (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 18:24; vbcc_libs (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:19; AmiPodder (version 1.6, Unknown), Average, PASS, 2026-12-15 18:17; uget (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:16; ufraw (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:11; AmiPhoneMiami (version 1.0, Unknown), Average, PASS, 2026-12-15 18:11; AmiPhone1.92 (version 1.92, Unknown), Average, PASS, 2026-12-15 18:07; AmiPC_1_26 (version 1.26 (DEMO), Unknown), Average, PASS, 2026-12-15 18:05.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -27,7 +27,7 @@
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">22</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">23</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -52,16 +52,16 @@
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">15</text>
 <text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">477</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
-<rect x="100.0" y="164" width="74.5" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="164" width="74.6" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">22%</text>
-<rect x="176.5" y="164" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="180.5" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="184.5" y="164" width="256.5" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="192.5" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">77%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,127</text>
+<rect x="176.6" y="164" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="180.6" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="184.6" y="164" width="256.4" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="192.6" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">77%</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,128</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,922</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,921</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
@@ -144,17 +144,17 @@
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.7" y="476" font-size="12" class="latest ink">AmiPC_1_26</text>
-<text x="278.3" y="476" font-size="12" class="latest ink">1.26 (DEMO)</text>
+<text x="134.7" y="476" font-size="12" class="latest ink">AmiPhone1.92</text>
+<text x="278.3" y="476" font-size="12" class="latest ink">1.92</text>
 <text x="414.4" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.6" y="476" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 18:05</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 18:07</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.7" y="496" font-size="12" class="latest ink">TDS_212</text>
-<text x="278.3" y="496" font-size="12" class="latest ink">2.12</text>
+<text x="134.7" y="496" font-size="12" class="latest ink">AmiPC_1_26</text>
+<text x="278.3" y="496" font-size="12" class="latest ink">1.26 (DEMO)</text>
 <text x="414.4" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="550.6" y="496" font-size="12" class="latest ink">Novice</text>
+<text x="550.6" y="496" font-size="12" class="latest ink">Average</text>
 <text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 18:05</text>
 </svg>
