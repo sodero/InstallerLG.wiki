@@ -474,7 +474,7 @@
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 5.20 |
 | [Amiga_ne-1.0](http://aminet.net/text/edit/Amiga_ne-1.0.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
-| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4.00 (02.12.2001) |
+| [Aminet.awnp](http://aminet.net/comm/www/Aminet.awnp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-A#comm-www-aminet-awnp-average)</sup><br><sub>2026-12-15</sub> | Unknown | 4.00 (02.12.2001) |
 | [AminetFTP](http://aminet.net/comm/tcp/AminetFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-aminetftp-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [AminetHDFind](http://aminet.net/util/misc/AminetHDFind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-misc-aminethdfind-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | [AminetRct](http://aminet.net/comm/mail/AminetRct.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-mail-aminetrct-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |

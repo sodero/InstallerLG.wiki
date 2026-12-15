@@ -1420,6 +1420,10 @@ AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG 3705439. 
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.".
 
+### <a name="comm-www-aminet-awnp-average"></a>Aminet.awnp · Average
+
+Aminet.awnp/Install-Aminet.awnp, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DOSDrivers/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-tcp-aminetftp-novice"></a>AminetFTP · Novice
 
 AminetFTP/AminetFTPInstall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetFTP.yam" in line 79.".
