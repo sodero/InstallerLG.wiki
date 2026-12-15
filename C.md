@@ -249,6 +249,7 @@
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 0.2 |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [capus2](http://aminet.net/dev/e/capus2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-e-capus2-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| cardtable | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [cazm-1.27](http://aminet.net/dev/cross/cazm-1.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.27 |
 | [cbmconvert.i386-aros](http://aminet.net/util/conv/cbmconvert.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-conv-cbmconvert-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.1.4 |
