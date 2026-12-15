@@ -8,6 +8,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 js_tosser/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JS_Toss" in line 210.".
 
+### <a name="whdload-de-games-jamespond2-novice"></a>JamesPond2 · Novice
+
+JamesPond2Install/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-wb-janimator1-0pl-novice"></a>jAnimator1.0PL · Novice
 
 janimator1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "jAnimator.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/jAnimator.catalog (4996 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
