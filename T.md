@@ -169,7 +169,7 @@
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.11 |
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-teamail12pr-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.32 |
+| [teklib0.32](http://aminet.net/dev/misc/teklib0.32.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.32 |
 | [teleterm11](http://aminet.net/comm/term/teleterm11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [teleterm11xtra](http://aminet.net/comm/term/teleterm11xtra.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [teleterm22](http://aminet.net/comm/term/teleterm22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
