@@ -1130,6 +1130,10 @@ AWEBmailtoYAM/Install, InstallerLG 43e727d. Both end alike with nothing installe
 
 Install-Aweb2Miami, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-aweb2miami-average"></a>AWeb2Miami · Average
+
+Install-Aweb2Miami, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb31pch-novice"></a>AWeb31pch · Novice
 
 AWeb31/Install-AWeb31, InstallerLG 7c4dce4. Both end alike with nothing installed.
