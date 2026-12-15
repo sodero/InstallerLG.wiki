@@ -954,6 +954,10 @@ AOS-NetSurf-Icon/Install-Theme, InstallerLG 43e727d. Both end alike with nothing
 
 arbor/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="aspell-dict-cs-novice"></a>aspell-dict-cs · Novice
+
+aspell6-cs-20040614-1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="aspell-dict-nl-novice"></a>aspell-dict-nl · Novice
 
 aspell-nl-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
