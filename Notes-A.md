@@ -1194,6 +1194,10 @@ Action1.0/Install Action, InstallerLG 43e727d. The only differences are icons fo
 
 Action/Install Action, InstallerLG d4ad6bc. PASS by design. At NOVICE line 57 copies Action.guide into (askdir ... (default "")), which is the script's own drawer, so onto itself. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Action.guide""; InstallerLG leaves the file as it is and goes on, so only it installs the next steps, Libs:Gui.Library and Libs:FileID.library. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08).
 
+### <a name="util-misc-action-average"></a>Action · Average
+
+Action/Install Action, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Libs/Gui.Library (46948 bytes ----rwed); only in A System:Prefs/.info (2811 bytes ----rwed).
+
 ### <a name="util-cdity-activity-novice"></a>Activity · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:activity.info (content 883 -> 883 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
