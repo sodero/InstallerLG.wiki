@@ -18,7 +18,7 @@ Yatzy2000/Install, InstallerLG 65fa058. Both end alike with nothing installed. C
 
 ### <a name="yam_ell-syntax"></a>yam_ell · Syntax
 
-Install-YAM line 796: unexpected end of file.
+Install-YAM line 796: unexpected end of file. One of the Greek texts set at line 262 lacks its closing ')', so the file ends with a statement still open. The parser of the Commodore Installer 44.10 rejects the script too ("Unexpected end of file"), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="comm-yam-yamexpansion-novice"></a>yamexpansion · Novice
 
