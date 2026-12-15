@@ -826,6 +826,10 @@ Both stop at the same point and leave the same results (the same 76 files and dr
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:ArtExpression.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:ArtExpression/BME.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="art-expression-v1-0-average"></a>Art Expression v1.0 · Average
+
+Hard-Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Libs/arp.library (17100 bytes ----rwed).
+
 ### <a name="art-expression-v1-04-novice"></a>Art Expression v1.04 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:ArtExpression.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:ArtExpression/BME.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
