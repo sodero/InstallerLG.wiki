@@ -316,6 +316,10 @@ Part 2 of 2, V42Printer/V42PrinterInstall: PASS. Both end alike and leave the sa
 
 Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="amospro-aga-extension-v1-00-build-312-average"></a>AMOSPro AGA Extension v1.00 build 312 · Average
+
+Install_AGA, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="mus-midi-amidi-novice"></a>AMidi · Novice
 
 AMidi/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
