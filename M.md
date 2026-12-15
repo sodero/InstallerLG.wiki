@@ -298,7 +298,7 @@
 | Montage v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#montage-v1-02-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
-| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.5 |
+| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 0.5 |
 | [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.5 |
 | Moonlight-Amiga.OS3.0.3.38 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
