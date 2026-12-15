@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 21:18</title>
-<desc id="d">Novice: 4,592 PASS, 0 FAIL, 15 N/A, 460 Unknown. Average: 1,151 PASS, 0 FAIL, 14 N/A, 3,902 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,053 Unknown. 39 tests/h (up from 22), success rate 100% (up from 99.9%), 1 hour to 2026-12-15 21:13. Latest results: AmyBoardDiffs (version 330.5, m68k-amigaos), Average, PASS, 2026-12-15 21:13; Moonlight-Amiga.OS3.0.3.38 (version Unknown, Unknown), Novice, PASS, 2026-12-15 21:10; Moonlight-Amiga.OS3.0.4 (version Unknown, Unknown), Novice, PASS, 2026-12-15 21:07; 2b_Ort (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 21:07; VikingChild (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:58; VikingChild (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:58; UFS (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:55; UFS (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:55; Powermonger (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:51; Powermonger (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:51.</desc>
+<desc id="d">Novice: 4,592 PASS, 0 FAIL, 15 N/A, 460 Unknown. Average: 1,152 PASS, 0 FAIL, 14 N/A, 3,901 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,053 Unknown. 40 tests/h (up from 22), success rate 100% (up from 99.9%), 1 hour to 2026-12-15 21:13. Latest results: AmyBoardDiffs (version 330.5, m68k-amigaos), Average, PASS, 2026-12-15 21:13; Moonlight-Amiga.OS3.0.3.38 (version Unknown, Unknown), Novice, PASS, 2026-12-15 21:10; Moonlight-Amiga.OS3.0.4 (version Unknown, Unknown), Novice, PASS, 2026-12-15 21:07; 2b_Ort (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 21:07; AmosMultiEnv11 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 21:05; VikingChild (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:58; VikingChild (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:58; UFS (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:55; UFS (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:55; Powermonger (version Unknown, Unknown), Novice, PASS, 2026-12-15 20:51.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -27,7 +27,7 @@
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">100%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,34.2 639.5,34.2 635.0,26.8" class="PASS"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">39</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">40</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -56,10 +56,10 @@
 <rect x="178.6" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="182.6" y="164" width="258.4" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="190.6" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">77%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,151</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,152</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,902</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,901</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
@@ -110,11 +110,11 @@
 <circle cx="27" cy="392" r="7" class="PASS"/>
 <path d="M23.5 392.2 L26 394.7 L30.5 389.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="396" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.7" y="396" font-size="12" class="latest ink">VikingChild</text>
+<text x="125.7" y="396" font-size="12" class="latest ink">AmosMultiEnv11</text>
 <text x="335.5" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="432.4" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="559.6" y="396" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 20:58</text>
+<text x="432.4" y="396" font-size="12" class="latest ink">m68k-amigaos</text>
+<text x="559.6" y="396" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 21:05</text>
 <circle cx="27" cy="412" r="7" class="PASS"/>
 <path d="M23.5 412.2 L26 414.7 L30.5 409.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="416" font-size="12" font-weight="600" class="latest ink">PASS</text>
@@ -126,11 +126,11 @@
 <circle cx="27" cy="432" r="7" class="PASS"/>
 <path d="M23.5 432.2 L26 434.7 L30.5 429.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="436" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.7" y="436" font-size="12" class="latest ink">UFS</text>
+<text x="125.7" y="436" font-size="12" class="latest ink">VikingChild</text>
 <text x="335.5" y="436" font-size="12" class="latest ink2">Unknown</text>
 <text x="432.4" y="436" font-size="12" class="latest ink2">Unknown</text>
 <text x="559.6" y="436" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 20:55</text>
+<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 20:58</text>
 <circle cx="27" cy="452" r="7" class="PASS"/>
 <path d="M23.5 452.2 L26 454.7 L30.5 449.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
@@ -142,11 +142,11 @@
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.7" y="476" font-size="12" class="latest ink">Powermonger</text>
+<text x="125.7" y="476" font-size="12" class="latest ink">UFS</text>
 <text x="335.5" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="432.4" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="559.6" y="476" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 20:51</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 20:55</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>

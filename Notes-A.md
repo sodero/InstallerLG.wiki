@@ -1466,6 +1466,10 @@ Part 5 of 5, Files_for_install/rxsocket/install: PASS. Both end alike and leave 
 
 AmosMultiEnv/Install_AMOSMultiEnv, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="dev-amos-amosmultienv11-average"></a>AmosMultiEnv11 · Average
+
+AmosMultiEnv/Install_AMOSMultiEnv, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="mus-play-amplifier2-21p-novice"></a>Amplifier2.21P · Novice
 
 amplifier2.21pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Amplifier.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Amplifier.catalog (1834 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
