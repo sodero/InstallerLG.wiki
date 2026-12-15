@@ -92,6 +92,7 @@
 | FastATA 1200 MK-V CF-SATA Controller v11.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | FastATA 4000 and FastATA ZIV Controllers v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [FastCallDemo](http://aminet.net/comm/bbs/FastCallDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [FastLife-ff802](https://ftp.funet.fi/pub/amiga/fish/801-900/ff802/FastLife.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Fate1.21](http://aminet.net/game/role/Fate1.21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | v 1.21 (16-12-00) |
 | [FatePL](http://aminet.net/game/role/FatePL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | v 1.1 (19-10-00) |
 | [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
