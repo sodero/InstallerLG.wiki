@@ -19,7 +19,7 @@
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 0.75 |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-ged_hexedit-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 1.3 |
-| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 0.5 |
+| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.5 |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 4.2 |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-shoot-glquaker200-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.7.1 |
