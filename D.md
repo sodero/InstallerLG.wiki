@@ -18,6 +18,7 @@
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [DDaemonKey](http://aminet.net/comm/misc/DDaemonKey.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-ddaemonkey-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-shoot-df2_install-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [DFA-ff874](https://ftp.funet.fi/pub/amiga/fish/801-900/ff874/DFA.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | DFAddress v2.104 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DMS Intuition Interface v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dms-intuition-interface-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DOSBox_AGA_074010 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
@@ -89,7 +90,7 @@
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-edu-digiochmann09-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 0.9 |
 | [DITO41](http://aminet.net/misc/edu/DITO41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.1.0 |
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.1.2 |
-| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown |
+| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown |
 | [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-edu-ditodev-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg1_27-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
