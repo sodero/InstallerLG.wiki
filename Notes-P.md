@@ -210,6 +210,10 @@ PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG 75ed5d2. Both end alike
 
 Install-Demo, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Poswiz:" in line 24.".
 
+### <a name="whdload-de-games-powder-novice"></a>Powder · Novice
+
+PowderInstall/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-hyper-powerguide-upd-novice"></a>PowerGuide-Upd · Novice
 
 PowerGuide/AMINET15, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.".

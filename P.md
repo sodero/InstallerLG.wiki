@@ -161,7 +161,7 @@
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2.2 (30-Dec-03) |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#biz-misc-poswiz_demo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | V1.0 |
-| [Powder](http://www.whdload.de/games/Powder.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| [Powder](http://www.whdload.de/games/Powder.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#whdload-de-games-powder-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | Power Player v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | PowerCache v37.104 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
