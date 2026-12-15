@@ -28,6 +28,10 @@ xopa/XOpa-Installation, InstallerLG 0092bb1. Commodore's Installer ran the scrip
 
 xopa/XOpa-Installation, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 15: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-701-800-ff724-xsearch-novice"></a>XSearch-ff724 · Novice
+
+XSearch/Install_XSearch, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XSearch" in line 73.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff806-xsearch-novice"></a>XSearch-ff806 · Novice
 
 XSearch/Install_XSearch, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XSearch" in line 73.".
