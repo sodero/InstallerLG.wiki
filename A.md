@@ -322,6 +322,7 @@
 | [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown<br><sub>2026-12-15</sub> | N/A<sup>[*](Notes-A#dev-lang-amilisp-novice)</sup> | Unknown | Unknown | 0.12.0 |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.10.5 |
 | amoskittens | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| aos-iconsupdate5 | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | aos-netsurf-icon | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.8.1 |
 | [arbor](http://aminet.net/util/dir/arbor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-arbor-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4.4 |
