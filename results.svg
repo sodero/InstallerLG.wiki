@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 16:06</title>
-<desc id="d">Novice: 4,548 PASS, 3 FAIL, 14 N/A, 489 Unknown. Average: 1,082 PASS, 4 FAIL, 14 N/A, 3,954 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 3 tests/h (down from 19), success rate 99.9% (up from 99.8%), 1 hour to 2026-12-15 16:04. Latest results: amisync (version 0.10.5, m68k-amigaos &gt;= 3.0.0), Average, PASS, 2026-12-15 16:04; amigaohm_rus (version 0.9.1, generic), Average, PASS, 2026-12-15 15:57; qt6demos (version Unknown, Unknown), Novice, PASS, 2026-12-15 15:49; ppa (version Unknown, Unknown), Novice, PASS, 2026-12-15 14:56; Art Expression v1.04 (version Unknown, Unknown), Average, PASS, 2026-12-15 14:54; powerpacker_library (version Unknown, Unknown), Novice, PASS, 2026-12-15 14:52; Art Expression v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 14:47; hidtouchusbfd (version Unknown, Unknown), Novice, PASS, 2026-12-15 14:43; h2_extramaps (version Unknown, Unknown), Novice, PASS, 2026-12-15 14:40; ami2ha-0.5 (version 0.5, m68k-amigaos), Average, PASS, 2026-12-15 14:36.</desc>
+<desc id="d">Novice: 4,548 PASS, 3 FAIL, 14 N/A, 489 Unknown. Average: 1,082 PASS, 5 FAIL, 14 N/A, 3,953 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 3 tests/h (down from 20), success rate 99.9% (up from 99.8%), 1 hour to 2026-12-15 16:04. Latest results: amisync (version 0.10.5, m68k-amigaos &gt;= 3.0.0), Average, PASS, 2026-12-15 16:04; amigaohm_rus (version 0.9.1, generic), Average, PASS, 2026-12-15 15:57; qt6demos (version Unknown, Unknown), Novice, PASS, 2026-12-15 15:49; ppa (version Unknown, Unknown), Novice, PASS, 2026-12-15 14:56; Art Expression v1.04 (version Unknown, Unknown), Average, PASS, 2026-12-15 14:54; powerpacker_library (version Unknown, Unknown), Novice, PASS, 2026-12-15 14:52; Art Expression v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 14:47; hidtouchusbfd (version Unknown, Unknown), Novice, PASS, 2026-12-15 14:43; h2_extramaps (version Unknown, Unknown), Novice, PASS, 2026-12-15 14:40; ami2ha-0.5 (version 0.5, m68k-amigaos), Average, PASS, 2026-12-15 14:36.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -59,9 +59,9 @@
 <rect x="181.7" y="164" width="259.3" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="189.7" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">78%</text>
 <text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,082</text>
-<text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">4</text>
+<text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">5</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,954</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,953</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
