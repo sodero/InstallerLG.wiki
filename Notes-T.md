@@ -302,6 +302,10 @@ Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Comm
 
 Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="texlive2025-novice"></a>texlive2025 · Novice
+
+TeX/Install-Packages, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="thefryingpan-syntax"></a>thefryingpan · Syntax
 
 Install line 644: unexpected HELP.
