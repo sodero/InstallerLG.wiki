@@ -772,7 +772,7 @@ AmigaE_CubicIDE_Addon/Install-English, InstallerLG 43e727d. Both end alike with 
 
 ### <a name="amigagpt_2-8-0-average"></a>AmigaGPT_2.8.0 · Average
 
-AmigaGPT/Install-AmigaGPT, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A ENV:OLD_AMIGAGPT_VERSION (15 bytes ----rwed).
+AmigaGPT/Install-AmigaGPT, InstallerLG 43e727d. Both end alike and leave the same results.
 
 ### <a name="amigakonto-2-2-novice"></a>AmigaKonto 2.2 · Novice
 
