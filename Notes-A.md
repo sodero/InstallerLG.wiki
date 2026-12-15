@@ -834,6 +834,10 @@ Hard-Install, InstallerLG 43e727d. Both finish (rc 0) but leave different result
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:ArtExpression.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:ArtExpression/BME.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="art-expression-v1-04-average"></a>Art Expression v1.04 · Average
+
+Hard-Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Libs/arp.library (17100 bytes ----rwed).
+
 ### <a name="arteffect-v2-0-effect-addon-novice"></a>ArtEffect v2.0 Effect Addon · Novice
 
 Install2-Script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CaricaturePPC.pss" in line 9.".
