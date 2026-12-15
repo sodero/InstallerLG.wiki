@@ -1094,6 +1094,10 @@ Audacious-3.2/Install, InstallerLG 43e727d. Both end alike with nothing installe
 
 AmigaWriter-Filter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-aw-filter11-average"></a>AW-Filter11 · Average
+
+AmigaWriter-Filter/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-dtp-aw2-20-patch-novice"></a>AW2.20-Patch · Novice
 
 AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG 0092bb1. Both end alike with nothing installed.
