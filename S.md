@@ -462,3 +462,4 @@
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [sylpheed](http://aminet.net/comm/mail/sylpheed.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-sylpheed-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 3.7.0 |
 | [systeminfo1_2](http://aminet.net/comm/bbs/systeminfo1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-bbs-systeminfo1_2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| sysvipc | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
