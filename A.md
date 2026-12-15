@@ -554,7 +554,7 @@
 | [abtoolspch104](http://aminet.net/disk/bakup/abtoolspch104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#disk-bakup-abtoolspch104-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [acces1-11B](http://aminet.net/util/app/acces1-11B.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.11B |
 | [acd_e](http://aminet.net/game/think/acd_e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [acd_nl](http://aminet.net/game/think/acd_nl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [acdb_pch](http://aminet.net/disk/cdrom/acdb_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#disk-cdrom-acdb_pch-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 (updates acdb to 1.2) |
 | [acm_tnplug](http://aminet.net/mus/play/acm_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-play-acm_tnplug-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.3 |
 | [actors](http://aminet.net/misc/imdb/actors.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
