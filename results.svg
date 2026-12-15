@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 18:39</title>
-<desc id="d">Novice: 4,567 PASS, 4 FAIL, 14 N/A, 469 Unknown. Average: 1,116 PASS, 5 FAIL, 14 N/A, 3,919 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 14 tests/h (down from 26), success rate 99.8% (up from 99.8%), 1 hour to 2026-12-15 18:30. Latest results: AmiSearchII.1 (version 2.1, m68k-amigaos), Average, PASS, 2026-12-15 18:30; AmiSearch11 (version 1.1, m68k-amigaos), Average, PASS, 2026-12-15 18:27; AmiReadMeGen (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 18:24; vbcc_libs (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:19; AmiPodder (version 1.6, generic), Average, PASS, 2026-12-15 18:17; uget (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:16; ufraw (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:11; AmiPhoneMiami (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 18:11; TDS_212 (version 2.12, m68k-amigaos), Novice, PASS, 2026-12-15 18:05; touchdevice (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:00.</desc>
+<desc id="d">Novice: 4,568 PASS, 3 FAIL, 14 N/A, 469 Unknown. Average: 1,116 PASS, 5 FAIL, 14 N/A, 3,919 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 14 tests/h (down from 26), success rate 99.9% (up from 99.8%), 1 hour to 2026-12-15 18:30. Latest results: AmiSearchII.1 (version 2.1, m68k-amigaos), Average, PASS, 2026-12-15 18:30; AmiSearch11 (version 1.1, m68k-amigaos), Average, PASS, 2026-12-15 18:27; AmiReadMeGen (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 18:24; vbcc_libs (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:19; AmiPodder (version 1.6, generic), Average, PASS, 2026-12-15 18:17; uget (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:16; ufraw (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:11; AmiPhoneMiami (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 18:11; TDS_212 (version 2.12, m68k-amigaos), Novice, PASS, 2026-12-15 18:05; touchdevice (version Unknown, Unknown), Novice, PASS, 2026-12-15 18:00.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -24,7 +24,7 @@
 <text x="20" y="56" font-size="12" class="ink2">2026-12-15 18:39</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
-<text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.8%</text>
+<text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
 <text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">14</text>
@@ -47,8 +47,8 @@
 <rect x="401.9" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
 <rect x="405.9" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="409.9" y="120" width="31.1" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,567</text>
-<text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">4</text>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,568</text>
+<text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">3</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">14</text>
 <text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">469</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
