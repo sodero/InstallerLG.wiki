@@ -52,6 +52,10 @@ Install_Vertex_Demo, InstallerLG 65fa058. The only differences are icons for a (
 
 Install_VT_4.04, InstallerLG 75ed5d2. Both end alike and leave the same results.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff940-videomaxe-novice"></a>VideoMaxe-ff940 · Novice
+
+VideoMaxe/InstallVM, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 227.".
+
 ### <a name="biz-dbase-videomaxe446-novice"></a>VideoMaxe446 · Novice
 
 videomaxe446/InstallVM, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 596.".
