@@ -121,6 +121,7 @@
 | [webp_dt](http://aminet.net/util/dtype/webp_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-dtype-webp_dt-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.6 |
 | [webp_lib](http://aminet.net/util/libs/webp_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.1 |
 | [webpdt](http://aminet.net/util/dtype/webpdt.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 45.4 |
+| [webpdt](https://os4depot.net/share/datatype/image/webpdt.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 45.4 |
 | [webpdt-MOS](http://aminet.net/util/dtype/webpdt-MOS.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-mos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 45.4 |
 | [webpdt-OS4](http://aminet.net/util/dtype/webpdt-OS4.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 45.4 |
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 45.3 |

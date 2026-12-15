@@ -152,18 +152,22 @@
 | [eb920-sanaII](http://aminet.net/driver/net/eb920-sanaII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#driver-net-eb920-sanaii-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.23 (7.1.93) |
 | [ecfeh107](http://aminet.net/comm/misc/ecfeh107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [edgesnap](http://aminet.net/util/cdity/edgesnap.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 0.6 |
+| [edgesnap](https://os4depot.net/share/utility/workbench/edgesnap.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.6 |
 | edgesnap.OS4-MorphOS.0.64 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | edgesnap.OS4.0.55 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [edgesnap.aarch64-aros](http://aminet.net/util/cdity/edgesnap.aarch64-aros.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-aarch64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 0.6 |
+| [edgesnap.aarch64-aros](https://archives.arosworld.org/share/utility/workbench/edgesnap.aarch64-aros.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.6 |
 | edgesnap.aarch64-aros.0.53 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#edgesnap-aarch64-aros-0-53-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | edgesnap.aarch64-aros.0.54 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#edgesnap-aarch64-aros-0-54-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [edgesnap.i386-aros](http://aminet.net/util/cdity/edgesnap.i386-aros.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 0.6 |
+| [edgesnap.i386-aros](https://archives.arosworld.org/share/utility/workbench/edgesnap.i386-aros.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.6 |
 | edgesnap.i386-aros.0.53 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#edgesnap-i386-aros-0-53-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | edgesnap.i386-aros.0.54 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#edgesnap-i386-aros-0-54-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | edgesnap.m68k-amigaos.0.53beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | edgesnap.m68k-amigaos.0.54beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | edgesnap.m68k-amigaos.OS3.0.51-beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [edgesnap.x86_64-aros](http://aminet.net/util/cdity/edgesnap.x86_64-aros.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-E#util-cdity-edgesnap-x86_64-aros-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 0.6 |
+| [edgesnap.x86_64-aros-v11](https://archives.arosworld.org/share/utility/workbench/edgesnap.x86_64-aros-v11.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.6 |
 | [edwardprofull](http://aminet.net/text/edit/edwardprofull.lha) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 6.0.1 |
 | [efxp161](http://aminet.net/gfx/ifx/efxp161.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-ifx-efxp161-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [egalaxtouch4a](http://aminet.net/driver/input/egalaxtouch4a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 0.2 |

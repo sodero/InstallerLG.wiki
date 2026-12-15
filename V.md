@@ -45,6 +45,7 @@
 | [ViewDiz](http://aminet.net/disk/misc/ViewDiz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-03</sub> | Unknown | 1.00 |
 | [ViewTool](http://aminet.net/gfx/show/ViewTool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#gfx-show-viewtool-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 0.97 |
 | [ViewerPrefs](http://aminet.net/util/wb/ViewerPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.3a |
+| [VikingChild](http://www.whdload.de/games/VikingChild.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Vim_8.0-i386-aros](http://aminet.net/text/edit/Vim_8.0-i386-aros.lha) | Unknown | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | Unknown |
 | Vim_8.0-i386-aros_801427 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vim_8-0-i386-aros_801427-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Vim_8.0-mos](http://aminet.net/text/edit/Vim_8.0-mos.lha) | Unknown | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | Unknown |
@@ -159,6 +160,7 @@
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-font-viewfont-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-edit-vim-bin-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7.0 |
+| [vim_mui](https://os4depot.net/share/utility/text/edit/vim_mui.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 9.2.1470 |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
