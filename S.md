@@ -407,6 +407,7 @@
 | [silver_1](http://aminet.net/game/role/silver_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-role-silver_1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 0.29 (23.10.97) |
 | [simplefind3](http://aminet.net/util/dir/simplefind3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 1.2 |
 | simplehtml_dtc | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| simplesmbfsgui | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [size10](http://aminet.net/util/sys/size10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 37.51 |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smail2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
