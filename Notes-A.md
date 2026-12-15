@@ -702,6 +702,10 @@ AmiRocket/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AmiRocket/Install, InstallerLG 9493985. Both end alike with nothing installed.
 
+### <a name="amirocket-os3-0-1-average"></a>AmiRocket.OS3.0.1 · Average
+
+AmiRocket/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="amirocket-os3-0-2-novice"></a>AmiRocket.OS3.0.2 · Novice
 
 AmiRocket/Install, InstallerLG 9493985. Both end alike with nothing installed.
