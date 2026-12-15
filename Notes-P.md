@@ -226,6 +226,10 @@ PowerWEB/Install_PowerWEB, InstallerLG 2e47acd. Both end alike with nothing inst
 
 Both stop at the same point with nothing installed. After the welcome the script loops until the chosen drawer holds PowerWindows.pio (an installed PowerWindows): at Novice (askdir) returns the default each time and the (message) saying it was not found is not shown, so the loop never ends, in both Installers alike, until the run times out (100 s).
 
+### <a name="whdload-de-games-powermonger-novice"></a>Powermonger · Novice
+
+Powermonger Install/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="driver-audio-preludesoftwarebundlev4-novice"></a>PreludeSoftwareBundleV4 · Novice
 
 PreludeSoftwareBundleV4/Install Prelude Bundle, InstallerLG de3896e. Both end alike with nothing installed.
