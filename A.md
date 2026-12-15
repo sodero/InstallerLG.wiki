@@ -412,7 +412,7 @@
 | [AmiBroker320](http://aminet.net/biz/misc/AmiBroker320.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-03</sub> | Unknown | 3.20 |
 | [AmiCAD_2.27](http://aminet.net/gfx/edit/AmiCAD_2.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-edit-amicad_2-27-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.27 |
 | [AmiCAD_2](http://aminet.net/gfx/edit/AmiCAD_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-edit-amicad_2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.27 |
-| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [AmiCDROM-1.15](http://aminet.net/disk/cdrom/AmiCDROM-1.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiCDROM-MorphOS](http://aminet.net/disk/cdrom/AmiCDROM-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | Unknown |
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amicomsys-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.4 |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-amidisk_2-02-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2.02 |
