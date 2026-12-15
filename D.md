@@ -91,7 +91,7 @@
 | [DITO41](http://aminet.net/misc/edu/DITO41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.1.0 |
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.1.2 |
 | [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
-| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown |
+| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-edu-ditodev-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg1_27-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg_disk1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
