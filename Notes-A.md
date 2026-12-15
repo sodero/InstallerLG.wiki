@@ -962,6 +962,10 @@ aspell6-cs-20040614-1/Install, InstallerLG 43e727d. Both end alike with nothing 
 
 aspell6-en-6.0-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict-hu-novice"></a>aspell-dict-hu · Novice
+
+aspell6-hu-0.99.4.2-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="aspell-dict-nl-novice"></a>aspell-dict-nl · Novice
 
 aspell-nl-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
