@@ -244,6 +244,10 @@ Gimp-2.6.11-color-plugins/Install, InstallerLG 43e727d. Both end alike with noth
 
 Gimp-2.6.11-filter-plugins-1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="gimp-filters-2-novice"></a>gimp-filters-2 · Novice
+
+Gimp-2.6.11-filter-plugins-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="dev-lib-glib_os4-novice"></a>glib_os4 · Novice
 
 glib-2.30.1/Install-OS4, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
