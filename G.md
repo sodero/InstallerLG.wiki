@@ -119,7 +119,7 @@
 | [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 3.0.2 |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-input-gb_mac-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1a |
 | [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gcc-gcc270-readme-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown |
+| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | 1.4 |
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 4.16 |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
