@@ -614,7 +614,7 @@ Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 ### <a name="skeinforge-syntax"></a>skeinforge · Syntax
 
-skeinforge/skeinforge_application/profiles/extrusion/Default/chamber.csv line 1: unexpected SYM, expecting '(' at 'Format'. (+1 more)
+chamber.csv is not an installer script: a table of settings (comma-separated values) whose icon names the Installer as its default tool, so it was taken for one. The parser of the Commodore Installer 44.10 rejects it too ("Symbol name not valid here" on line 1), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12). chamber.csv is not an installer script: a table of settings (comma-separated values) whose icon names the Installer as its default tool, so it was taken for one. The parser of the Commodore Installer 44.10 rejects it too ("Symbol name not valid here" on line 1), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
 ### <a name="comm-mail-smail2-novice"></a>smail2 · Novice
 
