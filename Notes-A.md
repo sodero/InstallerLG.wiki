@@ -1138,6 +1138,10 @@ Install-Aweb2Miami, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AWeb31/Install-AWeb31, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-www-aweb31pch-average"></a>AWeb31pch · Average
+
+AWeb31/Install-AWeb31, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-www-awebpng-novice"></a>AWebPNG · Novice
 
 awebpng/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
