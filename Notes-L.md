@@ -88,6 +88,10 @@ Liga2003-04/Instalar, InstallerLG 75ed5d2. Both end alike with nothing installed
 
 install-lightrave, InstallerLG 9493985. Both stop at the same point with nothing installed: the script asks with (askdisk) for the program's own disk, which the package's disk set does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="lightwave-v3-5-novice"></a>LightWave v3.5 · Novice
+
+InstallLightwave, InstallerLG 43e727d. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-misc-ling-novice"></a>Ling · Novice
 
 Ling/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 194.".
