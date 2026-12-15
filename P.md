@@ -314,7 +314,7 @@
 | [polyfit](http://aminet.net/misc/sci/polyfit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.29 |
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.25 (07.01.98) |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-populoushd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
-| [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-irc-popupmagic-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | .5 Beta Release |
+| [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-irc-popupmagic-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | .5 Beta Release |
 | [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 50.2 |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-os-posinstall-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |

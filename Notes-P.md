@@ -496,7 +496,7 @@ Populous/Install, InstallerLG 0812e2e. Both end alike and leave the same results
 
 ### <a name="comm-irc-popupmagic-novice"></a>popupmagic · Novice
 
-Install-Popupmagic, InstallerLG 65fa058. Commodore's Installer ran the script with line 4: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+Install-Popupmagic, InstallerLG 43e727d. Commodore's Installer ran the script with line 4: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
 ### <a name="misc-os-posinstall-novice"></a>posinstall · Novice
 
