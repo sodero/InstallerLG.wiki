@@ -499,7 +499,7 @@
 | [AntyDresiarz1s](http://aminet.net/dev/blitz/AntyDresiarz1s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-blitz-antydresiarz1s-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [AntyDresiarz2s](http://aminet.net/dev/blitz/AntyDresiarz2s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [AntyDresiarz3s](http://aminet.net/dev/blitz/AntyDresiarz3s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
-| [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [AntyDresiarz4s](http://aminet.net/dev/blitz/AntyDresiarz4s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AnubisPub0551](http://aminet.net/comm/bbs/AnubisPub0551.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
 | [Apache_1.3.33_OS4](http://aminet.net/comm/www/Apache_1.3.33_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-apache_1-3-33_os4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.3.33 |
 | [Apache_1.3.34_OS4](http://aminet.net/comm/tcp/Apache_1.3.34_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-apache_1-3-34_os4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.3.34 |
