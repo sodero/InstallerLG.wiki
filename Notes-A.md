@@ -320,6 +320,10 @@ Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodo
 
 Install_AGA, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="misc-amag-ams9601_1b-average"></a>AMS9601_1b · Average
+
+DiskProtection/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="mus-midi-amidi-novice"></a>AMidi · Novice
 
 AMidi/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
