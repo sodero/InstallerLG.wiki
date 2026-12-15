@@ -494,6 +494,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 AmiSuperLotto/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
 
+### <a name="misc-misc-asuperlottoppc-average"></a>ASuperLottoPPC · Average
+
+AmiSuperLotto/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-atc_install-novice"></a>ATC_Install · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
