@@ -72,6 +72,7 @@
 | [BootDockV2.06](http://aminet.net/util/boot/BootDockV2.06.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-boot-bootdockv2-06-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2.06 (German only) |
 | [BootDock_V2](http://aminet.net/util/boot/BootDock_V2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-boot-bootdock_v2-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2.0 |
 | [BootGauge09](http://aminet.net/util/boot/BootGauge09.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
+| [BootMan-ff940](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff940/BootMan.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.2 |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
