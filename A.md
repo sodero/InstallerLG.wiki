@@ -450,7 +450,7 @@
 | [AmiTCP-bin-30b2](http://aminet.net/comm/net/AmiTCP-bin-30b2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amitcp-bin-30b2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.0b2 |
 | [AmiTCP-demo-40](http://aminet.net/comm/tcp/AmiTCP-demo-40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amitcp-demo-40-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Release 4.0 demo version |
 | [AmiTCP41-42pch](http://aminet.net/comm/tcp/AmiTCP41-42pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amitcp41-42pch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-A#comm-tcp-amitcp41-42pch-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
-| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [AmiTEL210b](http://aminet.net/comm/misc/AmiTEL210b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#comm-misc-amitel210b-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiTEL310](http://aminet.net/comm/term/AmiTEL310.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-term-amitel310-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [AmiTOTOGOL](http://aminet.net/misc/misc/AmiTOTOGOL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [AmiTradeCenter](http://aminet.net/comm/tcp/AmiTradeCenter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-12-26</sub> | Unknown | V1.4 |
