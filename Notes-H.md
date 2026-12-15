@@ -182,6 +182,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="hidtouchusbfd-novice"></a>hidtouchusbfd · Novice
+
+HIDTouchUSBFd/Install, InstallerLG 43e727d. The script copies into System:Devs/USB, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "hidtouch.usbfd" in line 3.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/Touch (dir ----rwed); only in B System:Devs/Touch/hid.touch (17616 bytes ----rwed); only in B System:Devs/USB (dir ----rwed); only in B System:Devs/USB/fd (dir ----rwed); only in B System:Devs/USB/fd/hidtouch.usbfd (61820 bytes ----rwed); only in B System:Devs/USB/fdclasses (dir ----rwed); only in B System:Devs/USB/fdclasses/hidtouch.fdclass (142 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="mus-play-hivelyplay-novice"></a>hivelyplay · Novice
 
 HivelyPlay/Install, InstallerLG 75ed5d2. The script copies into RAM:players, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "hvl.player" in line 57.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:C/hvlplayer (3096 bytes ----rwed); only in B System:C/hvlplayerppc (12388 bytes ----rwed); only in B RAM:players (dir ----rwed); only in B RAM:players/hvl.player (4004 bytes ----rwed); only in B RAM:players/hvl.player.elf (8232 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
