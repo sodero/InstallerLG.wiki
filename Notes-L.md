@@ -156,6 +156,10 @@ Lupa-1.1.9/Install, InstallerLG 7373e1d. Both finish (rc 0) but leave different 
 
 lupe1.9pl/Install, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "lupe.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/lupe.catalog (2058 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="lbreakout2_net-novice"></a>lbreakout2_net · Novice
+
+LBreakout2_net-2.5.2/Install_LBreakout2, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-misc-lexicon-multi-novice"></a>lexicon-multi · Novice
 
 LeXiCoN/Install-Lexicon, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Vent.AMIRX" in line 109.".
