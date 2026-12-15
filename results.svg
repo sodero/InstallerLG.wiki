@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-15 10:57</title>
-<desc id="d">Novice: 4,514 PASS, 3 FAIL, 14 N/A, 523 Unknown. Average: 1,060 PASS, 5 FAIL, 14 N/A, 3,975 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 16 tests/h (down from 40), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-15 10:54. Latest results: Art Department Professional v2.0.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:54; Archos Overdrive-CD OverCD v9.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:49; Archos Overdrive-CD OverCD v11.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:42; Archos Overdrive-CD OverCD v10.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:38; ApAssist.adf (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 10:34; Anim Workshop v2.01 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:30; AnCoS v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:26; Amix570 (version 5.7.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:22; Amix560 (version 5.6.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:17; Aminet-UploaderItaCat (version 1.0, Unknown), Average, PASS, 2026-12-15 10:13.</desc>
+<title id="t">Test results, 2026-12-15 11:44</title>
+<desc id="d">Novice: 4,514 PASS, 3 FAIL, 14 N/A, 523 Unknown. Average: 1,060 PASS, 5 FAIL, 14 N/A, 3,975 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 16 tests/h (down from 40), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-15 10:54. Latest results: Art Department Professional v2.0.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:54; Archos Overdrive-CD OverCD v9.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:49; Archos Overdrive-CD OverCD v11.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:42; Archos Overdrive-CD OverCD v10.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:38; ApAssist.adf (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 10:34; Anim Workshop v2.01 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:30; AnCoS v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:26; Amix570 (version 5.7.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:22; Amix560 (version 5.6.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:17; Aminet-UploaderItaCat (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 10:13.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,7 +21,7 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="521" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-15 10:57</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-15 11:44</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,26.8 759.5,26.8 755.0,34.2" class="FAIL"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
@@ -154,7 +154,7 @@
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
 <text x="113.4" y="496" font-size="12" class="latest ink">Aminet-UploaderItaCat</text>
 <text x="322.7" y="496" font-size="12" class="latest ink">1.0</text>
-<text x="407.4" y="496" font-size="12" class="latest ink2">Unknown</text>
+<text x="407.4" y="496" font-size="12" class="latest ink">m68k-amigaos</text>
 <text x="571.9" y="496" font-size="12" class="latest ink">Average</text>
 <text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 10:13</text>
 </svg>
