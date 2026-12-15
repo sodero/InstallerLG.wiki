@@ -308,7 +308,7 @@ TeX/Install-Packages, InstallerLG 43e727d. Both end alike with nothing installed
 
 ### <a name="thefryingpan-novice"></a>thefryingpan · Novice
 
-Install, InstallerLG 43e727d. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc 10.
+Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 ### <a name="comm-thor-thor26_main-novice"></a>thor26_main · Novice
 
