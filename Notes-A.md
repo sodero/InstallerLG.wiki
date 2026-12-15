@@ -786,6 +786,10 @@ HDInstall, InstallerLG 43e727d. Commodore's Installer ran the script with line 1
 
 Both stop at the same point and leave the same results (the same 14 files and drawers, alike in both): the script asks with (askdisk) for the AV_Program disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="amilopedia-v1-0-average"></a>Amilopedia v1.0 · Average
+
+HD_Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="ancos-v1-0-novice"></a>AnCoS v1.0 · Novice
 
 Installation/AnCoS_Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 10:36</title>
-<desc id="d">Novice: 4,514 PASS, 3 FAIL, 12 N/A, 525 Unknown. Average: 1,054 PASS, 5 FAIL, 12 N/A, 3,983 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,042 Unknown. 27 tests/h (down from 32), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-15 10:34. Latest results: ApAssist.adf (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 10:34; Anim Workshop v2.01 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:30; Amix570 (version 5.7.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:22; Amix560 (version 5.6.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:17; Aminet-UploaderItaCat (version 1.0, Unknown), Average, PASS, 2026-12-15 10:13; formbrod (version Unknown, Unknown), Novice, PASS, 2026-12-15 10:07; BootX-ff641 (version Unknown, Unknown), Novice, PASS, 2026-12-15 10:03; aspell-dict-hu (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:58; favapps (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:56; aspell-dict-en (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:55.</desc>
+<desc id="d">Novice: 4,514 PASS, 3 FAIL, 12 N/A, 525 Unknown. Average: 1,055 PASS, 5 FAIL, 12 N/A, 3,982 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,042 Unknown. 28 tests/h (down from 32), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-15 10:34. Latest results: ApAssist.adf (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 10:34; Anim Workshop v2.01 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:30; Amix570 (version 5.7.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:22; Amix560 (version 5.6.0, m68k-amigaos &gt;= 2.0.4), Average, PASS, 2026-12-15 10:17; Aminet-UploaderItaCat (version 1.0, Unknown), Average, PASS, 2026-12-15 10:13; Amilopedia v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 10:10; formbrod (version Unknown, Unknown), Novice, PASS, 2026-12-15 10:07; BootX-ff641 (version Unknown, Unknown), Novice, PASS, 2026-12-15 10:03; aspell-dict-hu (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:58; favapps (version Unknown, Unknown), Novice, PASS, 2026-12-15 09:56.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -27,7 +27,7 @@
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">27</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">28</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -58,10 +58,10 @@
 <rect x="175.9" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="179.9" y="164" width="261.1" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="187.9" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">79%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,054</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,055</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">5</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,983</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">3,982</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
@@ -120,41 +120,41 @@
 <circle cx="27" cy="412" r="7" class="PASS"/>
 <path d="M23.5 412.2 L26 414.7 L30.5 409.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="416" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="120.8" y="416" font-size="12" class="latest ink">formbrod</text>
+<text x="120.8" y="416" font-size="12" class="latest ink">Amilopedia v1.0</text>
 <text x="300.7" y="416" font-size="12" class="latest ink2">Unknown</text>
 <text x="392.7" y="416" font-size="12" class="latest ink2">Unknown</text>
-<text x="564.6" y="416" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 10:07</text>
+<text x="564.6" y="416" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 10:10</text>
 <circle cx="27" cy="432" r="7" class="PASS"/>
 <path d="M23.5 432.2 L26 434.7 L30.5 429.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="436" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="120.8" y="436" font-size="12" class="latest ink">BootX-ff641</text>
+<text x="120.8" y="436" font-size="12" class="latest ink">formbrod</text>
 <text x="300.7" y="436" font-size="12" class="latest ink2">Unknown</text>
 <text x="392.7" y="436" font-size="12" class="latest ink2">Unknown</text>
 <text x="564.6" y="436" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 10:03</text>
+<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 10:07</text>
 <circle cx="27" cy="452" r="7" class="PASS"/>
 <path d="M23.5 452.2 L26 454.7 L30.5 449.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="120.8" y="456" font-size="12" class="latest ink">aspell-dict-hu</text>
+<text x="120.8" y="456" font-size="12" class="latest ink">BootX-ff641</text>
 <text x="300.7" y="456" font-size="12" class="latest ink2">Unknown</text>
 <text x="392.7" y="456" font-size="12" class="latest ink2">Unknown</text>
 <text x="564.6" y="456" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 09:58</text>
+<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 10:03</text>
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="120.8" y="476" font-size="12" class="latest ink">favapps</text>
+<text x="120.8" y="476" font-size="12" class="latest ink">aspell-dict-hu</text>
 <text x="300.7" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="392.7" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="564.6" y="476" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 09:56</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 09:58</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="120.8" y="496" font-size="12" class="latest ink">aspell-dict-en</text>
+<text x="120.8" y="496" font-size="12" class="latest ink">favapps</text>
 <text x="300.7" y="496" font-size="12" class="latest ink2">Unknown</text>
 <text x="392.7" y="496" font-size="12" class="latest ink2">Unknown</text>
 <text x="564.6" y="496" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 09:55</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 09:56</text>
 </svg>
