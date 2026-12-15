@@ -128,6 +128,10 @@ MRQ/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line
 
 MUIReaderX/MUIReaderX-Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Xenolink:MUIReaderX" in line 118.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff997-mtool-novice"></a>MTool-ff997 · Novice
+
+MTool/Install, InstallerLG 43e727d. Both end alike and leave the same results.
+
 ### <a name="text-edit-mui-vim-i386-aros-novice"></a>MUI-Vim-i386-aros · Novice
 
 MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Vim.info (content 564 -> 2548 bytes; protection ----rw-d -> ----rwed). Cause: the package's drawer icon, MUI-Vim.info, is a PNG icon (AROS, MorphOS), which the rig's AmigaOS 3.1 icon.library can't read; after the copy with (infos), Commodore's Installer 43.3 finds no icon it can read for Work:Vim and writes the default drawer icon over it, InstallerLG keeps the package's icon. A package for another platform; counted as PASS (the user's decision, 2026-12-12).
