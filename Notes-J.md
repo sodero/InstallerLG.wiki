@@ -12,6 +12,10 @@ js_tosser/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. C
 
 janimator1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "jAnimator.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/jAnimator.catalog (4996 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="jamiga-novice"></a>jamiga · Novice
+
+Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-edit-jasspa-memacs-novice"></a>jasspa-memacs · Novice
 
 JASSPA-MEmacs-20091011/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
