@@ -638,6 +638,10 @@ AmiCanPrint/Install-AmiCanPrint, InstallerLG de3896e. Both end alike with nothin
 
 AmiCanScan/Install-AmiCanScan, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-misc-amicanscan-average"></a>AmiCanScan · Average
+
+AmiCanScan/Install-AmiCanScan, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="util-wb-amihass-novice"></a>AmiHASS · Novice
 
 AmiHASS/Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed RAM:T/AmiHASS-Service.log (content 84 -> 84 bytes).
