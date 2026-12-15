@@ -343,7 +343,7 @@
 | aspell-dict-hu | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | aspell-dict-nl | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-nl-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict-pt | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-pt-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| aspell-dict_dan | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| aspell-dict_dan | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_dan-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict_deu | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | aspell-dict_ell | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | aspell-dict_fin | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
