@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 18:20</title>
-<desc id="d">Novice: 4,558 PASS, 3 FAIL, 14 N/A, 479 Unknown. Average: 1,111 PASS, 7 FAIL, 14 N/A, 3,922 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 7 tests/h (down from 26), success rate 99.8% (down from 99.8%), 1 hour to 2026-12-15 18:17. Latest results: AmiPodder (version 1.6, generic), Average, PASS, 2026-12-15 18:17; AmiPhoneMiami (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 18:11; TDS_212 (version 2.12, m68k-amigaos), Novice, PASS, 2026-12-15 18:05; AmiCDROM-1.15 (version Unknown, Unknown), Average, PASS, 2026-12-15 17:48; Allocator4_0 (version Unknown, Unknown), Average, PASS, 2026-12-15 17:28; AlgoMusic2_4u (version Unknown, Unknown), Average, PASS, 2026-12-15 17:22; AlertPatch30 (version Unknown, Unknown), Average, PASS, 2026-12-15 17:19; AlbatrosAntics (version Unknown, Unknown), Average, PASS, 2026-12-15 17:16; Acuario (version 1.75b, Unknown), Average, PASS, 2026-12-15 17:13; simplesmbfsgui (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:12.</desc>
+<desc id="d">Novice: 4,559 PASS, 3 FAIL, 14 N/A, 478 Unknown. Average: 1,111 PASS, 7 FAIL, 14 N/A, 3,922 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 7 tests/h (down from 27), success rate 99.8% (down from 99.8%), 1 hour to 2026-12-15 18:17. Latest results: AmiPodder (version 1.6, generic), Average, PASS, 2026-12-15 18:17; AmiPhoneMiami (version 1.0, m68k-amigaos), Average, PASS, 2026-12-15 18:11; TDS_212 (version 2.12, m68k-amigaos), Novice, PASS, 2026-12-15 18:05; AmiCDROM-1.15 (version Unknown, Unknown), Average, PASS, 2026-12-15 17:48; Allocator4_0 (version Unknown, Unknown), Average, PASS, 2026-12-15 17:28; AlgoMusic2_4u (version Unknown, Unknown), Average, PASS, 2026-12-15 17:22; AlertPatch30 (version Unknown, Unknown), Average, PASS, 2026-12-15 17:19; sodipodi (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:16; AlbatrosAntics (version Unknown, Unknown), Average, PASS, 2026-12-15 17:16; Acuario (version 1.75b, Unknown), Average, PASS, 2026-12-15 17:13.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -42,15 +42,15 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="299.2" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="299.3" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">90%</text>
-<rect x="401.2" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="405.2" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="409.2" y="120" width="31.8" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,558</text>
+<rect x="401.3" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="405.3" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="409.3" y="120" width="31.7" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,559</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">3</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">479</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">478</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="73.6" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">22%</text>
@@ -136,25 +136,25 @@
 <circle cx="27" cy="452" r="7" class="PASS"/>
 <path d="M23.5 452.2 L26 454.7 L30.5 449.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="139.3" y="456" font-size="12" class="latest ink">AlbatrosAntics</text>
+<text x="139.3" y="456" font-size="12" class="latest ink">sodipodi</text>
 <text x="294.7" y="456" font-size="12" class="latest ink2">Unknown</text>
 <text x="405.3" y="456" font-size="12" class="latest ink2">Unknown</text>
-<text x="546.0" y="456" font-size="12" class="latest ink">Average</text>
+<text x="546.0" y="456" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 17:16</text>
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="139.3" y="476" font-size="12" class="latest ink">Acuario</text>
-<text x="294.7" y="476" font-size="12" class="latest ink">1.75b</text>
+<text x="139.3" y="476" font-size="12" class="latest ink">AlbatrosAntics</text>
+<text x="294.7" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="405.3" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="546.0" y="476" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 17:13</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 17:16</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="139.3" y="496" font-size="12" class="latest ink">simplesmbfsgui</text>
-<text x="294.7" y="496" font-size="12" class="latest ink2">Unknown</text>
+<text x="139.3" y="496" font-size="12" class="latest ink">Acuario</text>
+<text x="294.7" y="496" font-size="12" class="latest ink">1.75b</text>
 <text x="405.3" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="546.0" y="496" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 17:12</text>
+<text x="546.0" y="496" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 17:13</text>
 </svg>
