@@ -536,7 +536,7 @@
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown |
 | [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.4 |
-| [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3.00 |
+| [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.00 |
 | [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 1.1 |
 | [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.0 |
 | [Auror15a](http://aminet.net/util/blank/Auror15a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-blank-auror15a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
