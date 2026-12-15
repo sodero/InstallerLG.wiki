@@ -158,7 +158,7 @@ Webworld/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 ### <a name="comm-bbs-werbemaker-novice"></a>werbemaker · Novice
 
-werbe-maker_Installer, InstallerLG 65fa058. Both end alike and leave the same results.
+werbe-maker_Installer, InstallerLG 3705439. Both end alike and leave the same results.
 
 ### <a name="util-wb-wet_update-novice"></a>wet_update · Novice
 

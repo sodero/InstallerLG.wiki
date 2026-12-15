@@ -128,7 +128,7 @@
 | [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 45.3 |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-webworld-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 5.2 |
-| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemaker-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
+| [werbemaker](http://aminet.net/comm/bbs/werbemaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemaker-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
 | [wet](http://aminet.net/util/wb/wet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-28</sub> | Unknown | 6.7 |
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-wb-wet_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6.9 |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#gfx-3d-wfmhcybergfx-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
