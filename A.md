@@ -352,7 +352,7 @@
 | aspell-dict_nor | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_nor-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict_pol | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_pol-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict_rus | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_rus-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| aspell-dict_spa | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| aspell-dict_spa | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_spa-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict_swe | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.03 |
 | [atop](http://aminet.net/util/moni/atop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0.1 |
