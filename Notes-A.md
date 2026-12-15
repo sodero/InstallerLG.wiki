@@ -1014,6 +1014,10 @@ aspell-es-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing insta
 
 aspell-sv-0.51-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="audacious-novice"></a>audacious · Novice
+
+Audacious-3.2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-dtp-aw-filter11-novice"></a>AW-Filter11 · Novice
 
 AmigaWriter-Filter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
