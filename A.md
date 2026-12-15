@@ -507,7 +507,7 @@
 | [AppAssign31](http://aminet.net/util/app/AppAssign31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AppISizer](http://aminet.net/util/app/AppISizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 0.78a |
 | [AppTrashcan](http://aminet.net/util/app/AppTrashcan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 1.1 |
-| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-sci-aquasim1_0-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-sci-aquasim1_0-novice)</sup><br><sub>2026-12-09</sub> | FAIL<sup>[*](Notes-A#misc-sci-aquasim1_0-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 1.23 |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dopus-arcdir-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
