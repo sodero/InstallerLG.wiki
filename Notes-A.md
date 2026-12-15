@@ -942,6 +942,10 @@ AmosKittens/Install, InstallerLG 43e727d. The script copies into Work:progs, a d
 
 AmigaNetCenter_install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aos-iconsupdate5-novice"></a>aos-iconsupdate5 · Novice
+
+AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
+
 ### <a name="util-dir-arbor-novice"></a>arbor · Novice
 
 arbor/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
