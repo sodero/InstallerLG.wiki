@@ -8,6 +8,10 @@ UConv_PBMPGM_Kit/Install, InstallerLG 7c4dce4. Commodore's Installer ran the scr
 
 UFOInstall/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="whdload-de-games-ufs-novice"></a>UFS · Novice
+
+UFSHD/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-ums-ums109_1-novice"></a>UMS109_1 · Novice
 
 Install-UMS, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.".
