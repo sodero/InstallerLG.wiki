@@ -382,7 +382,7 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 ### <a name="text-edit-frexxed_v2a-novice"></a>FrexxEd_V2A · Novice
 
-frexxed/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:FrexxEd/bin.info (2811 bytes ----rwed); only in A Work:FrexxEd/Bin/.info (2811 bytes ----rwed); only in B Work:FrexxEd/FPL.info (2811 bytes ----rwed); only in A Work:FrexxEd/FPL/.info (2811 bytes ----rwed); only in B Work:FrexxEd/icons.info (2811 bytes ----rwed); only in A Work:FrexxEd/icons/.info (2811 bytes ----rwed); only in B Work:FrexxEd/rexx.info (2811 bytes ----rwed); only in A Work:FrexxEd/Rexx/.info (2811 bytes ----rwed).
+frexxed/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:FrexxEd/Bin/.info; Work:FrexxEd/FPL/.info; Work:FrexxEd/icons/.info; Work:FrexxEd/Rexx/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:FrexxEd/bin.info (2811 bytes ----rwed); only in A Work:FrexxEd/Bin/.info (2811 bytes ----rwed); only in B Work:FrexxEd/FPL.info (2811 bytes ----rwed); only in A Work:FrexxEd/FPL/.info (2811 bytes ----rwed); only in B Work:FrexxEd/icons.info (2811 bytes ----rwed); only in A Work:FrexxEd/icons/.info (2811 bytes ----rwed); only in B Work:FrexxEd/rexx.info (2811 bytes ----rwed); only in A Work:FrexxEd/Rexx/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="util-wb-fullpalettehu-novice"></a>FullPaletteHU · Novice
 
