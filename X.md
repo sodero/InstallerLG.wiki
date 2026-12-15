@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
+| [X-Arc](http://aminet.net/util/arc/X-Arc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
 | X-CAD 2000 v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | X-DVE v3.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-X#x-dve-v3-10-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [XADOpus1.2ISO](http://aminet.net/util/dopus/XADOpus1.2ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-dopus-xadopus1-2iso-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
