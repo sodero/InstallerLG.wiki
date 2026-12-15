@@ -309,6 +309,7 @@
 | [afid.i386-aros](http://aminet.net/misc/emu/afid.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
 | [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-ahidev_4-16-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 4.16 |
 | [ahidev_4.18](http://aminet.net/dev/misc/ahidev_4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-ahidev_4-18-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 4.18 |
+| airprint | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [alac.i386-aros](http://aminet.net/mus/misc/alac.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.1.3 |
 | [ami2ha-0.3.1](http://aminet.net/comm/tcp/ami2ha-0.3.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 0.3.1 |
 | [ami2ha-0.4](http://aminet.net/comm/tcp/ami2ha-0.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 0.4 |
