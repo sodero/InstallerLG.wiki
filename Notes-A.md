@@ -1344,6 +1344,10 @@ AmiStart.install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AmiStart_063PL/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-wb-amistart_pl-average"></a>AmiStart_PL · Average
+
+AmiStart_063PL/Instalacja, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="misc-misc-amisuperlotto-novice"></a>AmiSuperLotto · Novice
 
 AmiSuperLotto/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
