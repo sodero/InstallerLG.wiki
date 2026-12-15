@@ -1566,6 +1566,10 @@ Install_Newsed&Arfir, InstallerLG 43e727d. Both end alike with nothing installed
 
 artconvert1.6pl/Install, InstallerLG d6bb9f9. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "ArtConvert.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ArtConvert.catalog (922 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="gfx-arteff-artconvert1-6p-average"></a>ArtConvert1.6P · Average
+
+artconvert1.6pl/Install, InstallerLG 3705439. The script copies into System:Locale/Catalogs/Polski, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ArtConvert.catalog (922 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
+
 ### <a name="gfx-misc-artproup32-novice"></a>ArtProUp32 · Novice
 
 ArtStudioProDisk/Install_ArtStudio, InstallerLG 0092bb1. Both end alike and leave the same results.
