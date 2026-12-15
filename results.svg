@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 05:56</title>
-<desc id="d">Novice: 4,459 PASS, 2 FAIL, 13 N/A, 574 Unknown. Average: 995 PASS, 2 FAIL, 12 N/A, 4,039 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,036 Unknown. 12 tests/h (down from 34), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 05:54. Latest results: VoiceShell-ff913 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:54; NewTool-ff947 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:33; MiserPrint-ff928 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:22; Mine-ff941 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:20; MegaView-ff908 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:17; MaxonMAGIC-ff951 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:14; Reminder-ff945 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:11; RCON-ff972 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:08; RCON-ff930 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:05; PowerSnap-ff968 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:03.</desc>
+<desc id="d">Novice: 4,460 PASS, 2 FAIL, 13 N/A, 573 Unknown. Average: 995 PASS, 2 FAIL, 12 N/A, 4,039 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,036 Unknown. 13 tests/h (down from 34), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 05:54. Latest results: VoiceShell-ff913 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:54; NewTool-ff947 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:33; MuchMore-ff895 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:24; MiserPrint-ff928 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:22; Mine-ff941 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:20; MegaView-ff908 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:17; MaxonMAGIC-ff951 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:14; Reminder-ff945 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:11; RCON-ff972 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:08; RCON-ff930 (version Unknown, Unknown), Novice, PASS, 2026-12-15 05:05.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -27,7 +27,7 @@
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">12</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">13</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -42,15 +42,15 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="292.9" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="293.0" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">88%</text>
-<rect x="394.9" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="398.9" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="402.9" y="120" width="38.1" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,459</text>
+<rect x="395.0" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="399.0" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="403.0" y="120" width="38.0" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,460</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">574</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">573</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="66.0" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">20%</text>
@@ -96,65 +96,65 @@
 <circle cx="27" cy="352" r="7" class="PASS"/>
 <path d="M23.5 352.2 L26 354.7 L30.5 349.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="356" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.5" y="356" font-size="12" class="latest ink">MiserPrint-ff928</text>
+<text x="134.5" y="356" font-size="12" class="latest ink">MuchMore-ff895</text>
 <text x="309.9" y="356" font-size="12" class="latest ink2">Unknown</text>
 <text x="415.6" y="356" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.9" y="356" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="356" font-size="12" class="num ink2">2026-12-15 05:22</text>
+<text x="656.6" y="356" font-size="12" class="num ink2">2026-12-15 05:24</text>
 <circle cx="27" cy="372" r="7" class="PASS"/>
 <path d="M23.5 372.2 L26 374.7 L30.5 369.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="376" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.5" y="376" font-size="12" class="latest ink">Mine-ff941</text>
+<text x="134.5" y="376" font-size="12" class="latest ink">MiserPrint-ff928</text>
 <text x="309.9" y="376" font-size="12" class="latest ink2">Unknown</text>
 <text x="415.6" y="376" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.9" y="376" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="376" font-size="12" class="num ink2">2026-12-15 05:20</text>
+<text x="656.6" y="376" font-size="12" class="num ink2">2026-12-15 05:22</text>
 <circle cx="27" cy="392" r="7" class="PASS"/>
 <path d="M23.5 392.2 L26 394.7 L30.5 389.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="396" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.5" y="396" font-size="12" class="latest ink">MegaView-ff908</text>
+<text x="134.5" y="396" font-size="12" class="latest ink">Mine-ff941</text>
 <text x="309.9" y="396" font-size="12" class="latest ink2">Unknown</text>
 <text x="415.6" y="396" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.9" y="396" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 05:17</text>
+<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 05:20</text>
 <circle cx="27" cy="412" r="7" class="PASS"/>
 <path d="M23.5 412.2 L26 414.7 L30.5 409.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="416" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.5" y="416" font-size="12" class="latest ink">MaxonMAGIC-ff951</text>
+<text x="134.5" y="416" font-size="12" class="latest ink">MegaView-ff908</text>
 <text x="309.9" y="416" font-size="12" class="latest ink2">Unknown</text>
 <text x="415.6" y="416" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.9" y="416" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 05:14</text>
+<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 05:17</text>
 <circle cx="27" cy="432" r="7" class="PASS"/>
 <path d="M23.5 432.2 L26 434.7 L30.5 429.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="436" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.5" y="436" font-size="12" class="latest ink">Reminder-ff945</text>
+<text x="134.5" y="436" font-size="12" class="latest ink">MaxonMAGIC-ff951</text>
 <text x="309.9" y="436" font-size="12" class="latest ink2">Unknown</text>
 <text x="415.6" y="436" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.9" y="436" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 05:11</text>
+<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 05:14</text>
 <circle cx="27" cy="452" r="7" class="PASS"/>
 <path d="M23.5 452.2 L26 454.7 L30.5 449.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.5" y="456" font-size="12" class="latest ink">RCON-ff972</text>
+<text x="134.5" y="456" font-size="12" class="latest ink">Reminder-ff945</text>
 <text x="309.9" y="456" font-size="12" class="latest ink2">Unknown</text>
 <text x="415.6" y="456" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.9" y="456" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 05:08</text>
+<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 05:11</text>
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.5" y="476" font-size="12" class="latest ink">RCON-ff930</text>
+<text x="134.5" y="476" font-size="12" class="latest ink">RCON-ff972</text>
 <text x="309.9" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="415.6" y="476" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.9" y="476" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 05:05</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 05:08</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="134.5" y="496" font-size="12" class="latest ink">PowerSnap-ff968</text>
+<text x="134.5" y="496" font-size="12" class="latest ink">RCON-ff930</text>
 <text x="309.9" y="496" font-size="12" class="latest ink2">Unknown</text>
 <text x="415.6" y="496" font-size="12" class="latest ink2">Unknown</text>
 <text x="550.9" y="496" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 05:03</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 05:05</text>
 </svg>
