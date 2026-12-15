@@ -543,7 +543,7 @@
 | [AutoPEG1.55](http://aminet.net/gfx/conv/AutoPEG1.55.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [AutoPEG20](http://aminet.net/gfx/conv/AutoPEG20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | Unknown |
 | [AutoSend](http://aminet.net/comm/bbs/AutoSend.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-bbs-autosend-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2023-03-12</sub> | Unknown | 1.55 |
-| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | v1.31 |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-22</sub> | Unknown | 1.02 |
 | [aavd15](http://aminet.net/util/wb/aavd15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
