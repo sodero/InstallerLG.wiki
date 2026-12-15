@@ -766,6 +766,10 @@ Both stop at the same point and leave the same results (the same 7 files and dra
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="dev-e-amigae_cubicide_addon-average"></a>AmigaE_CubicIDE_Addon · Average
+
+AmigaE_CubicIDE_Addon/Install-English, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="amigakonto-2-2-novice"></a>AmigaKonto 2.2 · Novice
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
