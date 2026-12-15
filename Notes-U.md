@@ -96,6 +96,10 @@ UltimateBB_CD/InstallBlitz2, InstallerLG 0092bb1. Both end alike and leave the s
 
 UFRaw-0.22/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="uget-novice"></a>uget · Novice
+
+uGet-1.8.2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="text-misc-ukacd-novice"></a>ukacd · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.

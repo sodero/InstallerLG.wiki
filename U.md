@@ -38,7 +38,7 @@
 | [uae_app_015fix](http://aminet.net/misc/emu/uae_app_015fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#misc-emu-uae_app_015fix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#dev-blitz-ubbinstall-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | ufraw | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-U#ufraw-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| uget | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| uget | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-U#uget-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ui125](http://aminet.net/util/misc/ui125.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ukacd](http://aminet.net/text/misc/ukacd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-misc-ukacd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
