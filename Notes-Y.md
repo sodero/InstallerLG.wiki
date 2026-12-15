@@ -16,6 +16,10 @@ ygm2.7pl/Instalacja, InstallerLG 75ed5d2. The script copies into System:Locale/C
 
 Yatzy2000/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Yatzy2000" in line 20.".
 
+### <a name="yam_ell-syntax"></a>yam_ell · Syntax
+
+Install-YAM line 796: unexpected end of file.
+
 ### <a name="comm-yam-yamexpansion-novice"></a>yamexpansion · Novice
 
 YamExpansion/InstallEng, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.".
