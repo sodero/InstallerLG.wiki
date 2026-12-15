@@ -364,6 +364,10 @@ MiamiSSL_Install/Install_MiamiSSL, InstallerLG 75ed5d2. Both end alike with noth
 
 minerva-update/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: a full-screen picture of the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-130103-pkg-commodore and 20261210-130245-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff978-miserprint-novice"></a>MiserPrint-ff978 · Novice
+
+MiserPrint/Install, InstallerLG 43e727d. Both end alike and leave the same results.
+
 ### <a name="money-matters-v3-01-novice"></a>Money Matters v3.01 · Novice
 
 MM Hard Disk Install. Nothing to compare at Novice. Commodore's Installer 43.3 rejects the script as it reads it (a (prompt) given to (working): "parameter outside of statement"), so it installs nothing at any level. InstallerLG accepts it, but at Novice the script can't finish: it loops until the install drawer is confirmed, and its confirming questions have no 'yes' default and aren't shown at Novice, so they always answer no (the test machine, 2026-12-12). N/A at Novice (the user's decision, 2026-12-12); at Average and Expert the questions are shown.
