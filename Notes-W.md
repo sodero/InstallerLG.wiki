@@ -112,6 +112,10 @@ Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the reques
 
 Install.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "warwall" in line 45.".
 
+### <a name="wb31-install-novice"></a>wb31-install · Novice
+
+Both stop at the same point and leave the same disk, PASS by the user's rule of 2026-12-10. On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
+
 ### <a name="util-dtype-wbmp_dt-novice"></a>wbmp_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WBMP.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
