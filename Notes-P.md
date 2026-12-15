@@ -326,6 +326,10 @@ InstallerScript, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
 PinballDreams/Install-Pinball, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="perl_amiga_camd-novice"></a>perl_amiga_camd · Novice
+
+camd-dist/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-pgs30a-novice"></a>pgs30a · Novice
 
 3.0aUpdate/Install-PageStream3.0a, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
