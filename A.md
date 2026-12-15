@@ -317,7 +317,7 @@
 | [ami2ha-0.4](http://aminet.net/comm/tcp/ami2ha-0.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 0.4 |
 | [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 0.5 |
 | [amicygnix-base](http://aminet.net/misc/x11/amicygnix-base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-base-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.7r2 |
-| amicygnix-games | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| amicygnix-games | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amicygnix-games-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | amicygnix-sdk-lite | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-tools-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.7 |
 | amidark2dengine | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |

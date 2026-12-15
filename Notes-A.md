@@ -914,6 +914,10 @@ Amaya11.3.1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AmiCygnix-Base/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="amicygnix-games-novice"></a>amicygnix-games · Novice
+
+AmiCygnix-Games-1.6/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="misc-x11-amicygnix-tools-novice"></a>amicygnix-tools · Novice
 
 AmiCygnix-Tools/Install, InstallerLG de3896e. Both end alike with nothing installed.
