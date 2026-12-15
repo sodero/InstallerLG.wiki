@@ -275,7 +275,7 @@
 | [civhack](http://aminet.net/game/edit/civhack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-edit-civhack-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [civman](http://aminet.net/game/patch/civman.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown |
 | [clamiga](http://aminet.net/dev/basic/clamiga.lha) | Unknown<br><sub>2026-12-15</sub> | N/A<sup>[*](Notes-C#dev-basic-clamiga-novice)</sup> | Unknown | Unknown | 0.6 |
-| [clamiga](http://aminet.net/dev/lang/clamiga.lha) | Unknown<br><sub>2026-12-14</sub> | N/A<sup>[*](Notes-C#dev-lang-clamiga-novice)</sup> | Unknown | Unknown | 0.11.0 |
+| [clamiga](http://aminet.net/dev/lang/clamiga.lha) | Unknown<br><sub>2026-12-15</sub> | N/A<sup>[*](Notes-C#dev-lang-clamiga-novice)</sup> | Unknown | Unknown | 0.11.0 |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-classaction-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 4.40 |
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dtype-clidt_39-4-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 39.4 |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-clipboard-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
