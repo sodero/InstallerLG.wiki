@@ -204,6 +204,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 BackdropIcons/Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/modicon (4948 bytes ----rwed); only in B System:C/runicon (3175 bytes ----rwed); only in B RAM:MakeBDIcons (1294 bytes ----rwed); only in B RAM:MakeBDIcons.info (5223 bytes ----rwed); only in B RAM:MakeGallery (1294 bytes ----rwed); only in B RAM:MakeGallery.info (5223 bytes ----rwed); only in B ENV:save (19 bytes ----rwed). Commodore's log ends with "DEFAULT: String argument expected in line 98.".
 
+### <a name="battlepong-novice"></a>battlepong · Novice
+
+BattlePong/Install_BattlePong, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="game-patch-bbagafix-novice"></a>bbagafix · Novice
 
 BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
