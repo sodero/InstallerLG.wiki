@@ -128,6 +128,7 @@
 | [Hydrocis19](http://aminet.net/game/think/Hydrocis19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | HyperCache v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| h2_extramaps | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-maxs-h_max_222-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.22 |
 | [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-ha3upgs1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hardchecker1_8-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
