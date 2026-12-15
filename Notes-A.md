@@ -682,6 +682,10 @@ AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing 
 
 AmiNotis/Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/AmiNotis/Boot (content 1 -> 1 bytes); only in B System:WBStartup/AmiNotisService (0 bytes ----rwed); only in B System:WBStartup/AmiNotisService.info (2726 bytes ----rwed); changed ENV:AmiNotis/Boot (content 1 -> 1 bytes).
 
+### <a name="aminotis-os3-0-1-average"></a>AmiNotis.OS3.0.1 · Average
+
+AmiNotis/Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/AmiNotis/Boot (content 1 -> 1 bytes); only in B System:WBStartup/AmiNotisService (0 bytes ----rwed); only in B System:WBStartup/AmiNotisService.info (2726 bytes ----rwed); changed ENV:AmiNotis/Boot (content 1 -> 1 bytes).
+
 ### <a name="amiowncloud-os3-0-10-novice"></a>AmiOwnCloud.OS3.0.10 · Novice
 
 AmiOwnCloud/Install-AmiOwnCloud, InstallerLG 7373e1d. Both stop at the same point: the script starts the package's settings program, whose window waits for its user, and both time out there with the same files on disk (6 changes, no difference). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
