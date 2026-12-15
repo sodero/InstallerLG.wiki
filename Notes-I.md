@@ -228,7 +228,7 @@ ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave differe
 
 ### <a name="os4depot-net-share-graphics-edit-imagefx45-novice"></a>imagefx45 · Novice
 
-ImageFX45_OS4/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+ImageFX45_OS4/Install, InstallerLG 3705439. Cannot be compared on the rig: an AmigaOS 4 package with no 68k program. The script aborts at its start when exec is older than version 50 (AmigaOS 4), as on the rig's 3.9. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
 ### <a name="misc-imdb-imdb3_5_bin-novice"></a>imdb3_5_bin · Novice
 
