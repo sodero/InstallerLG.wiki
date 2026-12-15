@@ -9,7 +9,7 @@
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.9p1 |
 | [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
-| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-misc-yamsync-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
+| [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-misc-yamsync-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.0 |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-tcp-ygm2-7pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.7 |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |

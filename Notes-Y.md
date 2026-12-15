@@ -6,7 +6,7 @@ YAG_Genesis/Install, InstallerLG 40c3fbf. Commodore's Installer ran the script w
 
 ### <a name="comm-misc-yamsync-novice"></a>YAMSync · Novice
 
-YAMSync Install/Installation/Installconduit.script, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "yamsync.conduit" in line 170.".
+YAMSync Install/Installation/Installconduit.script, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "yamsync.conduit" in line 170.".
 
 ### <a name="comm-tcp-ygm2-7pl-novice"></a>YGM2.7PL · Novice
 
