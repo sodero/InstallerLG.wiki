@@ -71,7 +71,6 @@
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [nfs-handler_rs](http://aminet.net/comm/net/nfs-handler_rs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-net-nfs-handler_rs-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [ng-nfs-handler](https://os4depot.net/share/network/misc/ng-nfs-handler.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.2.4 |
-| [ng-nfs-handler.x86_64-aros-v11](https://archives.arosworld.org/share/driver/filesystem/ng-nfs-handler.x86_64-aros-v11.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.2.4 |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#game-data-ngl-muiminedz-rmx-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [ngnfs.aarch64-aros](http://aminet.net/comm/net/ngnfs.aarch64-aros.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.2.4 |
 | [ngnfs.i386-aros](http://aminet.net/comm/net/ngnfs.i386-aros.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.2.4 |
