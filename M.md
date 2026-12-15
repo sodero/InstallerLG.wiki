@@ -164,7 +164,7 @@
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 1.31 |
 | [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown |
-| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Unknown<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 2.01 |
+| [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 2.01 |
 | MainActor Broadcast v1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Mainactor Broadcast v1.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#biz-misc-majorbank-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-06</sub> | Unknown | 1.93 |
