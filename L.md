@@ -84,7 +84,7 @@
 | [LumiILBM](http://aminet.net/util/dtype/LumiILBM.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 47.1 |
 | [LumiJPEG](http://aminet.net/util/dtype/LumiJPEG.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 50.1 |
 | [LumiJXL](http://aminet.net/util/dtype/LumiJXL.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 47.1 |
-| [LumiPCX](http://aminet.net/util/dtype/LumiPCX.lha) | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | 47.1 |
+| [LumiPCX](http://aminet.net/util/dtype/LumiPCX.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 47.1 |
 | [LumiPNG](http://aminet.net/util/dtype/LumiPNG.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 50.1 |
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-crypt-lumipass-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.5 |
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.4 |
