@@ -108,6 +108,10 @@ xpkSQSH/Install, InstallerLG de3896e. Both finish (rc 0) but leave different res
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="xsane-novice"></a>xsane · Novice
+
+XSane-0.999r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="game-data-xtr-adf-novice"></a>xtr-adf · Novice
 
 xtr-adf/Install_Tracks, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
