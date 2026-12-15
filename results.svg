@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 03:32</title>
-<desc id="d">Novice: 4,428 PASS, 2 FAIL, 13 N/A, 595 Unknown. Average: 964 PASS, 0 FAIL, 12 N/A, 4,062 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,026 Unknown. 15 tests/h (down from 21), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 03:31. Latest results: LumiGIF (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:31; LumiBMP (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.6 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:18; AmbianceMC.OS3.0.9.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:14; MagicClockV1.1 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 03:12; AmbianceMC.OS3.0.9.2 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:10; AmbianceMC (version 0.9.7, Unknown), Average, PASS, 2026-12-15 03:06; AmIRC_FR (version 4.4, Unknown), Average, PASS, 2026-12-15 03:02; ActionTextEditor (version 1.0, Unknown), Average, PASS, 2026-12-15 02:54.</desc>
+<desc id="d">Novice: 4,428 PASS, 2 FAIL, 13 N/A, 595 Unknown. Average: 965 PASS, 0 FAIL, 12 N/A, 4,061 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,026 Unknown. 15 tests/h (down from 22), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 03:31. Latest results: LumiGIF (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:31; LumiBMP (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.6 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:28; AmbianceMC.OS3.0.9.5 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:18; AmbianceMC.OS3.0.9.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:14; MagicClockV1.1 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 03:12; AmbianceMC.OS3.0.9.2 (version Unknown, Unknown), Average, PASS, 2026-12-15 03:10; AmbianceMC (version 0.9.7, Unknown), Average, PASS, 2026-12-15 03:06; AmIRC_FR (version 4.4, Unknown), Average, PASS, 2026-12-15 03:02; ActionTextEditor (version 1.0, Unknown), Average, PASS, 2026-12-15 02:54.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -52,15 +52,15 @@
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
 <text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">595</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
-<rect x="100.0" y="164" width="64.5" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="164" width="64.6" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>
-<rect x="166.5" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="170.5" y="164" width="270.5" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="178.5" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">81%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">964</text>
+<rect x="166.6" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="170.6" y="164" width="270.4" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="178.6" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">81%</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">965</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">4,062</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">4,061</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
