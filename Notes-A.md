@@ -568,7 +568,7 @@ Install Accounts, InstallerLG e0927c1. Both finish (rc 0) but leave different re
 
 ### <a name="alpha-accounts-v1-1-average"></a>Alpha Accounts v1.1 · Average
 
-Install Accounts, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:Alpha Accounts (dir ----rwed); only in B pkg:Alpha Accounts.info (2811 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts (41508 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts.info (450 bytes ----rw-d); only in B pkg:Alpha Accounts/Budget_Data (dir ----rwed); only in B pkg:Alpha Accounts/Budget_Data/Demo-Budget (9479 bytes ----rwed).
+Install Accounts, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:Alpha Accounts (dir ----rwed); only in B pkg:Alpha Accounts.info (2811 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts (41508 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts.info (450 bytes ----rw-d); only in B pkg:Alpha Accounts/Budget_Data (dir ----rwed); only in B pkg:Alpha Accounts/Budget_Data/Demo-Budget (9479 bytes ----rwed). Cause: as at Novice, line 28 sets an @ variable without a value, which changes its type. Commodore's Installer refuses that and stops before anything is installed ("SET: Can't change type of an '@' symbol"); InstallerLG has no such check and installs everything. PASS by design (the user's decisions, 2026-12-12, 2026-12-13 and 2026-12-15).
 
 ### <a name="alpha-sound-v1-1-novice"></a>Alpha Sound v1.1 · Novice
 
