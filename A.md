@@ -322,6 +322,7 @@
 | [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-tools-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.7 |
 | amidark2dengine | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.9.0 |
+| amiga_a2ps | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | amigainputanywhere | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.9.1 |
 | amigaohm_spa | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
