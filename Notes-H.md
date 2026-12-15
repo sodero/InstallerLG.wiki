@@ -140,6 +140,10 @@ HBBS_Upgrade/Installer_Script, InstallerLG 0092bb1. Commodore's Installer ran th
 
 HBBS_Upgrade/Installer_Script, InstallerLG e90b872. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="h2_extramaps-novice"></a>h2_extramaps · Novice
+
+installer data/Maps Installer, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-maxs-h_max_222-novice"></a>h_max_222 · Novice
 
 hydra/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
