@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-15 17:29</title>
-<desc id="d">Novice: 4,556 PASS, 3 FAIL, 14 N/A, 481 Unknown. Average: 1,108 PASS, 7 FAIL, 14 N/A, 3,925 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 22 tests/h (up from 17), success rate 99.8% (down from 99.8%), 1 hour to 2026-12-15 17:28. Latest results: Allocator4_0 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 17:28; AlgoMusic2_4u (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 17:22; AlertPatch30 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 17:19; AlbatrosAntics (version Unknown, Unknown), Average, PASS, 2026-12-15 17:16; Acuario (version 1.75b, Unknown), Average, PASS, 2026-12-15 17:13; simplesmbfsgui (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:12; simplehtml_dtc (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:10; Activity (version Unknown, Unknown), Average, PASS, 2026-12-15 17:10; Action (version 1.0, Unknown), Average, FAIL, 2026-12-15 17:07; SvIV-6 (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:05.</desc>
+<title id="t">Test results, 2026-12-15 17:46</title>
+<desc id="d">Novice: 4,556 PASS, 3 FAIL, 14 N/A, 481 Unknown. Average: 1,108 PASS, 7 FAIL, 14 N/A, 3,925 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,040 Unknown. 22 tests/h (up from 17), success rate 99.8% (down from 99.8%), 1 hour to 2026-12-15 17:28. Latest results: Allocator4_0 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 17:28; AlgoMusic2_4u (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 17:22; AlertPatch30 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 17:19; AlbatrosAntics (version Unknown, Unknown), Average, PASS, 2026-12-15 17:16; Acuario (version 1.75b, Unknown), Average, PASS, 2026-12-15 17:13; simplesmbfsgui (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:12; simplehtml_dtc (version Unknown, Unknown), Novice, PASS, 2026-12-15 17:10; Activity (version Unknown, Unknown), Average, PASS, 2026-12-15 17:10; Action (version 1.0, Unknown), Average, FAIL, 2026-12-15 17:07; SvIV-6 (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 17:05.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,7 +21,7 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="521" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-15 17:29</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-15 17:46</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,26.8 759.5,26.8 755.0,34.2" class="FAIL"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.8%</text>
@@ -154,7 +154,7 @@
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
 <text x="140.0" y="496" font-size="12" class="latest ink">SvIV-6</text>
 <text x="292.8" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="404.0" y="496" font-size="12" class="latest ink2">Unknown</text>
+<text x="404.0" y="496" font-size="12" class="latest ink">m68k-amigaos</text>
 <text x="545.4" y="496" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 17:05</text>
 </svg>
