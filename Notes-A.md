@@ -1502,6 +1502,10 @@ amygate1.1pl/Install, InstallerLG 3705439. The script copies into System:Locale/
 
 AnimGIF_Update/Install, InstallerLG 570290d. Both end alike with nothing installed.
 
+### <a name="gfx-ppaint-animgif_update-average"></a>AnimGIF_Update · Average
+
+AnimGIF_Update/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="dev-blitz-antydresiarz0s-novice"></a>AntyDresiarz0s · Novice
 
 AntyDresiarz0/AD0/Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz0:MUZYKA" in line 27.".
