@@ -136,6 +136,7 @@
 | gimp-filters-3 | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | gimp-filters-4 | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | gimp-loaders-1 | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| gimp-loaders-2 | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | git_installer | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [gkartei6.1.3](http://aminet.net/biz/dbase/gkartei6.1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6.1.3 |
 | [gkartei](http://aminet.net/biz/dbase/gkartei.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | Unknown | 6.4 |
