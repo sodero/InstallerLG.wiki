@@ -316,6 +316,7 @@
 | [MsqlLib](http://aminet.net/biz/dbase/MsqlLib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 5.3 |
 | [Mu680x0Libs](http://aminet.net/util/sys/Mu680x0Libs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 47.2 |
 | [MuMu10](http://aminet.net/util/misc/MuMu10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-misc-mumu10-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [MuchMore-ff935](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff935/MuchMore.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [MuiRechnung227](http://aminet.net/biz/misc/MuiRechnung227.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | Unknown |
 | Multi Fax Professional v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Multi Fax Professional v4.0 1995 TKR Disk 1 of 3 WB | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
