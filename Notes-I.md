@@ -202,6 +202,10 @@ iconv-shared-lib/Install-OS4, InstallerLG de3896e. Both end alike and leave the 
 
 ID/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="identify_library-novice"></a>identify_library · Novice
+
+identify_library/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Catalogs/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Locale/Catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-bbs-idpfc400-novice"></a>idpfc400 · Novice
 
 FileCheck/Install-FileCheck, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
