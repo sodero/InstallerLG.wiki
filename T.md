@@ -111,7 +111,7 @@
 | TrapFAX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-traplistprefs-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-trapprefs1_4d-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
-| [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-T#util-moni-trasfondo-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2.11.7 |
+| [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#util-moni-trasfondo-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2.11.7 |
 | Trasfondo.OS3.2.9.13 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Trasfondo.OS3.2.9.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
@@ -219,11 +219,11 @@
 | [ttscanner](http://aminet.net/gfx/show/ttscanner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-show-ttscanner-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [ttviewer](http://aminet.net/gfx/show/ttviewer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-show-ttviewer-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [ttxdemo](http://aminet.net/text/edit/ttxdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
-| [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.12.1 |
+| [tucanstudio-amiga](http://aminet.net/dev/misc/tucanstudio-amiga.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.12.1 |
 | tucanstudio-amiga.OS3.0.11.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | tucanstudio-amiga.OS3.0.11.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | tucanstudio-amiga.OS3.0.11.2 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.12.1 |
+| [tucanstudio-morphos](http://aminet.net/dev/misc/tucanstudio-morphos.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.12.1 |
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-play-tunenet_xmp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.2 (XMP 3.2.0) |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.00 |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.82 |

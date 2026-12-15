@@ -34,18 +34,18 @@
 | DOSBox_RTG_074014 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DOSBox_RTG_074016 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.20 |
-| [DOpus4NG_src](http://aminet.net/util/dopus/DOpus4NG_src.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4.21 |
+| [DOpus4NG_src](http://aminet.net/util/dopus/DOpus4NG_src.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4.21 |
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.16 Vampire Edition 1.0 beta 1 |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.16 Vampire Edition 1.0 beta 1 |
-| [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5.107 |
+| [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5.107 |
 | DOpus5_i386-aros.5.105 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5.107 |
+| [DOpus5_mos](http://aminet.net/util/dopus/DOpus5_mos.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5.107 |
 | DOpus5_mos.5.105 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 5.107 |
-| [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 5.107 |
+| [DOpus5_os3](http://aminet.net/util/dopus/DOpus5_os3.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 5.107 |
+| [DOpus5_os3-68000](http://aminet.net/util/dopus/DOpus5_os3-68000.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 5.107 |
 | DOpus5_os3-68000.5.105 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DOpus5_os3.5.105 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5.107 |
+| [DOpus5_os4](http://aminet.net/util/dopus/DOpus5_os4.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5.107 |
 | DOpus5_os4.5.105 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DRAW 2000 v2.62 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DV Lab - Digital Video Laboratory v0.79 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dv-lab-digital-video-laboratory-v0-79-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
@@ -56,7 +56,7 @@
 | DePack! v38.411 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DePack! v38.893 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Dear Diary 3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.4 |
+| [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.5 |
 | DefBrowser.OS3.1.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Delitracker v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Deluxe Music II v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
@@ -322,7 +322,7 @@
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.403 |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dragonwarshd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 53.9 |
-| [drawingdt](http://aminet.net/util/dtype/drawingdt.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#util-dtype-drawingdt-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.0 |
+| [drawingdt](http://aminet.net/util/dtype/drawingdt.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-D#util-dtype-drawingdt-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.0 |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 1.50 |
 | [dring](http://aminet.net/comm/misc/dring.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dring-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 1.12 |
 | [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101110-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |

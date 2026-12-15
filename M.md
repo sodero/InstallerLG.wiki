@@ -109,11 +109,11 @@
 | [MTool-ff997](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff997/MTool.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-M#ftp-funet-fi-pub-amiga-fish-901-1000-ff997-mtool-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [MUI-5.0-2018R1-os3](http://muidev.de/download/MUI%205.0%20-%20Release/MUI-5.0-2018R1-os3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-09-20</sub> | Unknown | Unknown |
 | [MUI-IControl](http://aminet.net/util/wb/MUI-IControl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | MUI-IControl 1.6 680xx |
-| [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9.2.1470 |
-| [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-m68k-amigaos-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 9.2.1470 |
-| [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 9.2.1470 |
-| [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-ppc-morphos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9.2.1470 |
-| [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-x86_64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9.2.1470 |
+| [MUI-Vim-i386-aros](http://aminet.net/text/edit/MUI-Vim-i386-aros.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9.2.1470 |
+| [MUI-Vim-m68k-amigaos](http://aminet.net/text/edit/MUI-Vim-m68k-amigaos.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-m68k-amigaos-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 9.2.1470 |
+| [MUI-Vim-ppc-amigaos](http://aminet.net/text/edit/MUI-Vim-ppc-amigaos.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 9.2.1470 |
+| [MUI-Vim-ppc-morphos](http://aminet.net/text/edit/MUI-Vim-ppc-morphos.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-ppc-morphos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9.2.1470 |
+| [MUI-Vim-x86_64-aros](http://aminet.net/text/edit/MUI-Vim-x86_64-aros.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-M#text-edit-mui-vim-x86_64-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 9.2.1470 |
 | [MUIBank1-62](http://aminet.net/biz/misc/MUIBank1-62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#biz-misc-muibank1-62-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | 1.62 (28.10.97) |
 | [MUIExchangePL](http://aminet.net/util/sys/MUIExchangePL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-sys-muiexchangepl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [MUIFFR-ff993](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff993/MUIFFR.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-M#ftp-funet-fi-pub-amiga-fish-901-1000-ff993-muiffr-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
@@ -298,8 +298,8 @@
 | Montage v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#montage-v1-02-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Moods10](http://aminet.net/util/wb/Moods10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [Moonbases_RUS](http://aminet.net/game/patch/Moonbases_RUS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
-| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 0.5 |
-| [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 0.5 |
+| [Moonlight-Amiga](http://aminet.net/comm/net/Moonlight-Amiga.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 0.5 |
+| [Moonlight-Amiga-src](http://aminet.net/comm/net/Moonlight-Amiga-src.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 0.5 |
 | Moonlight-Amiga.OS3.0.3.38 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | Morph Plus | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |

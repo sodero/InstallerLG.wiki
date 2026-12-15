@@ -168,9 +168,9 @@
 | [AmiBlocks-AmiCC23-free](http://aminet.net/dev/c/AmiBlocks-AmiCC23-free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.0 |
 | [AmiCanPrint](http://aminet.net/driver/print/AmiCanPrint.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#driver-print-amicanprint-novice)</sup><br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 0.1 |
 | [AmiCanScan](http://aminet.net/gfx/misc/AmiCanScan.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#gfx-misc-amicanscan-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#gfx-misc-amicanscan-average)</sup><br><sub>2026-12-15</sub> | Unknown | 0.9 |
-| [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 0.11 |
+| [AmiCloud](http://aminet.net/comm/net/AmiCloud.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.13 |
 | AmiCloud.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| [AmiDevIDE](http://aminet.net/dev/misc/AmiDevIDE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 0.6 |
+| [AmiDevIDE](http://aminet.net/dev/misc/AmiDevIDE.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.8 |
 | AmiDevIDE.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiDrop](http://aminet.net/comm/net/AmiDrop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.2 |
 | [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.1 |
@@ -181,16 +181,17 @@
 | AmiHASS.OS3.0,2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amihass-os3-0-2-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmiHASS.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmiHASS.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amihass-os3-0-3-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
-| [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.5.0 |
+| [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.5.0 |
 | AmiMAIL.OS3.2.3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amimatters-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 2.3 |
+| [AmiNetXDuo](http://aminet.net/comm/net/AmiNetXDuo.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.0.0 |
 | [AmiNetXDuo-1.0.0-beta8](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-beta8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-beta8-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0.0-beta8 |
 | [AmiNetXDuo-1.0.0-rc1](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-rc1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0.0-rc1 |
 | [AmiNetXDuo-1.0.0-rc3](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-rc3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0.0-rc3 |
 | [AmiNetXDuo-1.0.0-rc7](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-rc7-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0.0-rc7 |
 | [AmiNotis](http://aminet.net/util/wb/AmiNotis.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-08</sub> | FAIL<sup>[*](Notes-A#util-wb-aminotis-average)</sup><br><sub>2026-12-15</sub> | Unknown | 0.2 |
 | AmiNotis.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-A#aminotis-os3-0-1-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
-| [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 0.11 |
+| [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.13 |
 | AmiOwnCloud.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiowncloud-os3-0-10-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#comm-net-amirocket-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#comm-net-amirocket-average)</sup><br><sub>2026-12-15</sub> | Unknown | 0.3 |
 | AmiRocket.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amirocket-os3-0-1-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#amirocket-os3-0-1-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
@@ -223,7 +224,7 @@
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.05 |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.4 |
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.1 |
-| [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 0.11 |
+| [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.13 |
 | AmiVCS.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Amiga Client Software for Novell NetWare v1.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | Amiga Envoy 3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiga-envoy-3-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#amiga-envoy-3-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
@@ -260,7 +261,7 @@
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5.6.0 |
 | [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
-| [Amix570](http://aminet.net/comm/amiex/Amix570.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5.7.0 |
+| [Amix570](http://aminet.net/comm/amiex/Amix570.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 5.7.0 |
 | AnCoS v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ancos-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Anim Workshop v2.01 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [ApAssist.adf](http://aminet.net/text/hyper/ApAssist.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
@@ -297,7 +298,7 @@
 | [Asplit_OS4](http://aminet.net/util/cli/Asplit_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.03 |
 | [AssignPrefs-ff913](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff913/AssignPrefs.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#ftp-funet-fi-pub-amiga-fish-901-1000-ff913-assignprefs-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [AudioEvolution320_bin](http://aminet.net/mus/edit/AudioEvolution320_bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 3.20 |
-| [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
+| [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
 | Australian Graphic Atlas v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | AutoTrader Project, The v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3.4 |
@@ -326,7 +327,7 @@
 | amigainputanywhere | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amigainputanywhere-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.9.1 |
 | amigaohm_spa | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown<br><sub>2026-12-15</sub> | N/A<sup>[*](Notes-A#dev-lang-amilisp-novice)</sup> | Unknown | Unknown | 0.13.0 |
+| [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown<sup>[*](Notes-A#dev-lang-amilisp-novice)</sup> | Unknown | Unknown | 0.13.0 |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.10.5 |
 | amoskittens | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amoskittens-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | anc_update | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#anc_update-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
