@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 02:47</title>
-<desc id="d">Novice: 4,426 PASS, 2 FAIL, 13 N/A, 572 Unknown. Average: 954 PASS, 0 FAIL, 12 N/A, 4,047 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,001 Unknown. 18 tests/h (down from 35), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 02:43. Latest results: Abacus_FR (version 2.20, generic), Average, PASS, 2026-12-15 02:43; AWeb_APL34_full_MOS (version 3.4APL, ppc-morphos), Average, PASS, 2026-12-15 02:39; JLE (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 02:36; Imagine v3.0 (1994)(Impulse)(PAL) (version Unknown, Unknown), Novice, PASS, 2026-12-15 02:35; Imagine v3.0 (1994)(Impulse)(NTSC) (version Unknown, Unknown), Novice, PASS, 2026-12-15 02:29; LumiTGA (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 02:28; AWeb_APL34_full_020 (version 3.4APL, m68k-amigaos), Average, PASS, 2026-12-15 02:26; LumiPCX (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 02:26; ImageMaster v9.20 (version Unknown, Unknown), Novice, PASS, 2026-12-15 02:23; AT (version 1.1b, m68k-amigaos), Average, PASS, 2026-12-15 02:20.</desc>
+<desc id="d">Novice: 4,426 PASS, 2 FAIL, 13 N/A, 573 Unknown. Average: 954 PASS, 0 FAIL, 12 N/A, 4,048 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,002 Unknown. 18 tests/h (down from 35), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 02:43. Latest results: Abacus_FR (version 2.20, generic), Average, PASS, 2026-12-15 02:43; AWeb_APL34_full_MOS (version 3.4APL, ppc-morphos), Average, PASS, 2026-12-15 02:39; JLE (version Unknown, m68k-amigaos), Novice, PASS, 2026-12-15 02:36; Imagine v3.0 (1994)(Impulse)(PAL) (version Unknown, Unknown), Novice, PASS, 2026-12-15 02:35; Imagine v3.0 (1994)(Impulse)(NTSC) (version Unknown, Unknown), Novice, PASS, 2026-12-15 02:29; LumiTGA (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 02:28; AWeb_APL34_full_020 (version 3.4APL, m68k-amigaos), Average, PASS, 2026-12-15 02:26; LumiPCX (version 47.1, m68k-amigaos &gt;= 3.5), Novice, PASS, 2026-12-15 02:26; ImageMaster v9.20 (version Unknown, Unknown), Novice, PASS, 2026-12-15 02:23; AT (version 1.1b, m68k-amigaos), Average, PASS, 2026-12-15 02:20.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -42,15 +42,15 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="292.8" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="292.7" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">88%</text>
-<rect x="394.8" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="398.8" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="402.8" y="120" width="38.2" height="28" rx="4.0" class="UNKNOWN"/>
+<rect x="394.7" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="398.7" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="402.7" y="120" width="38.3" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,426</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">572</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">573</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="64.1" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>
@@ -60,7 +60,7 @@
 <text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">954</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">4,047</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">4,048</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
@@ -68,7 +68,7 @@
 <text x="520" y="226.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="593" y="226.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="226.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">5,001</text>
+<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">5,002</text>
 <line x1="20" y1="258.5" x2="760" y2="258.5" class="rule"/>
 <text x="20.0" y="288" font-size="12" class="ink2">Result</text>
 <text x="115.9" y="288" font-size="12" class="ink2">Package</text>
