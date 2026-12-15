@@ -519,7 +519,7 @@
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2.6 |
 | [ArtEffect4Demo](http://aminet.net/gfx/arteff/ArtEffect4Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 4.0 |
 | [ArtPRO1.20](http://aminet.net/gfx/conv/ArtPRO1.20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.20 |
-| [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artproup32-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.2 |
+| [ArtProUp32](http://aminet.net/gfx/misc/ArtProUp32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artproup32-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#gfx-misc-artproup32-average)</sup><br><sub>2026-12-16</sub> | Unknown | 3.2 |
 | [ArtStudioDemo1](http://aminet.net/gfx/misc/ArtStudioDemo1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artstudiodemo1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ArtStudioDemo](http://aminet.net/gfx/misc/ArtStudioDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artstudiodemo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ArtStudioProUp](http://aminet.net/gfx/misc/ArtStudioProUp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-misc-artstudioproup-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |

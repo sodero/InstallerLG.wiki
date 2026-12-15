@@ -1574,6 +1574,10 @@ artconvert1.6pl/Install, InstallerLG 3705439. The script copies into System:Loca
 
 ArtStudioProDisk/Install_ArtStudio, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="gfx-misc-artproup32-average"></a>ArtProUp32 · Average
+
+ArtStudioProDisk/Install_ArtStudio, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="gfx-misc-artstudiodemo1-novice"></a>ArtStudioDemo1 · Novice
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed.
