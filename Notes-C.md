@@ -124,6 +124,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked (it finds none to offer: the rig has no CD drive), under both Installers, until the rig's timeout.
 
+### <a name="whdload-de-games-cadaver-novice"></a>Cadaver · Novice
+
+CadaverInstall/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="caligari-broadcast-v3-1-novice"></a>Caligari Broadcast v3.1 · Novice
 
 Both stop at the same point and leave the same results (the same 360 files and drawers, alike in both): both stay at the step that unpacks the sample objects: the program the script runs to unpack does not return, until the rig's timeout.
