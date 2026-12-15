@@ -224,6 +224,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfxbench2d-novice"></a>gfxbench2d · Novice
+
+GfxBench2D/Install GfxBench2D, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-ghostscriptinstaller-novice"></a>ghostscriptinstaller · Novice
 
 GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Ghostscript (dir ----rwed); changed System:S/user-startup (content 1276 -> 1473 bytes); only in B assign gs870: System:Ghostscript; only in B assign gs: System:Ghostscript. Cause, most likely: the script uses (back (retrace)) and (trace), e.g. line 297, (MESSAGE #bad-installer2 (BACK (RETRACE)) (ALL)), shown because @installer-author is not "Guido Mersmann". Commodore's Installer 43.3 does not have (back), (trace) or (retrace), which came with later Installers, so it stops at the first; InstallerLG has them and installs. Counted as PASS (the user's decision, 2026-12-12).

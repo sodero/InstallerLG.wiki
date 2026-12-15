@@ -126,7 +126,7 @@
 | [getit](http://aminet.net/comm/tcp/getit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4.9 |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront11-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
-| gfxbench2d | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| gfxbench2d | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gfxbench2d-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-ghostscriptinstaller-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.13 |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.10 |
 | gimp | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
