@@ -1598,6 +1598,10 @@ ArtStudioDemo/Install_ArtStudio, InstallerLG 3705439. Both end alike with nothin
 
 ArtStudioProDisk/Install_ArtStudio, InstallerLG de3896e. Both end alike and leave the same results.
 
+### <a name="gfx-misc-artstudioproup-average"></a>ArtStudioProUp · Average
+
+ArtStudioProDisk/Install_ArtStudio, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="gfx-misc-artstudioupd-novice"></a>ArtStudioUpd · Novice
 
 ArtStudioPatch/Install_ArtStudio, InstallerLG 43e727d. Both end alike with nothing installed.
