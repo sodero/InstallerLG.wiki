@@ -228,7 +228,7 @@ Both stop at the same point with nothing installed. After the welcome the script
 
 ### <a name="whdload-de-games-powermonger-novice"></a>Powermonger · Novice
 
-Powermonger Install/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Powermonger Install/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
 ### <a name="driver-audio-preludesoftwarebundlev4-novice"></a>PreludeSoftwareBundleV4 · Novice
 
