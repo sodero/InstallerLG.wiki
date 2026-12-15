@@ -298,6 +298,10 @@ Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Comm
 
 Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="thefryingpan-syntax"></a>thefryingpan · Syntax
+
+Install line 644: unexpected HELP.
+
 ### <a name="comm-thor-thor26_main-novice"></a>thor26_main · Novice
 
 The script asks for the separate BBS archive with (askfile (default "Rig:pkg/THOR_2.6/thor26_bbs.lha")), with no (newpath), and the rig has no such file. Commodore's Installer keeps the name in the requester and returns the path that does not exist; the script then asks "File doesn't exist. Do you want to try again?", the rig answers Yes, and the two repeat until the timeout (also at 400 s). InstallerLG allows a default that does not exist only with (newpath), as the Installer guide has it: it offers the drawer, returns Rig:pkg/THOR_2.6, the script's (exists) is true for the drawer, and the install goes on to the end (ClassAct classes, Work:Thor). Commodore's Installer is stuck in the loop, so InstallerLG is judged alone (the user, 2026-12-10); its result is plausible.
