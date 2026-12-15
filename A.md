@@ -324,6 +324,7 @@
 | [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.9.0 |
 | amigainputanywhere | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.9.1 |
+| amigaohm_spa | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown<br><sub>2026-12-15</sub> | N/A<sup>[*](Notes-A#dev-lang-amilisp-novice)</sup> | Unknown | Unknown | 0.13.0 |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.10.5 |
 | amoskittens | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
