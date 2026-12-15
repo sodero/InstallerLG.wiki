@@ -513,7 +513,7 @@
 | [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-arfnewsbp1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| [Argue](http://aminet.net/util/sys/Argue.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.4 |
+| [Argue](http://aminet.net/util/sys/Argue.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.4 |
 | [Art-PRO090](http://aminet.net/gfx/conv/Art-PRO090.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [ArtConvert1.6P](http://aminet.net/gfx/arteff/ArtConvert1.6P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-arteff-artconvert1-6p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [ArtEffect26](http://aminet.net/gfx/arteff/ArtEffect26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2.6 |
