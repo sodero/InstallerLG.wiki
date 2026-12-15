@@ -306,10 +306,6 @@ Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Comm
 
 TeX/Install-Packages, InstallerLG 43e727d. Both end alike with nothing installed.
 
-### <a name="thefryingpan-syntax"></a>thefryingpan · Syntax
-
-Install line 644: unexpected HELP.
-
 ### <a name="thefryingpan-novice"></a>thefryingpan · Novice
 
 Install, InstallerLG 43e727d. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc 10.

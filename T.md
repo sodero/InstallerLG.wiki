@@ -182,7 +182,7 @@
 | [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
 | texlive2025 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#texlive2025-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [tf102_de](http://aminet.net/mus/midi/tf102_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| thefryingpan | FAIL<sup>[*](Notes-T#thefryingpan-syntax)</sup><br><sub>2026-12-15</sub> | FAIL<sup>[*](Notes-T#thefryingpan-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| thefryingpan | PASS<br><sub>2026-12-15</sub> | FAIL<sup>[*](Notes-T#thefryingpan-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [thor26_main](http://aminet.net/comm/thor/thor26_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-thor-thor26_main-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.0 |
 | tide | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
