@@ -1262,6 +1262,10 @@ AmiBoard_V1.0/Install, InstallerLG 43e727d. Both end alike with nothing installe
 
 AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="gfx-edit-amicad_2-27-average"></a>AmiCAD_2.27 · Average
+
+AmiCAD/Install English, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-amicad_2-novice"></a>AmiCAD_2 · Novice
 
 AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed.
