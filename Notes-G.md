@@ -232,6 +232,10 @@ GfxBench2D/Install GfxBench2D, InstallerLG 43e727d. Both end alike with nothing 
 
 GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Ghostscript (dir ----rwed); changed System:S/user-startup (content 1276 -> 1473 bytes); only in B assign gs870: System:Ghostscript; only in B assign gs: System:Ghostscript. Cause, most likely: the script uses (back (retrace)) and (trace), e.g. line 297, (MESSAGE #bad-installer2 (BACK (RETRACE)) (ALL)), shown because @installer-author is not "Guido Mersmann". Commodore's Installer 43.3 does not have (back), (trace) or (retrace), which came with later Installers, so it stops at the first; InstallerLG has them and installs. Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="gimp-beautify-novice"></a>gimp-beautify · Novice
+
+Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="dev-lib-glib_os4-novice"></a>glib_os4 · Novice
 
 glib-2.30.1/Install-OS4, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
