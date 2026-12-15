@@ -409,7 +409,7 @@
 | simplehtml_dtc | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | simplesmbfsgui | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [size10](http://aminet.net/util/sys/size10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
-| skeinforge | PASS<sup>[*](Notes-S#skeinforge-syntax)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| skeinforge | PASS<sup>[*](Notes-S#skeinforge-syntax)</sup><br><sub>2026-12-15</sub> | N/A | N/A | N/A | Unknown |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 37.51 |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smail2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smailsr2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
