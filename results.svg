@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-15 01:58</title>
-<desc id="d">Novice: 4,419 PASS, 2 FAIL, 13 N/A, 542 Unknown. Average: 948 PASS, 0 FAIL, 12 N/A, 4,016 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,964 Unknown. 29 tests/h (up from 25), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 01:55. Latest results: ignition_1.00beta6 (version Unknown, Unknown), Novice, PASS, 2026-12-15 01:55; ASokoban24 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 01:53; ASM-One v1.29 (version Unknown, Unknown), Average, PASS, 2026-12-15 01:51; ASM-One v1.25 (version Unknown, Unknown), Average, PASS, 2026-12-15 01:49; ASM-One v1.20 (version Unknown, Unknown), Average, PASS, 2026-12-15 01:46; ASM-One v1.15 (1993-03-13)(The Flame Arrows) (version Unknown, Unknown), Average, PASS, 2026-12-15 01:44; ASM-One v1.15 (1993-03-11)(The Flame Arrows) (version Unknown, Unknown), Average, PASS, 2026-12-15 01:42; ASAddOn (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 01:39; AS3Levels (version Unknown, generic), Average, PASS, 2026-12-15 01:36; AS3Images (version Unknown, Unknown), Average, PASS, 2026-12-15 01:33.</desc>
+<title id="t">Test results, 2026-12-15 01:59</title>
+<desc id="d">Novice: 4,420 PASS, 2 FAIL, 13 N/A, 541 Unknown. Average: 948 PASS, 0 FAIL, 12 N/A, 4,016 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 4,964 Unknown. 30 tests/h (up from 25), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 01:55. Latest results: ignition_1.00beta6 (version Unknown, Unknown), Novice, PASS, 2026-12-15 01:55; ASokoban24 (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 01:53; ASM-One v1.29 (version Unknown, Unknown), Average, PASS, 2026-12-15 01:51; ASM-One v1.25 (version Unknown, Unknown), Average, PASS, 2026-12-15 01:49; ASM-One v1.20 (version Unknown, Unknown), Average, PASS, 2026-12-15 01:46; ASM-One v1.15 (1993-03-13)(The Flame Arrows) (version Unknown, Unknown), Average, PASS, 2026-12-15 01:44; ASM-One v1.15 (1993-03-11)(The Flame Arrows) (version Unknown, Unknown), Average, PASS, 2026-12-15 01:42; ASAddOn (version Unknown, m68k-amigaos), Average, PASS, 2026-12-15 01:39; Internet Surfer Package 1996 Amiga Technologies Disk 1 of 3 HD (version Unknown, Unknown), Novice, PASS, 2026-12-15 01:37; AS3Levels (version Unknown, generic), Average, PASS, 2026-12-15 01:36.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,13 +21,13 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="521" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-15 01:58</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-15 01:59</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,34.2 639.5,34.2 635.0,26.8" class="PASS"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">29</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">30</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -42,15 +42,15 @@
 <text x="692.2" y="103.5" font-size="10" font-weight="700" text-anchor="middle" class="on-UNKNOWN">?</text>
 <text x="760" y="104" font-size="12" text-anchor="end" class="ink2">Unknown</text>
 <text x="20" y="138.5" font-size="13" class="ink">Novice</text>
-<rect x="100.0" y="120" width="294.5" height="28" rx="4.0" class="PASS"/>
+<rect x="100.0" y="120" width="294.6" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="138.5" font-size="12" font-weight="600" class="num on-PASS">89%</text>
-<rect x="396.5" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="400.5" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="404.5" y="120" width="36.5" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,419</text>
+<rect x="396.6" y="120" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="400.6" y="120" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="404.6" y="120" width="36.4" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,420</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">542</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">541</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="64.2" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">19%</text>
@@ -143,17 +143,17 @@
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="123.3" y="476" font-size="12" class="latest ink">AS3Levels</text>
+<text x="123.3" y="476" font-size="12" class="latest ink">Internet Surfer Package 19…</text>
 <text x="342.7" y="476" font-size="12" class="latest ink2">Unknown</text>
-<text x="437.2" y="476" font-size="12" class="latest ink">generic</text>
-<text x="562.0" y="476" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 01:36</text>
+<text x="437.2" y="476" font-size="12" class="latest ink2">Unknown</text>
+<text x="562.0" y="476" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 01:37</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="123.3" y="496" font-size="12" class="latest ink">AS3Images</text>
+<text x="123.3" y="496" font-size="12" class="latest ink">AS3Levels</text>
 <text x="342.7" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="437.2" y="496" font-size="12" class="latest ink2">Unknown</text>
+<text x="437.2" y="496" font-size="12" class="latest ink">generic</text>
 <text x="562.0" y="496" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 01:33</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 01:36</text>
 </svg>

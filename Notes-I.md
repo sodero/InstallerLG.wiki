@@ -170,6 +170,10 @@ INSTALL INTERTALK, InstallerLG 7373e1d. Both end alike with nothing installed. C
 
 compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
 
+### <a name="internet-surfer-package-1996-amiga-technologies-disk-1-of-3-hd-novice"></a>Internet Surfer Package 1996 Amiga Technologies Disk 1 of 3 HD · Novice
+
+Surfer-Install, InstallerLG 43e727d. Both end alike and leave the same results.
+
 ### <a name="biz-dbase-intuidex22-novice"></a>IntuiDex22 · Novice
 
 IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed.
