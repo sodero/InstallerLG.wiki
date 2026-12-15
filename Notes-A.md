@@ -1582,6 +1582,10 @@ ArtStudioProDisk/Install_ArtStudio, InstallerLG 3705439. Both end alike and leav
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="gfx-misc-artstudiodemo1-average"></a>ArtStudioDemo1 · Average
+
+ArtStudioDemo/Install_ArtStudio, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-artstudiodemo-novice"></a>ArtStudioDemo · Novice
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed.
