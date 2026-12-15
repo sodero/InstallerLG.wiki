@@ -18,7 +18,7 @@ XBaze/Add-ons/OpenURL/Install, InstallerLG de3896e. Both finish (rc 0) but leave
 
 ### <a name="util-pack-xit-novice"></a>XIT · Novice
 
-Xit/Install/Install_Xit, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+Xit/Install/Install_Xit, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="util-moni-xopa1_95-novice"></a>XOpa1_95 · Novice
 
