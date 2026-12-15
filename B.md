@@ -102,7 +102,7 @@
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.0 |
 | [backclock](http://aminet.net/util/time/backclock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| backdropicons | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| backdropicons | PASS<br><sub>2026-12-15</sub> | FAIL<sup>[*](Notes-B#backdropicons-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | Unknown |
 | [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.4 |
 | [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.5 |
