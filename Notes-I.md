@@ -226,6 +226,10 @@ Both end alike with nothing installed.
 
 ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:ignition/ignition.info (content 872 -> 871 bytes). Cause: the (tooltype) at lines 369-378 makes several (settooltype) changes, in (if) branches of two each, such as ((settooltype "FONTS") (settooltype "(FONTS" "<dir>)")). Commodore's Installer 43.3 applies the (settooltype)s of one (tooltype) last first, and a tool type it empties is overwritten by the next new one; a model of its code in that order gives its icon of 872 bytes exactly. InstallerLG applies them in script order (871 bytes). Counted as PASS (the user's decision, 2026-12-09; the cause corrected 2026-12-12).
 
+### <a name="os4depot-net-share-graphics-edit-imagefx45-novice"></a>imagefx45 · Novice
+
+ImageFX45_OS4/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-imdb-imdb3_5_bin-novice"></a>imdb3_5_bin · Novice
 
 imdb3_5/MDB-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: MovieMUI's error requester "Cannot access movie-titles", from MovieMUI, which the script starts, waiting for OK. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-112759-pkg-commodore and 20261210-113204-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
