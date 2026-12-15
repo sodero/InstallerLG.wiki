@@ -100,6 +100,7 @@
 | [ReportPlus](http://aminet.net/util/misc/ReportPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 8.72 |
 | [ReqAttack](http://aminet.net/util/misc/ReqAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [ReqChange](http://aminet.net/util/boot/ReqChange.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | 3.13 |
+| [ReqTools-ff794](https://ftp.funet.fi/pub/amiga/fish/701-800/ff794/ReqTools.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ReqToolsUsr](http://aminet.net/util/libs/ReqToolsUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-libs-reqtoolsusr-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [Requestor](http://aminet.net/comm/fido/Requestor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown |
 | [RetroArch68k](http://aminet.net/misc/emu/RetroArch68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | V1.20 Release 1 |
