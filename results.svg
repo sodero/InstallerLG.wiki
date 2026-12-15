@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 04:51</title>
-<desc id="d">Novice: 4,445 PASS, 2 FAIL, 13 N/A, 588 Unknown. Average: 994 PASS, 2 FAIL, 12 N/A, 4,040 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,036 Unknown. 32 tests/h (up from 24), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-15 04:50. Latest results: PowerData-ff841 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:50; PowerCache-ff910 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:47; AmiMAIL.OS3.2.3.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 04:44; AmiHASS.OS3.0.3 (version Unknown, Unknown), Average, PASS, 2026-12-15 04:40; AmiHASS.OS3.0.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 04:37; KCommodity-ff885 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:34; AmiHASS.OS3.0,2 (version Unknown, Unknown), Average, PASS, 2026-12-15 04:33; HQMM-ff959 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:31; AmiGmail (version 1.12, m68k-amigaos &gt;= 3.2.0), Average, PASS, 2026-12-15 04:30; AssignPrefs-ff913 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:29.</desc>
+<desc id="d">Novice: 4,445 PASS, 2 FAIL, 13 N/A, 588 Unknown. Average: 995 PASS, 2 FAIL, 12 N/A, 4,039 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,036 Unknown. 33 tests/h (up from 24), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-15 04:50. Latest results: PowerData-ff841 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:50; AmiMatters (version 2.3, m68k-amigaos &gt;= 3.2), Average, PASS, 2026-12-15 04:49; PowerCache-ff910 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:47; AmiMAIL.OS3.2.3.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 04:44; AmiHASS.OS3.0.3 (version Unknown, Unknown), Average, PASS, 2026-12-15 04:40; AmiHASS.OS3.0.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 04:37; KCommodity-ff885 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:34; AmiHASS.OS3.0,2 (version Unknown, Unknown), Average, PASS, 2026-12-15 04:33; HQMM-ff959 (version Unknown, Unknown), Novice, PASS, 2026-12-15 04:31; AmiGmail (version 1.12, m68k-amigaos &gt;= 3.2.0), Average, PASS, 2026-12-15 04:30.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -27,7 +27,7 @@
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,34.2 639.5,34.2 635.0,26.8" class="PASS"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">32</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">33</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -58,10 +58,10 @@
 <rect x="172.0" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="176.0" y="164" width="265.0" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="184.0" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">80%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">994</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">995</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">4,040</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">4,039</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
@@ -72,89 +72,89 @@
 <text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">5,036</text>
 <line x1="20" y1="258.5" x2="760" y2="258.5" class="rule"/>
 <text x="20.0" y="288" font-size="12" class="ink2">Result</text>
-<text x="125.0" y="288" font-size="12" class="ink2">Package</text>
-<text x="287.8" y="288" font-size="12" class="ink2">Version</text>
-<text x="384.1" y="288" font-size="12" class="ink2">Architecture</text>
-<text x="560.3" y="288" font-size="12" class="ink2">Level</text>
+<text x="125.7" y="288" font-size="12" class="ink2">Package</text>
+<text x="285.8" y="288" font-size="12" class="ink2">Version</text>
+<text x="382.7" y="288" font-size="12" class="ink2">Architecture</text>
+<text x="559.6" y="288" font-size="12" class="ink2">Level</text>
 <text x="656.6" y="288" font-size="12" class="ink2">Tested</text>
 <circle cx="27" cy="312" r="7" class="PASS"/>
 <path d="M23.5 312.2 L26 314.7 L30.5 309.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="316" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="316" font-size="12" class="latest ink">PowerData-ff841</text>
-<text x="287.8" y="316" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="316" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="316" font-size="12" class="latest ink">Novice</text>
+<text x="125.7" y="316" font-size="12" class="latest ink">PowerData-ff841</text>
+<text x="285.8" y="316" font-size="12" class="latest ink2">Unknown</text>
+<text x="382.7" y="316" font-size="12" class="latest ink2">Unknown</text>
+<text x="559.6" y="316" font-size="12" class="latest ink">Novice</text>
 <text x="656.6" y="316" font-size="12" class="num ink2">2026-12-15 04:50</text>
 <circle cx="27" cy="332" r="7" class="PASS"/>
 <path d="M23.5 332.2 L26 334.7 L30.5 329.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="336" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="336" font-size="12" class="latest ink">PowerCache-ff910</text>
-<text x="287.8" y="336" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="336" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="336" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="336" font-size="12" class="num ink2">2026-12-15 04:47</text>
+<text x="125.7" y="336" font-size="12" class="latest ink">AmiMatters</text>
+<text x="285.8" y="336" font-size="12" class="latest ink">2.3</text>
+<text x="382.7" y="336" font-size="12" class="latest ink">m68k-amigaos &gt;= 3.2</text>
+<text x="559.6" y="336" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="336" font-size="12" class="num ink2">2026-12-15 04:49</text>
 <circle cx="27" cy="352" r="7" class="PASS"/>
 <path d="M23.5 352.2 L26 354.7 L30.5 349.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="356" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="356" font-size="12" class="latest ink">AmiMAIL.OS3.2.3.1</text>
-<text x="287.8" y="356" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="356" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="356" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="356" font-size="12" class="num ink2">2026-12-15 04:44</text>
+<text x="125.7" y="356" font-size="12" class="latest ink">PowerCache-ff910</text>
+<text x="285.8" y="356" font-size="12" class="latest ink2">Unknown</text>
+<text x="382.7" y="356" font-size="12" class="latest ink2">Unknown</text>
+<text x="559.6" y="356" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="356" font-size="12" class="num ink2">2026-12-15 04:47</text>
 <circle cx="27" cy="372" r="7" class="PASS"/>
 <path d="M23.5 372.2 L26 374.7 L30.5 369.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="376" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="376" font-size="12" class="latest ink">AmiHASS.OS3.0.3</text>
-<text x="287.8" y="376" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="376" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="376" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="376" font-size="12" class="num ink2">2026-12-15 04:40</text>
+<text x="125.7" y="376" font-size="12" class="latest ink">AmiMAIL.OS3.2.3.1</text>
+<text x="285.8" y="376" font-size="12" class="latest ink2">Unknown</text>
+<text x="382.7" y="376" font-size="12" class="latest ink2">Unknown</text>
+<text x="559.6" y="376" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="376" font-size="12" class="num ink2">2026-12-15 04:44</text>
 <circle cx="27" cy="392" r="7" class="PASS"/>
 <path d="M23.5 392.2 L26 394.7 L30.5 389.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="396" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="396" font-size="12" class="latest ink">AmiHASS.OS3.0.1</text>
-<text x="287.8" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="396" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="396" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 04:37</text>
+<text x="125.7" y="396" font-size="12" class="latest ink">AmiHASS.OS3.0.3</text>
+<text x="285.8" y="396" font-size="12" class="latest ink2">Unknown</text>
+<text x="382.7" y="396" font-size="12" class="latest ink2">Unknown</text>
+<text x="559.6" y="396" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="396" font-size="12" class="num ink2">2026-12-15 04:40</text>
 <circle cx="27" cy="412" r="7" class="PASS"/>
 <path d="M23.5 412.2 L26 414.7 L30.5 409.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="416" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="416" font-size="12" class="latest ink">KCommodity-ff885</text>
-<text x="287.8" y="416" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="416" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="416" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 04:34</text>
+<text x="125.7" y="416" font-size="12" class="latest ink">AmiHASS.OS3.0.1</text>
+<text x="285.8" y="416" font-size="12" class="latest ink2">Unknown</text>
+<text x="382.7" y="416" font-size="12" class="latest ink2">Unknown</text>
+<text x="559.6" y="416" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="416" font-size="12" class="num ink2">2026-12-15 04:37</text>
 <circle cx="27" cy="432" r="7" class="PASS"/>
 <path d="M23.5 432.2 L26 434.7 L30.5 429.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="436" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="436" font-size="12" class="latest ink">AmiHASS.OS3.0,2</text>
-<text x="287.8" y="436" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="436" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="436" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 04:33</text>
+<text x="125.7" y="436" font-size="12" class="latest ink">KCommodity-ff885</text>
+<text x="285.8" y="436" font-size="12" class="latest ink2">Unknown</text>
+<text x="382.7" y="436" font-size="12" class="latest ink2">Unknown</text>
+<text x="559.6" y="436" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="436" font-size="12" class="num ink2">2026-12-15 04:34</text>
 <circle cx="27" cy="452" r="7" class="PASS"/>
 <path d="M23.5 452.2 L26 454.7 L30.5 449.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="456" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="456" font-size="12" class="latest ink">HQMM-ff959</text>
-<text x="287.8" y="456" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="456" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="456" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 04:31</text>
+<text x="125.7" y="456" font-size="12" class="latest ink">AmiHASS.OS3.0,2</text>
+<text x="285.8" y="456" font-size="12" class="latest ink2">Unknown</text>
+<text x="382.7" y="456" font-size="12" class="latest ink2">Unknown</text>
+<text x="559.6" y="456" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="456" font-size="12" class="num ink2">2026-12-15 04:33</text>
 <circle cx="27" cy="472" r="7" class="PASS"/>
 <path d="M23.5 472.2 L26 474.7 L30.5 469.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="476" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="476" font-size="12" class="latest ink">AmiGmail</text>
-<text x="287.8" y="476" font-size="12" class="latest ink">1.12</text>
-<text x="384.1" y="476" font-size="12" class="latest ink">m68k-amigaos &gt;= 3.2.0</text>
-<text x="560.3" y="476" font-size="12" class="latest ink">Average</text>
-<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 04:30</text>
+<text x="125.7" y="476" font-size="12" class="latest ink">HQMM-ff959</text>
+<text x="285.8" y="476" font-size="12" class="latest ink2">Unknown</text>
+<text x="382.7" y="476" font-size="12" class="latest ink2">Unknown</text>
+<text x="559.6" y="476" font-size="12" class="latest ink">Novice</text>
+<text x="656.6" y="476" font-size="12" class="num ink2">2026-12-15 04:31</text>
 <circle cx="27" cy="492" r="7" class="PASS"/>
 <path d="M23.5 492.2 L26 494.7 L30.5 489.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="42" y="496" font-size="12" font-weight="600" class="latest ink">PASS</text>
-<text x="125.0" y="496" font-size="12" class="latest ink">AssignPrefs-ff913</text>
-<text x="287.8" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="384.1" y="496" font-size="12" class="latest ink2">Unknown</text>
-<text x="560.3" y="496" font-size="12" class="latest ink">Novice</text>
-<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 04:29</text>
+<text x="125.7" y="496" font-size="12" class="latest ink">AmiGmail</text>
+<text x="285.8" y="496" font-size="12" class="latest ink">1.12</text>
+<text x="382.7" y="496" font-size="12" class="latest ink">m68k-amigaos &gt;= 3.2.0</text>
+<text x="559.6" y="496" font-size="12" class="latest ink">Average</text>
+<text x="656.6" y="496" font-size="12" class="num ink2">2026-12-15 04:30</text>
 </svg>
