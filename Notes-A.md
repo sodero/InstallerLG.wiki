@@ -530,6 +530,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AWeb_APL_040/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-aweb_apl34_full_040-average"></a>AWeb_APL34_full_040 · Average
+
+AWeb_APL_040/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb_apl34_full_060-novice"></a>AWeb_APL34_full_060 · Novice
 
 AWeb_APL_060/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
