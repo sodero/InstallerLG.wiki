@@ -1526,6 +1526,10 @@ AntyDresiarz1/FULL_SOURCE_CODE/AntyDresiarz1-1/Instalacja, InstallerLG 3705439. 
 
 Apache-1.3.33_php5/Install_Apache, InstallerLG 45635d4. Both end alike with nothing installed.
 
+### <a name="comm-www-apache_1-3-33_os4-average"></a>Apache_1.3.33_OS4 · Average
+
+Apache-1.3.33_php5/Install_Apache, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-apache_1-3-34_os4-novice"></a>Apache_1.3.34_OS4 · Novice
 
 Apache-1.3.34_php5/Install_Apache, InstallerLG 45635d4. Both end alike with nothing installed.
