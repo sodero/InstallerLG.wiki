@@ -128,6 +128,7 @@
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-ghostscriptinstaller-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.13 |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.10 |
+| gimp | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | gimp-beautify | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | gimp-color-plugins | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | gimp-filters-1 | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
