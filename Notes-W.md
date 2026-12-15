@@ -180,6 +180,10 @@ WildStreets/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
 winarrange0.68beta/Install_English, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.".
 
+### <a name="util-dtype-wmfdt-novice"></a>wmfdt · Novice
+
+WmfDT/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-cnet-wof_cnet_641-novice"></a>wof_cnet_641 · Novice
 
 wof/WOF_Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:WOFTemp" in line 455.".
