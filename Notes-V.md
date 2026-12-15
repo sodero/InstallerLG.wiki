@@ -72,6 +72,10 @@ ViewCSV/Install ViewCSV, InstallerLG 0092bb1. Commodore's Installer ran the scri
 
 ViewTool/Install/Install-Script, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="whdload-de-games-vikingchild-novice"></a>VikingChild · Novice
+
+VikingChildHD/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="vim_8-0-i386-aros_801427-novice"></a>Vim_8.0-i386-aros_801427 · Novice
 
 Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
