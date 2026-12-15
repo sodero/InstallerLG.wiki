@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="522" viewBox="0 0 780 522" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-15 08:48</title>
-<desc id="d">Novice: 4,478 PASS, 2 FAIL, 13 N/A, 559 Unknown. Average: 1,031 PASS, 4 FAIL, 12 N/A, 4,005 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,040 Unknown. 13 tests/h (down from 17), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 08:46. Latest results: AmigaGPT_2.11.12 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:46; AmigaGPT_2.11.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:40; AmigaGPT_2.11.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:36; AmigaGPT_2.10.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:31; BootX-ff703 (version Unknown, Unknown), Novice, PASS, 2026-12-15 08:28; AmigaGPT (version 3.4.0, m68k-amigaos &gt;= 3.1; ppc-amigaos; ppc-morphos), Average, PASS, 2026-12-15 08:26; AmigaCash Professional v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:11; AmigaBackupItaCat (version 3.5, generic), Average, PASS, 2026-12-15 08:08; StormMesa_Demos5PPC (version Unknown, ppc-warpup), Novice, PASS, 2026-12-15 08:01; Amiga Client Software for Novell NetWare v1.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 07:57.</desc>
+<desc id="d">Novice: 4,478 PASS, 2 FAIL, 13 N/A, 560 Unknown. Average: 1,031 PASS, 4 FAIL, 12 N/A, 4,006 Unknown. Expert: 0 PASS, 0 FAIL, 12 N/A, 5,041 Unknown. 13 tests/h (down from 17), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-15 08:46. Latest results: AmigaGPT_2.11.12 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:46; AmigaGPT_2.11.1 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:40; AmigaGPT_2.11.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:36; AmigaGPT_2.10.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:31; BootX-ff703 (version Unknown, Unknown), Novice, PASS, 2026-12-15 08:28; AmigaGPT (version 3.4.0, m68k-amigaos &gt;= 3.1; ppc-amigaos; ppc-morphos), Average, PASS, 2026-12-15 08:26; AmigaCash Professional v1.0 (version Unknown, Unknown), Average, PASS, 2026-12-15 08:11; AmigaBackupItaCat (version 3.5, generic), Average, PASS, 2026-12-15 08:08; StormMesa_Demos5PPC (version Unknown, ppc-warpup), Novice, PASS, 2026-12-15 08:01; Amiga Client Software for Novell NetWare v1.4 (version Unknown, Unknown), Average, PASS, 2026-12-15 07:57.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -50,7 +50,7 @@
 <text x="520" y="138.5" font-size="13" text-anchor="end" class="num ink">4,478</text>
 <text x="593" y="138.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="138.5" font-size="13" text-anchor="end" class="num ink">13</text>
-<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">559</text>
+<text x="760" y="138.5" font-size="13" text-anchor="end" class="num ink">560</text>
 <text x="20" y="182.5" font-size="13" class="ink">Average</text>
 <rect x="100.0" y="164" width="68.4" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">20%</text>
@@ -61,7 +61,7 @@
 <text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">1,031</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">4</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">4,005</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">4,006</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
 <rect x="104.0" y="208" width="337.0" height="28" rx="4.0" class="UNKNOWN"/>
@@ -69,7 +69,7 @@
 <text x="520" y="226.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="593" y="226.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="226.5" font-size="13" text-anchor="end" class="num ink">12</text>
-<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">5,040</text>
+<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">5,041</text>
 <line x1="20" y1="258.5" x2="760" y2="258.5" class="rule"/>
 <text x="20.0" y="288" font-size="12" class="ink2">Result</text>
 <text x="110.3" y="288" font-size="12" class="ink2">Package</text>
