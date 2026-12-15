@@ -510,7 +510,7 @@
 | [AquaSim1_0](http://aminet.net/misc/sci/AquaSim1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-sci-aquasim1_0-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ArakAttack](http://aminet.net/driver/other/ArakAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 1.23 |
 | [ArcDir](http://aminet.net/util/dopus/ArcDir.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dopus-arcdir-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [ArcExtract1_6](http://aminet.net/util/arc/ArcExtract1_6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [Arena](http://aminet.net/game/2play/Arena.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [ArfNewsBP1](http://aminet.net/comm/tcp/ArfNewsBP1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-arfnewsbp1-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [Argue](http://aminet.net/util/sys/Argue.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.4 |
