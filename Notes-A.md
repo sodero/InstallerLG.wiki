@@ -1000,7 +1000,7 @@ AmigaInputAnywhere/Install, InstallerLG 43e727d. The only differences are icons 
 
 ### <a name="dev-lang-amilisp-novice"></a>amilisp · Novice
 
-Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources). On 43.3 the test machine ran amilisp-0.12.0/lib/quicklisp-install.lisp, a Lisp source, under both Installers: Commodore's parser refused it, InstallerLG installed nothing. N/A (the user's decision, 2026-12-13).
+Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources). On 43.3 the test machine ran the 0.12.0 archive's lib/quicklisp-install.lisp, a Lisp source, under both Installers: Commodore's parser refused it, InstallerLG installed nothing. N/A (the user's decision, 2026-12-13; again for the 0.13.0 upload, 2026-12-15).
 
 ### <a name="amoskittens-novice"></a>amoskittens · Novice
 
