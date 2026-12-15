@@ -436,6 +436,10 @@ Install ASM-One V1.48, InstallerLG 75ed5d2. Commodore's Installer ran the script
 
 Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="asm-one-v1-15-1993-03-11-the-flame-arrows-average"></a>ASM-One v1.15 (1993-03-11)(The Flame Arrows) · Average
+
+Install ASM-One V1.15, InstallerLG 43e727d. Both end alike with nothing installed.
+
 ### <a name="asm-one-v1-15-1993-03-13-the-flame-arrows-novice"></a>ASM-One v1.15 (1993-03-13)(The Flame Arrows) · Novice
 
 Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installed.
