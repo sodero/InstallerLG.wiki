@@ -4,6 +4,10 @@ Notes for the [R](R) table.
 
 RCON/Install RCON, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "RCON.guide" in line 78.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff930-rcon-novice"></a>RCON-ff930 · Novice
+
+RCON/Install RCON, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "RCON_V1.0.guide" in line 66.".
+
 ### <a name="disk-salv-rdbsalv-novice"></a>RDBSalv · Novice
 
 Uncommented naked 'else'.
