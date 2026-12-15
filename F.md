@@ -209,7 +209,7 @@
 | [fmqwk20](http://aminet.net/comm/bbs/fmqwk20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fmqwk20-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [fmt12](http://aminet.net/comm/bbs/fmt12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fmt12-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | V1.2 |
 | [fmt132](http://aminet.net/comm/bbs/fmt132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fmt132-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | V1.32 |
-| fontforge | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| fontforge | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-F#fontforge-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [format171](http://aminet.net/util/sys/format171.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | formbrod | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | foundation_patch | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
