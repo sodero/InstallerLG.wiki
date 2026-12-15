@@ -148,6 +148,7 @@
 | [gms_dev](http://aminet.net/dev/misc/gms_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-misc-gms_dev-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.1 |
 | [gms_user](http://aminet.net/dev/misc/gms_user.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2.1 |
 | [gng](http://aminet.net/comm/www/gng.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.01 |
+| gnumeric | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | Unknown | Unknown | Unknown<sup>[*](Notes-G#biz-misc-golembetademo-average)</sup> | Unknown | Unknown |
 | [goosa](http://aminet.net/dev/misc/goosa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-misc-gpatch-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 3.0 |
