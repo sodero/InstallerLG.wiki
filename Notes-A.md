@@ -1436,6 +1436,10 @@ AminetHDFind-Install/AminetHDFind-Install, InstallerLG 43e727d. Both end alike a
 
 AminetRctInstall, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetRct.yam" in line 60.".
 
+### <a name="comm-mail-aminetrct-average"></a>AminetRct · Average
+
+AminetRctInstall, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="misc-emu-amithlonupdate-novice"></a>AmithlonUpdate · Novice
 
 AmithlonUpdate/AmithlonUpdate.install, InstallerLG 45635d4. Both end alike with nothing installed.
