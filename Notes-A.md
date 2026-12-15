@@ -828,7 +828,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ### <a name="art-expression-v1-0-average"></a>Art Expression v1.0 · Average
 
-Hard-Install, InstallerLG 43e727d. Both end alike and leave the same results.
+Hard-Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 ### <a name="art-expression-v1-04-novice"></a>Art Expression v1.04 · Novice
 
