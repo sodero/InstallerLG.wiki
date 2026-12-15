@@ -74,7 +74,7 @@ ViewTool/Install/Install-Script, InstallerLG de3896e. Both end alike with nothin
 
 ### <a name="whdload-de-games-vikingchild-novice"></a>VikingChild · Novice
 
-VikingChildHD/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+VikingChildHD/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
 ### <a name="vim_8-0-i386-aros_801427-novice"></a>Vim_8.0-i386-aros_801427 · Novice
 
