@@ -612,6 +612,10 @@ show_opus5/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. 
 
 Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="skeinforge-syntax"></a>skeinforge · Syntax
+
+skeinforge/skeinforge_application/profiles/extrusion/Default/chamber.csv line 1: unexpected SYM, expecting '(' at 'Format'. (+1 more)
+
 ### <a name="comm-mail-smail2-novice"></a>smail2 · Novice
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 201.".
