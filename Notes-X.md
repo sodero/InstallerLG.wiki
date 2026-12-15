@@ -28,6 +28,10 @@ xopa/XOpa-Installation, InstallerLG 0092bb1. Commodore's Installer ran the scrip
 
 xopa/XOpa-Installation, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 15: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff806-xsearch-novice"></a>XSearch-ff806 · Novice
+
+XSearch/Install_XSearch, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XSearch" in line 73.".
+
 ### <a name="gfx-misc-xipaint4-ita-novice"></a>XiPaint4-ITA · Novice
 
 XiPaint-Italiano/Installa traduzione, InstallerLG d4ad6bc. The script copies into Work:XiPaint40, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't create directory "Work:XiPaint40/languages" in line 14.", installing nothing there; InstallerLG creates the drawer and installs (only in B Work:XiPaint40 (dir ----rwed); only in B Work:XiPaint40/languages (dir ----rwed); only in B Work:XiPaint40/languages/Aiuto (46846 bytes ----rwed); only in B Work:XiPaint40/languages/Italiano (9111 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
