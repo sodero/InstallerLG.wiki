@@ -1408,6 +1408,10 @@ Install_AmiWinUpd, InstallerLG 3705439. Both end alike with nothing installed.
 
 Install_AmiWinSASC, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-x11-amiwinsasc216-average"></a>AmiWinSASC216 · Average
+
+Install_AmiWinSASC, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-mail-amigasmail3-29-novice"></a>AmigaSmail3-29 · Novice
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.".
