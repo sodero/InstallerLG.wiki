@@ -222,7 +222,7 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 ### <a name="dev-gui-gfront11-novice"></a>gfront11 · Novice
 
-GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="text-dtp-ghostscriptinstaller-novice"></a>ghostscriptinstaller · Novice
 
