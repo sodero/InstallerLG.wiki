@@ -1064,6 +1064,10 @@ ClassAction/ClassAction.install, InstallerLG 7373e1d. Both stop at the same poin
 
 clidt/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.".
 
+### <a name="util-dtype-clidt_39-4-average"></a>clidt_39.4 · Average
+
+clidt/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/cli.datatype (2648 bytes ----rwed).
+
 ### <a name="util-dopus-clipboard-novice"></a>clipboard · Novice
 
 Clipboard/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clipboard.module" in line 149.".
