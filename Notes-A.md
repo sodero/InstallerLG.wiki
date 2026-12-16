@@ -1866,6 +1866,10 @@ MAPatch27-%3e28/Patch.install, InstallerLG 3705439. Both end alike with nothing 
 
 MAPatch28-%3e29/Patch.install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-wb-arcanoid28-29-average"></a>arcanoid28-29 · Average
+
+MAPatch28-%3e29/Patch.install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-think-as3_si-novice"></a>as3_si · Novice
 
 ASokoban3/AS3_SI.install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: (until (and (exists @default-dest) (= (fileonly @default-dest) "ASokoban")) ...) asks with (askfile (default "ASokoban")) for an installed ASokoban3 the rig does not have, and Novice takes that default again and again (Commodore's shows "Working on installation...", InstallerLG its welcome page). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
