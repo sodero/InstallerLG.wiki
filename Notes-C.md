@@ -104,6 +104,10 @@ CDVDFS/CDVDFS.Install, InstallerLG 3705439. Both finish (rc 0) but leave differe
 
 cd_mm_opus5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-cd_mm_opus5-average"></a>CD_MM_OPUS5 · Average
+
+cd_mm_opus5/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-data-cfnc-novice"></a>CFNC · Novice
 
 CFNC/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
