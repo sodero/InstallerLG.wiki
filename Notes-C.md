@@ -728,6 +728,10 @@ hw4cubic/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="dev-hwood-cubicide_hw90-average"></a>CubicIDE_HW90 · Average
+
+hw4cubic/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-cubicide_hw91-novice"></a>CubicIDE_HW91 · Novice
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
