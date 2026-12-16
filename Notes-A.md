@@ -1758,6 +1758,10 @@ akTIFF-Datatype/akDT_Install, InstallerLG e0927c1. Commodore's Installer ran the
 
 akTIFF-Datatype/akDT_Install, InstallerLG 3705439. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="misc-sci-ami2d_2_0-average"></a>ami2d_2_0 · Average
+
+ami2d_dist/Install_Ami2D, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Ami2D/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Ami2D/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-tcp-amiconnect-novice"></a>amiconnect · Novice
 
 Amiconnect/Install_Amiconnect2, InstallerLG 0092bb1. Both end alike with nothing installed.
