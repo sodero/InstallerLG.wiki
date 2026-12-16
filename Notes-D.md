@@ -408,6 +408,10 @@ DTpref40/Install, InstallerLG 3705439. The only differences are icons for a (cop
 
 Install-DirWork, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
 
+### <a name="util-dir-dw2releaseupd1-average"></a>DW2ReleaseUpd1 · Average
+
+Install-DirWork, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="text-misc-danish-novice"></a>Danish · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
