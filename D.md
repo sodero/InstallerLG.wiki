@@ -130,7 +130,7 @@
 | [DOpusXFD](http://aminet.net/util/dopus/DOpusXFD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopusxfd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [DRAFU](http://aminet.net/misc/math/DRAFU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DRemind](http://aminet.net/util/time/DRemind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 1.72 (Prefs Ed v2.72) |
-| [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1 |
+| [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1 |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 4.0 |
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 0.94 |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-dw2releaseupd1-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
