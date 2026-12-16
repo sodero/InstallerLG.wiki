@@ -285,7 +285,7 @@
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-clipboard-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 5.6 (09/04/2000) |
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnet4demo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnet4demo-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cnet5demo](http://aminet.net/comm/cnet/cnet5demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnmp_10b-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | Unknown | Unknown | PASS<br><sub>2018-10-25</sub> | Unknown | Unknown |
