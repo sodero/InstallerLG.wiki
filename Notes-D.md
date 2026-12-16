@@ -548,6 +548,10 @@ Update, InstallerLG 3705439. Both end alike with nothing installed.
 
 Editor1.6/InstallEditor, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondedit1_6-average"></a>DiamondEdit1_6 · Average
+
+Editor1.6/InstallEditor, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondgfx1_1-novice"></a>DiamondGfx1_1 · Novice
 
 Gfx1.1/InstallGfx, InstallerLG d4ad6bc. Both end alike with nothing installed.
