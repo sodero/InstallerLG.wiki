@@ -122,7 +122,7 @@
 | [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#comm-tcp-bitskim-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-B#comm-tcp-bitskim-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.3 |
 | bitskim.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#bitskim-os3-0-1-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#bitskim-os3-0-1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | bitskim.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#bitskim-os3-0-2-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#bitskim-os3-0-2-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [blitz](http://aminet.net/dev/lib/blitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#dev-lib-blitz-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 0.8 |
+| [blitz](http://aminet.net/dev/lib/blitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#dev-lib-blitz-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#dev-lib-blitz-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.8 |
 | [blizzard2060systemdisk](http://aminet.net/driver/other/blizzard2060systemdisk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 43.1 (05.02.1998) |
 | blobwars_upd | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-B#blobwars_upd-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0.0 |

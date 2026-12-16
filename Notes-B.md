@@ -464,6 +464,10 @@ BitSkim/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 Blitz-0.8/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "SDK:Local/clib2/include/" in line 62.".
 
+### <a name="dev-lib-blitz-average"></a>blitz · Average
+
+Blitz-0.8/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="blobwars_upd-novice"></a>blobwars_upd · Novice
 
 Blobwars Update/BlobwarsUpdater, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
