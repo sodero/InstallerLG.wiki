@@ -292,7 +292,7 @@
 | AsimCDFS v3.4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-4-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-4-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | AsimCDFS v3.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-5-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-5-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | AsimCDFS v3.6 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| AsimCDFS v3.6b | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6b-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| AsimCDFS v3.6b | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6b-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6b-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | AsimCDFS v3.6c | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-6c-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | AsimCDFS v3.7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-7-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | AsimCDFS v3.9 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#asimcdfs-v3-9-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
