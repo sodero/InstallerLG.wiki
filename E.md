@@ -56,7 +56,7 @@
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 1.9 |
 | [EasyFR22](http://aminet.net/comm/fido/EasyFR22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-22</sub> | Unknown | Unknown |
 | EasyLedgers 2 rev C1.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#easyledgers-2-rev-c1-05-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| EasyLife v1.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#easylife-v1-10-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| EasyLife v1.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#easylife-v1-10-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#easylife-v1-10-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [EasyPLUGINs](http://aminet.net/dev/e/EasyPLUGINs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-easyplugins-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [EasyPatch140a](http://aminet.net/util/cdity/EasyPatch140a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.40 |
 | [EasyPrint](http://aminet.net/gfx/misc/EasyPrint.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 2.28 |
