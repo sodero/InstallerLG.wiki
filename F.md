@@ -1,7 +1,7 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | [F-BaseV2_40](http://aminet.net/biz/dbase/F-BaseV2_40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.40 |
-| [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
+| [F-BenchV1_0](http://aminet.net/util/wb/F-BenchV1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [F-BenchV2_00](http://aminet.net/util/wb/F-BenchV2_00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.00 |
 | [F123_DEV](http://aminet.net/comm/bbs/F123_DEV.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-f123_dev-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [F123_INS](http://aminet.net/comm/bbs/F123_INS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-f123_ins-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
