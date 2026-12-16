@@ -4,6 +4,10 @@ Notes for the [F](F) table.
 
 INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-bbs-f123_dev-average"></a>F123_DEV · Average
+
+INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-f123_ins-novice"></a>F123_INS · Novice
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
