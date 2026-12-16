@@ -1540,6 +1540,10 @@ AntyDresiarz1/FULL_SOURCE_CODE/AntyDresiarz1-1/Instalacja, InstallerLG 75ed5d2. 
 
 AntyDresiarz1/FULL_SOURCE_CODE/AntyDresiarz1-1/Instalacja, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="dev-blitz-antydresiarz2s-average"></a>AntyDresiarz2s · Average
+
+AntyDresiarz2/AntyDresiarz/Instalacja, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="comm-www-apache_1-3-33_os4-novice"></a>Apache_1.3.33_OS4 · Novice
 
 Apache-1.3.33_php5/Install_Apache, InstallerLG 45635d4. Both end alike with nothing installed.
