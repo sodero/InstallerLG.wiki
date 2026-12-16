@@ -157,7 +157,7 @@
 | [MagicSelV1_80](http://aminet.net/util/boot/MagicSelV1_80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [MagnifiCAD12](http://aminet.net/gfx/edit/MagnifiCAD12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-magnificad12-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [Magnum_Opus31a](http://aminet.net/util/dopus/Magnum_Opus31a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-dopus-magnum_opus31a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.1a |
-| [Magyar](http://aminet.net/util/sys/Magyar.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.2 |
+| [Magyar](http://aminet.net/util/sys/Magyar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-sys-magyar-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | 1.2 |
 | [MahjonggTiles](http://aminet.net/game/think/MahjonggTiles.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 (27.08.01) |
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-maildemon4_11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
