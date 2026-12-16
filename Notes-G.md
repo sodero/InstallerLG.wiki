@@ -8,6 +8,10 @@ GALer21/Install, InstallerLG 43e727d. The only differences are icons for a (copy
 
 Cookie/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-blank-gbcookie-average"></a>GBCookie · Average
+
+Cookie/Install, InstallerLG c1dbe55. Both end alike and leave the same results.
+
 ### <a name="util-blank-gblvshuf-novice"></a>GBLvshuf · Novice
 
 LivingShuffle/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
