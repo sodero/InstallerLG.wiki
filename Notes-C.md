@@ -64,6 +64,10 @@ ModemUpdate_CanDo/InstallPatch, InstallerLG 3705439. Both end alike with nothing
 
 CD32/Make HD Startup, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="cd32-emulator-average"></a>CD32-Emulator · Average
+
+CD32/Make HD Startup, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-cdcat30pl-novice"></a>CDCat30PL · Novice
 
 cdcat3.0pl/Instalacja, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "cdcat.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/cdcat.catalog (12656 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
