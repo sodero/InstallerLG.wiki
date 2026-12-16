@@ -48,6 +48,10 @@ GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG c1dbe55. Both end alike with 
 
 ged-phrasecomp/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
 
+### <a name="text-edit-ged-phrcmp1-4-average"></a>GED-PhrCmp1.4 · Average
+
+ged-phrasecomp/Install, InstallerLG c1dbe55. Both end alike with nothing installed.
+
 ### <a name="text-edit-ged_hexedit-novice"></a>GED_Hexedit · Novice
 
 envHEX15/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
