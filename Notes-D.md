@@ -850,6 +850,10 @@ Install dCN!ViewLog v1.o, InstallerLG 2e47acd. Both end alike with nothing insta
 
 dCN!mULTiTOP/Install dCN!mULTiTOP, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 122.".
 
+### <a name="comm-bbs-dcn_mt20-average"></a>dCN_MT20 · Average
+
+dCN!mULTiTOP/Install dCN!mULTiTOP, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-dcn_z20-novice"></a>dCN_Z20 · Novice
 
 dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 102.".
