@@ -283,7 +283,7 @@
 | [d_new310](http://aminet.net/comm/bbs/d_new310.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-d_new310-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [d_top10](http://aminet.net/comm/bbs/d_top10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-d_top10-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [d_who120](http://aminet.net/comm/bbs/d_who120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-d_who120-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [dad_pub](http://aminet.net/util/app/dad_pub.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [dad_pub](http://aminet.net/util/app/dad_pub.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [dada](http://aminet.net/game/board/dada.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | Unknown |
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-darkseedhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 2.1 (12.07.1999) |
