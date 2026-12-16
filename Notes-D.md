@@ -946,6 +946,10 @@ dfadt/Install-DFADT, InstallerLG 3705439. Both end alike and leave the same resu
 
 dfb/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.".
 
+### <a name="comm-maxs-dfbv13-average"></a>dfbv13 · Average
+
+dfb/install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-role-dma043-novice"></a>dma043 · Novice
 
 DMA/Install, InstallerLG 570290d. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
