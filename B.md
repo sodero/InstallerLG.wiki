@@ -7,7 +7,7 @@
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_040_pch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_040_pch-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_060_pch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_060_pch-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BExchange12](http://aminet.net/util/cdity/BExchange12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | Unknown |
-| [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-misc-bflocalizer-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
+| [BFLocalizer](http://aminet.net/util/misc/BFLocalizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-misc-bflocalizer-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-B#util-misc-bflocalizer-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [BGUI12](http://aminet.net/dev/gui/BGUI12.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown |
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-amiex-bk-ss153-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
