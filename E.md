@@ -144,7 +144,7 @@
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-sys-extrainfo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.1 |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#text-misc-enote1-4pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
-| eTeacher angielski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| eTeacher angielski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-edu-eteacherde-upd-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Release 2 |
 | [eTeacherPL5.50](http://aminet.net/misc/edu/eTeacherPL5.50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-edu-eteacherpl5-50-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 5.50 |
 | [e_money_110](http://aminet.net/biz/misc/e_money_110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-21</sub> | Unknown | 1.10 |
