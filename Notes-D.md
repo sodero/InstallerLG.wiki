@@ -470,7 +470,7 @@ DayDream/InstallDD, InstallerLG 0092bb1. Both finish (rc 0) but leave different 
 
 ### <a name="comm-bbs-daydreambbs-average"></a>DayDreamBBS · Average
 
-DayDream/InstallDD, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes).
+DayDream/InstallDD, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes). Cause, as at Novice: the differing files are written by the package's own program, which the script starts, not by the installer. Counted as PASS: files written by programs (the rule of 2026-12-09; the user, 2026-12-16).
 
 ### <a name="comm-ambos-ddiz-novice"></a>Ddiz · Novice
 
