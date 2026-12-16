@@ -157,7 +157,7 @@
 | [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 0.76 |
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | Unknown |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | 1.32 |
-| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.2 |
+| [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#comm-fido-crashtick-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.2 |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.93 |
 | [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.92 |
