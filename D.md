@@ -197,7 +197,7 @@
 | Digital Sound Studio v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Digital Universe v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [DigitalImageD](http://aminet.net/gfx/edit/DigitalImageD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-digitalimaged-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#gfx-edit-digitalimaged-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-dir2html1-1pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
+| [Dir2HTML1.1PL](http://aminet.net/util/dir/Dir2HTML1.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-dir2html1-1pl-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-D#util-dir-dir2html1-1pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [DirSSCompareItaCat](http://aminet.net/text/misc/DirSSCompareItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.2 |
 | [DirScanner29PL](http://aminet.net/util/wb/DirScanner29PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-wb-dirscanner29pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
 | [DirSize](http://aminet.net/util/cli/DirSize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.7 |
