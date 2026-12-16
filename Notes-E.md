@@ -368,6 +368,10 @@ enigmaii_project/enigmaii_install_script, InstallerLG 3705439. Both end alike wi
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-net-envoy20patch1-average"></a>Envoy20Patch1 · Average
+
+Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-net-envoy3_1update-novice"></a>Envoy3_1Update · Novice
 
 EnvoyUpdate3.1/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

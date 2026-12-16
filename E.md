@@ -102,7 +102,7 @@
 | [EngClock86](http://aminet.net/util/time/EngClock86.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-E#util-time-engclock86-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Enigma II Project | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#enigma-ii-project-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#enigma-ii-project-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Envman](http://aminet.net/util/wb/Envman.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-net-envoy20patch1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [Envoy20Patch1](http://aminet.net/comm/net/Envoy20Patch1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-net-envoy20patch1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#comm-net-envoy20patch1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Envoy3_1Update](http://aminet.net/comm/net/Envoy3_1Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-net-envoy3_1update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [EnvoyARexx10](http://aminet.net/comm/net/EnvoyARexx10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
