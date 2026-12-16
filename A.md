@@ -579,7 +579,7 @@
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 4.6 |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akfaxx-dt-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#util-dtype-akfaxx-dt-average)</sup><br><sub>2026-12-16</sub> | Unknown | 45.65 |
 | [akGIF-dt](http://aminet.net/util/dtype/akGIF-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akgif-dt-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#util-dtype-akgif-dt-average)</sup><br><sub>2026-12-16</sub> | Unknown | 45.95 |
-| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akjfif-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 45.95 |
+| [akJFIF-dt](http://aminet.net/util/dtype/akJFIF-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akjfif-dt-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#util-dtype-akjfif-dt-average)</sup><br><sub>2026-12-16</sub> | Unknown | 45.95 |
 | [akLJPG-dt](http://aminet.net/util/dtype/akLJPG-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akljpg-dt-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 45.70 |
 | [akMUIPrefs](http://aminet.net/util/dtype/akMUIPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [akNAIL-dt](http://aminet.net/util/dtype/akNAIL-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aknail-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 45.70 |
