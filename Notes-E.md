@@ -488,6 +488,10 @@ EasyTAG-2.1.8r2/Install, InstallerLG 43e727d. Both end alike with nothing instal
 
 sanaII/Install-EB920, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "EB920_SANAII:devs_i2/eb920.device" in line 147.".
 
+### <a name="driver-net-eb920-sanaii-average"></a>eb920-sanaII · Average
+
+sanaII/Install-EB920, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="util-cdity-edgesnap-novice"></a>edgesnap · Novice
 
 EdgeSnap/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
