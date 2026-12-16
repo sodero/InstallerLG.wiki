@@ -292,6 +292,10 @@ BootController/Install, InstallerLG 3705439. Both end alike and leave the same r
 
 BootDock/Install-BootDock, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Wollen Sie BootDock im Verzeichnis System:Tools/BootDock installiert bekommen?", whose buttons (Ja, weitermachen; Nein, neu wählen) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-092212-pkg-commodore and 20261210-092617-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="util-boot-bootdockv2-06-average"></a>BootDockV2.06 · Average
+
+BootDock/Install-BootDock, InstallerLG 3705439. Commodore's Installer ran the script with line 525: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Tools/BootDock.info (content 628 -> 1233 bytes); changed System:Tools/BootDock/Bonbons.info (content 628 -> 1233 bytes); changed System:Tools/BootDock/Bonbons/Bonbons.info (content 628 -> 1544 bytes); changed System:Tools/BootDock/Bootdateien.info (content 628 -> 1233 bytes); changed System:Tools/BootDock/Bootdateien/Workbench-Startup.info (content 544 -> 1544 bytes); changed System:Tools/BootDock/BootDock.guide.info (content 1398 -> 1460 bytes); changed System:Tools/BootDock/BootDock.info (content 1076 -> 1748 bytes).
+
 ### <a name="util-boot-bootdock_v2-novice"></a>BootDock_V2 · Novice
 
 Install/Install-BootDock, InstallerLG 43e727d. Commodore's Installer ran the script with line 258: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
