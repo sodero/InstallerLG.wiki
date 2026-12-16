@@ -188,6 +188,10 @@ GeoWorld-Update2/Install, InstallerLG c1dbe55. The script copies into Work:GeoWo
 
 GeoWorld_Update/Install_V1.05, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="misc-edu-geoworld-upd04-average"></a>GeoWorld-Upd04 · Average
+
+GeoWorld_Update/Install_V1.05, InstallerLG c1dbe55. Both end alike with nothing installed.
+
 ### <a name="misc-edu-geoworld-upd05-novice"></a>GeoWorld-Upd05 · Novice
 
 GeoWorld_V1.08/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
