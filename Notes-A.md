@@ -1782,6 +1782,10 @@ AmIndex/Install, InstallerLG 3705439. Both finish (rc 0) but leave different res
 
 AmIRC_35/Install_AmIRC, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 346.".
 
+### <a name="comm-irc-amirc-average"></a>amirc · Average
+
+AmIRC_35/Install_AmIRC, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-irc-amirsay-novice"></a>amirsay · Novice
 
 AmIRSay/Install_AmIRSay, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
