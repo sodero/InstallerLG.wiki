@@ -301,6 +301,6 @@
 | [crossdos606](http://aminet.net/disk/misc/crossdos606.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ctask11](http://aminet.net/util/cli/ctask11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-cli-ctask11-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown |
 | [cvs-bin](http://aminet.net/dev/gg/cvs-bin.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | 1.9.16 |
-| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-misc-cyberg12-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [cyberg12](http://aminet.net/game/misc/cyberg12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-misc-cyberg12-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cybergl3912usr](http://aminet.net/driver/video/cybergl3912usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 39.12 |
 | [cyclone133a](http://aminet.net/comm/fido/cyclone133a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-22</sub> | Unknown | 1.33a |
