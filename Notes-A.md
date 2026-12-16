@@ -966,6 +966,10 @@ Both Installers stop at the same point and leave the same disk: the package's ow
 
 Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
 
+### <a name="asimcdfs-v3-9-average"></a>AsimCDFS v3.9 · Average
+
+Both Installers stop at the same point and leave the same disk: the package's own tool for finding the CD-ROM drive, which the script starts, waits in front of both for a drive to be chosen, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff913-assignprefs-novice"></a>AssignPrefs-ff913 · Novice
 
 AssignPrefs/install assignprefs, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
