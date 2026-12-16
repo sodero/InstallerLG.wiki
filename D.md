@@ -139,7 +139,7 @@
 | [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#util-arc-dauudir111-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.11 |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.1 |
-| [Danish](http://aminet.net/text/misc/Danish.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#text-misc-danish-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
+| [Danish](http://aminet.net/text/misc/Danish.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#text-misc-danish-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#text-misc-danish-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.1 |
 | [DataChrome](http://aminet.net/gfx/misc/DataChrome.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [DataM_II](http://aminet.net/biz/spread/DataM_II.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-spread-datam_ii-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 0.12 beta |
 | [DataSAT-E](http://aminet.net/biz/dbase/DataSAT-E.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-datasat-e-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
