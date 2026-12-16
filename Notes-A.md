@@ -1610,6 +1610,10 @@ ArtStudioPatch/Install_ArtStudio, InstallerLG 43e727d. Both end alike with nothi
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-wb-assignlist-average"></a>AssignList · Average
+
+AssignList/Install/Install, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="util-boot-assignprefs-average"></a>AssignPrefs · Average
 
 assignprefs/install assignprefs, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
