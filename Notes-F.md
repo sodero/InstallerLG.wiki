@@ -444,6 +444,10 @@ Install FamCon 3.5a demo, InstallerLG 7c4dce4. Commodore's Installer 43.3 does n
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG d6bb9f9. Both end alike and leave the same results.
 
+### <a name="gfx-edit-fantasticdrupd-average"></a>FantasticDrUpd · Average
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="gfx-edit-fantasticdream-novice"></a>FantasticDream · Novice
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e90b872. Both end alike and leave the same results.
