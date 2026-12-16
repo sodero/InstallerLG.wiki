@@ -36,6 +36,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 DC-Update/Update-DC, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="game-misc-dcupdate1-2-average"></a>DCUpdate1.2 · Average
+
+DC-Update/Update-DC, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ddaemonkey-novice"></a>DDaemonKey · Novice
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
