@@ -57,7 +57,7 @@
 | DePack! v38.893 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Dear Diary 3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.5 |
-| DefBrowser.OS3.1.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| DefBrowser.OS3.1.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Delitracker v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Deluxe Music II v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Deluxe Music II v2.0 1993 Eletronics Arts Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
