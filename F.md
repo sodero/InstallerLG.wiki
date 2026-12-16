@@ -185,7 +185,7 @@
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 36.10 |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-gcc-f2c-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-F#dev-gcc-f2c-average)</sup><br><sub>2026-12-16</sub> | Unknown | 20050501 |
 | [fGRAAL2A](http://aminet.net/game/role/fGRAAL2A.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-role-fgraal2a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [facts](http://aminet.net/comm/tcp/facts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 5.10 |
+| [facts](http://aminet.net/comm/tcp/facts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#comm-tcp-facts-average)</sup><br><sub>2026-12-16</sub> | Unknown | 5.10 |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_develop-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_install-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | fat95.v20261115.OS3.20261115 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
