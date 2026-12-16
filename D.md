@@ -288,7 +288,7 @@
 | [darkseedhd](http://aminet.net/game/patch/darkseedhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-darkseedhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [datagi21pd](http://aminet.net/biz/dbase/datagi21pd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 2.1 (12.07.1999) |
 | [dc-mp3r2](http://aminet.net/mus/play/dc-mp3r2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#mus-play-dc-mp3r2-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#mus-play-dc-mp3r2-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcall105-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [dcall105](http://aminet.net/comm/bbs/dcall105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcall105-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcall105-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_nu15-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | v1.5 |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcsxm100-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.00 |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-ddbbs130b4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.30 beta 4 |
