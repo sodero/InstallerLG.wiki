@@ -72,6 +72,10 @@ Both stop at the same point and leave the same results: as in ASDG's CygnusEd sc
 
 Install-DeluxeMusic, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="deluxe-music-ii-v2-0-1993-eletronics-arts-disk-1-of-2-program-average"></a>Deluxe Music II v2.0 1993 Eletronics Arts Disk 1 of 2 Program · Average
+
+Install-DeluxeMusic, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="deluxe-paint-iv-v4-61-update-syntax"></a>Deluxe Paint IV v4.61 Update · Syntax
 
 Install-Patch.dt line 228: a backslash stands alone outside a string, which the parser of the Commodore Installer 43.3 rejects too ("unexpected character"), so neither installer can run that script. Install-Patch.fr line 139: a quote inside the text of a (prompt) is not escaped, so the string ends early and a keyword name that follows is read as a value. The parser of the Commodore Installer 43.3 rejects the script too ("Can't use statement/parameter/function as data"), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
