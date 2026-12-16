@@ -1810,6 +1810,10 @@ AMIS_HTML/Install, InstallerLG 65fa058. Both end alike with nothing installed. C
 
 AMIPopUp/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PrepMail" in line 256.".
 
+### <a name="comm-misc-ampop140-average"></a>ampop140 · Average
+
+AMIPopUp/INSTALL, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="comm-tcp-amtalk-novice"></a>amtalk · Novice
 
 AmTalk-23/Install_AmTalk-2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmTalk-2" in line 249.".
