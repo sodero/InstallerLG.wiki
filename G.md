@@ -6,7 +6,7 @@
 | [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-blank-gblvshuf-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.2 |
 | [GBSnwplt](http://aminet.net/util/blank/GBSnwplt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-blank-gbsnwplt-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.8 |
 | [GBlanker36](http://aminet.net/util/blank/GBlanker36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
-| [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [GBlanker36_020](http://aminet.net/util/blank/GBlanker36_020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GCBAdresse3_08](http://aminet.net/biz/dbase/GCBAdresse3_08.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [GCBDruckV1.00](http://aminet.net/text/print/GCBDruckV1.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | Unknown |
 | [GCBNotizV4.00](http://aminet.net/biz/dbase/GCBNotizV4.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
