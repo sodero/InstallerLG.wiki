@@ -690,6 +690,10 @@ AmiNotis/Install, InstallerLG 3705439. Both end alike and leave the same results
 
 AmiOwnCloud/Install-AmiOwnCloud, InstallerLG 7373e1d. Both stop at the same point: the script starts the package's settings program, whose window waits for its user, and both time out there with the same files on disk (6 changes, no difference). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
 
+### <a name="amiowncloud-os3-0-10-average"></a>AmiOwnCloud.OS3.0.10 · Average
+
+Both Installers stop at the same point and leave the same disk: the package's own settings program, which the script starts, waits in front of both for its settings to be entered and saved, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="comm-net-amirocket-novice"></a>AmiRocket · Novice
 
 AmiRocket/Install, InstallerLG de3896e. Both end alike with nothing installed.
