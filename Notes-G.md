@@ -140,6 +140,10 @@ gedeiffel/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 gedinstaller/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="text-edit-gedinstaller-average"></a>GedInstaller · Average
+
+gedinstaller/Install, InstallerLG c1dbe55. Both end alike with nothing installed.
+
 ### <a name="game-demo-geneticspecies_demo4-novice"></a>GeneticSpecies_Demo4 · Novice
 
 This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): Genetics/AHI/Install AHI, Genetics/RTG/Install_Rtgmaster. The cell is PASS only when every one is PASS.
