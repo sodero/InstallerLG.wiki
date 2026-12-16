@@ -628,7 +628,7 @@
 | [as3_si](http://aminet.net/game/think/as3_si.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-think-as3_si-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [ascii_hdtc](http://aminet.net/util/dtype/ascii_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-ascii_hdtc-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 40.6 |
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.0 |
-| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | FAIL<sup>[*](Notes-A#util-libs-asl_v42-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [assmas](http://aminet.net/util/wb/assmas.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 2.1a |
 | [astart](http://aminet.net/util/boot/astart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.21 |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-aswpop12a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |

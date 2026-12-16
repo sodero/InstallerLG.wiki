@@ -1880,6 +1880,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-libs-asl_v42-0-average"></a>asl_v42.0 · Average
+
+asl_v42.0/Install/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/.info (2811 bytes ----rwed); only in B RAM:T/ZMJ5AI.0000 (0 bytes ----rw-d); only in A RAM:T/ZZY1AI.0000 (0 bytes ----rw-d).
+
 ### <a name="comm-tcp-aswpop12a-novice"></a>aswpop12a · Novice
 
 Installer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:aswpop" in line 32.".
