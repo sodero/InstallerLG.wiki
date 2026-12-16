@@ -768,6 +768,10 @@ INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="comm-bbs-fame_install-average"></a>fame_install · Average
+
+INSTALL, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="disk-bakup-fback-novice"></a>fback · Novice
 
 fback-dist/Install_Fback, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 0) -> (user 0); line 25: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
