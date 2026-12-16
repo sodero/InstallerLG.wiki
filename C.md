@@ -122,7 +122,7 @@
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-cdity-cliptool38_1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#util-cdity-cliptool38_1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-cdity-clipper-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.01 |
-| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-clipper_awnp-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4.4 (05/02/00) |
+| [Clipper_AWNP](http://aminet.net/util/wb/Clipper_AWNP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-clipper_awnp-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#util-wb-clipper_awnp-average)</sup><br><sub>2026-12-16</sub> | Unknown | 4.4 (05/02/00) |
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnet305c_d1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
