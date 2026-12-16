@@ -600,6 +600,10 @@ EMUTools/Install, InstallerLG 3705439. Both finish (rc 0) but leave different re
 
 Encounter/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-encounterwhd-average"></a>encounterwhd · Average
+
+Encounter/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="text-edit-envsof21-novice"></a>envSOF21 · Novice
 
 envsof21/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
