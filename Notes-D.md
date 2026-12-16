@@ -196,6 +196,10 @@ DITO/Install, InstallerLG 3705439. Both finish (rc 0) but leave different result
 
 DITOdev/Install_Includes, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Include:" in line 26.".
 
+### <a name="misc-edu-ditodev-average"></a>DITOdev · Average
+
+DITOdev/Install_Includes, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-dlg-dlg1_27-novice"></a>DLG1_27 · Novice
 
 DLG_1_27/Install_DLG, InstallerLG 7c4dce4. Both end alike with nothing installed.
