@@ -400,6 +400,10 @@ Envoy_FR/Install_Catalog, InstallerLG 3705439. The script copies into System:Loc
 
 lexikon/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-misc-epiclexikonpa-average"></a>EpicLexikonPa · Average
+
+lexikon/Install, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="misc-math-eqed-novice"></a>EqEd · Novice
 
 EqEd/Install EqEd, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Utopia-Regular" in line 139.".
