@@ -637,7 +637,7 @@
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | Unknown |
 | [autostart](http://aminet.net/disk/misc/autostart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 2.0 |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4.1 |
+| [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 4.1 |
 | avibe_coder | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [aview](http://aminet.net/util/misc/aview.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
