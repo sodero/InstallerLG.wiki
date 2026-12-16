@@ -97,7 +97,7 @@
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg_disk1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg_disk1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DMODP35b](http://aminet.net/mus/play/DMODP35b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#mus-play-dmodp35b-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#mus-play-dmodp35b-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DMS2HDItaCat](http://aminet.net/util/arc/DMS2HDItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 1.2 |
-| [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-arc-dms2hd_pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-arc-dms2hd_pl-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#util-arc-dms2hd_pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-arc-dmsii_v1-0-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.0 |
 | [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.4ß |
