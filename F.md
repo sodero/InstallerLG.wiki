@@ -109,7 +109,7 @@
 | Final Calc v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Final Copy II r1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-copy-ii-r1-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-F#final-copy-ii-r1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Final Copy II r1 1992 SoftWood Disk 2 of 3 program | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-copy-ii-r1-1992-softwood-disk-2-of-3-program-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| Final Copy v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Final Copy v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-F#final-copy-v1-2-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Final Data r1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Final Data r1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Final Data r2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-data-r2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |

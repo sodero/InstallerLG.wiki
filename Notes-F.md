@@ -536,6 +536,10 @@ WB_1.3.3_Update/WB_1.3_Update, InstallerLG 3705439. Both end alike with nothing 
 
 Both stop at the same point and leave the same results (the same 21 files and drawers, alike in both): the script asks with (askdisk) for the program's system disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="final-copy-v1-2-average"></a>Final Copy v1.2 · Average
+
+HD_Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="final-data-r1-novice"></a>Final Data r1 · Novice
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
