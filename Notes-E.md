@@ -28,6 +28,10 @@ EDPatchDiskDeu/Install_ElasticDreams, InstallerLG 3705439. Both end alike with n
 
 EDPatchDiskEng/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="gfx-edit-edpatcheng-average"></a>EDPatchEng · Average
+
+EDPatchDiskEng/Install_ElasticDreams, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="egs-spectrum-software-110-24-v6-5-novice"></a>EGS Spectrum Software 110-24 v6.5 · Novice
 
 Both stop at the same point and leave the same results (the same 294 files and drawers, alike in both): the script asks with (askdisk) for the set's third disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
