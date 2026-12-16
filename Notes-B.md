@@ -140,6 +140,10 @@ battleduel1.7pl/Install, InstallerLG 3705439. The script copies into System:Loca
 
 Beam68/Install, InstallerLG 0a72954. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5696 -> 5696 bytes). Cause: Beam68.index is written by Beam68 itself, which the script starts at the end, and both hold the same entries; only SYS:System/MUI/Libs comes before SYS:System/MUI/Docs in InstallerLG's, on every run. Most likely the rig, not the Installer: FS-UAE lists a host directory partly in the order the Amiga looked things up, and InstallerLG, a MUI program, loads its classes from MUI:Libs/mui first. Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
 
+### <a name="util-wb-beam68-average"></a>Beam68 · Average
+
+Beam68/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 15355 -> 15355 bytes).
+
 ### <a name="beam68-0-1-os3-novice"></a>Beam68-0.1.OS3 · Novice
 
 Beam68/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5439 -> 5439 bytes). Cause: the Beam68.index files are written by Beam68 itself, which the script starts at the end, not by the installer, as in Beam68 (PASS, 2026-12-09). Counted as PASS (the user's decision, 2026-12-12).
