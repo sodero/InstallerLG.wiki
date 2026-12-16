@@ -436,6 +436,10 @@ DataM_II/Install/DataM_II.install, InstallerLG 3705439. Both finish (rc 0) but l
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 36.".
 
+### <a name="biz-dbase-datasat-e-average"></a>DataSAT-E · Average
+
+Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-datasatpro-r-novice"></a>DataSATPro-r · Novice
 
 DataSAT-Pro-1.1/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
