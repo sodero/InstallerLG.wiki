@@ -516,6 +516,10 @@ EdgeSnap/Install.script, InstallerLG 3705439. Cannot be compared on the rig: an 
 
 EdgeSnap/Install.script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="edgesnap-aarch64-aros-0-53-average"></a>edgesnap.aarch64-aros.0.53 · Average
+
+EdgeSnap/Install.script, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="edgesnap-aarch64-aros-0-54-novice"></a>edgesnap.aarch64-aros.0.54 · Novice
 
 EdgeSnap/Install.script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
