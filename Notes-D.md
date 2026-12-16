@@ -204,6 +204,10 @@ DITOdev/Install_Includes, InstallerLG 3705439. Both end alike with nothing insta
 
 DLG_1_27/Install_DLG, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-dlg-dlg1_27-average"></a>DLG1_27 · Average
+
+DLG_1_27/Install_DLG, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-dlg-dlg_disk1-novice"></a>DLG_Disk1 · Novice
 
 Disk1/Install_DLG, InstallerLG 7c4dce4. Both end alike and leave the same results.
