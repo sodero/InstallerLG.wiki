@@ -760,6 +760,10 @@ facts-distrib/Install, InstallerLG 3705439. The only differences are icons for a
 
 INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-bbs-fame_develop-average"></a>fame_develop · Average
+
+INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-fame_install-novice"></a>fame_install · Novice
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
