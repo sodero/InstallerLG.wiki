@@ -65,7 +65,7 @@
 | Camouflage v1.28 Basic | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Camouflage v1.35 Basic | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CanDo v2.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| CanDo v2.01 (1992-09)(Inovatronics) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-01-1992-09-inovatronics-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| CanDo v2.01 (1992-09)(Inovatronics) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-01-1992-09-inovatronics-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#cando-v2-01-1992-09-inovatronics-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CanDo v2.01 (1992-09)(Inovatronics)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-01-1992-09-inovatronics-de-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CanDo v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-03-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CanDo v2.51 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-51-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
