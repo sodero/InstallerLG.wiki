@@ -620,7 +620,7 @@
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-play-aplay222-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
-| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [apurify_v1.5](http://aminet.net/dev/debug/apurify_v1.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [arcanoid26-27](http://aminet.net/game/wb/arcanoid26-27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-wb-arcanoid26-27-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2.6 |
 | [arcanoid27-28](http://aminet.net/game/wb/arcanoid27-28.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-wb-arcanoid27-28-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2.8 |
 | [arcanoid28-29](http://aminet.net/game/wb/arcanoid28-29.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-wb-arcanoid28-29-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2.9 |
