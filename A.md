@@ -588,7 +588,7 @@
 | [akSVG-dt](http://aminet.net/util/dtype/akSVG-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aksvg-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 45.91 |
 | [akTIFF-dt](http://aminet.net/util/dtype/akTIFF-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-aktiff-dt-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 45.96 |
 | [als_lib](http://aminet.net/util/libs/als_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 6.33 |
-| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.001 |
+| [am1.001_base](http://aminet.net/util/moni/am1.001_base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.001 |
 | [ami2d_2_0](http://aminet.net/misc/sci/ami2d_2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [amiag13](http://aminet.net/misc/kids/amiag13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
