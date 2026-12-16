@@ -245,7 +245,7 @@
 | [fw4030r4](http://aminet.net/text/fwrit/fw4030r4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw4030r4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [fw5030r1](http://aminet.net/text/fwrit/fw5030r1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [fw5030r2](http://aminet.net/text/fwrit/fw5030r2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r2-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r2-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [fw5030r3](http://aminet.net/text/fwrit/fw5030r3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r3-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r3-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [fw5030r4](http://aminet.net/text/fwrit/fw5030r4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r4-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [fw5030r5](http://aminet.net/text/fwrit/fw5030r5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r5-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [fw5030r6](http://aminet.net/text/fwrit/fw5030r6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw5030r6-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
