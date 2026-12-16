@@ -130,7 +130,7 @@
 | [blockquest-mos-tinygl](http://aminet.net/game/misc/blockquest-mos-tinygl.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.1.0 |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#misc-math-bluepol-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.0ß |
-| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [bomb20](http://aminet.net/comm/mail/bomb20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [bonk_dt](http://aminet.net/util/dtype/bonk_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.2 |
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-boulderkithd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
