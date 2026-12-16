@@ -476,6 +476,10 @@ eTeacher-GermanManualUpd/UpdateETeacher_DEHandbook, InstallerLG 3705439. Both en
 
 eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-edu-eteacherpl5-50-average"></a>eTeacherPL5.50 · Average
+
+eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="easytag-novice"></a>easytag · Novice
 
 EasyTAG-2.1.8r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
