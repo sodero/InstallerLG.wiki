@@ -184,7 +184,7 @@
 | [etherbridge](http://aminet.net/driver/net/etherbridge.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#driver-net-etherbridge-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 2.01 |
 | [euph0ria-1.2](http://aminet.net/mus/play/euph0ria-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-euph0ria-1-2-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.2 |
 | [event12](http://aminet.net/util/cdity/event12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-cdity-event12-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | Unknown |
-| [evo](http://aminet.net/dev/e/evo.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.10.0 |
+| [evo](http://aminet.net/dev/e/evo.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.10.0 |
 | [ex121kdemo](http://aminet.net/comm/bbs/ex121kdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-bbs-ex121kdemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [exec-hdl37.1](http://aminet.net/disk/misc/exec-hdl37.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
