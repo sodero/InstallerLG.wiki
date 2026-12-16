@@ -276,6 +276,10 @@ Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 Install, InstallerLG 9493985. Both stop at the same point and leave the same results: the 342 files and drawers from the first disk, alike in both. At 60% the script asks with (askdisk) for CanDo's second disk, which this row does not have (it is disk 1 of 4; the other disks are rows of their own). Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="misc-misc-canal_calc-average"></a>Canal_Calc · Average
+
+Canal/HD_Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gfx-edit-candypro103b-novice"></a>CandyPro103b · Novice
 
 Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
