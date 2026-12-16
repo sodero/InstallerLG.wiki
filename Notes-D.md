@@ -468,6 +468,10 @@ Date&Time Install/Installation/Installconduit.script, InstallerLG 43e727d. Both 
 
 DayDream/InstallDD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes). Cause: the only difference is pkg:DayDream/Data/UserBase.DAT, which the BBS itself writes: the script starts it at line 145 ("DayDream:DayDream n1 lc"). Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
 
+### <a name="comm-bbs-daydreambbs-average"></a>DayDreamBBS · Average
+
+DayDream/InstallDD, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes).
+
 ### <a name="comm-ambos-ddiz-novice"></a>Ddiz · Novice
 
 InstallDdiz, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Ddiz" in line 26.".
