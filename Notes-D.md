@@ -220,6 +220,10 @@ Dopus565SPA/Instalar, InstallerLG 3705439. Both end alike with nothing installed
 
 DOpus565_magyar/Install_Magellan_magyar, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus56magyar-average"></a>DOpus56Magyar · Average
+
+DOpus565_magyar/Install_Magellan_magyar, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus56nl-novice"></a>DOpus56NL · Novice
 
 opus56nl/Installeer, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
