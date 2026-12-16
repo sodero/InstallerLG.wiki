@@ -593,7 +593,7 @@
 | [amiag13](http://aminet.net/misc/kids/amiag13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [amiag1dm](http://aminet.net/misc/kids/amiag1dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [amibonlex](http://aminet.net/disk/cdrom/amibonlex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-06</sub> | Unknown | 0.7 |
-| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.86 |
+| [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#biz-misc-amicheck1_86-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.86 |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiconnect-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 2.2 |
 | [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 1.71 |
