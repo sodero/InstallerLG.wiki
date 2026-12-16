@@ -384,6 +384,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-misc-buttonmenu_123-average"></a>ButtonMenu_123 · Average
+
+buttonmenu/Install_ButtonMenu, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="backdropicons-novice"></a>backdropicons · Novice
 
 BackdropIcons/Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/modicon (4948 bytes ----rwed); only in B System:C/runicon (3175 bytes ----rwed); only in B RAM:MakeBDIcons (1294 bytes ----rwed); only in B RAM:MakeBDIcons.info (5223 bytes ----rwed); only in B RAM:MakeGallery (1294 bytes ----rwed); only in B RAM:MakeGallery.info (5223 bytes ----rwed); only in B ENV:save (19 bytes ----rwed). Commodore's log ends with "DEFAULT: String argument expected in line 98.". Cause: a variable the script sets only when a helper program is found in one of five places; on a clean system it is never set, and Commodore's Installer stops at the (askfile) that offers it as its default. InstallerLG goes on; every difference comes from the steps after that line. An unset variable where Commodore's Installer wants a value: PASS by design (the user's decisions, 2026-12-08, 2026-12-12, 2026-12-13 and 2026-12-15).
