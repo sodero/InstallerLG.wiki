@@ -12,7 +12,7 @@
 | [BGUIMenu](http://aminet.net/util/batch/BGUIMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BK-SS153](http://aminet.net/comm/amiex/BK-SS153.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-amiex-bk-ss153-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-B#comm-amiex-bk-ss153-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BMCDDA_Player](http://aminet.net/disk/cdrom/BMCDDA_Player.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 1.5 |
-| [BOGL](http://aminet.net/util/blank/BOGL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-blank-bogl-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | BOGL blanker v1.0, Blank output |
+| [BOGL](http://aminet.net/util/blank/BOGL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-blank-bogl-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-B#util-blank-bogl-average)</sup><br><sub>2026-12-16</sub> | Unknown | BOGL blanker v1.0, Blank output |
 | [BOMBv1_2](http://aminet.net/game/2play/BOMBv1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | v1.21 (Unregistered) |
 | [BPrefs1.31ISO](http://aminet.net/util/misc/BPrefs1.31ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-misc-bprefs1-31iso-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [BPrefs1.31PL](http://aminet.net/util/misc/BPrefs1.31PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-misc-bprefs1-31pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.01 |
