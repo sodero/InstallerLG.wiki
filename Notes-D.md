@@ -524,6 +524,10 @@ DeliTracker_II/Install-DT_II, InstallerLG 3705439. Both end alike with nothing i
 
 Full version. The Aminet archive lacks an installer
 
+### <a name="dev-gui-designerv1_55-average"></a>DesignerV1_55 · Average
+
+Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="mus-misc-deverb10-novice"></a>Deverb10 · Novice
 
 Deverb1.0/InstallDeverb, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Deverb10.doc" in line 33.".
