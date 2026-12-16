@@ -111,7 +111,7 @@
 | [DOSPrefs31](http://aminet.net/util/misc/DOSPrefs31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DOpus416JRbin](http://aminet.net/util/dopus/DOpus416JRbin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 4.16 |
 | [DOpus511Ita](http://aminet.net/util/dopus/DOpus511Ita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511ita-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511ita-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511nl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [DOpus511NL](http://aminet.net/util/dopus/DOpus511NL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511nl-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511nl-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DOpus511Norsk](http://aminet.net/util/dopus/DOpus511Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511norsk-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [DOpus55IT](http://aminet.net/util/dopus/DOpus55IT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus55it-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [DOpus55SV](http://aminet.net/util/dopus/DOpus55SV.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus55sv-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
