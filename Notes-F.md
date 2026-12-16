@@ -404,6 +404,10 @@ FTransD_2.1a/Install-FTrans, InstallerLG 43e727d. The only differences are icons
 
 Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-fwrit-fw30int3-average"></a>FW30INT3 · Average
+
+Install FinalWriter-030, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="text-fwrit-fw30_030pch-novice"></a>FW30_030pch · Novice
 
 Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
