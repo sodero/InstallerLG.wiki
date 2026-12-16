@@ -208,7 +208,7 @@
 | Directory Opus v4.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#directory-opus-v4-10-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Directory Opus v4.11 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#directory-opus-v4-11-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Directory Opus v4.12 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#directory-opus-v4-12-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| Directory Opus v4.12A | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Directory Opus v4.12A | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Directory Opus v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Directory Opus v5.11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Directory Opus v5.5 (1996)(GP Software) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#directory-opus-v5-5-1996-gp-software-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
