@@ -96,6 +96,10 @@ CDVDFS/CDVDFS.Install, InstallerLG 3705439. Both finish (rc 0) but leave differe
 
 CDVDFS/CDVDFS.Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Charsets" in line 511.".
 
+### <a name="disk-cdrom-cdvdfs-1-10-amigaos-average"></a>CDVDFS-1.10-AmigaOS · Average
+
+CDVDFS/CDVDFS.Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Storage/DOSDrivers/CD0 (content 448 -> 447 bytes).
+
 ### <a name="util-dopus-cd_mm_opus5-novice"></a>CD_MM_OPUS5 · Novice
 
 cd_mm_opus5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
