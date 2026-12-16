@@ -133,7 +133,7 @@
 | [Codecraft.adf](http://aminet.net/dev/misc/Codecraft.adf) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#dev-misc-codecraft-adf-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.16 |
 | [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-irc-codesets-amirc-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.3 |
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-misc-collector3-5pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
-| [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.3 |
+| [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.3 |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.5 |
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-colonizationpl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.1 |
