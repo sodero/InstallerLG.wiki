@@ -716,6 +716,10 @@ Update_DoDIZv3, InstallerLG 3705439. Both end alike with nothing installed.
 
 Update_DoDIZv3, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-dodizv3_0b_pch-average"></a>DoDIZv3_0b_pch · Average
+
+Update_DoDIZv3, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-shoot-doom64-novice"></a>Doom64 · Novice
 
 Doom64/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
