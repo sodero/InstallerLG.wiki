@@ -44,6 +44,10 @@ Both stop at the same point and leave the same results (the same 294 files and d
 
 A2410Driver/Install/Install_EGSA2410, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:A2410Driver/Install/EGSA2410Prefs (content 26528 -> 16384 bytes; comment "" -> "EGS-Icon"). Commodore's log ends with "COPYFILES: Couldn't copy file "EGSA2410Driver" in line 53.". Cause: EGS: does not exist, so (expandpath "egs:startup") gives "" and the destinations are the script's own drawer: line 53 copies EGSA2410Driver onto itself. Commodore's Installer 43.3 stops there; InstallerLG leaves the file intact and goes on, so its later copy of EGS-Icons/EGSA2410Prefs into the same drawer replaces EGSA2410Prefs. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="driver-video-egsa2410classi-average"></a>EGSA2410Classi · Average
+
+A2410Driver/Install/Install_EGSA2410, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:A2410Driver/Install/EGSA2410Prefs (content 26528 -> 16384 bytes; comment "" -> "EGS-Icon").
+
 ### <a name="biz-misc-elsdemo-novice"></a>ELSDemo · Novice
 
 Both stop at the same point with nothing installed. The script asks with (askdisk) for the master program disk "EasyLedgers_Demo", which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the run times out (100 s).
