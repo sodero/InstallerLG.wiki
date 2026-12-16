@@ -174,7 +174,7 @@
 | CrossDOS 7 Gold v7.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-7-gold-v7-04-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#crossdos-7-gold-v7-04-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CrossDOS 7 Gold v7.04 1998 Consultron | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-7-gold-v7-04-1998-consultron-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#crossdos-7-gold-v7-04-1998-consultron-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CrossDOS Plus v5.05 (1992-08-18)(Consultron) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| CrossDOS Plus v5.05 (1992-09-22)(Consultron) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-05-1992-09-22-consultron-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| CrossDOS Plus v5.05 (1992-09-22)(Consultron) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-05-1992-09-22-consultron-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-05-1992-09-22-consultron-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CrossDOS Plus v5.05 19xx | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | CrossDOS Plus v5.06 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-06-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CrossDOS Plus v5.07 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-07-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
