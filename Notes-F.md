@@ -520,6 +520,10 @@ Filter1.5/Install Filter, InstallerLG 3705439. Both end alike with nothing insta
 
 Install-FinalCalc, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="final-calc-19xx-cr-trini-disk-1-of-4-average"></a>Final Calc 19xx - cr Trini Disk 1 of 4 · Average
+
+Install-FinalCalc, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="final-copy-ii-r1-novice"></a>Final Copy II r1 · Novice
 
 WB_1.3.3_Update/WB_1.3_Update, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
