@@ -85,7 +85,7 @@
 | [Breathless060](http://aminet.net/game/patch/Breathless060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-breathless060-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown |
 | [Breathless1_1F](http://aminet.net/game/patch/Breathless1_1F.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-breathless1_1f-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [Breathless1_1](http://aminet.net/game/patch/Breathless1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-breathless1_1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
-| Brief Deluxe II v1.12 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#brief-deluxe-ii-v1-12-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Brief Deluxe II v1.12 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#brief-deluxe-ii-v1-12-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Brilliance v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Brilliance v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Brilliance v2.0 199x - cr Skid Row Disk 1 of 3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#brilliance-v2-0-199x-cr-skid-row-disk-1-of-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
