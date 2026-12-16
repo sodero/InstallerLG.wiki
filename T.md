@@ -36,7 +36,7 @@
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 1.0 |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.19 |
-| TURBOPrint Professional v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TURBOPrint Professional v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#turboprint-professional-v4-0-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
 | TURBOPrint Professional v4.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | TURBOPrint Professional v5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | TURBOPrint Professional v5.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
