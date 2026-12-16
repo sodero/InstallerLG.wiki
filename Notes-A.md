@@ -1934,6 +1934,10 @@ awebjfif68020/Install, InstallerLG 75ed5d2. Both end alike with nothing installe
 
 awebjfif68030/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-awebjfif68030-average"></a>awebjfif68030 · Average
+
+awebjfif68030/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-www-awebjfif68040-novice"></a>awebjfif68040 · Novice
 
 awebjfif68040/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
