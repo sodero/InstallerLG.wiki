@@ -516,6 +516,10 @@ deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing 
 
 deliplaymodule/Module-Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="mus-play-delitracker232-average"></a>DeliTracker232 · Average
+
+DeliTracker_II/Install-DT_II, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="deluxe-music-2-average"></a>Deluxe Music 2 · Average
 
 Full version. The Aminet archive lacks an installer
