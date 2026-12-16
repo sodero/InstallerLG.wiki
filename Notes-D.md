@@ -756,6 +756,10 @@ DoopsiInstall, InstallerLG 75ed5d2. Commodore's Installer ran the script with li
 
 Update_Dopus511, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus511d-average"></a>Dopus511D · Average
+
+Update_Dopus511, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus511-novice"></a>Dopus511 · Novice
 
 LhADir/Install LhADir, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
