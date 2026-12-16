@@ -254,7 +254,7 @@
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cazm-1.27](http://aminet.net/dev/cross/cazm-1.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.27 |
 | [cbmconvert.i386-aros](http://aminet.net/util/conv/cbmconvert.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-conv-cbmconvert-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.1.4 |
-| [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | cd2guide V0.3 |
+| [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | cd2guide V0.3 |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cdda_mpeg_op5-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.1 |
