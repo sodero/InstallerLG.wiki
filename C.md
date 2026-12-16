@@ -110,7 +110,7 @@
 | [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#text-misc-checker0v5-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.5 |
 | [ChemicalDB](http://aminet.net/misc/sci/ChemicalDB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.0a |
 | [Chooser](http://aminet.net/util/misc/Chooser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| Cinemorph v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cinemorph-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Cinemorph v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cinemorph-v1-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#cinemorph-v1-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Cinemorph v1.01 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cinemorph-v1-01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-edit-civpatcher2-1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
