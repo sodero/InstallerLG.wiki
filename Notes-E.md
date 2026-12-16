@@ -156,6 +156,10 @@ Install-Engish, InstallerLG 3705439. Both end alike and leave the same results.
 
 EasyPLUGINs/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "EModules:EasyPLUGINs" in line 32.".
 
+### <a name="dev-e-easyplugins-average"></a>EasyPLUGINs · Average
+
+EasyPLUGINs/Install_English, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-easyprint_pch-novice"></a>EasyPrint_Pch · Novice
 
 Both stop at the same point and change nothing (44.10 and InstallerLG e467770, 200 s each). The patch loops until it finds an installed EasyPrint: at Novice askdir takes its default SYS:Tools, EasyPrint is not there, and the loop's warning is a message, which Novice does not show, so both loop for ever. Commodore's window reads Working on installation; InstallerLG leaves its welcome page drawn and does not answer Proceed while it loops.
