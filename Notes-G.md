@@ -164,6 +164,10 @@ Part 2 of 2, Genetics/RTG/Install_Rtgmaster: PASS. Both end alike and leave the 
 
 geoworld_developer/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-edu-geoworld-devto-average"></a>GeoWorld-DevTo · Average
+
+geoworld_developer/Install, InstallerLG c1dbe55. Both end alike with nothing installed.
+
 ### <a name="misc-edu-geoworld-upd01-novice"></a>GeoWorld-Upd01 · Novice
 
 GeoWorld-Update/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
