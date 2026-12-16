@@ -47,7 +47,7 @@
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-time-ezcron-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Release 3 v3.046 |
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-E#comm-misc-ezpagerng_ce-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.7 |
 | [EZPager](http://aminet.net/comm/misc/EZPager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.11Demo |
-| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-ezpatch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-ezpatch-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#dev-e-ezpatch-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1 |
 | EaglePlayer v1.50 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | EaglePlayer v1.52 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
