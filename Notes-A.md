@@ -1888,6 +1888,10 @@ asl_v42.0/Install/Install, InstallerLG 3705439. Both finish (rc 0) but leave dif
 
 Installer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:aswpop" in line 32.".
 
+### <a name="comm-tcp-aswpop12a-average"></a>aswpop12a · Average
+
+Installer, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="driver-net-atheros5000-novice"></a>atheros5000 · Novice
 
 atheros5000/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
