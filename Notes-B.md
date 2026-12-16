@@ -412,6 +412,10 @@ BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG 3705439. Both end alike with no
 
 bcm5780_eth/Install, InstallerLG de3896e. Both end alike and leave the same results.
 
+### <a name="driver-net-bcm5780_eth-average"></a>bcm5780_eth · Average
+
+bcm5780_eth/Install, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="util-dtype-binarydt_39-11-novice"></a>binarydt_39.11 · Novice
 
 binarydt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.".
