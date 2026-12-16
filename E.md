@@ -137,7 +137,7 @@
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 5.00 |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.0 internal 0.90 BETA |
 | [Explorer](http://aminet.net/util/wb/Explorer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 5.01 |
-| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.20 |
+| [ExtMan](http://aminet.net/util/wb/ExtMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.20 |
 | [ExtenMana1.1](http://aminet.net/util/wb/ExtenMana1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2.0 |
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
