@@ -700,6 +700,10 @@ install, InstallerLG 3705439. Commodore's Installer ran the script with line 739
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="dev-hwood-cubicide_hw100-average"></a>CubicIDE_HW100 · Average
+
+hw4cubic/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-cubicide_hw110-novice"></a>CubicIDE_HW110 · Novice
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
