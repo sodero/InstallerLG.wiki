@@ -135,7 +135,7 @@
 | [Collector3.5PL](http://aminet.net/gfx/misc/Collector3.5PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-misc-collector3-5pl-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#gfx-misc-collector3-5pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [Collector33](http://aminet.net/gfx/misc/Collector33.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.3 |
 | [Collector](http://aminet.net/gfx/misc/Collector.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.5 |
-| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-colonizationpl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-colonizationpl-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#game-patch-colonizationpl-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.1 |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.3 |
 | [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 (Initial Release) |
