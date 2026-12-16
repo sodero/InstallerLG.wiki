@@ -684,6 +684,10 @@ Install_Opus_Magellan, InstallerLG 3705439. Both end alike with nothing installe
 
 Install_Opus_Magellan, InstallerLG e0927c1. Both end alike with nothing installed.
 
+### <a name="directory-opus-v5-61-magellan-update-average"></a>Directory Opus v5.61 Magellan Update · Average
+
+Install_Opus_Magellan, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="distant-suns-v4-2-novice"></a>Distant Suns v4.2 · Novice
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: it sets @default-dest to "" and repeats (askdir (default @default-dest)) while the answer is "", so every Proceed gives "" and the question comes back (seven times on each side). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
