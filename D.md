@@ -292,7 +292,7 @@
 | [dcn_nu15](http://aminet.net/comm/bbs/dcn_nu15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_nu15-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | v1.5 |
 | [dcsxm100](http://aminet.net/comm/bbs/dcsxm100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcsxm100-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.00 |
 | [ddbbs130b4](http://aminet.net/comm/bbs/ddbbs130b4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-ddbbs130b4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.30 beta 4 |
-| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 44.2 |
+| [deepdt](http://aminet.net/util/dtype/deepdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 44.2 |
 | [deu](http://aminet.net/game/shoot/deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-shoot-deu-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 5.20.3 |
 | [dev-hdl37.2](http://aminet.net/disk/misc/dev-hdl37.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [dev_hdl](http://aminet.net/disk/misc/dev_hdl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-13</sub> | Unknown | 37.3 |
