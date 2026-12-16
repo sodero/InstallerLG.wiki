@@ -188,6 +188,10 @@ OchmannInstall/Install DIGIOchmann, InstallerLG 3705439. The only differences ar
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="misc-edu-dito-average"></a>DITO · Average
+
+DITO/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/dito.library (22976 bytes ----rwed). Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
+
 ### <a name="misc-edu-ditodev-novice"></a>DITOdev · Novice
 
 DITOdev/Install_Includes, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Include:" in line 26.".
