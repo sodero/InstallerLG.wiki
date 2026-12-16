@@ -177,7 +177,7 @@
 | Full_AmigaOS 3.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [FunFont2.3](http://aminet.net/comm/irc/FunFont2.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-irc-funfont2-3-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.3 |
 | Fusion v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| Fusion v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Fusion v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Fusion-Forty Plug & Go 3.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-edit-f1gp-sav-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.3 |
