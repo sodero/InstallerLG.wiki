@@ -1013,3 +1013,7 @@ DvPlayer/DvPlayer_Install, InstallerLG 75ed5d2. Both end alike with nothing inst
 ### <a name="util-dir-dw21pch-novice"></a>dw21pch · Novice
 
 DW_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
+
+### <a name="util-dir-dw21pch-average"></a>dw21pch · Average
+
+DW_Install, InstallerLG 3705439. Both end alike and leave the same results.
