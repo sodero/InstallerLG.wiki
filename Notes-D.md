@@ -556,6 +556,10 @@ Editor1.6/InstallEditor, InstallerLG 3705439. Both end alike with nothing instal
 
 Gfx1.1/InstallGfx, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondgfx1_1-average"></a>DiamondGfx1_1 · Average
+
+Gfx1.1/InstallGfx, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondpref1-3-novice"></a>DiamondPref1.3 · Novice
 
 Prefs1.3/InstallPrefs, InstallerLG d4ad6bc. Both end alike with nothing installed.
