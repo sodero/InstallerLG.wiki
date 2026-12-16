@@ -1100,6 +1100,10 @@ compare_module/Install, InstallerLG 3705439. Both end alike with nothing install
 
 ConfScan/Install-ConfScan, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.".
 
+### <a name="comm-amiex-confscan26b-average"></a>confscan26b · Average
+
+ConfScan/Install-ConfScan, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="misc-emu-cp4_update-novice"></a>cp4_update · Novice
 
 cp4_update/Uninstall, InstallerLG 2e47acd. Both end alike with nothing installed.

@@ -293,7 +293,7 @@
 | [colorfield](http://aminet.net/dev/gui/colorfield.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-C#dev-gui-colorfield-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-24</sub> | Unknown | 2.1 |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-compare_module-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-dopus-compare_module-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-amiex-confscan26b-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [confscan26b](http://aminet.net/comm/amiex/confscan26b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-amiex-confscan26b-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#comm-amiex-confscan26b-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [convertor](http://aminet.net/misc/math/convertor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.80 |
 | [cp4_update](http://aminet.net/misc/emu/cp4_update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#misc-emu-cp4_update-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | V0.79 |
 | [cp6](http://aminet.net/comm/tcp/cp6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cp6-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
