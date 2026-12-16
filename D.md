@@ -12,7 +12,7 @@
 | [DCSXC100](http://aminet.net/comm/bbs/DCSXC100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcsxc100-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.00 |
 | DCTV v1.1b | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dctv-v1-1b-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DCTV v1.1c | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dctv-v1-1c-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.10 |
+| [DCTelnet](http://aminet.net/comm/tcp/DCTelnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.10 |
 | [DCTelnet_16](https://aminet.net/comm/tcp/DCTelnet_16.lha) | Unknown | Unknown | PASS<br><sub>2020-02-05</sub> | Unknown | Unknown |
 | [DCUpdate1.2](http://aminet.net/game/misc/DCUpdate1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-dcupdate1-2-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [DD100B3](http://aminet.net/comm/bbs/DD100B3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
