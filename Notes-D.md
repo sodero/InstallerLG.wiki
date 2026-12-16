@@ -512,6 +512,10 @@ DelfInit/Install, InstallerLG 3705439. The script copies into System:C/Delfina, 
 
 deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.".
 
+### <a name="util-dopus-deliplay1-1-average"></a>DeliPlay1.1 · Average
+
+deliplaymodule/Module-Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="deluxe-music-2-average"></a>Deluxe Music 2 · Average
 
 Full version. The Aminet archive lacks an installer
