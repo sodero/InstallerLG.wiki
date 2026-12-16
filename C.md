@@ -115,7 +115,7 @@
 | [CivPatcher2.1](http://aminet.net/game/edit/CivPatcher2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-edit-civpatcher2-1-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#game-edit-civpatcher2-1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ClassAct2Demo](http://aminet.net/dev/gui/ClassAct2Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | FAIL<sup>[*](Notes-C#dev-gui-classact2demo-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ClassAct4.1PL](http://aminet.net/util/wb/ClassAct4.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-classact4-1pl-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-wb-classact4-1pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
-| [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-classaction42p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-classaction42p-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-wb-classaction42p-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | ClassicWB_UAE_v28 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
