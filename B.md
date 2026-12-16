@@ -108,7 +108,7 @@
 | [bas2tap.i386-aros](http://aminet.net/misc/emu/bas2tap.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.4 |
 | [base64.i386-aros](http://aminet.net/util/conv/base64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.5 |
 | battlepong | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-B#battlepong-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-bbagafix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-bbagafix-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-B#game-patch-bbagafix-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#driver-net-bcm5780_eth-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
 | [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 0.2.2 |
