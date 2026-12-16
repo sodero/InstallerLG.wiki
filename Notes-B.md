@@ -284,6 +284,10 @@ bookcon1.4b/Language_install, InstallerLG 75ed5d2. Both end alike with nothing i
 
 the guide's askdir default is Guides:, which the rig does not have; the rig answers the "Please insert volume Guides" requester with Cancel. Both Installers install C:BootController (68020 version) and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's Installer 43.3 says "COPYFILES: Couldn't copy file BootController.guide in line 40" (where the call starts), InstallerLG "Line 43: Could not create directory 'Guides:'" (where it ends), and InstallerLG raised the volume requester 6 times to Commodore's 2.
 
+### <a name="util-boot-bootcontroller-average"></a>BootController · Average
+
+BootController/Install, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="util-boot-bootdockv2-06-novice"></a>BootDockV2.06 · Novice
 
 BootDock/Install-BootDock, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Wollen Sie BootDock im Verzeichnis System:Tools/BootDock installiert bekommen?", whose buttons (Ja, weitermachen; Nein, neu wählen) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-092212-pkg-commodore and 20261210-092617-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
