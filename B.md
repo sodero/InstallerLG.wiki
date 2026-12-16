@@ -37,7 +37,7 @@
 | Beam68-0.1.OS3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-0-1-os3-novice)</sup><br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-B#beam68-0-1-os3-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Beam68-0.2](http://aminet.net/util/wb/Beam68-0.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-wb-beam68-0-2-novice)</sup><br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-B#util-wb-beam68-0-2-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.2 |
 | Beam68.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-os3-0-3-novice)</sup><br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-B#beam68-os3-0-3-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| Beam68.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-os3-0-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Beam68.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-os3-0-4-novice)</sup><br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-B#beam68-os3-0-4-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Beam68.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-os3-0-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Beam68.OS3.0.6 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-os3-0-6-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [Beast3](http://www.whdload.de/games/Beast3.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-B#whdload-de-games-beast3-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
