@@ -860,6 +860,10 @@ cgxv3_install, InstallerLG 3705439. Commodore's Installer ran the script with li
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
 
+### <a name="gfx-3d-cycas178_de-average"></a>Cycas178_DE · Average
+
+Cycas1.78_DE_Install/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dev-m2-cyclonebinv094-novice"></a>CycloneBinV094 · Novice
 
 cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the same results.
