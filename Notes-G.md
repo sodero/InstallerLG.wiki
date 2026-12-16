@@ -24,6 +24,10 @@ LivingShuffle/Install, InstallerLG c1dbe55. Both end alike and leave the same re
 
 SnowPlants/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-blank-gbsnwplt-average"></a>GBSnwplt · Average
+
+SnowPlants/Install, InstallerLG c1dbe55. Both end alike and leave the same results.
+
 ### <a name="comm-mail-gdmail_1-4-novice"></a>GDMail_1.4 · Novice
 
 gdmail/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.".
