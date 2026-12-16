@@ -16,6 +16,10 @@ Cookie/Install, InstallerLG c1dbe55. Both end alike and leave the same results.
 
 LivingShuffle/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-blank-gblvshuf-average"></a>GBLvshuf · Average
+
+LivingShuffle/Install, InstallerLG c1dbe55. Both end alike and leave the same results.
+
 ### <a name="util-blank-gbsnwplt-novice"></a>GBSnwplt · Novice
 
 SnowPlants/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
