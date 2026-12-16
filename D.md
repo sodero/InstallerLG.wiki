@@ -325,7 +325,7 @@
 | [drawingdt](http://aminet.net/util/dtype/drawingdt.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-D#util-dtype-drawingdt-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.0 |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.50 |
 | [dring](http://aminet.net/comm/misc/dring.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dring-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 1.12 |
-| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101110-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [ds101110](http://aminet.net/gfx/edit/ds101110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101110-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101110-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ds101111](http://aminet.net/gfx/edit/ds101111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds101111-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [ds102110](http://aminet.net/gfx/edit/ds102110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds102110-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [ds102111](http://aminet.net/gfx/edit/ds102111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#gfx-edit-ds102111-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
