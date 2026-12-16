@@ -13,7 +13,7 @@
 | CD-Write v1.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cd-write-v1-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [CD3008](http://aminet.net/gfx/misc/CD3008.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-misc-cd3008-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | CD32-Emulator | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cd32-emulator-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.06 |
+| [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.06 |
 | CDBoot v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
