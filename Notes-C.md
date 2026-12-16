@@ -332,6 +332,10 @@ CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG 5f12afb. Both end ali
 
 CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-2play-catapults-average"></a>Catapults · Average
+
+Catapults/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gfx-fract-chaospro-novice"></a>ChaosPro · Novice
 
 chaospro/InstallCP, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Anims.info" in line 57.".
