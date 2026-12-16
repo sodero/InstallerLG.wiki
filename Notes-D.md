@@ -16,6 +16,10 @@ README isn't shown. Only images are supported by (showmedia)
 
 dcn!msgscan/INSTALL, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-bbs-dcn_ms10-average"></a>DCN_MS10 · Average
+
+dcn!msgscan/INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-dcsxc100-novice"></a>DCSXC100 · Novice
 
 Both stop at the same point with the same files (apart from the case of some icon names, which the rig does not count: Dev.Guide.info and Dev.GUIDE.info). During the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the run times out (100 s).
