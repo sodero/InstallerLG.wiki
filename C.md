@@ -212,7 +212,7 @@
 | [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-time-cyberclock_rus-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-time-cyberclock_slk-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-C#util-time-cyberclock_slo-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-time-cyberclock_srp-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-cyberforce2hd-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | CyberGraphX v3 - BlizzardVisionPPC v2.8 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cybergraphx-v3-blizzardvisionppc-v2-8-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CyberGraphX v3 - CyberVisionPPC v2.8 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cybergraphx-v3-cybervisionppc-v2-8-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
