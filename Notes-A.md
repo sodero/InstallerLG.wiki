@@ -1957,3 +1957,7 @@ awebjfif68060/Install, InstallerLG 3705439. Both end alike with nothing installe
 ### <a name="comm-www-aweblastpages-novice"></a>aweblastpages · Novice
 
 AWebLastPages/Install-ALP, InstallerLG 0092bb1. Both end alike with nothing installed.
+
+### <a name="comm-www-aweblastpages-average"></a>aweblastpages · Average
+
+AWebLastPages/Install-ALP, InstallerLG 3705439. Both end alike with nothing installed.
