@@ -464,10 +464,6 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 3705439. Both end alike and leave the same results.
 
-### <a name="fast-deluxe-stripper-v4-5-average"></a>Fast Deluxe Stripper v4.5 · Average
-
-Install DXSF, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:d (1568 bytes ----rwed); only in A Work:DMSDescript (16156 bytes ----rwed); only in A Work:FileIDExtract (25432 bytes ----rwed); only in A Work:lha (53592 bytes ----rwed); only in A Work:MaPuS (17508 bytes ----rwed); only in A Work:TextStrip (7844 bytes ----rwed); only in A Work:WhatIs (32028 bytes ----rwed).
-
 ### <a name="fast-deluxe-stripper-v4-7-average"></a>Fast Deluxe Stripper v4.7 · Average
 
 Install DXSF, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:d (1568 bytes ----rwed); only in A Work:DMSDescript (16156 bytes ----rwed); only in A Work:FileIDExtract (25432 bytes ----rwed); only in A Work:lha (53592 bytes ----rwed); only in A Work:MaPuS (17508 bytes ----rwed); only in A Work:TextStrip (7844 bytes ----rwed); only in A Work:WhatIs (32028 bytes ----rwed).
