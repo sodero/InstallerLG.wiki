@@ -124,6 +124,10 @@ EZPatch/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Com
 
 EZPatch/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-misc-ezpgerng_ce-average"></a>EZPgerNG_CE · Average
+
+EZP@gerNG_CE-1.1/install-EZP@gerNG, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="easyledgers-2-rev-c1-05-novice"></a>EasyLedgers 2 rev C1.05 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:EasyLedgers.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:EasyLedgers/EasyLedgers2.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
