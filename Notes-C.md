@@ -284,6 +284,10 @@ Canal/HD_Install, InstallerLG 3705439. The only differences are icons for a (cop
 
 Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="gfx-edit-candypro103b-average"></a>CandyPro103b · Average
+
+Install_CandyFactoryPro, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="gfx-edit-candyprodemo-novice"></a>CandyProDemo · Novice
 
 Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options.
