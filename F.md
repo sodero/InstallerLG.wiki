@@ -213,7 +213,7 @@
 | [format171](http://aminet.net/util/sys/format171.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | formbrod | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | foundation_patch | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-F#foundation_patch-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [fpHSN_dt40.1](http://aminet.net/util/dtype/fpHSN_dt40.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | fpc-3.2.0a-i386-aros | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#fpc-3-2-0a-i386-aros-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | fpc-3.2.0a-m68k-amiga | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | fpc-3.2.0a-ppc-amiga | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
