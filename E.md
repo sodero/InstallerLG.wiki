@@ -93,7 +93,7 @@
 | Emplant MAC Emulation v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-v5-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-v5-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Emplant MAC Emulation v5.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-v5-5-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#emplant-mac-emulation-v5-5-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Emplant e586DX v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v1-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v1-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| Emplant e586DX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v1-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Emplant e586DX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v1-1-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v1-1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Emplant e586DX v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Emplant e586DX v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v2-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Emplant e586DX v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#emplant-e586dx-v2-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
