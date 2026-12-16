@@ -728,6 +728,10 @@ DocMa/Install-DocMa, InstallerLG 3705439. The only differences are icons for a (
 
 Doom64/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-shoot-doom64-average"></a>Doom64 · Average
+
+Doom64/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-misc-doomgate08r3-novice"></a>DoomGATE08r3 · Novice
 
 Doom/Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
