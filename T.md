@@ -40,7 +40,7 @@
 | TURBOPrint Professional v4.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#turboprint-professional-v4-10-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
 | TURBOPrint Professional v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#turboprint-professional-v5-0-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
 | TURBOPrint Professional v5.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#turboprint-professional-v5-1-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
-| TURBOPrint Professional v6.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| TURBOPrint Professional v6.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#turboprint-professional-v6-0-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
 | TURBOPrint Professional v7.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | TURBOPrint Professional v7.05 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [TV-Logo](http://aminet.net/gfx/misc/TV-Logo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#gfx-misc-tv-logo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.4 |
