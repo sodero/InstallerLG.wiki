@@ -576,6 +576,10 @@ elCID/Install_elCID, InstallerLG 570290d. Both finish (rc 0) but leave different
 
 InstallerScript, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 131.".
 
+### <a name="emplant_macsw_55-average"></a>emplant_macsw_55 · Average
+
+InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="emplant_prosw_14-novice"></a>emplant_prosw_14 · Novice
 
 InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 130.".
