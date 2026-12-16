@@ -100,7 +100,7 @@
 | [DMS2HD_PL](http://aminet.net/util/arc/DMS2HD_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-arc-dms2hd_pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [DMSII_V1.0](http://aminet.net/util/arc/DMSII_V1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-arc-dmsii_v1-0-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [DMS_MUI](http://aminet.net/util/arc/DMS_MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.0 |
-| [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.4ß |
+| [DM_AmIRC](http://aminet.net/util/cdity/DM_AmIRC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.4ß |
 | [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.3 |
 | [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.6 |
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-cdity-dm_minmax-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#util-cdity-dm_minmax-average)</sup><br><sub>2026-12-16</sub> | Unknown | 2.00 |
