@@ -372,6 +372,10 @@ CivPatcher2/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 CivPatcher2/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="dev-gui-classact2demo-average"></a>ClassAct2Demo · Average
+
+ClassAct/Install_Classes, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4220 -> 20052 bytes).
+
 ### <a name="util-wb-classact4-1pl-novice"></a>ClassAct4.1PL · Novice
 
 classaction4.1pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "ClassAction.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ClassAction.catalog (3072 bytes ----rwed); only in B System:Locale/Catalogs/Polski/ClassActionPrefs.catalog (3162 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
