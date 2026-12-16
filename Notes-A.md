@@ -1674,6 +1674,10 @@ ADoc/InstallADoc, InstallerLG 3705439. The only differences are icons for a (cop
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="mus-play-adplug_tnplug-average"></a>adplug_tnplug · Average
+
+Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-blank-adshdemo-novice"></a>adshdemo · Novice
 
 ADDemo/Install1/Install ADash, InstallerLG 65fa058. Both end alike and leave the same results.
