@@ -41,7 +41,7 @@
 | Beam68.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-os3-0-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Beam68.OS3.0.6 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-os3-0-6-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [Beast3](http://www.whdload.de/games/Beast3.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-B#whdload-de-games-beast3-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | v2.55 |
+| [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | v2.55 |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | v2.55 |
 | [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | BeeBase-1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beebase-1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
