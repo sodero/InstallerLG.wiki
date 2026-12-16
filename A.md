@@ -607,7 +607,7 @@
 | [amis_html](http://aminet.net/comm/www/amis_html.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-amis_html-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 0.55 |
 | [amisounded](http://aminet.net/mus/edit/amisounded.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-09</sub> | Unknown | 0.12 |
 | [ampop140](http://aminet.net/comm/misc/ampop140.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-misc-ampop140-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.40 |
-| [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 0.2 |
+| [amr_dt-os3](http://aminet.net/util/dtype/amr_dt-os3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 0.2 |
 | [amr_dt](http://aminet.net/util/dtype/amr_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.1 |
 | [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
