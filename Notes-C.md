@@ -328,6 +328,10 @@ CanonStudio_Update_V2.16/Install-CanonStudio, InstallerLG 3705439. Both end alik
 
 CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-print-canonst221up-average"></a>CanonSt221Up · Average
+
+CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="gfx-fract-chaospro-novice"></a>ChaosPro · Novice
 
 chaospro/InstallCP, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Anims.info" in line 57.".
