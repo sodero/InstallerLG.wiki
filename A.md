@@ -612,7 +612,7 @@
 | [amrss68K](http://aminet.net/comm/www/amrss68K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [amrssLight68K](http://aminet.net/comm/www/amrssLight68K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [amrssLight](http://aminet.net/comm/www/amrssLight.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [amrss](http://aminet.net/comm/www/amrss.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5.58 |
+| [amrss](http://aminet.net/comm/www/amrss.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 5.58 |
 | [ams](http://aminet.net/util/dtype/ams.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amtalk-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.3 |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amtelnet-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2.4 |
