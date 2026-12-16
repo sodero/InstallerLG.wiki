@@ -70,7 +70,7 @@
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-c-easyrexxsource-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | Edge v1.704 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| Edge v1.721 (1994-01-31)(Inovatronics)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Edge v1.721 (1994-01-31)(Inovatronics)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Edge v1.721 (1994-02-01)(Inovatronics) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 2.0 |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 1.1 |
