@@ -186,7 +186,7 @@
 | [DiamondSfx1_2](http://aminet.net/game/misc/DiamondSfx1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondsfx1_2-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [DiamondTools17](http://aminet.net/game/misc/DiamondTools17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondtools17-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [Dig_Universe](http://aminet.net/misc/sci/Dig_Universe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| DigiLab v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| DigiLab v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DigiLab v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Digita Organiser | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Digita Organiser 96 Plus Pack | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
