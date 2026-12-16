@@ -196,6 +196,10 @@ EasyTM/Install-EasyTM, InstallerLG 3705439. The only differences are icons for a
 
 Install-Engish, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.".
 
+### <a name="dev-amos-easylife110_p1-average"></a>Easylife110_P1 · Average
+
+Install-Engish, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="dev-c-easyrexxsource-novice"></a>EasyrexxSource · Novice
 
 EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): Work:EasyRexx/AREXX.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:EasyRexx/Projects.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
