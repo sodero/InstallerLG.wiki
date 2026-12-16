@@ -68,7 +68,7 @@
 | CanDo v2.01 (1992-09)(Inovatronics) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-01-1992-09-inovatronics-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#cando-v2-01-1992-09-inovatronics-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CanDo v2.01 (1992-09)(Inovatronics)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-01-1992-09-inovatronics-de-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#cando-v2-01-1992-09-inovatronics-de-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CanDo v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-03-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#cando-v2-03-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| CanDo v2.51 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-51-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| CanDo v2.51 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-51-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-C#cando-v2-51-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CanDo v2.511 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v2-511-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CanDo v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v3-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CanDo v3.0 1994-11 Inovatronics Disk 1 of 4 HD | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cando-v3-0-1994-11-inovatronics-disk-1-of-4-hd-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
