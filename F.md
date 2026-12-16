@@ -17,7 +17,7 @@
 | [FAXX43x](http://aminet.net/util/dtype/FAXX43x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-dtype-faxx43x-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [FBN-SoII](http://aminet.net/game/think/FBN-SoII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-think-fbn-soii-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1 |
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-misc-fenstarter-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-misc-fenstarter-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2.3 |
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown |
