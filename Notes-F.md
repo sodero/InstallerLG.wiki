@@ -648,6 +648,10 @@ Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 frexxed/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:FrexxEd/Bin/.info; Work:FrexxEd/FPL/.info; Work:FrexxEd/icons/.info; Work:FrexxEd/Rexx/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:FrexxEd/bin.info (2811 bytes ----rwed); only in A Work:FrexxEd/Bin/.info (2811 bytes ----rwed); only in B Work:FrexxEd/FPL.info (2811 bytes ----rwed); only in A Work:FrexxEd/FPL/.info (2811 bytes ----rwed); only in B Work:FrexxEd/icons.info (2811 bytes ----rwed); only in A Work:FrexxEd/icons/.info (2811 bytes ----rwed); only in B Work:FrexxEd/rexx.info (2811 bytes ----rwed); only in A Work:FrexxEd/Rexx/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-frontend1_3-average"></a>FrontEnd1_3 · Average
+
+FrontEnd1.3/Install/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info; System:Locale/Catalogs/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed); only in B System:Locale/catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-wb-fullpalettehu-novice"></a>FullPaletteHU · Novice
 
 FullPalette/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FPPrefs" in line 241.".

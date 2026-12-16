@@ -171,7 +171,7 @@
 | [FriendSh3ep1.1.338](http://aminet.net/comm/net/FriendSh3ep1.1.338.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1.338 |
 | [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.4 |
 | [Frogger-GUIItaCat](http://aminet.net/util/misc/Frogger-GUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
-| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [FrontEnd1_3](http://aminet.net/util/wb/FrontEnd1_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#util-wb-frontend1_3-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FullPalette22](http://aminet.net/util/wb/FullPalette22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 40.22 |
 | [FullPaletteHU](http://aminet.net/util/wb/FullPaletteHU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-wb-fullpalettehu-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | Full_AmigaOS 3.9 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
