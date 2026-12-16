@@ -60,6 +60,10 @@ BFLocalizer/Examples/Bridgeboard/Suomi/PCPrefs_patch, InstallerLG 3705439. Both 
 
 SysdudeSend/Install_SysdudeSend, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BBS:Commands/BBS.CMD" in line 242.".
 
+### <a name="comm-amiex-bk-ss153-average"></a>BK-SS153 · Average
+
+SysdudeSend/Install_SysdudeSend, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-blank-bogl-novice"></a>BOGL · Novice
 
 BOGL/BOGL.install, InstallerLG 0092bb1. Both end alike with nothing installed.
