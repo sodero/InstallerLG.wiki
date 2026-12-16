@@ -75,7 +75,7 @@
 | [ElMeterItaCat](http://aminet.net/util/misc/ElMeterItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 2.0 |
 | [ElMeter](http://aminet.net/util/misc/ElMeter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 1.1 |
 | [ElasticDreamsE](http://aminet.net/gfx/edit/ElasticDreamsE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [ElasticDreamsG](http://aminet.net/gfx/edit/ElasticDreamsG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Eldritch](http://aminet.net/game/role/Eldritch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [Electrostatic](http://aminet.net/misc/emu/Electrostatic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.4 |
 | [EmojiGear6.1](http://aminet.net/text/edit/EmojiGear6.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 6.1 |
