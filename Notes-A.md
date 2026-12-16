@@ -1822,6 +1822,10 @@ AMS/install, InstallerLG 3705439. The only differences are icons for a (copyfile
 
 AmTalk-23/Install_AmTalk-2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmTalk-2" in line 249.".
 
+### <a name="comm-tcp-amtalk-average"></a>amtalk · Average
+
+AmTalk-23/Install_AmTalk-2, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amtelnet-novice"></a>amtelnet · Novice
 
 AmTelnet-II-24/Install_AmTelnet, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 316.".
