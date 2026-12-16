@@ -147,7 +147,7 @@
 | [DataSATPro13](http://aminet.net/biz/dbase/DataSATPro13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-datasatpro13-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.3 |
 | [DataSATPro](http://aminet.net/biz/dbase/DataSATPro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-datasatpro-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | [DateBKIV](http://aminet.net/util/time/DateBKIV.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | V37.30 |
-| [DateLib](http://aminet.net/util/libs/DateLib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 33.324 |
+| [DateLib](http://aminet.net/util/libs/DateLib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 33.324 |
 | [Date_Time](http://aminet.net/comm/misc/Date_Time.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-date_time-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | [DayDreamBBS](http://aminet.net/comm/bbs/DayDreamBBS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-daydreambbs-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.28 |
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | Unknown |
