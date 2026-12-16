@@ -20,7 +20,7 @@
 | [DF2_Install](http://aminet.net/game/shoot/DF2_Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-shoot-df2_install-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DFA-ff874](https://ftp.funet.fi/pub/amiga/fish/801-900/ff874/DFA.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-D#ftp-funet-fi-pub-amiga-fish-801-900-ff874-dfa-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | DFAddress v2.104 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| DMS Intuition Interface v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dms-intuition-interface-v1-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| DMS Intuition Interface v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dms-intuition-interface-v1-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dms-intuition-interface-v1-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DOSBox_AGA_074010 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DOSBox_AGA_074011 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | DOSBox_AGA_074012 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
