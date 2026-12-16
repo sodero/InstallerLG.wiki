@@ -234,7 +234,7 @@
 | [Cybermagic](http://aminet.net/util/blank/Cybermagic.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-22</sub> | Unknown | 0.5.1 |
 | [Cybervision64_install.adf](http://aminet.net/driver/video/Cybervision64_install.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [Cycas178_DE](http://aminet.net/gfx/3d/Cycas178_DE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#gfx-3d-cycas178_de-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.78 |
-| [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.78 |
+| [Cycas178_EN](http://aminet.net/gfx/3d/Cycas178_EN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#gfx-3d-cycas178_en-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.78 |
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.78 |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.78 |
 | [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
