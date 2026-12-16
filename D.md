@@ -244,7 +244,7 @@
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0b_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.0b |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.7 |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.6 |
-| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.7 |
+| [DocMa_1.6fix](http://aminet.net/gfx/misc/DocMa_1.6fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.7 |
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.11 |
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.0 |
 | [Doom64](http://aminet.net/game/shoot/Doom64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-shoot-doom64-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
