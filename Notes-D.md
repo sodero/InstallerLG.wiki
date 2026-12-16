@@ -172,6 +172,10 @@ DNA_Installer/DNA.Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 DOpus511ita/Installer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus511ita-average"></a>DOpus511Ita · Average
+
+DOpus511ita/Installer, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus511nl-novice"></a>DOpus511NL · Novice
 
 DOpus511NL/Installeer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
