@@ -844,6 +844,10 @@ FreeDBMOS/Install, InstallerLG 75ed5d2. Both end alike and leave the same result
 
 frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.".
 
+### <a name="dev-e-frumsplugs11-average"></a>frumSPlugs11 · Average
+
+frumSPlugs/Install frumSPlugs, InstallerLG 238591a. Both end alike with nothing installed.
+
 ### <a name="text-print-ftree0-3-syntax"></a>ftree0.3 · Syntax
 
 install-ftree line 153: missing ')' at the end of line 151, (set execrel ...). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
