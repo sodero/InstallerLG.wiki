@@ -256,7 +256,7 @@
 | [cbmconvert.i386-aros](http://aminet.net/util/conv/cbmconvert.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-conv-cbmconvert-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.1.4 |
 | [cd2guidev0.3](http://aminet.net/util/misc/cd2guidev0.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | cd2guide V0.3 |
 | [cdda_mpeg_op5](http://aminet.net/util/dopus/cdda_mpeg_op5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cdda_mpeg_op5-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#util-dopus-cdda_mpeg_op5-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [cdda_wbi](http://aminet.net/disk/cdrom/cdda_wbi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdda_wbi-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cdgsxlGUI2](http://aminet.net/gfx/misc/cdgsxlGUI2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.1 |
 | [cdp505](http://aminet.net/disk/misc/cdp505.lzh) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-misc-cdp505-lzh-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [cdp506](http://aminet.net/disk/misc/cdp506.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-misc-cdp506-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
