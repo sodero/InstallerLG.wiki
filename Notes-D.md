@@ -808,6 +808,10 @@ Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) d
 
 DragonDaemon107-Install/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-dragondaemon-average"></a>DragonDaemon · Average
+
+DragonDaemon107-Install/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-wb-dropit-novice"></a>DropIt · Novice
 
 DropIt!/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results.
