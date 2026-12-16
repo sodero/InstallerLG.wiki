@@ -348,6 +348,10 @@ InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 132.".
 
+### <a name="emplant-e586dx-v2-3-average"></a>Emplant e586DX v2.3 · Average
+
+InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="enigma-ii-project-novice"></a>Enigma II Project · Novice
 
 enigmaii_project/enigmaii_install_script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
