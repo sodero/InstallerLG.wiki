@@ -930,6 +930,10 @@ DEU/Install_DEU, InstallerLG 3705439. Both end alike with nothing installed.
 
 devedie/devedie.install, InstallerLG 7373e1d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "mossys:prefs/muigfx/" in line 93.".
 
+### <a name="gfx-show-devedie-average"></a>devedie · Average
+
+devedie/devedie.install, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="util-dtype-dfadt-391-novice"></a>dfadt-391 · Novice
 
 dfadt/Install-DFADT, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "all_includes.h" in line 82.".
