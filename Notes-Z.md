@@ -26,7 +26,7 @@ Zune68/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different resu
 
 ### <a name="zune68-os3-2026116-beta3-novice"></a>Zune68.OS3.2026116-beta3 · Novice
 
-Zune68/Install, InstallerLG 3705439. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/zunemaster.library (420940 bytes ----rwed).
+Zune68/Install, InstallerLG 238591a. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
 ### <a name="dev-lib-zlib125-novice"></a>zlib125 · Novice
 
