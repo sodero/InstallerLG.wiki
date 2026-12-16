@@ -824,6 +824,10 @@ HD_INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
 
 cgxv3_install, InstallerLG e0927c1. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="cybergraphx-v3-blizzardvisionppc-v2-8-average"></a>CyberGraphX v3 - BlizzardVisionPPC v2.8 · Average
+
+cgxv3_install, InstallerLG 3705439. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="cybergraphx-v3-cybervisionppc-v2-8-novice"></a>CyberGraphX v3 - CyberVisionPPC v2.8 · Novice
 
 cgxv3_install, InstallerLG 7373e1d. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
