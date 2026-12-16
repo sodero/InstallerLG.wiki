@@ -99,7 +99,7 @@
 | [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#biz-dbase-fiasco2_11_pch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown |
 | [FileConv](http://aminet.net/util/conv/FileConv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.50 |
-| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | Unknown | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | Unknown |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-libs-fileiditacat-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 1.1 |
 | [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
