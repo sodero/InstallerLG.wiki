@@ -56,7 +56,7 @@
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-irc-blackirc1-1pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
 | [Black_Book](http://aminet.net/biz/dbase/Black_Book.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | Unknown |
 | Blacks Editor v1.01 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#blacks-editor-v1-01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1a |
+| [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1a |
 | [Blanker-ff875](https://ftp.funet.fi/pub/amiga/fish/801-900/ff875/Blanker.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | Blitz Support Suite v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#blitz-support-suite-v2-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
