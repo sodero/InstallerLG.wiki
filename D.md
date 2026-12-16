@@ -157,7 +157,7 @@
 | [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#dev-debug-debuglib-1-0-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#dev-debug-debuglib-1-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-ums-decode_intui-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-ums-decode_intui-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#comm-ums-decode_intui-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 43.1 |
 | [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |

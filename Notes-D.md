@@ -488,6 +488,10 @@ Install DebugLib, InstallerLG 3705439. Both end alike and leave the same results
 
 Decode_Intui/InstallerScript, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Decode.intui" in line 74.".
 
+### <a name="comm-ums-decode_intui-average"></a>Decode_intui · Average
+
+Decode_Intui/InstallerScript, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-wb-deficons44-novice"></a>DefIcons44 · Novice
 
 DefIcons44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
