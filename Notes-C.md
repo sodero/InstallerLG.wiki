@@ -892,6 +892,10 @@ cyclonepack/Install_Cyclone, InstallerLG 3705439. Both end alike and leave the s
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="cygnused-professional-3-5-average"></a>CygnusED Professional 3.5 · Average
+
+Install-CED, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Prefs/Env-Archive/CED/.info; ENV:CED/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/CED/.info (2811 bytes ----rwed); only in A ENV:CED/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="cygnused-professional-v3-5-novice"></a>CygnusEd Professional v3.5 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
