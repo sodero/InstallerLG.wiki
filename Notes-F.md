@@ -504,6 +504,10 @@ FileIDItaCat/Install_FileIDItaCat, InstallerLG 75ed5d2. Both end alike and leave
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:FiloFax/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:WBStartup/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-time-filofaxpro_v15-average"></a>FiloFaxPro_v15 · Average
+
+FiloFax_Pro_v15/HD_Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mail-filter-novice"></a>Filter · Novice
 
 Filter1.5/Install Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:Filter" in line 15.".
