@@ -824,6 +824,10 @@ mULTI-tOP/mULTI-tOP.install, InstallerLG c1dbe55. Commodore's Installer ran the 
 
 mULTI-tOP/mULTI-tOP.install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 20: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="comm-bbs-fmt132-average"></a>fmt132 · Average
+
+mULTI-tOP/mULTI-tOP.install, InstallerLG c1dbe55. Commodore's Installer ran the script with line 20: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="fontforge-novice"></a>fontforge · Novice
 
 FontForge-20120731-b/Install, InstallerLG 43e727d. Both end alike with nothing installed.
