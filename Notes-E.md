@@ -46,7 +46,7 @@ A2410Driver/Install/Install_EGSA2410, InstallerLG de3896e. Both finish (rc 0) bu
 
 ### <a name="driver-video-egsa2410classi-average"></a>EGSA2410Classi · Average
 
-A2410Driver/Install/Install_EGSA2410, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:A2410Driver/Install/EGSA2410Prefs (content 26528 -> 16384 bytes; comment "" -> "EGS-Icon").
+A2410Driver/Install/Install_EGSA2410, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:A2410Driver/Install/EGSA2410Prefs (content 26528 -> 16384 bytes; comment "" -> "EGS-Icon"). Cause, as at Novice: EGS: does not exist, so the destinations are the script's own drawer and a file is copied onto itself; Commodore's Installer 44.10 stops there, InstallerLG goes on. Counted as PASS: InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08; the user, 2026-12-16).
 
 ### <a name="biz-misc-elsdemo-novice"></a>ELSDemo · Novice
 
