@@ -261,7 +261,7 @@
 | DosControl v6.0m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#doscontrol-v6-0m-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DosControl60](http://aminet.net/util/dir/DosControl60.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-doscontrol60-novice)</sup><br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 6.0m |
 | [DosWedge213](http://aminet.net/util/boot/DosWedge213.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-www-downloadzeit-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.5 (06 Nov 2022) |
+| [DownLoadZeit](http://aminet.net/comm/www/DownLoadZeit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-www-downloadzeit-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#comm-www-downloadzeit-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.5 (06 Nov 2022) |
 | [DragIt4](http://aminet.net/util/wb/DragIt4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dragondaemon-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.7 |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.4 |
