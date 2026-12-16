@@ -858,6 +858,10 @@ dCN!mULTiTOP/Install dCN!mULTiTOP, InstallerLG 3705439. Both end alike with noth
 
 dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 102.".
 
+### <a name="comm-bbs-dcn_z20-average"></a>dCN_Z20 · Average
+
+dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-d_new310-novice"></a>d_new310 · Novice
 
 dRE!NEW_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.".
