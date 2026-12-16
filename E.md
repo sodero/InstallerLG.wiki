@@ -108,7 +108,7 @@
 | [EnvoyARexx](http://aminet.net/comm/net/EnvoyARexx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
 | [Envoy_FR](http://aminet.net/comm/net/Envoy_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#comm-net-envoy_fr-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 40.33 |
 | [EpicLexikonPa](http://aminet.net/misc/misc/EpicLexikonPa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-misc-epiclexikonpa-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [EpsLab_1.02](http://aminet.net/util/conv/EpsLab_1.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Epson ES-600C Install | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [EqEd](http://aminet.net/misc/math/EqEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-math-eqed-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
