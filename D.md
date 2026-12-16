@@ -31,7 +31,7 @@
 | DOSBox_RTG_074011 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dosbox_rtg_074011-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DOSBox_RTG_074012 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dosbox_rtg_074012-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DOSBox_RTG_074013 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dosbox_rtg_074013-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| DOSBox_RTG_074014 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| DOSBox_RTG_074014 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dosbox_rtg_074014-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DOSBox_RTG_074016 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.20 |
 | [DOpus4NG_src](http://aminet.net/util/dopus/DOpus4NG_src.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4.21 |
