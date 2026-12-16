@@ -40,7 +40,7 @@
 | GVP A1200 SCSI-RAM Install Disk | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | GVP A1230 Turbo+ Performance Series II Install Disk v1.00 (1993-09)(Great Valley Products) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | GVP A1230 Turbo+ Performance Series II Install Disk v1.00 (1993-09)(Great Valley Products)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| GVP A1291 SCSI kit Perfomance Series II Install Disk v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| GVP A1291 SCSI kit Perfomance Series II Install Disk v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | GVP A4008 Install Disk v2.07 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | GVP IOExtender Install Disk v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | GVP IOExtender Install Disk v1.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
