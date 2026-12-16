@@ -75,7 +75,7 @@
 | Device-Masher System - DMS v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#device-masher-system-dms-v2-04-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Diavolo Backup Pro v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#diavolo-backup-pro-v3-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Diavolo Backup Pro v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#diavolo-backup-pro-v3-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| Diavolo Backup Pro v3.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Diavolo Backup Pro v3.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Diavolo Backup v1.10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Diavolo Backup v1.12 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Diavolo Backup v1.22 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
