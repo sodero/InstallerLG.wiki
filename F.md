@@ -24,7 +24,7 @@
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.25 |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.25 |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-frequest-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
-| [FResample](http://aminet.net/util/libs/FResample.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.0 |
+| [FResample](http://aminet.net/util/libs/FResample.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.0 |
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_25thyear-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [FS_ACSacrifice](http://aminet.net/game/data/FS_ACSacrifice.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_acsacrifice-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [FS_BFAv2.0](http://aminet.net/game/data/FS_BFAv2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_bfav2-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
