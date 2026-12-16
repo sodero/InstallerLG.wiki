@@ -104,7 +104,7 @@
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-bbs-chatwizard20-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [Cheat155](http://aminet.net/util/misc/Cheat155.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#util-misc-cheat155-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Cheat](http://aminet.net/game/hint/Cheat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#game-hint-cheat-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-hint-cheatscodes-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [CheatsCodes](http://aminet.net/game/hint/CheatsCodes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-hint-cheatscodes-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#game-hint-cheatscodes-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CheckHTML](http://aminet.net/comm/www/CheckHTML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.7 |
 | [Checker0v53Upg](http://aminet.net/text/misc/Checker0v53Upg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 0.53 (21-11-2000) |
 | [Checker0v5](http://aminet.net/text/misc/Checker0v5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.5 |

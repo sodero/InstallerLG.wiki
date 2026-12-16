@@ -332,6 +332,10 @@ Cheat/Install/English, InstallerLG 3705439. The only differences are icons for a
 
 CheatCodes/.Install/Cruise/Install-English, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cruise1:" in line 41.".
 
+### <a name="game-hint-cheatscodes-average"></a>CheatsCodes · Average
+
+CheatCodes/.Install/Cruise/Install-English, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="cinemorph-v1-0-novice"></a>Cinemorph v1.0 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
