@@ -692,6 +692,10 @@ install, InstallerLG 3705439. Commodore's Installer ran the script with line 746
 
 install, InstallerLG e0927c1. Commodore's Installer ran the script with line 739: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":devs/mfm.device.gary" in line 321.".
 
+### <a name="crossmac-v1-05-average"></a>CrossMAC v1.05 · Average
+
+install, InstallerLG 3705439. Commodore's Installer ran the script with line 739: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="dev-hwood-cubicide_hw100-novice"></a>CubicIDE_HW100 · Novice
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
