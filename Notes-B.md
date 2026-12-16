@@ -448,6 +448,10 @@ BitSkim/Install-BitSkim, InstallerLG 3705439. Both end alike and leave the same 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="bitskim-os3-0-2-average"></a>bitskim.OS3.0.2 · Average
+
+BitSkim/Install, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="dev-lib-blitz-novice"></a>blitz · Novice
 
 Blitz-0.8/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "SDK:Local/clib2/include/" in line 62.".
