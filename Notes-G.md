@@ -40,6 +40,10 @@ gdmail/Install, InstallerLG c1dbe55. Both end alike and leave the same results.
 
 GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-gdtrainer-average"></a>GDTrainer · Average
+
+GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG c1dbe55. Both end alike with nothing installed.
+
 ### <a name="text-edit-ged-phrcmp1-4-novice"></a>GED-PhrCmp1.4 · Novice
 
 ged-phrasecomp/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
