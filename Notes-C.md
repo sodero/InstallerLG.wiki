@@ -948,6 +948,10 @@ installdemo, InstallerLG 0092bb1. The script copies into System:Camouflage/patt,
 
 installdemo, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Camouflage/patt (dir ----rwed); only in B System:Camouflage/patt/p1 (2560 bytes ----rwed); only in B System:Camouflage/patt/p10 (2560 bytes ----rwed); only in B System:Camouflage/patt/p11 (2560 bytes ----rwed); only in B System:Camouflage/patt/p12 (2560 bytes ----rwed); only in B System:Camouflage/patt/p13 (2560 bytes ----rwed); only in B System:Camouflage/patt/p2 (2560 bytes ----rwed); only in B System:Camouflage/patt/p3 (2560 bytes ----rwed); only in B System:Camouflage/patt/p4 (2560 bytes ----rwed); only in B System:Camouflage/patt/p5 (2560 bytes ----rwed); and 4 more.
 
+### <a name="game-data-cannonfodder_nm-average"></a>cannonfodder_nm · Average
+
+CannonFodder_NM/InstallScript, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dev-e-capus2-novice"></a>capus2 · Novice
 
 This package has several install scripts and none is the main one: each of its 5 scripts runs on its own (the user, 2026-12-12): capus2/3DView/Executables/Install-3DView, capus2/ClickCx/Executables/Install-ClickCx, capus2/CxXref/Executables/Install-CxXref, capus2/WhatView/Executables/Install-WhatView, capus2/ZiqBoom!/Executables/Install-ZiqBoom!. The cell is PASS only when every one is PASS.
