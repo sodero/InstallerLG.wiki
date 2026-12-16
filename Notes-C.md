@@ -436,6 +436,10 @@ Cocolino-Install, InstallerLG 3705439. The only differences are icons for a (cop
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed.
 
+### <a name="codecraft-v1-15-average"></a>Codecraft v1.15 · Average
+
+Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="dev-misc-codecraft-adf-novice"></a>Codecraft.adf · Novice
 
 Install, InstallerLG de3896e. Both end alike with nothing installed.
