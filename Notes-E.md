@@ -616,6 +616,10 @@ envsof21/install, InstallerLG 3705439. Both end alike with nothing installed.
 
 envWRD44/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
+### <a name="text-edit-envwrd44_itali-average"></a>envWRD44_itali · Average
+
+envWRD44/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="text-edit-envwrd_ital-novice"></a>envWRD_ital · Novice
 
 envWRD44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
