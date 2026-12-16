@@ -464,10 +464,6 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 3705439. Both end alike and leave the same results.
 
-### <a name="fast-deluxe-stripper-v4-7-average"></a>Fast Deluxe Stripper v4.7 · Average
-
-Install DXSF, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:d (1568 bytes ----rwed); only in A Work:DMSDescript (16156 bytes ----rwed); only in A Work:FileIDExtract (25432 bytes ----rwed); only in A Work:lha (53592 bytes ----rwed); only in A Work:MaPuS (17508 bytes ----rwed); only in A Work:TextStrip (7844 bytes ----rwed); only in A Work:WhatIs (32028 bytes ----rwed).
-
 ### <a name="fastata-4000-and-fastata-ziv-controllers-v3-1-average"></a>FastATA 4000 and FastATA ZIV Controllers v3.1 · Average
 
 FastATA-Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DOSDrivers/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).

@@ -87,7 +87,7 @@
 | Fast Deluxe Stripper v1.06d | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Fast Deluxe Stripper v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Fast Deluxe Stripper v4.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| Fast Deluxe Stripper v4.7 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | FAIL<sup>[*](Notes-F#fast-deluxe-stripper-v4-7-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| Fast Deluxe Stripper v4.7 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Fast Deluxe Stripper v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | FastATA 1200 MK-V CF-SATA Controller v11.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | FastATA 4000 and FastATA ZIV Controllers v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-F#fastata-4000-and-fastata-ziv-controllers-v3-1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
