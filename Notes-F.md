@@ -12,6 +12,10 @@ INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="comm-bbs-f123_ins-average"></a>F123_INS · Average
+
+INSTALL, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="game-edit-f1gp-ed-novice"></a>F1GP-Ed · Novice
 
 F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG 75ed5d2. Both end alike with nothing installed.
