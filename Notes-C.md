@@ -768,6 +768,10 @@ Part 2 of 2, CyberAVI_QT_Src/distrib/Install CyberQT: PASS. Both end alike and l
 
 CyberClock/Install CyberClock, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-time-cyberclock_cze-average"></a>CyberClock_cze · Average
+
+CyberClock/Install CyberClock, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-patch-cyberforce2hd-novice"></a>CyberForce2HD · Novice
 
 HD_INSTALL, InstallerLG d741022. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CF:" in line 41.".
