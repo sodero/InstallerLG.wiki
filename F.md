@@ -188,7 +188,7 @@
 | [facts](http://aminet.net/comm/tcp/facts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 5.10 |
 | [fame_develop](http://aminet.net/comm/bbs/fame_develop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_develop-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_install-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| fat95.v20261115.OS3.20261115 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| fat95.v20261115.OS3.20261115 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | fat95.v20261127.OS3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 20261201 |
 | favapps | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
