@@ -1622,6 +1622,10 @@ assignprefs/install assignprefs, InstallerLG 3705439. The only differences are i
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Aurora_Install:Libs" in line 75.".
 
+### <a name="util-blank-auror15a-average"></a>Auror15a · Average
+
+Install, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="comm-bbs-autosend-novice"></a>AutoSend · Novice
 
 AutoSend/Installation, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.".
