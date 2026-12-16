@@ -1002,6 +1002,10 @@ Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG 43e727d. Both end alike wit
 
 DUDemo_Install/DUDemo-Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:DUDemo.info" in line 55.".
 
+### <a name="misc-sci-dudemo-average"></a>dudemo · Average
+
+DUDemo_Install/DUDemo-Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="gfx-show-dvplayer-demo-novice"></a>dvplayer-demo · Novice
 
 DvPlayer/DvPlayer_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
