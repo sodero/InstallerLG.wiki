@@ -860,6 +860,10 @@ ftree/install-ftree, InstallerLG de3896e. Commodore's Installer 43.3 finishes (r
 
 Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-fwrit-fw30int5-average"></a>fw30int5 · Average
+
+Install FinalWriter-030, InstallerLG 238591a. Both end alike with nothing installed.
+
 ### <a name="text-fwrit-fw30int6-novice"></a>fw30int6 · Novice
 
 Install FinalWriter-030, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

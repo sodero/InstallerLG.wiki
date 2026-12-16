@@ -237,7 +237,7 @@
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-e-frumsplugs11-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-F#dev-e-frumsplugs11-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.1 |
 | [fserv139c_pl2](http://aminet.net/comm/misc/fserv139c_pl2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ftree0.3](http://aminet.net/text/print/ftree0.3.lha) | PASS<sup>[*](Notes-F#text-print-ftree0-3-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-F#text-print-ftree0-3-novice)</sup> | N/A | N/A | Unknown |
-| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int5-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [fw30int5](http://aminet.net/text/fwrit/fw30int5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int5-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int5-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [fw30int6](http://aminet.net/text/fwrit/fw30int6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int6-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [fw30int7](http://aminet.net/text/fwrit/fw30int7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw30int7-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [fw4030r2](http://aminet.net/text/fwrit/fw4030r2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-fwrit-fw4030r2-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
