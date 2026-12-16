@@ -488,6 +488,10 @@ FastATA-Install, InstallerLG 3705439. The only differences are icons for a (copy
 
 Install_FastCall, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-misc-fetchrefs2-1-average"></a>FetchRefs2.1 · Average
+
+FetchRefs2.1/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="biz-dbase-fiasco2_11_pch-novice"></a>Fiasco2_11_pch · Novice
 
 Fiasco_2.11_Patch/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. It repeats (askdir (default "Work:")) in (while (not destok) ...) until the chosen drawer holds Fiasco, the program the patch is for; at NOVICE (askdir) returns Work: without asking, there is no Work:Fiasco, and the (message) saying so is not shown at NOVICE. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-193328-pkg-commodore and 20261210-194716-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
