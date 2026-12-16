@@ -1850,6 +1850,10 @@ APlayer/HDInstall, InstallerLG 3705439. Both end alike with nothing installed.
 
 MAPatch26-%3e27/Patch.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-wb-arcanoid26-27-average"></a>arcanoid26-27 · Average
+
+MAPatch26-%3e27/Patch.install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-wb-arcanoid27-28-novice"></a>arcanoid27-28 · Novice
 
 MAPatch27-%3e28/Patch.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
