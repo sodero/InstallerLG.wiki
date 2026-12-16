@@ -289,7 +289,7 @@
 | [cnet5demo](http://aminet.net/comm/cnet/cnet5demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnmp_10b-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
 | [codesets-6.21](http://aminet.net/util/libs/codesets-6.21.lha) | Unknown | Unknown | PASS<br><sub>2018-10-25</sub> | Unknown | Unknown |
-| [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 6.22 |
+| [codesets-6.22](http://aminet.net/util/libs/codesets-6.22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 6.22 |
 | [colorfield](http://aminet.net/dev/gui/colorfield.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-C#dev-gui-colorfield-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
 | [comic](http://aminet.net/biz/dbase/comic.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-24</sub> | Unknown | 2.1 |
 | [compare_module](http://aminet.net/util/dopus/compare_module.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-compare_module-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
