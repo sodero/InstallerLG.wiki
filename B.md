@@ -2,7 +2,7 @@
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | [BAH](http://aminet.net/text/edit/BAH.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#text-edit-bah-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-B#text-edit-bah-average)</sup><br><sub>2026-12-16</sub> | Unknown | 3.6 |
 | [BBase13aPch1](http://aminet.net/biz/misc/BBase13aPch1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase13apch1-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase13apch1-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.3a (1.1) |
-| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_020_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [BBase_020_pch](http://aminet.net/biz/misc/BBase_020_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_020_pch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_020_pch-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BBase_030_pch](http://aminet.net/biz/misc/BBase_030_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_030_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [BBase_040_pch](http://aminet.net/biz/misc/BBase_040_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_040_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [BBase_060_pch](http://aminet.net/biz/misc/BBase_060_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-misc-bbase_060_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
