@@ -1066,7 +1066,7 @@ clidt/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. C
 
 ### <a name="util-dtype-clidt_39-4-average"></a>clidt_39.4 · Average
 
-clidt/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/cli.datatype (2648 bytes ----rwed).
+clidt/Install, InstallerLG 3705439. Both finish (rc 0); only InstallerLG installed System:Classes/DataTypes/cli.datatype (2648 bytes), the (copylib) at lines 102-109. The file has no $VER and its RomTag is at offset 2544; the test machine's probes show Commodore's Installer 44.10's (copylib) skipping such a file at random without a word (one run copied it, the next didn't), where InstallerLG copies it every time. Counted as PASS: a quirk of Commodore's Installer (the user, 2026-12-16, issue #83).
 
 ### <a name="util-dopus-clipboard-novice"></a>clipboard · Novice
 
