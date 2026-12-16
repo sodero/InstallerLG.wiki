@@ -1922,6 +1922,10 @@ AWeb_APL/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Co
 
 AWebPPC/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-aweb_os4-average"></a>aweb_os4 · Average
+
+AWebPPC/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-www-awebjfif68020-novice"></a>awebjfif68020 · Novice
 
 awebjfif68020/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
