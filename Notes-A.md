@@ -1798,6 +1798,10 @@ AmIRSay/Install_AmIRSay, InstallerLG 3705439. Both end alike with nothing instal
 
 AMIS_C/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="dev-c-amis_c-average"></a>amis_c · Average
+
+AMIS_C/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-www-amis_html-novice"></a>amis_html · Novice
 
 AMIS_HTML/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
