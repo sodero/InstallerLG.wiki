@@ -880,6 +880,10 @@ Cycas1.78_EN_Install/Install, InstallerLG 3705439. The only differences are icon
 
 cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="dev-m2-cyclonebinv094-average"></a>CycloneBinV094 · Average
+
+cyclonepack/Install_Cyclone, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="cygnused-professional-3-5-novice"></a>CygnusED Professional 3.5 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.

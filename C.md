@@ -238,7 +238,7 @@
 | [CycasDemoNoFPU](http://aminet.net/gfx/misc/CycasDemoNoFPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.78 |
 | [CycasDemo__FPU](http://aminet.net/gfx/misc/CycasDemo__FPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.78 |
 | [Cyclone125c](http://aminet.net/comm/fido/Cyclone125c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-m2-cyclonebinv094-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [CycloneBinV094](http://aminet.net/dev/m2/CycloneBinV094.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-m2-cyclonebinv094-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#dev-m2-cyclonebinv094-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CygnusED Professional 3.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cygnused-professional-3-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CygnusEd Professional v3.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cygnused-professional-v3-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CygnusEd Professional v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cygnused-professional-v4-2-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
