@@ -744,6 +744,10 @@ hw4cubic/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 CutNPaste/Install Cut'n'Paste, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-cutnpaste34-average"></a>CutNPaste34 · Average
+
+CutNPaste/Install Cut'n'Paste, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="dev-misc-cyberavi_qt_sr-novice"></a>CyberAVI_QT_Sr · Novice
 
 This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): CyberAVI_QT_Src/distrib/Install CyberAVI, CyberAVI_QT_Src/distrib/Install CyberQT. The cell is PASS only when every one is PASS.
