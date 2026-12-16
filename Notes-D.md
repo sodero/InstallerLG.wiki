@@ -776,6 +776,10 @@ Dorkalize/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 Install_DosControl is not a text file: after a four-letter header it is binary data, packed or encrypted, so it can't be parsed as it is stored. The parser of the Commodore Installer 43.3 rejects the script too ("unexpected character" on line 2), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
+### <a name="doscontrol-v5-0f-average"></a>DosControl v5.0f · Average
+
+Install_DosControl, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="doscontrol-v6-0m-novice"></a>DosControl v6.0m · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
