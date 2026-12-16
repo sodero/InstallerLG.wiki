@@ -360,6 +360,10 @@ EngClock86/Install_EngClock, InstallerLG 3705439. The only differences are icons
 
 enigmaii_project/enigmaii_install_script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="enigma-ii-project-average"></a>Enigma II Project · Average
+
+enigmaii_project/enigmaii_install_script, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-net-envoy20patch1-novice"></a>Envoy20Patch1 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
