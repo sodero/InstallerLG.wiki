@@ -1108,6 +1108,10 @@ ConfScan/Install-ConfScan, InstallerLG 3705439. Both end alike with nothing inst
 
 cp4_update/Uninstall, InstallerLG 2e47acd. Both end alike with nothing installed.
 
+### <a name="misc-emu-cp4_update-average"></a>cp4_update · Average
+
+cp4_update/Uninstall, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-cp6-novice"></a>cp6 · Novice
 
 install.tis, InstallerLG 7c4dce4. Both end alike with nothing installed.
