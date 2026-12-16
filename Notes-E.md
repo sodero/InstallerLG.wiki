@@ -608,6 +608,10 @@ Encounter/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 envsof21/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="text-edit-envsof21-average"></a>envSOF21 · Average
+
+envsof21/install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="text-edit-envwrd44_itali-novice"></a>envWRD44_itali · Novice
 
 envWRD44/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
