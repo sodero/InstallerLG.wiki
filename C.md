@@ -128,7 +128,7 @@
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnet305c_d1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cobbweb1-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#comm-tcp-cobbweb1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Cocolino PS-2 Mouse Interface v1.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#cocolino-ps-2-mouse-interface-v1-3-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| Cocolino PS-2 Mouse Interface v1.3c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Cocolino PS-2 Mouse Interface v1.3c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#cocolino-ps-2-mouse-interface-v1-3c-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Codecraft v1.15 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#codecraft-v1-15-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [Codecraft.adf](http://aminet.net/dev/misc/Codecraft.adf) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#dev-misc-codecraft-adf-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.16 |
 | [Codesets-AmIRC](http://aminet.net/comm/irc/Codesets-AmIRC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-irc-codesets-amirc-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.3 |
