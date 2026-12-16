@@ -96,6 +96,10 @@ Install-DeluxePaintV, InstallerLG 3705439. Both end alike and leave the same res
 
 HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Dm_data:" in line 49.".
 
+### <a name="demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-average"></a>Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program · Average
+
+HDinstall, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="device-masher-system-dms-v2-04-novice"></a>Device-Masher System - DMS v2.04 · Novice
 
 Both stop at the same point and leave the same results (the same 16 files and drawers, alike in both): the script runs DMS TRANSLATE, which waits in its window for Return, until the rig's timeout.
