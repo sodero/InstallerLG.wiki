@@ -460,6 +460,10 @@ Codesets-AmIRC/Install, InstallerLG 3705439. Both end alike with nothing install
 
 collector3.5pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "collector.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/collector.catalog (10082 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="gfx-misc-collector3-5pl-average"></a>Collector3.5PL · Average
+
+collector3.5pl/Install, InstallerLG 3705439. The script copies into System:Locale/Catalogs/Polski, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/collector.catalog (10082 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
+
 ### <a name="game-patch-colonizationpl-novice"></a>ColonizationPL · Novice
 
 ColonizationPL/Instaluj Colonization PL, InstallerLG 75ed5d2. Both end alike with nothing installed.
