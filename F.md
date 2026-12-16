@@ -156,7 +156,7 @@
 | Forge - Texture Designer | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Forge - Texture Designer v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Fortune](http://aminet.net/misc/misc/Fortune.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 1.2 |
-| [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 german |
+| [FotoBestellung](http://aminet.net/biz/dbase/FotoBestellung.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 german |
 | FrameMachine v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | FrameMachine v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Framsticks](http://aminet.net/misc/sci/Framsticks.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#misc-sci-framsticks-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.02 |
