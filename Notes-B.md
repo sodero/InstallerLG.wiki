@@ -432,6 +432,10 @@ BlueInstall/Install, InstallerLG 0092bb1. The script copies into System:Locale/C
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="comm-tcp-bitskim-average"></a>bitskim · Average
+
+BitSkim/Install, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="bitskim-os3-0-1-novice"></a>bitskim.OS3.0.1 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
