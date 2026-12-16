@@ -48,7 +48,7 @@
 | [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#gfx-misc-gallery-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-G#gfx-misc-gallery-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.3 |
 | GameSmith | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-G#gamesmith-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-G#gamesmith-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#biz-misc-gene1_1demo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#biz-misc-gene1_1demo-novice)</sup><br><sub>2026-12-09</sub> | FAIL<sup>[*](Notes-G#biz-misc-gene1_1demo-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GedEiffel](http://aminet.net/text/edit/GedEiffel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-gedeiffel-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | Unknown |
 | [GedInstaller](http://aminet.net/text/edit/GedInstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-gedinstaller-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [GeneticSpecies_Demo3](http://aminet.net/game/demo/GeneticSpecies_Demo3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
