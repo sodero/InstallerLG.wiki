@@ -200,6 +200,10 @@ ShadowOfTheBeast3Install/Install, InstallerLG 3705439. Cannot be compared on the
 
 BeeBase/Install-BeeBase, InstallerLG e0927c1. Both end alike with nothing installed.
 
+### <a name="beebase-1-0-average"></a>BeeBase-1.0 · Average
+
+BeeBase/Install-BeeBase, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-beebase-1-2-novice"></a>BeeBase-1.2 · Novice
 
 BeeBase/Install-BeeBase, InstallerLG 7c4dce4. Both end alike with nothing installed.
