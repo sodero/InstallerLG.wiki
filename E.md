@@ -65,7 +65,7 @@
 | [EasyRexxV30](http://aminet.net/dev/misc/EasyRexxV30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-misc-easyrexxv30-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [EasyRexxV32](http://aminet.net/dev/misc/EasyRexxV32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-misc-easyrexxv32-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [EasyTM](http://aminet.net/util/cdity/EasyTM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
-| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [EasyVideo43](http://aminet.net/biz/dbase/EasyVideo43.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Easylife110_P1](http://aminet.net/dev/amos/Easylife110_P1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-amos-easylife110_p1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [EasyrexxSource](http://aminet.net/dev/c/EasyrexxSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-c-easyrexxsource-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [EdSpellV1.0](http://aminet.net/text/edit/EdSpellV1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
