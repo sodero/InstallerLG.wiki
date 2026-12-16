@@ -1626,6 +1626,10 @@ AutoSend/Installation, InstallerLG 75ed5d2. Both end alike with nothing installe
 
 abfdikv4.0/required_pd_progs/dms2.04/Install DMS, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Device Masher International:Libs/reqtools.library" in line 36.".
 
+### <a name="util-arc-abfdik40-average"></a>abfdik40 · Average
+
+abfdikv4.0/required_pd_progs/dms2.04/Install DMS, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="disk-bakup-abtoolspch102-novice"></a>abtoolspch102 · Novice
 
 abt_install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back Tools:Libs2.0/amigaguide.library" in line 23.".
