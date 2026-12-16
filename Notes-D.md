@@ -764,6 +764,10 @@ Update_Dopus511, InstallerLG 3705439. Both end alike with nothing installed.
 
 LhADir/Install LhADir, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus511-average"></a>Dopus511 · Average
+
+LhADir/Install LhADir, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="doscontrol-v4-0-syntax"></a>DosControl v4.0 · Syntax
 
 Install_DosControl is not a text file: after a four-letter header it is binary data, packed or encrypted, so it can't be parsed as it is stored. The parser of the Commodore Installer 43.3 rejects the script too ("unexpected character" on line 2), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
