@@ -396,6 +396,10 @@ PCH582/Opus_Patch581-582, InstallerLG 3705439. Both end alike with nothing insta
 
 DOpusXFD/Install_DOpusXFD, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOpusXFD" in line 11.".
 
+### <a name="util-dopus-dopusxfd-average"></a>DOpusXFD · Average
+
+DOpusXFD/Install_DOpusXFD, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-dir-dw2releaseupd1-novice"></a>DW2ReleaseUpd1 · Novice
 
 Install-DirWork, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
