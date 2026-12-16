@@ -188,6 +188,10 @@ DOpus511NL/Installeer, InstallerLG 3705439. Both end alike with nothing installe
 
 dopus511norsk/Installer, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus511norsk-average"></a>DOpus511Norsk · Average
+
+dopus511norsk/Installer, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus55it-novice"></a>DOpus55IT · Novice
 
 opus55it/Installa, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
