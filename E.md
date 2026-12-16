@@ -50,7 +50,7 @@
 | [EZPatch](http://aminet.net/dev/e/EZPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-ezpatch-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#dev-e-ezpatch-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [EZPgerNG_CE](http://aminet.net/comm/misc/EZPgerNG_CE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-E#comm-misc-ezpgerng_ce-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.1 |
 | EaglePlayer v1.50 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#eagleplayer-v1-50-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| EaglePlayer v1.52 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| EaglePlayer v1.52 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-E#eagleplayer-v1-52-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | EaglePlayer v1.52b | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [Eagleplayer](http://aminet.net/mus/play/Eagleplayer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | Unknown |
 | [EasyACDDA](http://aminet.net/disk/cdrom/EasyACDDA.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 1.9 |
