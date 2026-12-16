@@ -584,6 +584,10 @@ InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 130.".
 
+### <a name="emplant_prosw_14-average"></a>emplant_prosw_14 · Average
+
+InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="misc-emu-emutools-i386-aros-novice"></a>emutools.i386-aros · Novice
 
 EMUTools/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/bdiff (8488 bytes ----rwed); only in B System:C/behead (6712 bytes ----rwed); only in B System:C/dasm6502 (82460 bytes ----rwed); only in B System:C/dasmz80 (104248 bytes ----rwed); only in B System:C/fam2fds (7316 bytes ----rwed); only in B System:C/fdslist (8556 bytes ----rwed); only in B System:C/gbalist (85616 bytes ----rwed); only in B System:C/gbdasm (96928 bytes ----rwed); only in B System:C/gblist (89820 bytes ----rwed); only in B System:C/neslist (86252 bytes ----rwed); only in B System:C/smd2bin (13120 bytes ----rwed); only in B System:C/undouble (7416 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.". Cause: line 29 copies with (dest (tackon #source @destination)), and #source is never set. Commodore's Installer 43.3 stops there ("TACKON: String argument expected") and installs nothing more; InstallerLG takes the unset variable as "" and installs into C:, as the script means. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
