@@ -90,7 +90,7 @@
 | Brilliance v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Brilliance v2.0 199x - cr Skid Row Disk 1 of 3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#brilliance-v2-0-199x-cr-skid-row-disk-1-of-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [BrowserII](http://aminet.net/util/dir/BrowserII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-dir-browserii-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | V3.09 |
-| [Bump](http://aminet.net/dev/misc/Bump.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 3.4 |
+| [Bump](http://aminet.net/dev/misc/Bump.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.4 |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | BurnIt v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-00-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | BurnIt v1.07 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-07-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
