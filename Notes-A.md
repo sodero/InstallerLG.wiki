@@ -1466,6 +1466,20 @@ Part 4 of 5, Files_for_install/rmh/install: PASS. Both end alike and leave the s
 
 Part 5 of 5, Files_for_install/rxsocket/install: PASS. Both end alike and leave the same results.
 
+### <a name="comm-net-amitory10-average"></a>Amitory10 · Average
+
+This package has several install scripts and none is the main one: each of its 5 scripts runs on its own (the user, 2026-12-12): Files_for_install/MUIRexx3.0/MUIRexx_Install, Files_for_install/ReqTools/RexxReqTools/Install, Files_for_install/RexxTricks/install_rexxtricks, Files_for_install/rmh/install, Files_for_install/rxsocket/install. The cell is PASS only when every one is PASS.
+
+Part 1 of 5, Files_for_install/MUIRexx3.0/MUIRexx_Install: PASS. Both end alike and leave the same results.
+
+Part 2 of 5, Files_for_install/ReqTools/RexxReqTools/Install: PASS. Files_for_install/ReqTools/RexxReqTools/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
+Part 3 of 5, Files_for_install/RexxTricks/install_rexxtricks: PASS. Files_for_install/RexxTricks/install_rexxtricks, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
+Part 4 of 5, Files_for_install/rmh/install: PASS. Both end alike and leave the same results.
+
+Part 5 of 5, Files_for_install/rxsocket/install: PASS. Both end alike and leave the same results.
+
 ### <a name="dev-amos-amosmultienv11-novice"></a>AmosMultiEnv11 · Novice
 
 AmosMultiEnv/Install_AMOSMultiEnv, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
