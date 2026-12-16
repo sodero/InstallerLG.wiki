@@ -396,6 +396,10 @@ classaction4.2pl/Install, InstallerLG 3705439. The script copies into System:Loc
 
 ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="util-cdity-cliptool38_1-average"></a>ClipTool38_1 · Average
+
+ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-wb-clipper_awnp-novice"></a>Clipper_AWNP · Novice
 
 Clipper_AWNP/Install-Clipper, InstallerLG 7c4dce4. Both end alike and leave the same results.
