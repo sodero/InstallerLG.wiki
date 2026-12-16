@@ -356,6 +356,10 @@ Both stop at the same point and leave the same results (the same 6 files and dra
 
 BrowserII_v3_09/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:Libs/RexxDosSupport.library (8636 bytes ----rwed); changed System:WBStartup/BrowserII.info (content 1754 -> 1752 bytes). Cause: RexxDosSupport.library has no version string; Commodore's Installer 43.3 reads version 2.1 from the library's RTF_AUTOINIT table and copies it, InstallerLG 0092bb1 read none and skipped it (fixed in InstallerLG 580915b, which reads it the same way). The icon: line 334 deletes the tool type CX_POPUP=NO with (settooltype "CX_POPUP=NO"); Commodore's Installer 43.3 mishandles a tool type found by its whole text and deletes the icon's last tool type, DONOTWAIT, instead; InstallerLG deletes CX_POPUP=NO. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
 
+### <a name="util-arc-burngui-average"></a>BurnGUI · Average
+
+burngui/BurnGUI_Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="burnit-v1-00-novice"></a>BurnIt v1.00 · Novice
 
 Both stop at the same point and leave the same results (the same 2 files and drawers, alike in both): the script runs BurnIt, whose registration window waits for a name and address, until the rig's timeout.
