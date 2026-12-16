@@ -938,6 +938,10 @@ devedie/devedie.install, InstallerLG 3705439. Both end alike and leave the same 
 
 dfadt/Install-DFADT, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "all_includes.h" in line 82.".
 
+### <a name="util-dtype-dfadt-391-average"></a>dfadt-391 · Average
+
+dfadt/Install-DFADT, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="comm-maxs-dfbv13-novice"></a>dfbv13 · Novice
 
 dfb/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.".
