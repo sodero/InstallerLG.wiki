@@ -23,7 +23,7 @@
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 4.2 |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-shoot-glquaker200-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-G#game-shoot-glquaker200-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.7.1 |
-| [GLTron](http://aminet.net/game/actio/GLTron.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-actio-gltron-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
+| [GLTron](http://aminet.net/game/actio/GLTron.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-actio-gltron-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-G#game-actio-gltron-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [GList10](http://aminet.net/disk/misc/GList10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [GMC-BBS-262](http://aminet.net/comm/bbs/GMC-BBS-262.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.62 |
 | [GMPlay13](http://aminet.net/mus/midi/GMPlay13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#mus-midi-gmplay13-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
