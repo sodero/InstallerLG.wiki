@@ -240,7 +240,7 @@
 | Distant Suns v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#distant-suns-v4-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Distant Suns v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.0 |
-| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0a_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.0a |
+| [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0a_pch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0a_pch-average)</sup><br><sub>2026-12-16</sub> | Unknown | 3.0a |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0b_pch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.0b |
 | [DoIcon17](http://aminet.net/util/cli/DoIcon17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.7 |
 | [DocMa_1.6](http://aminet.net/gfx/misc/DocMa_1.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.6 |

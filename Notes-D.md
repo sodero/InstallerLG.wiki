@@ -708,6 +708,10 @@ Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script 
 
 Update_DoDIZv3, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-dodizv3_0a_pch-average"></a>DoDIZv3_0a_pch · Average
+
+Update_DoDIZv3, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-misc-dodizv3_0b_pch-novice"></a>DoDIZv3_0b_pch · Novice
 
 Update_DoDIZv3, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
