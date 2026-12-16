@@ -59,7 +59,7 @@
 | [BlacksEditor](http://aminet.net/text/edit/BlacksEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1a |
 | [Blanker-ff875](https://ftp.funet.fi/pub/amiga/fish/801-900/ff875/Blanker.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Blanker2.6](http://aminet.net/util/blank/Blanker2.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| Blitz Support Suite v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#blitz-support-suite-v2-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Blitz Support Suite v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#blitz-support-suite-v2-5-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#blitz-support-suite-v2-5-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BlitzBank230](http://aminet.net/biz/misc/BlitzBank230.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-11-04</sub> | Unknown | 2.30 |
 | [BlitzDms](http://aminet.net/util/pack/BlitzDms.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.12 |
 | [BlizzardVision_install](http://aminet.net/driver/video/BlizzardVision_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#driver-video-blizzardvision_install-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 41.19/r70a |
