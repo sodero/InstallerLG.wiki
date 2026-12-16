@@ -302,7 +302,7 @@
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-04-24</sub> | Unknown | Unknown |
 | [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3.15 |
 | [dilusr](http://aminet.net/util/misc/dilusr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 1.50 |
-| [dirtree.i386-aros](http://aminet.net/util/cli/dirtree.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 40.8 |
+| [dirtree.i386-aros](http://aminet.net/util/cli/dirtree.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 40.8 |
 | [dis8080.i386-aros](http://aminet.net/dev/cross/dis8080.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2022 |
 | [dis8080_OS4](http://aminet.net/dev/cross/dis8080_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2022 |
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 1.3 |
