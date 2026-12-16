@@ -487,3 +487,7 @@ BoulderDash/Install_BoulderDash, InstallerLG 7c4dce4. Both Installers stop at th
 ### <a name="demo-sound-brdrlne1-dms-novice"></a>brdrlne1.dms · Novice
 
 Install, InstallerLG 7373e1d. Both stop at the same request: the script asks for the disk Borrrderline2, which the row does not have (Commodore's asks again after Proceed, InstallerLG waits in Retry/Skip/Abort); both time out there with the same files on disk (7 changes, no difference). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
+
+### <a name="util-boot-bs140-average"></a>bs140 · Average
+
+BootSelector1.40/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).

@@ -135,6 +135,6 @@
 | [bootute_v2.7](http://aminet.net/util/misc/bootute_v2.7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [boulderkithd](http://aminet.net/game/patch/boulderkithd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-boulderkithd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [brdrlne1.dms](http://aminet.net/demo/sound/brdrlne1.dms) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-B#demo-sound-brdrlne1-dms-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| [bs140](http://aminet.net/util/boot/bs140.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [bs140](http://aminet.net/util/boot/bs140.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#util-boot-bs140-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [bud111](http://aminet.net/biz/misc/bud111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown |
 | [bulder](http://aminet.net/game/misc/bulder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
