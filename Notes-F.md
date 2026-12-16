@@ -784,6 +784,10 @@ fback-dist/Install_Fback, InstallerLG 3705439. Commodore's Installer ran the scr
 
 FDA_Demo/Install_FDA, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info; System:System/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:System/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-cdrom-fixzappo-average"></a>fixzappo · Average
+
+FixZappo/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-role-flare_os4_0_19-novice"></a>flare_os4_0_19 · Novice
 
 flare-0.19/Install, InstallerLG de3896e. Both end alike with nothing installed.
