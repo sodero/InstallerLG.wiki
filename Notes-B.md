@@ -150,7 +150,7 @@ Beam68/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different resu
 
 ### <a name="beam68-0-1-os3-average"></a>Beam68-0.1.OS3 · Average
 
-Beam68/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 15098 -> 15098 bytes).
+Beam68/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 15098 -> 15098 bytes). Cause, as at Novice: the differing files are written by the package's own program, which the script starts, not by the installer. Counted as PASS: files written by programs (the rule of 2026-12-09; the user, 2026-12-16).
 
 ### <a name="util-wb-beam68-0-2-novice"></a>Beam68-0.2 · Novice
 
