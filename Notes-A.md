@@ -1230,6 +1230,10 @@ AlgoMusic/Install, InstallerLG 43e727d. Commodore's Installer ran the script wit
 
 AmBoS-Install/AmBoS-Update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Backup:2.98k" in line 783.".
 
+### <a name="comm-ambos-ambos-update-average"></a>AmBoS-Update · Average
+
+AmBoS-Install/AmBoS-Update, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amftp191-novice"></a>AmFTP191 · Novice
 
 AmFTP/Install_AmFTP, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 232.".

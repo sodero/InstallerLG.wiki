@@ -402,7 +402,7 @@
 | [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.37 |
 | [Allocator4_0](http://aminet.net/util/wb/Allocator4_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmBoS-Demo](http://aminet.net/comm/ambos/AmBoS-Demo.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2.98 |
-| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-ambos-update-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | AmBoS 2.98 |
+| [AmBoS-Update](http://aminet.net/comm/ambos/AmBoS-Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-ambos-update-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-A#comm-ambos-ambos-update-average)</sup><br><sub>2026-12-16</sub> | Unknown | AmBoS 2.98 |
 | [AmFTP191](http://aminet.net/comm/tcp/AmFTP191.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amftp191-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | Unknown |
 | [AmFinger1.5](http://aminet.net/comm/tcp/AmFinger1.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amfinger1-5-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 1.5 |
 | [AmTagEd](http://aminet.net/mus/misc/AmTagEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | 1.75 |
