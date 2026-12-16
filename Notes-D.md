@@ -866,6 +866,10 @@ dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG 3705439. Both end alike with nothing in
 
 dRE!NEW_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.".
 
+### <a name="comm-bbs-d_new310-average"></a>d_new310 · Average
+
+dRE!NEW_PUB/Install/Weektop.install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-d_top10-novice"></a>d_top10 · Novice
 
 dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "FAME:MODULES/UTILS" in line 116.".
