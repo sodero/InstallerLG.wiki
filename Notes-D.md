@@ -4,6 +4,10 @@ Notes for the [D](D) table.
 
 INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="d-access-v2-0-average"></a>D-Access v2.0 · Average
+
+INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="driver-input-dcekeyfix-average"></a>DCEKeyFix · Average
 
 README isn't shown. Only images are supported by (showmedia)
