@@ -222,7 +222,7 @@
 | [CyberGraphX_4.3rc6](http://aminet.net/driver/video/CyberGraphX_4.3rc6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cybergraphx_4-3rc6-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 42.7/r6 |
 | [CyberQT](http://aminet.net/gfx/show/CyberQT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.4 |
 | [CyberSpc](http://aminet.net/game/role/CyberSpc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-role-cyberspc-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [CyberView3_0a](http://aminet.net/gfx/show/CyberView3_0a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CyberVision64 Install Disk v1.31 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cybervision64-install-disk-v1-31-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CyberVision64 Install Disk v1.36 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CyberVision64 Install Disk v1.37 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
