@@ -231,7 +231,7 @@
 | fpc-install.3.2.ppc-mos_320 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | freeciv-sdl | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-F#freeciv-sdl-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-tcp-freedbmos-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 13.2 |
-| [freedb](http://aminet.net/comm/tcp/freedb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 13.2 |
+| [freedb](http://aminet.net/comm/tcp/freedb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 13.2 |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3.1 |
 | [freetype2_lib](http://aminet.net/util/libs/freetype2_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.3 |
 | [frumSPlugs11](http://aminet.net/dev/e/frumSPlugs11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-e-frumsplugs11-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
