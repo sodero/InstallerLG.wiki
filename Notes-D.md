@@ -540,6 +540,10 @@ Deverb1.0/InstallDeverb, InstallerLG 3705439. The only differences are icons for
 
 Update, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondcavesii-average"></a>DiamondCavesII · Average
+
+Update, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondedit1_6-novice"></a>DiamondEdit1_6 · Novice
 
 Editor1.6/InstallEditor, InstallerLG d4ad6bc. Both end alike with nothing installed.
