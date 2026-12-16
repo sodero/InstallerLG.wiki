@@ -588,6 +588,14 @@ Part 1 of 2, CyberAVI_QT_Src/distrib/Install CyberAVI: PASS. Both end alike and 
 
 Part 2 of 2, CyberAVI_QT_Src/distrib/Install CyberQT: PASS. Both end alike and leave the same results.
 
+### <a name="dev-misc-cyberavi_qt_sr-average"></a>CyberAVI_QT_Sr · Average
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): CyberAVI_QT_Src/distrib/Install CyberAVI, CyberAVI_QT_Src/distrib/Install CyberQT. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, CyberAVI_QT_Src/distrib/Install CyberAVI: PASS. Both end alike and leave the same results.
+
+Part 2 of 2, CyberAVI_QT_Src/distrib/Install CyberQT: PASS. Both end alike and leave the same results.
+
 ### <a name="game-patch-cyberforce2hd-novice"></a>CyberForce2HD · Novice
 
 HD_INSTALL, InstallerLG d741022. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CF:" in line 41.".
