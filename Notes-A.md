@@ -1634,6 +1634,10 @@ abfdikv4.0/required_pd_progs/dms2.04/Install DMS, InstallerLG 3705439. Both end 
 
 abt_install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back Tools:Libs2.0/amigaguide.library" in line 23.".
 
+### <a name="disk-bakup-abtoolspch102-average"></a>abtoolspch102 · Average
+
+abt_install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="disk-bakup-abtoolspch104-novice"></a>abtoolspch104 · Novice
 
 abt_install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back Tools:Libs2.0/amigaguide.library" in line 23.".
