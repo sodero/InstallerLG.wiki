@@ -914,6 +914,10 @@ DMA/Install, InstallerLG 570290d. Commodore's Installer ran the script with line
 
 DungeonMasterHD/Install_Game, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-dmhd-average"></a>dmhd · Average
+
+DungeonMasterHD/Install_Game, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="dopus422-novice"></a>dopus422 · Novice
 
 InstallOpus, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:.info (564 bytes ----rw-d); only in B System:C/DOpus_Disk (27620 bytes ----rwed); only in B System:C/DOpus_Icon (11592 bytes --p-rwed); only in B System:C/DOpus_Print (21956 bytes ----rwed); only in B System:C/DOpusRT (5080 bytes ----rwed); only in B System:ConfigOpus (135968 bytes ----rwed); only in B System:ConfigOpus.info (1718 bytes ----rw-d); only in B System:DirectoryOpus (273256 bytes ----rwed); only in B System:DirectoryOpus.info (1722 bytes ----rw-d); only in B System:Libs/DOpus.Library (63476 bytes ----rwed); only in B System:Libs/InovaMusic.Library (34208 bytes ----rwed); only in B System:Libs/PowerPacker.Library (6036 bytes ----rwed); only in B System:S/ConfigOpus.HLP (40508 bytes ----rwed); only in B System:S/DirectoryOpus.HLP (29553 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 504.". Cause: the script's boot-floppy branch uses the variable of the install drawer, which only its hard-drive branch sets. Commodore's Installer 43.3 stops there before anything is copied; InstallerLG goes on and installs the floppy version to Sys:. PASS by design: InstallerLG takes an unset variable as an empty string where Commodore's Installer stops (the user, 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
