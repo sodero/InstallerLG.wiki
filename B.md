@@ -93,7 +93,7 @@
 | [Bump](http://aminet.net/dev/misc/Bump.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.4 |
 | [BurnGUI](http://aminet.net/util/arc/BurnGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | BurnIt v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-00-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| BurnIt v1.07 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-07-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| BurnIt v1.07 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-07-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | BurnIt v1.20 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-20-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | BurnIt v1.21 (1997-04-08)(DnS)(SW-R) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-21-1997-04-08-dns-sw-r-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | BurnIt v1.21 (demo) (1997-04-08)(DnS)(SW) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-21-demo-1997-04-08-dns-sw-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
