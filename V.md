@@ -162,9 +162,9 @@
 | [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-edit-vim-bin-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7.0 |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [visual](http://aminet.net/gfx/misc/visual.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| [visual](http://aminet.net/gfx/misc/visual.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | Unknown |
 | [visualed](http://aminet.net/dev/e/visualed.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-e-visualed-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| [visualsort115](http://aminet.net/dev/e/visualsort115.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | Unknown |
 | [vlabtv016](http://aminet.net/gfx/misc/vlabtv016.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [vokabeltr2.3b](http://aminet.net/misc/edu/vokabeltr2.3b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 2.3b |
 | [vokabi2](http://aminet.net/misc/edu/vokabi2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 1.0 |

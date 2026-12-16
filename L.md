@@ -17,7 +17,7 @@
 | [LJ4Boost121](http://aminet.net/text/print/LJ4Boost121.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-print-lj4boost121-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [LK_V1.06](http://aminet.net/dev/misc/LK_V1.06.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.1 |
-| [LOON02](http://aminet.net/game/hint/LOON02.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.0 |
+| [LOON02](http://aminet.net/game/hint/LOON02.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | 1.0 |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown |
 | [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up060-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 0.95 beta |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 0.95 beta |
@@ -32,7 +32,7 @@
 | [Leagues10](http://aminet.net/biz/dbase/Leagues10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-role-legendelvesupd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.5 |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 1.5 |
-| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 2.0 |
+| [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | 2.0 |
 | [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-edit-lem2leved210rg-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | V2.1 (04-May-98) |
 | Leto v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#biz-dbase-lex_demo-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-05-10</sub> | Unknown | 1.0 DEMO |
@@ -123,7 +123,7 @@
 | [libsps](http://aminet.net/dev/lib/libsps.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libsps-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0 |
 | [libtiff](http://aminet.net/dev/lib/libtiff.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libtiff-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 3.8.2 |
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libtre-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 0.8.0 |
-| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.1.6 |
+| [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | 0.1.6 |
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libxmi-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.17 |
@@ -132,7 +132,7 @@
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-misc-loto-francais-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | freeware,demo only, but you can |
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-24</sub> | Unknown | 1.0 |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2.3 |
 | [ltris](http://aminet.net/game/think/ltris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-think-ltris-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.0.11 |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 5.0 |
