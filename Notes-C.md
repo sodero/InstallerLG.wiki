@@ -180,6 +180,10 @@ CManager/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="dev-c-cprfix-average"></a>CPRFiX · Average
+
+CPRFiX/Install_CPRFiX, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="driver-media-cs-scsi-tools-31-novice"></a>CS-SCSI-Tools-31 · Novice
 
 Install_SCSI, InstallerLG 75ed5d2. Both end alike with nothing installed.
