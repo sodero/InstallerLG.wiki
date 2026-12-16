@@ -68,7 +68,7 @@
 | Demo Mania v1.80 (1994)(Black Legend)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Demo Mania v1.80 (1995)(Silicon Motion)(SW) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| DesktopMAGIC v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| DesktopMAGIC v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#desktopmagic-v2-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DesktopMAGIC v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | Device-Masher System - DMS v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
