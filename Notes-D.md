@@ -236,6 +236,10 @@ DMS2HD_PL/Instalacja, InstallerLG 3705439. Both end alike with nothing installed
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DMSII/DMSII" in line 81.".
 
+### <a name="util-arc-dmsii_v1-0-average"></a>DMSII_V1.0 · Average
+
+Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-cdity-dm_minmax-novice"></a>DM_MinMax · Novice
 
 DM_MinMax/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
