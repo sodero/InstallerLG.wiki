@@ -376,6 +376,10 @@ Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 EnvoyUpdate3.1/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-net-envoy3_1update-average"></a>Envoy3_1Update · Average
+
+EnvoyUpdate3.1/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-net-envoy_fr-novice"></a>Envoy_FR · Novice
 
 Envoy_FR/Install_Catalog, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/français, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "envoyprefs.catalog" in line 39.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/français (dir ----rwed); only in B System:Locale/Catalogs/français/sys (dir ----rwed); only in B System:Locale/Catalogs/français/sys/envoyprefs.catalog (9640 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
