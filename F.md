@@ -131,7 +131,7 @@
 | [FinalExe](http://aminet.net/util/wb/FinalExe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-wb-finalexe-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | FinalFax95 & FinalWriter Patch for 68030 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#finalfax95-finalwriter-patch-for-68030-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | FinalWrapper v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#finalwrapper-v3-0-novice)</sup><br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [FindPlus](http://aminet.net/util/dir/FindPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.1.2 |
+| [FindPlus](http://aminet.net/util/dir/FindPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1.2 |
 | FindPlus.OS3.1.1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | FindPlus.OS3.1.1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
