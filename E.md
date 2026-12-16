@@ -42,7 +42,7 @@
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | GoyaSE |
 | [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Goya |
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.00 |
-| [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 3.04 |
+| [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.04 |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [EZCron](http://aminet.net/util/time/EZCron.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-time-ezcron-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Release 3 v3.046 |
 | [EZPagerNG_CE](http://aminet.net/comm/misc/EZPagerNG_CE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.7 |
