@@ -116,7 +116,7 @@
 | [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.2 |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.2 |
 | [binarydt_39.11](http://aminet.net/util/dtype/binarydt_39.11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-dtype-binarydt_39-11-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-B#util-dtype-binarydt_39-11-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [binstall](http://aminet.net/util/wb/binstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-wb-binstall-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [binstall](http://aminet.net/util/wb/binstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-wb-binstall-novice)</sup><br><sub>2026-12-08</sub> | FAIL<sup>[*](Notes-B#util-wb-binstall-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [birdbase2](http://aminet.net/biz/dbase/birdbase2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-08</sub> | Unknown | Unknown |
 | [bison-bin](http://aminet.net/dev/gg/bison-bin.lha) | Unknown<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.25 |
 | [bitskim](http://aminet.net/comm/tcp/bitskim.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#comm-tcp-bitskim-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-B#comm-tcp-bitskim-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.3 |
