@@ -122,7 +122,7 @@ ACostlySacrifice/Mod.install, InstallerLG 7373e1d. The script copies into Work:D
 
 ### <a name="game-data-fs_acsacrifice-average"></a>FS_ACSacrifice · Average
 
-ACostlySacrifice/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Sacrifice.fsm (40830 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/ACostlySacrifice.guide (1302 bytes ----rwed).
+ACostlySacrifice/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Sacrifice.fsm (40830 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/ACostlySacrifice.guide (1302 bytes ----rwed). Cause, as at Novice: the script copies into a drawer the rig does not have; Commodore's Installer 44.10 does not create it, InstallerLG creates it and installs. Counted as PASS: InstallerLG creating a destination drawer Commodore's Installer fails on (the rule of 2026-12-07; the user, 2026-12-16).
 
 ### <a name="game-data-fs_bfav2-0-novice"></a>FS_BFAv2.0 · Novice
 
