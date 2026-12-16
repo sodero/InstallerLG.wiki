@@ -596,7 +596,7 @@
 | [amicheck1_86](http://aminet.net/biz/misc/amicheck1_86.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#biz-misc-amicheck1_86-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.86 |
 | [amiconnect](http://aminet.net/comm/tcp/amiconnect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiconnect-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [amigancp](http://aminet.net/comm/misc/amigancp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.2 |
-| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 1.71 |
+| [amimdc800](http://aminet.net/gfx/misc/amimdc800.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.71 |
 | [amimus21](http://aminet.net/misc/misc/amimus21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [amindex](http://aminet.net/util/misc/amindex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-misc-amindex-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [amipx1_24](http://aminet.net/comm/net/amipx1_24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.24 |
