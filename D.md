@@ -5,7 +5,7 @@
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-21</sub> | Unknown | 1.0 |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.8.16 |
-| [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
+| [DAmiKissSDK](http://aminet.net/game/misc/DAmiKissSDK.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [DArc16](http://aminet.net/disk/cdrom/DArc16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [DCEKeyFix](http://aminet.net/driver/input/DCEKeyFix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#driver-input-dcekeyfix-average)</sup><br><sub>2020-07-20</sub> | Unknown | Unknown |
 | [DCN_MS10](http://aminet.net/comm/bbs/DCN_MS10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_ms10-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | v1.0 |
