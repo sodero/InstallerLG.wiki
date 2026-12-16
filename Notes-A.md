@@ -934,6 +934,10 @@ Both Installers stop at the same point and leave the same disk: the package's ow
 
 Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
 
+### <a name="asimcdfs-v3-6-average"></a>AsimCDFS v3.6 · Average
+
+Both Installers stop at the same point and leave the same disk: the package's own tool for finding the CD-ROM drive, which the script starts, waits in front of both for a drive to be chosen, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="asimcdfs-v3-6b-novice"></a>AsimCDFS v3.6b · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
