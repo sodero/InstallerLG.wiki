@@ -154,7 +154,7 @@
 | [Convert35Icon](http://aminet.net/util/sys/Convert35Icon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-sys-convert35icon-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 44.6a |
 | [Convert](http://aminet.net/util/app/Convert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CookieControl](http://aminet.net/comm/www/CookieControl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
-| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 0.76 |
+| [CoolNESs](http://aminet.net/misc/emu/CoolNESs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 0.76 |
 | [CrashMail130](http://aminet.net/comm/fido/CrashMail130.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | Unknown |
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | 1.32 |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.2 |
