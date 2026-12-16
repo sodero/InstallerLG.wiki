@@ -272,6 +272,10 @@ Instalar, InstallerLG 3705439. Both end alike with nothing installed.
 
 opus56sv/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus56sv-average"></a>DOpus56SV · Average
+
+opus56sv/Installera, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopuspatch6265-novice"></a>DOpusPatch6265 · Novice
 
 pch565/Opus_Patch562-565, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 136.".
