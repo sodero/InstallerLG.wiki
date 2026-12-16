@@ -148,6 +148,10 @@ Beam68/Install, InstallerLG 3705439. Both finish (rc 0) but leave different resu
 
 Beam68/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5439 -> 5439 bytes). Cause: the Beam68.index files are written by Beam68 itself, which the script starts at the end, not by the installer, as in Beam68 (PASS, 2026-12-09). Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="beam68-0-1-os3-average"></a>Beam68-0.1.OS3 · Average
+
+Beam68/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 15098 -> 15098 bytes).
+
 ### <a name="util-wb-beam68-0-2-novice"></a>Beam68-0.2 · Novice
 
 Beam68/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5486 -> 5486 bytes). Cause: the Beam68.index files are written by Beam68 itself, which the script starts at the end, not by the installer, as in Beam68 (PASS, 2026-12-09). Counted as PASS (the user's decision, 2026-12-12).
