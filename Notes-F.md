@@ -138,7 +138,7 @@ BattleForSol/Mod.install, InstallerLG 5ceeee5. The script copies into Work:Data,
 
 ### <a name="game-data-fs_bforsol-average"></a>FS_BForSol · Average
 
-BattleForSol/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/BattleForSol.fsm (42492 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/BattleForSol.guide (1688 bytes ----rwed).
+BattleForSol/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/BattleForSol.fsm (42492 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/BattleForSol.guide (1688 bytes ----rwed). Cause, as at Novice: the script copies into a drawer the rig does not have; Commodore's Installer 44.10 does not create it, InstallerLG creates it and installs. Counted as PASS: InstallerLG creating a destination drawer Commodore's Installer fails on (the rule of 2026-12-07; the user, 2026-12-16).
 
 ### <a name="game-data-fs_black_h-novice"></a>FS_Black_H · Novice
 
