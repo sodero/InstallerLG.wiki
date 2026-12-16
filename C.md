@@ -210,7 +210,7 @@
 | [CyberClock_pol](http://aminet.net/util/time/CyberClock_pol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-time-cyberclock_pol-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CyberClock_por](http://aminet.net/util/time/CyberClock_por.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-time-cyberclock_por-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CyberClock_rus](http://aminet.net/util/time/CyberClock_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-time-cyberclock_rus-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [CyberClock_slk](http://aminet.net/util/time/CyberClock_slk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-time-cyberclock_slk-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CyberClock_slo](http://aminet.net/util/time/CyberClock_slo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [CyberClock_srp](http://aminet.net/util/time/CyberClock_srp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [CyberForce2HD](http://aminet.net/game/patch/CyberForce2HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-cyberforce2hd-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
