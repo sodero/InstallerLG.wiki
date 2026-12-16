@@ -88,6 +88,10 @@ Debug_Update/InstallPatch, InstallerLG 3705439. Both end alike with nothing inst
 
 Commodore's Installer stops at line 511, the (copyfiles) of the character set tables to "SYS:Libs/Charsets/", with "Couldn't create directory" and "Error not Trapped!!!", so it installs nothing after it (C/cdrom, cdcontrol, checkcd, L/cdrom-handler, Devs/DOSDrivers/CD0, the guide). InstallerLG creates the drawer and finishes. The user (2026-12-07): InstallerLG creating a destination drawer Commodore's Installer fails on is PASS with a note.
 
+### <a name="disk-cdrom-cdvdfs-average"></a>CDVDFS · Average
+
+CDVDFS/CDVDFS.Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Storage/DOSDrivers/CD0 (content 447 -> 446 bytes).
+
 ### <a name="disk-cdrom-cdvdfs-1-10-amigaos-novice"></a>CDVDFS-1.10-AmigaOS · Novice
 
 CDVDFS/CDVDFS.Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Charsets" in line 511.".
