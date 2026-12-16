@@ -256,6 +256,10 @@ MultiplayerPack08/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave
 
 Nightfall/Mod.install, InstallerLG 7373e1d. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Nightfall.fsm (43684 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Nightfall.guide (1655 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-data-fs_nightfall-average"></a>FS_Nightfall · Average
+
+Nightfall/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Nightfall.fsm (43684 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Nightfall.guide (1655 bytes ----rwed).
+
 ### <a name="game-data-fs_prelude2-novice"></a>FS_Prelude2 · Novice
 
 Prelude2/Mod.install, InstallerLG 7373e1d. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Prelude2.fsm (35954 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Prelude2.guide (1596 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
