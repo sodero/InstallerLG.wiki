@@ -275,7 +275,7 @@
 | [chimicad](http://aminet.net/misc/sci/chimicad.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.24 (revised and bugs free) |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.5 |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.741 |
-| [civhack](http://aminet.net/game/edit/civhack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-edit-civhack-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [civhack](http://aminet.net/game/edit/civhack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-edit-civhack-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#game-edit-civhack-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [civman](http://aminet.net/game/patch/civman.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown |
 | [clamiga](http://aminet.net/dev/basic/clamiga.lha) | Unknown<br><sub>2026-12-16</sub> | N/A<sup>[*](Notes-C#dev-basic-clamiga-novice)</sup> | Unknown | Unknown | 0.6 |
 | [clamiga](http://aminet.net/dev/lang/clamiga.lha) | Unknown<br><sub>2026-12-16</sub> | N/A<sup>[*](Notes-C#dev-lang-clamiga-novice)</sup> | Unknown | Unknown | 0.11.0 |
