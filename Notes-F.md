@@ -170,7 +170,7 @@ FarAway-Multi/Mod.install, InstallerLG 5ceeee5. The script copies into Work:Data
 
 ### <a name="game-data-fs_faway-multi-average"></a>FS_FAway-Multi · Average
 
-FarAway-Multi/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/FarAway-Multi.fsm (42158 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/FarAway-Multi.guide (1619 bytes ----rwed).
+FarAway-Multi/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/FarAway-Multi.fsm (42158 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/FarAway-Multi.guide (1619 bytes ----rwed). Cause, as at Novice: the script copies into a drawer the rig does not have; Commodore's Installer 44.10 does not create it, InstallerLG creates it and installs. Counted as PASS: InstallerLG creating a destination drawer Commodore's Installer fails on (the rule of 2026-12-07; the user, 2026-12-16).
 
 ### <a name="game-data-fs_lprototype-novice"></a>FS_LPrototype · Novice
 
