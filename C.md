@@ -126,7 +126,7 @@
 | [ClownOManiaHD](http://aminet.net/game/patch/ClownOManiaHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [CmpDirs](http://aminet.net/util/cli/CmpDirs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | Unknown |
 | [Cnet305c_D1](http://aminet.net/comm/cnet/Cnet305c_D1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnet305c_d1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cobbweb1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [CobbWeb1](http://aminet.net/comm/tcp/CobbWeb1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cobbweb1-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#comm-tcp-cobbweb1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Cocolino PS-2 Mouse Interface v1.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Cocolino PS-2 Mouse Interface v1.3c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Codecraft v1.15 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#codecraft-v1-15-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |

@@ -420,6 +420,10 @@ InstallCNet, InstallerLG 7c4dce4. Both Installers stop at the same point: the re
 
 CobbWeb_Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CobbWeb:CobbWeb" in line 744.".
 
+### <a name="comm-tcp-cobbweb1-average"></a>CobbWeb1 · Average
+
+CobbWeb_Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CobbWeb:CobbWeb" in line 744.".
+
 ### <a name="codecraft-v1-15-novice"></a>Codecraft v1.15 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed.
