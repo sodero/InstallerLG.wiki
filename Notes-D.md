@@ -676,6 +676,10 @@ InstallOpus, InstallerLG 3705439. Both end alike with nothing installed.
 
 Install_Opus_Magellan, InstallerLG e0927c1. Both end alike with nothing installed.
 
+### <a name="directory-opus-v5-5-magellan-update-average"></a>Directory Opus v5.5 Magellan Update · Average
+
+Install_Opus_Magellan, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="directory-opus-v5-61-magellan-update-novice"></a>Directory Opus v5.61 Magellan Update · Novice
 
 Install_Opus_Magellan, InstallerLG e0927c1. Both end alike with nothing installed.
