@@ -31,7 +31,7 @@
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.3 |
 | [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.00 |
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-demo-barkanoid2demo-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#game-demo-barkanoid2demo-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-2play-battleduel1-7p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.2 |
+| [BattleDuel1.7P](http://aminet.net/game/2play/BattleDuel1.7P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-2play-battleduel1-7p-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-B#game-2play-battleduel1-7p-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.2 |
 | [BattleDuel](http://aminet.net/game/2play/BattleDuel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.7.105 |
 | [Beam68](http://aminet.net/util/wb/Beam68.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#util-wb-beam68-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 0.7 |
 | Beam68-0.1.OS3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beam68-0-1-os3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
