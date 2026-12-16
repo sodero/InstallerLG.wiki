@@ -244,6 +244,10 @@ InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:EMPLANT/c/" in line 130.".
 
+### <a name="emplant-mac-emulation-v3-7-average"></a>Emplant MAC Emulation v3.7 · Average
+
+InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
+
 ### <a name="emplant-mac-emulation-v3-9-novice"></a>Emplant MAC Emulation v3.9 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:EMPLANT/c/" in line 130.".
