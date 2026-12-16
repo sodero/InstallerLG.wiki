@@ -660,6 +660,10 @@ InstallOpus, InstallerLG 3705439. Both finish (rc 0) but leave different results
 
 InstallOpus, InstallerLG e0927c1. Both end alike with nothing installed.
 
+### <a name="directory-opus-v5-5-1996-gp-software-average"></a>Directory Opus v5.5 (1996)(GP Software) · Average
+
+InstallOpus, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="directory-opus-v5-5-1996-08-20-gp-software-novice"></a>Directory Opus v5.5 (1996-08-20)(GP Software) · Novice
 
 InstallOpus, InstallerLG e0927c1. Both end alike with nothing installed.
