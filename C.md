@@ -147,7 +147,7 @@
 | [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1 |
 | Composite Studio v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5.2 beta 4 |
+| [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 5.2 beta 4 |
 | [Connect](http://aminet.net/comm/misc/Connect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-connect-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1 |
 | [Connexion](http://aminet.net/game/think/Connexion.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-think-connexion-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.2 |
 | [Conundrum](http://aminet.net/util/crypt/Conundrum.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.3 |
