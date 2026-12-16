@@ -19,7 +19,7 @@
 | [FBusiness](http://aminet.net/game/misc/FBusiness.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FENStarter](http://aminet.net/comm/misc/FENStarter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-misc-fenstarter-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FIRDesign2](http://aminet.net/misc/sci/FIRDesign2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2.3 |
-| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.25 |
 | [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.25 |
