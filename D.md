@@ -308,7 +308,7 @@
 | [discus](http://aminet.net/disk/cdrom/discus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 1.3 |
 | [diskdatabaseppc](http://aminet.net/disk/cdrom/diskdatabaseppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.1 |
 | [diskimage_device](http://aminet.net/disk/misc/diskimage_device.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-09</sub> | Unknown | 53.4 |
-| [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 52.1 |
+| [diskimage_fdi](http://aminet.net/disk/misc/diskimage_fdi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 52.1 |
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 40.8 |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [dma043](http://aminet.net/game/role/dma043.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-role-dma043-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
