@@ -804,6 +804,10 @@ CyberClock/Install CyberClock, InstallerLG 3705439. Both end alike with nothing 
 
 CyberClock/Install CyberClock, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-time-cyberclock_slo-average"></a>CyberClock_slo · Average
+
+CyberClock/Install CyberClock, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-patch-cyberforce2hd-novice"></a>CyberForce2HD · Novice
 
 HD_INSTALL, InstallerLG d741022. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CF:" in line 41.".
