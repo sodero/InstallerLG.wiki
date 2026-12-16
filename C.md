@@ -176,7 +176,7 @@
 | CrossDOS Plus v5.05 (1992-08-18)(Consultron) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | CrossDOS Plus v5.05 (1992-09-22)(Consultron) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-05-1992-09-22-consultron-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-05-1992-09-22-consultron-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CrossDOS Plus v5.05 19xx | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| CrossDOS Plus v5.06 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-06-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| CrossDOS Plus v5.06 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-06-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-06-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CrossDOS Plus v5.07 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossdos-plus-v5-07-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
