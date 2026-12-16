@@ -476,6 +476,10 @@ Install DXSF, InstallerLG 3705439. Both finish (rc 0) but leave different result
 
 Install DXSF, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:d (1568 bytes ----rwed); only in A Work:DMSDescript (16156 bytes ----rwed); only in A Work:FileIDExtract (25432 bytes ----rwed); only in A Work:lha (53592 bytes ----rwed); only in A Work:MaPuS (17508 bytes ----rwed); only in A Work:TextStrip (7844 bytes ----rwed); only in A Work:WhatIs (32028 bytes ----rwed).
 
+### <a name="fast-deluxe-stripper-v4-7-average"></a>Fast Deluxe Stripper v4.7 · Average
+
+Install DXSF, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:d (1568 bytes ----rwed); only in A Work:DMSDescript (16156 bytes ----rwed); only in A Work:FileIDExtract (25432 bytes ----rwed); only in A Work:lha (53592 bytes ----rwed); only in A Work:MaPuS (17508 bytes ----rwed); only in A Work:TextStrip (7844 bytes ----rwed); only in A Work:WhatIs (32028 bytes ----rwed).
+
 ### <a name="biz-dbase-fiasco2_11_pch-novice"></a>Fiasco2_11_pch · Novice
 
 Fiasco_2.11_Patch/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. It repeats (askdir (default "Work:")) in (while (not destok) ...) until the chosen drawer holds Fiasco, the program the patch is for; at NOVICE (askdir) returns Work: without asking, there is no Work:Fiasco, and the (message) saying so is not shown at NOVICE. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-193328-pkg-commodore and 20261210-194716-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
