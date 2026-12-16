@@ -178,7 +178,7 @@
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.3 |
 | [Deverb10](http://aminet.net/mus/misc/Deverb10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#mus-misc-deverb10-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [Dialup14](http://aminet.net/comm/net/Dialup14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.9 |
+| [DiamondCave2_9](http://aminet.net/game/misc/DiamondCave2_9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.9 |
 | [DiamondCavesII](http://aminet.net/game/misc/DiamondCavesII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondcavesii-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.4 |
 | [DiamondEdit1_6](http://aminet.net/game/misc/DiamondEdit1_6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondedit1_6-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [DiamondGfx1_1](http://aminet.net/game/misc/DiamondGfx1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-misc-diamondgfx1_1-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
