@@ -102,7 +102,7 @@
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | Unknown | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | Unknown |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-libs-fileiditacat-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 1.1 |
-| [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [FileQuest10](http://aminet.net/util/dir/FileQuest10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FiloFaxPro_v15](http://aminet.net/util/time/FiloFaxPro_v15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-time-filofaxpro_v15-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [Filter](http://aminet.net/comm/mail/Filter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-mail-filter-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.5 |
 | Final Calc 19xx - cr Trini Disk 1 of 4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-calc-19xx-cr-trini-disk-1-of-4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
