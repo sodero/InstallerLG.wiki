@@ -35,7 +35,7 @@
 | GPFax v2.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-actio-gs-fullgame01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-gs510-install-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1 |
+| [GSGuiItaCat](http://aminet.net/text/dtp/GSGuiItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1 |
 | [GUIToolsV38_1](http://aminet.net/dev/gui/GUIToolsV38_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | GVP A1200 SCSI-RAM Install Disk | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | GVP A1230 Turbo+ Performance Series II Install Disk v1.00 (1993-09)(Great Valley Products) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
