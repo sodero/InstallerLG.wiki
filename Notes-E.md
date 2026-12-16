@@ -20,6 +20,10 @@ E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing i
 
 EDPatchDiskDeu/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="gfx-edit-edpatchdeu-average"></a>EDPatchDeu · Average
+
+EDPatchDiskDeu/Install_ElasticDreams, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-edpatcheng-novice"></a>EDPatchEng · Novice
 
 EDPatchDiskEng/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.

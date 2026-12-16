@@ -8,7 +8,7 @@
 | [EAGUI30](http://aminet.net/dev/gui/EAGUI30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | Unknown |
 | [EClock1.0](http://aminet.net/util/time/EClock1.0.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ECo092b](http://aminet.net/dev/e/ECo092b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-edit-edpatchdeu-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [EDPatchDeu](http://aminet.net/gfx/edit/EDPatchDeu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-edit-edpatchdeu-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-E#gfx-edit-edpatchdeu-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [EDPatchEng](http://aminet.net/gfx/edit/EDPatchEng.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#gfx-edit-edpatcheng-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [EDS-V40_64](http://aminet.net/dev/e/EDS-V40_64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [EDm_game](http://aminet.net/game/demo/EDm_game.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
