@@ -3,7 +3,7 @@
 | [CA36](http://aminet.net/util/wb/CA36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#util-wb-ca36-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#util-wb-casrc-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-ca_deutsch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.61 |
+| [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-ca_deutsch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#util-wb-ca_deutsch-average)</sup><br><sub>2026-12-16</sub> | Unknown | 3.61 |
 | [CA_Italian](http://aminet.net/util/wb/CA_Italian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-ca_italian-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [CA_Nederlands](http://aminet.net/util/wb/CA_Nederlands.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-ca_nederlands-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [CBAdress200E](http://aminet.net/biz/dbase/CBAdress200E.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#biz-dbase-cbadress200e-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 2.00E |
