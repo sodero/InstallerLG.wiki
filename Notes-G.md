@@ -32,6 +32,10 @@ SnowPlants/Install, InstallerLG c1dbe55. Both end alike and leave the same resul
 
 gdmail/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.".
 
+### <a name="comm-mail-gdmail_1-4-average"></a>GDMail_1.4 · Average
+
+gdmail/Install, InstallerLG c1dbe55. Both end alike and leave the same results.
+
 ### <a name="game-patch-gdtrainer-novice"></a>GDTrainer · Novice
 
 GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

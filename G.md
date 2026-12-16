@@ -13,7 +13,7 @@
 | [GCBPlaner400](http://aminet.net/util/time/GCBPlaner400.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [GCBVideoV3.11](http://aminet.net/biz/dbase/GCBVideoV3.11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GCC6.5.0b-Native](http://aminet.net/dev/gcc/GCC6.5.0b-Native.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6.5.0b-20261207 |
-| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-mail-gdmail_1-4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [GDMail_1.4](http://aminet.net/comm/mail/GDMail_1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-mail-gdmail_1-4-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-G#comm-mail-gdmail_1-4-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GDTrainer](http://aminet.net/game/patch/GDTrainer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-patch-gdtrainer-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [GED-PhrCmp1.4](http://aminet.net/text/edit/GED-PhrCmp1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-ged-phrcmp1-4-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.4 |
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 0.75 |
