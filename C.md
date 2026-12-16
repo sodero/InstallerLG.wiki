@@ -196,7 +196,7 @@
 | [CubicIDE_HW90](http://aminet.net/dev/hwood/CubicIDE_HW90.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw90-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 9.0 |
 | [CubicIDE_HW91](http://aminet.net/dev/hwood/CubicIDE_HW91.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw91-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 9.1 |
 | [CutNPaste34](http://aminet.net/util/dopus/CutNPaste34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cutnpaste34-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [CxPX](http://aminet.net/util/cdity/CxPX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [CyberAVI19](http://aminet.net/gfx/show/CyberAVI19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [CyberAVI](http://aminet.net/gfx/show/CyberAVI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.12 |
 | [CyberAVI_QT_Sr](http://aminet.net/dev/misc/CyberAVI_QT_Sr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-misc-cyberavi_qt_sr-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#dev-misc-cyberavi_qt_sr-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
