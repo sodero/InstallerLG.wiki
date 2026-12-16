@@ -1858,6 +1858,10 @@ MAPatch26-%3e27/Patch.install, InstallerLG 3705439. Both end alike with nothing 
 
 MAPatch27-%3e28/Patch.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-wb-arcanoid27-28-average"></a>arcanoid27-28 · Average
+
+MAPatch27-%3e28/Patch.install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="game-wb-arcanoid28-29-novice"></a>arcanoid28-29 · Novice
 
 MAPatch28-%3e29/Patch.install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
