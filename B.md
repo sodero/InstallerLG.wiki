@@ -98,7 +98,7 @@
 | BurnIt v1.21 (1997-04-08)(DnS)(SW-R) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-21-1997-04-08-dns-sw-r-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | BurnIt v1.21 (demo) (1997-04-08)(DnS)(SW) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#burnit-v1-21-demo-1997-04-08-dns-sw-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BurnIt_Demo](http://aminet.net/disk/cdrom/BurnIt_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 2.20 |
-| [Bush](http://aminet.net/util/cli/Bush.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [Bush](http://aminet.net/util/cli/Bush.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Button Menu v1.21 - Magic Selector v1.30 - Virtual | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.0 |
