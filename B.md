@@ -111,7 +111,7 @@
 | [bbagafix](http://aminet.net/game/patch/bbagafix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-patch-bbagafix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [bbclubhd](http://aminet.net/game/patch/bbclubhd.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [bcm5780_eth](http://aminet.net/driver/net/bcm5780_eth.lha) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#driver-net-bcm5780_eth-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
-| [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.2.2 |
+| [bde64.i386-aros](http://aminet.net/util/conv/bde64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 0.2.2 |
 | [bibcard_13](http://aminet.net/text/tex/bibcard_13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [bin2tap.i386-aros](http://aminet.net/misc/emu/bin2tap.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.2 |
 | [bin2tap_OS4](http://aminet.net/misc/emu/bin2tap_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.2 |
