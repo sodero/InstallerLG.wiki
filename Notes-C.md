@@ -410,7 +410,7 @@ CivPatcher2/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 ### <a name="dev-gui-classact2demo-average"></a>ClassAct2Demo · Average
 
-ClassAct/Install_Classes, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4220 -> 20052 bytes).
+ClassAct/Install_Classes, InstallerLG 3705439. Both finish (rc 0). Commodore's Installer 44.10 replaced the system's newer System:Classes/Gadgets/string.gadget (45.7, 20052 bytes; no $VER, its RomTag at offset 19578) with the archive's older 41.11 (4220 bytes), as if it had read no version from the installed file; InstallerLG kept the newer one. The test machine's probes show 44.10's (copylib) skipping or misreading, at random, a file whose version it has to find far in (no $VER, a late RomTag). Counted as PASS: a quirk of Commodore's Installer (the user, 2026-12-16, issue #83).
 
 ### <a name="util-wb-classact4-1pl-novice"></a>ClassAct4.1PL · Novice
 
