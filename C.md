@@ -159,7 +159,7 @@
 | [CrashMail](http://aminet.net/comm/fido/CrashMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | 1.32 |
 | [CrashTick](http://aminet.net/comm/fido/CrashTick.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.2 |
 | [CrazyAGA.upd](http://aminet.net/game/think/CrazyAGA.upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.93 |
-| [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [CrazyBalls101](http://aminet.net/game/think/CrazyBalls101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CrazyUPD](http://aminet.net/game/think/CrazyUPD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.92 |
 | [Crazy_Speedway](http://aminet.net/game/2play/Crazy_Speedway.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-2play-crazy_speedway-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [CrossCountry](http://aminet.net/game/jump/CrossCountry.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-jump-crosscountry-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
