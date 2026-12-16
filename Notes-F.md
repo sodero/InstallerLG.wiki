@@ -358,7 +358,7 @@ soc01/Mod.install, InstallerLG 7373e1d. The script copies into Work:Data, a draw
 
 ### <a name="game-data-fs_soc01-average"></a>FS_soc01 · Average
 
-soc01/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Soc01.fsm (46758 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/soc01.guide (1550 bytes ----rwed).
+soc01/Mod.install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Soc01.fsm (46758 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/soc01.guide (1550 bytes ----rwed). Cause, as at Novice: the script copies into a drawer the rig does not have; Commodore's Installer 44.10 does not create it, InstallerLG creates it and installs. Counted as PASS: InstallerLG creating a destination drawer Commodore's Installer fails on (the rule of 2026-12-07; the user, 2026-12-16).
 
 ### <a name="game-data-fs_startrekmod-novice"></a>FS_startrekmod · Novice
 
