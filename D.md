@@ -248,7 +248,7 @@
 | [DockBot](http://aminet.net/util/wb/DockBot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.11 |
 | [DonSimon](http://aminet.net/game/think/DonSimon.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.0 |
 | [Doom64](http://aminet.net/game/shoot/Doom64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-shoot-doom64-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-D#game-shoot-doom64-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
-| [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-misc-doomgate08r3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 0.8r3 |
+| [DoomGATE08r3](http://aminet.net/util/misc/DoomGATE08r3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-misc-doomgate08r3-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#util-misc-doomgate08r3-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.8r3 |
 | [DoomGATE08r3a](http://aminet.net/util/misc/DoomGATE08r3a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-misc-doomgate08r3a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-edit-doopsidemo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-30</sub> | Unknown | 1.20 |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511d-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
