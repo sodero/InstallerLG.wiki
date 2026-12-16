@@ -1092,6 +1092,10 @@ ColorField/Install, InstallerLG 43e727d. Both end alike with nothing installed. 
 
 compare_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-compare_module-average"></a>compare_module · Average
+
+compare_module/Install, InstallerLG 3705439. Both end alike with nothing installed.
+
 ### <a name="comm-amiex-confscan26b-novice"></a>confscan26b · Novice
 
 ConfScan/Install-ConfScan, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.".
