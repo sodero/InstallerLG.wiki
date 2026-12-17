@@ -624,6 +624,10 @@ Commodore's Installer 44.10 stops at line 1122, "STRLEN: String argument expecte
 
 Commodore's Installer 44.10 stops at line 1122, "STRLEN: String argument expected" (Error not trapped). InstallerLG goes on to the end of the script; the unattended run timed out there, because a drawer window the script opens covers its last button. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
 
+### <a name="sfx-bin_30m-novice"></a>sfx-bin_30m · Novice
+
+Commodore's Installer 44.10 stops at line 1122, "STRLEN: String argument expected" (Error not trapped). InstallerLG goes on to the end of the script; the unattended run timed out there, because a drawer window the script opens covers its last button. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
+
 ### <a name="comm-mebbs-shellid100-novice"></a>shellid100 · Novice
 
 ShellID/Install_ShellID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.".
