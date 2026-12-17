@@ -181,7 +181,7 @@
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0d | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| [PowerVisor-ff734](https://ftp.funet.fi/pub/amiga/fish/701-800/ff734/PowerVisor.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| [PowerVisor-ff734](https://ftp.funet.fi/pub/amiga/fish/701-800/ff734/PowerVisor.lha) | PASS<br><sub>2026-12-15</sub> | N/A<sup>[*](Notes-P#ftp-funet-fi-pub-amiga-fish-701-800-ff734-powervisor-novice)</sup> | Unknown | Unknown | Unknown |
 | [PowerWB](http://aminet.net/util/wb/PowerWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 0.8 |
 | [PowerWEB](http://aminet.net/comm/tcp/PowerWEB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-tcp-powerweb-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 2.00 |
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-powerwindowsup-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1.1 |

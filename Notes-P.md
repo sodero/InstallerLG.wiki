@@ -218,6 +218,10 @@ PowderInstall/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHD
 
 PowerGuide/AMINET15, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-701-800-ff734-powervisor-novice"></a>PowerVisor-ff734 · Novice
+
+Commodore's Installer 44.10 refuses the script, "parameter outside of statement" (line 430), and installs nothing. InstallerLG runs it and loops in the script's own loop (line 387) that asks for a docs drawer the archive doesn't have: at Novice (askdir) gives its default every time, so the script can't end unattended. Nothing to compare: N/A (the user's decision, 2026-12-17).
+
 ### <a name="comm-tcp-powerweb-novice"></a>PowerWEB · Novice
 
 PowerWEB/Install_PowerWEB, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PowerWEB" in line 87.".
