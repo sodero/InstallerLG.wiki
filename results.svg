@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="256" viewBox="0 0 780 256" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-16 23:31</title>
+<title id="t">Test results, 2026-12-17 10:11</title>
 <desc id="d">Novice: 4,611 PASS, 0 FAIL, 15 N/A, 441 Unknown. Average: 2,182 PASS, 0 FAIL, 14 N/A, 2,871 Unknown. Expert: 0 PASS, 0 FAIL, 14 N/A, 5,053 Unknown. 12 tests/h (up from 1), success rate 100% (up from 99.9%), 1 hour to 2026-12-16 23:28.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
@@ -21,7 +21,7 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="255" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-16 23:31</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-17 10:11</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">100%</text>

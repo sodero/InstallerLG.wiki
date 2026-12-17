@@ -16,7 +16,7 @@
 | EGS-ImageFX | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#driver-video-egsa2410classi-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-E#driver-video-egsa2410classi-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Release 9 |
-| [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | Unknown |
+| [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#biz-misc-elsdemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | ENLAN-DFS v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#enlan-dfs-v2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [EO230](http://aminet.net/biz/misc/EO230.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-10</sub> | Unknown | 2.30 |
@@ -114,7 +114,7 @@
 | [Espanol](http://aminet.net/text/misc/Espanol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | Essence Vol 1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#essence-vol-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Essence Vol 2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#essence-vol-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [Etale](http://aminet.net/text/show/Etale.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | Unknown |
+| [Etale](http://aminet.net/text/show/Etale.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Eucalyptus](http://aminet.net/comm/mail/Eucalyptus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [EuraConfigU22](http://aminet.net/util/misc/EuraConfigU22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
@@ -190,6 +190,6 @@
 | [execute64](http://aminet.net/misc/emu/execute64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [exfatfs](http://aminet.net/disk/misc/exfatfs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#disk-misc-exfatfs-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 53.2 |
 | exodus_patch | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-E#exodus_patch-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | 0.4.3 |
+| [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 0.4.3 |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | Release4 |
 | [ezhome](http://aminet.net/misc/misc/ezhome.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 1.0 |

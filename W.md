@@ -50,7 +50,7 @@
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-webvision22a-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemakerv2-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
-| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | 2.4 |
+| [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 2.4 |
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-whatsrelated-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.2 |
@@ -133,7 +133,7 @@
 | [wet_update](http://aminet.net/util/wb/wet_update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-wb-wet_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 6.9 |
 | [wfmhcybergfx](http://aminet.net/gfx/3d/wfmhcybergfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#gfx-3d-wfmhcybergfx-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [whool](http://aminet.net/game/shoot/whool.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [widelands](http://aminet.net/game/strat/widelands.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | build-17 |
+| [widelands](http://aminet.net/game/strat/widelands.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | PASS<br><sub>2020-07-04</sub> | Unknown | build-17 |
 | [wildsmeg](http://aminet.net/dev/cross/wildsmeg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#dev-cross-wildsmeg-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [wildstreetswhd](http://aminet.net/game/patch/wildstreetswhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-wildstreetswhd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [winarng068b](http://aminet.net/util/misc/winarng068b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-misc-winarng068b-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |

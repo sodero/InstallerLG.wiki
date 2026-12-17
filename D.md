@@ -90,8 +90,8 @@
 | [DIGIOchmann09](http://aminet.net/misc/edu/DIGIOchmann09.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-edu-digiochmann09-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#misc-edu-digiochmann09-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.9 |
 | [DITO41](http://aminet.net/misc/edu/DITO41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-D#misc-edu-dito41-average)</sup><br><sub>2026-12-16</sub> | Unknown | 4.1.0 |
 | [DITO](http://aminet.net/misc/edu/DITO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-D#misc-edu-dito-average)</sup><br><sub>2026-12-16</sub> | Unknown | 4.1.2 |
-| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | Unknown |
-| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | Unknown |
+| [DITO_leo_big](http://aminet.net/misc/edu/DITO_leo_big.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown |
+| [DITO_leo_misc](http://aminet.net/misc/edu/DITO_leo_misc.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown |
 | [DITOdev](http://aminet.net/misc/edu/DITOdev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#misc-edu-ditodev-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#misc-edu-ditodev-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DLG1_27](http://aminet.net/comm/dlg/DLG1_27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg1_27-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg1_27-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DLG_Disk1](http://aminet.net/comm/dlg/DLG_Disk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg_disk1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#comm-dlg-dlg_disk1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
@@ -312,11 +312,11 @@
 | [diskusage.i386-aros](http://aminet.net/util/cli/diskusage.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 40.8 |
 | [djpegGUI](http://aminet.net/gfx/conv/djpegGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-D#gfx-conv-djpeggui-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [dma043](http://aminet.net/game/role/dma043.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-role-dma043-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-D#game-role-dma043-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | 1.0.7b (beta-test version) |
+| [dmc2html](http://aminet.net/util/conv/dmc2html.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 1.0.7b (beta-test version) |
 | [dmhd](http://aminet.net/game/patch/dmhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dmhd-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#game-patch-dmhd-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [docdatatypes](http://aminet.net/util/dtype/docdatatypes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 40.40 (31.5.2002) |
 | [dodrp](http://aminet.net/game/role/dodrp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
-| [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | Unknown<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown | 1.5.12-1 |
+| [dopewars-1.5.12-m68k](http://aminet.net/game/text/dopewars-1.5.12-m68k.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 1.5.12-1 |
 | [dopus-1541](http://aminet.net/disk/misc/dopus-1541.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | Unknown |
 | dopus422 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dopus422-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dopus422-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.403 |
