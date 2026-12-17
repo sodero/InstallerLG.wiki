@@ -12,6 +12,10 @@ ZJTools/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 Zoom/Install_Zoom, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mus-edit-zormanita-novice"></a>Zormanita · Novice
+
+Commodore's Installer 44.10 refuses the script (line 121) and installs nothing. InstallerLG runs it and installs Zormanita with its guide and icons in Work:Zormanita. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
+
 ### <a name="util-libs-zune68-novice"></a>Zune68 · Novice
 
 Zune68/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes). The script's own protocol, Install.log, has one more line under InstallerLG: the script notes that muimaster.library stays in memory. InstallerLG is a MUI program and has the library open; Commodore's Installer doesn't use MUI. Counted as PASS (the user's decision, 2026-12-12).

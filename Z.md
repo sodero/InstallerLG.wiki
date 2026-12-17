@@ -11,7 +11,7 @@
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.36 |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.66 |
 | [Zoom](http://aminet.net/util/app/Zoom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#util-app-zoom-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 2.39 |
-| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-06-29</sub> | Unknown | 1.1a |
+| [Zormanita](http://aminet.net/mus/edit/Zormanita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#mus-edit-zormanita-novice)</sup><br><sub>2026-12-16</sub> | PASS<br><sub>2020-06-29</sub> | Unknown | 1.1a |
 | [Zune68](http://aminet.net/util/libs/Zune68.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#util-libs-zune68-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2026.11.26 - Beta 6 |
 | Zune68.OS3.2026-11-18beta4 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-Z#zune68-os3-2026-11-18beta4-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | Zune68.OS3.20261122b5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-Z#zune68-os3-20261122b5-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
