@@ -1286,6 +1286,10 @@ AlgoMusic/Install, InstallerLG 7c4dce4. Commodore's Installer ran the script wit
 
 AlgoMusic/Install, InstallerLG 43e727d. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="comm-ambos-ambos-demo-novice"></a>AmBoS-Demo · Novice
+
+AmBoS-Install/AmBoS-Demo, InstallerLG 3e30aac. Both end alike and leave the same results.
+
 ### <a name="comm-ambos-ambos-update-novice"></a>AmBoS-Update · Novice
 
 AmBoS-Install/AmBoS-Update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Backup:2.98k" in line 783.".
