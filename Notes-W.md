@@ -76,6 +76,10 @@ werbe-maker_Installer, InstallerLG de3896e. Both end alike and leave the same re
 
 Install-WhatsRelated, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="whitebox-final-version-novice"></a>WhiteBox - Final Version · Novice
+
+Commodore's Installer 44.10 refuses the script (line 2) and installs nothing. InstallerLG runs it and installs the package. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
+
 ### <a name="game-patch-whizz2hd-novice"></a>Whizz2HD · Novice
 
 WhizzHD-Install, InstallerLG 994aa38. Both end alike with nothing installed.
