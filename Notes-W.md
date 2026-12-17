@@ -156,6 +156,10 @@ webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installe
 
 webpdt/Install.script, InstallerLG 8ea0d45. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdt-ppc-morphos-novice"></a>webpdt.ppc-morphos · Novice
+
+webpdt/Install.script, InstallerLG 8ea0d45. Both end alike with nothing installed.
+
 ### <a name="comm-www-webworld-novice"></a>webworld · Novice
 
 Webworld/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
