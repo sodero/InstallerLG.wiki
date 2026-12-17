@@ -393,7 +393,7 @@
 | sfx-bin_30 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_30-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | sfx-bin_30m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_30m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | sfx-bin_40m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_40m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
-| sfx-bin_60m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| sfx-bin_60m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_60m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | [sguard](http://aminet.net/util/time/sguard.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.04 |
 | [shellid100](http://aminet.net/comm/mebbs/shellid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mebbs-shellid100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
