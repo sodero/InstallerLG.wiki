@@ -124,7 +124,7 @@
 | [webpdt-MOS](http://aminet.net/util/dtype/webpdt-MOS.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-mos-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 45.4 |
 | [webpdt-OS4](http://aminet.net/util/dtype/webpdt-OS4.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 45.4 |
 | [webpdt.m68k-amigaos](http://aminet.net/util/dtype/webpdt.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 45.3 |
-| [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 45.3 |
+| [webpdt.ppc-amigaos](http://aminet.net/util/dtype/webpdt.ppc-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-dtype-webpdt-ppc-amigaos-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | 45.3 |
 | [webpdt.ppc-morphos](http://aminet.net/util/dtype/webpdt.ppc-morphos.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 45.3 |
 | [webview21ibeta](http://aminet.net/comm/www/webview21ibeta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [webworld](http://aminet.net/comm/www/webworld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-webworld-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 5.2 |
