@@ -48,6 +48,10 @@ NewInstaller1_7/Install, InstallerLG 75ed5d2. Both stop at the same point and le
 
 NewLibrarySet_V1.10/Install, InstallerLG d4ad6bc. PASS by design. BlitzLibs: and Blitz2: do not exist, so (expandpath) gives "" and both destinations are the script's own drawer: line 47 copies NLibs/#?.obj onto themselves. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Chunky.obj""; InstallerLG leaves the files intact and goes on, so only it copies the next step, the four examples (.bb2 and .bb2.xtra), into the script's drawer. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). As in Action.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff888-newlist-novice"></a>NewList-ff888 · Novice
+
+Commodore's Installer 44.10 refuses the script (line 17) and installs nothing. InstallerLG runs it and installs nl in C: with its settings in ENVARC:. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff985-newtool-novice"></a>NewTool-ff985 · Novice
 
 NewTool/Install NewTool, InstallerLG 43e727d. Both end alike and leave the same results.
