@@ -390,7 +390,7 @@
 | sftphandler | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-S#sftphandler-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | sfx-bin_20 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_20-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | sfx-bin_20m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_20m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
-| sfx-bin_30 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| sfx-bin_30 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_30-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | sfx-bin_30m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | sfx-bin_40m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | sfx-bin_60m | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
