@@ -292,6 +292,10 @@ ha3_update_gs01/INSTALL, InstallerLG c7cbab5. Both end alike with nothing instal
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 107.".
 
+### <a name="comm-bbs-hardchecker1_8-average"></a>hardchecker1_8 · Average
+
+Install, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-hardchecker-novice"></a>hardchecker · Novice
 
 update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 40.".
