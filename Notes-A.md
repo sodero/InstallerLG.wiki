@@ -680,6 +680,10 @@ ASCIITable/Install, InstallerLG d20775f. Commodore's Installer ran the script wi
 
 Install ASM-One V1.48, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="dev-asm-asm-one-expert"></a>ASM-One · Expert
+
+Install ASM-One V1.48, InstallerLG d20775f. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="asm-one-v1-15-1993-03-11-the-flame-arrows-novice"></a>ASM-One v1.15 (1993-03-11)(The Flame Arrows) · Novice
 
 Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installed.
