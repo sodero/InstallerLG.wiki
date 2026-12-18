@@ -362,7 +362,7 @@ Install, InstallerLG 40c3fbf. PASS by design. The script copies its font with (c
 
 ### <a name="biz-dbase-icdb-average"></a>icdb · Average
 
-Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Fonts/11 (3144 bytes ----rwed); only in B System:Fonts/icdb (3144 bytes ----rwed).
+Install, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in A System:Fonts/11 (3144 bytes ----rwed); only in B System:Fonts/icdb (3144 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="util-arc-icearc150-novice"></a>icearc150 · Novice
 
