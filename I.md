@@ -160,7 +160,7 @@
 | InterBase Pro | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#interbase-pro-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | InterBase v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#interbase-v1-02-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | InterBase v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| InterChange Plus v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| InterChange Plus v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | InterSpread Pro v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#interspread-pro-v1-00-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | InterTalk Pro v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#intertalk-pro-v1-04-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | InterTalk v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#intertalk-v1-04-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
