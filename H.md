@@ -130,7 +130,7 @@
 | [HyperHelp](http://aminet.net/util/cdity/HyperHelp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | h2_extramaps | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-H#h2_extramaps-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [h_max_222](http://aminet.net/comm/maxs/h_max_222.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-maxs-h_max_222-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-H#comm-maxs-h_max_222-average)</sup><br><sub>2026-12-18</sub> | Unknown | 2.22 |
-| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-ha3upgs1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [ha3upgs1](http://aminet.net/misc/emu/ha3upgs1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-ha3upgs1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-H#misc-emu-ha3upgs1-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [hardchecker1_8](http://aminet.net/comm/bbs/hardchecker1_8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hardchecker1_8-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [hardchecker](http://aminet.net/comm/bbs/hardchecker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hardchecker-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [hboot201](http://aminet.net/util/boot/hboot201.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 2.01 |
